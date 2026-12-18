@@ -64,6 +64,18 @@
   "definition": "Usar una señal que ambos ven (como la lluvia) para repartirse los equilibrios sin chocar."
  },
  {
+  "slug": "algoritmo-genetico",
+  "term": "Algoritmo genético",
+  "english": "Genetic algorithm",
+  "definition": "Técnica de búsqueda de John Holland inspirada en la evolución: una población de soluciones se reproduce según su éxito, con cruce entre padres y mutaciones, y mejora generación tras generación."
+ },
+ {
+  "slug": "alianza-estrategica",
+  "term": "Alianza estratégica",
+  "english": "Strategic alliance",
+  "definition": "Acuerdo de cooperación entre empresas que siguen siendo independientes, por ejemplo para fijar un estándar. Su composición refleja la tensión entre buscar aliados grandes y evitar rivales cercanos."
+ },
+ {
   "slug": "altruismo",
   "term": "Altruismo",
   "english": "Altruism",
@@ -623,6 +635,12 @@
   "definition": "Entregar la decisión, o parte de tu interés, a un agente con incentivos distintos (más duros o más firmes) para que tus amenazas o tu resistencia resulten creíbles."
  },
  {
+  "slug": "dependencia-de-la-trayectoria",
+  "term": "Dependencia de la trayectoria",
+  "english": "Path dependence",
+  "definition": "Situación en la que los resultados actuales dependen de decisiones o accidentes tempranos que quedaron fijados, aunque no fueran óptimos."
+ },
+ {
   "slug": "deposito-en-garantia",
   "term": "Depósito en garantía (pago contra resultados)",
   "english": "Escrow",
@@ -834,6 +852,12 @@
   "slug": "eliminacion-sucesiva",
   "term": "Eliminación sucesiva",
   "definition": "Quitar opciones dominadas ronda tras ronda hasta simplificar el juego."
+ },
+ {
+  "slug": "emergencia",
+  "term": "Emergencia",
+  "english": "Emergence",
+  "definition": "Aparición de propiedades o estructuras a nivel de todo el sistema (grupos, normas, culturas) a partir de interacciones locales entre agentes, sin diseño central."
  },
  {
   "slug": "emparejamiento-de-calidad",
@@ -1271,6 +1295,12 @@
   "definition": "Representación de un juego como tabla, en la que cada jugador elige una estrategia completa y cada celda muestra los pagos resultantes. Un juego secuencial puede escribirse así si cada estrategia se entiende como un plan para todos los nodos."
  },
  {
+  "slug": "frustracion-de-alineamiento",
+  "term": "Frustración (en alineamientos)",
+  "english": "Frustration",
+  "definition": "Medida de la incomodidad de un actor por estar en el mismo bando que quienes prefiere oponer o en distinto bando que quienes prefiere acompañar, ponderada por el tamaño de los demás."
+ },
+ {
   "slug": "funcion-caracteristica",
   "term": "Función característica",
   "english": "Characteristic function",
@@ -1469,6 +1499,12 @@
   "definition": "Cuando una empresa elige no reaccionar a un cambio porque sus clientes son lentos para irse y responder destruiría ganancias todavía valiosas. Puede desaparecer de golpe."
  },
  {
+  "slug": "influencia-social",
+  "term": "Influencia social",
+  "english": "Social influence",
+  "definition": "Proceso por el que las personas cambian sus creencias o conductas por la interacción con otras; suele ser más fuerte entre quienes ya se parecen."
+ },
+ {
   "slug": "informacion-asimetrica",
   "term": "Información asimétrica",
   "english": "Asymmetric information",
@@ -1605,6 +1641,12 @@
   "term": "Juego de motivos mixtos",
   "english": "Mixed-motive game",
   "definition": "Juego en el que los jugadores tienen a la vez intereses en conflicto e intereses comunes, como en una huelga, una guerra limitada o una negociación. Schelling lo llama también juego de negociación."
+ },
+ {
+  "slug": "juego-de-normas",
+  "term": "Juego de normas",
+  "english": "Norms game",
+  "definition": "Modelo de Axelrod en el que los agentes pueden romper una norma con beneficio propio y daño a otros, y quienes los ven pueden castigarlos a un costo. Sin otros mecanismos, la norma colapsa."
  },
  {
   "slug": "juego-de-suma-cero-o-constante",
@@ -1860,6 +1902,12 @@
   "definition": "Mercado en el que las personas compran y venden contratos sobre eventos futuros; el precio refleja la probabilidad que el grupo asigna al evento. Suele predecir mejor que las opiniones individuales."
  },
  {
+  "slug": "metanorma",
+  "term": "Metanorma",
+  "english": "Metanorm",
+  "definition": "Norma de castigar no solo a quien rompe una norma, sino también a quien ve la infracción y no la castiga. Estabiliza las normas en las simulaciones de Axelrod."
+ },
+ {
   "slug": "metas-comunes",
   "term": "Metas comunes",
   "english": "Superordinate goals",
@@ -1884,6 +1932,12 @@
   "definition": "Limitación de atención y juicio que nos hace ver solo lo inmediato. Para Rumelt, ser estratégico es ser menos miope que tu yo no deliberado y que tus rivales."
  },
  {
+  "slug": "modelado-basado-en-agentes",
+  "term": "Modelado basado en agentes",
+  "english": "Agent-based modeling",
+  "definition": "Simulación por computadora de muchos agentes que siguen reglas simples e interactúan entre sí, para observar propiedades que emergen a nivel de toda la sociedad."
+ },
+ {
   "slug": "modelo",
   "term": "Modelo",
   "english": "Model",
@@ -1896,10 +1950,22 @@
   "definition": "Sistema de regateo en el que abres con el 65 % de tu meta y subes a 85, 95 y 100 % solo después de que el otro se mueva, cerrando con una cifra precisa y un objeto no monetario para señalar que llegaste al límite."
  },
  {
+  "slug": "modelo-de-cultura-de-axelrod",
+  "term": "Modelo de difusión cultural de Axelrod",
+  "english": "Axelrod model of cultural dissemination",
+  "definition": "Modelo en el que vecinos interactúan con probabilidad igual a su similitud cultural y, al interactuar, uno copia un rasgo del otro. Produce convergencia local y regiones culturales estables y distintas."
+ },
+ {
   "slug": "ofertas-alternadas",
   "term": "Modelo de ofertas alternadas",
   "english": "Alternating-offers bargaining",
   "definition": "Modelo de negociación en que las partes se turnan para proponer repartos; se resuelve por inducción hacia atrás y premia la paciencia."
+ },
+ {
+  "slug": "modelo-de-tributo",
+  "term": "Modelo de tributo",
+  "english": "Tribute model",
+  "definition": "Simulación de Axelrod en la que actores en un círculo exigen tributo con la amenaza «paga o atente a las consecuencias» y desarrollan compromisos según su historia; de ahí emergen grupos que actúan como Estados."
  },
  {
   "slug": "modelo-de-un-juego",
@@ -2048,6 +2114,18 @@
   "term": "Ojo por ojo",
   "english": "Tit for tat",
   "definition": "Empezar cooperando y luego repetir la última jugada del otro."
+ },
+ {
+  "slug": "ojo-por-ojo-contrito",
+  "term": "Ojo por ojo contrito",
+  "english": "Contrite tit for tat",
+  "definition": "Variante de ojo por ojo que no responde a una represalia provocada por su propio error: acepta el castigo y vuelve a cooperar."
+ },
+ {
+  "slug": "ojo-por-ojo-generoso",
+  "term": "Ojo por ojo generoso",
+  "english": "Generous tit for tat",
+  "definition": "Variante de ojo por ojo que, tras una traición del otro, coopera con cierta probabilidad para romper los ciclos de represalia causados por errores."
  },
  {
   "slug": "ola-de-cambio",
@@ -2377,6 +2455,12 @@
   "term": "Principio de revelación",
   "english": "Revelation principle",
   "definition": "Todo equilibrio bayesiano de cualquier juego puede reproducirse con un mecanismo directo en el que a cada jugador le conviene reportar su tipo verdadero. Simplifica el diseño de mecanismos."
+ },
+ {
+  "slug": "principio-kiss",
+  "term": "Principio KISS",
+  "english": "KISS principle (keep it simple, stupid)",
+  "definition": "Regla de diseño de modelos: mantenerlos lo bastante simples para entender por qué producen sus resultados. Un modelo se juzga por lo que enseña, no por su realismo."
  },
  {
   "slug": "prior-comun",
@@ -2712,6 +2796,12 @@
   "definition": "Argumento que muestra que el primer jugador puede ganar copiando de antemano lo que haría el segundo."
  },
  {
+  "slug": "ruido-estrategico",
+  "term": "Ruido (en juegos repetidos)",
+  "english": "Noise",
+  "definition": "Errores de ejecución o de percepción: un jugador hace algo distinto de lo que quería o interpreta mal lo que hizo el otro. Con ruido, ojo por ojo genera ecos de represalia."
+ },
+ {
   "slug": "sabiduria-de-la-multitud",
   "term": "Sabiduría de la multitud",
   "english": "Wisdom of crowds",
@@ -3022,6 +3112,12 @@
   "term": "Teoría de juegos no cooperativa",
   "english": "Non-cooperative game theory",
   "definition": "Rama de la teoría de juegos que modela situaciones en las que los jugadores no pueden comunicarse o, si pueden, no pueden firmar acuerdos vinculantes; cada uno decide por su cuenta. Se opone a la teoría cooperativa, que supone coaliciones y contratos que se hacen cumplir."
+ },
+ {
+  "slug": "teoria-del-paisaje",
+  "term": "Teoría del paisaje (de la agregación)",
+  "english": "Landscape theory of aggregation",
+  "definition": "Teoría de Axelrod y Bennett: cada par de actores tiene una propensión a aliarse u oponerse, y el sistema se mueve hacia configuraciones de bandos que minimizan la frustración total, ponderada por tamaño."
  },
  {
   "slug": "teoria-del-selectorado",
