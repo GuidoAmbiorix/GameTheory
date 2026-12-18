@@ -30,7 +30,7 @@ watch(() => route.fullPath, () => (layout.sidebarOpen = false))
 <template>
   <div class="flex min-h-screen">
     <aside
-      class="fixed inset-y-0 left-0 z-30 flex w-64 -translate-x-full flex-col gap-6 border-r border-line bg-surface p-5 transition-transform lg:sticky lg:top-0 lg:h-screen lg:translate-x-0"
+      class="fixed inset-y-0 left-0 z-30 flex w-64 -translate-x-full flex-col gap-6 overflow-y-auto border-r border-line bg-surface p-5 pt-[max(1.25rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))] transition-transform lg:sticky lg:top-0 lg:h-screen lg:translate-x-0"
       :class="{ 'translate-x-0': layout.sidebarOpen }"
     >
       <div class="flex items-center justify-between">
@@ -66,14 +66,14 @@ watch(() => route.fullPath, () => (layout.sidebarOpen = false))
     <div v-if="layout.sidebarOpen" class="fixed inset-0 z-20 bg-black/40 lg:hidden" @click="layout.sidebarOpen = false"></div>
 
     <div class="flex min-w-0 flex-1 flex-col">
-      <header class="sticky top-0 z-10 flex items-center gap-3 border-b border-line bg-bg/90 px-5 py-3 backdrop-blur">
+      <header class="sticky top-0 z-10 flex items-center gap-3 border-b border-line bg-bg/90 px-4 py-3 pt-[max(0.75rem,env(safe-area-inset-top))] backdrop-blur sm:px-5">
         <button class="lg:hidden" aria-label="Abrir menú" @click="layout.sidebarOpen = true"><IconMenu2 :size="24" /></button>
         <form class="relative w-full max-w-lg" role="search" @submit.prevent="search">
           <IconSearch :size="18" class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted" />
           <input id="global-search" v-model="q" type="search" class="field pl-9" placeholder="Buscar conceptos, ideas, capítulos…" aria-label="Buscar" />
         </form>
       </header>
-      <main class="mx-auto w-full max-w-[1040px] px-5 pb-24 pt-8">
+      <main class="mx-auto w-full max-w-[1040px] px-4 pb-24 pt-6 sm:px-5 sm:pt-8">
         <RouterView />
       </main>
     </div>

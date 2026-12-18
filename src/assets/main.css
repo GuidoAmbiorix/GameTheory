@@ -45,8 +45,8 @@
 
 @layer components {
   .eyebrow { @apply font-mono text-[12.5px] uppercase tracking-[0.1em] text-muted; }
-  .card { @apply rounded-2xl border border-line bg-surface p-5; }
-  .lede { @apply text-[19px] text-muted max-w-[66ch]; }
+  .card { @apply rounded-2xl border border-line bg-surface p-4 sm:p-5; }
+  .lede { @apply text-[17px] sm:text-[19px] text-muted max-w-[66ch]; }
   .prose-gt p { @apply max-w-[68ch]; }
   .btn { @apply inline-flex items-center gap-2 rounded-xl px-4 py-2 font-extrabold text-[15px] transition disabled:opacity-50 disabled:cursor-default; }
   .btn-primary { @apply btn bg-teal text-white hover:brightness-110; }
@@ -54,6 +54,6 @@
   .btn-ghost { @apply btn border-2 border-line text-ink hover:border-violet; }
   .chip { @apply grid h-11 w-11 flex-none place-items-center rounded-full font-display text-[16px] font-extrabold text-white; }
   .pill { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-bold; }
-  .soft-box { @apply rounded-xl px-4 py-3 text-[15.5px]; }
+  .soft-box { @apply rounded-xl px-3.5 py-3 sm:px-4 text-[15.5px]; }
   .field { @apply w-full rounded-xl border-2 border-line bg-bg px-3 py-2 text-ink focus:border-violet focus:outline-none; }
 }

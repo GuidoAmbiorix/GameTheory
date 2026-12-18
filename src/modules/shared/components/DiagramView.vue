@@ -12,20 +12,20 @@ const outcomeClass = { win: 'bg-teal-soft', lose: 'bg-red-soft', risk: 'bg-gold-
 
     <!-- Matriz de pagos -->
     <div v-if="diagram.type === 'matrix'" class="overflow-x-auto">
-      <table class="border-separate border-spacing-1.5 text-[14.5px]">
+      <table class="border-separate border-spacing-1 text-[13.5px] sm:border-spacing-1.5 sm:text-[14.5px]">
         <thead>
           <tr>
             <th></th>
-            <th v-for="c in diagram.cols" :key="c" class="px-2 text-center font-extrabold align-bottom">{{ c }}</th>
+            <th v-for="c in diagram.cols" :key="c" class="px-1 text-center font-extrabold align-bottom sm:px-2">{{ c }}</th>
           </tr>
         </thead>
         <tbody>
           <tr v-for="(r, i) in diagram.rows" :key="r">
-            <th class="pr-2 text-left font-extrabold">{{ r }}</th>
+            <th class="pr-1 text-left font-extrabold sm:pr-2">{{ r }}</th>
             <td
               v-for="(cell, j) in diagram.cells[i]"
               :key="j"
-              class="min-w-[120px] rounded-lg border-[1.5px] p-2.5 tabular-nums"
+              class="min-w-[64px] rounded-lg border-[1.5px] p-2 tabular-nums sm:min-w-[120px] sm:p-2.5"
               :class="cell.mark === 'best' ? 'border-teal bg-teal-soft' : cell.mark === 'trap' ? 'border-red bg-red-soft' : 'border-line bg-bg'"
             >
               {{ cell.text }}
@@ -38,7 +38,7 @@ const outcomeClass = { win: 'bg-teal-soft', lose: 'bg-red-soft', risk: 'bg-gold-
     <!-- Árbol -->
     <div v-else-if="diagram.type === 'tree'" class="flex flex-col gap-2.5 text-[14.5px]">
       <span class="self-start rounded-lg bg-ink px-3.5 py-2 font-extrabold text-bg">{{ diagram.root }}</span>
-      <div class="grid gap-2.5 border-l-[3px] border-line pl-3.5 [grid-template-columns:repeat(auto-fit,minmax(200px,1fr))]">
+      <div class="grid gap-2.5 border-l-[3px] border-line pl-3.5 [grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))]">
         <div v-for="(b, i) in diagram.branches" :key="i" class="flex flex-col gap-1.5 rounded-lg border-[1.5px] border-line bg-bg p-2.5">
           <span class="font-extrabold">{{ b.who }}</span>
           <span v-if="b.detail">{{ b.detail }}</span>
@@ -60,15 +60,15 @@ const outcomeClass = { win: 'bg-teal-soft', lose: 'bg-red-soft', risk: 'bg-gold-
 
     <!-- Tabla -->
     <div v-else-if="diagram.type === 'table'" class="overflow-x-auto rounded-xl border border-line bg-surface">
-      <table class="w-full border-collapse text-[15px]">
+      <table class="w-full border-collapse text-[14px] sm:text-[15px]">
         <thead>
           <tr>
-            <th v-for="h in diagram.headers" :key="h" class="border-b border-line bg-bg px-3.5 py-2.5 text-left font-mono text-[12px] font-semibold uppercase tracking-wide text-muted">{{ h }}</th>
+            <th v-for="h in diagram.headers" :key="h" class="border-b border-line bg-bg px-2.5 py-2 text-left font-mono sm:px-3.5 sm:py-2.5 text-[12px] font-semibold uppercase tracking-wide text-muted">{{ h }}</th>
           </tr>
         </thead>
         <tbody>
           <tr v-for="(row, i) in diagram.rows" :key="i" class="border-b border-line last:border-0">
-            <td v-for="(c, j) in row" :key="j" class="px-3.5 py-2.5 align-top">{{ c }}</td>
+            <td v-for="(c, j) in row" :key="j" class="px-2.5 py-2 align-top sm:px-3.5 sm:py-2.5">{{ c }}</td>
           </tr>
         </tbody>
       </table>
