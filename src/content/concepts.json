@@ -112,6 +112,12 @@
   "definition": "Información comunicada a todos a la vez, de modo que todos ven que los demás la reciben. Convierte un hecho en conocimiento común aunque cada uno ya lo supiera."
  },
  {
+  "slug": "apalancamiento",
+  "term": "Apalancamiento estratégico",
+  "english": "Strategic leverage",
+  "definition": "Según Rumelt, el poder que obtiene una estrategia al concentrar esfuerzo, en el momento justo, sobre un objetivo clave que desata una cascada de resultados. Nace de la anticipación, de identificar un punto de pivote y de la concentración."
+ },
+ {
   "slug": "aprovechado",
   "term": "Aprovechado",
   "english": "Free rider",
@@ -386,6 +392,12 @@
   "definition": "Comprometerse de antemano a elegir una acción mediante un sorteo con probabilidades conocidas por el otro, conservando el turno de jugar después. Permite combinar el efecto disuasivo de una opción con el beneficio de otra."
  },
  {
+  "slug": "concentracion-estrategica",
+  "term": "Concentración",
+  "english": "Concentration",
+  "definition": "Enfocar los recursos en pocos objetivos en vez de repartirlos. Rinde cuando hay recursos limitados, atención escasa y efectos de umbral."
+ },
+ {
   "slug": "concesiones-reciprocas",
   "term": "Concesiones recíprocas",
   "english": "Reciprocal concessions",
@@ -509,16 +521,40 @@
   "definition": "Lo que ya se gastó o se hizo y no se puede recuperar. Un decisor racional lo ignora y decide mirando solo lo que viene."
  },
  {
+  "slug": "costo-marginal",
+  "term": "Costo marginal",
+  "english": "Marginal cost",
+  "definition": "Lo que cuesta producir una unidad más. Con competencia entre productos idénticos, el precio tiende a caer hasta ese costo."
+ },
+ {
   "slug": "costos-fijos-crecientes",
   "term": "Costos fijos crecientes",
   "english": "Rising fixed costs",
   "definition": "Aumento fuerte de los costos que no dependen del volumen, como el desarrollo de producto. Fuerza la consolidación porque solo los grandes pueden cubrirlos."
  },
  {
+  "slug": "costos-hundidos",
+  "term": "Costos hundidos",
+  "english": "Sunk costs",
+  "definition": "Costos ya pagados que no se recuperan, decida lo que se decida. No deberían influir en las decisiones futuras; por eso una planta o un cable ya construido sigue operando aunque el precio no cubra su inversión."
+ },
+ {
   "slug": "crear-destruir",
   "term": "Crear-destruir",
   "english": "Create-destroy",
   "definition": "Disciplina de intentar destruir las propias alternativas exponiendo sus fallas, para crear otras nuevas que corrijan esas debilidades."
+ },
+ {
+  "slug": "crecimiento-por-sustitucion",
+  "term": "Crecimiento comprado",
+  "english": "Engineered growth",
+  "definition": "Crecimiento conseguido con adquisiciones, primas pagadas o maniobras financieras que no crean valor nuevo. Suele enriquecer a los directivos y a los vendedores más que a los accionistas."
+ },
+ {
+  "slug": "crecimiento-sano",
+  "term": "Crecimiento sano",
+  "english": "Healthy growth",
+  "definition": "Según Rumelt, el crecimiento que resulta de una ventaja real: mejores productos, más eficiencia o una demanda que crece por méritos propios. Es la recompensa de competir bien, no un objetivo que se compra."
  },
  {
   "slug": "credibilidad",
@@ -676,6 +712,12 @@
   "definition": "Algo conviene más mientras más gente lo usa, así que el que va adelante sigue adelante."
  },
  {
+  "slug": "efecto-umbral",
+  "term": "Efecto de umbral",
+  "english": "Threshold effect",
+  "definition": "Situación en la que se necesita un nivel mínimo de esfuerzo para afectar un sistema; por debajo de ese nivel, el esfuerzo casi no produce resultado. Justifica concentrar en vez de repartir."
+ },
+ {
   "slug": "efecto-eco",
   "term": "Efecto eco",
   "english": "Echo effect",
@@ -694,10 +736,22 @@
   "definition": "Cuando una característica positiva de una persona, como su atractivo físico, domina cómo la juzgamos en todo lo demás, sin que nos demos cuenta."
  },
  {
+  "slug": "efecto-manada",
+  "term": "Efecto manada",
+  "english": "Social herding",
+  "definition": "Tendencia a imitar lo que hacen los demás suponiendo que alguno sabe algo que uno no sabe. Si todos lo hacen, nadie está mirando los fundamentos y el grupo entero puede equivocarse."
+ },
+ {
   "slug": "efecto-trinquete",
   "term": "Efecto trinquete",
   "english": "Ratchet effect",
   "definition": "Propiedad de la evolución de la cooperación: una vez que la reciprocidad se establece en una población, no puede ser desplazada ni por grupos de explotadores, así que el nivel de cooperación tiende a subir y no a bajar."
+ },
+ {
+  "slug": "efectos-de-red",
+  "term": "Efectos de red",
+  "english": "Network effects",
+  "definition": "Situación en la que un producto vale más para cada usuario cuantos más usuarios tiene, como un sistema de pagos, una red social o una tienda de aplicaciones. Crea una barrera a la imitación."
  },
  {
   "slug": "efectos-de-segundo-orden",
@@ -1654,6 +1708,12 @@
   "term": "Maxminimización",
   "english": "Maxminimization",
   "definition": "Criterio de decisión que escoge la estrategia cuyo peor resultado posible es el mejor. La estrategia maxminimizadora maximiza el pago que un jugador puede garantizarse sin importar lo que hagan los demás."
+ },
+ {
+  "slug": "mecanismo-de-aislamiento",
+  "term": "Mecanismo de aislamiento",
+  "english": "Isolating mechanism",
+  "definition": "Lo que impide a los competidores copiar un producto o los recursos detrás de una ventaja: patentes, marca, reputación, relaciones, efectos de red, economías de escala o conocimiento tácito. Sin él, la ventaja no es sostenible."
  },
  {
   "slug": "mecanismo-de-mercado",
@@ -2876,6 +2936,12 @@
   "term": "Vinculación de temas",
   "english": "Issue linkage",
   "definition": "Negociar dos o más asuntos juntos para poder compensar en uno lo que se cede en otro, o para usar uno como amenaza en el otro."
+ },
+ {
+  "slug": "vision-desde-dentro",
+  "term": "Visión desde dentro",
+  "english": "Inside view",
+  "definition": "Sesgo descrito por Kahneman y Lovallo: creer que el propio caso, proyecto o país es especial e ignorar lo que les pasó a casos parecidos. Se corrige con la visión desde fuera: partir de la tasa base de casos similares."
  },
  {
   "slug": "vivir-y-dejar-vivir",
