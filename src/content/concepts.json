@@ -1,0 +1,969 @@
+[
+ {
+  "slug": "accion-colectiva",
+  "term": "Acción colectiva",
+  "definition": "Un dilema del prisionero con muchos jugadores: todos ganarían actuando juntos, pero nadie quiere ser el primero."
+ },
+ {
+  "slug": "advertencia-y-garantia",
+  "term": "Advertencia y garantía",
+  "english": "warning, assurance",
+  "definition": "Anuncios de lo que de todos modos te convendría hacer. Informan, no manipulan."
+ },
+ {
+  "slug": "agente-con-mandato",
+  "term": "Agente con mandato",
+  "english": "mandated agent",
+  "definition": "Quien negocia por ti sin autoridad para ceder, sea una persona o una máquina."
+ },
+ {
+  "slug": "aleatorizacion-coordinada",
+  "term": "Aleatorización coordinada",
+  "definition": "Usar una señal que ambos ven (como la lluvia) para repartirse los equilibrios sin chocar."
+ },
+ {
+  "slug": "amenaza",
+  "term": "Amenaza",
+  "english": "Threat",
+  "definition": "Anuncio de que castigarás al otro si hace algo que no quieres."
+ },
+ {
+  "slug": "amenaza-probabilistica",
+  "term": "Amenaza que deja algo al azar",
+  "english": "Threat that leaves something to chance (probabilistic threat)",
+  "definition": "Amenaza que no promete un castigo seguro, sino un riesgo real de castigo que ni el que amenaza controla del todo. Es creíble porque no depende de que el amenazador decida, en frío, hacerse daño a sí mismo."
+ },
+ {
+  "slug": "anclaje",
+  "term": "Anclaje",
+  "english": "Anchoring",
+  "definition": "Tendencia a ajustar nuestras estimaciones a partir del primer número o referencia que escuchamos. Un ancla extrema hace que una oferta menos extrema parezca razonable."
+ },
+ {
+  "slug": "aprovechado",
+  "term": "Aprovechado",
+  "english": "Free rider",
+  "definition": "Quien disfruta del esfuerzo común sin aportar."
+ },
+ {
+  "slug": "arbol-de-decision",
+  "term": "Árbol de decisión",
+  "definition": "Mapa de ramas con las decisiones de una sola persona."
+ },
+ {
+  "slug": "arbol-de-juego",
+  "term": "Árbol de juego",
+  "english": "Game tree",
+  "definition": "Diagrama de ramas que muestra el orden de las decisiones de cada jugador y sus resultados."
+ },
+ {
+  "slug": "armas-de-influencia",
+  "term": "Armas de influencia",
+  "english": "Weapons of influence",
+  "definition": "Principios psicológicos (reciprocidad, compromiso y consistencia, prueba social, simpatía, autoridad y escasez) que producen un «sí» casi automático y que otros pueden activar a su favor."
+ },
+ {
+  "slug": "atadura-o-bloqueo",
+  "term": "Atadura o bloqueo",
+  "english": "lock-in",
+  "definition": "Quedar atrapado en una tecnología o costumbre por la historia, aunque haya otra mejor."
+ },
+ {
+  "slug": "aversion-a-la-perdida",
+  "term": "Aversión a la pérdida",
+  "english": "Loss aversion",
+  "definition": "Tendencia a sentir una pérdida con más fuerza que una ganancia del mismo tamaño, y por eso actuar más para evitarla."
+ },
+ {
+  "slug": "batalla-de-los-sexos",
+  "term": "Batalla de los sexos",
+  "english": "Battle of the sexes",
+  "definition": "Juego en el que ambos quieren coordinarse pero prefieren puntos de encuentro distintos."
+ },
+ {
+  "slug": "batna",
+  "term": "BATNA",
+  "definition": "Best Alternative to a Negotiated Agreement: lo mejor que obtienes si no llegas a un acuerdo con esta contraparte. Tu plan B."
+ },
+ {
+  "slug": "capacidad-en-exceso",
+  "term": "Capacidad en exceso",
+  "definition": "Producción instalada por encima de la demanda, usada para hacer creíble una guerra de precios."
+ },
+ {
+  "slug": "carrera-de-ratas",
+  "term": "Carrera de ratas",
+  "english": "rat race",
+  "definition": "Competencia en la que todos se esfuerzan de más y nadie mejora su posición."
+ },
+ {
+  "slug": "cartel",
+  "term": "Cártel",
+  "definition": "Acuerdo entre competidores para limitar la competencia."
+ },
+ {
+  "slug": "cascada-de-informacion",
+  "term": "Cascada de información",
+  "english": "Information cascade",
+  "definition": "Situación en la que cada persona, al ver lo que hicieron las anteriores, ignora su propia información y las copia. La cascada puede arrancar por casualidad o manipulación y llevar a todos al error."
+ },
+ {
+  "slug": "castigo-esperado",
+  "term": "Castigo esperado",
+  "definition": "La multa multiplicada por la probabilidad de ser atrapado."
+ },
+ {
+  "slug": "caza-del-ciervo",
+  "term": "Caza del ciervo",
+  "english": "Stag hunt",
+  "definition": "Juego de confianza: cooperar es lo mejor si crees que los demás también cooperarán."
+ },
+ {
+  "slug": "centro-de-gravedad",
+  "term": "Centro de gravedad",
+  "definition": "La posición promedio de los votantes cuando hay varios temas; el mejor lugar para defender el statu quo."
+ },
+ {
+  "slug": "cliente-mas-favorecido",
+  "term": "Cliente más favorecido",
+  "english": "most-favored-customer",
+  "definition": "Cláusula que obliga a dar a todos el mejor precio dado a cualquiera. Puede frenar los descuentos y sostener precios altos."
+ },
+ {
+  "slug": "codigo-de-honor",
+  "term": "Código de honor",
+  "definition": "Regla donde no denunciar una falta también es una falta."
+ },
+ {
+  "slug": "colusion",
+  "term": "Colusión",
+  "definition": "Acuerdo entre competidores para subir precios. Ilegal en muchos países."
+ },
+ {
+  "slug": "compatibilidad-de-incentivos",
+  "term": "Compatibilidad de incentivos",
+  "definition": "Condición de que cada tipo prefiera la opción diseñada para él y no la de otro."
+ },
+ {
+  "slug": "compelencia",
+  "term": "Compelencia (amenaza que obliga)",
+  "english": "Compellence",
+  "definition": "Usar una amenaza para que el otro haga o deje de hacer algo que ya está haciendo. Suele exigir empezar a aplicar la presión y mantenerla hasta que el otro cumpla."
+ },
+ {
+  "slug": "comportamiento-estrategico",
+  "term": "Comportamiento estratégico",
+  "english": "Strategic behavior",
+  "definition": "Decidir tomando en cuenta que otras personas, con sus propios fines, también deciden y que sus elecciones cambian el resultado de las tuyas."
+ },
+ {
+  "slug": "compromiso",
+  "term": "Compromiso",
+  "english": "Commitment",
+  "definition": "Atarse de antemano a una acción para que sea creíble, quitándose la opción de echarse atrás."
+ },
+ {
+  "slug": "concesiones-reciprocas",
+  "term": "Concesiones recíprocas",
+  "english": "Reciprocal concessions",
+  "definition": "Obligación de ceder ante quien cedió primero. Facilita el compromiso entre partes, pero puede fingirse para obtener un sí."
+ },
+ {
+  "slug": "conocimiento-comun",
+  "term": "Conocimiento común",
+  "english": "Common knowledge",
+  "definition": "Todos lo saben, todos saben que todos lo saben, y así infinitamente."
+ },
+ {
+  "slug": "contrasenal",
+  "term": "Contraseñal",
+  "english": "countersignaling",
+  "definition": "No señalar a propósito para mostrar que no necesitas diferenciarte."
+ },
+ {
+  "slug": "control-de-agenda",
+  "term": "Control de agenda",
+  "definition": "Poder de decidir qué se vota y en qué orden; puede determinar el resultado."
+ },
+ {
+  "slug": "cooperar-traicionar",
+  "term": "Cooperar / traicionar",
+  "definition": "Los dos nombres clásicos de las jugadas del dilema."
+ },
+ {
+  "slug": "correlacion-serial-negativa",
+  "term": "Correlación serial negativa",
+  "definition": "Cambiar de opción más seguido de lo que lo haría el azar. Un patrón que delata."
+ },
+ {
+  "slug": "costo-de-esperar-impaciencia",
+  "term": "Costo de esperar / impaciencia",
+  "definition": "Lo que pierde cada lado con cada ronda sin acuerdo. Quien pierde menos tiene más poder."
+ },
+ {
+  "slug": "credibilidad",
+  "term": "Credibilidad",
+  "english": "Credibility",
+  "definition": "Que al otro le parezca que de verdad cumplirás tu amenaza o promesa cuando llegue el momento."
+ },
+ {
+  "slug": "desempeno-relativo",
+  "term": "Desempeño relativo",
+  "definition": "Pagar o premiar según cómo te fue comparado con otros en las mismas condiciones."
+ },
+ {
+  "slug": "deuda-no-solicitada",
+  "term": "Deuda no solicitada",
+  "english": "Uninvited debt",
+  "definition": "Obligación de devolver que se crea aunque no hayamos pedido el favor ni lo queramos. Quien da primero elige el regalo y luego elige la devolución."
+ },
+ {
+  "slug": "dilema-del-prisionero",
+  "term": "Dilema del prisionero",
+  "english": "Prisoners' dilemma",
+  "definition": "Juego en el que cada uno tiene incentivo a traicionar y, si todos lo hacen, todos terminan peor que cooperando."
+ },
+ {
+  "slug": "diseno-de-mecanismos",
+  "term": "Diseño de mecanismos",
+  "english": "mechanism design",
+  "definition": "Crear reglas e incentivos para que otros actúen o revelen información como te conviene."
+ },
+ {
+  "slug": "disuadir-y-obligar",
+  "term": "Disuadir y obligar",
+  "english": "deterrence, compellence",
+  "definition": "Impedir que el otro haga algo, o lograr que haga algo que no haría."
+ },
+ {
+  "slug": "disuasion",
+  "term": "Disuasión",
+  "english": "Deterrence",
+  "definition": "Influir en lo que otro decide haciéndole creer que tu reacción a su acto le saldrá más cara que abstenerse; busca que algo no ocurra."
+ },
+ {
+  "slug": "economia-conductual",
+  "term": "Economía conductual",
+  "english": "behavioral economics",
+  "definition": "Estudio, con experimentos, de cómo deciden de verdad las personas, incluyendo emociones y sentido de justicia."
+ },
+ {
+  "slug": "efecto-de-arrastre",
+  "term": "Efecto de arrastre",
+  "english": "bandwagon",
+  "definition": "Algo conviene más mientras más gente lo usa, así que el que va adelante sigue adelante."
+ },
+ {
+  "slug": "efecto-espectador",
+  "term": "Efecto espectador",
+  "english": "Bystander effect",
+  "definition": "Cuanto más testigos hay de una emergencia ambigua, menos probable es que alguno ayude, por la difusión de responsabilidad y la ignorancia pluralista."
+ },
+ {
+  "slug": "el-pastel",
+  "term": "El pastel",
+  "definition": "El valor extra que crea el acuerdo por encima de la suma de los BATNA de todos."
+ },
+ {
+  "slug": "eliminacion-sucesiva",
+  "term": "Eliminación sucesiva",
+  "definition": "Quitar opciones dominadas ronda tras ronda hasta simplificar el juego."
+ },
+ {
+  "slug": "empatia-tactica",
+  "term": "Empatía táctica",
+  "english": "Tactical empathy",
+  "definition": "Entender los sentimientos y la forma de pensar del otro en el momento, y decírselo en voz alta, para ganar influencia en lo que sigue. No implica estar de acuerdo ni sentir compasión."
+ },
+ {
+  "slug": "equilibrio-agrupador-separador-semiseparador",
+  "term": "Equilibrio agrupador / separador / semiseparador",
+  "definition": "Todos hacen lo mismo / cada tipo hace algo distinto / la acción da información a medias."
+ },
+ {
+  "slug": "equilibrio-de-nash",
+  "term": "Equilibrio de Nash",
+  "english": "Nash equilibrium",
+  "definition": "Combinación de estrategias en la que ningún jugador gana cambiando solo la suya, dado lo que hacen los demás."
+ },
+ {
+  "slug": "equilibrio-de-respuesta-cuantica",
+  "term": "Equilibrio de respuesta cuántica",
+  "english": "quantal response",
+  "definition": "Extensión de Nash, de McKelvey y Palfrey, que admite que los jugadores dudan de lo que hará el otro. El libro solo la menciona."
+ },
+ {
+  "slug": "equilibrio-perfecto-en-subjuegos",
+  "term": "Equilibrio perfecto en subjuegos",
+  "english": "Subgame perfect equilibrium",
+  "definition": "Equilibrio de Nash que también es equilibrio en cada parte del juego; descarta amenazas no creíbles."
+ },
+ {
+  "slug": "equivalencia-de-ingresos",
+  "term": "Equivalencia de ingresos",
+  "definition": "Con valores privados y jugadores simétricos, los formatos principales dan al vendedor el mismo ingreso promedio."
+ },
+ {
+  "slug": "estabilidad-colectiva",
+  "term": "Estabilidad colectiva",
+  "english": "Collective stability",
+  "definition": "Una estrategia es colectivamente estable si, cuando todos la usan, ningún recién llegado con otra estrategia puede sacar más que ellos."
+ },
+ {
+  "slug": "estrategia",
+  "term": "Estrategia",
+  "english": "Strategy",
+  "definition": "Plan completo que dice qué hará un jugador en cada situación posible del juego."
+ },
+ {
+  "slug": "estrategia-amable",
+  "term": "Estrategia amable",
+  "english": "Nice strategy",
+  "definition": "Regla que nunca es la primera en traicionar. En el torneo de Axelrod fue el mejor predictor de éxito."
+ },
+ {
+  "slug": "estrategia-dominada",
+  "term": "Estrategia dominada",
+  "english": "Dominated strategy",
+  "definition": "Una opción que otra supera siempre; un jugador racional nunca la elige."
+ },
+ {
+  "slug": "estrategia-dominante",
+  "term": "Estrategia dominante",
+  "english": "Dominant strategy",
+  "definition": "La mejor opción para un jugador sin importar lo que hagan los demás."
+ },
+ {
+  "slug": "estrategia-mixta",
+  "term": "Estrategia mixta",
+  "english": "Mixed strategy",
+  "definition": "Elegir entre varias acciones al azar con probabilidades definidas para no ser predecible."
+ },
+ {
+  "slug": "estrategia-pura",
+  "term": "Estrategia pura",
+  "english": "pure strategy",
+  "definition": "Elegir siempre una misma opción concreta, como \"siempre a la derecha\"."
+ },
+ {
+  "slug": "externalidad",
+  "term": "Externalidad",
+  "definition": "Costo (o beneficio) que tu acción impone a otros sin que lo pagues tú, como un carro más en un atasco."
+ },
+ {
+  "slug": "externalidad-o-efecto-secundario",
+  "term": "Externalidad o efecto secundario",
+  "english": "spillover",
+  "definition": "Efecto que tu decisión causa en otros y que nadie paga ni cobra."
+ },
+ {
+  "slug": "filtrado",
+  "term": "Filtrado",
+  "english": "Screening",
+  "definition": "Diseñar opciones para que el otro revele su tipo según lo que elija."
+ },
+ {
+  "slug": "filtro",
+  "term": "Filtro",
+  "english": "screening",
+  "definition": "Prueba que pone el que no sabe para que el otro, al actuar, revele su información."
+ },
+ {
+  "slug": "ganador-de-condorcet",
+  "term": "Ganador de Condorcet",
+  "definition": "Candidato que le gana a cada uno de los demás en duelos de dos."
+ },
+ {
+  "slug": "guerra-de-desgaste",
+  "term": "Guerra de desgaste",
+  "english": "war of attrition",
+  "definition": "Gana quien aguanta más; todos pagan lo que aguantaron."
+ },
+ {
+  "slug": "handicap",
+  "term": "Hándicap",
+  "definition": "El punto de partida distinto de cada lado, dado por su alternativa fuera de la mesa."
+ },
+ {
+  "slug": "heuristica",
+  "term": "Heurística (atajo mental)",
+  "english": "Heuristic / judgmental shortcut",
+  "definition": "Regla práctica que permite decidir rápido mirando una sola señal (precio, una razón, lo que hacen otros) en vez de analizar todo. Suele acertar, pero puede ser explotada."
+ },
+ {
+  "slug": "huelga-virtual",
+  "term": "Huelga virtual",
+  "definition": "Se sigue trabajando, pero trabajadores y empresa renuncian a sus ingresos mientras dura el conflicto."
+ },
+ {
+  "slug": "ignorancia-pluralista",
+  "term": "Ignorancia pluralista",
+  "english": "Pluralistic ignorance",
+  "definition": "Cuando todos miran a los demás para interpretar una situación ambigua, todos disimulan su preocupación y cada uno concluye, por la calma aparente de los otros, que no pasa nada."
+ },
+ {
+  "slug": "incentivo-lineal",
+  "term": "Incentivo lineal",
+  "definition": "Cada unidad extra de resultado paga lo mismo: comisión, pago por error, porcentaje de ganancias."
+ },
+ {
+  "slug": "incentivo-no-lineal",
+  "term": "Incentivo no lineal",
+  "english": "cuota",
+  "definition": "Se cobra un premio solo al pasar un umbral o meta."
+ },
+ {
+  "slug": "incentivos",
+  "term": "Incentivos",
+  "english": "Incentives",
+  "definition": "Premios y castigos diseñados para que otros actúen como conviene al que los diseña."
+ },
+ {
+  "slug": "incertidumbre-estrategica",
+  "term": "Incertidumbre estratégica",
+  "definition": "No saber qué hizo o hará el otro jugador."
+ },
+ {
+  "slug": "indiferencia",
+  "term": "Indiferencia",
+  "definition": "Situación en la que al rival le da lo mismo cualquiera de sus jugadas. Es la señal de que tu mezcla es la correcta."
+ },
+ {
+  "slug": "informacion-asimetrica",
+  "term": "Información asimétrica",
+  "english": "Asymmetric information",
+  "definition": "Cuando un jugador sabe algo relevante que el otro no sabe."
+ },
+ {
+  "slug": "interferencia-de-senal",
+  "term": "Interferencia de señal",
+  "english": "signal jamming",
+  "definition": "Imitar lo que haría otro tipo de persona para esconder la propia información."
+ },
+ {
+  "slug": "irracionalidad-estrategica",
+  "term": "Irracionalidad estratégica",
+  "english": "Rationality of irrationality",
+  "definition": "Ventaja que se obtiene al parecer (o volverse) incapaz de calcular, oír o ceder: quien no puede responder a una amenaza deja de ser blanco de ella."
+ },
+ {
+  "slug": "juego",
+  "term": "Juego",
+  "english": "Game",
+  "definition": "Situación con dos o más jugadores cuyas decisiones se afectan mutuamente."
+ },
+ {
+  "slug": "juego-de-adelantarse",
+  "term": "Juego de adelantarse",
+  "english": "preemption",
+  "definition": "Quien actúa primero puede quedarse con todo, pero actuar antes de tiempo aumenta el riesgo de fallar."
+ },
+ {
+  "slug": "juego-de-coordinacion",
+  "term": "Juego de coordinación",
+  "english": "Coordination game",
+  "definition": "Juego en el que a todos les conviene elegir lo mismo, aunque cuál sea puede variar."
+ },
+ {
+  "slug": "gallina",
+  "term": "Juego de la gallina",
+  "english": "Chicken game",
+  "definition": "Juego en el que el que cede pierde prestigio, pero si nadie cede ambos sufren un desastre."
+ },
+ {
+  "slug": "juego-de-la-seguridad",
+  "term": "Juego de la seguridad",
+  "english": "assurance game",
+  "definition": "Cooperar es lo mejor si estás seguro de que el otro también cooperará. La caza del ciervo de Rousseau."
+ },
+ {
+  "slug": "juego-de-suma-cero-o-constante",
+  "term": "Juego de suma cero o constante",
+  "definition": "Lo que gana uno lo pierde el otro; los pagos siempre suman lo mismo."
+ },
+ {
+  "slug": "juego-de-suma-variable",
+  "term": "Juego de suma variable",
+  "english": "Variable-sum game (mixed-motive game)",
+  "definition": "Juego en el que el total que reciben los jugadores no es fijo: hay resultados mejores o peores para todos a la vez, así que conviven el conflicto y el interés común."
+ },
+ {
+  "slug": "juego-del-dictador",
+  "term": "Juego del dictador",
+  "definition": "Uno reparte y el otro no puede rechazar. Mide la generosidad pura."
+ },
+ {
+  "slug": "juego-del-ultimatum",
+  "term": "Juego del ultimátum",
+  "definition": "Uno propone un reparto; el otro acepta o ambos se quedan sin nada."
+ },
+ {
+  "slug": "juego-repetido",
+  "term": "Juego repetido",
+  "english": "Repeated game",
+  "definition": "El mismo juego jugado muchas veces; el futuro permite premiar la cooperación y castigar la traición."
+ },
+ {
+  "slug": "juego-secuencial",
+  "term": "Juego secuencial",
+  "english": "Sequential game",
+  "definition": "Los jugadores mueven por turnos y cada uno ve lo que hizo el anterior."
+ },
+ {
+  "slug": "juego-simultaneo",
+  "term": "Juego simultáneo",
+  "english": "Simultaneous game",
+  "definition": "Los jugadores deciden a la vez, sin ver lo que eligen los demás."
+ },
+ {
+  "slug": "jugador",
+  "term": "Jugador",
+  "english": "Player",
+  "definition": "Quien toma decisiones en un juego: una persona, empresa, país o equipo."
+ },
+ {
+  "slug": "junta-escalonada",
+  "term": "Junta escalonada",
+  "english": "staggered board",
+  "definition": "Los miembros se renuevan por partes, uno por año, no todos a la vez."
+ },
+ {
+  "slug": "maldicion-del-ganador",
+  "term": "Maldición del ganador",
+  "english": "Winner's curse",
+  "definition": "Ganar una subasta porque fuiste quien más sobrevaloró el objeto."
+ },
+ {
+  "slug": "masa-critica",
+  "term": "Masa crítica",
+  "definition": "La cantidad mínima de gente que debe cambiar para que el resto la siga sola."
+ },
+ {
+  "slug": "maximin-minimax",
+  "term": "Maximin / minimax",
+  "definition": "Subir tu peor resultado posible / bajar el mejor resultado posible del rival."
+ },
+ {
+  "slug": "mejor-alternativa-maan",
+  "term": "Mejor alternativa a un acuerdo (MAAN)",
+  "english": "BATNA",
+  "definition": "Lo que obtienes si no hay acuerdo; define tu poder en la negociación."
+ },
+ {
+  "slug": "mejor-respuesta",
+  "term": "Mejor respuesta",
+  "english": "Best response",
+  "definition": "La estrategia que más le conviene a un jugador dado lo que hacen los demás."
+ },
+ {
+  "slug": "motivacion-intrinseca",
+  "term": "Motivación intrínseca",
+  "definition": "Querer hacer bien algo por el gusto, el orgullo o el sentido de la tarea, no por el dinero."
+ },
+ {
+  "slug": "movida-estrategica",
+  "term": "Movida estratégica",
+  "english": "strategic move",
+  "definition": "Acción previa que cambia el juego para lograr un mejor resultado para quien la hace."
+ },
+ {
+  "slug": "movimiento-estrategico",
+  "term": "Movimiento estratégico",
+  "english": "Strategic move",
+  "definition": "Acción que cambia el juego para alterar lo que esperan y hacen los demás: compromiso, amenaza o promesa."
+ },
+ {
+  "slug": "negociacion",
+  "term": "Negociación",
+  "english": "Bargaining",
+  "definition": "Proceso para repartir el valor que dos partes crean juntas."
+ },
+ {
+  "slug": "negociacion-de-rubinstein",
+  "term": "Negociación de Rubinstein",
+  "definition": "Modelo de ofertas alternas sin fecha final; el reparto depende de la paciencia de cada lado."
+ },
+ {
+  "slug": "nunca-mejor-respuesta",
+  "term": "Nunca mejor respuesta",
+  "english": "never best response",
+  "definition": "Opción que no es la mejor ante nada que el otro pueda hacer. También se descarta."
+ },
+ {
+  "slug": "oferta-en-dos-tramos",
+  "term": "Oferta en dos tramos",
+  "english": "two-tiered tender offer",
+  "definition": "Compra de acciones que paga más a la primera mitad y menos a la segunda, presionando a todos a vender."
+ },
+ {
+  "slug": "ojo-por-ojo",
+  "term": "Ojo por ojo",
+  "english": "Tit for tat",
+  "definition": "Empezar cooperando y luego repetir la última jugada del otro."
+ },
+ {
+  "slug": "pago",
+  "term": "Pago",
+  "english": "Payoff",
+  "definition": "Lo que obtiene cada jugador en un resultado, medido en dinero, utilidad o un orden de preferencias."
+ },
+ {
+  "slug": "paradoja-de-condorcet",
+  "term": "Paradoja de Condorcet",
+  "definition": "Ciclo en el que cada opción pierde contra alguna otra por mayoría, así que ninguna gana a todas."
+ },
+ {
+  "slug": "parametro-de-descuento",
+  "term": "Parámetro de descuento (sombra del futuro)",
+  "english": "Discount parameter (shadow of the future)",
+  "definition": "En Axelrod, w: cuánto pesa la próxima jugada comparada con la actual, ya sea porque el futuro se valora menos o porque quizá no haya otro encuentro. Si w es alto, el futuro pesa y cooperar conviene."
+ },
+ {
+  "slug": "patron-de-accion-fija",
+  "term": "Patrón de acción fija",
+  "english": "Fixed-action pattern",
+  "definition": "Secuencia de conducta que se ejecuta siempre igual y en el mismo orden cuando aparece un rasgo detonante, como si fuera una cinta grabada."
+ },
+ {
+  "slug": "pendiente-resbaladiza",
+  "term": "Pendiente resbaladiza",
+  "definition": "Serie de pasos pequeños, cada uno aprobado, que termina en un resultado que nadie quería."
+ },
+ {
+  "slug": "pensamiento-casi-magico",
+  "term": "Pensamiento casi mágico",
+  "english": "quasi-magical thinking",
+  "definition": "Sentir que tu decisión influye en la del otro aunque no pueda verla."
+ },
+ {
+  "slug": "pensamiento-estrategico",
+  "term": "Pensamiento estratégico",
+  "definition": "Decidir cómo usar tus habilidades sabiendo que otros también deciden y reaccionan."
+ },
+ {
+  "slug": "perdida-de-control-controlada",
+  "term": "Pérdida de control controlada",
+  "definition": "La esencia del borde del abismo: decides el tamaño del riesgo, no el resultado."
+ },
+ {
+  "slug": "pluralidad",
+  "term": "Pluralidad",
+  "definition": "Gana quien saca más votos, aunque no sea la mayoría."
+ },
+ {
+  "slug": "podar-el-arbol",
+  "term": "Podar el árbol",
+  "definition": "Descartar las ramas que el otro nunca elegiría."
+ },
+ {
+  "slug": "politica-al-borde-del-abismo",
+  "term": "Política al borde del abismo",
+  "english": "Brinkmanship",
+  "definition": "Crear deliberadamente un riesgo compartido de desastre para presionar al otro a ceder."
+ },
+ {
+  "slug": "politica-del-borde-del-abismo",
+  "term": "Política del borde del abismo",
+  "english": "brinkmanship",
+  "definition": "Crear a propósito un riesgo compartido y subirlo poco a poco hasta que el otro ceda."
+ },
+ {
+  "slug": "preguntas-calibradas",
+  "term": "Preguntas calibradas",
+  "english": "Calibrated questions",
+  "definition": "Preguntas abiertas, casi siempre con «¿Cómo…?» o «¿Qué…?», que no se responden con sí o no y obligan al otro a pensar en tu problema mientras siente que tiene el control."
+ },
+ {
+  "slug": "prima-de-eficiencia",
+  "term": "Prima de eficiencia",
+  "definition": "La parte del salario que excede lo que la persona ganaría afuera."
+ },
+ {
+  "slug": "principio-de-contraste",
+  "term": "Principio de contraste",
+  "english": "Contrast principle",
+  "definition": "Si dos cosas se presentan una tras otra y son distintas, percibimos la segunda como más diferente de lo que es: lo barato tras lo caro parece más barato."
+ },
+ {
+  "slug": "promesa",
+  "term": "Promesa",
+  "english": "Promise",
+  "definition": "Anuncio de que premiarás al otro si hace lo que quieres."
+ },
+ {
+  "slug": "provocabilidad",
+  "term": "Provocabilidad",
+  "english": "Provocability",
+  "definition": "Disposición a responder pronto a una traición no provocada. Sin ella, una estrategia amable puede ser explotada e invadida."
+ },
+ {
+  "slug": "prueba-social",
+  "term": "Prueba social",
+  "english": "Social proof",
+  "definition": "Tendencia a considerar correcta una conducta en la medida en que vemos a otros hacerla. Es más fuerte cuando hay incertidumbre y cuando los otros se parecen a nosotros."
+ },
+ {
+  "slug": "punto-de-quiebre",
+  "term": "Punto de quiebre",
+  "english": "tipping",
+  "definition": "Cuando un equilibrio mixto se rompe y la dinámica lo lleva a un extremo."
+ },
+ {
+  "slug": "punto-focal",
+  "term": "Punto focal",
+  "english": "Focal point",
+  "definition": "La opción que a todos se les ocurre de forma natural y permite coordinarse sin hablar."
+ },
+ {
+  "slug": "quemar-los-puentes",
+  "term": "Quemar los puentes",
+  "english": "burning bridges",
+  "definition": "Eliminar tu propia opción de retirarte para que tu decisión sea creíble."
+ },
+ {
+  "slug": "racionalidad",
+  "term": "Racionalidad",
+  "english": "Rationality",
+  "definition": "Elegir lo que más te conviene según tus preferencias y lo que crees que harán los demás."
+ },
+ {
+  "slug": "rasgo-detonante",
+  "term": "Rasgo detonante",
+  "english": "Trigger feature",
+  "definition": "Detalle específico (un sonido, un color, una palabra, un precio) que basta para activar una respuesta automática, aunque el resto de la situación no corresponda."
+ },
+ {
+  "slug": "razonar-hacia-atras",
+  "term": "Razonar hacia atrás",
+  "english": "Backward induction",
+  "definition": "Resolver un juego secuencial empezando por el final y retrocediendo hasta la decisión de hoy."
+ },
+ {
+  "slug": "rechazo-y-retirada",
+  "term": "Rechazo y retirada (puerta en la cara)",
+  "english": "Rejection-then-retreat / door-in-the-face",
+  "definition": "Técnica de pedir primero algo grande que será rechazado y luego retroceder a lo que de verdad se quería, que parece una concesión y además se ve pequeño por contraste."
+ },
+ {
+  "slug": "reciprocidad",
+  "term": "Reciprocidad",
+  "english": "Reciprocity",
+  "definition": "Tendencia a devolver lo que recibimos: favores con favores, daños con daños."
+ },
+ {
+  "slug": "regla-de-bayes",
+  "term": "Regla de Bayes",
+  "definition": "Fórmula para actualizar una probabilidad después de observar algo."
+ },
+ {
+  "slug": "regla-de-respuesta",
+  "term": "Regla de respuesta",
+  "english": "response rule",
+  "definition": "Lo que anuncias que harás según lo que haga el otro."
+ },
+ {
+  "slug": "renegociacion",
+  "term": "Renegociación",
+  "english": "renegotiation",
+  "definition": "Cambiar un acuerdo después de firmado porque a todos los presentes les conviene. Es el talón de Aquiles de los contratos."
+ },
+ {
+  "slug": "repelente-de-tiburones",
+  "term": "Repelente de tiburones",
+  "english": "shark repellent",
+  "definition": "Reglas que adopta una empresa para dificultar que un comprador hostil la controle."
+ },
+ {
+  "slug": "reputacion",
+  "term": "Reputación",
+  "english": "Reputation",
+  "definition": "Lo que los demás esperan de ti según tu historial; vale como compromiso en juegos repetidos."
+ },
+ {
+  "slug": "respuesta-automatica",
+  "term": "Respuesta automática («clic, zumbido»)",
+  "english": "Automatic compliance (click, whirr)",
+  "definition": "Reacción que se dispara sola ante un rasgo detonante, sin pensar: clic, se activa la cinta; zumbido, sale la conducta de siempre."
+ },
+ {
+  "slug": "restriccion-de-participacion",
+  "term": "Restricción de participación",
+  "definition": "Condición de que a cada tipo le siga conviniendo participar o comprar."
+ },
+ {
+  "slug": "retorno-de-una-tragamonedas",
+  "term": "Retorno de una tragamonedas",
+  "english": "payback ratio",
+  "definition": "Fracción de cada dólar apostado que la máquina devuelve en premios."
+ },
+ {
+  "slug": "riesgo-moral",
+  "term": "Riesgo moral",
+  "english": "Moral hazard",
+  "definition": "Cuando una persona cambia su comportamiento porque otro carga con las consecuencias."
+ },
+ {
+  "slug": "robo-de-estrategia",
+  "term": "Robo de estrategia",
+  "definition": "Argumento que muestra que el primer jugador puede ganar copiando de antemano lo que haría el segundo."
+ },
+ {
+  "slug": "salario-de-eficiencia",
+  "term": "Salario de eficiencia",
+  "definition": "Sueldo por encima del mercado para que perder el empleo duela y no convenga vaguear."
+ },
+ {
+  "slug": "segunda-vuelta",
+  "term": "Segunda vuelta",
+  "english": "runoff",
+  "definition": "Si nadie saca mayoría absoluta, se enfrentan los dos más votados."
+ },
+ {
+  "slug": "seleccion-adversa",
+  "term": "Selección adversa",
+  "english": "Adverse selection",
+  "definition": "Cuando la información oculta hace que lleguen justo los participantes menos deseados."
+ },
+ {
+  "slug": "senal",
+  "term": "Señal",
+  "english": "Signaling",
+  "definition": "Acción costosa que revela información creíble sobre quién eres, porque a otro tipo de jugador no le convendría imitarla."
+ },
+ {
+  "slug": "sesgo-cognitivo",
+  "term": "Sesgo cognitivo",
+  "english": "Cognitive bias",
+  "definition": "Atajo mental inconsciente que distorsiona de forma sistemática cómo percibimos y decidimos."
+ },
+ {
+  "slug": "todo-traicion",
+  "term": "Siempre traicionar (ALL D)",
+  "english": "ALL D (always defect)",
+  "definition": "Estrategia que traiciona en todas las jugadas sin importar lo que haga el otro. En Axelrod es siempre colectivamente estable y representa el mundo primitivo sin cooperación."
+ },
+ {
+  "slug": "sistema-1-y-sistema-2",
+  "term": "Sistema 1 y Sistema 2",
+  "english": "System 1 and System 2",
+  "definition": "Modelo de Kahneman: el Sistema 1 piensa rápido, por instinto y emoción; el Sistema 2 piensa lento y con lógica. El primero alimenta y guía al segundo."
+ },
+ {
+  "slug": "sniping",
+  "term": "Sniping",
+  "definition": "Ofertar en el último segundo para no revelar información."
+ },
+ {
+  "slug": "sombra-del-futuro",
+  "term": "Sombra del futuro",
+  "english": "Shadow of the future",
+  "definition": "Cuánto pesan los encuentros futuros en la decisión de hoy. Se mide con el parámetro de descuento w: si es alto, la cooperación basada en reciprocidad puede ser estable."
+ },
+ {
+  "slug": "sombrear-la-oferta",
+  "term": "Sombrear la oferta",
+  "definition": "Ofrecer por debajo de tu valor en una subasta donde pagas lo que ofreces."
+ },
+ {
+  "slug": "subasta",
+  "term": "Subasta",
+  "english": "Auction",
+  "definition": "Mecanismo para vender al mejor postor, con reglas que cambian cómo conviene pujar."
+ },
+ {
+  "slug": "subasta-de-compra-licitacion",
+  "term": "Subasta de compra / licitación",
+  "english": "procurement auction",
+  "definition": "Un comprador y muchos vendedores; gana quien cobra menos."
+ },
+ {
+  "slug": "subasta-del-dolar",
+  "term": "Subasta del dólar",
+  "definition": "Juego de Shubik en el que pagan los dos mejores postores; ejemplo clásico de escalada."
+ },
+ {
+  "slug": "subasta-vickrey",
+  "term": "Subasta Vickrey",
+  "english": "segundo precio",
+  "definition": "Sobre cerrado; gana la oferta más alta y paga la segunda. Conviene ofrecer el valor real."
+ },
+ {
+  "slug": "suma-cero",
+  "term": "Suma cero",
+  "english": "Zero-sum game",
+  "definition": "Juego en el que lo que gana uno lo pierde el otro."
+ },
+ {
+  "slug": "tabla-de-pagos",
+  "term": "Tabla de pagos",
+  "english": "Payoff matrix",
+  "definition": "Cuadro con las estrategias de un jugador en filas, las del otro en columnas y los pagos de cada combinación."
+ },
+ {
+  "slug": "tacticas-de-salami",
+  "term": "Tácticas de salami",
+  "english": "salami tactics",
+  "definition": "Desobedecer en pasos tan pequeños que ninguno justifica el castigo."
+ },
+ {
+  "slug": "tareas-sustitutas-y-complementarias",
+  "term": "Tareas sustitutas y complementarias",
+  "definition": "Sustitutas: esforzarse en una perjudica la otra. Complementarias: esforzarse en una ayuda a la otra."
+ },
+ {
+  "slug": "teorema-de-arrow",
+  "term": "Teorema de Arrow",
+  "english": "Arrow's theorem",
+  "definition": "No existe un sistema de votación con tres o más opciones que cumpla a la vez todas las propiedades razonables."
+ },
+ {
+  "slug": "teorema-minimax",
+  "term": "Teorema minimax",
+  "definition": "De von Neumann: en puro conflicto entre dos, lo mejor que uno se asegura coincide con lo mínimo a que el otro lo puede limitar."
+ },
+ {
+  "slug": "teoria-de-juegos",
+  "term": "Teoría de juegos",
+  "english": "Game theory",
+  "definition": "Estudio de cómo decidir cuando tu resultado depende también de lo que decidan otros que piensan igual de estratégicamente."
+ },
+ {
+  "slug": "tragedia-de-los-comunes",
+  "term": "Tragedia de los comunes",
+  "english": "Tragedy of the commons",
+  "definition": "Sobreexplotación de un recurso compartido porque cada uno gana usándolo más."
+ },
+ {
+  "slug": "valor-o-numero-de-retirada",
+  "term": "Valor o número de retirada",
+  "definition": "El precio máximo al que todavía quieres ganar; a ese precio te es indiferente."
+ },
+ {
+  "slug": "valor-privado-valor-comun",
+  "term": "Valor privado / valor común",
+  "definition": "Privado: depende solo de ti. Común: es igual para todos, aunque cada uno lo estime distinto."
+ },
+ {
+  "slug": "votante-mediano",
+  "term": "Votante mediano",
+  "english": "Median voter",
+  "definition": "El votante del centro: los candidatos tienden a acercarse a su posición para ganar."
+ },
+ {
+  "slug": "votante-pivote",
+  "term": "Votante pivote",
+  "english": "pivotal voter",
+  "definition": "El que, con su voto, rompe o provoca un empate. Es el único caso en que un voto cambia el resultado."
+ },
+ {
+  "slug": "voto-estrategico",
+  "term": "Voto estratégico",
+  "definition": "Votar no por tu favorito sino por quien mejor sirve a tus intereses, según cómo votarán los demás."
+ },
+ {
+  "slug": "voto-por-aprobacion",
+  "term": "Voto por aprobación",
+  "english": "approval voting",
+  "definition": "Cada votante marca a todos los candidatos que acepta, sin límite."
+ }
+]

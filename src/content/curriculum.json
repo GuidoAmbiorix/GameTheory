@@ -1,0 +1,76 @@
+{
+ "title": "Especialización en Teoría de Juegos",
+ "intro": "Doce libros ordenados en cinco niveles para pasar de pensar estratégicamente por intuición a dominar la teoría formal, sus clásicos y su aplicación a la negociación, la persuasión, la estrategia y el poder. Cada nivel se apoya en el anterior.",
+ "levels": [
+  {
+   "level": 1, "title": "Fundamentos intuitivos", "subtitle": "Pensar estratégicamente sin matemáticas",
+   "intro": "Empiezas por la intuición. Con historias de negocios, política y vida diaria aprendes a reconocer un juego, a ponerte en los zapatos del otro y a usar las herramientas centrales: razonar hacia atrás, el dilema del prisionero, el equilibrio de Nash, las estrategias mixtas, los compromisos, la información y los incentivos.",
+   "outcomes": ["Reconocer cuándo una situación es un juego y quiénes son los jugadores", "Razonar hacia atrás en decisiones por turnos", "Identificar dilemas del prisionero y saber cómo salir de ellos", "Encontrar equilibrios en tablas sencillas", "Diseñar compromisos, amenazas y promesas creíbles"],
+   "books": ["art-of-strategy", "thinking-strategically"],
+   "capstone": {
+    "title": "Proyecto integrador: el mapa estratégico de tu equipo",
+    "text": "Aplica las herramientas del nivel a una situación real de tu trabajo. Escoge una decisión pendiente (una negociación de alcance, un cambio de proceso, una conversación con otra área) y descríbela como juego: jugadores, opciones, orden de las jugadas, pagos y qué sabe cada quien.",
+    "cases": [
+     { "title": "La guerra de prioridades", "text": "Dos áreas piden al mismo tiempo que su desarrollo vaya primero. Modela la situación: ¿es un juego simultáneo o por turnos?, ¿hay un dilema del prisionero si ambas exageran la urgencia?, ¿qué regla creíble (un comité, un criterio público) cambia el juego?" },
+     { "title": "La promesa de aumento", "text": "Tu jefe te dice que el año próximo habrá aumento si entregas el proyecto. Razona hacia atrás: ¿qué gana él cumpliendo?, ¿qué lo haría creíble?, ¿qué compromiso le puedes pedir hoy?" }
+    ]
+   }
+  },
+  {
+   "level": 2, "title": "Teoría formal", "subtitle": "El lenguaje y las herramientas de verdad",
+   "intro": "Pasas de la intuición a la precisión. Aprendes a definir un juego formalmente, a calcular equilibrios de Nash en estrategias puras y mixtas, a resolver juegos extensivos con perfección en subjuegos, a razonar con información incompleta y creencias, y a entender qué significan racionalidad y conocimiento común.",
+   "outcomes": ["Modelar formalmente un juego en forma estratégica y extensiva", "Calcular equilibrios de Nash puros y mixtos", "Aplicar perfección en subjuegos e inducción hacia atrás", "Resolver juegos bayesianos sencillos", "Explicar racionalidad, racionalizabilidad y conocimiento común"],
+   "books": ["games-of-strategy", "osborne-intro-game-theory", "bonanno-game-theory"],
+   "capstone": {
+    "title": "Proyecto integrador: modelar y resolver",
+    "text": "Toma un caso del nivel 1 y escríbelo con la notación formal: conjunto de jugadores, acciones, preferencias o pagos. Encuentra todos sus equilibrios (puros y mixtos) y, si es secuencial, su equilibrio perfecto en subjuegos. Compara la respuesta formal con la que diste por intuición.",
+    "cases": [
+     { "title": "Dos proveedores compiten por tu licitación", "text": "Modela la competencia en precios como un juego de Bertrand o de Cournot según el caso. ¿Qué precio esperas en equilibrio? ¿Qué cambia si hay un tercer proveedor?" },
+     { "title": "La amenaza del competidor", "text": "Un competidor amenaza con bajar precios si entras a su mercado. Dibuja el árbol, encuentra el equilibrio perfecto en subjuegos y decide si la amenaza es creíble." }
+    ]
+   }
+  },
+  {
+   "level": 3, "title": "Los clásicos", "subtitle": "Las ideas que fundaron el campo",
+   "intro": "Lees las fuentes. Schelling muestra el poder de atarse las manos, los puntos focales y la amenaza que deja algo al azar. Axelrod explica, con torneos y con la historia, cómo nace la cooperación entre egoístas. Aquí la teoría se vuelve sabiduría práctica.",
+   "outcomes": ["Usar el compromiso y la coordinación tácita con criterio", "Entender la política al borde del abismo y el riesgo compartido", "Explicar por qué ganó ojo por ojo y cuándo falla", "Diseñar condiciones para que la cooperación surja y se sostenga"],
+   "books": ["strategy-of-conflict", "evolution-of-cooperation"],
+   "capstone": {
+    "title": "Proyecto integrador: diseñar la cooperación",
+    "text": "Diseña las reglas de trabajo de un equipo (revisiones de código, guardias, reparto de tareas pesadas) usando lo aprendido: hacer que el futuro importe, que la reciprocidad sea visible, que las faltas se detecten y que haya puntos focales claros.",
+    "cases": [
+     { "title": "Las guardias de fin de semana", "text": "Nadie quiere hacer guardia. Usa a Axelrod para diseñar una rotación que se sostenga sola: ¿cómo haces visible quién cumple?, ¿cómo respondes a una falta sin iniciar un ciclo de venganzas?" },
+     { "title": "La negociación sin palabras", "text": "Dos equipos deben repartirse un sistema heredado sin reunión formal. ¿Qué punto focal propondrías para que ambos lleguen solos al mismo reparto?" }
+    ]
+   }
+  },
+  {
+   "level": 4, "title": "Aplicación", "subtitle": "Negociación, persuasión y estrategia",
+   "intro": "Llevas la teoría a la práctica diaria. Voss te da técnicas concretas de negociación; Cialdini, los atajos mentales que hacen decir sí; Rumelt, cómo construir una estrategia de verdad para una organización. En cada libro conectamos las técnicas con los conceptos formales que ya dominas.",
+   "outcomes": ["Negociar con empatía táctica, preguntas calibradas y un plan de concesiones", "Reconocer y usar con ética los seis principios de influencia", "Defenderte de la manipulación", "Escribir una estrategia con diagnóstico, política guía y acciones coherentes"],
+   "books": ["never-split-the-difference", "influence", "good-strategy-bad-strategy"],
+   "capstone": {
+    "title": "Proyecto integrador: la propuesta que se aprueba",
+    "text": "Prepara una propuesta real para tu organización (una iniciativa técnica, un presupuesto, un cambio de proceso). Escribe su núcleo estratégico según Rumelt, planifica la conversación de aprobación con las técnicas de Voss y revisa qué principios de Cialdini usas y cuáles te pueden usar en contra.",
+    "cases": [
+     { "title": "Negociar tu ascenso", "text": "Prepara la conversación de ascenso a líder técnico: tu MAAN, tus preguntas calibradas, el ancla, el plan de concesiones de Ackerman y los cisnes negros que podrías descubrir." },
+     { "title": "La mala estrategia del área", "text": "Toma un plan de tu organización lleno de metas y lemas. Reescríbelo con diagnóstico, política guía y acciones coherentes." }
+    ]
+   }
+  },
+  {
+   "level": 5, "title": "Poder y política", "subtitle": "Cómo se gana, se usa y se pierde el poder",
+   "intro": "Cierras con el poder. Greene cataloga las jugadas de la política cortesana; Bueno de Mesquita y Smith explican con la teoría del selectorado por qué todos los líderes, de dictadores a gerentes, se comportan según el tamaño de la coalición que necesitan. Lo leemos con lentes de teoría de juegos y con límites éticos claros.",
+   "outcomes": ["Reconocer las jugadas de poder en una organización", "Analizar a un líder según su coalición ganadora y su selectorado", "Entender cómo los incentivos explican la corrupción y la lealtad", "Decidir qué jugadas usar y cuáles rechazar por ética"],
+   "books": ["48-laws-of-power", "dictators-handbook"],
+   "capstone": {
+    "title": "Proyecto integrador: el mapa de poder",
+    "text": "Dibuja el mapa de poder de tu organización: quién decide, de quién depende cada decisor (su coalición), qué recompensas reparte y qué leyes de Greene observas en práctica. Termina con tu propia estrategia de influencia, ética y sostenible, como líder técnico.",
+    "cases": [
+     { "title": "El nuevo director", "text": "Llega un director nuevo. Usa la teoría del selectorado para predecir qué cambiará primero, a quién mantendrá y a quién reemplazará." },
+     { "title": "La ley que no usarías", "text": "Escoge tres leyes de Greene que veas en tu entorno. Para cada una explica el juego que describe, por qué funciona y por qué decides no usarla (o cómo usarla con ética)." }
+    ]
+   }
+  }
+ ]
+}

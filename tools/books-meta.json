@@ -1,0 +1,59 @@
+{
+ "thinking-strategically": {
+  "slug": "thinking-strategically", "title": "Thinking Strategically", "titleEs": "Pensar estratégicamente", "author": "Avinash K. Dixit y Barry J. Nalebuff", "year": 1991, "level": 1, "order": 2,
+  "intro": "La primera versión del enfoque de Dixit y Nalebuff, diecisiete años antes de The Art of Strategy. Comparte muchas ideas con su sucesor, pero trae historias, ejemplos y argumentos propios: la política al borde del abismo y la crisis de los misiles en Cuba, otros casos de votación, negociación e incentivos.",
+  "whyItMatters": "Repasa los fundamentos desde otro ángulo y suma material que The Art of Strategy no incluye. Cada capítulo señala qué ya viste y pone el peso en lo nuevo."
+ },
+ "games-of-strategy": {
+  "slug": "games-of-strategy", "title": "Games of Strategy", "titleEs": "Juegos de estrategia", "author": "Avinash Dixit, Susan Skeath y David Reiley", "year": 2009, "level": 2, "order": 3,
+  "sourceNote": "Basado en el temario oficial del libro (3.ª edición), no en su texto completo: el PDF disponible solo trae el índice.",
+  "intro": "El libro de texto universitario de los mismos autores de The Art of Strategy. Es el puente entre la intuición y la teoría formal: introduce cada herramienta con notación, diagramas y ejemplos aplicados a negocios, política, deportes y biología.",
+  "whyItMatters": "Ordena todo lo intuitivo del nivel 1 en un temario formal y te prepara para la matemática de Osborne y Bonanno. Úsalo como mapa del campo completo."
+ },
+ "osborne-intro-game-theory": {
+  "slug": "osborne-intro-game-theory", "title": "An Introduction to Game Theory", "titleEs": "Introducción a la teoría de juegos", "author": "Martin J. Osborne", "year": 2003, "level": 2, "order": 4,
+  "sourceNote": "Resumido desde una versión preliminar del libro (2003) que no incluye los capítulos 10 y 16 de la edición publicada.",
+  "intro": "El texto introductorio formal más usado en universidades. Presenta el equilibrio de Nash, las estrategias mixtas, los juegos extensivos, los juegos bayesianos, la racionalizabilidad, el equilibrio evolutivo y los juegos repetidos con definiciones precisas y muchos ejemplos de economía y política.",
+  "whyItMatters": "Aquí aprendes a modelar: definir jugadores, acciones y preferencias, y calcular equilibrios con rigor. Los ejercicios resueltos te entrenan en la técnica."
+ },
+ "bonanno-game-theory": {
+  "slug": "bonanno-game-theory", "title": "Game Theory", "titleEs": "Teoría de juegos", "author": "Giacomo Bonanno", "year": 2024, "level": 2, "order": 5,
+  "intro": "Un libro de texto riguroso y gratuito que va desde los juegos ordinales en forma estratégica hasta la racionalidad, el conocimiento común, las creencias y los juegos con información incompleta. Cada capítulo trae ejercicios con soluciones completas.",
+  "whyItMatters": "Profundiza en los fundamentos lógicos: qué significa ser racional, qué es el conocimiento común y cómo se razona con creencias. Es el nivel que separa entender de dominar."
+ },
+ "strategy-of-conflict": {
+  "slug": "strategy-of-conflict", "title": "The Strategy of Conflict", "titleEs": "La estrategia del conflicto", "author": "Thomas C. Schelling", "year": 1960, "level": 3, "order": 6,
+  "intro": "El clásico de Schelling, Premio Nobel de Economía 2005. Escrito en plena Guerra Fría, transformó la teoría de juegos con ideas sobre el poder de atarse las manos, las amenazas creíbles, los puntos focales y la amenaza que deja algo al azar.",
+  "whyItMatters": "Muchas de las ideas de Dixit y Nalebuff nacen aquí. Leer la fuente te da la profundidad para usar el compromiso, la coordinación tácita y la política al borde del abismo con criterio."
+ },
+ "evolution-of-cooperation": {
+  "slug": "evolution-of-cooperation", "title": "The Evolution of Cooperation", "titleEs": "La evolución de la cooperación", "author": "Robert Axelrod", "year": 1984, "level": 3, "order": 7,
+  "intro": "Axelrod organizó torneos en los que programas de computadora jugaban el dilema del prisionero repetido. Ganó la estrategia más simple: ojo por ojo. El libro explica por qué, y muestra la cooperación surgiendo en las trincheras de la Primera Guerra Mundial y en la biología.",
+  "whyItMatters": "Es la explicación más clara de cómo nace y se sostiene la cooperación entre egoístas. Base directa para liderar equipos, negociar a largo plazo y diseñar reglas."
+ },
+ "never-split-the-difference": {
+  "slug": "never-split-the-difference", "title": "Never Split the Difference", "titleEs": "Rompe la barrera del no", "author": "Chris Voss", "year": 2016, "level": 4, "order": 8,
+  "intro": "El exnegociador de rehenes del FBI enseña técnicas concretas: espejo, etiquetas, preguntas calibradas, el poder del no, el modelo Ackerman para regatear y la búsqueda de los cisnes negros, la información oculta que cambia la negociación.",
+  "whyItMatters": "Lleva la teoría de la negociación a frases y conductas que puedes usar mañana: con tu jefe, tus proveedores y tu equipo. Lo conectamos con la información, las señales y el compromiso que viste en los niveles anteriores."
+ },
+ "influence": {
+  "slug": "influence", "title": "Influence: The Psychology of Persuasion", "titleEs": "Influencia: la psicología de la persuasión", "author": "Robert B. Cialdini", "year": 1984, "level": 4, "order": 9,
+  "intro": "Cialdini estudió durante años a vendedores, reclutadores y publicistas para descubrir los atajos mentales que nos hacen decir sí: reciprocidad, compromiso y coherencia, prueba social, simpatía, autoridad y escasez.",
+  "whyItMatters": "La teoría de juegos supone jugadores racionales; Cialdini muestra cómo se mueve la mente real. Te sirve para persuadir con ética y, sobre todo, para defenderte de quien usa estos principios contra ti."
+ },
+ "good-strategy-bad-strategy": {
+  "slug": "good-strategy-bad-strategy", "title": "Good Strategy / Bad Strategy", "titleEs": "Buena estrategia / mala estrategia", "author": "Richard Rumelt", "year": 2011, "level": 4, "order": 10,
+  "intro": "Rumelt distingue la estrategia de verdad de las metas vacías y los lemas. Una buena estrategia tiene un núcleo: un diagnóstico, una política guía y acciones coherentes. Luego explica las fuentes de poder: apalancamiento, objetivos próximos, sistemas encadenados, diseño, foco, ventaja y dinámica.",
+  "whyItMatters": "Te enseña a escribir y defender la estrategia de un equipo o un área: exactamente lo que se espera de un líder técnico. Complementa la teoría de juegos con la estrategia organizacional."
+ },
+ "48-laws-of-power": {
+  "slug": "48-laws-of-power", "title": "The 48 Laws of Power", "titleEs": "Las 48 leyes del poder", "author": "Robert Greene", "year": 1998, "level": 5, "order": 11,
+  "intro": "Greene recopila 48 leyes sobre cómo se gana, se usa y se pierde el poder, ilustradas con historias de cortes, generales, estafadores y artistas. Cada ley trae ejemplos de quienes la cumplieron y de quienes la violaron.",
+  "whyItMatters": "Lo leemos con lentes de teoría de juegos: qué juego describe cada ley, por qué funciona y dónde está su límite ético. Sirve para reconocer estas jugadas en la política de una organización, no para volverte manipulador."
+ },
+ "dictators-handbook": {
+  "slug": "dictators-handbook", "title": "The Dictator's Handbook", "titleEs": "El manual del dictador", "author": "Bruce Bueno de Mesquita y Alastair Smith", "year": 2011, "level": 5, "order": 12,
+  "intro": "Con la teoría del selectorado, los autores explican por qué dictadores, presidentes y directores de empresas se comportan como lo hacen: todo depende de cuántas personas necesitas para mantenerte en el poder y cuánto les tienes que dar.",
+  "whyItMatters": "Es teoría de juegos aplicada al poder político y organizacional. Cierra la especialización mostrando cómo las coaliciones y los incentivos explican la conducta de cualquier líder."
+ }
+}
