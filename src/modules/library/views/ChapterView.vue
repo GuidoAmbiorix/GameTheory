@@ -63,18 +63,18 @@ function bookmark() {
       </div>
     </section>
 
-    <section v-if="chapter.rules.length" class="flex flex-col gap-3">
+    <section v-if="chapter.rules.length" class="grid gap-3" :class="chapter.rules.length > 2 ? '[grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))]' : ''">
       <div v-for="r in chapter.rules" :key="r.label + r.text" class="flex flex-col gap-1.5 rounded-2xl border-[3px] border-ink bg-surface px-6 py-5">
         <span class="eyebrow !text-red">{{ r.label }}</span>
-        <p class="font-display text-[clamp(17px,2.4vw,22px)] font-bold leading-snug">{{ r.text }}</p>
+        <p class="font-display font-bold leading-snug" :class="chapter.rules.length > 2 ? 'text-[17px]' : 'text-[clamp(17px,2.4vw,22px)]'">{{ r.text }}</p>
         <span v-if="r.note" class="text-[14px] text-muted">{{ r.note }}</span>
       </div>
     </section>
 
     <section class="flex flex-col gap-4">
       <h2 class="text-2xl font-bold">Las ideas del capítulo, una por una</h2>
-      <div class="grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))]">
-        <IdeaCard v-for="(idea, i) in chapter.ideas" :key="i" :idea="idea" :index="i" :class="{ 'col-span-full': idea.diagram && idea.diagram.type !== 'bars' }" />
+      <div class="flex flex-col gap-5">
+        <IdeaCard v-for="(idea, i) in chapter.ideas" :key="i" :idea="idea" :index="i" />
       </div>
     </section>
 

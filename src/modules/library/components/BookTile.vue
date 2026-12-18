@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { BookProgress } from '@/db/queries'
 import ProgressBar from '@/modules/shared/components/ProgressBar.vue'
+import { catalog } from '@/content/catalog'
 
 defineProps<{ slug: string; progress?: BookProgress; detailed?: boolean }>()
 </script>
@@ -15,7 +16,8 @@ defineProps<{ slug: string; progress?: BookProgress; detailed?: boolean }>()
     <span class="font-mono text-xs text-muted">{{ progress.read }}/{{ progress.total }} capítulos · {{ progress.pct }}%</span>
   </RouterLink>
   <div v-else class="card flex flex-col gap-1.5 !p-4 opacity-60">
-    <span class="font-bold">{{ slug }}</span>
-    <span class="text-sm text-muted">En preparación</span>
+    <span class="font-bold">{{ catalog[slug]?.title ?? slug }}</span>
+    <span class="text-sm text-muted">{{ catalog[slug]?.author }}</span>
+    <span class="pill self-start bg-line text-muted">En preparación</span>
   </div>
 </template>
