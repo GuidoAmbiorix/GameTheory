@@ -1,0 +1,1857 @@
+{
+ "slug": "gibbons-game-theory",
+ "title": "Game Theory for Applied Economists",
+ "titleEs": "Teoría de juegos para economistas aplicados",
+ "author": "Robert Gibbons",
+ "year": 1992,
+ "intro": "Un texto breve y riguroso organizado en cuatro capítulos: juegos estáticos y dinámicos, con información completa e incompleta. Cada idea se presenta con aplicaciones económicas: Cournot, Bertrand, subastas, señales en el mercado laboral y negociación.",
+ "whyItMatters": "Hace de puente entre Osborne y Bonanno: es donde se aprenden con claridad los equilibrios bayesianos y los juegos de señales, la herramienta para pensar en información privada.",
+ "level": 2,
+ "order": 7,
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Juegos estáticos con información completa: teoría básica y aplicaciones",
+   "lede": "Gibbons abre con los juegos en los que todos deciden a la vez y conocen los pagos de todos. Define la forma normal (jugadores, estrategias y pagos), presenta la eliminación iterada de estrategias estrictamente dominadas y el equilibrio de Nash, y explica por qué Nash es un concepto más fuerte. Después lo aplica a cuatro modelos clásicos de economía: el duopolio de Cournot (competencia en cantidades), el de Bertrand (en precios), el arbitraje de oferta final y la tragedia de los comunes. Es la base técnica de todo el libro.",
+   "centralIdea": "Un equilibrio de Nash es una combinación de estrategias en la que cada jugador da la mejor respuesta a lo que hacen los demás; es la predicción mínima coherente de un juego, y modela problemas reales como la competencia entre empresas o el abuso de recursos comunes.",
+   "centralNote": "Gibbons usa la notación G = {S₁,…,Sₙ; u₁,…,uₙ}: Sᵢ es el conjunto de estrategias del jugador i y uᵢ su función de pagos.",
+   "simple": [
+    "Imagina dos colmados en la misma esquina que deciden cuántas cajas de cerveza traer para el fin de semana sin saber qué hará el otro. Si traen mucho los dos, el precio cae; si traen poco, dejan dinero en la mesa. El equilibrio de Nash es la cantidad en que ninguno, viendo lo que trajo el otro, se arrepiente de su decisión.",
+    "Gibbons enseña a escribir este tipo de situaciones con precisión y a calcular el equilibrio. Luego muestra que la misma lógica explica por qué los recursos comunes, como un parqueo o un servidor compartido, terminan sobreexplotados."
+   ],
+   "rules": [
+    {
+     "label": "Definición: forma normal",
+     "text": "La forma normal de un juego de n jugadores especifica los espacios de estrategias S₁,…,Sₙ y las funciones de pagos u₁,…,uₙ; se escribe G = {S₁,…,Sₙ; u₁,…,uₙ}.",
+     "note": "Que decidan «a la vez» significa que cada uno decide sin conocer las decisiones de los otros."
+    },
+    {
+     "label": "Definición: dominación estricta",
+     "text": "sᵢ′ está estrictamente dominada por sᵢ″ si uᵢ(s₁,…,sᵢ′,…,sₙ) < uᵢ(s₁,…,sᵢ″,…,sₙ) para toda combinación de estrategias de los demás.",
+     "note": "Un jugador racional nunca juega una estrategia estrictamente dominada."
+    },
+    {
+     "label": "Definición: equilibrio de Nash",
+     "text": "(s₁*,…,sₙ*) es equilibrio de Nash si, para cada i, sᵢ* es la mejor respuesta a las estrategias de los demás: uᵢ(s₁*,…,sᵢ*,…,sₙ*) ≥ uᵢ(s₁*,…,sᵢ,…,sₙ*) para todo sᵢ en Sᵢ.",
+     "note": "Ningún jugador gana desviándose solo."
+    },
+    {
+     "label": "Resultado",
+     "text": "Si la eliminación iterada de estrategias estrictamente dominadas deja una única combinación, esa combinación es el único equilibrio de Nash; y las estrategias de cualquier equilibrio de Nash sobreviven la eliminación iterada.",
+     "note": "Nash es más fuerte: suele predecir más que la eliminación iterada."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La forma normal de un juego",
+     "story": "Gibbons empieza con el dilema del prisionero: dos sospechosos en celdas separadas pueden callar o delatar. Si ambos callan, un mes de cárcel; si ambos delatan, seis meses; si uno delata y el otro calla, el que delata sale libre y el otro recibe nueve meses. Para representar cualquier juego así basta con tres cosas: los jugadores, las estrategias de cada uno y los pagos de cada combinación. Gibbons aclara que no hace falta que decidan en el mismo instante: basta con que ninguno conozca la decisión del otro al elegir.",
+     "simple": "Un juego queda descrito cuando sabes quién juega, qué puede hacer cada uno y qué gana cada uno en cada caso.",
+     "lesson": "Modelar es el primer paso: traducir una situación a jugadores, estrategias y pagos.",
+     "life": "Antes de una negociación entre áreas, escribe en una tabla quiénes participan, qué opciones tiene cada uno y qué gana cada uno en cada combinación. Muchas veces la tabla aclara la decisión.",
+     "crossRef": "Osborne, cap. 2: la misma definición con más ejemplos.",
+     "diagram": {
+      "type": "matrix",
+      "caption": "Dilema del prisionero de Gibbons (pagos en meses de cárcel, con signo negativo)",
+      "rowLabel": "Prisionero 1",
+      "colLabel": "Prisionero 2",
+      "rows": [
+       "Callar",
+       "Delatar"
+      ],
+      "cols": [
+       "Callar",
+       "Delatar"
+      ],
+      "cells": [
+       [
+        {
+         "text": "−1, −1",
+         "mark": "best"
+        },
+        {
+         "text": "−9, 0"
+        }
+       ],
+       [
+        {
+         "text": "0, −9"
+        },
+        {
+         "text": "−6, −6",
+         "mark": "trap"
+        }
+       ]
+      ],
+      "note": "Delatar domina estrictamente a callar para cada prisionero; ambos terminan con seis meses."
+     }
+    },
+    {
+     "title": "Eliminar estrategias estrictamente dominadas",
+     "story": "En el dilema del prisionero, delatar es mejor que callar sin importar lo que haga el otro: callar está estrictamente dominada. Un jugador racional nunca la jugará. En otros juegos ninguna estrategia está dominada al principio, pero al eliminar las dominadas de un jugador pueden aparecer nuevas dominadas para el otro. Ese proceso es la eliminación iterada. Gibbons señala dos problemas: cada paso exige suponer que todos saben que todos son racionales, en niveles cada vez más altos, y a menudo el proceso no elimina nada y no da predicción.",
+     "simple": "Si una opción es peor que otra en todos los casos, descártala. Repite, porque al descartar opciones de uno puede que otras del otro dejen de tener sentido.",
+     "lesson": "La eliminación iterada funciona bien con pocas suposiciones, pero a veces no predice nada.",
+     "life": "Al decidir entre opciones técnicas, primero descarta las que son peores en todos los escenarios posibles. Te quedarás con menos alternativas que analizar.",
+     "crossRef": "Bonanno, cap. 10: racionalidad y eliminación iterada con conocimiento común."
+    },
+    {
+     "title": "Equilibrio de Nash y convención",
+     "story": "Gibbons motiva el equilibrio de Nash así: si la teoría de juegos va a dar una predicción única, esa predicción debe ser una en la que cada jugador quiera jugar lo que la teoría le dice, dado lo que dice que harán los demás. Si no fuera así, alguien se desviaría. También lo conecta con las convenciones: si una regla de comportamiento va a mantenerse, debe ser un equilibrio de Nash. El método práctico es marcar en cada celda la mejor respuesta de cada jugador; donde ambos pagos están marcados hay un equilibrio.",
+     "simple": "Un equilibrio es un acuerdo que nadie quiere romper por su cuenta.",
+     "lesson": "Toda predicción coherente de un juego debe ser equilibrio de Nash.",
+     "life": "Si quieres que una norma del equipo se cumpla sola (por ejemplo, revisar código), diseña los incentivos para que cumplirla sea la mejor respuesta de cada persona a lo que hacen los demás.",
+     "crossRef": "Art of Strategy, cap. 4: el equilibrio de Nash explicado con historias."
+    },
+    {
+     "title": "El duopolio de Cournot",
+     "story": "Dos empresas producen cantidades q₁ y q₂ de un producto igual. El precio es P(Q) = a − Q, con Q = q₁ + q₂, y el costo es c por unidad. La ganancia de la empresa i es qᵢ(a − qᵢ − qⱼ − c). Derivando e igualando a cero, la mejor respuesta es qᵢ = (a − qⱼ − c)/2. Resolviendo el sistema, el equilibrio es q₁* = q₂* = (a − c)/3. La producción total, 2(a − c)/3, es mayor que la de un monopolio, (a − c)/2, y cada empresa gana menos de lo que ganaría si se pusieran de acuerdo: es un dilema del prisionero con estrategias continuas.",
+     "simple": "Cada empresa produce más de lo que convendría a las dos juntas, porque piensa solo en su ganancia; el precio baja y las dos ganan menos.",
+     "lesson": "En competencia por cantidades, el equilibrio produce más y gana menos que la colusión, pero la colusión no es estable sin compromiso.",
+     "life": "Dos equipos que compiten por la misma bolsa de horas o presupuesto tienden a pedir de más. Un acuerdo explícito y verificable puede dejar mejor a ambos.",
+     "crossRef": "Osborne, cap. 3: Cournot con más detalle; Games of Strategy, cap. 5.",
+     "diagram": {
+      "type": "table",
+      "caption": "Cournot con P = a − Q y costo c (resultados del libro)",
+      "headers": [
+       "Situación",
+       "Cantidad total",
+       "Ganancia de cada empresa"
+      ],
+      "rows": [
+       [
+        "Monopolio (o colusión perfecta repartida)",
+        "(a − c)/2",
+        "(a − c)²/8"
+       ],
+       [
+        "Equilibrio de Cournot",
+        "2(a − c)/3",
+        "(a − c)²/9"
+       ],
+       [
+        "Competencia perfecta",
+        "a − c",
+        "0"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Cournot con la eliminación iterada",
+     "story": "Gibbons muestra que en el duopolio de Cournot la eliminación iterada también llega al equilibrio. Primero, cualquier cantidad mayor que la de monopolio, (a − c)/2, está dominada. Dado eso, cantidades menores que (a − c)/4 quedan dominadas para el rival, y así sucesivamente: el intervalo se va estrechando hasta (a − c)/3. Pero con tres o más empresas el proceso se detiene tras el primer paso: solo se puede decir que nadie producirá más que la cantidad de monopolio.",
+     "simple": "Con dos empresas, descartar lo absurdo lleva al mismo resultado que Nash. Con tres o más, no alcanza.",
+     "lesson": "La eliminación iterada puede coincidir con Nash, pero no siempre predice tanto.",
+     "life": "Con dos actores, a veces basta razonar qué es absurdo para cada uno. Con muchos, necesitas un modelo de equilibrio completo.",
+     "crossRef": "Bonanno, cap. 10: los límites de la racionalidad iterada."
+    },
+    {
+     "title": "El duopolio de Bertrand",
+     "story": "Bertrand propuso que las empresas eligen precios, no cantidades. Gibbons usa productos diferenciados: la demanda de la empresa i es qᵢ = a − pᵢ + b·pⱼ, con 0 < b < 2. La mejor respuesta es pᵢ = (a + b·pⱼ + c)/2 y el equilibrio, p* = (a + c)/(2 − b). Aclara que no son «equilibrios de Cournot y de Bertrand» distintos: es el mismo concepto, el equilibrio de Nash, aplicado a juegos diferentes, con espacios de estrategias y pagos distintos. Con productos idénticos, el resultado de Bertrand es que el precio cae al costo marginal.",
+     "simple": "Si compiten en precios con productos iguales, terminan vendiendo al costo; si los productos son algo distintos, cobran un poco más.",
+     "lesson": "Cambiar la variable de decisión (cantidad o precio) cambia el juego y el resultado, aunque el concepto de equilibrio sea el mismo.",
+     "life": "Si tu servicio interno es igual a otro, competirás en «precio» (rapidez, costo). Diferenciarte te da margen.",
+     "crossRef": "Good Strategy Bad Strategy, cap. 18: con productos idénticos, el precio cae al costo."
+    },
+    {
+     "title": "Arbitraje de oferta final",
+     "story": "En muchos sectores públicos de Estados Unidos, empresa y sindicato presentan cada uno una oferta salarial, y el árbitro elige la que esté más cerca de su propio valor preferido. Las partes no saben ese valor; creen que sigue una distribución normal con media m y varianza σ². Gibbons calcula que en equilibrio la empresa ofrece m − σ·√(2π)/2 y el sindicato m + σ·√(2π)/2, así que la brecha es σ·√(2π). Cuanto más incierto es el árbitro, más agresivas son las ofertas; con poca incertidumbre, ambas se acercan a la media.",
+     "simple": "Si no sabes qué piensa el árbitro, te conviene pedir más; si lo sabes bien, te conviene acercarte a lo que él piensa.",
+     "lesson": "La incertidumbre sobre el juez permite posiciones más extremas; la certeza las acerca.",
+     "life": "Cuando una decisión la tomará un tercero cuyo criterio conoces bien (un comité con reglas claras), presenta propuestas cercanas a ese criterio; si el criterio es incierto, hay más espacio para pedir.",
+     "crossRef": "Getting to Yes: usar criterios objetivos reduce el espacio de posiciones extremas."
+    },
+    {
+     "title": "La tragedia de los comunes",
+     "story": "En una aldea, n campesinos deciden cuántas cabras gᵢ llevar a pastar a la plaza común. Cada cabra cuesta c y vale v(G) cuando hay G cabras en total, con v decreciente y cada vez más rápido. Cada campesino maximiza gᵢ·v(G) − c·gᵢ. La condición de equilibrio es v(G*) + (G*/n)·v′(G*) − c = 0, mientras que lo óptimo para la aldea cumple v(G**) + G**·v′(G**) − c = 0. Comparando, G* > G**: en equilibrio pastan demasiadas cabras. Cada campesino considera solo el daño que una cabra más hace a sus propias cabras, no a las de los demás.",
+     "simple": "Cuando un recurso es de todos, cada uno lo usa de más, porque el daño se reparte entre todos y el beneficio es solo suyo.",
+     "lesson": "Los recursos comunes se sobreexplotan en equilibrio; hacen falta reglas o derechos para corregirlo.",
+     "life": "Un servidor compartido, una cola de pruebas o el tiempo de los expertos del equipo son comunes. Sin cuotas o reglas, cada equipo los usa de más.",
+     "crossRef": "Logic of Collective Action (Olson): el mismo problema en los grupos; Good Strategy Bad Strategy, cap. 12: la regla de captura del petróleo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Modela antes de decidir",
+     "text": "Escribe jugadores, opciones y pagos de cada combinación."
+    },
+    {
+     "title": "Descarta lo dominado",
+     "text": "Elimina primero las opciones peores en todos los escenarios."
+    },
+    {
+     "title": "Diseña normas que sean equilibrio",
+     "text": "Una regla se sostiene si cumplirla es la mejor respuesta de cada uno."
+    },
+    {
+     "title": "Cuida los comunes",
+     "text": "Pon cuotas o reglas a los recursos compartidos del equipo."
+    },
+    {
+     "title": "Diferénciate",
+     "text": "Si compites en precio con algo idéntico, el margen desaparece."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Forma normal",
+     "text": "Jugadores, estrategias y pagos describen el juego."
+    },
+    {
+     "title": "Dominación",
+     "text": "Nadie racional juega una estrategia estrictamente dominada."
+    },
+    {
+     "title": "Nash",
+     "text": "Cada uno responde lo mejor posible a los demás."
+    },
+    {
+     "title": "Cournot",
+     "text": "Competir en cantidades produce de más y gana de menos."
+    },
+    {
+     "title": "Bertrand",
+     "text": "Mismo concepto, otro juego, otro resultado."
+    },
+    {
+     "title": "Comunes",
+     "text": "Lo que es de todos se usa de más."
+    }
+   ],
+   "keyTerms": [
+    "forma-estrategica",
+    "estrategia-dominada",
+    "eliminacion-iterada-de-estrategias-dominadas",
+    "equilibrio-de-nash",
+    "oligopolio-de-cournot",
+    "oligopolio-de-bertrand",
+    "tragedia-de-los-comunes"
+   ],
+   "exercises": [
+    {
+     "id": "gibbons-game-theory-c01-e1",
+     "statement": "En el duopolio de Cournot con demanda inversa P(Q) = 100 − Q y costo marginal constante c = 10 para ambas empresas, calcula la cantidad de equilibrio de cada empresa, el precio y la ganancia de cada una. Compara con la ganancia que tendría cada una si se repartieran a partes iguales la producción de monopolio.",
+     "solution": [
+      "La ganancia de la empresa 1 es π₁ = q₁(100 − q₁ − q₂ − 10) = q₁(90 − q₁ − q₂).",
+      "Condición de primer orden: 90 − 2q₁ − q₂ = 0, así que la mejor respuesta es q₁ = (90 − q₂)/2. Por simetría, q₂ = (90 − q₁)/2.",
+      "En el equilibrio simétrico q₁ = q₂ = q: q = (90 − q)/2, de donde 3q = 90 y q = 30. Es la fórmula (a − c)/3 = 90/3.",
+      "Producción total Q = 60 y precio P = 100 − 60 = 40.",
+      "Ganancia de cada empresa: 30 × (40 − 10) = 900, que coincide con (a − c)²/9 = 8.100/9.",
+      "Monopolio: la cantidad es (a − c)/2 = 45, el precio 100 − 45 = 55 y la ganancia total 45 × 45 = 2.025. Repartida a partes iguales, cada empresa ganaría 1.012,5.",
+      "Conclusión: cada empresa gana 900 en equilibrio frente a 1.012,5 si coludieran; pero la colusión no es un equilibrio, porque dada q₂ = 22,5 la mejor respuesta de la empresa 1 es (90 − 22,5)/2 = 33,75, no 22,5."
+     ],
+     "source": "Ejercicio de práctica (no del libro)"
+    },
+    {
+     "id": "gibbons-game-theory-c01-e2",
+     "statement": "Generaliza el modelo de Cournot a n empresas idénticas con P(Q) = a − Q y costo c. Encuentra la cantidad de equilibrio de cada empresa, la cantidad total y el precio. ¿Qué pasa cuando n crece mucho?",
+     "solution": [
+      "La ganancia de la empresa i es πᵢ = qᵢ(a − qᵢ − Q₋ᵢ − c), donde Q₋ᵢ es la suma de las cantidades de las demás.",
+      "Condición de primer orden: a − 2qᵢ − Q₋ᵢ − c = 0.",
+      "En el equilibrio simétrico, qᵢ = q y Q₋ᵢ = (n − 1)q, así que a − 2q − (n − 1)q − c = 0, es decir, (n + 1)q = a − c.",
+      "Cantidad de cada empresa: q* = (a − c)/(n + 1). Cantidad total: Q* = n(a − c)/(n + 1).",
+      "Precio: P* = a − n(a − c)/(n + 1) = (a + n·c)/(n + 1).",
+      "Si n = 1 se obtiene el monopolio, (a − c)/2; si n = 2, el duopolio, 2(a − c)/3.",
+      "Cuando n tiende a infinito, Q* tiende a a − c y P* tiende a c: el resultado se acerca a la competencia perfecta."
+     ],
+     "source": "Ejercicio de práctica (no del libro)"
+    },
+    {
+     "id": "gibbons-game-theory-c01-e3",
+     "statement": "En el juego siguiente, el jugador fila elige T, M o B y el columna elige L, C o R. Pagos (fila, columna): T-L (0,4), T-C (4,0), T-R (5,3); M-L (4,0), M-C (0,4), M-R (5,3); B-L (3,5), B-C (3,5), B-R (6,6). Encuentra los equilibrios de Nash en estrategias puras marcando mejores respuestas, y verifica si la eliminación iterada de estrategias estrictamente dominadas elimina algo.",
+     "solution": [
+      "Mejores respuestas del jugador fila: si columna juega L, la mejor es M (4); si juega C, la mejor es T (4); si juega R, la mejor es B (6).",
+      "Mejores respuestas del jugador columna: si fila juega T, la mejor es L (4); si juega M, la mejor es C (4); si juega B, la mejor es R (6).",
+      "La única celda donde ambas respuestas coinciden es (B, R), con pagos (6, 6). Es el único equilibrio de Nash en estrategias puras.",
+      "Eliminación iterada: para fila, ninguna estrategia es peor que otra en las tres columnas (T gana a B con C, M gana a B con L, B gana con R); lo mismo para columna. No se elimina nada.",
+      "Conclusión: la eliminación iterada no predice nada, mientras que el equilibrio de Nash da una predicción precisa. Es el ejemplo que usa Gibbons para mostrar que Nash es un concepto más fuerte."
+     ],
+     "source": "Figura 1.1.4 del libro (resuelta paso a paso)"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Estrategias mixtas y existencia del equilibrio",
+   "lede": "Algunos juegos no tienen equilibrio en estrategias puras, como el de las monedas (matching pennies), donde a cada jugador le conviene ser impredecible. Gibbons introduce las estrategias mixtas, distribuciones de probabilidad sobre las estrategias puras, y las interpreta como la incertidumbre de un jugador sobre lo que hará el otro. Calcula los equilibrios mixtos de las monedas y de la batalla de los sexos, muestra gráficamente que todo juego de 2×2 tiene equilibrio, enuncia el teorema de Nash y explica la idea de su prueba con los teoremas de punto fijo.",
+   "centralIdea": "Permitir estrategias mixtas garantiza que todo juego finito tenga al menos un equilibrio de Nash (teorema de Nash); en un equilibrio mixto, cada jugador mezcla para dejar al otro indiferente entre sus opciones.",
+   "centralNote": "Una estrategia mixta pᵢ asigna probabilidades a las estrategias puras de Sᵢ; en equilibrio, cada pᵢ es mejor respuesta a las mezclas de los demás.",
+   "simple": [
+    "En el juego de penales, si el arquero siempre se tira a la derecha, el pateador siempre tira a la izquierda. Ninguno puede ser predecible. Lo mejor es mezclar en proporciones que no le den ventaja al otro.",
+    "Gibbons muestra cómo calcular esas proporciones: cada jugador elige su mezcla de manera que el otro quede indiferente entre sus opciones, porque si no fuera indiferente, explotaría la que le conviene."
+   ],
+   "rules": [
+    {
+     "label": "Definición: estrategia mixta",
+     "text": "Para Sᵢ = {sᵢ₁,…,sᵢₖ}, una estrategia mixta es pᵢ = (pᵢ₁,…,pᵢₖ) con pᵢₖ ≥ 0 y suma 1: juega sᵢₖ con probabilidad pᵢₖ.",
+     "note": "Una estrategia pura es una mixta que pone probabilidad 1 en una sola opción."
+    },
+    {
+     "label": "Propiedad clave",
+     "text": "Si una estrategia mixta es mejor respuesta, toda estrategia pura con probabilidad positiva en ella también lo es: el jugador debe estar indiferente entre todas las que mezcla.",
+     "note": "Es el principio de indiferencia."
+    },
+    {
+     "label": "Teorema de Nash (1950)",
+     "text": "Todo juego finito (número finito de jugadores y de estrategias puras) tiene al menos un equilibrio de Nash, posiblemente en estrategias mixtas.",
+     "note": "La prueba usa el teorema de punto fijo de Kakutani sobre la correspondencia de mejores respuestas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El juego de las monedas no tiene equilibrio puro",
+     "story": "Cada jugador muestra una moneda en cara o cruz. Si coinciden, gana el jugador 2; si no, gana el 1. En ninguna celda ambos están conformes: si coinciden, el 1 quiere cambiar; si no, el 2 quiere cambiar. En juegos así, cada jugador quiere adivinar lo que hará el otro y que el otro no lo adivine a él. Gibbons da ejemplos reales: el póker, el béisbol (lanzador y bateador) o las batallas. En todos, ser predecible es perder.",
+     "simple": "Si el otro sabe lo que vas a hacer, te gana. Por eso no hay una jugada fija que funcione.",
+     "lesson": "Cuando a cada uno le conviene sorprender al otro, no existe equilibrio en estrategias puras.",
+     "life": "En auditorías o revisiones de seguridad, si siempre revisas lo mismo el mismo día, la gente se adapta. Las revisiones deben tener algo de aleatorio.",
+     "crossRef": "Art of Strategy, cap. 5: el azar en las estrategias.",
+     "diagram": {
+      "type": "matrix",
+      "caption": "Juego de las monedas (matching pennies)",
+      "rowLabel": "Jugador 1",
+      "colLabel": "Jugador 2",
+      "rows": [
+       "Cara",
+       "Cruz"
+      ],
+      "cols": [
+       "Cara",
+       "Cruz"
+      ],
+      "cells": [
+       [
+        {
+         "text": "−1, 1"
+        },
+        {
+         "text": "1, −1"
+        }
+       ],
+       [
+        {
+         "text": "1, −1"
+        },
+        {
+         "text": "−1, 1"
+        }
+       ]
+      ],
+      "note": "No hay equilibrio en estrategias puras; el equilibrio mixto es que ambos juegan cada lado con probabilidad 1/2."
+     }
+    },
+    {
+     "title": "La estrategia mixta como incertidumbre del otro",
+     "story": "Si el jugador 1 cree que el 2 juega cara con probabilidad q, su pago esperado con cara es 1 − 2q y con cruz 2q − 1. Le conviene cara si q < 1/2 y cruz si q > 1/2; con q = 1/2 está indiferente y cualquier mezcla es mejor respuesta. Gibbons subraya que la mezcla del jugador 2 representa la incertidumbre del jugador 1 sobre lo que hará el 2. La gráfica de mejores respuestas de ambos se cruza en un solo punto: los dos juegan cada lado con probabilidad 1/2.",
+     "simple": "Mi mezcla no sirve para confundirme a mí, sino para que tú no puedas adivinarme.",
+     "lesson": "En un equilibrio mixto, cada mezcla deja al rival indiferente; si no fuera así, el rival explotaría la diferencia.",
+     "life": "Si asignas tareas de guardia o revisiones sorpresa, la proporción debe ser tal que a nadie le convenga relajarse en un día concreto.",
+     "crossRef": "Games of Strategy, caps. 7 y 8: cálculo de mezclas."
+    },
+    {
+     "title": "La interpretación de Harsanyi",
+     "story": "Gibbons da otra lectura: el jugador no necesita lanzar una moneda de verdad. Un lanzador de béisbol puede decidir entre recta o curva según cómo le salieron en el calentamiento. El bateador, que no vio el calentamiento, cree que hay 50% de cada una. Su creencia se representa con la estrategia mixta del lanzador, aunque el lanzador en realidad elige algo puro con información privada. Harsanyi (1973) formalizó esta idea, que Gibbons retoma en el capítulo 3.",
+     "simple": "El otro no tira dados: decide con algo que tú no ves. Para ti, es como si mezclara.",
+     "lesson": "Las estrategias mixtas pueden entenderse como información privada pequeña que el rival no observa.",
+     "life": "Cuando no puedes prever la decisión de otro equipo, piensa en las razones privadas que podrían inclinarlo a cada lado y asigna probabilidades.",
+     "crossRef": "Gibbons, cap. 7 (cap. 3 del libro): estrategias mixtas como juego bayesiano."
+    },
+    {
+     "title": "La batalla de los sexos: tres equilibrios",
+     "story": "Pat y Chris quieren salir juntos, pero Chris prefiere la ópera y Pat la pelea. Si van juntos a la ópera, Chris gana 2 y Pat 1; juntos a la pelea, Chris 1 y Pat 2; separados, 0 y 0. Hay dos equilibrios puros (ambos a la ópera, ambos a la pelea) y uno mixto: Pat va a la ópera con probabilidad 1/3 y Chris con probabilidad 2/3. Cada uno mezcla para que el otro esté indiferente. Gibbons muestra que las gráficas de mejores respuestas se cruzan tres veces. En el equilibrio mixto, la probabilidad de no coincidir es alta: es peor para ambos que cualquiera de los equilibrios puros.",
+     "simple": "Si no se ponen de acuerdo, cada uno puede ir a su sitio por azar y quedarse solo. Por eso conviene coordinar.",
+     "lesson": "Un juego puede tener varios equilibrios, y el mixto suele ser peor que los puros: la coordinación tiene valor.",
+     "life": "Cuando dos áreas deben elegir el mismo estándar (formato de datos, herramienta), cualquier acuerdo es mejor que decidir por separado. Fija la convención explícitamente.",
+     "crossRef": "Strategy of Conflict: puntos focales para coordinar.",
+     "diagram": {
+      "type": "matrix",
+      "caption": "Batalla de los sexos (Chris fila, Pat columna)",
+      "rowLabel": "Chris",
+      "colLabel": "Pat",
+      "rows": [
+       "Ópera",
+       "Pelea"
+      ],
+      "cols": [
+       "Ópera",
+       "Pelea"
+      ],
+      "cells": [
+       [
+        {
+         "text": "2, 1",
+         "mark": "best"
+        },
+        {
+         "text": "0, 0"
+        }
+       ],
+       [
+        {
+         "text": "0, 0"
+        },
+        {
+         "text": "1, 2",
+         "mark": "best"
+        }
+       ]
+      ],
+      "note": "Dos equilibrios puros y uno mixto (Chris ópera con 2/3, Pat ópera con 1/3)."
+     }
+    },
+    {
+     "title": "Dominación por estrategias mixtas",
+     "story": "Una estrategia pura puede no estar dominada por ninguna otra pura, pero sí por una mezcla. Gibbons da un ejemplo con tres estrategias para un jugador: B no es peor que T ni que M por separado, pero una mezcla de mitad T y mitad M le gana a B contra cualquier estrategia del rival. También al revés: una estrategia puede ser mejor respuesta a alguna mezcla aunque no lo sea a ninguna estrategia pura del rival. Por eso las mezclas también importan para la eliminación iterada.",
+     "simple": "Una opción puede parecer razonable comparada con cada alternativa, pero ser peor que una combinación de ellas.",
+     "lesson": "Al eliminar estrategias dominadas hay que considerar también las mezclas.",
+     "life": "Antes de descartar o mantener una opción, compárala también con combinaciones de otras (por ejemplo, mitad de un enfoque y mitad de otro).",
+     "crossRef": "Games of Strategy, cap. 8: dominación por mezcla."
+    },
+    {
+     "title": "Todo juego de 2×2 tiene equilibrio",
+     "story": "Gibbons muestra gráficamente que en cualquier juego con dos jugadores y dos estrategias cada uno, las correspondencias de mejores respuestas r*(q) y q*(r) se cruzan al menos una vez. Analiza los casos: si una estrategia es dominante, la mejor respuesta es constante; si no, la correspondencia salta de 0 a 1 en un punto de indiferencia. En todos los casos hay al menos una intersección, es decir, al menos un equilibrio, puro o mixto.",
+     "simple": "Si dibujas lo mejor que puede hacer cada uno frente al otro, las dos líneas siempre se cruzan en algún punto.",
+     "lesson": "La existencia del equilibrio en juegos simples se ve como la intersección de las mejores respuestas.",
+     "life": "Cuando dos partes reaccionan una a la otra, siempre hay algún punto estable. Busca cuál es antes de que el conflicto lo encuentre por ti.",
+     "crossRef": "Osborne, cap. 4: equilibrios mixtos."
+    },
+    {
+     "title": "El teorema de Nash y los puntos fijos",
+     "story": "El teorema de Nash garantiza que todo juego finito tiene al menos un equilibrio, posiblemente mixto. La idea de la prueba: un equilibrio es un punto fijo de la correspondencia de mejores respuestas, porque cada estrategia es mejor respuesta a las demás. El teorema de Brouwer dice que una función continua de un intervalo en sí mismo tiene un punto fijo; el de Kakutani lo extiende a correspondencias que, como las de mejores respuestas, incluyen todos los valores entre sus límites. Gibbons añade que hay juegos infinitos con equilibrio aunque no se apliquen estos teoremas, como Cournot.",
+     "simple": "Matemáticamente, siempre existe al menos un punto donde nadie quiere cambiar, si se permite mezclar.",
+     "lesson": "El equilibrio existe en todo juego finito; la pregunta práctica es cuál y si es bueno.",
+     "life": "Saber que siempre hay un equilibrio no garantiza que sea bueno. Tu trabajo como líder es empujar hacia el mejor de los posibles.",
+     "crossRef": "Bonanno, cap. 6: estrategias mixtas y existencia."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Sé impredecible donde conviene",
+     "text": "En controles y revisiones, la regularidad invita a la adaptación."
+    },
+    {
+     "title": "Coordina explícitamente",
+     "text": "Cuando hay varios equilibrios, fija la convención antes de que el azar elija la peor."
+    },
+    {
+     "title": "Compara con mezclas",
+     "text": "Evalúa opciones también contra combinaciones de otras."
+    },
+    {
+     "title": "Busca el punto estable",
+     "text": "Identifica dónde se cruzan las reacciones de las partes."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sin equilibrio puro",
+     "text": "Cuando ser predecible es perder, hay que mezclar."
+    },
+    {
+     "title": "Indiferencia",
+     "text": "En equilibrio, la mezcla deja al rival indiferente."
+    },
+    {
+     "title": "Información privada",
+     "text": "Una mezcla puede ser una decisión pura que el otro no ve."
+    },
+    {
+     "title": "Varios equilibrios",
+     "text": "La coordinación tiene valor."
+    },
+    {
+     "title": "Nash",
+     "text": "Todo juego finito tiene equilibrio, quizá mixto."
+    }
+   ],
+   "keyTerms": [
+    "estrategia-mixta",
+    "principio-de-indiferencia",
+    "equilibrio-de-nash",
+    "dominancia-por-mezcla",
+    "juego-de-coordinacion"
+   ],
+   "exercises": [
+    {
+     "id": "gibbons-game-theory-c02-e1",
+     "statement": "En la batalla de los sexos (Chris fila: ópera u pelea; Pat columna), los pagos (Chris, Pat) son: ópera-ópera (2,1), ópera-pelea (0,0), pelea-ópera (0,0), pelea-pelea (1,2). Calcula el equilibrio en estrategias mixtas y la probabilidad de que no coincidan.",
+     "solution": [
+      "Sea q la probabilidad con que Pat va a la ópera. Pago esperado de Chris: ópera = 2q; pelea = 1 − q.",
+      "Para que Chris mezcle, debe estar indiferente: 2q = 1 − q, así que q = 1/3.",
+      "Sea r la probabilidad con que Chris va a la ópera. Pago esperado de Pat: ópera = r; pelea = 2(1 − r).",
+      "Indiferencia de Pat: r = 2 − 2r, así que r = 2/3.",
+      "Equilibrio mixto: Chris va a la ópera con 2/3 y Pat con 1/3.",
+      "Probabilidad de coincidir: r·q + (1 − r)(1 − q) = (2/3)(1/3) + (1/3)(2/3) = 4/9. Probabilidad de no coincidir: 5/9.",
+      "Pago esperado de cada uno: Chris 2q = 2/3; Pat r = 2/3. Ambos ganan menos que en cualquiera de los equilibrios puros (donde el peor pago es 1)."
+     ],
+     "source": "Sección 1.3.A del libro (resuelto paso a paso)"
+    },
+    {
+     "id": "gibbons-game-theory-c02-e2",
+     "statement": "Un juego de penales simplificado: el pateador elige izquierda o derecha y el arquero se lanza a izquierda o derecha. Si el arquero adivina, el gol ocurre con probabilidad 0,3; si no adivina y el tiro va a la izquierda, con 0,9; si no adivina y va a la derecha, con 0,8. El pateador quiere maximizar la probabilidad de gol y el arquero minimizarla. Encuentra las mezclas de equilibrio.",
+     "solution": [
+      "Sea g la probabilidad con que el arquero se lanza a la izquierda.",
+      "Pateador tira a la izquierda: gol = 0,3·g + 0,9·(1 − g) = 0,9 − 0,6g.",
+      "Pateador tira a la derecha: gol = 0,8·g + 0,3·(1 − g) = 0,3 + 0,5g.",
+      "Indiferencia del pateador: 0,9 − 0,6g = 0,3 + 0,5g, de donde 0,6 = 1,1g y g = 6/11 ≈ 0,545.",
+      "Sea k la probabilidad con que el pateador tira a la izquierda. Si el arquero va a la izquierda: gol = 0,3k + 0,8(1 − k) = 0,8 − 0,5k. Si va a la derecha: gol = 0,9k + 0,3(1 − k) = 0,3 + 0,6k.",
+      "Indiferencia del arquero: 0,8 − 0,5k = 0,3 + 0,6k, de donde k = 0,5/1,1 = 5/11 ≈ 0,455.",
+      "Probabilidad de gol en equilibrio: 0,9 − 0,6·(6/11) = 0,9 − 0,327 ≈ 0,573.",
+      "Intuición: el pateador tira un poco menos a su lado «fuerte» (izquierda) porque el arquero lo cubre más; cada uno mezcla para dejar al otro indiferente."
+     ],
+     "source": "Ejercicio de práctica (no del libro)"
+    },
+    {
+     "id": "gibbons-game-theory-c02-e3",
+     "statement": "El jugador 1 tiene estrategias T, M y B; el jugador 2, L y R. Pagos del jugador 1: T-L 3, T-R 0; M-L 0, M-R 3; B-L 1, B-R 1. Muestra que B no está dominada por T ni por M, pero sí por una mezcla de ambas.",
+     "solution": [
+      "B contra T: si 2 juega L, T da 3 > 1; si juega R, T da 0 < 1. T no domina a B.",
+      "B contra M: si 2 juega L, M da 0 < 1; si juega R, M da 3 > 1. M no domina a B.",
+      "Mezcla de T y M con probabilidad 1/2 cada una: contra L, (1/2)·3 + (1/2)·0 = 1,5; contra R, (1/2)·0 + (1/2)·3 = 1,5.",
+      "La mezcla da 1,5 > 1 contra L y contra R, así que domina estrictamente a B.",
+      "Conclusión: un jugador racional nunca jugaría B, aunque ninguna estrategia pura la domine. Esto también implica que B no es mejor respuesta a ninguna creencia sobre el jugador 2."
+     ],
+     "source": "Basado en la Figura 1.3.1 del libro (resuelto paso a paso)"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Juegos dinámicos con información perfecta: inducción hacia atrás",
+   "lede": "Cuando los jugadores mueven por turnos y cada uno ve lo que hicieron los anteriores, la pregunta central es la credibilidad: ¿cumplirá el otro su amenaza cuando llegue el momento? Gibbons presenta la inducción hacia atrás, que elimina las amenazas no creíbles, y la aplica a tres modelos: el duopolio de Stackelberg, donde mover primero da ventaja; los salarios y el empleo con un sindicato, donde el resultado es ineficiente; y la negociación secuencial de Rubinstein, donde la impaciencia determina cómo se reparte un dólar.",
+   "centralIdea": "En juegos secuenciales con información perfecta, la solución se encuentra razonando desde el final: cada jugador anticipa la mejor respuesta de los que vienen después, lo que descarta amenazas que nadie cumpliría.",
+   "centralNote": "Si el jugador 2 responde R₂(a₁) a cada acción a₁, el jugador 1 resuelve max u₁(a₁, R₂(a₁)); el par (a₁*, R₂(a₁*)) es el resultado por inducción hacia atrás.",
+   "simple": [
+    "Imagina que un proveedor te dice: «si no me pagas este mes, te corto el servicio». Si cortar el servicio también le hace perder a él un cliente grande, quizá no lo haga. La inducción hacia atrás es preguntarte qué haría realmente cuando llegue el momento, y decidir con eso.",
+    "Gibbons aplica esta idea a la competencia entre empresas, a las negociaciones salariales y a cómo se reparte algo entre dos partes que se turnan para hacer ofertas."
+   ],
+   "rules": [
+    {
+     "label": "Resultado por inducción hacia atrás",
+     "text": "Se resuelve primero la última decisión, luego la anterior anticipando esa respuesta, y así hasta el inicio.",
+     "note": "El jugador que mueve primero no da crédito a amenazas que no convenga cumplir."
+    },
+    {
+     "label": "Negociación de Rubinstein (resultado)",
+     "text": "En la negociación con ofertas alternadas y horizonte infinito, con factor de descuento δ, el primer oferente propone quedarse con 1/(1 + δ) y el otro acepta de inmediato.",
+     "note": "Cuanto más paciente el que responde (δ alto), más se acerca el reparto a la mitad."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La amenaza de la granada",
+     "story": "El jugador 1 decide si le da 1.000 dólares al jugador 2 o nada. Luego el 2, viendo eso, decide si hace explotar una granada que mataría a ambos. El 2 amenaza: «si no me pagas, exploto la granada». Si el 1 le cree, paga. Pero no debería creerle: si llega el momento, al 2 no le conviene matarse. La amenaza no es creíble, y el 1 no debe pagar. Gibbons dice que el problema central de todo juego dinámico es la credibilidad.",
+     "simple": "Una amenaza que al que la hace le costaría cumplir no vale nada.",
+     "lesson": "En juegos secuenciales hay que preguntar si la amenaza o la promesa se cumpliría llegado el momento.",
+     "life": "Cuando alguien amenace con algo que también lo dañaría (renunciar en plena entrega, cancelar un contrato clave), evalúa si de verdad le conviene hacerlo antes de ceder.",
+     "crossRef": "Art of Strategy, caps. 6 y 7: amenazas y credibilidad.",
+     "diagram": {
+      "type": "tree",
+      "root": "Jugador 1 decide si paga 1.000 dólares",
+      "branches": [
+       {
+        "who": "Paga",
+        "detail": "El jugador 2 no tiene motivo para explotar la granada",
+        "outcome": "1 pierde 1.000; 2 gana 1.000",
+        "result": "risk"
+       },
+       {
+        "who": "No paga",
+        "detail": "Al jugador 2 no le conviene explotar la granada, porque moriría",
+        "outcome": "Nadie pierde: la amenaza no era creíble",
+        "result": "win"
+       }
+      ]
+     }
+    },
+    {
+     "title": "La inducción hacia atrás",
+     "story": "Gibbons estudia juegos donde primero mueve el jugador 1, luego el 2 observa y mueve, y el juego termina. Se resuelve el problema del 2: para cada acción a₁ del jugador 1, el 2 elige su mejor respuesta R₂(a₁). El jugador 1, que puede resolver el problema del 2 tan bien como él, anticipa esa respuesta y elige a₁ para maximizar u₁(a₁, R₂(a₁)). El resultado no incluye amenazas no creíbles. Gibbons advierte que este razonamiento supone que los jugadores son racionales y que eso es conocimiento común, algo que puede fallar en juegos largos.",
+     "simple": "Piensa qué hará el otro en cada caso y, con eso, decide qué te conviene hacer primero.",
+     "lesson": "La inducción hacia atrás es la herramienta básica para resolver juegos secuenciales con información perfecta.",
+     "life": "Antes de proponer un cambio, anticipa cómo reaccionará cada área a cada versión de tu propuesta y elige la versión que da mejor resultado considerando sus reacciones.",
+     "crossRef": "Art of Strategy, cap. 2: mirar adelante y razonar hacia atrás."
+    },
+    {
+     "title": "Stackelberg: la ventaja del líder",
+     "story": "En el modelo de Stackelberg, una empresa líder elige su cantidad primero y la seguidora la observa y responde. La seguidora responde como en Cournot: q₂ = (a − q₁ − c)/2. La líder, anticipando eso, maximiza q₁(a − q₁ − R₂(q₁) − c) y elige q₁ = (a − c)/2. La seguidora produce (a − c)/4. La líder gana más que en Cournot y la seguidora menos. Gibbons subraya algo clave: tener más información (la seguidora ve lo que hizo la líder) puede empeorar a un jugador, porque la líder se compromete y la seguidora no puede evitar acomodarse.",
+     "simple": "El que mueve primero y se compromete obliga al otro a adaptarse. Ver lo que hizo el otro no siempre es una ventaja.",
+     "lesson": "Comprometerse primero de forma visible e irreversible puede dar ventaja en juegos de cantidades.",
+     "life": "Si tu equipo publica primero una especificación o un estándar, los demás tienden a adaptarse a él. Mover primero con algo concreto puede definir el juego.",
+     "crossRef": "Games of Strategy, cap. 3: ventaja del primero en mover.",
+     "diagram": {
+      "type": "table",
+      "caption": "Stackelberg frente a Cournot con P = a − Q y costo c",
+      "headers": [
+       "Modelo",
+       "Empresa 1",
+       "Empresa 2",
+       "Total"
+      ],
+      "rows": [
+       [
+        "Cournot (simultáneo)",
+        "(a − c)/3",
+        "(a − c)/3",
+        "2(a − c)/3"
+       ],
+       [
+        "Stackelberg (1 lidera)",
+        "(a − c)/2",
+        "(a − c)/4",
+        "3(a − c)/4"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Salarios y empleo con un sindicato",
+     "story": "En el modelo de Leontief, el sindicato elige primero el salario w y luego la empresa elige el empleo L para maximizar su ganancia R(L) − wL. La empresa contrata hasta donde el ingreso marginal R′(L) iguala al salario: L*(w). El sindicato, anticipando eso, elige el salario que más le conviene sobre esa curva. Gibbons muestra que el resultado es ineficiente: ambos podrían estar mejor con más empleo y un salario distinto, pero esos acuerdos no se cumplirían, porque una vez fijado el salario, la empresa siempre querrá contratar L*(w).",
+     "simple": "Si el sindicato fija el salario y la empresa decide a cuántos contratar, terminan en un punto que no es el mejor para ninguno.",
+     "lesson": "El orden de las decisiones y la falta de compromiso pueden producir resultados ineficientes.",
+     "life": "Cuando un área fija el precio interno y otra decide cuánto consumir, se llega a resultados malos para ambas. Conviene negociar precio y cantidad juntos.",
+     "crossRef": "Gibbons, cap. 5: los juegos repetidos pueden ayudar a sostener acuerdos más eficientes."
+    },
+    {
+     "title": "Negociación secuencial con tres periodos",
+     "story": "Dos jugadores se reparten un dólar. En el periodo 1, el jugador 1 propone quedarse con s₁ y el 2 acepta o rechaza. Si rechaza, en el periodo 2 el 2 propone y el 1 acepta o rechaza. Si se rechaza otra vez, en el periodo 3 el 1 recibe s, fijado de antemano. Cada periodo de espera reduce el valor por un factor δ. Por inducción hacia atrás: en el periodo 2, el 1 acepta si s₂ ≥ δs, así que el 2 ofrece exactamente δs y se queda con 1 − δs. En el periodo 1, el 2 acepta si 1 − s₁ ≥ δ(1 − δs), así que el 1 propone s₁* = 1 − δ + δ²s, y el 2 acepta de inmediato.",
+     "simple": "Cada uno ofrece justo lo que el otro conseguiría esperando, descontado por el costo de esperar.",
+     "lesson": "En negociaciones con turnos, la oferta óptima iguala lo que el otro obtendría rechazando, descontado por la impaciencia.",
+     "life": "En una negociación con plazos, calcula qué obtendría la otra parte si rechaza y espera. Ofrecer justo eso (y un poco más) cierra el acuerdo rápido.",
+     "crossRef": "Never Split the Difference y Getting to Yes: la mejor alternativa del otro define tu oferta."
+    },
+    {
+     "title": "Horizonte infinito: el resultado de Rubinstein",
+     "story": "Si la negociación puede durar para siempre, Gibbons usa un argumento de Shaked y Sutton: el juego que empieza en el periodo 3 es idéntico al que empieza en el periodo 1. Si el resultado del juego completo es que el 1 recibe s, entonces s debe cumplir s = 1 − δ + δ²s. Resolviendo, s* = 1/(1 + δ). El jugador 1 propone quedarse con 1/(1 + δ), el 2 recibe δ/(1 + δ) y acepta de inmediato. Si δ se acerca a 1 (jugadores muy pacientes), el reparto se acerca a la mitad; con impaciencia, el que propone primero gana más.",
+     "simple": "Si los dos son pacientes, el reparto queda casi a la mitad. Si esperar cuesta, el que ofrece primero se lleva más.",
+     "lesson": "La paciencia es poder de negociación; quien puede esperar obtiene más.",
+     "life": "En una negociación salarial o de contrato, la parte que tiene más prisa cede más. Reduce tu urgencia (otras opciones, tiempo) antes de negociar.",
+     "crossRef": "Art of Strategy, cap. 11: negociación y el costo de esperar.",
+     "diagram": {
+      "type": "bars",
+      "caption": "Parte del jugador 1 (el que propone primero) según la paciencia δ",
+      "bars": [
+       {
+        "label": "δ = 0,5",
+        "value": "67%",
+        "pct": 67,
+        "color": "violet"
+       },
+       {
+        "label": "δ = 0,8",
+        "value": "56%",
+        "pct": 56,
+        "color": "violet"
+       },
+       {
+        "label": "δ = 0,95",
+        "value": "51%",
+        "pct": 51,
+        "color": "violet"
+       }
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Evalúa la credibilidad",
+     "text": "Pregunta si al otro le conviene cumplir su amenaza cuando llegue el momento."
+    },
+    {
+     "title": "Razona desde el final",
+     "text": "Anticipa la respuesta de cada parte antes de mover."
+    },
+    {
+     "title": "Muévete primero con compromiso",
+     "text": "Una propuesta concreta y visible puede definir el juego."
+    },
+    {
+     "title": "Negocia el paquete completo",
+     "text": "Precio y cantidad juntos evitan resultados ineficientes."
+    },
+    {
+     "title": "Gestiona tu urgencia",
+     "text": "Quien puede esperar negocia mejor."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Credibilidad",
+     "text": "Es el problema central de los juegos dinámicos."
+    },
+    {
+     "title": "Hacia atrás",
+     "text": "Se resuelve desde la última decisión."
+    },
+    {
+     "title": "Líder",
+     "text": "Comprometerse primero puede dar ventaja."
+    },
+    {
+     "title": "Más información no siempre ayuda",
+     "text": "Ver al líder obliga a la seguidora a acomodarse."
+    },
+    {
+     "title": "Paciencia",
+     "text": "En la negociación, esperar es poder."
+    }
+   ],
+   "keyTerms": [
+    "razonar-hacia-atras",
+    "amenaza-no-creible",
+    "ventaja-del-primero-en-mover",
+    "factor-de-descuento",
+    "negociacion-de-rubinstein"
+   ],
+   "exercises": [
+    {
+     "id": "gibbons-game-theory-c03-e1",
+     "statement": "En el modelo de Stackelberg con P(Q) = 100 − Q y costo c = 10, la empresa 1 elige primero y la 2 observa y responde. Calcula las cantidades, el precio y las ganancias, y compáralas con el equilibrio de Cournot del mismo mercado (30 cada una, precio 40, ganancia 900).",
+     "solution": [
+      "Respuesta de la seguidora: maximiza q₂(90 − q₁ − q₂), lo que da q₂ = (90 − q₁)/2.",
+      "La líder maximiza q₁(90 − q₁ − (90 − q₁)/2) = q₁(90 − q₁)/2.",
+      "Condición de primer orden: (90 − 2q₁)/2 = 0, así que q₁ = 45.",
+      "Seguidora: q₂ = (90 − 45)/2 = 22,5.",
+      "Producción total 67,5 y precio 100 − 67,5 = 32,5.",
+      "Ganancias: líder 45 × (32,5 − 10) = 1.012,5; seguidora 22,5 × 22,5 = 506,25.",
+      "Comparación: la líder gana más que en Cournot (900) y la seguidora menos (900); el precio es más bajo y se produce más, así que los consumidores ganan."
+     ],
+     "source": "Ejercicio de práctica (no del libro)"
+    },
+    {
+     "id": "gibbons-game-theory-c03-e2",
+     "statement": "En la negociación de ofertas alternadas con horizonte infinito y factor de descuento común δ = 0,9, ¿qué parte del dólar se queda el jugador que propone primero? Verifica que al otro le conviene aceptar.",
+     "solution": [
+      "Por el resultado de Rubinstein, el primer oferente se queda con s* = 1/(1 + δ) = 1/1,9 ≈ 0,526.",
+      "El que responde recibe 1 − s* = δ/(1 + δ) = 0,9/1,9 ≈ 0,474.",
+      "Si rechaza, en el siguiente periodo él será quien proponga y obtendría 1/(1 + δ) ≈ 0,526, pero un periodo más tarde, lo que hoy vale δ × 0,526 = 0,474.",
+      "Como aceptar da 0,474 y rechazar da también 0,474 en valor presente, está indiferente; por convención acepta. Cualquier oferta menor la rechazaría.",
+      "Conclusión: la ventaja de proponer primero es pequeña (52,6% frente a 47,4%) porque ambos son bastante pacientes."
+     ],
+     "source": "Ejercicio de práctica (no del libro)"
+    },
+    {
+     "id": "gibbons-game-theory-c03-e3",
+     "statement": "Resuelve por inducción hacia atrás la negociación de tres periodos: en el periodo 3 el jugador 1 recibe s = 0,5 y el factor de descuento es δ = 0,8. ¿Qué propone el jugador 1 en el periodo 1?",
+     "solution": [
+      "Periodo 2: el jugador 1 acepta una oferta s₂ si s₂ ≥ δs = 0,8 × 0,5 = 0,4. El jugador 2 ofrece s₂ = 0,4 y se queda con 0,6.",
+      "Periodo 1: el jugador 2 acepta si lo que recibe hoy, 1 − s₁, es al menos lo que obtendría en el periodo 2 descontado: δ × 0,6 = 0,48.",
+      "El jugador 1 propone s₁ = 1 − 0,48 = 0,52, que coincide con la fórmula 1 − δ + δ²s = 1 − 0,8 + 0,64 × 0,5 = 0,52.",
+      "El jugador 2 acepta de inmediato; el jugador 1 recibe 0,52 y el 2 recibe 0,48."
+     ],
+     "source": "Basado en la sección 2.1.D del libro (resuelto paso a paso)"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Juegos en dos etapas: perfección en subjuegos, pánicos bancarios, aranceles y torneos",
+   "lede": "Ahora en cada etapa varios jugadores deciden a la vez. Primero, los jugadores 1 y 2 eligen simultáneamente; luego, viendo eso, los jugadores 3 y 4 eligen simultáneamente. Se resuelve hacia atrás, pero el último paso ya no es un problema de optimización individual: es un juego entero. Gibbons llama a la solución resultado perfecto en subjuegos y la aplica a tres modelos: los pánicos bancarios, la guerra de aranceles entre dos países y los torneos de ascenso dentro de una empresa.",
+   "centralIdea": "En juegos de varias etapas se resuelve primero el juego de la última etapa para cada historia posible, y con esas predicciones se resuelve la etapa anterior; así se descubren equilibrios ineficientes como los pánicos bancarios o las guerras de aranceles.",
+   "centralNote": "Si para cada (a₁, a₂) la segunda etapa tiene un único equilibrio (a₃*(a₁,a₂), a₄*(a₁,a₂)), la primera etapa es un juego simultáneo con pagos uᵢ(a₁, a₂, a₃*, a₄*).",
+   "simple": [
+    "Piensa en dos gerentes que deciden el presupuesto de sus áreas sabiendo que, después, los equipos competirán entre sí por los mejores proyectos. Para decidir bien, primero hay que anticipar cómo será esa competencia según el presupuesto que fijen.",
+    "Gibbons usa este razonamiento para explicar por qué los ahorristas pueden provocar un pánico bancario aunque el banco esté sano, por qué los países ponen aranceles que los perjudican a todos y cómo diseñar un concurso por un ascenso."
+   ],
+   "rules": [
+    {
+     "label": "Resultado perfecto en subjuegos (dos etapas)",
+     "text": "Para cada resultado de la primera etapa, se calcula el equilibrio de Nash de la segunda; luego se resuelve la primera etapa como un juego simultáneo que anticipa esas respuestas.",
+     "note": "Se supone que la segunda etapa tiene un único equilibrio para cada historia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Resolver hacia atrás cuando la última etapa es un juego",
+     "story": "Gibbons estudia juegos con esta estructura: los jugadores 1 y 2 eligen a la vez; luego los jugadores 3 y 4 observan esas elecciones y eligen a la vez; finalmente se reparten los pagos. A veces 3 y 4 son los mismos que 1 y 2, en otras falta alguno. Para resolverlo, primero se calcula el equilibrio de la segunda etapa para cada combinación de la primera. Si es único, los jugadores 1 y 2 lo anticipan, y la primera etapa se vuelve un juego simultáneo con esos pagos. El resultado es el perfecto en subjuegos.",
+     "simple": "Primero resuelves la pelea de la segunda ronda para cada caso; luego decides la primera ronda sabiendo cómo terminará cada caso.",
+     "lesson": "La inducción hacia atrás se extiende a juegos con decisiones simultáneas en cada etapa.",
+     "life": "Al decidir una política (por ejemplo, cómo se asignan bonos), anticipa el juego que provocará entre las personas que la reciben, y elige la política según ese resultado.",
+     "crossRef": "Gibbons, cap. 6: definición general de perfección en subjuegos."
+    },
+    {
+     "title": "Pánicos bancarios",
+     "story": "Dos inversionistas depositan D cada uno en un banco, que invierte 2D en un proyecto a largo plazo. Si el banco liquida antes de tiempo, solo recupera 2r, con D > r > D/2; si espera, obtiene 2R, con R > D. En la primera fecha, cada inversionista puede retirar su dinero o esperar. Si ambos retiran, cada uno recibe r; si uno retira y el otro no, el que retira recibe D y el otro 2r − D; si ninguno retira, pasan a la segunda fecha, donde retirar es dominante y cada uno recibe R. El juego de la primera fecha tiene dos equilibrios: ambos esperan (y reciben R) o ambos retiran (y reciben r). Si un inversionista cree que el otro va a retirar, le conviene retirar también: es un pánico bancario.",
+     "simple": "Aunque el banco esté sano, si todos creen que los demás van a sacar su dinero, sacarlo es lo mejor para cada uno, y el banco quiebra.",
+     "lesson": "Un resultado ineficiente puede ser equilibrio solo por las expectativas; el modelo no dice cuándo ocurre, pero sí que puede ocurrir.",
+     "life": "Las fugas de talento funcionan igual: si los buenos creen que los demás se van, se van todos aunque el proyecto sea viable. Comunicar estabilidad a tiempo evita la corrida.",
+     "crossRef": "Juegos de coordinación (Art of Strategy, cap. 9); Good Strategy Bad Strategy, cap. 18: corridas por apalancamiento.",
+     "diagram": {
+      "type": "matrix",
+      "caption": "Primera fecha del juego de pánico bancario (D > r > D/2 y R > D)",
+      "rowLabel": "Inversionista 1",
+      "colLabel": "Inversionista 2",
+      "rows": [
+       "Retirar",
+       "Esperar"
+      ],
+      "cols": [
+       "Retirar",
+       "Esperar"
+      ],
+      "cells": [
+       [
+        {
+         "text": "r, r",
+         "mark": "trap"
+        },
+        {
+         "text": "D, 2r − D"
+        }
+       ],
+       [
+        {
+         "text": "2r − D, D"
+        },
+        {
+         "text": "R, R",
+         "mark": "best"
+        }
+       ]
+      ],
+      "note": "Dos equilibrios: el pánico (ambos retiran) y el eficiente (ambos esperan)."
+     }
+    },
+    {
+     "title": "Aranceles y competencia internacional",
+     "story": "Dos países idénticos tienen cada uno una empresa que vende en casa y exporta al otro. Primero, los gobiernos eligen a la vez el arancel tᵢ que cobran a las importaciones. Luego las empresas eligen a la vez cuánto vender en cada mercado, compitiendo como en Cournot. Cada gobierno maximiza el bienestar de su país: excedente de los consumidores, ganancia de su empresa e ingresos por aranceles. Gibbons calcula que el arancel de equilibrio es t* = (a − c)/3 en ambos países, y que es una estrategia dominante. Pero el óptimo conjunto es arancel cero: la cantidad total en cada mercado baja de 2(a − c)/3 a 5(a − c)/9 y los consumidores pierden. La etapa de los gobiernos es un dilema del prisionero.",
+     "simple": "A cada país le conviene poner aranceles hagan lo que hagan los demás, pero si todos los ponen, todos salen perdiendo.",
+     "lesson": "Las guerras de aranceles son dilemas del prisionero; los tratados de libre comercio funcionan como compromisos para salir del dilema.",
+     "life": "Si las áreas de tu empresa se cobran «peajes» internos unas a otras, todas pierden. Un acuerdo explícito de cero cobros puede beneficiar a todas.",
+     "crossRef": "Evolution of Cooperation: salir del dilema con relaciones repetidas y acuerdos."
+    },
+    {
+     "title": "Torneos dentro de la empresa",
+     "story": "Dos trabajadores producen yᵢ = eᵢ + εᵢ, donde eᵢ es su esfuerzo y εᵢ es ruido aleatorio. La jefa no ve el esfuerzo, solo la producción. Ofrece un salario alto w_H al que más produzca y uno bajo w_L al otro. En la segunda etapa, los trabajadores eligen esfuerzo a la vez; en la primera, la jefa elige los salarios. Gibbons muestra que un premio mayor (w_H − w_L) induce más esfuerzo, pero que con mucho ruido el esfuerzo baja, porque el resultado lo decide más la suerte que el trabajo. La jefa debe fijar salarios que hagan que a los trabajadores les convenga participar en vez de irse a otro empleo.",
+     "simple": "Un concurso por un ascenso motiva más si el premio es grande y si el resultado depende del esfuerzo y no de la suerte.",
+     "lesson": "Los incentivos de torneo funcionan cuando el premio es significativo y la medición tiene poco ruido.",
+     "life": "Si usas rankings o ascensos competitivos, mide algo que dependa del esfuerzo del equipo, no de la suerte del proyecto asignado. Si no, la gente dejará de esforzarse.",
+     "crossRef": "Thinking in Bets: cuando la suerte pesa mucho, los resultados no informan sobre el esfuerzo."
+    },
+    {
+     "title": "La lección general: el subjuego manda",
+     "story": "En los tres modelos, lo que pasa en la segunda etapa determina las decisiones de la primera. En los pánicos bancarios, las expectativas sobre la segunda fecha hacen que retirar en la primera sea racional. En los aranceles, la competencia entre empresas determina el arancel óptimo de cada gobierno. En los torneos, la reacción de los trabajadores define qué salarios conviene ofrecer. Gibbons prepara así la definición formal de equilibrio perfecto en subjuegos de la sección 2.4.",
+     "simple": "Lo que pasará después define lo que conviene hacer ahora.",
+     "lesson": "Toda decisión en un juego de varias etapas debe evaluarse anticipando el juego que desencadena.",
+     "life": "Antes de reorganizar un equipo, piensa qué juego provoca la nueva estructura entre las personas y cómo terminará.",
+     "crossRef": "Gibbons, cap. 6: equilibrio perfecto en subjuegos en general."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Anticipa el juego que provocas",
+     "text": "Toda política genera un juego entre quienes la reciben; resuélvelo antes."
+    },
+    {
+     "title": "Evita corridas",
+     "text": "Comunica estabilidad temprano para que nadie crea que los demás se van."
+    },
+    {
+     "title": "Elimina peajes internos",
+     "text": "Los cobros cruzados entre áreas suelen ser dilemas del prisionero."
+    },
+    {
+     "title": "Mide esfuerzo, no suerte",
+     "text": "Los incentivos competitivos fallan si el resultado depende del azar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Etapas",
+     "text": "Se resuelve primero el juego final."
+    },
+    {
+     "title": "Pánicos",
+     "text": "Las expectativas pueden derribar algo sano."
+    },
+    {
+     "title": "Aranceles",
+     "text": "Lo que conviene a cada uno puede perjudicar a todos."
+    },
+    {
+     "title": "Torneos",
+     "text": "Premio grande y poco ruido motivan el esfuerzo."
+    },
+    {
+     "title": "El futuro manda",
+     "text": "Lo que pasará después define lo que conviene hoy."
+    }
+   ],
+   "keyTerms": [
+    "equilibrio-perfecto-en-subjuegos",
+    "juego-de-coordinacion",
+    "dilema-del-prisionero",
+    "torneo-de-incentivos",
+    "razonar-hacia-atras"
+   ],
+   "exercises": [
+    {
+     "id": "gibbons-game-theory-c04-e1",
+     "statement": "En el juego de pánico bancario, supón D = 100, r = 70 y R = 150. Escribe los pagos de la primera fecha y encuentra todos los equilibrios en estrategias puras. ¿Cuál es eficiente?",
+     "solution": [
+      "Si ambos retiran en la primera fecha, el banco recupera 2r = 140 y cada uno recibe r = 70.",
+      "Si uno retira y el otro espera, el que retira recibe D = 100 y el otro 2r − D = 140 − 100 = 40.",
+      "Si ambos esperan, en la segunda fecha retirar es dominante y cada uno recibe R = 150.",
+      "Mejores respuestas: si el otro retira, retirar da 70 y esperar da 40, así que conviene retirar. Si el otro espera, retirar da 100 y esperar da 150, así que conviene esperar.",
+      "Equilibrios: (retirar, retirar) con (70, 70) y (esperar, esperar) con (150, 150).",
+      "El eficiente es esperar; el pánico es un equilibrio ineficiente que ocurre si cada uno cree que el otro retirará."
+     ],
+     "source": "Basado en la sección 2.2.B del libro (resuelto paso a paso)"
+    },
+    {
+     "id": "gibbons-game-theory-c04-e2",
+     "statement": "Explica por qué en el juego de aranceles de Gibbons la etapa de los gobiernos es un dilema del prisionero, usando sus resultados: arancel de equilibrio t* = (a − c)/3 en cada país y arancel socialmente óptimo t = 0.",
+     "solution": [
+      "Gibbons muestra que, anticipando la competencia de Cournot entre las empresas, el bienestar de cada país se maximiza con t* = (a − c)/3, independientemente del arancel del otro país: es una estrategia dominante.",
+      "Si ambos gobiernos eligen t*, la cantidad total en cada mercado es 5(a − c)/9.",
+      "Con aranceles cero en ambos países, la cantidad total sería 2(a − c)/3, mayor, y el excedente de los consumidores, que es la mitad del cuadrado de la cantidad total, también sería mayor.",
+      "Gibbons demuestra que t₁ = t₂ = 0 maximiza la suma del bienestar de ambos países.",
+      "Estructura de dilema del prisionero: cada gobierno tiene una estrategia dominante (t*), pero el resultado cuando ambos la usan es peor para los dos que si ambos eligieran cero.",
+      "Por eso los países tienen incentivos a firmar tratados de libre comercio: un compromiso que cambia el juego."
+     ],
+     "source": "Basado en la sección 2.2.C del libro"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Juegos repetidos: amenazas y promesas sobre el futuro",
+   "lede": "¿Pueden las amenazas y promesas sobre el futuro cambiar lo que se hace hoy? Gibbons muestra que si el dilema del prisionero se repite un número finito de veces y tiene un único equilibrio, la cooperación se deshace desde el final. Pero si el juego tiene dos equilibrios, o si se repite indefinidamente y los jugadores son pacientes, la cooperación puede sostenerse con estrategias de gatillo. Presenta el teorema de Friedman y lo aplica a la colusión entre empresas de Cournot, a los salarios de eficiencia y a la política monetaria creíble.",
+   "centralIdea": "En relaciones repetidas sin final conocido, la cooperación es un equilibrio perfecto en subjuegos si los jugadores valoran lo suficiente el futuro: la ganancia de traicionar hoy debe ser menor que la pérdida del castigo posterior.",
+   "centralNote": "El factor de descuento δ = (1 − p)/(1 + r) combina el valor del dinero en el tiempo (r) y la probabilidad de que el juego termine (p).",
+   "simple": [
+    "Si sabes que vas a seguir trabajando con alguien por años, no te conviene engañarlo hoy, porque mañana te devolverá el golpe. Si sabes que la relación termina el viernes, la tentación de aprovecharte el viernes es grande.",
+    "Gibbons formaliza esa intuición: la sombra del futuro sostiene la cooperación, siempre que el futuro pese lo suficiente y el castigo sea creíble."
+   ],
+   "rules": [
+    {
+     "label": "Resultado (repetición finita)",
+     "text": "Si el juego de etapa tiene un único equilibrio de Nash, el juego repetido un número finito de veces tiene un único resultado perfecto en subjuegos: jugar ese equilibrio en cada etapa.",
+     "note": "La cooperación se deshace desde el último periodo hacia atrás."
+    },
+    {
+     "label": "Estrategia de gatillo",
+     "text": "Cooperar en la primera etapa y seguir cooperando mientras todos hayan cooperado; ante cualquier desviación, pasar para siempre al equilibrio del juego de etapa.",
+     "note": "Es la estrategia de castigo más simple."
+    },
+    {
+     "label": "Teorema de Friedman (1971)",
+     "text": "Si un pago factible da a cada jugador más que el equilibrio del juego de etapa, existe un δ suficientemente cercano a 1 para el que un equilibrio perfecto en subjuegos del juego repetido infinitamente alcanza ese pago como promedio.",
+     "note": "Es una versión del llamado teorema folk."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dos rondas del dilema del prisionero",
+     "story": "Si dos jugadores juegan el dilema del prisionero dos veces y ven el resultado de la primera antes de la segunda, en la segunda ronda solo queda el equilibrio único: ambos traicionan. Como la segunda ronda no depende de lo que pase en la primera, la primera ronda es también un dilema del prisionero normal, y traicionan también. Con cualquier número finito de rondas pasa lo mismo: la cooperación se deshace desde el final. Las promesas de premiar la cooperación mañana no son creíbles si mañana ya está decidido.",
+     "simple": "Si al final todos van a traicionar, no tiene sentido cooperar antes. La cooperación se deshace como una cadena desde el último día.",
+     "lesson": "Con fecha final conocida y un único equilibrio, la repetición no ayuda a cooperar.",
+     "life": "En proyectos con fecha de cierre clara (un consultor que se va, un contrato que vence), anticipa que la cooperación caerá cerca del final y pon incentivos específicos para esa etapa.",
+     "crossRef": "Evolution of Cooperation, cap. 1: el problema del último periodo."
+    },
+    {
+     "title": "Con dos equilibrios, el futuro puede premiar y castigar",
+     "story": "Gibbons modifica el juego de etapa añadiendo estrategias que crean un segundo equilibrio, mejor para ambos que el del dilema original. Ahora la segunda ronda puede depender de la primera: si ambos cooperaron, juegan el equilibrio bueno; si alguien traicionó, juegan el malo. La amenaza es creíble porque ambos son equilibrios de la segunda ronda. Si la diferencia entre los dos equilibrios supera la ganancia de traicionar en la primera ronda, la cooperación es posible al inicio. Gibbons advierte un problema: después de una traición, ambos preferirían renegociar y jugar el equilibrio bueno, lo que debilita la amenaza.",
+     "simple": "Si mañana hay una forma buena y una mala de terminar, puedes usar la mala como castigo para que hoy todos cooperen.",
+     "lesson": "Varios equilibrios futuros permiten condicionar el presente; la renegociación puede minar el castigo.",
+     "life": "«Si este trimestre todos cumplen, el siguiente tendrán más autonomía; si no, más control» funciona si ambos escenarios son estables y si no vas a perdonar automáticamente."
+    },
+    {
+     "title": "Repetición infinita y estrategias de gatillo",
+     "story": "En el dilema del prisionero repetido infinitamente (o con probabilidad p de terminar cada ronda), cada jugador usa una estrategia de gatillo: coopera mientras ambos hayan cooperado y traiciona para siempre tras la primera traición. Si el otro usa el gatillo, cooperar para siempre da 4/(1 − δ) en el ejemplo de Gibbons, y traicionar da 5 hoy y 1 para siempre después: 5 + δ/(1 − δ). Cooperar conviene si δ ≥ 1/4. La estrategia es además perfecta en subjuegos: tras una traición, traicionar para siempre es un equilibrio del resto del juego.",
+     "simple": "Si el futuro te importa lo suficiente, no vale la pena ganar un poco hoy y perder la cooperación para siempre.",
+     "lesson": "La cooperación se sostiene cuando δ es alto: paciencia, interacciones frecuentes o baja probabilidad de que la relación termine.",
+     "life": "Las relaciones largas con otras áreas o proveedores permiten acuerdos que no necesitan contrato. Cuidar la continuidad de la relación es cuidar la cooperación.",
+     "crossRef": "Evolution of Cooperation, cap. 2: la sombra del futuro; Art of Strategy, cap. 3.",
+     "diagram": {
+      "type": "table",
+      "caption": "Dilema del prisionero repetido (ejemplo de Gibbons: cooperar 4, traicionar 5 contra cooperador, ambos traicionan 1)",
+      "headers": [
+       "Opción",
+       "Pago total descontado",
+       "Conviene si"
+      ],
+      "rows": [
+       [
+        "Cooperar siempre",
+        "4/(1 − δ)",
+        "δ ≥ 1/4"
+       ],
+       [
+        "Traicionar hoy, luego castigo",
+        "5 + δ/(1 − δ)",
+        "δ < 1/4"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "El teorema folk de Friedman",
+     "story": "El resultado no se limita a la cooperación total. Friedman muestra que cualquier pago promedio que dé a cada jugador más que el equilibrio del juego de etapa puede sostenerse en un equilibrio perfecto en subjuegos, si los jugadores son lo suficientemente pacientes. Fudenberg y Maskin lo amplían a pagos por encima de lo que cada jugador puede garantizarse (su pago de reserva). Abreu muestra que el castigo más eficaz es el peor equilibrio creíble para quien se desvió, no siempre volver al equilibrio de etapa. El lado negativo es que hay muchísimos equilibrios: la teoría no dice cuál ocurrirá.",
+     "simple": "Con suficiente paciencia, casi cualquier acuerdo razonable puede mantenerse. El problema es que hay muchos posibles.",
+     "lesson": "La repetición abre muchos equilibrios; las normas y las expectativas seleccionan cuál se juega.",
+     "life": "En un equipo estable, casi cualquier norma razonable puede sostenerse. Elegir y comunicar cuál es tu tarea como líder.",
+     "crossRef": "Bonanno, cap. 14 (repetición); Complexity of Cooperation: normas como selección de equilibrios."
+    },
+    {
+     "title": "Colusión entre empresas de Cournot",
+     "story": "En el duopolio de Cournot repetido, las empresas podrían repartirse la producción de monopolio, (a − c)/4 cada una, y castigar con la cantidad de Cournot a quien produzca de más. Gibbons calcula que este gatillo funciona si δ ≥ 9/17. Con δ menor, puede sostenerse una colusión parcial con cantidades entre las de monopolio y las de Cournot. También muestra el enfoque de Abreu: un castigo de «zanahoria y palo», con un periodo de castigo duro seguido de volver a cooperar, puede sostener la colusión con δ menor que el gatillo.",
+     "simple": "Las empresas pueden ponerse de acuerdo sin firmar nada si saben que el que rompa el acuerdo será castigado y si les importa el futuro.",
+     "lesson": "La colusión tácita es más fácil con jugadores pacientes y castigos fuertes pero creíbles.",
+     "life": "Por eso los reguladores vigilan mercados con pocas empresas y relaciones estables. En tu equipo, la misma lógica sostiene acuerdos informales, buenos o malos.",
+     "crossRef": "Games of Strategy, cap. 10: colusión y repetición."
+    },
+    {
+     "title": "Salarios de eficiencia",
+     "story": "Una empresa paga el salario antes de ver el esfuerzo. Si el trabajador no se esfuerza, la producción puede salir baja. En una sola ronda, el trabajador no tiene motivo para esforzarse y la empresa no lo contrata. En la relación repetida, la empresa paga un salario w* por encima de la alternativa del trabajador y amenaza con despedirlo si la producción sale baja. El premio sobre el salario de mercado hace que perder el empleo duela y sostiene el esfuerzo. Gibbons calcula el salario mínimo que lo logra y explica que estos acuerdos sustituyen contratos que un tribunal no podría hacer cumplir, por ejemplo por la dificultad de medir la calidad.",
+     "simple": "Pagar algo más que el mercado hace que perder el trabajo cueste, y eso motiva a esforzarse.",
+     "lesson": "Cuando el esfuerzo no se puede contratar, una renta sobre el mercado más la amenaza de terminar la relación lo sostiene.",
+     "life": "Pagar bien a las personas clave y que la relación valga la pena para ellas es un mecanismo de incentivos, no solo un costo.",
+     "crossRef": "Manager's Path y Five Dysfunctions: la confianza y la relación como base del desempeño."
+    },
+    {
+     "title": "Política monetaria creíble",
+     "story": "El banco central quiere baja inflación pero también tiene la tentación de crear inflación sorpresa para aumentar la producción. Los empleadores lo anticipan al fijar los salarios. En un juego de una sola vez, el resultado es inflación alta sin ganancia de producción. Con la repetición, el banco puede sostener inflación baja si la amenaza de perder la confianza del público (y volver a expectativas de inflación alta) pesa más que la ganancia de sorprender una vez.",
+     "simple": "Si el banco central engaña una vez, nadie le cree después. Mantener la reputación vale más que el beneficio de un engaño.",
+     "lesson": "La reputación en relaciones repetidas resuelve problemas de credibilidad que un solo periodo no puede.",
+     "life": "Cada vez que prometes algo al equipo y no lo cumples, pierdes credibilidad para todas las promesas futuras. Cumplir protege tu capacidad de liderar.",
+     "crossRef": "Gibbons, cap. 9: reputación con información incompleta."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Alarga la sombra del futuro",
+     "text": "Relaciones estables y continuas facilitan la cooperación."
+    },
+    {
+     "title": "Atiende el último periodo",
+     "text": "Pon incentivos específicos donde la relación termina."
+    },
+    {
+     "title": "Castiga de forma creíble",
+     "text": "Los castigos deben ser algo que de verdad aplicarías."
+    },
+    {
+     "title": "Paga para que valga la pena",
+     "text": "Una relación valiosa sostiene el esfuerzo que no puedes medir."
+    },
+    {
+     "title": "Cuida tu reputación",
+     "text": "Una promesa rota encarece todas las siguientes."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Final conocido",
+     "text": "La cooperación se deshace desde el final."
+    },
+    {
+     "title": "Gatillo",
+     "text": "Cooperar mientras el otro coopere; castigar si no."
+    },
+    {
+     "title": "Paciencia",
+     "text": "Con δ alto, la cooperación es equilibrio."
+    },
+    {
+     "title": "Folk",
+     "text": "Muchos acuerdos posibles; las normas eligen."
+    },
+    {
+     "title": "Reputación",
+     "text": "Vale más que ganar una vez."
+    }
+   ],
+   "keyTerms": [
+    "juego-repetido",
+    "estrategia-gatillo",
+    "factor-de-descuento",
+    "teorema-folk",
+    "salario-de-eficiencia",
+    "colusion",
+    "reputacion"
+   ],
+   "exercises": [
+    {
+     "id": "gibbons-game-theory-c05-e1",
+     "statement": "En el dilema del prisionero de Gibbons, cooperar mutuamente da 4 a cada uno, traicionar a un cooperador da 5, ser traicionado da 0 y ambos traicionar da 1. Si ambos usan estrategias de gatillo en el juego repetido infinitamente, ¿para qué valores de δ es la cooperación un equilibrio?",
+     "solution": [
+      "Si el jugador j coopera siempre (siguiendo el gatillo), el pago de cooperar para siempre es 4 + 4δ + 4δ² + … = 4/(1 − δ).",
+      "Si el jugador j traiciona hoy, gana 5 hoy y luego, como el otro pasa a traicionar para siempre, su mejor respuesta es traicionar, ganando 1 cada periodo: 5 + δ/(1 − δ).",
+      "Cooperar conviene si 4/(1 − δ) ≥ 5 + δ/(1 − δ).",
+      "Multiplicando por (1 − δ): 4 ≥ 5(1 − δ) + δ = 5 − 4δ, de donde 4δ ≥ 1 y δ ≥ 1/4.",
+      "Además, tras una traición, traicionar para siempre es un equilibrio del subjuego que queda, así que la amenaza es creíble y el equilibrio es perfecto en subjuegos."
+     ],
+     "source": "Sección 2.3.B del libro (resuelto paso a paso)"
+    },
+    {
+     "id": "gibbons-game-theory-c05-e2",
+     "statement": "En el duopolio de Cournot repetido con P = a − Q y costo c, las empresas quieren repartirse la cantidad de monopolio (cada una (a − c)/4) y castigar con Cournot para siempre. La ganancia de cada una coludiendo es (a − c)²/8, en Cournot es (a − c)²/9, y desviándose de forma óptima cuando la otra produce (a − c)/4 es 9(a − c)²/64. Encuentra el δ mínimo que sostiene la colusión.",
+     "solution": [
+      "Sea K = (a − c)². Coludir siempre da (K/8)/(1 − δ).",
+      "Desviarse da 9K/64 hoy y luego K/9 cada periodo: 9K/64 + δ(K/9)/(1 − δ).",
+      "Condición: (1/8)/(1 − δ) ≥ 9/64 + δ(1/9)/(1 − δ).",
+      "Multiplicando por (1 − δ): 1/8 ≥ (9/64)(1 − δ) + δ/9.",
+      "Pasando términos: 1/8 − 9/64 ≥ δ(1/9 − 9/64), es decir, −1/64 ≥ δ(64 − 81)/576 = −17δ/576.",
+      "Multiplicando por −1 (cambia la desigualdad): 1/64 ≤ 17δ/576, de donde δ ≥ 576/(64 × 17) = 9/17 ≈ 0,53.",
+      "Con δ ≥ 9/17 la colusión total se sostiene con estrategias de gatillo."
+     ],
+     "source": "Sección 2.3.C del libro (resuelto paso a paso)"
+    },
+    {
+     "id": "gibbons-game-theory-c05-e3",
+     "statement": "Si un juego se repite con probabilidad p = 0,1 de terminar después de cada ronda y la tasa de interés es r = 0,05, calcula el factor de descuento efectivo δ. En el dilema del prisionero del ejercicio 1, ¿se sostiene la cooperación?",
+     "solution": [
+      "Gibbons define δ = (1 − p)/(1 + r).",
+      "δ = 0,9/1,05 ≈ 0,857.",
+      "La cooperación con gatillo requiere δ ≥ 1/4 = 0,25.",
+      "Como 0,857 > 0,25, la cooperación se sostiene.",
+      "Interpretación: aunque hay 10% de probabilidad de que la relación termine en cada ronda, el futuro esperado vale lo suficiente para que no convenga traicionar."
+     ],
+     "source": "Ejercicio de práctica (no del libro)"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Forma extensiva y equilibrio perfecto en subjuegos",
+   "lede": "Gibbons cierra la parte de información completa con las herramientas generales: la forma extensiva (el árbol del juego con sus conjuntos de información), la definición de estrategia como plan completo de acción, la traducción entre forma extensiva y forma normal, y la definición de subjuego. Con ellas formula el equilibrio perfecto en subjuegos de Selten: un equilibrio de Nash que también es equilibrio en cada subjuego. Muestra que este concepto elimina los equilibrios de Nash sostenidos por amenazas no creíbles.",
+   "centralIdea": "Un equilibrio de Nash puede apoyarse en amenazas que nunca se cumplirían; el equilibrio perfecto en subjuegos exige que las estrategias sean óptimas en cada subjuego, incluso en los que no se alcanzan, y así descarta esas amenazas.",
+   "centralNote": "Una estrategia es un plan completo: indica qué hacer en cada situación en que el jugador podría tener que mover, incluso las que no se espera que ocurran.",
+   "simple": [
+    "Imagina que un gerente dice: «si el equipo no entrega a tiempo, cancelo el proyecto entero». Si los demás le creen, entregan a tiempo y él nunca tiene que cumplir. Pero si cancelar el proyecto le hace más daño a él que el retraso, la amenaza no es creíble.",
+    "Gibbons muestra que el equilibrio de Nash por sí solo puede aceptar ese tipo de amenazas, porque nunca se ponen a prueba. El equilibrio perfecto en subjuegos exige que cada plan sea razonable también en las situaciones que no se alcanzan."
+   ],
+   "rules": [
+    {
+     "label": "Forma extensiva",
+     "text": "Especifica los jugadores, cuándo mueve cada uno, qué puede hacer, qué sabe al mover (conjuntos de información) y los pagos de cada final.",
+     "note": "Un conjunto de información agrupa los nodos que el jugador no puede distinguir."
+    },
+    {
+     "label": "Subjuego",
+     "text": "Parte del árbol que empieza en un nodo de decisión que es un conjunto de información de un solo elemento, incluye todo lo que le sigue y no corta ningún conjunto de información.",
+     "note": "El juego completo también es un subjuego."
+    },
+    {
+     "label": "Definición (Selten, 1965)",
+     "text": "Un equilibrio de Nash es perfecto en subjuegos si las estrategias de los jugadores forman un equilibrio de Nash en cada subjuego.",
+     "note": "Todo juego dinámico finito con información completa tiene al menos uno, quizá en estrategias mixtas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La estrategia como plan completo",
+     "story": "En un juego donde el jugador 1 elige L o R y luego el jugador 2, viendo eso, elige L′ o R′, el jugador 1 tiene dos estrategias, pero el jugador 2 tiene cuatro: qué hacer si ve L y qué hacer si ve R. Gibbons insiste en que la estrategia debe decir qué hacer en todas las situaciones posibles, incluso las que nadie espera que ocurran. Sin esto, no se podría verificar si una estrategia es mejor respuesta, porque el otro jugador necesita saber qué pasaría si se desviara.",
+     "simple": "Una estrategia no es lo que harás, sino lo que harías en cada caso posible.",
+     "lesson": "Para analizar un juego dinámico, cada jugador debe tener un plan para cada contingencia.",
+     "life": "Un buen plan de proyecto dice qué harás si sale bien y también qué harás si el proveedor falla o si el cliente cambia los requisitos. Esas contingencias son parte de la estrategia.",
+     "crossRef": "Osborne, cap. 5: estrategias en juegos extensivos."
+    },
+    {
+     "title": "Del árbol a la tabla y de la tabla al árbol",
+     "story": "Todo juego dinámico se puede escribir en forma normal: las filas son las estrategias del jugador 1, las columnas las del jugador 2 (los planes completos) y las celdas los pagos de cada combinación. Al revés, un juego simultáneo se puede dibujar como árbol: el jugador 2 mueve después, pero sin saber qué hizo el 1, lo que se representa uniendo sus nodos en un conjunto de información. Lo que importa no es el momento físico de la decisión, sino lo que cada uno sabe al decidir.",
+     "simple": "Lo importante no es quién decide primero en el reloj, sino quién sabe qué cuando decide.",
+     "lesson": "La forma extensiva captura el orden y la información; la normal, las combinaciones de planes. Ambas describen el mismo juego.",
+     "life": "Si dos áreas deciden su presupuesto sin ver la propuesta de la otra, es un juego simultáneo aunque una entregue antes. Revelar o no información cambia el juego.",
+     "crossRef": "Games of Strategy, cap. 6: combinar movimientos secuenciales y simultáneos.",
+     "diagram": {
+      "type": "tree",
+      "root": "Jugador 1 elige L o R",
+      "branches": [
+       {
+        "who": "L",
+        "detail": "El jugador 2 ve L y elige L′ o R′",
+        "outcome": "El 2 elige R′: pagos (1, 2)",
+        "result": "lose"
+       },
+       {
+        "who": "R",
+        "detail": "El jugador 2 ve R y elige L′ o R′",
+        "outcome": "El 2 elige L′: pagos (2, 1)",
+        "result": "win"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Conjuntos de información e información imperfecta",
+     "story": "Un conjunto de información agrupa los nodos de decisión de un jugador que él no puede distinguir: debe elegir la misma acción en todos ellos porque no sabe en cuál está. Si todos los conjuntos tienen un solo nodo, hay información perfecta; si alguno tiene varios, hay información imperfecta. Los juegos en dos etapas del capítulo 4 y los repetidos del capítulo 5 tienen información imperfecta, porque en cada etapa los jugadores mueven a la vez.",
+     "simple": "Si no sabes qué hizo el otro, tienes que decidir lo mismo sin importar lo que haya hecho.",
+     "lesson": "Lo que un jugador sabe al mover define qué puede condicionar su decisión.",
+     "life": "Si tu equipo no ve los avances de otro equipo, no puede reaccionar a ellos. Dar visibilidad cambia las opciones de todos."
+    },
+    {
+     "title": "Subjuegos",
+     "story": "Un subjuego empieza en un nodo que es un conjunto de información de un solo elemento (el jugador sabe exactamente dónde está), incluye todo lo que sigue y no corta ningún conjunto de información. En el dilema del prisionero repetido, cada historia de rondas anteriores da inicio a un subjuego. En un juego simultáneo, el único subjuego es el juego completo. La idea clave es que un subjuego es un juego en sí mismo y debe analizarse como tal.",
+     "simple": "Un subjuego es un pedazo del juego que se puede jugar por sí solo desde un punto donde todos saben lo que pasó.",
+     "lesson": "Identificar los subjuegos permite exigir racionalidad en cada parte del juego.",
+     "life": "Cada fase de un proyecto, una vez iniciada, es un juego propio. Lo que se planeó al inicio solo funciona si sigue siendo lo mejor cuando se llega a esa fase."
+    },
+    {
+     "title": "Nash con amenazas no creíbles",
+     "story": "En la forma normal de un juego dinámico pueden aparecer equilibrios de Nash que la inducción hacia atrás no acepta. El jugador 2 puede «amenazar» con una acción mala para ambos si el 1 elige cierta opción; si el 1 cree la amenaza, elige lo que le conviene al 2, y como la amenaza nunca se pone a prueba, nadie quiere desviarse. Es un equilibrio de Nash, pero la amenaza no es creíble: si el 1 eligiera la otra opción, al 2 no le convendría cumplir. El equilibrio perfecto en subjuegos lo descarta porque exige que en el subjuego donde el 2 tendría que cumplir, su acción sea óptima.",
+     "simple": "Un equilibrio que depende de una amenaza que nunca se cumpliría es frágil: basta con que alguien la ponga a prueba.",
+     "lesson": "El equilibrio perfecto en subjuegos refina a Nash eliminando las amenazas no creíbles.",
+     "life": "Si tus reglas de equipo dependen de castigos que nunca aplicarías, alguien lo descubrirá y las reglas caerán. Usa consecuencias que de verdad estés dispuesto a aplicar.",
+     "crossRef": "Art of Strategy, cap. 7: hacer creíbles las amenazas; Strategy of Conflict."
+    },
+    {
+     "title": "Existencia y construcción del equilibrio",
+     "story": "Gibbons muestra que todo juego dinámico finito con información completa tiene un equilibrio perfecto en subjuegos, quizá en mixtas. El procedimiento: identificar los subjuegos más pequeños al final del árbol, reemplazar cada uno por los pagos de uno de sus equilibrios de Nash, y repetir con el árbol recortado hasta llegar al inicio. Es la inducción hacia atrás generalizada. Las aplicaciones de los capítulos anteriores (Stackelberg, Rubinstein, aranceles, juegos repetidos) son casos particulares.",
+     "simple": "Se resuelve el juego por pedazos, empezando por los últimos, y se reemplaza cada pedazo por su resultado.",
+     "lesson": "El equilibrio perfecto en subjuegos generaliza la inducción hacia atrás a juegos con información imperfecta.",
+     "life": "Para planes complejos, resuelve primero las decisiones finales y sube hacia las iniciales, como quien arma un plan de contingencias de abajo hacia arriba.",
+     "crossRef": "Bonanno, cap. 4: equilibrio perfecto en subjuegos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Planea cada contingencia",
+     "text": "Una estrategia dice qué hacer en todos los casos posibles."
+    },
+    {
+     "title": "Controla la información",
+     "text": "Lo que cada parte sabe al decidir define el juego."
+    },
+    {
+     "title": "Usa consecuencias creíbles",
+     "text": "Solo amenaza con lo que de verdad aplicarías."
+    },
+    {
+     "title": "Revisa cada fase",
+     "text": "El plan debe seguir siendo óptimo al llegar a cada etapa."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Plan completo",
+     "text": "Una estrategia cubre todas las contingencias."
+    },
+    {
+     "title": "Información",
+     "text": "Importa lo que se sabe, no el reloj."
+    },
+    {
+     "title": "Subjuego",
+     "text": "Cada parte del juego es un juego."
+    },
+    {
+     "title": "Selten",
+     "text": "Equilibrio en cada subjuego, sin amenazas vacías."
+    }
+   ],
+   "keyTerms": [
+    "arbol-de-juego",
+    "conjunto-de-informacion",
+    "subjuego",
+    "equilibrio-perfecto-en-subjuegos",
+    "amenaza-no-creible",
+    "estrategia"
+   ],
+   "exercises": [
+    {
+     "id": "gibbons-game-theory-c06-e1",
+     "statement": "En el juego del árbol (el jugador 1 elige L o R; el 2 ve la elección y elige L′ o R′; pagos: L-L′ (3,1), L-R′ (1,2), R-L′ (2,1), R-R′ (0,0)), escribe las estrategias del jugador 2, encuentra el resultado por inducción hacia atrás y un equilibrio de Nash que no sea perfecto en subjuegos, si existe.",
+     "solution": [
+      "Estrategias del jugador 2: (L′,L′), (L′,R′), (R′,L′), (R′,R′), donde la primera letra dice qué hace si ve L y la segunda si ve R.",
+      "Inducción hacia atrás: si ve L, el 2 compara 1 (L′) con 2 (R′) y elige R′. Si ve R, compara 1 (L′) con 0 (R′) y elige L′. Su estrategia óptima es (R′, L′).",
+      "El jugador 1, anticipando eso, compara L → R′ → 1 con R → L′ → 2, y elige R. Resultado: (R, (R′, L′)) con pagos (2, 1).",
+      "Forma normal: con (L′,L′) el 1 obtiene 3 con L y 2 con R; con (L′,R′), 3 y 0; con (R′,L′), 1 y 2; con (R′,R′), 1 y 0.",
+      "Busca equilibrios de Nash: (R, (R′,L′)) lo es. También (R, (L′,L′))? El 1 con (L′,L′) prefiere L (3 > 2), así que no. (L, (R′,R′))? El 1 obtiene 1 con L y 0 con R: L es mejor respuesta; el 2 obtiene 2 frente a L con (R′,R′), su máximo: es equilibrio de Nash.",
+      "Pero (L, (R′,R′)) incluye la amenaza «si juegas R, juego R′», que al 2 no le conviene cumplir (0 < 1). No es perfecto en subjuegos. El único perfecto en subjuegos es (R, (R′, L′))."
+     ],
+     "source": "Basado en las Figuras 2.4.1 y 2.4.2 del libro (resuelto paso a paso)"
+    },
+    {
+     "id": "gibbons-game-theory-c06-e2",
+     "statement": "En el duopolio de Bertrand con productos idénticos repetido infinitamente (problema 2.13), las empresas quieren cobrar el precio de monopolio y repartirse la ganancia de monopolio π_m. Si una baja el precio un poco, se queda con todo el mercado; después, ambas cobran el costo marginal para siempre (ganancia cero). Muestra que la colusión se sostiene con gatillo si y solo si δ ≥ 1/2.",
+     "solution": [
+      "Coludir siempre da a cada empresa π_m/2 por periodo: (π_m/2)/(1 − δ).",
+      "Desviarse: bajar el precio un poco por debajo del de monopolio da casi todo π_m hoy, y luego cero para siempre (el castigo es el equilibrio de Bertrand con precio igual al costo).",
+      "La colusión conviene si (π_m/2)/(1 − δ) ≥ π_m.",
+      "Dividiendo entre π_m: 1/(2(1 − δ)) ≥ 1, es decir, 1 ≥ 2 − 2δ, de donde δ ≥ 1/2.",
+      "El castigo es creíble porque cobrar el costo marginal es un equilibrio de Nash del juego de etapa, así que el equilibrio es perfecto en subjuegos."
+     ],
+     "source": "Problema 2.13 (resuelto paso a paso)"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Juegos estáticos con información incompleta: equilibrio bayesiano, subastas y principio de revelación",
+   "lede": "En muchos juegos al menos un jugador no conoce los pagos de otro: en una subasta, cada postor sabe cuánto vale el objeto para él, pero no para los demás. Gibbons introduce los juegos bayesianos con la transformación de Harsanyi: la naturaleza elige el «tipo» de cada jugador y cada uno solo conoce el suyo. Define el equilibrio bayesiano de Nash, lo aplica a Cournot con costos desconocidos, reinterpreta las estrategias mixtas, resuelve la subasta de primer precio y la doble subasta, y termina con el principio de revelación, base del diseño de mecanismos.",
+   "centralIdea": "Con información privada, una estrategia asigna una acción a cada tipo posible del jugador, y en el equilibrio bayesiano cada tipo maximiza su pago esperado dadas sus creencias sobre los tipos de los demás y sus estrategias.",
+   "centralNote": "G = {A₁,…,Aₙ; T₁,…,Tₙ; p₁,…,pₙ; u₁,…,uₙ}: acciones, tipos, creencias y pagos. La estrategia es una función sᵢ(tᵢ).",
+   "simple": [
+    "Imagina que licitas un contrato con el gobierno. Sabes cuánto te costaría hacerlo, pero no cuánto le costaría a tu competidor. Tu oferta debe considerar todas las posibilidades sobre él, ponderadas por lo probables que te parecen.",
+    "Gibbons enseña a resolver este tipo de juegos y a diseñar reglas (como subastas) que hagan que a la gente le convenga decir la verdad."
+   ],
+   "rules": [
+    {
+     "label": "Transformación de Harsanyi",
+     "text": "La naturaleza elige los tipos t = (t₁,…,tₙ) según una distribución común p(t); cada jugador observa su tipo y forma creencias pᵢ(t₋ᵢ | tᵢ) con la regla de Bayes.",
+     "note": "Así la información incompleta se vuelve información imperfecta sobre la jugada de la naturaleza."
+    },
+    {
+     "label": "Equilibrio bayesiano de Nash",
+     "text": "Las estrategias (s₁*,…,sₙ*) forman un equilibrio si, para cada jugador i y cada tipo tᵢ, sᵢ*(tᵢ) maximiza el pago esperado de ese tipo dadas las estrategias de los demás.",
+     "note": "Ningún tipo de ningún jugador quiere cambiar su acción."
+    },
+    {
+     "label": "Principio de revelación",
+     "text": "Todo equilibrio bayesiano de cualquier juego bayesiano puede representarse con un mecanismo directo compatible con incentivos, en el que a cada jugador le conviene reportar su tipo verdadero.",
+     "note": "Simplifica el diseño de subastas y contratos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cournot con costos desconocidos",
+     "story": "La empresa 1 tiene costo c conocido. La empresa 2 tiene costo alto c_H con probabilidad θ o bajo c_L con probabilidad 1 − θ, y solo ella lo sabe. La empresa 2 elige una cantidad distinta según su costo; la empresa 1 maximiza su ganancia esperada contra ambas posibilidades. En equilibrio, la empresa 2 con costo alto produce (a − 2c_H + c)/3 + (1 − θ)(c_H − c_L)/6, un poco más que con información completa, porque sabe que la empresa 1 produce pensando en un rival «promedio». La empresa 1 produce (a − 2c + θc_H + (1 − θ)c_L)/3.",
+     "simple": "Si tu rival no sabe exactamente cómo eres, responde a un promedio, y eso cambia lo que te conviene a ti.",
+     "lesson": "Con información privada, cada tipo ajusta su acción considerando que el otro responde a una mezcla de tipos.",
+     "life": "Si otra área no conoce tus costos reales, decidirá pensando en un promedio. Saberlo te ayuda a anticipar cómo reaccionará.",
+     "crossRef": "Osborne, cap. 9: juegos bayesianos."
+    },
+    {
+     "title": "Tipos, creencias y estrategias como funciones",
+     "story": "Gibbons formaliza el juego bayesiano: cada jugador tiene un conjunto de tipos Tᵢ (sus posibles pagos), conoce el suyo y tiene creencias sobre los de los demás. Una estrategia ya no es una acción, sino una función que dice qué haría cada tipo. Distingue estrategias separadoras (cada tipo hace algo distinto) y agrupadoras (todos los tipos hacen lo mismo), distinción clave en el capítulo siguiente. Explica la regla de Bayes, P(A | B) = P(A, B)/P(B), con la que cada tipo actualiza sus creencias.",
+     "simple": "Tu plan debe decir qué harías en cada versión posible de ti mismo, porque los demás deben considerar todas esas versiones.",
+     "lesson": "En juegos con información privada, la estrategia es un plan por tipo, y las creencias se forman con la regla de Bayes.",
+     "life": "Cuando evalúes a un candidato o proveedor, piensa en los «tipos» posibles (bueno, regular, malo), cómo actuaría cada uno y qué probabilidades les asignas.",
+     "crossRef": "Thinking in Bets y Superforecasting: actualizar creencias con evidencia."
+    },
+    {
+     "title": "Las estrategias mixtas, reinterpretadas",
+     "story": "Gibbons retoma la batalla de los sexos con un pequeño cambio: cada jugador tiene un poco de información privada que lo inclina ligeramente hacia una opción. Cada uno juega una estrategia pura según su información, pero para el otro, que no la ve, parece que mezcla. Cuando esa información privada se vuelve muy pequeña, el equilibrio bayesiano se acerca al equilibrio mixto del juego original. Es el teorema de purificación de Harsanyi (1973).",
+     "simple": "Lo que parece azar en el otro puede ser una razón suya que tú no ves.",
+     "lesson": "Un equilibrio mixto es el límite de equilibrios puros con información privada pequeña.",
+     "life": "Cuando un colega parece decidir al azar, probablemente tiene razones que no conoces. Pregúntalas antes de asumir que es arbitrario.",
+     "crossRef": "Gibbons, cap. 2: interpretación de las estrategias mixtas."
+    },
+    {
+     "title": "Subasta de sobre cerrado al primer precio",
+     "story": "Dos postores con valoraciones vᵢ uniformes entre 0 y 1, privadas. Cada uno ofrece bᵢ en sobre cerrado; gana el que ofrece más y paga lo que ofreció. Gibbons muestra que el equilibrio lineal es bᵢ(vᵢ) = vᵢ/2: cada postor ofrece la mitad de su valoración. Ofrecer más aumenta la probabilidad de ganar pero reduce la ganancia si gana; en equilibrio, ambos efectos se compensan. En el apéndice prueba que este es el único equilibrio simétrico con estrategias crecientes y diferenciables.",
+     "simple": "En una subasta donde pagas lo que ofreces, no ofreces lo que vale para ti: ofreces menos para quedarte con algo de ganancia.",
+     "lesson": "En subastas de primer precio, los postores rebajan su oferta por debajo de su valoración.",
+     "life": "En una licitación, el que gana pagando lo que ofreció debe dejarse un margen. Ofrecer el valor completo significa ganar sin beneficio.",
+     "crossRef": "Art of Strategy, cap. 15: subastas; Games of Strategy, cap. 15.",
+     "diagram": {
+      "type": "table",
+      "caption": "Subasta de primer precio con dos postores y valoraciones uniformes en [0, 1]",
+      "headers": [
+       "Valoración",
+       "Oferta de equilibrio",
+       "Ganancia si gana"
+      ],
+      "rows": [
+       [
+        "0,4",
+        "0,20",
+        "0,20"
+       ],
+       [
+        "0,8",
+        "0,40",
+        "0,40"
+       ],
+       [
+        "1,0",
+        "0,50",
+        "0,50"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "La doble subasta: comprar y vender con información privada",
+     "story": "Un vendedor con costo v_s y un comprador con valoración v_b, ambos privados y uniformes en [0, 1]. A la vez, el vendedor pide un precio p_s y el comprador ofrece p_b; si p_b ≥ p_s, comercian al promedio de los dos precios. Chatterjee y Samuelson encuentran un equilibrio lineal: el vendedor pide 2v_s/3 + 1/4 y el comprador ofrece 2v_b/3 + 1/12. Hay comercio solo si v_b ≥ v_s + 1/4. Se pierden comercios que serían beneficiosos (cuando v_b supera a v_s por menos de 1/4). Myerson y Satterthwaite muestran que ningún juego puede lograr todos los comercios eficientes en este entorno; el equilibrio lineal es el mejor posible.",
+     "simple": "Cuando nadie sabe cuánto vale la cosa para el otro, cada uno exagera un poco y algunos negocios buenos no se hacen.",
+     "lesson": "La información privada en ambos lados produce ineficiencia inevitable en el comercio.",
+     "life": "En negociaciones donde cada parte esconde su límite, algunos acuerdos buenos se pierden. Compartir información de forma estructurada (criterios objetivos) reduce esa pérdida.",
+     "crossRef": "Getting to Yes: criterios objetivos e intereses compartidos."
+    },
+    {
+     "title": "El principio de revelación",
+     "story": "Un vendedor quiere diseñar la subasta que maximice su ingreso esperado. Hay infinitos formatos posibles. El principio de revelación simplifica el problema: basta con considerar mecanismos directos, en los que cada postor reporta su tipo (su valoración) y las reglas fijan quién recibe el objeto y cuánto paga, y además basta con los que hacen que decir la verdad sea un equilibrio (compatibles con incentivos). La razón: si en algún juego hay un equilibrio, el mecanismo directo puede «jugar por» cada postor lo que él habría jugado según su tipo, y entonces a nadie le conviene mentir.",
+     "simple": "Cualquier sistema de reglas se puede reemplazar por uno en el que cada uno dice la verdad y el sistema decide por él, con el mismo resultado.",
+     "lesson": "Para diseñar reglas con información privada, basta buscar entre los mecanismos en los que decir la verdad conviene.",
+     "life": "Al diseñar procesos (estimación de tareas, asignación de presupuesto), pregunta si a la gente le conviene reportar la verdad. Si no, el proceso recibirá información falsa.",
+     "crossRef": "Behavioral Game Theory: cómo se comportan las personas reales en estos mecanismos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Piensa en tipos",
+     "text": "Considera las versiones posibles del otro y sus probabilidades."
+    },
+    {
+     "title": "Deja margen al ofertar",
+     "text": "En licitaciones donde pagas lo que ofreces, no ofrezcas tu valor completo."
+    },
+    {
+     "title": "Reduce la información oculta",
+     "text": "Los criterios compartidos evitan perder acuerdos buenos."
+    },
+    {
+     "title": "Diseña para la verdad",
+     "text": "Haz que a la gente le convenga reportar información verdadera."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tipos",
+     "text": "La estrategia dice qué hace cada tipo."
+    },
+    {
+     "title": "Bayes",
+     "text": "Las creencias se actualizan con evidencia."
+    },
+    {
+     "title": "Purificación",
+     "text": "El azar aparente es información privada."
+    },
+    {
+     "title": "Subasta",
+     "text": "Se ofrece menos que lo que vale."
+    },
+    {
+     "title": "Revelación",
+     "text": "Basta con mecanismos donde decir la verdad conviene."
+    }
+   ],
+   "keyTerms": [
+    "informacion-incompleta",
+    "equilibrio-bayesiano-de-nash",
+    "tipo-de-jugador",
+    "regla-de-bayes",
+    "subasta-de-primer-precio",
+    "principio-de-revelacion",
+    "compatibilidad-de-incentivos"
+   ],
+   "exercises": [
+    {
+     "id": "gibbons-game-theory-c07-e1",
+     "statement": "En la subasta de primer precio con dos postores y valoraciones uniformes en [0, 1], supón que el postor j ofrece b_j = v_j/2. Muestra que la mejor respuesta del postor i con valoración v_i es b_i = v_i/2.",
+     "solution": [
+      "El postor i gana si b_i > v_j/2, es decir, si v_j < 2b_i. Como v_j es uniforme en [0, 1], la probabilidad es 2b_i (para b_i ≤ 1/2).",
+      "Pago esperado del postor i: (v_i − b_i) × 2b_i = 2v_i·b_i − 2b_i².",
+      "Condición de primer orden: 2v_i − 4b_i = 0, de donde b_i = v_i/2.",
+      "La segunda derivada es −4 < 0, así que es un máximo.",
+      "Conclusión: si el otro ofrece la mitad de su valoración, la mejor respuesta es también ofrecer la mitad. Es un equilibrio bayesiano de Nash simétrico."
+     ],
+     "source": "Sección 3.2.B del libro (resuelto paso a paso)"
+    },
+    {
+     "id": "gibbons-game-theory-c07-e2",
+     "statement": "En la doble subasta con el equilibrio lineal (vendedor pide p_s = 2v_s/3 + 1/4; comprador ofrece p_b = 2v_b/3 + 1/12), determina si hay comercio y a qué precio en dos casos: (a) v_s = 0,2 y v_b = 0,6; (b) v_s = 0,3 y v_b = 0,5.",
+     "solution": [
+      "Caso (a): p_s = 2(0,2)/3 + 0,25 = 0,133 + 0,25 = 0,383. p_b = 2(0,6)/3 + 0,083 = 0,4 + 0,083 = 0,483.",
+      "Como p_b ≥ p_s, hay comercio al precio promedio (0,383 + 0,483)/2 ≈ 0,433. Se cumple v_b − v_s = 0,4 ≥ 0,25.",
+      "Caso (b): p_s = 2(0,3)/3 + 0,25 = 0,2 + 0,25 = 0,45. p_b = 2(0,5)/3 + 0,083 = 0,333 + 0,083 = 0,417.",
+      "Como p_b < p_s, no hay comercio, aunque el comprador valora el bien más que el vendedor (0,5 > 0,3).",
+      "Conclusión: el caso (b) muestra la ineficiencia de la información privada. Se pierde un comercio beneficioso porque v_b − v_s = 0,2 < 0,25."
+     ],
+     "source": "Basado en la sección 3.2.C del libro (resuelto paso a paso)"
+    },
+    {
+     "id": "gibbons-game-theory-c07-e3",
+     "statement": "En Cournot con información asimétrica, sea a = 10, c = 2 para la empresa 1, y la empresa 2 tiene c_H = 3 con probabilidad θ = 0,5 o c_L = 1 con probabilidad 0,5. Calcula las cantidades de equilibrio con las fórmulas de Gibbons.",
+     "solution": [
+      "Empresa 2 con costo alto: q₂(c_H) = (a − 2c_H + c)/3 + (1 − θ)(c_H − c_L)/6 = (10 − 6 + 2)/3 + 0,5 × 2/6 = 2 + 0,167 ≈ 2,167.",
+      "Empresa 2 con costo bajo: q₂(c_L) = (a − 2c_L + c)/3 − θ(c_H − c_L)/6 = (10 − 2 + 2)/3 − 0,5 × 2/6 = 3,333 − 0,167 ≈ 3,167.",
+      "Empresa 1: q₁ = (a − 2c + θc_H + (1 − θ)c_L)/3 = (10 − 4 + 1,5 + 0,5)/3 = 8/3 ≈ 2,667.",
+      "Verificación: la empresa 1 responde a la cantidad esperada de la empresa 2, 0,5 × 2,167 + 0,5 × 3,167 = 2,667; su mejor respuesta es (a − c − E[q₂])/2 = (8 − 2,667)/2 = 2,667. Correcto.",
+      "Con información completa, la empresa 2 de costo alto produciría (10 − 6 + 2)/3 = 2 y la de costo bajo 3,333: la información privada hace que el tipo alto produzca más y el bajo menos."
+     ],
+     "source": "Ejercicio de práctica basado en la sección 3.1.A"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Equilibrio bayesiano perfecto y juegos de señales",
+   "lede": "Gibbons introduce el cuarto concepto de equilibrio del libro: el equilibrio bayesiano perfecto, para juegos dinámicos con información incompleta. Exige que cada jugador tenga creencias en cada conjunto de información, que actúe óptimamente dadas esas creencias y que las creencias se formen con la regla de Bayes cuando sea posible. Lo aplica a los juegos de señales: un emisor con información privada envía un mensaje y un receptor actúa. El modelo central es la señalización en el mercado laboral de Spence: la educación como señal de capacidad. También analiza la inversión de las empresas y la política monetaria como señales.",
+   "centralIdea": "Cuando quien sabe algo puede actuar antes que quien no sabe, sus acciones transmiten información; una señal funciona si es más costosa para los tipos malos que para los buenos, de modo que solo a los buenos les conviene enviarla.",
+   "centralNote": "Hay cuatro conceptos de equilibrio en cuatro capítulos: Nash, perfecto en subjuegos, bayesiano de Nash y bayesiano perfecto. Cada uno refuerza al anterior para su tipo de juego.",
+   "simple": [
+    "Cuando un candidato llega con un certificado difícil de obtener, el reclutador no sabe si es bueno, pero sabe que a alguien malo le costaría mucho conseguirlo. El certificado no prueba nada por sí mismo; funciona porque es más barato para los buenos.",
+    "Gibbons formaliza esas situaciones: quién sabe qué, qué señal envía, qué cree el que la recibe y cuándo la señal es creíble."
+   ],
+   "rules": [
+    {
+     "label": "Requisito 1",
+     "text": "En cada conjunto de información, el jugador que mueve tiene una creencia sobre en qué nodo está.",
+     "note": "Una distribución de probabilidad sobre los nodos del conjunto."
+    },
+    {
+     "label": "Requisito 2",
+     "text": "Dadas sus creencias, las estrategias de los jugadores son secuencialmente racionales: óptimas en cada conjunto de información, considerando las estrategias posteriores de los demás.",
+     "note": "Elimina amenazas no creíbles incluso donde no hay subjuegos."
+    },
+    {
+     "label": "Requisitos 3 y 4",
+     "text": "En los conjuntos de información en la trayectoria de equilibrio, las creencias se forman con la regla de Bayes a partir de las estrategias; fuera de ella, también cuando sea posible.",
+     "note": "Gibbons llama equilibrio bayesiano perfecto a estrategias y creencias que cumplen los cuatro requisitos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Por qué hace falta un nuevo equilibrio",
+     "story": "Gibbons muestra un juego en el que el equilibrio perfecto en subjuegos no basta. El jugador 2 tiene un conjunto de información con dos nodos: no sabe si el 1 jugó L o M. Como ese conjunto no empieza un subjuego, la perfección en subjuegos no restringe lo que hace el 2 allí. Puede sostenerse un equilibrio con una amenaza no creíble del 2. La solución es exigir que el 2 tenga una creencia (por ejemplo, probabilidad p de estar tras L) y que actúe óptimamente dada esa creencia. Con cualquier creencia, la amenaza deja de ser óptima y el equilibrio malo desaparece.",
+     "simple": "Si no sabes exactamente en qué situación estás, igual tienes que decidir lo mejor según lo que crees. Eso evita amenazas vacías aunque no sepas todo.",
+     "lesson": "Las creencias explícitas y la racionalidad en cada punto de decisión eliminan amenazas no creíbles donde los subjuegos no alcanzan.",
+     "life": "Cuando no sabes si un error vino de una persona o de un proceso, decide según tus probabilidades. No te quedes con una respuesta que no tendría sentido en ningún escenario.",
+     "crossRef": "Bonanno, caps. 7 y 8: creencias y equilibrio secuencial."
+    },
+    {
+     "title": "Creencias en la trayectoria y fuera de ella",
+     "story": "El requisito 3 dice que, donde se llega jugando el equilibrio, las creencias deben coincidir con lo que dicen las estrategias según la regla de Bayes. El requisito 4 extiende esa coherencia, cuando es posible, a lugares a los que no se llega en equilibrio. Gibbons da un ejemplo con tres jugadores: unas estrategias y creencias cumplen los requisitos 1 a 3, pero el jugador 3 tiene una creencia que contradice la estrategia del 2. El requisito 4 lo prohíbe. Las creencias fuera del equilibrio importan porque sostienen lo que ocurre en equilibrio: definen qué pasaría si alguien se desviara.",
+     "simple": "Lo que crees que pasaría si alguien hiciera algo inesperado es lo que mantiene a todos en el camino esperado.",
+     "lesson": "Las creencias fuera del equilibrio son parte del equilibrio; deben ser coherentes cuando se pueda.",
+     "life": "Las reglas de tu equipo se sostienen por lo que todos creen que pasaría si alguien las rompiera. Si esas creencias son incoherentes, las reglas son frágiles."
+    },
+    {
+     "title": "Juegos de señales: separación y agrupación",
+     "story": "En un juego de señales, la naturaleza elige el tipo del emisor; el emisor, que conoce su tipo, envía un mensaje; el receptor ve el mensaje, no el tipo, actualiza sus creencias y elige una acción. En un equilibrio agrupador, todos los tipos envían el mismo mensaje y el receptor no aprende nada. En uno separador, cada tipo envía un mensaje distinto y el receptor descubre el tipo. Gibbons resuelve un ejemplo con dos tipos y dos mensajes, revisando las cuatro estrategias posibles del emisor y verificando cuáles son equilibrio.",
+     "simple": "O todos dicen lo mismo y no aprendes nada, o cada uno dice algo distinto y aprendes quién es quién.",
+     "lesson": "Los equilibrios de señales pueden revelar o esconder información; depende de los costos y beneficios de cada tipo.",
+     "life": "Si en tu equipo todos dicen «todo bien» en el reporte de estatus, no aprendes nada (agrupación). Diseña reportes en los que decir la verdad sea lo que conviene (separación).",
+     "crossRef": "Art of Strategy, cap. 8: señales y filtros; Games of Strategy, cap. 9.",
+     "diagram": {
+      "type": "table",
+      "caption": "Tipos de equilibrio en juegos de señales",
+      "headers": [
+       "Tipo",
+       "Qué hace el emisor",
+       "Qué aprende el receptor"
+      ],
+      "rows": [
+       [
+        "Agrupador",
+        "Todos los tipos envían el mismo mensaje",
+        "Nada: sigue con sus creencias previas"
+       ],
+       [
+        "Separador",
+        "Cada tipo envía un mensaje distinto",
+        "El tipo exacto del emisor"
+       ],
+       [
+        "Híbrido",
+        "Algún tipo mezcla entre mensajes",
+        "Información parcial"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Señalización en el mercado laboral (Spence)",
+     "story": "La naturaleza elige la capacidad del trabajador, alta o baja. El trabajador elige cuánta educación obtener; las empresas ven la educación pero no la capacidad, y ofrecen salarios. El supuesto clave es que la educación cuesta menos al trabajador de alta capacidad. Hay equilibrios agrupadores (todos estudian lo mismo y cobran el salario promedio), separadores (los capaces estudian más y cobran más) e híbridos. En el caso «con envidia», el trabajador de baja capacidad querría imitar al de alta; por eso el capaz debe estudiar más de lo que estudiaría con información completa, solo para distinguirse. La educación puede no aumentar la productividad y aun así ser valiosa como señal.",
+     "simple": "Los títulos no solo enseñan: muestran que pudiste conseguirlos. Los buenos estudian de más para que no los confundan con los demás.",
+     "lesson": "Una señal funciona si cuesta menos a los buenos; la separación puede requerir un gasto excesivo en la señal.",
+     "life": "Al contratar, valora señales difíciles de imitar (proyectos reales, contribuciones públicas, referencias verificables) más que credenciales fáciles. Y ten en cuenta que exigir demasiadas señales desperdicia recursos.",
+     "crossRef": "Influence, cap. 5: autoridad y sus señales; Good Strategy Bad Strategy."
+    },
+    {
+     "title": "La inversión como señal",
+     "story": "Una empresa necesita financiar un proyecto nuevo. Sus directivos conocen el valor de los activos actuales; los inversionistas no. Para financiar el proyecto, la empresa ofrece a los inversionistas una parte del capital. Si los activos actuales valen mucho, ceder capital resulta caro, porque los inversionistas lo valoran como si fuera una empresa promedio. Una empresa buena puede preferir no hacer un proyecto rentable antes que vender barato su capital. En equilibrio agrupador, las empresas malas se benefician y las buenas pueden renunciar a proyectos valiosos. Es el modelo de Myers y Majluf.",
+     "simple": "Si el mercado no sabe que vales mucho, pedir dinero te sale caro, y a veces es mejor no pedirlo aunque el proyecto sea bueno.",
+     "lesson": "La información asimétrica puede llevar a renunciar a inversiones rentables.",
+     "life": "Si tu equipo es bueno pero los directivos no lo saben, conseguir recursos será caro. Hacer visible tu desempeño antes de pedir reduce ese costo."
+    },
+    {
+     "title": "La política monetaria como señal",
+     "story": "Gibbons vuelve al banco central del capítulo 5, ahora con información privada: puede ser de tipo «duro» (muy contrario a la inflación) o «débil». En el primer periodo, la inflación que elige es una señal de su tipo para los empleadores, que fijan sus expectativas del segundo periodo. Un banco débil puede imitar al duro con inflación baja en el primer periodo para ganar reputación; un banco duro puede tener que bajar más la inflación para distinguirse. Hay equilibrios agrupadores y separadores.",
+     "simple": "Un banco central que quiere parecer duro actúa con dureza al principio, aunque no lo sea, para que le crean después.",
+     "lesson": "Las acciones tempranas construyen reputación sobre el tipo, y la reputación cambia las expectativas futuras.",
+     "life": "Las primeras decisiones de un nuevo líder son señales sobre su estilo. Elige con cuidado las que quieres que definan tu reputación.",
+     "crossRef": "Gibbons, cap. 9: reputación en el dilema del prisionero finito; Manager's Path."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Haz explícitas tus creencias",
+     "text": "Decide según la probabilidad de cada escenario cuando no sepas todo."
+    },
+    {
+     "title": "Valora señales difíciles de imitar",
+     "text": "Las credenciales fáciles no separan a los buenos."
+    },
+    {
+     "title": "Diseña reportes que separen",
+     "text": "Que a la gente le convenga reportar la verdad."
+    },
+    {
+     "title": "Haz visible el valor del equipo",
+     "text": "Reduce la asimetría antes de pedir recursos."
+    },
+    {
+     "title": "Cuida tus primeras decisiones",
+     "text": "Son señales que fijan tu reputación."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Creencias",
+     "text": "Cada decisión se basa en lo que se cree."
+    },
+    {
+     "title": "Fuera del camino",
+     "text": "Lo que no pasa sostiene lo que pasa."
+    },
+    {
+     "title": "Señal",
+     "text": "Funciona si es más barata para los buenos."
+    },
+    {
+     "title": "Spence",
+     "text": "La educación puede valer solo como señal."
+    },
+    {
+     "title": "Reputación",
+     "text": "Las acciones tempranas cambian las expectativas."
+    }
+   ],
+   "keyTerms": [
+    "equilibrio-bayesiano-perfecto",
+    "senal",
+    "equilibrio-separador",
+    "equilibrio-agrupador",
+    "racionalidad-secuencial",
+    "informacion-asimetrica",
+    "regla-de-bayes"
+   ],
+   "exercises": [
+    {
+     "id": "gibbons-game-theory-c08-e1",
+     "statement": "Un trabajador puede ser de alta capacidad (productividad 2) con probabilidad 0,5 o baja (productividad 1). Obtener un título cuesta 0,4 al de alta y 1,2 al de baja. Las empresas pagan un salario igual a la productividad esperada dada la señal. ¿Existe un equilibrio separador en el que solo los de alta capacidad obtienen el título?",
+     "solution": [
+      "En el equilibrio separador propuesto, las empresas creen que quien tiene título es de alta capacidad y pagan 2; quien no lo tiene, de baja, y pagan 1.",
+      "Trabajador de alta: con título gana 2 − 0,4 = 1,6; sin título gana 1. Prefiere el título.",
+      "Trabajador de baja: con título gana 2 − 1,2 = 0,8; sin título gana 1. Prefiere no tenerlo.",
+      "Ningún tipo quiere desviarse y las creencias son coherentes con las estrategias (regla de Bayes): es un equilibrio bayesiano perfecto separador.",
+      "Si el costo para el de baja fuera menor que 1 (la diferencia salarial), le convendría imitar y la separación fallaría. La clave es que el costo de la señal difiera entre tipos."
+     ],
+     "source": "Ejercicio de práctica basado en la sección 4.2.B"
+    },
+    {
+     "id": "gibbons-game-theory-c08-e2",
+     "statement": "Con los datos del ejercicio anterior, ¿existe un equilibrio agrupador en el que nadie obtiene el título, si las empresas creen que quien obtiene un título sin que se espere es de baja capacidad?",
+     "solution": [
+      "En el equilibrio agrupador sin título, las empresas no aprenden nada y pagan la productividad esperada: 0,5 × 2 + 0,5 × 1 = 1,5.",
+      "Fuera del equilibrio, si alguien obtiene un título, las empresas creen (según el enunciado) que es de baja y pagan 1.",
+      "Trabajador de alta: sin título gana 1,5; con título ganaría 1 − 0,4 = 0,6. No se desvía.",
+      "Trabajador de baja: sin título gana 1,5; con título ganaría 1 − 1,2 = −0,2. No se desvía.",
+      "Es un equilibrio bayesiano perfecto agrupador. El requisito 4 no restringe la creencia fuera del equilibrio porque ese conjunto de información no se alcanza.",
+      "Pero la creencia es poco razonable: al de baja nunca le convendría obtener el título, mientras que al de alta podría convenirle. Gibbons presenta en el capítulo siguiente refinamientos que eliminan equilibrios basados en creencias así."
+     ],
+     "source": "Ejercicio de práctica basado en las secciones 4.2.B y 4.4"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Hablar barato, negociar con información privada, reputación y refinamientos",
+   "lede": "El último capítulo aplica el equilibrio bayesiano perfecto a tres problemas y luego lo refina. Primero, los juegos de «hablar barato» (cheap talk): mensajes sin costo que solo informan si los intereses están lo bastante alineados. Segundo, la negociación entre sindicato y empresa cuando el sindicato no conoce la ganancia de la empresa: las huelgas aparecen como forma de filtrar información. Tercero, la reputación: una pequeña probabilidad de que el otro sea cooperador incondicional basta para sostener la cooperación en un dilema del prisionero finito. Por último, Gibbons presenta refinamientos que eliminan equilibrios con creencias poco razonables, como el criterio intuitivo.",
+   "centralIdea": "La información privada explica fenómenos que la información completa no explica: comunicación parcial, huelgas, cooperación en juegos finitos. Los refinamientos exigen que las creencias fuera del equilibrio sean razonables, lo que reduce mucho los equilibrios posibles.",
+   "centralNote": "El capítulo termina la secuencia del libro: Nash → perfecto en subjuegos → bayesiano de Nash → bayesiano perfecto → refinamientos.",
+   "simple": [
+    "Si un colega te avisa «cuidado con ese bus», le crees aunque decirlo no le cueste nada, porque ambos quieren que no te atropellen. Si un vendedor te dice «este carro está perfecto», le crees menos, porque sus intereses y los tuyos difieren.",
+    "Gibbons muestra cuándo hablar sirve, por qué hay huelgas aunque sean costosas para todos, por qué la gente coopera aunque sepa que la relación termina, y cómo descartar interpretaciones absurdas de las señales."
+   ],
+   "rules": [
+    {
+     "label": "Hablar barato",
+     "text": "Mensajes sin costo, no vinculantes y no verificables. Pueden informar solo si las preferencias del emisor y el receptor están suficientemente alineadas.",
+     "note": "Siempre existe un equilibrio de balbuceo, en el que los mensajes no informan nada."
+    },
+    {
+     "label": "Requisito de señales 5",
+     "text": "Si la información fuera del equilibrio permite, la creencia del receptor debe dar probabilidad cero a tipos para los que ese mensaje está dominado.",
+     "note": "No atribuyas un mensaje a quien nunca le convendría enviarlo."
+    },
+    {
+     "label": "Requisito de señales 6 (criterio intuitivo)",
+     "text": "Si un mensaje está dominado en equilibrio para un tipo (le da menos que su pago de equilibrio sin importar la respuesta), el receptor no debe atribuírselo a ese tipo.",
+     "note": "Es inducción hacia adelante: interpretar una desviación preguntando quién podría ganar con ella."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cuándo hablar sirve: los juegos de cheap talk",
+     "story": "En el modelo de Crawford y Sobel, el emisor conoce un estado t entre 0 y 1 y envía un mensaje; el receptor elige una acción. Ambos quieren que la acción se acerque al estado, pero el emisor la quiere un poco más alta: tiene un sesgo b. Si b es grande, ningún mensaje es creíble y solo existe el equilibrio de balbuceo. Si b es pequeño, hay equilibrios de partición: el emisor dice en qué intervalo está t (por ejemplo, «bajo» o «alto»), y el receptor elige el punto medio del intervalo. Cuanto menor es b, más intervalos se pueden comunicar. Gibbons menciona aplicaciones: los anuncios de la Reserva Federal (informativos pero imprecisos) y las amenazas de veto presidencial.",
+     "simple": "Las palabras gratis informan si quien habla quiere más o menos lo mismo que tú. Cuanto más difieren los intereses, más vaga es la información útil.",
+     "lesson": "La comunicación sin costo es creíble solo en la medida en que los intereses estén alineados; con conflicto, solo puede ser gruesa.",
+     "life": "Si quieres reportes honestos y precisos del equipo, alinea sus incentivos con los tuyos. Si cada estimación «optimista» se premia, recibirás estimaciones infladas o vagas.",
+     "crossRef": "Supercommunicators: la confianza hace que la conversación informe; Never Split the Difference.",
+     "diagram": {
+      "type": "table",
+      "caption": "Cheap talk de Crawford y Sobel con estado uniforme en [0, 1] y sesgo b",
+      "headers": [
+       "Sesgo del emisor",
+       "Equilibrio más informativo",
+       "Qué se comunica"
+      ],
+      "rows": [
+       [
+        "b ≥ 1/4",
+        "Balbuceo",
+        "Nada"
+       ],
+       [
+        "1/12 ≤ b < 1/4",
+        "Dos intervalos",
+        "Si el estado es «bajo» o «alto»"
+       ],
+       [
+        "b menor",
+        "Más intervalos",
+        "Información más precisa"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Negociación con información privada: las huelgas como filtro",
+     "story": "Un sindicato negocia con una empresa cuya ganancia π solo ella conoce; el sindicato cree que es uniforme entre 0 y un máximo. Hay dos periodos: el sindicato ofrece un salario; si la empresa lo rechaza, hay huelga y se negocia una segunda vez, con menos valor por la espera. Gibbons muestra el único equilibrio bayesiano perfecto: las empresas de ganancia alta aceptan la primera oferta; las de ganancia baja la rechazan. Tras el rechazo, el sindicato actualiza: ahora sabe que la ganancia es baja y ofrece un salario menor. Las huelgas son el mecanismo por el que el sindicato descubre el tipo de la empresa.",
+     "simple": "Si no sabes cuánto puede pagar el otro, empiezas pidiendo alto. Si te dicen que no, aprendes que puede pagar menos y bajas tu pedido.",
+     "lesson": "Con información asimétrica, los retrasos y los conflictos costosos pueden ser equilibrio: son la forma de revelar información.",
+     "life": "Si una negociación se alarga, quizá es porque una parte necesita aprender algo de la otra. Compartir información verificable antes puede ahorrar el costo de la «huelga».",
+     "crossRef": "Getting to Yes: compartir intereses para no negociar a ciegas."
+    },
+    {
+     "title": "Reputación en el dilema del prisionero finito",
+     "story": "En el capítulo 5, el dilema del prisionero repetido un número finito de veces tenía un único resultado: traicionar siempre. Kreps, Milgrom, Roberts y Wilson cambian un supuesto: con probabilidad p, un jugador no es racional sino que juega ojo por ojo. Gibbons analiza una versión de tres periodos. Si p es suficientemente alto, el jugador racional imita a ojo por ojo al principio para conservar la reputación, y el otro coopera esperando reciprocidad. La cooperación dura hasta cerca del final. En juegos largos, basta con un p pequeño.",
+     "simple": "Si existe la posibilidad de que el otro sea un cooperador sincero, a los racionales también les conviene cooperar para no perder esa reputación.",
+     "lesson": "Una pequeña duda sobre el tipo del otro puede sostener la cooperación incluso con fecha final conocida.",
+     "life": "Ser conocido como alguien que coopera de verdad y responde a la traición es un activo: hace que los demás cooperen contigo incluso en relaciones cortas.",
+     "crossRef": "Evolution of Cooperation: ojo por ojo; Gibbons, cap. 5."
+    },
+    {
+     "title": "Demasiados equilibrios en los juegos de señales",
+     "story": "En el modelo de Spence hay muchísimos equilibrios bayesianos perfectos: agrupadores, separadores e híbridos. Muchos se apoyan en creencias fuera del equilibrio que no tienen sentido, por ejemplo, creer que quien estudia más de lo esperado es de baja capacidad aunque a un trabajador de baja capacidad nunca le convendría hacerlo. Gibbons presenta dos requisitos adicionales: el receptor no debe atribuir un mensaje a un tipo para el que ese mensaje está dominado (requisito 5), ni a un tipo para el que está dominado comparado con su pago de equilibrio (requisito 6, el criterio intuitivo de Cho y Kreps).",
+     "simple": "Si alguien hace algo que solo tendría sentido para un tipo de persona, debes concluir que es ese tipo.",
+     "lesson": "Exigir creencias razonables fuera del equilibrio elimina equilibrios absurdos.",
+     "life": "Si un miembro del equipo hace un esfuerzo extra que solo haría alguien muy comprometido, interprétalo así, no con sospecha sin fundamento."
+    },
+    {
+     "title": "La inducción hacia adelante y el resultado de Riley",
+     "story": "El criterio intuitivo usa inducción hacia adelante: para interpretar una desviación, el receptor se pregunta si el comportamiento pasado del emisor pudo ser racional, mientras que la inducción hacia atrás supone que el comportamiento futuro lo será. Aplicado al modelo de Spence (caso con envidia), elimina todos los equilibrios menos uno: el separador en el que el trabajador de baja capacidad elige su educación de información completa y el de alta elige justo la educación necesaria para que al de baja ya no le convenga imitarlo. Es el resultado de Riley, el separador menos costoso.",
+     "simple": "Al final queda un solo equilibrio razonable: los buenos invierten en la señal lo justo para que a los demás no les convenga copiarla.",
+     "lesson": "Con creencias razonables, la señal óptima es la mínima que separa a los tipos.",
+     "life": "Al exigir pruebas de capacidad (exámenes, períodos de prueba), pide lo mínimo que distinga a los buenos; más que eso es desperdicio.",
+     "crossRef": "Gibbons, cap. 8: modelo de Spence."
+    },
+    {
+     "title": "El mapa completo del libro",
+     "story": "Gibbons cierra con una secuencia: el equilibrio de Nash para juegos estáticos con información completa; la perfección en subjuegos para juegos dinámicos con información completa; el equilibrio bayesiano de Nash para juegos estáticos con información incompleta; y el equilibrio bayesiano perfecto, con sus refinamientos, para juegos dinámicos con información incompleta. Cada concepto refuerza al anterior para eliminar predicciones poco razonables, y todos comparten la misma idea: cada jugador hace lo mejor que puede dado lo que cree sobre los demás.",
+     "simple": "Todo el libro es la misma idea aplicada a juegos cada vez más complejos: haz lo mejor posible según lo que crees que harán los demás.",
+     "lesson": "Los cuatro conceptos de equilibrio forman una escalera: cada uno añade un requisito de racionalidad.",
+     "life": "Ante cualquier situación estratégica, pregúntate: ¿deciden a la vez o por turnos? ¿Todos saben lo mismo? Con eso sabes qué herramienta usar.",
+     "crossRef": "Osborne y Bonanno: la misma escalera de conceptos.",
+     "diagram": {
+      "type": "table",
+      "caption": "Los cuatro conceptos de equilibrio de Gibbons",
+      "headers": [
+       "Tipo de juego",
+       "Información completa",
+       "Información incompleta"
+      ],
+      "rows": [
+       [
+        "Estático",
+        "Equilibrio de Nash",
+        "Equilibrio bayesiano de Nash"
+       ],
+       [
+        "Dinámico",
+        "Equilibrio perfecto en subjuegos",
+        "Equilibrio bayesiano perfecto"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Alinea incentivos para oír la verdad",
+     "text": "La comunicación honesta depende de intereses comunes."
+    },
+    {
+     "title": "Comparte información verificable",
+     "text": "Evita que la negociación se alargue para descubrir lo que podrías mostrar."
+    },
+    {
+     "title": "Construye reputación de cooperador",
+     "text": "Atrae cooperación incluso en relaciones cortas."
+    },
+    {
+     "title": "Interpreta con lógica",
+     "text": "Atribuye cada acción a quien de verdad le conviene hacerla."
+    },
+    {
+     "title": "Pide la prueba mínima",
+     "text": "Exigir más de lo que separa a los buenos es desperdicio."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cheap talk",
+     "text": "Hablar informa si los intereses coinciden."
+    },
+    {
+     "title": "Huelgas",
+     "text": "El conflicto puede revelar información."
+    },
+    {
+     "title": "Reputación",
+     "text": "Una pequeña duda sostiene la cooperación."
+    },
+    {
+     "title": "Refinamientos",
+     "text": "Las creencias fuera del equilibrio deben ser razonables."
+    },
+    {
+     "title": "Escalera",
+     "text": "Cuatro equilibrios, una sola idea."
+    }
+   ],
+   "keyTerms": [
+    "cheap-talk",
+    "criterio-intuitivo",
+    "induccion-hacia-adelante",
+    "reputacion",
+    "equilibrio-bayesiano-perfecto",
+    "ojo-por-ojo"
+   ],
+   "exercises": [
+    {
+     "id": "gibbons-game-theory-c09-e1",
+     "statement": "En el modelo de Crawford y Sobel con estado t uniforme en [0, 1], el receptor elige y y su pago es −(y − t)², y el del emisor −(y − t − b)². Con un equilibrio de dos intervalos [0, x) y [x, 1], el receptor elige el punto medio de cada intervalo. Encuentra x en función de b y la condición para que exista.",
+     "solution": [
+      "Si el emisor dice «bajo», el receptor elige y₁ = x/2; si dice «alto», elige y₂ = (x + 1)/2.",
+      "El tipo frontera t = x debe estar indiferente entre ambos mensajes: su punto ideal x + b debe estar a igual distancia de y₁ y de y₂, es decir, x + b = (y₁ + y₂)/2.",
+      "(y₁ + y₂)/2 = (x/2 + (x + 1)/2)/2 = (2x + 1)/4.",
+      "Entonces x + b = (2x + 1)/4, de donde 4x + 4b = 2x + 1 y x = (1 − 4b)/2.",
+      "Para que exista, x > 0, es decir, b < 1/4.",
+      "Ejemplo: con b = 0,1, x = 0,3. El emisor dice «bajo» si t < 0,3 y el receptor elige 0,15; si dice «alto», elige 0,65. El intervalo bajo es más corto porque el emisor tiende a exagerar hacia arriba."
+     ],
+     "source": "Basado en la sección 4.3.A del libro (resuelto paso a paso)"
+    },
+    {
+     "id": "gibbons-game-theory-c09-e2",
+     "statement": "En el modelo de señales del ejercicio 2 del capítulo anterior (alta capacidad: productividad 2, costo del título 0,4; baja: productividad 1, costo 1,2; probabilidad 0,5 cada una), el equilibrio agrupador sin título se sostenía con la creencia de que quien obtiene un título es de baja capacidad. ¿Sobrevive ese equilibrio al criterio intuitivo?",
+     "solution": [
+      "En el equilibrio agrupador, ambos tipos ganan 1,5.",
+      "Para el tipo bajo, obtener el título da como máximo 2 − 1,2 = 0,8 (si lo creyeran de alta), que es menor que 1,5. El título está dominado en equilibrio para el tipo bajo.",
+      "Para el tipo alto, obtener el título da como máximo 2 − 0,4 = 1,6, mayor que 1,5. No está dominado para él.",
+      "El criterio intuitivo exige que el receptor no atribuya el título al tipo bajo: debe creer que quien lo obtiene es de alta y pagar 2.",
+      "Con esa creencia, el tipo alto gana 1,6 > 1,5 obteniendo el título, así que se desvía. El equilibrio agrupador no sobrevive al criterio intuitivo.",
+      "Solo sobrevive el equilibrio separador del capítulo anterior."
+     ],
+     "source": "Ejercicio de práctica basado en la sección 4.4"
+    }
+   ]
+  }
+ ]
+}

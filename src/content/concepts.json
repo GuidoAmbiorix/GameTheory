@@ -82,6 +82,12 @@
   "definition": "Amenaza que se compromete a castigar solo con cierta probabilidad, o a una fracción del castigo máximo. Sirve para achicar una amenaza demasiado grande cuando existe riesgo de que falle o se cumpla por accidente."
  },
  {
+  "slug": "amenaza-no-creible",
+  "term": "Amenaza no creíble",
+  "english": "Non-credible threat",
+  "definition": "Amenaza que a quien la hace no le convendría cumplir cuando llegue el momento. La inducción hacia atrás y el equilibrio perfecto en subjuegos la descartan."
+ },
+ {
   "slug": "amenaza-probabilistica",
   "term": "Amenaza probabilística",
   "english": "Probabilistic threat",
@@ -597,6 +603,12 @@
   "term": "Creencia común",
   "english": "Common belief",
   "definition": "Todos creen E, todos creen que todos creen E, y así infinitamente. A diferencia del conocimiento común, puede referirse a algo falso."
+ },
+ {
+  "slug": "criterio-intuitivo",
+  "term": "Criterio intuitivo",
+  "english": "Intuitive criterion",
+  "definition": "Refinamiento de Cho y Kreps: el receptor no debe atribuir un mensaje fuera del equilibrio a un tipo para el que ese mensaje da menos que su pago de equilibrio, cualquiera que sea la respuesta."
  },
  {
   "slug": "curva-de-mejor-respuesta",
@@ -1318,6 +1330,12 @@
   "definition": "Conflicto en el que los adversarios respetan límites (de armas, territorio o blancos) para evitar la destrucción total; esos límites suelen ser tácitos y cualitativos."
  },
  {
+  "slug": "cheap-talk",
+  "term": "Hablar barato (cheap talk)",
+  "english": "Cheap talk",
+  "definition": "Mensajes sin costo, no vinculantes y no verificables. Solo transmiten información si los intereses del emisor y del receptor están suficientemente alineados; con más conflicto, la información es más gruesa o nula."
+ },
+ {
   "slug": "handicap",
   "term": "Hándicap",
   "definition": "El punto de partida distinto de cada lado, dado por su alternativa fuera de la mesa."
@@ -1419,6 +1437,12 @@
   "term": "Inducción científica",
   "english": "Scientific induction",
   "definition": "Ciclo de aprendizaje de hipótesis, datos, anomalía y nueva hipótesis, que va reemplazando la idea original por muchas ideas mejor ajustadas a la realidad."
+ },
+ {
+  "slug": "induccion-hacia-adelante",
+  "term": "Inducción hacia adelante",
+  "english": "Forward induction",
+  "definition": "Interpretar una desviación preguntando si el comportamiento pasado del jugador pudo ser racional, es decir, a qué tipo le convendría haberla hecho."
  },
  {
   "slug": "inercia-cultural",
@@ -2349,6 +2373,12 @@
   "definition": "En un equilibrio mixto, cada jugador mezcla en proporciones que dejan al rival indiferente entre las acciones que este usa. Por eso tus probabilidades se calculan con los pagos del otro."
  },
  {
+  "slug": "principio-de-revelacion",
+  "term": "Principio de revelación",
+  "english": "Revelation principle",
+  "definition": "Todo equilibrio bayesiano de cualquier juego puede reproducirse con un mecanismo directo en el que a cada jugador le conviene reportar su tipo verdadero. Simplifica el diseño de mecanismos."
+ },
+ {
   "slug": "prior-comun",
   "term": "Prior común",
   "english": "Common prior",
@@ -2859,6 +2889,12 @@
   "definition": "Un comprador y muchos vendedores; gana quien cobra menos."
  },
  {
+  "slug": "subasta-de-primer-precio",
+  "term": "Subasta de primer precio",
+  "english": "First-price auction",
+  "definition": "Subasta en sobre cerrado en la que gana la oferta más alta y el ganador paga lo que ofreció. En equilibrio, los postores ofrecen menos que su valoración (con dos postores uniformes, la mitad)."
+ },
+ {
   "slug": "subasta-de-segundo-precio",
   "term": "Subasta de segundo precio",
   "english": "Second-price auction (Vickrey auction)",
@@ -2998,6 +3034,12 @@
   "term": "Tipo de jugador",
   "english": "Player type",
   "definition": "Las características privadas de un jugador (sus preferencias, su paciencia, su orgullo) que el otro no ve directamente. En juegos con información incompleta, hay que estimar el tipo del rival antes de elegir estrategia."
+ },
+ {
+  "slug": "torneo-de-incentivos",
+  "term": "Torneo de incentivos",
+  "english": "Tournament (incentive)",
+  "definition": "Esquema en el que el premio depende de la posición relativa (por ejemplo, el ascenso para quien más produzca). Induce más esfuerzo cuanto mayor es el premio y menor el ruido en la medición."
  },
  {
   "slug": "torneo-por-computadora",
