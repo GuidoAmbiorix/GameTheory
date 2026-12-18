@@ -53,6 +53,12 @@
   "definition": "Quien negocia por ti sin autoridad para ceder, sea una persona o una máquina."
  },
  {
+  "slug": "agregacion-de-informacion",
+  "term": "Agregación de información",
+  "english": "Information aggregation",
+  "definition": "Combinar la información dispersa entre muchas personas en un solo juicio, mediante promedios, mercados de predicción o discusión estructurada. Funciona mejor cuanto más diversa e independiente es la información."
+ },
+ {
   "slug": "aleatorizacion-coordinada",
   "term": "Aleatorización coordinada",
   "definition": "Usar una señal que ambos ven (como la lluvia) para repartirse los equilibrios sin chocar."
@@ -218,6 +224,12 @@
   "definition": "Best Alternative to a Negotiated Agreement: lo mejor que obtienes si no llegas a un acuerdo con esta contraparte. Tu plan B."
  },
  {
+  "slug": "beta-perpetua",
+  "term": "Beta perpetua",
+  "english": "Perpetual beta",
+  "definition": "Actitud de considerarse siempre una versión en mejora: compromiso constante con actualizar las creencias y perfeccionar el método. Según Tetlock, predice el éxito como pronosticador unas tres veces más que la inteligencia."
+ },
+ {
   "slug": "bien-privado",
   "term": "Bien privado",
   "english": "Private good",
@@ -349,6 +361,12 @@
   "term": "Coherencia estratégica",
   "english": "Coherence",
   "definition": "Que las políticas y acciones de una organización estén coordinadas por diseño y se refuercen mutuamente. Para Rumelt es una fuente de poder en sí misma."
+ },
+ {
+  "slug": "colaboracion-adversarial",
+  "term": "Colaboración adversarial",
+  "english": "Adversarial collaboration",
+  "definition": "Acuerdo entre personas con posiciones opuestas para definir juntas preguntas y predicciones medibles que permitan resolver su desacuerdo con evidencia."
  },
  {
   "slug": "colusion",
@@ -724,6 +742,12 @@
   "definition": "Algo conviene más mientras más gente lo usa, así que el que va adelante sigue adelante."
  },
  {
+  "slug": "efecto-dilucion",
+  "term": "Efecto de dilución",
+  "english": "Dilution effect",
+  "definition": "Debilitamiento de un juicio cuando a la información relevante se le agrega información irrelevante: la gente se vuelve menos segura de conclusiones que antes sostenía con razón."
+ },
+ {
   "slug": "efecto-umbral",
   "term": "Efecto de umbral",
   "english": "Threshold effect",
@@ -752,6 +776,12 @@
   "term": "Efecto manada",
   "english": "Social herding",
   "definition": "Tendencia a imitar lo que hacen los demás suponiendo que alguno sabe algo que uno no sabe. Si todos lo hacen, nadie está mirando los fundamentos y el grupo entero puede equivocarse."
+ },
+ {
+  "slug": "efecto-mariposa",
+  "term": "Efecto mariposa",
+  "english": "Butterfly effect",
+  "definition": "En sistemas complejos, cambios minúsculos en las condiciones iniciales pueden producir diferencias enormes en el resultado, lo que limita la previsión a largo plazo."
  },
  {
   "slug": "efecto-trinquete",
@@ -1032,6 +1062,12 @@
   "definition": "Tecnología o formato que se vuelve la norma porque todos lo adoptan, no por una ley. Quien lo controla puede beneficiarse de las externalidades de red."
  },
  {
+  "slug": "estimacion-de-fermi",
+  "term": "Estimación de Fermi",
+  "english": "Fermi estimation",
+  "definition": "Técnica para estimar una cantidad difícil descomponiéndola en factores más fáciles de estimar y multiplicándolos. Los errores de cada factor tienden a compensarse."
+ },
+ {
   "slug": "estrategia",
   "term": "Estrategia",
   "english": "Strategy",
@@ -1264,6 +1300,12 @@
   "definition": "Gráfica de la ganancia acumulada de productos, tiendas o segmentos ordenados de mejor a peor. Si sube y luego baja, revela subsidios cruzados entre unidades."
  },
  {
+  "slug": "granularidad-probabilistica",
+  "term": "Granularidad probabilística",
+  "english": "Probabilistic granularity",
+  "definition": "Capacidad de distinguir entre probabilidades cercanas (como 60% y 65%). En los torneos de Tetlock, una mayor granularidad se asoció con mayor precisión."
+ },
+ {
   "slug": "guerra-de-desgaste",
   "term": "Guerra de desgaste",
   "english": "War of attrition",
@@ -1296,6 +1338,12 @@
   "slug": "huelga-virtual",
   "term": "Huelga virtual",
   "definition": "Se sigue trabajando, pero trabajadores y empresa renuncian a sus ingresos mientras dura el conflicto."
+ },
+ {
+  "slug": "humildad-intelectual",
+  "term": "Humildad intelectual",
+  "english": "Intellectual humility",
+  "definition": "Reconocer los límites de lo que uno sabe y lo difícil que es conocer la realidad, sin que eso implique falta de confianza en la propia capacidad."
  },
  {
   "slug": "identificacion-de-la-estrategia",
@@ -1425,6 +1473,12 @@
   "term": "Información privilegiada",
   "english": "Privileged information",
   "definition": "Conocimiento que tiene una organización y no sus rivales, generado legítimamente al operar: sobre sus clientes, productos y procesos."
+ },
+ {
+  "slug": "insensibilidad-al-alcance",
+  "term": "Insensibilidad al alcance",
+  "english": "Scope insensitivity",
+  "definition": "Sesgo por el que no ajustamos nuestro juicio a la magnitud o el plazo de lo que se pregunta, por ejemplo dar la misma probabilidad a que algo ocurra en tres meses que en seis."
  },
  {
   "slug": "integracion-vertical",
@@ -1694,6 +1748,12 @@
   "definition": "Ganar una subasta porque fuiste quien más sobrevaloró el objeto."
  },
  {
+  "slug": "mando-por-mision",
+  "term": "Mando por misión",
+  "english": "Mission command (Auftragstaktik)",
+  "definition": "Principio de liderazgo de Moltke: el superior comunica el objetivo y la intención, pero deja a los subordinados decidir cómo lograrlo según la situación local."
+ },
+ {
   "slug": "manipulacion-de-distritos",
   "term": "Manipulación de distritos",
   "english": "Gerrymandering",
@@ -1762,6 +1822,12 @@
   "term": "Memoria perfecta",
   "english": "Perfect recall",
   "definition": "Propiedad de un juego en el que ningún jugador olvida lo que sabía ni las acciones que él mismo tomó antes."
+ },
+ {
+  "slug": "mente-activamente-abierta",
+  "term": "Mente activamente abierta",
+  "english": "Active open-mindedness",
+  "definition": "Concepto de Jonathan Baron: buscar activamente evidencia y opiniones contrarias a las propias, y considerar el cambio de opinión como fortaleza, no debilidad."
  },
  {
   "slug": "mercado-de-prediccion",
@@ -2114,6 +2180,12 @@
   "definition": "Sentir que tu decisión influye en la del otro aunque no pueda verla."
  },
  {
+  "slug": "pensamiento-de-grupo",
+  "term": "Pensamiento de grupo",
+  "english": "Groupthink",
+  "definition": "Fenómeno descrito por Irving Janis en el que un grupo cohesionado suprime las dudas y el desacuerdo para mantener la armonía, y termina tomando decisiones malas con excesiva confianza."
+ },
+ {
   "slug": "pensamiento-estrategico",
   "term": "Pensamiento estratégico",
   "definition": "Decidir cómo usar tus habilidades sabiendo que otros también deciden y reaccionan."
@@ -2361,6 +2433,12 @@
   "definition": "Tendencia a considerar correcta una conducta en la medida en que vemos a otros hacerla. Es más fuerte cuando hay incertidumbre y cuando los otros se parecen a nosotros."
  },
  {
+  "slug": "puntaje-de-brier",
+  "term": "Puntaje de Brier",
+  "english": "Brier score",
+  "definition": "Medida de la precisión de pronósticos probabilísticos: la distancia cuadrática entre la probabilidad dada y lo que ocurrió. Cero es perfecto; menos es mejor. Castiga con fuerza la sobreconfianza."
+ },
+ {
   "slug": "punto-de-inflexion",
   "term": "Punto de inflexión",
   "english": "Tipping point",
@@ -2486,6 +2564,12 @@
   "definition": "Lograr que el otro confirme el mismo acuerdo tres veces en la misma conversación, por caminos distintos (acuerdo, resumen, pregunta de implementación), para distinguir un sí real de uno falso."
  },
  {
+  "slug": "regresion-a-la-media",
+  "term": "Regresión a la media",
+  "english": "Regression to the mean",
+  "definition": "Tendencia de los resultados extremos a acercarse al promedio en la siguiente medición cuando hay un componente de azar. Cuanto más regresan, más pesa la suerte frente a la habilidad."
+ },
+ {
   "slug": "rehenes",
   "term": "Rehenes (como garantía)",
   "english": "Hostages",
@@ -2598,6 +2682,12 @@
   "definition": "Argumento que muestra que el primer jugador puede ganar copiando de antemano lo que haría el segundo."
  },
  {
+  "slug": "sabiduria-de-la-multitud",
+  "term": "Sabiduría de la multitud",
+  "english": "Wisdom of crowds",
+  "definition": "Fenómeno por el que el promedio de muchas estimaciones independientes suele acercarse más a la verdad que la mayoría de las estimaciones individuales, porque los errores se cancelan."
+ },
+ {
   "slug": "salario-de-eficiencia",
   "term": "Salario de eficiencia",
   "definition": "Sueldo por encima del mercado para que perder el empleo duela y no convenga vaguear."
@@ -2673,6 +2763,12 @@
   "term": "Sesgo del statu quo",
   "english": "Status quo bias",
   "definition": "Preferencia por dejar las cosas como están, aunque el cambio sea conveniente. Hace que las reformas bruscas generen resistencia y que convenga introducir lo nuevo con apariencia de continuidad."
+ },
+ {
+  "slug": "sesgo-retrospectivo",
+  "term": "Sesgo retrospectivo",
+  "english": "Hindsight bias",
+  "definition": "Tendencia a creer, después de conocer un resultado, que lo habíamos previsto o que era más predecible de lo que era. Distorsiona el aprendizaje porque recordamos mal lo que pensábamos antes."
  },
  {
   "slug": "sesgos-de-pronostico",
@@ -2804,6 +2900,18 @@
   "definition": "Juego en el que lo que gana uno lo pierde el otro."
  },
  {
+  "slug": "superpronosticador",
+  "term": "Superpronosticador",
+  "english": "Superforecaster",
+  "definition": "Persona que, en los torneos de Tetlock, pronostica de forma consistentemente mejor que los demás. Su ventaja viene de su forma de pensar: abierta, numérica, autocrítica y dispuesta a actualizar."
+ },
+ {
+  "slug": "sustitucion-de-atributos",
+  "term": "Sustitución de atributos",
+  "english": "Attribute substitution",
+  "definition": "Atajo mental por el que, ante una pregunta difícil, respondemos sin darnos cuenta otra más fácil (por ejemplo, «¿es probable?» por «¿lo recuerdo fácilmente?»)."
+ },
+ {
   "slug": "tabla-de-pagos",
   "term": "Tabla de pagos",
   "english": "Payoff matrix",
@@ -2819,6 +2927,12 @@
   "slug": "tareas-sustitutas-y-complementarias",
   "term": "Tareas sustitutas y complementarias",
   "definition": "Sustitutas: esforzarse en una perjudica la otra. Complementarias: esforzarse en una ayuda a la otra."
+ },
+ {
+  "slug": "tasa-base",
+  "term": "Tasa base",
+  "english": "Base rate",
+  "definition": "Frecuencia con que algo ocurre en casos parecidos. Es el mejor punto de partida para una estimación (la visión desde fuera), antes de ajustar por los detalles del caso."
  },
  {
   "slug": "ataque-sorpresa",
@@ -3067,5 +3181,11 @@
   "term": "Zona de posible acuerdo (ZOPA)",
   "english": "Zone of Possible Agreement",
   "definition": "Rango de precios entre el mínimo que acepta el vendedor y el máximo que paga el comprador. Si no se cruzan, no hay acuerdo posible."
+ },
+ {
+  "slug": "zorro-y-erizo",
+  "term": "Zorro y erizo",
+  "english": "Fox and hedgehog",
+  "definition": "Estilos de pensamiento según Tetlock: el erizo explica todo con una gran idea; el zorro combina muchas perspectivas y matices. Los zorros pronostican mejor."
  }
 ]

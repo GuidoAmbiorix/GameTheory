@@ -1,0 +1,1607 @@
+{
+ "slug": "superforecasting",
+ "title": "Superforecasting",
+ "titleEs": "Superpronosticadores",
+ "author": "Philip E. Tetlock y Dan Gardner",
+ "year": 2015,
+ "intro": "Tetlock midió durante años las predicciones de miles de personas y encontró un grupo que pronosticaba mejor que analistas con información secreta. El libro explica qué hacen distinto: descomponer problemas, partir de la tasa base, actualizar con cada dato y medir su acierto.",
+ "whyItMatters": "Toda estrategia depende de prever qué harán los demás y qué pasará. Aquí aprendes a hacerlo con números, humildad y método, la versión práctica de la actualización bayesiana.",
+ "level": 1,
+ "order": 4,
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Un escéptico optimista",
+   "lede": "Todos pronosticamos: al cambiar de trabajo, invertir o lanzar un producto decidimos según lo que esperamos del futuro. Tetlock presenta su postura: escéptico, porque hay límites reales a lo que se puede prever y los expertos famosos suelen fallar; optimista, porque la previsión es una habilidad real que se puede medir y mejorar. Lo demuestra con el Good Judgment Project, su equipo de voluntarios que en un torneo de la agencia de inteligencia IARPA superó por 60% y 78% al grupo de control e incluso a analistas con información clasificada.",
+   "centralIdea": "Pronosticar es una habilidad real y medible: hay límites a lo predecible, pero algunas personas lo hacen mucho mejor que otras, y su forma de pensar se puede aprender.",
+   "centralNote": "En teoría de juegos: toda decisión estratégica depende de creencias sobre el futuro y sobre los demás; pronosticar bien es formarse creencias calibradas.",
+   "simple": [
+    "Piensa en el colmado que tiene que decidir cuántos panes pedir para el fin de semana. Si pide de más, pierde; si pide de menos, también. El dueño que lleva la cuenta de cuánto vendió cada sábado y ajusta según el clima y los pagos de quincena acierta mucho más que el que «siente» cuánto pedir.",
+    "Tetlock dice que el futuro no es totalmente predecible ni totalmente impredecible: hay cosas que se pueden prever bastante bien a corto plazo, y la gente que piensa con método, mide y corrige lo hace mucho mejor que los «expertos» que solo opinan."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tom Friedman y Bill Flack",
+     "story": "Tom Friedman, columnista del New York Times, aconseja a presidentes y habla en Davos, pero nadie mide si sus predicciones aciertan. Bill Flack, un jubilado de Nebraska que trabajó en el Departamento de Agricultura y es aficionado a observar aves, pronostica temas internacionales como voluntario. A diferencia de Friedman, su acierto sí se mide, y está entre los mejores del mundo. Tetlock muestra la paradoja: valoramos a los pronosticadores por su fama y su relato, no por su precisión comprobada.",
+     "simple": "Escuchamos a los que hablan con más seguridad y fama, no a los que demostraron acertar.",
+     "lesson": "La precisión de un pronóstico debe medirse; si no se mide, no se sabe quién pronostica bien.",
+     "life": "Antes de seguir el consejo de un «experto» en tecnología o mercado, pregunta qué predijo antes y si acertó.",
+     "crossRef": "Thinking in Bets, cap. 1: separar el resultado de la calidad del juicio."
+    },
+    {
+     "title": "El chimpancé con dardos",
+     "story": "En un estudio de casi veinte años, Tetlock pidió a cerca de 300 expertos miles de pronósticos sobre política y economía. El resultado más citado fue que el experto promedio acertaba más o menos como un chimpancé lanzando dardos. Pero Tetlock aclara que eso es una caricatura: había dos grupos. Unos, con una gran idea que aplicaban a todo, lo hacían peor que el azar; otros, más modestos y pragmáticos, tenían una habilidad real, aunque modesta.",
+     "simple": "No es que nadie pueda predecir; es que algunos expertos predicen muy mal y otros bastante bien.",
+     "lesson": "La conclusión no es que pronosticar sea inútil, sino que la forma de pensar determina la calidad del pronóstico.",
+     "life": "Desconfía de quien explica todo con una sola teoría («todo es por X»). Busca a quien dice «depende» y explica de qué depende.",
+     "crossRef": "Cap. 3: zorros y erizos."
+    },
+    {
+     "title": "Relojes y nubes: el efecto mariposa",
+     "story": "El 17 de diciembre de 2010, la policía humilló a Mohamed Bouazizi, vendedor ambulante tunecino; él se prendió fuego y su muerte desató la Primavera Árabe, que derribó a Ben Alí y a Mubarak. Nadie pudo predecirlo. Edward Lorenz descubrió que pequeños cambios en un modelo del clima producen grandes diferencias: el efecto mariposa. El filósofo Karl Popper distinguió entre fenómenos tipo reloj, predecibles, y tipo nube, impredecibles. Tetlock dice que la realidad mezcla ambos: el clima se predice bien a unos días y mal a dos semanas; una aseguradora de vida predice bien cuánta gente morirá, aunque no quién.",
+     "simple": "Algunas cosas se pueden prever (la salida del sol), otras no (una revolución), y la mayoría están en medio.",
+     "lesson": "La previsibilidad depende de qué, con cuánta anticipación y bajo qué circunstancias.",
+     "life": "En planificación, distingue lo predecible (velocidad promedio del equipo, estacionalidad) de lo impredecible (cambios del mercado) y usa márgenes distintos para cada uno.",
+     "crossRef": "Movimientos de la naturaleza en teoría de juegos: hay estados del mundo cuya probabilidad se puede estimar y otros con incertidumbre radical."
+    },
+    {
+     "title": "Pronosticar sin medir es medicina sin pruebas",
+     "story": "Tetlock compara el pronóstico actual con la medicina antes de los ensayos clínicos: había teorías, autoridades y relatos convincentes, pero nadie medía si los tratamientos funcionaban. Los pronósticos se hacen con palabras vagas, sin fecha ni probabilidad, y nunca se revisan. Sin medición no hay mejora. Su propuesta es simple: medir con rigor quién acierta y qué métodos funcionan.",
+     "simple": "Si nadie comprueba si los pronósticos acertaron, nadie aprende a pronosticar mejor.",
+     "lesson": "El progreso en el pronóstico requiere medición, como la medicina requirió ensayos clínicos.",
+     "life": "Registra las estimaciones del equipo (fechas, uso esperado de una función) y revísalas al final. Sin ese registro, nadie mejora.",
+     "crossRef": "Cap. 3: cómo medir con el puntaje de Brier."
+    },
+    {
+     "title": "El Good Judgment Project",
+     "story": "Tras los fracasos de inteligencia sobre las armas de destrucción masiva en Irak, la agencia IARPA, que financia investigación para la inteligencia de Estados Unidos, organizó un torneo entre cinco equipos científicos. De septiembre de 2011 a junio de 2015 debían pronosticar cada día cerca de 500 preguntas sobre asuntos mundiales, con plazos de uno a doce meses. El equipo de Tetlock, el Good Judgment Project, reunió más de un millón de juicios de miles de voluntarios. En el primer año superó al grupo de control en 60%, en el segundo en 78%, y venció a Michigan y al MIT; IARPA terminó descartando a los demás equipos.",
+     "simple": "Voluntarios comunes, bien organizados y medidos, le ganaron a profesionales con información secreta.",
+     "lesson": "La previsión es real, y la forma de pensar importa más que el acceso a información privilegiada.",
+     "life": "No necesitas información secreta para estimar bien; necesitas método, práctica y retroalimentación.",
+     "crossRef": "Cap. 4: los superpronosticadores."
+    },
+    {
+     "title": "Los superpronosticadores",
+     "story": "Dentro del proyecto, cerca del 2% de los voluntarios resultaron excepcionales: los superpronosticadores. Su ventaja se mantenía año tras año, así que no era suerte. Eran gente diversa: un exfuncionario, un cineasta, una ama de casa, un jubilado como Bill Flack. Lo que los distingue, explica Tetlock, no es quiénes son sino cómo piensan: abiertos, cuidadosos, curiosos, autocríticos y dispuestos a cambiar de opinión.",
+     "simple": "Los mejores pronosticadores no son genios: son personas que piensan con cuidado y se corrigen.",
+     "lesson": "El buen juicio es producto de cierta forma de pensar, que puede aprenderse.",
+     "life": "Al contratar o promover a alguien para roles de planificación, valora más su disposición a cambiar de opinión con datos que su seguridad al hablar.",
+     "crossRef": "Thinking in Bets: los buenos jugadores de póker tienen las mismas cualidades."
+    },
+    {
+     "title": "Humanos y máquinas",
+     "story": "David Ferrucci, que dirigió el desarrollo de Watson en IBM, piensa que las máquinas mejorarán mucho en pronóstico, pero que el juicio humano conservará un espacio, sobre todo en lo que requiere entender significados. Propone combinar ambos, como en el «ajedrez libre», donde equipos de humanos con computadoras vencen tanto a humanos como a máquinas solas. Lo que sí debería desaparecer, dice, es el modelo del gurú cuya opinión se basa solo en su intuición.",
+     "simple": "El futuro no es humano contra máquina, sino humano con máquina.",
+     "lesson": "La combinación de juicio humano y herramientas cuantitativas supera a cada uno por separado.",
+     "life": "Usa datos y modelos para estimar, pero conserva el juicio para lo que los datos no capturan. Y desconfía de las opiniones que no se apoyan en ninguno de los dos.",
+     "crossRef": "Thinking in Bets: decidir con datos y con conciencia de la incertidumbre."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide las predicciones",
+     "text": "Registra las estimaciones del equipo y revísalas para saber quién y qué método acierta."
+    },
+    {
+     "title": "Pide historial, no fama",
+     "text": "Valora a los expertos por sus aciertos comprobados."
+    },
+    {
+     "title": "Distingue reloj de nube",
+     "text": "Separa lo predecible de lo incierto y planifica con márgenes distintos."
+    },
+    {
+     "title": "Combina datos y juicio",
+     "text": "Usa modelos y criterio humano juntos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Todos pronosticamos",
+     "text": "Cada decisión importante esconde un pronóstico."
+    },
+    {
+     "title": "Escéptico",
+     "text": "Hay límites reales a lo que se puede prever."
+    },
+    {
+     "title": "Optimista",
+     "text": "Pronosticar es una habilidad real y entrenable."
+    },
+    {
+     "title": "Medir",
+     "text": "Sin medir aciertos no hay forma de mejorar."
+    },
+    {
+     "title": "Cómo piensas",
+     "text": "El buen juicio depende de la forma de pensar, no de la fama."
+    }
+   ],
+   "keyTerms": [
+    "calibracion",
+    "efecto-mariposa",
+    "superpronosticador",
+    "mercado-de-prediccion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Ilusiones de conocimiento",
+   "lede": "Este capítulo explica por qué los pronósticos suelen ser malos aunque quien los hace sea inteligente y experto. El ejemplo central es Archie Cochrane, pionero de la medicina basada en evidencia, a quien un cirujano famoso le dijo que tenía cáncer terminal sin esperar el análisis de laboratorio. Estaba equivocado. Tetlock usa la historia para mostrar los atajos del Sistema 1 de Kahneman: sacar conclusiones con poca evidencia, inventar relatos coherentes y sustituir preguntas difíciles por fáciles. La cura, dice, es una cucharada de duda.",
+   "centralIdea": "La intuición produce certezas convincentes con muy poca evidencia; para pronosticar bien hay que dudar, comprobar y mirar más allá de la punta de la nariz.",
+   "centralNote": "En teoría de juegos: la sustitución de atributos y el exceso de confianza son fallas en la formación de creencias; la evidencia debe actualizarse, no reemplazarse por un relato.",
+   "simple": [
+    "Imagina que un sistema falla y el ingeniero más veterano dice de inmediato: «es la base de datos, siempre es la base de datos». Todos le creen, pasan el día optimizando la base de datos y resulta que era un certificado vencido.",
+    "Tetlock dice que nuestra mente arma rápido una historia que encaja y nos da seguridad, aunque no la hayamos comprobado. Los buenos pronosticadores frenan esa certeza y buscan la prueba."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El diagnóstico equivocado de Archie Cochrane",
+     "story": "Archie Cochrane, médico, tenía un pequeño cáncer de piel en la mano. Un especialista famoso le encontró un bulto en la axila y lo operó. Al despertar, le dijo que la axila estaba llena de tejido canceroso, que le había quitado un músculo y que quizá no le había salvado la vida. Cochrane lloró y planificó sus últimos días. Días después, el patólogo informó que no había cáncer. El especialista estaba tan convencido de su relato (el bulto, el cáncer de piel, la exposición previa a rayos X) que no esperó la prueba.",
+     "simple": "El cirujano estaba tan seguro de su historia que no esperó a comprobarla.",
+     "lesson": "Una explicación coherente no es una explicación verdadera; hay que esperar la evidencia.",
+     "life": "En un incidente, no actúes sobre la primera hipótesis aunque «todo encaje». Busca un dato que la confirme o la descarte antes de cambiar el sistema.",
+     "crossRef": "Thinking in Bets, cap. 2: oír es creer."
+    },
+    {
+     "title": "La medicina antes de la duda",
+     "story": "Durante siglos los médicos aplicaron sangrías y otros tratamientos sin comprobar si funcionaban; si el paciente sanaba, era mérito del tratamiento; si moría, era porque estaba demasiado enfermo. La medicina solo avanzó cuando aceptó los ensayos aleatorios controlados, que comparan grupos asignados al azar. Feynman llamó «ciencia de culto al cargo» a lo que imita la forma de la ciencia sin su esencia, como los isleños del Pacífico que construían pistas de bambú esperando que volvieran los aviones. A la medicina le faltaba la duda.",
+     "simple": "Parecer científico no es ser científico. Lo que distingue a la ciencia es comprobar.",
+     "lesson": "Sin comparación controlada, cualquier resultado parece confirmar la teoría que ya teníamos.",
+     "life": "Antes de concluir que un cambio mejoró algo, compáralo con un grupo de control (pruebas A/B, despliegue parcial). Si no, todo parecerá funcionar.",
+     "crossRef": "Thinking in Bets, cap. 3: los resultados son ruidosos."
+    },
+    {
+     "title": "Pensar rápido: el bate y la pelota",
+     "story": "Un bate y una pelota cuestan 1,10 dólares; el bate cuesta un dólar más que la pelota. ¿Cuánto cuesta la pelota? La respuesta que salta es diez centavos, pero es cinco. Es una pregunta de la Prueba de Reflexión Cognitiva, y la mayoría, incluidos muchos muy inteligentes, falla. El Sistema 1 de Kahneman, rápido e intuitivo, salta a conclusiones con poca evidencia: «si se siente verdad, es verdad». En la sabana, decidir rápido ante una sombra en la hierba era útil; hoy nos lleva a errores.",
+     "simple": "La primera respuesta que se te ocurre suele sentirse correcta aunque no lo sea.",
+     "lesson": "El sistema rápido produce respuestas convincentes que el sistema lento debe revisar.",
+     "life": "Para decisiones técnicas importantes, establece una pausa obligatoria: escribe tu primera respuesta y luego busca activamente por qué podría estar mal.",
+     "crossRef": "Thinking in Bets, cap. 1: mente reflexiva y deliberativa."
+    },
+    {
+     "title": "Lo que ves es todo lo que hay",
+     "story": "Kahneman lo llama WYSIATI: nuestra mente construye una historia con la información que tiene y no se pregunta qué le falta. En experimentos con pacientes con el cerebro dividido, el hemisferio izquierdo inventaba explicaciones convincentes para acciones que había ordenado el derecho. Somos máquinas de producir explicaciones. Kahneman advierte que una gran confianza solo indica que alguien construyó una historia coherente, no que sea verdadera.",
+     "simple": "Tu mente arma una historia con lo poco que sabe y no se da cuenta de lo que falta.",
+     "lesson": "La confianza alta no prueba que la historia sea cierta; prueba que es coherente.",
+     "life": "Cuando alguien explique un problema con mucha seguridad, pregunta: «¿qué información nos falta y qué cambiaría si la tuviéramos?».",
+     "crossRef": "Good Strategy Bad Strategy, cap. 18: la visión desde dentro."
+    },
+    {
+     "title": "Gato por liebre: sustituir la pregunta",
+     "story": "Cuando la pregunta es difícil («¿debo preocuparme por esa sombra en la hierba?»), la mente la cambia sin avisar por una fácil («¿recuerdo un ataque de león?»). Es la sustitución de atributos. Al cirujano de Cochrane le preguntaban «¿es cáncer?», y respondió «¿parece cáncer?». Al pronosticar si habrá recesión, respondemos si recordamos noticias alarmantes. El resultado se siente como una respuesta a la pregunta original.",
+     "simple": "Cuando la pregunta es difícil, respondes otra más fácil sin darte cuenta.",
+     "lesson": "Hay que verificar que estamos respondiendo la pregunta que nos hicieron.",
+     "life": "Si te preguntan «¿estará listo en marzo?», no respondas «¿el equipo es bueno?». Separa las preguntas y responde la real con datos de entrega.",
+     "crossRef": "Cap. 5: descomponer la pregunta (Fermi)."
+    },
+    {
+     "title": "Intuición experta: cuándo sí funciona",
+     "story": "Kahneman y Gary Klein, defensor de la intuición experta, coincidieron en que la intuición es confiable cuando el entorno tiene regularidades válidas y la persona ha tenido mucha práctica con retroalimentación rápida, como un bombero o un jugador de ajedrez. En entornos irregulares o con retroalimentación lenta, como la política internacional, la intuición falla aunque se sienta segura. Un jugador de póker experto puede confiar en ciertas lecturas; un analista de geopolítica, mucho menos.",
+     "simple": "La intuición funciona donde has practicado mucho y has visto rápido si acertabas. Fuera de eso, engaña.",
+     "lesson": "Confía en la intuición solo donde hay patrones estables y retroalimentación frecuente.",
+     "life": "Tu intuición sobre código que conoces bien puede ser buena; tu intuición sobre fechas de proyectos nuevos o sobre el mercado, mucho menos. Pide datos donde no tienes práctica.",
+     "crossRef": "Thinking in Bets: la retroalimentación ruidosa frena el aprendizaje."
+    },
+    {
+     "title": "La punta de la nariz",
+     "story": "Tetlock llama «perspectiva de la punta de la nariz» a ver el mundo solo desde nuestra impresión inmediata. Peggy Noonan, columnista del Wall Street Journal, predijo en 2012 la victoria de Romney porque las multitudes en sus actos eran grandes y alegres: «las vibraciones son buenas». Ganó Obama. Tetlock no se burla: todos hemos sentido esa certeza. Pero el pronóstico del siglo XXI se parece demasiado a la medicina del siglo XIX, y el remedio es una cucharada de duda.",
+     "simple": "Lo que ves cerca te parece toda la verdad. Hay que mirar más lejos y con datos.",
+     "lesson": "La perspectiva personal inmediata es persuasiva pero insuficiente para pronosticar.",
+     "life": "No juzgues la adopción de un producto por el entusiasmo de una demo. Mira métricas de uso de muchas personas.",
+     "crossRef": "Cap. 5: la visión desde fuera y la tasa base."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Espera la prueba",
+     "text": "No actúes sobre la primera hipótesis por coherente que parezca."
+    },
+    {
+     "title": "Compara con control",
+     "text": "Usa pruebas A/B o despliegues parciales para saber si un cambio funcionó."
+    },
+    {
+     "title": "Pausa la primera respuesta",
+     "text": "Escribe tu intuición y luego busca por qué podría estar mal."
+    },
+    {
+     "title": "Verifica la pregunta",
+     "text": "Asegúrate de responder lo que te preguntaron, no algo más fácil."
+    },
+    {
+     "title": "Sabe dónde confiar en la intuición",
+     "text": "Solo donde hay patrones estables y retroalimentación rápida."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Coherente no es cierto",
+     "text": "Una historia que encaja puede ser falsa."
+    },
+    {
+     "title": "La duda cura",
+     "text": "La medicina avanzó cuando aprendió a dudar."
+    },
+    {
+     "title": "Sistema 1",
+     "text": "La respuesta rápida se siente correcta aunque no lo sea."
+    },
+    {
+     "title": "Lo que falta",
+     "text": "La mente no nota la información que no tiene."
+    },
+    {
+     "title": "Pregunta cambiada",
+     "text": "Respondemos lo fácil creyendo que respondimos lo difícil."
+    },
+    {
+     "title": "Más allá de la nariz",
+     "text": "La impresión inmediata no basta para pronosticar."
+    }
+   ],
+   "keyTerms": [
+    "sustitucion-de-atributos",
+    "sesgo-cognitivo",
+    "calibracion",
+    "vision-desde-dentro"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Llevar la cuenta",
+   "lede": "Para saber quién pronostica bien hay que medir, y medir pronósticos es más difícil de lo que parece. Los pronósticos suelen ser vagos («no hay ninguna posibilidad de que el iPhone tenga una cuota significativa»), sin fecha y sin probabilidad. Tetlock explica cómo convertirlos en algo medible: preguntas precisas, plazos claros, probabilidades numéricas y muchos pronósticos para calcular la calibración y la resolución con el puntaje de Brier. Con esa vara midió a los expertos y encontró dos estilos: los erizos, con una gran idea, y los zorros, que combinan muchas perspectivas y aciertan más.",
+   "centralIdea": "Solo se puede mejorar lo que se mide: los pronósticos deben ser precisos, numéricos y muchos, y medirse con calibración y resolución; con esa medida, los zorros superan a los erizos.",
+   "centralNote": "En teoría de juegos: el puntaje de Brier es una regla de puntuación propia: a quien pronostica le conviene decir exactamente la probabilidad que cree, porque exagerar o esconderse en el 50% le cuesta.",
+   "simple": [
+    "Si un compañero dice «es posible que el proyecto se retrase», nunca se equivoca: si se retrasa, acertó; si no, «solo dijo que era posible». Esa frase no sirve para nada.",
+    "Tetlock pide decir «hay 70% de probabilidad de que se retrase más de dos semanas». Eso sí se puede medir, y con muchos pronósticos así se descubre quién estima bien."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El problema de los pronósticos vagos",
+     "story": "En 2007, Steve Ballmer, director de Microsoft, dijo que no había ninguna posibilidad de que el iPhone tuviera una cuota de mercado significativa. Parece un error evidente: en 2013 el iPhone tenía 42% del mercado de teléfonos inteligentes en Estados Unidos. Pero ¿qué es «significativa»? ¿En qué mercado? ¿Para cuándo? Ballmer no lo dijo, así que su pronóstico no se puede medir con justicia. La mayoría de los pronósticos tienen ese problema: no dicen qué ni cuándo, y así nunca se pueden juzgar.",
+     "simple": "Un pronóstico que no dice exactamente qué pasará ni cuándo no se puede comprobar.",
+     "lesson": "Para medir un pronóstico, la pregunta debe tener términos claros y una fecha.",
+     "life": "Cambia «la migración irá bien» por «el 31 de marzo el 80% del tráfico estará en el nuevo sistema». Así se puede verificar.",
+     "crossRef": "Thinking in Bets, cap. 2: expresar la confianza en números."
+    },
+    {
+     "title": "Sherman Kent y la «posibilidad seria»",
+     "story": "Sherman Kent, padre del análisis de inteligencia de la CIA, decía que estimar es lo que haces cuando no sabes. En 1951 una estimación decía que un ataque soviético a Yugoslavia era una «posibilidad seria». Cuando Kent preguntó a sus colegas qué probabilidad significaba, las respuestas iban del 20% al 80%. La misma frase transmitía mensajes opuestos. Kent propuso equivalencias entre palabras y porcentajes, pero muchos analistas se resistieron: decían que los números daban falsa precisión. Kent les respondió que prefería ser un mal matemático que un buen poeta.",
+     "simple": "«Probable» significa 60% para uno y 90% para otro. Las palabras confunden; los números aclaran.",
+     "lesson": "Las probabilidades verbales generan malentendidos peligrosos; los números los reducen.",
+     "life": "Acuerda con tu equipo una tabla de palabras y porcentajes (por ejemplo, «probable» = 70–85%) o, mejor, pide directamente el número.",
+     "crossRef": "Charla barata: un mensaje ambiguo no transmite información útil."
+    },
+    {
+     "title": "Calibración y resolución",
+     "story": "Un pronóstico de 70% no se puede juzgar con un solo caso: si no ocurre, quizá cayó en el 30%. Hay que juntar muchos. Un pronosticador está bien calibrado si, de todos los eventos a los que dio 70%, ocurren cerca del 70%. Pero calibrarse es fácil si siempre dices algo cercano al promedio; por eso también se mide la resolución: la capacidad de dar probabilidades altas a lo que ocurre y bajas a lo que no. El ideal es estar bien calibrado y con buena resolución, alejándose del 50% cuando hay razones.",
+     "simple": "Estar calibrado es que tus porcentajes coincidan con la realidad. Tener resolución es atreverte a decir 90% o 10% cuando tienes motivos.",
+     "lesson": "Un buen pronosticador combina calibración (honestidad) y resolución (decisión).",
+     "life": "Revisa tus estimaciones de fechas: ¿cuántas de las que diste «con 90% de seguridad» se cumplieron? Si fueron la mitad, estás sobreconfiado.",
+     "crossRef": "Thinking in Bets: confianza expresada en porcentajes."
+    },
+    {
+     "title": "El puntaje de Brier",
+     "story": "Glenn Brier desarrolló en 1950 un puntaje para medir la distancia entre lo pronosticado y lo ocurrido. Es como el golf: menos es mejor. Cero es perfección; decir 50% a todo da 0,5; decir 100% a lo que nunca ocurre da 2,0, el peor posible. Equivale a medir el dolor de una apuesta: decir 95% es ofrecer 19 a 1, y si fallas pagas caro. Pero el número solo tiene sentido comparado: en un clima estable como el de Phoenix, es fácil acertar; en uno variable, no. Por eso se compara con referencias, como siempre pronosticar «igual que ayer».",
+     "simple": "El puntaje de Brier castiga más a quien falla con mucha seguridad que a quien falla dudando.",
+     "lesson": "Una buena medida castiga la sobreconfianza y debe compararse con una referencia simple.",
+     "life": "Para estimaciones del equipo, compara contra una regla tonta («igual que el último sprint»). Si no la superas, tu método no está aportando.",
+     "crossRef": "Valor esperado: decir la probabilidad que realmente crees maximiza tu puntaje esperado."
+    },
+    {
+     "title": "Erizos y zorros",
+     "story": "El poeta griego Arquíloco escribió que el zorro sabe muchas cosas y el erizo sabe una gran cosa. En su estudio de casi veinte años con cerca de 300 expertos, Tetlock encontró que los erizos, organizados en torno a una gran idea (de izquierda o de derecha, optimista o pesimista), pronosticaban peor que el azar en su propio campo. Los zorros, pragmáticos, que usaban varias herramientas y hablaban de «sin embargo» y «por otro lado», tenían una ventaja modesta pero real. Lo decisivo era el estilo de pensamiento, no la ideología ni el título.",
+     "simple": "El que explica todo con una sola teoría se equivoca más que el que combina varias miradas.",
+     "lesson": "Pensar de forma flexible y con varias perspectivas produce mejores pronósticos.",
+     "life": "Desconfía de las explicaciones de una sola causa en tu empresa («todo es por el cliente», «todo es por el legado técnico»). Pide al menos tres explicaciones alternativas.",
+     "crossRef": "Thinking in Bets, cap. 4: diversidad de puntos de vista."
+    },
+    {
+     "title": "Fama y precisión van en sentido contrario",
+     "story": "Tetlock encontró una correlación inversa: cuanto más famoso era un experto, menos acertaba. No porque los medios busquen malos pronosticadores, sino porque buscan erizos: cuentan historias simples, claras y seguras, que es lo que funciona en televisión. Los zorros dicen «tal vez» y «depende», lo que aburre al público aunque sea más preciso. La gente encuentra la incertidumbre perturbadora, y el erizo la calma.",
+     "simple": "Los que salen en televisión son los que hablan con seguridad, no los que aciertan.",
+     "lesson": "La confianza y la simplicidad venden, pero empeoran la previsión.",
+     "life": "En reuniones con la gerencia, no confundas al que habla con más seguridad con el que mejor estima. Mira su historial.",
+     "crossRef": "Pfeffer (Power): hablar con seguridad da poder, aunque no dé razón."
+    },
+    {
+     "title": "El ojo de libélula",
+     "story": "En 1906, Francis Galton vio en una feria a cerca de 800 personas adivinar el peso de un buey. El promedio de sus estimaciones fue 1.197 libras; el peso real, 1.198. La sabiduría de la multitud funciona porque cada persona tiene algo de información, y los errores en direcciones distintas se cancelan. Los zorros hacen eso dentro de su cabeza: como el ojo de la libélula, con miles de lentes que ven desde ángulos distintos, combinan muchas perspectivas en un solo juicio. Tetlock aclara que zorro y erizo son un espectro, no categorías fijas, y que el estilo se puede cambiar.",
+     "simple": "Muchas miradas imperfectas, bien combinadas, ven mejor que una sola mirada experta.",
+     "lesson": "Combinar perspectivas independientes, dentro de la cabeza o en un grupo, mejora la precisión.",
+     "life": "Para estimar un proyecto, pide estimaciones a varias personas por separado antes de discutir y luego promedia. Evitas el anclaje en la opinión del más veterano.",
+     "crossRef": "Mercado de predicción y agregación de información (Thinking in Bets, cap. 4)."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Haz pronósticos medibles",
+     "text": "Qué, cuándo y con qué probabilidad; si no, no se puede revisar."
+    },
+    {
+     "title": "Unifica el lenguaje",
+     "text": "Traduce «probable» y «posible» a porcentajes acordados."
+    },
+    {
+     "title": "Revisa la calibración",
+     "text": "Compara tus porcentajes con lo que de verdad ocurrió."
+    },
+    {
+     "title": "Compara contra una regla simple",
+     "text": "Un método solo sirve si supera a «igual que la última vez»."
+    },
+    {
+     "title": "Estima por separado y promedia",
+     "text": "Recoge opiniones independientes antes de discutir."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Medir para mejorar",
+     "text": "Sin medir pronósticos no hay aprendizaje."
+    },
+    {
+     "title": "Palabras ambiguas",
+     "text": "«Posibilidad seria» puede significar 20% u 80%."
+    },
+    {
+     "title": "Calibración y resolución",
+     "text": "Ser honesto con los porcentajes y atreverse cuando hay razones."
+    },
+    {
+     "title": "Brier",
+     "text": "Fallar con mucha seguridad cuesta más."
+    },
+    {
+     "title": "Zorros",
+     "text": "Muchas perspectivas superan a una gran idea."
+    },
+    {
+     "title": "Multitud",
+     "text": "Promediar juicios independientes reduce el error."
+    }
+   ],
+   "keyTerms": [
+    "calibracion",
+    "puntaje-de-brier",
+    "zorro-y-erizo",
+    "sabiduria-de-la-multitud"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Superpronosticadores",
+   "lede": "En 2002, la comunidad de inteligencia de Estados Unidos afirmó que Irak tenía armas de destrucción masiva; no las tenía, y el error contribuyó a una guerra. Tetlock explica que el problema no fue solo equivocarse, sino expresar como certeza lo que era probable, y no medir nunca la precisión de los analistas. De ahí nació el torneo de IARPA. En él surgieron los superpronosticadores, como el jubilado Doug Lorch, que superaron a analistas con información clasificada. Tetlock muestra que su ventaja no es suerte: aunque hay regresión a la media, el 70% se mantiene en la élite año tras año.",
+   "centralIdea": "Los superpronosticadores son reales: su ventaja persiste año tras año, lo que indica habilidad y no suerte, aunque la suerte también influye y hay que tenerla en cuenta.",
+   "centralNote": "En teoría de juegos: distinguir habilidad de suerte requiere muchas observaciones; la regresión a la media es la huella del componente aleatorio.",
+   "simple": [
+    "Imagina que un desarrollador estimó perfecto tres proyectos seguidos. ¿Es bueno o tuvo suerte? Con tres casos no se sabe. Si lo hace en treinta, y otros no, ya es habilidad.",
+    "Tetlock hizo eso con miles de voluntarios durante cuatro años: los mejores siguieron siendo mejores, aunque algunos bajaron por mala racha. Eso muestra que pronosticar bien es una habilidad."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Irak y el costo de la certeza",
+     "story": "En octubre de 2002, la Estimación Nacional de Inteligencia afirmaba: «juzgamos que Irak ha continuado sus programas de armas de destrucción masiva». Era el consenso de la CIA, la NSA y otras agencias. No había tales armas. Tetlock dice que quizá la conclusión era razonable con la información disponible, pero que expresarla como certeza fue un error grave: si hubieran dicho, por ejemplo, 60% o 70%, el debate político habría sido otro. Una comisión posterior pidió medir y probar con rigor los métodos de análisis.",
+     "simple": "Decir «es seguro» cuando en realidad es «probable» puede llevar a decisiones desastrosas.",
+     "lesson": "Expresar la incertidumbre honestamente es tan importante como acertar la dirección.",
+     "life": "Al informar un riesgo a la gerencia, da la probabilidad y la confianza, no solo la conclusión. Una decisión cambia mucho si el riesgo es 60% o 99%.",
+     "crossRef": "Thinking in Bets, cap. 2: redefinir la confianza."
+    },
+    {
+     "title": "Medir a los analistas de inteligencia",
+     "story": "La CIA da a sus analistas un manual de Richards Heuer con lo que la psicología sabe sobre sesgos. Suena útil, pero nunca se probó si mejora sus pronósticos. Tampoco se sabe cuán precisos son los analistas: algunos jefes dicen 80% o 90%, pero son suposiciones, como las de los médicos del siglo XIX. Sin métricas de precisión, la única rendición de cuentas es la política: castigar al que falló en algo visible, lo que empuja a la gente a proteger su espalda en vez de acertar.",
+     "simple": "Si nadie mide si aciertas, solo te castigan cuando fallas en público. Eso te vuelve cauteloso, no preciso.",
+     "lesson": "La rendición de cuentas significativa requiere medir la precisión, no solo castigar errores visibles.",
+     "life": "Si en tu empresa solo se habla de las estimaciones cuando fallan, la gente inflará los plazos. Mide la precisión en ambos sentidos.",
+     "crossRef": "Thinking in Bets, cap. 4: rendición de cuentas."
+    },
+    {
+     "title": "Doug Lorch, superpronosticador",
+     "story": "Doug Lorch es un programador jubilado de Santa Bárbara, con un pequeño convertible rojo y un pato como foto de perfil. Sin experiencia en asuntos internacionales, se unió al Good Judgment Project y dedicaba una hora al día en su mesa del comedor. En el primer año respondió 104 preguntas, como si Serbia sería candidata a la Unión Europea antes de fin de 2011, actualizando sus pronósticos a medida que salían noticias. Su puntaje de Brier fue de 0,14 y quedó entre los mejores de todos. Después de dos años, el Good Judgment Project superó por 60% al grupo de control y a analistas con información clasificada.",
+     "simple": "Un jubilado curioso, que leía noticias y actualizaba sus estimaciones con método, superó a profesionales.",
+     "lesson": "Actualizar con frecuencia y con método vale más que la experiencia o la información privilegiada.",
+     "life": "No esperes a tener «toda la información» para estimar. Da una estimación inicial y actualízala cada vez que aparezcan datos nuevos.",
+     "crossRef": "Actualización bayesiana: corregir la probabilidad con cada evidencia."
+    },
+    {
+     "title": "¿Habilidad o suerte?",
+     "story": "Ellen Langer hizo que estudiantes de Yale adivinaran cara o cruz y manipuló los resultados para que algunos acertaran mucho al principio: muchos creyeron que tenían habilidad para predecir lanzamientos de moneda. En los medios presentan a alguien como «el que predijo la crisis de 2008», pero cualquiera acierta si repite «viene una crisis» todos los años. Con miles de inversionistas, alguno vencerá al mercado muchos años seguidos por pura suerte. Para saber si hay habilidad hay que mirar muchos pronósticos y ver si la ventaja persiste.",
+     "simple": "Un acierto famoso no prueba nada. Lo que prueba habilidad es acertar más que otros muchas veces.",
+     "lesson": "Para separar habilidad de suerte hay que mirar la persistencia en muchas observaciones.",
+     "life": "No contrates a un consultor porque «predijo» algo una vez. Pide su historial completo de aciertos y errores.",
+     "crossRef": "Thinking in Bets, cap. 3: clasificar resultados entre habilidad y suerte."
+    },
+    {
+     "title": "Regresión a la media",
+     "story": "Si el éxito fuera suerte, los mejores de un año volverían al promedio el siguiente. Si fuera habilidad, se mantendrían. Entre superpronosticadores, la correlación de un año al siguiente era cerca de 0,65, un poco más que la de la estatura de padres e hijos. Cada año cerca del 30% salía del 2% superior, pero el 70% se mantenía. Con lanzamientos de moneda, esa consistencia sería menos probable que una en cien millones. Algunos incluso mejoraron al juntarse en equipos.",
+     "simple": "Algunos bajaron, porque la suerte también cuenta, pero la mayoría siguió arriba: eso es habilidad.",
+     "lesson": "Los resultados combinan habilidad y suerte; la regresión a la media muestra cuánto pesa cada una.",
+     "life": "No consagres a nadie por un año excelente ni lo descartes por uno malo. Mira varios periodos antes de concluir.",
+     "crossRef": "Thinking in Bets: los mejores jugadores de póker pierden más del 40% de las veces."
+    },
+    {
+     "title": "No son infalibles",
+     "story": "Tetlock aclara dos conclusiones. Primero, ni siquiera Doug Lorch es infalible: los superpronosticadores tendrán años malos, como los atletas estrella. Segundo, y más esperanzador, sus resultados reflejan sobre todo habilidad. Eso plantea la gran pregunta del resto del libro: ¿por qué son tan buenos? ¿Es inteligencia, conocimiento, matemáticas, información o forma de pensar?",
+     "simple": "Los mejores también se equivocan, pero se equivocan menos y de forma consistente.",
+     "lesson": "La habilidad de pronosticar es real y vale la pena entender de dónde viene.",
+     "life": "Identifica en tu equipo a quienes estiman bien de forma consistente y pídeles que expliquen su método a los demás.",
+     "crossRef": "Caps. 5 a 8: inteligencia, números, noticias y actitud."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Informa con probabilidad",
+     "text": "Comunica riesgos con su probabilidad y tu confianza, no como certezas."
+    },
+    {
+     "title": "Mide en ambos sentidos",
+     "text": "Revisa la precisión de las estimaciones, no solo los errores visibles."
+    },
+    {
+     "title": "Actualiza con frecuencia",
+     "text": "Cambia las estimaciones a medida que llegan datos nuevos."
+    },
+    {
+     "title": "Mira historiales completos",
+     "text": "Juzga la habilidad por la persistencia, no por un acierto famoso."
+    },
+    {
+     "title": "Aprende de los consistentes",
+     "text": "Pide a quienes estiman bien que compartan su método."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Certeza peligrosa",
+     "text": "Decir «seguro» cuando es «probable» lleva a malas decisiones."
+    },
+    {
+     "title": "Medir la precisión",
+     "text": "Sin medición, la rendición de cuentas es solo castigo."
+    },
+    {
+     "title": "Actualizar",
+     "text": "Revisar el pronóstico con cada dato nuevo da ventaja."
+    },
+    {
+     "title": "Un acierto no prueba nada",
+     "text": "La habilidad se ve en la persistencia."
+    },
+    {
+     "title": "Regresión",
+     "text": "Los mejores bajan un poco, pero la mayoría se mantiene."
+    }
+   ],
+   "keyTerms": [
+    "superpronosticador",
+    "regresion-a-la-media",
+    "puntaje-de-brier",
+    "actualizacion-bayesiana",
+    "calibracion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "¿Superinteligentes?",
+   "lede": "¿Son los superpronosticadores genios? Tetlock responde que son inteligentes, por encima de cerca del 80% de la población, pero no extraordinarios; lo que los distingue es cómo usan su inteligencia. El capítulo presenta su método: descomponer problemas a lo Fermi, empezar por la visión desde fuera (la tasa base), luego explorar la visión desde dentro con hipótesis concretas, sintetizar ambas y mantener una mente activamente abierta. Las creencias, para ellos, son hipótesis por probar, no tesoros por proteger.",
+   "centralIdea": "Más que inteligencia bruta, pronosticar bien exige método: descomponer la pregunta, partir de la tasa base, ajustar con los detalles del caso, sintetizar perspectivas y tratar las creencias como hipótesis.",
+   "centralNote": "En teoría de juegos: la visión desde fuera es la probabilidad previa (prior) y la visión desde dentro, la evidencia que la actualiza; es Bayes aplicado sin fórmulas.",
+   "simple": [
+    "Si te preguntan si el nuevo proyecto se entregará a tiempo, la mayoría piensa en este proyecto: el equipo, el plan, las ganas. El superpronosticador primero pregunta: ¿qué porcentaje de proyectos parecidos en esta empresa se entregó a tiempo? Si es 30%, empieza ahí y después ajusta.",
+    "Tetlock dice que esa costumbre, empezar por la tasa base y luego mirar los detalles, explica buena parte de la ventaja de los mejores, más que su coeficiente intelectual."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Inteligentes, pero no genios",
+     "story": "Sandy Sillman, científico atmosférico con doctorado en física aplicada de Harvard, se unió al Good Judgment Project al jubilarse por esclerosis múltiple. Es brillante. Pero en las pruebas de inteligencia y conocimiento, los superpronosticadores en general puntuaban por encima de cerca del 80% de la población, no en el nivel de genio. Tetlock concluye que se necesita inteligencia, pero que pasado cierto nivel importa más cómo se usa: es como tener un buen motor; ganar depende de cómo manejas.",
+     "simple": "Hay que ser inteligente, pero no un genio. Lo que marca la diferencia es el método.",
+     "lesson": "La inteligencia ayuda, pero el modo de pensar pesa más que el coeficiente intelectual.",
+     "life": "No delegues las estimaciones al más brillante del equipo por defecto; enseña a todos un método común de estimación.",
+     "crossRef": "Thinking in Bets, cap. 2: ser listo no protege de los sesgos."
+    },
+    {
+     "title": "Pensar como Fermi",
+     "story": "Enrico Fermi preguntaba a sus estudiantes cuántos afinadores de piano hay en Chicago, sin datos. La clave es descomponer: población de Chicago, cuántos hogares tienen piano, cada cuánto se afina, cuánto tarda una afinación y cuántas hace un afinador al año. Cada número es una suposición, pero los errores tienden a compensarse y el resultado es razonable. Bill Flack aplicó esto a si se encontraría polonio en los restos de Yasser Arafat: primero preguntó si el polonio, que decae rápido, podía detectarse años después; luego, quiénes podrían haberlo envenenado o contaminado.",
+     "simple": "Si la pregunta es imposible, divídela en preguntas más pequeñas que sí puedas estimar.",
+     "lesson": "Descomponer separa lo que se sabe de lo que no y produce estimaciones mucho mejores que la intuición en bloque.",
+     "life": "Para estimar un proyecto grande, divídelo en componentes, estima cada uno y suma, en vez de dar un número «a ojo».",
+     "crossRef": "Superforecasting, cap. 2: no sustituir la pregunta difícil por una fácil."
+    },
+    {
+     "title": "Primero la visión desde fuera",
+     "story": "Tetlock pregunta cuál es la probabilidad de que la familia Renzetti, que vive en una casa con cinco personas, tenga una mascota. Lo natural es pensar en los detalles de la familia. El superpronosticador empieza por la tasa base: en Estados Unidos, cerca del 62% de los hogares tienen mascota. Ese es el punto de partida, el ancla. Kahneman llama a esto la visión desde fuera. Si empiezas por los detalles, el ancla termina siendo una impresión arbitraria y los ajustes casi nunca alcanzan.",
+     "simple": "Antes de mirar los detalles del caso, pregunta qué pasa normalmente en casos parecidos.",
+     "lesson": "La tasa base es el mejor punto de partida; los detalles del caso sirven para ajustarla.",
+     "life": "Antes de estimar cuánto tardará una integración nueva, mira cuánto tardaron las tres anteriores. Empieza por ese número.",
+     "crossRef": "Regla de Bayes: la probabilidad previa importa (Bonanno, cap. 9)."
+    },
+    {
+     "title": "Después, la visión desde dentro",
+     "story": "Una vez fijada la tasa base, hay que explorar el caso concreto de forma ordenada, no vagando entre noticias. Con Arafat, Tetlock propone listar hipótesis (Israel lo envenenó, lo envenenaron enemigos palestinos, alguien contaminó los restos después) y para cada una preguntar qué tendría que ser cierto: que tuvieran polonio, que tuvieran motivo, que tuvieran acceso. Luego buscar evidencia a favor y en contra de cada condición. Es trabajo de detective real: lento, metódico y exigente.",
+     "simple": "Para cada explicación posible, pregunta qué tendría que ser verdad y busca pruebas de eso.",
+     "lesson": "La visión desde dentro funciona cuando se organiza en hipótesis y condiciones verificables.",
+     "life": "En un diagnóstico de fallas, escribe tres hipótesis y, para cada una, qué evidencia la confirmaría o la descartaría. Busca primero la evidencia más barata.",
+     "crossRef": "Juegos con tipos: estimar el tipo del otro jugador a partir de evidencias."
+    },
+    {
+     "title": "Tesis, antítesis, síntesis",
+     "story": "Las dos visiones deben unirse, como el cerebro une las imágenes de los dos ojos. A principios de 2015, tras el atentado contra Charlie Hebdo, el superpronosticador David Rogg debía estimar si habría otro ataque terrorista grave en Europa. Partió de cuántos ataques similares hubo en años anteriores (visión desde fuera) y ajustó por la situación actual (visión desde dentro). Además, los superpronosticadores buscan activamente otras perspectivas: piden a compañeros que critiquen su razonamiento y se preguntan qué pensaría alguien que no está de acuerdo.",
+     "simple": "Combina lo que suele pasar con lo especial de este caso, y luego pregúntate qué te diría alguien que piensa distinto.",
+     "lesson": "El buen pronóstico es la síntesis de la tasa base, los detalles del caso y la crítica de otros.",
+     "life": "Después de estimar, pide a un colega que te diga por qué tu número podría estar muy alto o muy bajo, y ajusta.",
+     "crossRef": "Superforecasting, cap. 3: el ojo de libélula."
+    },
+    {
+     "title": "Mente activamente abierta",
+     "story": "Doug Lorch creó una base de datos con cientos de fuentes, de The New York Times a blogs pequeños, etiquetadas por ideología, tema y región, y un programa que le elige qué leer para asegurar diversidad. El psicólogo Jonathan Baron llama a esto mente activamente abierta: buscar la evidencia que contradice nuestras creencias, prestar atención a quienes no están de acuerdo y no ver el cambio de opinión como debilidad. Los superpronosticadores puntúan alto en la prueba de Baron. Si hubiera que resumirlos en una frase: las creencias son hipótesis por probar, no tesoros por proteger.",
+     "simple": "No basta con no rechazar las ideas contrarias; hay que salir a buscarlas.",
+     "lesson": "Tratar las creencias como hipótesis es la actitud central del buen pronosticador.",
+     "life": "Sigue a propósito a personas de tu industria que defienden enfoques técnicos distintos al tuyo. Te avisarán antes de que tu creencia envejezca.",
+     "crossRef": "Thinking in Bets, cap. 4: diversidad de puntos de vista."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Enseña un método común",
+     "text": "Descomponer, tasa base, detalles y síntesis: que todo el equipo estime igual."
+    },
+    {
+     "title": "Empieza por la tasa base",
+     "text": "Pregunta qué pasó en casos parecidos antes de mirar el caso actual."
+    },
+    {
+     "title": "Descompón",
+     "text": "Divide las estimaciones grandes en partes estimables."
+    },
+    {
+     "title": "Organiza hipótesis",
+     "text": "Para cada explicación, lista qué debe ser cierto y búscalo."
+    },
+    {
+     "title": "Busca la contradicción",
+     "text": "Pide a alguien que critique tu estimación antes de comunicarla."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Método sobre coeficiente",
+     "text": "La inteligencia ayuda; el método decide."
+    },
+    {
+     "title": "Fermi",
+     "text": "Lo imposible se vuelve estimable si se descompone."
+    },
+    {
+     "title": "Desde fuera primero",
+     "text": "La tasa base es el mejor punto de partida."
+    },
+    {
+     "title": "Detective real",
+     "text": "La visión desde dentro se organiza en hipótesis verificables."
+    },
+    {
+     "title": "Hipótesis, no tesoros",
+     "text": "Las creencias se prueban, no se protegen."
+    }
+   ],
+   "keyTerms": [
+    "estimacion-de-fermi",
+    "tasa-base",
+    "vision-desde-dentro",
+    "mente-activamente-abierta",
+    "regla-de-bayes"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "¿Supercuantitativos?",
+   "lede": "Los superpronosticadores son buenos con los números, pero no usan modelos matemáticos complejos. Lo que tienen es una forma probabilística de pensar. Tetlock contrasta el dial mental de tres posiciones de la mayoría (sí, no, tal vez) con la escala fina que usan los mejores, muestra cómo hasta Obama redujo un rango de probabilidades a un «cincuenta-cincuenta» en la decisión de capturar a Bin Laden, y prueba que la granularidad (distinguir 60% de 65%) predice la precisión. También encuentra que quienes creen que todo «estaba destinado a pasar» pronostican peor.",
+   "centralIdea": "Lo que distingue a los superpronosticadores no son las matemáticas avanzadas, sino pensar en probabilidades finas en vez de en sí, no o tal vez, y rechazar la idea de que las cosas estaban destinadas a pasar.",
+   "centralNote": "En teoría de juegos: las creencias son distribuciones de probabilidad; colapsarlas en tres categorías destruye información útil para elegir la mejor respuesta.",
+   "simple": [
+    "Si tu jefe pregunta si un despliegue saldrá bien y respondes «sí», «no» o «tal vez», das muy poca información. Si dices «85%», él puede decidir si vale la pena preparar un plan de vuelta atrás.",
+    "Tetlock muestra que los mejores pronosticadores distinguen incluso entre 60% y 65%, y que esa precisión, aunque parezca exagerada, los hace acertar más."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Buenos con los números",
+     "story": "Lionel Levine, matemático de Cornell, es un superpronosticador y un caso extremo, pero casi todos los superpronosticadores aprobaron con facilidad una prueba básica de aritmética de probabilidades. Sin embargo, Tetlock aclara que rara vez usan modelos complejos o fórmulas de Bayes explícitas. Lo que tienen es comodidad con los números y con la idea de probabilidad: la usan para pensar, no para hacer cálculos sofisticados.",
+     "simple": "No hace falta saber estadística avanzada; hace falta estar cómodo pensando en porcentajes.",
+     "lesson": "El valor está en el razonamiento probabilístico, no en la complejidad del cálculo.",
+     "life": "Entrena al equipo en conceptos básicos (tasa base, probabilidad condicional, valor esperado). Es suficiente para mejorar muchas decisiones.",
+     "crossRef": "Bonanno, cap. 9: probabilidad y Bayes explicados con detalle."
+    },
+    {
+     "title": "El 100% de la película y el «cincuenta-cincuenta» de Obama",
+     "story": "En la película La noche más oscura, la analista Maya dice que está 100% segura de que Bin Laden está en el complejo de Abbottabad. El verdadero Leon Panetta, director de la CIA, le dijo a Tetlock que nada es 100%. Según el periodista Mark Bowden, en la reunión real un jefe de la CIA dijo 95%, otros cerca de 80%, algunos 40% o incluso 30%. Obama concluyó: «Es básicamente cincuenta-cincuenta». Tetlock respeta a Obama, pero señala que el promedio de las estimaciones era cercano al 70%, y que decir cincuenta-cincuenta convierte un rango informativo en una moneda al aire.",
+     "simple": "Cuando hay muchas opiniones distintas, es tentador decir «es una moneda al aire», pero eso tira la información.",
+     "lesson": "Reducir un conjunto de estimaciones a «50-50» por incertidumbre pierde la información que contiene.",
+     "life": "Cuando tu equipo dé estimaciones dispares, no las resumas como «no sabemos». Promédialas y pregunta por qué difieren.",
+     "crossRef": "Sabiduría de la multitud: el promedio contiene información."
+    },
+    {
+     "title": "El dial de tres posiciones",
+     "story": "La mayoría de la gente usa un dial mental con tres posiciones: va a pasar, no va a pasar y tal vez. Amos Tversky bromeaba con eso. Robert Rubin, ex secretario del Tesoro, contó a Tetlock que cuando decía a políticos que algo tenía 80% de probabilidad, lo trataban como certeza; tenía que golpear la mesa para recordar que el 20% podía ocurrir. Solo cerca del 60/40 la gente entendía que podía pasar o no. En el aula todos saben que 80% implica 20% de que no; en la práctica, vuelven a la intuición.",
+     "simple": "Para la mayoría, 80% es «sí» y 20% es «no». Pero 20% ocurre una de cada cinco veces.",
+     "lesson": "El pensamiento intuitivo colapsa las probabilidades en tres casillas, y eso lleva a malas decisiones.",
+     "life": "Cuando comuniques un riesgo del 20%, compáralo con algo concreto («una de cada cinco veces, como sacar un 6 en un dado y algo más»). Así no lo tratarán como imposible.",
+     "crossRef": "Thinking in Bets, cap. 1: tonos de gris."
+    },
+    {
+     "title": "La granularidad predice la precisión",
+     "story": "La investigadora Barbara Mellers encontró que quienes usan probabilidades en decenas (20%, 30%) son menos precisos que quienes usan cincos (20%, 25%), y estos menos que quienes usan unidades (20%, 21%). Como prueba, redondeó los pronósticos: los superpronosticadores perdieron precisión incluso al redondear al 5% más cercano, mientras que los pronosticadores normales casi no perdían aunque se redondeara mucho más. El superpronosticador Brian Labatte distinguía de verdad entre 60% y 65%. Charlie Munger decía que sin la matemática elemental de la probabilidad uno va por la vida como un hombre con una sola pierna en un concurso de patadas.",
+     "simple": "Los mejores pueden distinguir entre 60% y 65%, y esa diferencia los hace más precisos.",
+     "lesson": "La precisión fina no es pedantería: refleja un juicio más informado.",
+     "life": "Pide estimaciones con números exactos, no rangos redondos. Te obliga a ti y al equipo a pensar en qué información mueve el número.",
+     "crossRef": "Puntaje de Brier: las diferencias pequeñas se acumulan en muchos pronósticos."
+    },
+    {
+     "title": "Probabilidad para la era de la información",
+     "story": "Los científicos ven la probabilidad de forma distinta al público: no como un sentimiento de certeza, sino como un grado de creencia que se actualiza con la evidencia. Un pronosticador probabilístico sabe que nada es 100% ni 0%, que las certezas son raras y que lo que importa es ajustar el grado de creencia lo más cerca posible de la realidad. Es una forma de pensar más natural en una era de datos.",
+     "simple": "La probabilidad no es «qué tan seguro me siento», sino «qué tan seguido pasaría esto en casos como este».",
+     "lesson": "Pensar en grados de creencia que se actualizan es la base del buen pronóstico.",
+     "life": "Cambia en tu vocabulario «estoy seguro» por «creo que hay X% y lo revisaré cuando sepamos Y».",
+     "crossRef": "Actualización bayesiana."
+    },
+    {
+     "title": "«Estaba destinado a pasar»",
+     "story": "Tetlock midió con un «puntaje de destino» cuánto cree la gente que las cosas pasan por una razón o estaban destinadas. Los adultos estadounidenses quedaron en el medio de la escala; los estudiantes de Pensilvania, un poco más bajo; los pronosticadores normales, más bajo; y los superpronosticadores, en el extremo de rechazar el destino. Además, cuanto más alto el puntaje de destino, peor la precisión. Encontrar significado en los hechos se asocia con bienestar, pero con peor previsión.",
+     "simple": "Quien piensa que todo pasa por una razón predice peor que quien acepta que el azar existe.",
+     "lesson": "Aceptar la aleatoriedad es incómodo, pero esencial para pronosticar bien.",
+     "life": "Cuando un proyecto falle o triunfe, evita la narrativa de «estaba escrito». Pregunta qué otras cosas pudieron pasar.",
+     "crossRef": "Thinking in Bets, cap. 6: no podar el árbol de decisiones."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Habla en probabilidades finas",
+     "text": "Pide y da estimaciones con números exactos, no sí, no o tal vez."
+    },
+    {
+     "title": "No colapses a 50-50",
+     "text": "Cuando las opiniones difieren, promédialas y busca por qué."
+    },
+    {
+     "title": "Haz tangibles los riesgos",
+     "text": "Explica qué significa 20% con comparaciones concretas."
+    },
+    {
+     "title": "Entrena probabilidad básica",
+     "text": "Tasa base, condicional y valor esperado bastan para mucho."
+    },
+    {
+     "title": "Rechaza el destino",
+     "text": "Evita narrativas de «estaba escrito» en las revisiones."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Pensar en números",
+     "text": "La comodidad con la probabilidad importa más que la matemática avanzada."
+    },
+    {
+     "title": "Tres casillas",
+     "text": "Sí, no y tal vez destruyen información."
+    },
+    {
+     "title": "80% no es seguro",
+     "text": "Lo improbable también ocurre."
+    },
+    {
+     "title": "Granularidad",
+     "text": "Distinguir 60% de 65% mejora la precisión."
+    },
+    {
+     "title": "Sin destino",
+     "text": "Aceptar el azar es clave para prever."
+    }
+   ],
+   "keyTerms": [
+    "granularidad-probabilistica",
+    "calibracion",
+    "actualizacion-bayesiana",
+    "sabiduria-de-la-multitud"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "¿Superadictos a las noticias?",
+   "lede": "Un pronóstico no es un boleto de lotería que se compra y se guarda: hay que actualizarlo cuando llega información nueva. Este capítulo trata del arte de actualizar. Hay dos peligros opuestos: reaccionar poco, porque nos aferramos a lo que creíamos, y reaccionar demasiado, porque nos impresiona cualquier noticia. Tetlock muestra cómo los superpronosticadores navegan entre ambos con muchas actualizaciones pequeñas, y cuándo conviene romper esa regla y girar el timón con fuerza.",
+   "centralIdea": "Actualizar bien es corregir el pronóstico con cada evidencia nueva, en proporción a su valor: ni aferrarse a la creencia anterior ni dejarse arrastrar por cualquier noticia.",
+   "centralNote": "En teoría de juegos: es la regla de Bayes en la práctica; cada evidencia mueve la creencia según cuánto más probable es bajo una hipótesis que bajo otra.",
+   "simple": [
+    "Imagina que estimaste que un proyecto terminaría en marzo. Llega la noticia de que una persona clave renuncia. Si no cambias nada, reaccionas poco. Si de golpe dices que terminará en diciembre, quizá reaccionas de más.",
+    "Los mejores pronosticadores hacen muchos ajustes pequeños: cada dato nuevo mueve un poco su estimación. Y solo hacen giros grandes cuando descubren que su base estaba equivocada."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El método resumido",
+     "story": "Tetlock resume cómo trabajan los superpronosticadores: descomponer la pregunta, distinguir lo que se sabe de lo que no, adoptar primero la visión desde fuera y después la desde dentro, comparar con las opiniones de otros y con los mercados de predicción, sintetizar todo en una sola visión y expresarla con una probabilidad fina. Y añade que eso es solo el comienzo: el pronóstico hay que mantenerlo vivo con la información que va llegando.",
+     "simple": "Hacer un buen pronóstico inicial es la mitad del trabajo; la otra mitad es actualizarlo.",
+     "lesson": "Un pronóstico es un juicio vivo, no una apuesta cerrada.",
+     "life": "Pon fecha de revisión a cada estimación importante del equipo y actualízala con lo que se aprendió.",
+     "crossRef": "Caps. 5 y 6: el método completo."
+    },
+    {
+     "title": "Actualizar no es solo seguir las noticias",
+     "story": "Los superpronosticadores actualizan con más frecuencia que los demás, y esa podría parecer toda su ventaja: más tiempo leyendo noticias. Pero Tetlock muestra que también sus pronósticos iniciales son mejores, antes de cualquier actualización. Y actualizar bien no es reaccionar a cada titular: exige distinguir qué información es relevante. La investigación sobre el efecto de dilución muestra que la información irrelevante debilita nuestros juicios: cuando a una descripción se le agregan detalles neutros, la gente se vuelve menos segura de conclusiones que antes sostenía con razón.",
+     "simple": "Leer más noticias no basta. Hay que saber cuáles cambian el panorama y cuáles son ruido.",
+     "lesson": "La calidad de la actualización depende de distinguir la señal del ruido.",
+     "life": "Cuando llegue una noticia sobre un competidor o un cambio en la empresa, pregunta: «¿cambia esto la probabilidad de lo que estimamos?». Si no, no ajustes.",
+     "crossRef": "Thinking in Bets, cap. 6: no mirar la cotización minuto a minuto."
+    },
+    {
+     "title": "Reaccionar poco: Abe y Yasukuni",
+     "story": "IARPA preguntó si el primer ministro japonés Shinzo Abe visitaría el santuario de Yasukuni, que honra a soldados incluidos criminales de guerra, antes de fin de 2013. Bill Flack pensó que no le convenía políticamente. Un allegado de Abe dijo, extraoficialmente, que sí iría. Bill lo descartó porque no le parecía lógico y no actualizó. El 26 de diciembre Abe visitó Yasukuni. Bill se aferró a su modelo de cómo pensaba Abe en vez de dejar que la evidencia lo corrigiera.",
+     "simple": "Bill tenía una teoría de lo que Abe haría, y cuando llegó una pista en contra, confió más en su teoría que en la pista.",
+     "lesson": "La subreacción nace de estar comprometidos con nuestra explicación anterior.",
+     "life": "Cuando un usuario o un cliente te dé una señal que contradice tu modelo de lo que «debería» querer, tómala en serio aunque no te parezca lógica.",
+     "crossRef": "Razonamiento motivado (Thinking in Bets, cap. 2)."
+    },
+    {
+     "title": "El compromiso con la creencia",
+     "story": "En 1942, Estados Unidos encarceló a 112.000 personas de origen japonés, la mayoría ciudadanos, por temor a sabotajes que nunca ocurrieron. Earl Warren, entonces fiscal general de California y luego un juez defensor de las libertades civiles, sostuvo que la ausencia de sabotajes era la prueba de que se preparaba uno grande. Tetlock explica que cuanto más comprometidos estamos con una creencia, por identidad o por haber actuado según ella, más nos cuesta admitir el error. Dan Kahan muestra que nuestras opiniones sobre riesgos dependen más de la identidad que de la evidencia.",
+     "simple": "Si cambiar de opinión te obliga a reconocer que hiciste algo grave, harás casi cualquier cosa por no cambiarla.",
+     "lesson": "El compromiso emocional y de identidad con una creencia la blinda contra la evidencia.",
+     "life": "Si defendiste públicamente una tecnología o un proveedor, ten cuidado: tu compromiso hará que leas mal las señales en contra. Pide que otra persona evalúe.",
+     "crossRef": "Costos hundidos y compromiso (Good Strategy Bad Strategy, cap. 18)."
+    },
+    {
+     "title": "Reaccionar demasiado: el hielo del Ártico",
+     "story": "En agosto de 2014, IARPA preguntó si el hielo del Ártico el 15 de septiembre sería menor que un año antes. Estaba muy parejo. Doug Lorch empezó en 55% de que sí. Luego un informe de datos, que resultó defectuoso, lo llevó a subir hasta 95%. Cuando vio que el informe fallaba, en vez de seguir con ajustes pequeños desde 95%, regresó a su pronóstico inicial de 55% y luego bajó a 15%, que resultó acertado. Reconoció que su 95% se basaba en un dato malo y lo descartó por completo.",
+     "simple": "Si tu estimación se basaba en un dato que resultó falso, no la ajustes un poco: vuelve a empezar.",
+     "lesson": "Las actualizaciones pequeñas son la regla, pero si la base cambia, hay que hacer un giro grande.",
+     "life": "Si descubres que el estimado de un proyecto se basó en un requisito equivocado, no lo «corrijas un poco»: recalcúlalo desde cero.",
+     "crossRef": "Bayes: una evidencia que invalida la anterior obliga a recalcular desde la probabilidad previa."
+    },
+    {
+     "title": "Muchas actualizaciones pequeñas",
+     "story": "El superpronosticador Tim Minto pronosticó si el número de refugiados sirios superaría cierta cifra en tres meses. Cambió su pronóstico 34 veces. Algunas actualizaciones lo alejaron de la respuesta correcta, pero la tendencia fue en la dirección correcta. Su cambio promedio fue de apenas 3,5 puntos, y su puntaje de Brier final fue un excelente 0,07. Tetlock explica que pocas actualizaciones pequeñas llevan a subreaccionar, y muchas grandes a sobrerreaccionar; muchas pequeñas pasan entre Escila y Caribdis. Es la lógica del teorema de Bayes.",
+     "simple": "Ajusta poquito cada vez que aprendes algo, y muchas veces. Así no te quedas atrás ni te pasas.",
+     "lesson": "Muchas actualizaciones pequeñas y proporcionales a la evidencia producen los mejores pronósticos.",
+     "life": "Revisa las estimaciones del equipo cada semana con pequeños ajustes en vez de reestimar todo al final del trimestre.",
+     "crossRef": "Actualización bayesiana: cada evidencia mueve la creencia según su fuerza."
+    },
+    {
+     "title": "Reglas con criterio",
+     "story": "Tetlock recuerda las reglas de Orwell para escribir bien, cuya última es romper cualquiera de ellas antes que escribir algo bárbaro. Con el pronóstico pasa lo mismo: no hay fórmula mágica, solo principios con muchas salvedades. Queremos reglas que garanticen buenos resultados, y por eso nos atraen los erizos con certezas. Los superpronosticadores entienden los principios y saben que aplicarlos requiere juicio.",
+     "simple": "No hay receta que funcione siempre; hay principios que se aplican con criterio.",
+     "lesson": "El buen juicio consiste en saber cuándo seguir una regla y cuándo romperla.",
+     "life": "Usa los principios de estimación como guía, no como dogma. Si una regla produce algo absurdo en un caso, rómpela y explica por qué.",
+     "crossRef": "Good Strategy Bad Strategy: la estrategia requiere juicio, no plantillas."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pon fecha de revisión",
+     "text": "Cada estimación importante debe tener cuándo se actualizará."
+    },
+    {
+     "title": "Separa señal de ruido",
+     "text": "Pregunta si la noticia cambia la probabilidad antes de ajustar."
+    },
+    {
+     "title": "Cuida tu compromiso",
+     "text": "Si defendiste algo en público, pide a otro que evalúe las señales en contra."
+    },
+    {
+     "title": "Ajusta poco y seguido",
+     "text": "Muchos ajustes pequeños superan a uno grande y tardío."
+    },
+    {
+     "title": "Recalcula si cambió la base",
+     "text": "Si el supuesto principal era falso, estima desde cero."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Pronóstico vivo",
+     "text": "Hay que actualizarlo con cada evidencia."
+    },
+    {
+     "title": "Señal y ruido",
+     "text": "No toda noticia cambia el panorama."
+    },
+    {
+     "title": "Subreacción",
+     "text": "Aferrarse a la teoría propia ignora la evidencia."
+    },
+    {
+     "title": "Sobrerreacción",
+     "text": "Un dato malo puede arrastrarnos demasiado lejos."
+    },
+    {
+     "title": "Pasos pequeños",
+     "text": "Muchas correcciones pequeñas llevan al rumbo correcto."
+    }
+   ],
+   "keyTerms": [
+    "actualizacion-bayesiana",
+    "regla-de-bayes",
+    "efecto-dilucion",
+    "costo-hundido",
+    "puntaje-de-brier"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Beta perpetua",
+   "lede": "¿Se puede aprender a pronosticar? Tetlock responde que sí, pero solo practicando con retroalimentación, como se aprende a andar en bicicleta. Muestra que una capacitación de una hora mejoró la precisión en cerca de 10%, explica por qué la retroalimentación del pronóstico es lenta y engañosa, describe el sesgo retrospectivo que nos hace recordar que «lo sabíamos», y presenta el rasgo que mejor predice quién llega a superpronosticador: la beta perpetua, el compromiso constante con actualizar las creencias y mejorar. Es unas tres veces más predictivo que la inteligencia.",
+   "centralIdea": "Pronosticar bien se aprende practicando, revisando los errores con honestidad y perseverando; el mejor predictor de éxito es tratarse a uno mismo como una versión beta que siempre mejora.",
+   "centralNote": "En teoría de juegos: es aprendizaje en juegos repetidos; sin retroalimentación clara y sin corregir el sesgo retrospectivo, la estrategia no converge a la mejor respuesta.",
+   "simple": [
+    "Nadie aprende a andar en bicicleta leyendo un manual: se cae, se ajusta y vuelve a intentarlo. Con las estimaciones de un proyecto pasa lo mismo, pero el golpe llega meses después y es difícil saber qué falló.",
+    "Tetlock dice que los mejores tratan cada pronóstico como un experimento: lo revisan, admiten si tuvieron suerte y ajustan su método. Se consideran siempre «en versión beta»."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Aprender del fracaso: Mary Simpson",
+     "story": "Mary Simpson, doctora en economía y exdirectiva de una eléctrica de California, no vio venir la crisis financiera de 2007–2008, aunque tenía la formación para entenderla. Sus ahorros de retiro se desplomaron. Eso la motivó a mejorar su capacidad de prever, y se unió al Good Judgment Project, donde llegó a superpronosticadora. Su fracaso fue el comienzo del aprendizaje.",
+     "simple": "Un error grande puede ser el mejor motivo para aprender a decidir mejor.",
+     "lesson": "El fracaso bien analizado es el punto de partida de la mejora.",
+     "life": "Cuando una estimación tuya falle mucho, no la escondas: úsala como caso de estudio con tu equipo.",
+     "crossRef": "Thinking in Bets, cap. 3: aprender de los resultados."
+    },
+    {
+     "title": "Se aprende haciendo",
+     "story": "Un bebé que aprende a sentarse se cae, ajusta y vuelve a intentar. El contador que juega golf por primera vez falla mucho antes de ser competente. Ni siquiera los simuladores bastan para formar a un piloto de combate: necesita horas de vuelo. Tetlock muestra que una capacitación de solo una hora sobre conceptos básicos de pronóstico (tasa base, sesgos comunes, promediar opiniones) mejoró la precisión en cerca de 10% durante todo un año. Pero la teoría solo da el punto de partida: el resto es práctica.",
+     "simple": "Un poco de teoría ayuda mucho, pero se aprende de verdad practicando y fallando.",
+     "lesson": "La práctica deliberada con retroalimentación es lo que convierte el conocimiento en habilidad.",
+     "life": "Haz que tu equipo estime con frecuencia (por ejemplo, cada tarea) y compare con lo real. Es la práctica que forma el criterio.",
+     "crossRef": "Keynes: cambiar de opinión ante los hechos."
+    },
+    {
+     "title": "Retroalimentación lenta y ruidosa",
+     "story": "En la bicicleta, el ciclo de intentar, fallar, analizar y ajustar dura segundos. En el pronóstico puede durar meses o años, y el azar pesa mucho más. Los meteorólogos tienen buena retroalimentación porque pronostican a diario y ven el resultado al día siguiente; por eso están bien calibrados. Los policías, en cambio, creen detectar mentiras mejor de lo que lo hacen, porque nunca reciben retroalimentación clara. Sin retroalimentación precisa y rápida, la confianza crece más que la habilidad.",
+     "simple": "Si nunca te enteras de si acertaste, tu confianza crece aunque no mejores.",
+     "lesson": "Para aprender a pronosticar hacen falta resultados claros y verificables.",
+     "life": "Diseña tus estimaciones para que tengan resultado verificable pronto (tareas pequeñas, hitos cortos). Así el equipo aprende rápido.",
+     "crossRef": "Superforecasting, cap. 3: pronósticos medibles."
+    },
+    {
+     "title": "El sesgo retrospectivo",
+     "story": "¿Qué probabilidad le dabas en 1991 a que George H. W. Bush ganara la reelección? Después de la guerra del Golfo era muy popular; un sketch de Saturday Night Live mostraba a los demócratas tratando de evitar ser el candidato condenado a perder contra él. Perdió con Clinton. Hoy, la mayoría recuerda haber dado menos probabilidad a Bush de la que realmente le daba. Es el sesgo retrospectivo: después de saber qué pasó, recordamos que lo veíamos venir. Los expertos de Tetlock aceptaban los escenarios de «casi acerté» y rechazaban los de «casi fallo».",
+     "simple": "Después de que algo pasa, sentimos que siempre lo supimos. Eso nos impide aprender.",
+     "lesson": "El sesgo retrospectivo destruye la retroalimentación; por eso hay que registrar los pronósticos antes.",
+     "life": "Escribe tus estimaciones y su razonamiento antes de saber el resultado. Después, compara con el documento y no con tu memoria.",
+     "crossRef": "Thinking in Bets, cap. 6: no podar el árbol."
+    },
+    {
+     "title": "«Tuvimos suerte»",
+     "story": "Devyn Duffy, superpronosticador, acertó un pronóstico y en vez de atribuirse el mérito escribió: «Tuvimos suerte». Revisó si su razonamiento era correcto o si había ganado por algo que no previó. Los superpronosticadores hacen revisiones posteriores incluso de sus aciertos, porque un acierto por la razón equivocada enseña una lección falsa. Además, están dispuestos a considerar los escenarios en que pudieron equivocarse.",
+     "simple": "Revisa también tus aciertos: quizá ganaste por suerte y no por tu razonamiento.",
+     "lesson": "Los análisis posteriores deben hacerse en el éxito y en el fracaso.",
+     "life": "En la retrospectiva de un proyecto exitoso, pregunta: «¿qué salió bien por suerte?». Es tan valioso como revisar los fracasos.",
+     "crossRef": "Thinking in Bets, cap. 3: clasificar resultados."
+    },
+    {
+     "title": "Tenacidad y beta perpetua",
+     "story": "La psicóloga Angela Duckworth llama «grit» a la perseverancia apasionada hacia metas de largo plazo. Los superpronosticadores la tienen: siguen intentando aunque tarde. Pero el rasgo que mejor predice llegar a superpronosticador es la beta perpetua: el compromiso con actualizar las creencias y mejorar uno mismo. Es cerca de tres veces más predictivo que la inteligencia, su rival más cercano. Parafraseando a Edison, pronosticar es 75% sudor y 25% inspiración.",
+     "simple": "Lo que más importa no es ser listo, sino estar siempre dispuesto a corregirte y mejorar.",
+     "lesson": "El compromiso con la mejora continua predice el éxito mejor que el talento.",
+     "life": "Al evaluar a tu equipo, valora la disposición a aprender y corregirse tanto como la habilidad actual. Es la que predice quién crecerá.",
+     "crossRef": "The Manager's Path: crecer como líder exige la misma actitud."
+    },
+    {
+     "title": "Retrato del superpronosticador",
+     "story": "Tetlock resume los rasgos: en filosofía, cauteloso (nada es seguro), humilde (la realidad es compleja) y no determinista (lo que pasa no estaba destinado). En habilidades, activamente abierto, inteligente y curioso, reflexivo, numérico. En método, pragmático (no atado a una idea), analítico, de ojo de libélula, probabilístico, actualizador meticuloso y consciente de sus sesgos. En trabajo, con mentalidad de crecimiento y tenacidad. No todos tienen todo, y unas fortalezas compensan otras. Falta un elemento: los demás.",
+     "simple": "El superpronosticador es humilde, curioso, numérico, flexible y persistente.",
+     "lesson": "Pronosticar bien es una combinación de actitudes, habilidades y hábitos que se pueden cultivar.",
+     "life": "Usa la lista como guía para tu propio desarrollo: identifica qué rasgo te falta y trabájalo.",
+     "crossRef": "Cap. 9: los superequipos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Practica con frecuencia",
+     "text": "Haz que el equipo estime a menudo y compare con lo real."
+    },
+    {
+     "title": "Acorta la retroalimentación",
+     "text": "Diseña hitos cortos y verificables."
+    },
+    {
+     "title": "Registra antes",
+     "text": "Escribe estimaciones y razones antes de conocer el resultado."
+    },
+    {
+     "title": "Revisa los aciertos",
+     "text": "Pregunta qué salió bien por suerte."
+    },
+    {
+     "title": "Valora la beta perpetua",
+     "text": "Premia la disposición a corregirse y aprender."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Haciendo se aprende",
+     "text": "La práctica con retroalimentación forma el criterio."
+    },
+    {
+     "title": "Una hora ayuda",
+     "text": "Un poco de teoría mejora mucho el punto de partida."
+    },
+    {
+     "title": "Lo sabía",
+     "text": "El sesgo retrospectivo borra lo que de verdad pensábamos."
+    },
+    {
+     "title": "Tuvimos suerte",
+     "text": "Los aciertos también se revisan."
+    },
+    {
+     "title": "Beta perpetua",
+     "text": "Mejorar siempre predice el éxito más que la inteligencia."
+    }
+   ],
+   "keyTerms": [
+    "beta-perpetua",
+    "sesgo-retrospectivo",
+    "calibracion",
+    "superpronosticador"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Superequipos",
+   "lede": "¿Pronostican mejor los equipos que los individuos? Los grupos pueden caer en el pensamiento de grupo, como el equipo de Kennedy en Bahía de Cochinos, o pueden afinar el juicio, como el mismo equipo meses después en la crisis de los misiles. Tetlock puso a prueba la pregunta: los equipos fueron 23% más precisos que los individuos, y los superequipos superaron incluso a los mercados de predicción. El capítulo explica qué los hizo funcionar: crítica respetuosa, preguntas de precisión, generosidad y diversidad, además de un algoritmo que «extremiza» los promedios.",
+   "centralIdea": "Los equipos pronostican mejor que los individuos si mezclan crítica franca con respeto, comparten información y valoran la diversidad; un buen equipo puede superar a un mercado de predicción.",
+   "centralNote": "En teoría de juegos: el equipo es un mecanismo de agregación de información; el pensamiento de grupo es un equilibrio de coordinación malo donde nadie quiere ser el primero en discrepar.",
+   "simple": [
+    "Un equipo de desarrollo puede estimar mejor que cualquiera de sus miembros, o mucho peor si todos le dan la razón al líder. La diferencia está en si la gente se atreve a cuestionar y en cómo lo hace.",
+    "Tetlock encontró que los mejores equipos discutían con franqueza pero con respeto, preguntaban «¿cómo lo sabes?» sin ofender y se ayudaban entre sí."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Bahía de Cochinos y la crisis de los misiles",
+     "story": "En enero de 1961, el New York Times informó que Estados Unidos entrenaba a exiliados cubanos en Guatemala. Aun así, el equipo de Kennedy aprobó la invasión de Bahía de Cochinos, que fracasó estrepitosamente. El psicólogo Irving Janis lo llamó pensamiento de grupo: un grupo cohesionado suprime las dudas para mantener la armonía. En octubre de 1962, el mismo equipo manejó la crisis de los misiles con mucho más acierto: Kennedy salía de algunas reuniones para que hablaran con libertad, invitaron voces externas y debatieron a fondo. Las mismas personas, con otro proceso, decidieron mucho mejor.",
+     "simple": "El mismo equipo puede ser muy torpe o muy sabio. Depende de cómo discute.",
+     "lesson": "La calidad de las decisiones de un grupo depende de su proceso, no solo de sus miembros.",
+     "life": "En decisiones grandes, sal de la sala un momento para que el equipo discuta sin tu influencia, e invita a alguien externo a cuestionar.",
+     "crossRef": "Five Dysfunctions: el miedo al conflicto y la falta de compromiso."
+    },
+    {
+     "title": "¿Equipo o no equipo?",
+     "story": "Había argumentos para ambos lados. En contra: el ocio cognitivo (dejar que otros hagan el trabajo) y el pensamiento de grupo. A favor: compartir información y perspectivas. Tetlock lo probó asignando al azar a pronosticadores a trabajar solos o en equipos. Los equipos fueron cerca de 23% más precisos que los individuos. Y cuando juntaron a superpronosticadores en superequipos, mejoraron aún más.",
+     "simple": "Bien organizados, los equipos estiman mejor que las personas solas.",
+     "lesson": "El trabajo en equipo mejora el pronóstico si se gestionan sus riesgos.",
+     "life": "Para estimaciones importantes, haz que varias personas estimen y discutan, en vez de que una sola decida.",
+     "crossRef": "Thinking in Bets, cap. 4: el sistema de compañeros."
+    },
+    {
+     "title": "Superar la timidez: Elaine Rich",
+     "story": "Elaine Rich, farmacéutica del centro médico Walter Reed, se sintió intimidada al entrar a su equipo: algunos tenían credenciales impresionantes y ella ninguna. Al principio casi no opinaba. Otros contaron que en el primer año había mucho «baile»: querían discrepar, pero temían ofender, y temas como el de Arafat se volvieron casi tabú. Con el tiempo aprendieron que cuestionar con respeto no era un ataque y que el equipo mejoraba cuando todos aportaban.",
+     "simple": "Si la gente teme ofender, no dice lo que piensa, y el equipo pierde información.",
+     "lesson": "La crítica franca necesita confianza para no sentirse como agresión.",
+     "life": "Pide explícitamente la opinión de los más callados o nuevos del equipo; suelen tener información que nadie más aporta.",
+     "crossRef": "Supercommunicators: crear seguridad para las conversaciones difíciles."
+    },
+    {
+     "title": "Preguntas de precisión",
+     "story": "Los superequipos aprendieron a usar «preguntas de precisión»: en vez de decir «estás equivocado», preguntaban qué significaba exactamente un término, qué evidencia sostenía una afirmación o qué haría falta para que la conclusión fuera falsa. Esas preguntas desarman argumentos débiles sin atacar a la persona. Combinaban franqueza con respeto, y nadie era indispensable: cualquiera podía ser cuestionado, incluido quien tenía más credenciales.",
+     "simple": "Preguntar «¿cómo sabemos eso?» desarma un mal argumento sin ofender.",
+     "lesson": "La crítica efectiva se hace con preguntas precisas, no con descalificaciones.",
+     "life": "En revisiones de diseño, practica preguntas como «¿qué datos tenemos?» o «¿qué tendría que pasar para que esto falle?».",
+     "crossRef": "Never Split the Difference: preguntas calibradas."
+    },
+    {
+     "title": "Dar más de lo que se recibe",
+     "story": "Adam Grant distingue entre los que dan, los que toman y los que equilibran. En los superequipos, los miembros más valiosos eran dadores: compartían información, explicaban su razonamiento y ayudaban a los demás sin llevar la cuenta. Esa generosidad creaba un clima en el que todos aportaban y el equipo aprendía más rápido. Un equipo de personas que solo buscan su lucimiento no comparte lo que sabe.",
+     "simple": "Los mejores equipos están llenos de gente que comparte lo que sabe sin esperar nada a cambio.",
+     "lesson": "La generosidad intelectual multiplica el rendimiento del grupo.",
+     "life": "Reconoce y premia a quienes documentan, explican y ayudan a otros. Son los que hacen que el equipo funcione.",
+     "crossRef": "Evolution of Cooperation: la cooperación sostenida beneficia a todos."
+    },
+    {
+     "title": "Superequipos contra mercados de predicción",
+     "story": "Un mercado de predicción vende contratos que pagan un dólar si algo ocurre; si el contrato cuesta 40 centavos y crees que hay 60% de probabilidad, compras, y así el precio refleja la probabilidad colectiva. Mercados como el Iowa Electronic Markets tienen buen historial y casi todos los economistas creían que ganarían. Tetlock asignó al azar pronosticadores a trabajar solos, en equipos o en mercados. Los mercados superaron a los individuos y a los equipos normales, pero los superequipos superaron a los mercados por un margen de entre 15% y 30%.",
+     "simple": "Un equipo excelente, bien organizado, puede predecir mejor que un mercado de apuestas.",
+     "lesson": "Un grupo bien diseñado de buenos pronosticadores puede superar incluso a los mercados.",
+     "life": "Para decisiones de alto impacto, un pequeño grupo de buenos estimadores que discute con método puede ser tu mejor herramienta.",
+     "crossRef": "Thinking in Bets, cap. 4: mercados de predicción."
+    },
+    {
+     "title": "Extremizar el promedio",
+     "story": "Promediar pronósticos mejora la precisión, pero el promedio tiende a quedar cerca del 50%, porque cada persona tiene solo una parte de la información. Si cada uno, con su información parcial, dice 70%, y juntos tienen mucha más información, la probabilidad real probablemente sea más alta. Por eso el equipo de Tetlock creó un algoritmo que «extremiza» el promedio, alejándolo del 50%. Funciona mejor cuanto más diversos son los pronosticadores; con equipos que ya comparten toda la información, ayuda poco.",
+     "simple": "Si muchas personas con información distinta están de acuerdo, la probabilidad es más extrema que el promedio de lo que dicen.",
+     "lesson": "La diversidad de información justifica ajustar el promedio colectivo hacia los extremos.",
+     "life": "Si varias áreas independientes de tu empresa te advierten del mismo riesgo, tómalo más en serio que lo que sugiere cada advertencia por separado.",
+     "crossRef": "Bayes: evidencias independientes que apuntan en la misma dirección se acumulan."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diseña el proceso de discusión",
+     "text": "Sal de la sala, invita voces externas y pide objeciones."
+    },
+    {
+     "title": "Da voz a los callados",
+     "text": "Pide la opinión de los nuevos o tímidos antes que la de los veteranos."
+    },
+    {
+     "title": "Usa preguntas de precisión",
+     "text": "Cuestiona con «¿cómo lo sabemos?», no con «estás mal»."
+    },
+    {
+     "title": "Premia a los dadores",
+     "text": "Reconoce a quienes comparten conocimiento y ayudan."
+    },
+    {
+     "title": "Suma evidencias independientes",
+     "text": "Varias señales distintas en la misma dirección pesan más que cada una sola."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Proceso, no personas",
+     "text": "El mismo equipo decide mal o bien según cómo discute."
+    },
+    {
+     "title": "Equipos ganan",
+     "text": "Bien organizados, superan a los individuos."
+    },
+    {
+     "title": "Respeto y franqueza",
+     "text": "La crítica útil necesita confianza."
+    },
+    {
+     "title": "Dadores",
+     "text": "La generosidad intelectual multiplica al grupo."
+    },
+    {
+     "title": "Extremizar",
+     "text": "Muchas fuentes independientes de acuerdo valen más que su promedio."
+    }
+   ],
+   "keyTerms": [
+    "pensamiento-de-grupo",
+    "mercado-de-prediccion",
+    "sabiduria-de-la-multitud",
+    "agregacion-de-informacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "El dilema del líder",
+   "lede": "Los líderes deben decidir, y para eso necesitan buenos pronósticos. Pero también deben inspirar confianza, ser decididos y tener una visión. ¿Cómo se concilia eso con la humildad, la duda y la actualización constante de los superpronosticadores? Tetlock encuentra la respuesta en un lugar incómodo: el ejército alemán de Helmuth von Moltke y su principio de «mando por misión», que combinaba incertidumbre en el análisis con determinación en la acción. Lo conecta con Eisenhower, Patton, Petraeus, 3M y Amazon.",
+   "centralIdea": "Un líder puede ser humilde al analizar y decidido al actuar: la duda va en el juicio, la determinación en la ejecución, y el mando por misión deja que los de abajo decidan cómo cumplir el objetivo.",
+   "centralNote": "En teoría de juegos: el mando por misión es un problema de delegación con información local; dar el objetivo y la intención permite que el agente con mejor información elija la acción.",
+   "simple": [
+    "Imagina un líder técnico que analiza con cuidado si migrar a una nueva tecnología: admite dudas, pide opiniones y estima riesgos. Pero una vez decidido, explica el objetivo con claridad y deja que el equipo resuelva los detalles sin consultarle cada paso.",
+    "Tetlock dice que eso no es contradictorio: se puede dudar al pensar y ser firme al actuar. Lo que no funciona es dudar en la acción o ser soberbio en el análisis."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo que se espera de un líder",
+     "story": "Toda lista de cualidades de liderazgo incluye confianza, decisión y visión: el líder debe creer que se puede, decidir sin rumiar eternamente y señalar hacia dónde ir. A primera vista choca con lo que hacen los superpronosticadores: dudar, decir «tal vez», cambiar de opinión con cada dato. Tetlock plantea el dilema: si un líder piensa como un superpronosticador, ¿podrá liderar?",
+     "simple": "Al líder se le pide seguridad, y al buen pronosticador, duda. Parece que no caben juntos.",
+     "lesson": "El dilema existe, pero se resuelve separando el análisis de la acción.",
+     "life": "Identifica en qué momentos tu equipo necesita tu duda (análisis, planificación) y en cuáles tu firmeza (ejecución, comunicación del rumbo).",
+     "crossRef": "The Manager's Path: decidir y comunicar como líder técnico."
+    },
+    {
+     "title": "Moltke: nada es seguro",
+     "story": "Helmuth von Moltke, jefe del estado mayor prusiano en el siglo XIX, decía que ningún plan sobrevive al contacto con el enemigo. Su escuela enseñaba a los oficiales a cuestionar todo, incluso a sus superiores, y a debatir abiertamente. Pero una vez tomada la decisión, la ejecución debía ser firme. El manual alemán decía que no se debía abandonar un curso de acción sin una razón de peso, pero que aferrarse a él cuando la situación cambia lleva al fracaso: el arte de mandar es reconocer el momento en que hace falta una nueva decisión.",
+     "simple": "Duda mientras planeas; ejecuta con firmeza; y cambia el plan solo cuando la realidad lo exija.",
+     "lesson": "La incertidumbre se reconoce en el análisis; la determinación se aplica en la acción.",
+     "life": "Establece criterios claros de cuándo se revisa una decisión en curso, para que el equipo no dude a cada paso ni se aferre ciegamente.",
+     "crossRef": "Thinking in Bets, cap. 6: contratos de Ulises y criterios de parada."
+    },
+    {
+     "title": "Mando por misión (Auftragstaktik)",
+     "story": "El principio central era el mando por misión: el superior dice qué hay que lograr y por qué, pero no cómo. Moltke escribió que la guerra no se dirige desde la mesa del cuartel general: las decisiones rápidas solo se toman en el terreno. El poder de decisión baja por la jerarquía hasta quienes ven la situación local. Así, los subordinados pueden adaptarse cuando el plan no coincide con la realidad, sin perder de vista la intención del mando.",
+     "simple": "Explica el objetivo y la razón; deja que tu equipo decida cómo lograrlo.",
+     "lesson": "Delegar el «cómo» a quien tiene mejor información local mejora la adaptación.",
+     "life": "Al asignar una tarea, comunica el resultado esperado, la razón y los límites, y deja el diseño de la solución al equipo.",
+     "crossRef": "Problema principal-agente: la información está abajo; el objetivo, arriba."
+    },
+    {
+     "title": "El ejército de Estados Unidos y los rebeldes",
+     "story": "El ejército estadounidense de esa época hacía lo contrario: obediencia sin preguntas y órdenes larguísimas; las del desembarco en África del Norte tenían el tamaño de un catálogo de Sears. Aun así hubo oficiales que pensaban distinto. Patton decía que no hay que decirle a la gente cómo hacer las cosas, sino qué hacer, y te sorprenderá con su ingenio. Eisenhower, antes del Día D, escribió una nota asumiendo toda la responsabilidad en caso de fracaso: reconocía la incertidumbre y aun así decidía. David Petraeus dijo a Tetlock que hay que proteger a los pensadores fuera de lo común.",
+     "simple": "Los mejores generales daban objetivos, no instrucciones, y asumían la responsabilidad de decidir con incertidumbre.",
+     "lesson": "Un líder puede reconocer que puede fallar y aun así decidir con firmeza.",
+     "life": "Cuando tomes una decisión arriesgada, asume públicamente la responsabilidad. Eso da seguridad al equipo para ejecutar sin miedo.",
+     "crossRef": "Five Dysfunctions: compromiso aun sin consenso total."
+    },
+    {
+     "title": "El mando por misión en las empresas",
+     "story": "William Coyne, vicepresidente de investigación de 3M, una empresa famosa por innovar, decía: «Le decimos a la gente qué queremos lograr, pero no cómo». Jeff Bezos incluyó en los principios de liderazgo de Amazon: «Ten agallas; discrepa y comprométete». Se puede debatir con fuerza antes de decidir, pero una vez decidido, todos ejecutan aunque hayan discrepado.",
+     "simple": "Discute todo lo que quieras antes de decidir; después, compromete todo tu esfuerzo.",
+     "lesson": "El debate libre antes de decidir y el compromiso total después son compatibles.",
+     "life": "Adopta «discrepa y comprométete» en tu equipo: cada uno dice lo que piensa en la discusión, y luego todos apoyan la decisión.",
+     "crossRef": "Five Dysfunctions: conflicto productivo seguido de compromiso."
+    },
+    {
+     "title": "Humildad intelectual sin baja autoestima",
+     "story": "Tetlock distingue la humildad intelectual, que reconoce lo difícil que es conocer la realidad, de la falta de confianza en uno mismo. Un líder puede tener mucha confianza en su capacidad y aun así ser humilde sobre lo que sabe. Además advierte que hay que separar hechos de valores: Doug Lorch falló un pronóstico sobre si los rebeldes sirios tomarían Alepo porque su rechazo al régimen de Assad lo llevó a desear que ganaran. Joshua Frankel se dio cuenta de que su optimismo lo hacía errar sobre Corea del Norte.",
+     "simple": "Puedes confiar en ti y, a la vez, aceptar que no sabes todo. Y no dejes que lo que deseas cambie lo que crees que pasará.",
+     "lesson": "La humildad intelectual y la confianza personal pueden coexistir; los deseos no deben contaminar los pronósticos.",
+     "life": "Cuando quieras mucho que algo salga bien (tu propuesta, tu equipo), pide a alguien neutral que revise tu estimación.",
+     "crossRef": "Razonamiento motivado (Thinking in Bets, cap. 2)."
+    },
+    {
+     "title": "¿Por qué la Wehrmacht?",
+     "story": "Tetlock reconoce que usar al ejército de Hitler como ejemplo incomoda. Lo hace precisamente por eso: para practicar separar el juicio moral del análisis. Que una organización sirva a una causa terrible no significa que todo lo que hacía fuera ineficaz; reconocer su capacidad de adaptación ayuda a entender por qué fue tan peligrosa. Mezclar el rechazo moral con el análisis de capacidades lleva a subestimar a los adversarios.",
+     "simple": "Que algo te parezca malo no significa que no funcione. Para entender, hay que separar ambas cosas.",
+     "lesson": "Separar los valores de los hechos es necesario para analizar con precisión.",
+     "life": "Cuando analices a un competidor que no te agrada, reconoce sus fortalezas. Subestimarlo por antipatía es un error estratégico.",
+     "crossRef": "48 Laws, ley 19: saber con quién tratas."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Separa análisis y acción",
+     "text": "Duda al planear, ejecuta con firmeza."
+    },
+    {
+     "title": "Da el qué y el porqué",
+     "text": "Deja el cómo a quien tiene la información local."
+    },
+    {
+     "title": "Define cuándo revisar",
+     "text": "Criterios claros para cambiar de rumbo sin dudar a cada paso."
+    },
+    {
+     "title": "Discrepa y comprométete",
+     "text": "Debate libre antes, compromiso total después."
+    },
+    {
+     "title": "Asume la responsabilidad",
+     "text": "Decidir con incertidumbre exige dar la cara si sale mal."
+    }
+   ],
+   "morals": [
+    {
+     "title": "El dilema",
+     "text": "Al líder se le pide seguridad; al pronosticador, duda."
+    },
+    {
+     "title": "Dos momentos",
+     "text": "Humildad en el análisis, firmeza en la ejecución."
+    },
+    {
+     "title": "Mando por misión",
+     "text": "Objetivos claros, métodos libres."
+    },
+    {
+     "title": "Discrepa y comprométete",
+     "text": "El debate y el compromiso no se oponen."
+    },
+    {
+     "title": "Hechos y valores",
+     "text": "Lo que deseas no debe cambiar lo que pronosticas."
+    }
+   ],
+   "keyTerms": [
+    "mando-por-mision",
+    "principal-agente",
+    "razonamiento-motivado",
+    "humildad-intelectual"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "¿Son realmente tan súper?",
+   "lede": "Tetlock somete su propio trabajo a las críticas más fuertes. Daniel Kahneman pregunta si los superpronosticadores son otro tipo de personas o personas que hacen otras cosas, y si escapan a los sesgos que él estudió. Nassim Taleb sostiene que lo que importa son los cisnes negros, eventos improbables de enorme impacto que nadie puede prever, y que pronosticar a un año es irrelevante. Tetlock responde con datos y con humildad: hay límites reales, pero el pronóstico a corto y mediano plazo sí importa, y las probabilidades están detrás de toda planificación de largo plazo.",
+   "centralIdea": "La previsión humana tiene límites, sobre todo ante eventos rarísimos y de largo plazo, pero eso no la hace inútil: mejorarla en lo que sí se puede prever, y reconocer lo que no, mejora las decisiones.",
+   "centralNote": "En teoría de juegos: los cisnes negros son estados de la naturaleza con probabilidad muy baja y pagos enormes; la planificación robusta prepara para ellos sin pretender predecirlos.",
+   "simple": [
+    "Nadie podía predecir la pandemia con fecha exacta, pero sí se podía saber que una pandemia era posible y prepararse. Y mientras tanto, estimar bien qué pasará en los próximos meses sigue siendo muy útil.",
+    "Tetlock acepta que hay cosas que no se pueden prever y dice que justamente por eso hay que hacer bien lo que sí se puede, y prepararse para lo que no."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "¿Personas distintas o que hacen cosas distintas?",
+     "story": "En el verano de 2014, Kahneman le preguntó a Tetlock si los superpronosticadores eran un tipo diferente de persona o personas que hacían cosas diferentes. Tetlock respondió: un poco de ambas. Puntúan por encima del promedio en inteligencia y apertura mental, aunque no de forma extraordinaria; lo que más los distingue es su forma de pensar y de trabajar, que se puede aprender.",
+     "simple": "Tienen algunas ventajas naturales, pero sobre todo hacen las cosas de otra manera.",
+     "lesson": "El buen pronóstico depende más de prácticas aprendibles que de rasgos innatos.",
+     "life": "No pienses que estimar bien es un don. Enseña el método y mide el progreso en tu equipo.",
+     "crossRef": "Cap. 8: la beta perpetua."
+    },
+    {
+     "title": "Sensibilidad al alcance",
+     "story": "Kahneman predijo que los superpronosticadores caerían en la «insensibilidad al alcance»: en un estudio clásico, la gente ofrecía casi lo mismo por salvar 2.000, 20.000 o 200.000 aves. Para el pronóstico, la probabilidad de que el régimen de Assad cayera en tres meses debía ser menor que en seis. Barbara Mellers preguntó a grupos distintos por cada plazo. Los pronosticadores normales dieron casi la misma respuesta para ambos plazos, como predijo Kahneman. Los superpronosticadores ajustaron la probabilidad al plazo, aunque no perfectamente.",
+     "simple": "La probabilidad de que algo pase en seis meses debe ser mayor que en tres. La mayoría lo olvida; los mejores no.",
+     "lesson": "Los superpronosticadores son menos vulnerables a ciertos sesgos porque piensan más en el detalle de la pregunta.",
+     "life": "Cuando estimes un riesgo, especifica siempre el plazo. «Riesgo de caída del sistema» sin plazo no significa nada.",
+     "crossRef": "Superforecasting, cap. 2: sustitución de la pregunta."
+    },
+    {
+     "title": "La crítica de Taleb: cisnes negros",
+     "story": "Nassim Taleb sostiene que la historia la cambian los cisnes negros: eventos muy improbables, imprevisibles y de enorme impacto, como el 11 de septiembre o la Primera Guerra Mundial. Si eso es lo único que importa, pronosticar si Serbia será candidata a la Unión Europea en un año es trivial. Tetlock reconoce que su torneo no dice nada sobre la capacidad de prever cisnes negros: eventos de probabilidad 1% o menos tardan décadas en acumular datos suficientes.",
+     "simple": "Lo más importante quizá sea lo más imprevisible, y eso nadie lo puede medir bien.",
+     "lesson": "Hay que reconocer con honestidad que la previsión no alcanza a los eventos rarísimos.",
+     "life": "No intentes predecir el próximo cisne negro de tu industria; diseña sistemas y equipos que resistan sorpresas (redundancia, reservas, flexibilidad).",
+     "crossRef": "Good Strategy Bad Strategy, cap. 18: la falacia de la navegación tranquila."
+    },
+    {
+     "title": "La historia no es solo cisnes negros",
+     "story": "Tetlock responde que la historia también avanza paso a paso: la esperanza de vida ha subido poco a poco, y el crecimiento económico de 1% anual en el siglo XIX y 2% en el XX transformó la miseria de los siglos anteriores. Además, muchos eventos que llamamos cisnes negros fueron grises: se podían imaginar aunque no fechar. Y aun ante eventos imprevisibles, las decisiones de largo plazo dependen de estimar probabilidades.",
+     "simple": "Los grandes cambios a veces vienen de golpe, pero muchos llegan poco a poco, y esos sí se pueden prever.",
+     "lesson": "El pronóstico de corto y mediano plazo importa porque la mayoría de las decisiones viven en ese horizonte.",
+     "life": "Concentra tu esfuerzo de estimación en lo que sí afecta tus decisiones de los próximos meses: capacidad, costos, adopción.",
+     "crossRef": "Superforecasting, cap. 1: relojes y nubes."
+    },
+    {
+     "title": "Prepararse sin predecir: terremotos y dos guerras",
+     "story": "Nadie sabe cuándo será el próximo gran terremoto de Tokio, pero los sismólogos saben dónde ocurren y de qué tamaño pueden ser. Por eso Tokio exige construcciones costosas que resistan megaterremotos, mientras en zonas menos sísmicas y más pobres esas normas no tienen sentido. Durante décadas, Estados Unidos mantuvo la capacidad de pelear dos guerras a la vez, no tres ni cuatro: era un juicio sobre probabilidades. Toda planificación de largo plazo esconde estimaciones de probabilidad, aunque rara vez se hagan explícitas.",
+     "simple": "No sabes cuándo vendrá el golpe, pero sí cuán probable y cuán grave es. Con eso decides cuánto prepararte.",
+     "lesson": "La planificación robusta se basa en estimar probabilidades e impactos, no en predecir fechas.",
+     "life": "Decide tu nivel de redundancia y respaldos según la probabilidad y el costo de cada falla, y escribe esas estimaciones para revisarlas.",
+     "crossRef": "Valor esperado y gestión del riesgo."
+    },
+    {
+     "title": "Humildad ante la historia",
+     "story": "Kahneman, Taleb y Tetlock coinciden en algo: la historia pudo ser muy distinta, y pequeños cambios habrían producido otros mundos. Imaginar historias alternativas da una sensación visceral de lo indeterminado que es el futuro, como contemplar cien mil millones de estrellas en cien mil millones de galaxias. Tetlock acepta esa humildad, pero insiste en que no debe ocultar que, con esfuerzo, las personas pueden pronosticar con precisión algunas cosas que importan mucho a escala humana.",
+     "simple": "El futuro es enormemente incierto, pero eso no significa que no podamos prever nada.",
+     "lesson": "La humildad y la ambición de pronosticar mejor no se excluyen.",
+     "life": "Comunica tus estimaciones con humildad («esto es lo que creemos y por qué») sin renunciar a estimar.",
+     "crossRef": "Thinking in Bets: pensar en apuestas es aceptar la incertidumbre y aun así decidir."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Especifica el plazo",
+     "text": "Todo riesgo o pronóstico necesita una fecha."
+    },
+    {
+     "title": "Diseña para sorpresas",
+     "text": "Redundancia y flexibilidad para lo que no se puede prever."
+    },
+    {
+     "title": "Estima probabilidad e impacto",
+     "text": "Decide cuánto prepararte según ambos factores."
+    },
+    {
+     "title": "Enfócate en el horizonte útil",
+     "text": "Estima con rigor lo que afecta tus decisiones de los próximos meses."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Un poco de ambas",
+     "text": "Rasgos y prácticas explican a los mejores."
+    },
+    {
+     "title": "El plazo importa",
+     "text": "La probabilidad depende del horizonte."
+    },
+    {
+     "title": "Cisnes negros",
+     "text": "Lo más raro no se puede medir bien."
+    },
+    {
+     "title": "Paso a paso",
+     "text": "Mucho del cambio es gradual y previsible."
+    },
+    {
+     "title": "Prepararse",
+     "text": "Se puede planificar sin predecir fechas."
+    }
+   ],
+   "keyTerms": [
+    "cisne-negro",
+    "insensibilidad-al-alcance",
+    "valor-esperado",
+    "efecto-mariposa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "¿Qué sigue?",
+   "lede": "Tetlock cierra con lo que podría cambiar. Si medir la precisión es tan útil, ¿por qué las organizaciones no lo hacen? Porque los pronósticos también sirven a otros fines: defender intereses, entretener, proteger reputaciones. Aun así, propone que la medición avance como avanzó la medicina con el sistema de resultados de Ernest Codman, advierte que los números son herramientas imperfectas que hay que mejorar, sueña con usar torneos de pronóstico para despolarizar debates públicos y termina con Bill Flack como ejemplo de beta perpetua.",
+   "centralIdea": "Medir la precisión de los pronósticos puede cambiar la forma de decidir en gobiernos y empresas, siempre que se haga con métricas cada vez mejores y se combine el juicio de expertos con la disciplina de los superpronosticadores.",
+   "centralNote": "En teoría de juegos: los pronósticos públicos son señales que sirven a muchos fines; solo la medición sistemática hace que la precisión sea lo que se premia.",
+   "simple": [
+    "Imagina que en tu empresa cada director tuviera un historial público de qué tan bien estimó sus proyectos. Las reuniones cambiarían: menos promesas grandilocuentes y más estimaciones honestas.",
+    "Tetlock sabe que eso incomoda a muchos, pero cree que, como pasó con la medicina, medir resultados termina imponiéndose porque mejora las decisiones."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El referéndum de Escocia",
+     "story": "Antes del referéndum de independencia de Escocia del 18 de septiembre de 2014, las encuestas se movieron: el sí llegó a ir adelante y al final el no lideraba por poco, con hasta 9% de indecisos. Ganó el no con 55,3%, un margen sorprendentemente amplio. Tetlock nota que el resultado parece obvio después, y que los comentaristas de inmediato explicaron por qué. Los superpronosticadores habían dado alta probabilidad al no, pero sin certeza.",
+     "simple": "Después de que algo pasa, todos lo explican como si fuera obvio. Antes, no lo era.",
+     "lesson": "Las explicaciones posteriores no sustituyen a los pronósticos medidos antes.",
+     "life": "No premies a quien explica mejor los resultados después; premia a quien los estimó bien antes.",
+     "crossRef": "Sesgo retrospectivo (cap. 8)."
+    },
+    {
+     "title": "Pronósticos que no buscan acertar",
+     "story": "Muchos pronósticos no buscan precisión. Algunos buscan entretener, otros defender una ideología o un interés, otros proteger la reputación de quien los hace. Un comentarista gana audiencia con certezas; un político, con promesas; un analista, evitando quedar mal. Por eso las organizaciones se resisten a medir: la precisión amenaza otros objetivos. Tetlock dice que el poder importa, pero que la gente también valora otras cosas, y eso abre la puerta al cambio.",
+     "simple": "Muchos pronósticos no son para acertar, sino para convencer o protegerse. Por eso nadie quiere medirlos.",
+     "lesson": "Medir la precisión choca con los otros fines de los pronósticos; hay que reconocerlos para cambiar.",
+     "life": "Cuando alguien en tu empresa haga una proyección, pregúntate si busca acertar o conseguir algo (presupuesto, aprobación). Ajusta tu confianza en consecuencia.",
+     "crossRef": "Pfeffer (Power): la política detrás de las decisiones."
+    },
+    {
+     "title": "Codman y el sistema de resultados",
+     "story": "Hace un siglo, el médico de Boston Ernest Amory Codman propuso su Sistema de Resultados Finales: los hospitales debían registrar el diagnóstico de cada paciente, el tratamiento y el resultado, y publicarlo para que la gente eligiera según evidencia. Su idea ignoraba la reputación y el prestigio social de los médicos; solo contaban los resultados. Fue despreciado y marginado, pero hoy los hospitales hacen mucho de lo que él pedía. Tetlock espera que el pronóstico siga un camino parecido.",
+     "simple": "Medir resultados incomodó a los médicos, pero terminó mejorando la medicina.",
+     "lesson": "La medición de resultados, aunque resistida al principio, termina mejorando las prácticas.",
+     "life": "Introduce poco a poco métricas de resultado en tu equipo (estimado contra real, incidentes) aunque al principio incomoden.",
+     "crossRef": "Superforecasting, cap. 2: la medicina antes de la duda."
+    },
+    {
+     "title": "Los números son herramientas imperfectas",
+     "story": "Tetlock acepta la crítica de que los números se pueden volver tótems. Un sistema tosco de resultados podría permitir a un hospital presumir 100% de supervivencia rechazando a los pacientes más graves. Los números deben revisarse y mejorarse sin fin. El puntaje de Brier, por ejemplo, trata igual una falsa alarma que un evento no previsto, aunque con el terrorismo nos preocupa mucho más no prever un ataque; se puede ajustar. La mejora progresiva es alcanzable; la perfección, no.",
+     "simple": "Medir ayuda, pero una mala métrica puede premiar las trampas. Hay que mejorar las métricas siempre.",
+     "lesson": "Toda métrica debe someterse a crítica y mejora continua para no distorsionar la conducta.",
+     "life": "Si mides velocidad del equipo, cuida que no premie tareas infladas. Revisa cada cierto tiempo qué conducta está generando cada métrica.",
+     "crossRef": "Ley de Goodhart: cuando una medida se vuelve meta, deja de medir bien."
+    },
+    {
+     "title": "La simbiosis de Tom y Bill",
+     "story": "El libro empezó con Tom Friedman, el experto famoso, y Bill Flack, el voluntario medido. Tetlock cierra diciendo que no hay que elegir: los expertos como Friedman son buenos haciendo preguntas profundas y viendo tendencias; los superpronosticadores, estimando probabilidades. Lo ideal es una simbiosis: que los expertos formulen las preguntas importantes y los pronosticadores las respondan con disciplina, y que todos revisen sus modelos mentales.",
+     "simple": "El experto pregunta bien y el pronosticador estima bien. Juntos funcionan mejor.",
+     "lesson": "Combinar la imaginación de los expertos con la disciplina de los pronosticadores da lo mejor de ambos.",
+     "life": "Pide a tus expertos técnicos que formulen las preguntas clave del proyecto y a quienes estiman bien que les pongan probabilidades.",
+     "crossRef": "Superforecasting, cap. 1: humanos y máquinas también se complementan."
+    },
+    {
+     "title": "Torneos para despolarizar debates",
+     "story": "En 2010, un grupo de economistas firmó una carta a Ben Bernanke advirtiendo que su compra de activos arriesgaba devaluar la moneda y provocar inflación. Bernanke siguió adelante y no hubo ni lo uno ni lo otro. Cuando Bloomberg contactó a los firmantes en 2014, la mayoría dijo que tenía razón de alguna manera, porque la carta era tan vaga que no se podía refutar. Tetlock propone colaboraciones adversariales: que bandos opuestos acuerden preguntas precisas y medibles, para que el debate se resuelva con evidencia y no con retórica.",
+     "simple": "Si los dos bandos se comprometen con predicciones precisas, el tiempo dirá quién tenía razón.",
+     "lesson": "Las predicciones precisas y verificables pueden reducir la polarización de los debates.",
+     "life": "En una discusión técnica sin salida, propón que cada bando escriba qué resultado medible esperaría y en qué plazo. Luego prueben.",
+     "crossRef": "Thinking in Bets: «¿apostamos?»."
+    },
+    {
+     "title": "Bill Flack, beta perpetua",
+     "story": "En el epílogo, Bill Flack describe cómo reacciona a sus errores: un pronóstico demasiado confiado que sale mal le pega fuerte en el puntaje de Brier y lo hace más cauteloso. No destruye su imagen de pronosticador competente, pero le sirve para saber si está siendo demasiado o poco confiado y ajustar. Tetlock dice que no podría imaginar una mejor descripción del ciclo de intentar, fallar, analizar, ajustar y volver a intentar. Por eso Bill es un superpronosticador.",
+     "simple": "Cada error le enseña a Bill si se está pasando de confiado, y ajusta.",
+     "lesson": "La retroalimentación medida, aceptada con humildad, es el motor de la mejora.",
+     "life": "Cuando un error tuyo quede medido y visible, úsalo para calibrar, no para defenderte.",
+     "crossRef": "Cap. 8: beta perpetua."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Premia la estimación previa",
+     "text": "Valora a quien estimó bien antes, no a quien explica mejor después."
+    },
+    {
+     "title": "Reconoce otros fines",
+     "text": "Pregunta qué busca quien hace una proyección."
+    },
+    {
+     "title": "Mide resultados poco a poco",
+     "text": "Introduce métricas de resultado aunque incomoden."
+    },
+    {
+     "title": "Revisa tus métricas",
+     "text": "Cuida que no premien trampas."
+    },
+    {
+     "title": "Resuelve debates con predicciones",
+     "text": "Que cada bando diga qué espera medir y cuándo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Obvio después",
+     "text": "El resultado parece evidente solo cuando ya ocurrió."
+    },
+    {
+     "title": "Otros fines",
+     "text": "Muchos pronósticos buscan convencer, no acertar."
+    },
+    {
+     "title": "Codman",
+     "text": "Medir resultados termina mejorando las prácticas."
+    },
+    {
+     "title": "Métricas vivas",
+     "text": "Los números se mejoran sin fin."
+    },
+    {
+     "title": "Simbiosis",
+     "text": "Expertos y pronosticadores se complementan."
+    }
+   ],
+   "keyTerms": [
+    "puntaje-de-brier",
+    "sesgo-retrospectivo",
+    "beta-perpetua",
+    "colaboracion-adversarial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "Diez mandamientos para aspirantes a superpronosticador",
+   "lede": "El apéndice resume en once guías prácticas lo que el libro y los entrenamientos del Good Judgment Project mostraron que mejora la precisión. Tetlock las llama mandamientos, aunque el último dice justamente que no hay que tratarlas como mandamientos. Son la herramienta más directa del libro para aplicar en el trabajo.",
+   "centralIdea": "Pronosticar bien se resume en una práctica: elegir bien las preguntas, descomponerlas, equilibrar la visión de fuera y de dentro, actualizar con medida, buscar fuerzas opuestas, ser preciso, equilibrar prudencia y decisión, revisar errores, trabajar en equipo y practicar.",
+   "centralNote": "En teoría de juegos: son reglas para formar y actualizar creencias bien calibradas, la base de cualquier mejor respuesta.",
+   "simple": [
+    "Es una lista para tener a mano cada vez que tengas que estimar algo importante: un plazo, un riesgo, la adopción de una función.",
+    "No es una receta mecánica: Tetlock termina diciendo que hay que usarla con criterio."
+   ],
+   "rules": [
+    {
+     "label": "1 · Triage",
+     "text": "Concéntrate en las preguntas donde el esfuerzo rinde: ni las fáciles tipo reloj ni las imposibles tipo nube.",
+     "note": "Quién ganará la elección dentro de doce años es imposible; no lo intentes."
+    },
+    {
+     "label": "2 · Descompón",
+     "text": "Divide los problemas aparentemente imposibles en subproblemas manejables.",
+     "note": "Como Fermi con los afinadores de piano."
+    },
+    {
+     "label": "3 · Fuera y dentro",
+     "text": "Equilibra la visión desde fuera (casos parecidos) y desde dentro (lo propio del caso).",
+     "note": "Nada es totalmente único."
+    },
+    {
+     "label": "4 · Actualiza con medida",
+     "text": "Ni subreacciones ni sobrerreacciones a la evidencia.",
+     "note": "Muchos pasos pequeños, y saltos cuando la señal es fuerte."
+    },
+    {
+     "label": "5 · Fuerzas opuestas",
+     "text": "Busca las causas que empujan en direcciones contrarias en cada problema.",
+     "note": "Todo buen argumento tiene un contraargumento que merece considerarse."
+    },
+    {
+     "label": "6 · Precisión",
+     "text": "Distingue tantos grados de duda como el problema permita.",
+     "note": "No reserves el rigor para los pasatiempos."
+    },
+    {
+     "label": "7 · Equilibrio",
+     "text": "Balancea la falta y el exceso de confianza, la prudencia y la decisión.",
+     "note": "Los errores de omisión y de comisión cuestan."
+    },
+    {
+     "label": "8 · Revisa errores",
+     "text": "Busca los errores detrás de tus fallos, sin caer en el sesgo retrospectivo.",
+     "note": "Y revisa también tus aciertos."
+    },
+    {
+     "label": "9 · Equipo",
+     "text": "Saca lo mejor de los demás y deja que saquen lo mejor de ti.",
+     "note": "Preguntas de precisión, empatía y crítica constructiva."
+    },
+    {
+     "label": "10 · Practica",
+     "text": "Domina la bicicleta del error: aprende haciendo, con buena retroalimentación.",
+     "note": "Práctica deliberada, no rutina."
+    },
+    {
+     "label": "11 · Con criterio",
+     "text": "No trates los mandamientos como mandamientos.",
+     "note": "Moltke: dos casos nunca son exactamente iguales."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Triage: elegir las preguntas que valen la pena",
+     "story": "Tetlock pide no gastar esfuerzo en preguntas fáciles, donde una regla simple basta, ni en preguntas imposibles, donde ni el mejor modelo supera al chimpancé con dardos. ¿Quién ganará la elección presidencial dentro de doce años? En 1940 nadie podía saber que en 1952 ganaría un coronel entonces desconocido llamado Eisenhower. Hay que concentrarse en la zona intermedia, donde el trabajo sí mejora la respuesta.",
+     "simple": "No pierdas tiempo en lo obvio ni en lo imposible. Trabaja en lo que tu esfuerzo puede mejorar.",
+     "lesson": "Elegir bien dónde pensar es tan importante como pensar bien.",
+     "life": "Dedica tiempo de estimación a los proyectos con incertidumbre media y alto impacto; para tareas rutinarias, usa promedios históricos.",
+     "crossRef": "Good Strategy Bad Strategy, cap. 6: concentrar el esfuerzo."
+    },
+    {
+     "title": "Descomponer, como en el amor",
+     "story": "Tetlock cita el ejemplo de un hombre que estimó cuántas parejas posibles tenía en Londres: población, mujeres de su edad, proporción con estudios universitarios (cerca de 26%), las que él encontraría atractivas (5%), las que lo encontrarían atractivo (5%) y las compatibles (10%). Resultado: unas veintiséis. No hay respuesta correcta para el amor, pero en el torneo, estimaciones de Fermi así de toscas producían pronósticos sorprendentemente buenos.",
+     "simple": "Incluso una pregunta absurda se vuelve estimable si la partes en pedazos.",
+     "lesson": "Suposiciones toscas pero explícitas suelen superar a una intuición en bloque.",
+     "life": "Para estimar cuántos usuarios adoptarán una función, multiplica: usuarios activos × quienes tienen el problema × quienes descubrirán la función × quienes la usarán de verdad.",
+     "crossRef": "Cap. 5: pensar como Fermi."
+    },
+    {
+     "title": "Fuerzas opuestas y lo que no es único",
+     "story": "Nada es totalmente único: incluso la búsqueda de un terrorista concreto tiene casos comparables. Los superpronosticadores buscan con creatividad clases de comparación. Además, para cada argumento buscan el contraargumento: si eres pacifista convencido, considera que podrías estar equivocado sobre Irán. Listar las fuerzas que empujan a favor y en contra de un resultado evita quedarse con una sola historia.",
+     "simple": "Busca casos parecidos aunque parezca que no los hay, y lista qué empuja hacia cada lado.",
+     "lesson": "Las clases de comparación y las fuerzas opuestas protegen contra la visión de una sola historia.",
+     "life": "Antes de recomendar algo, escribe tres razones por las que podría salir mal. Si no encuentras ninguna, no has pensado lo suficiente.",
+     "crossRef": "Thinking in Bets, cap. 5: escepticismo organizado."
+    },
+    {
+     "title": "No reserves el rigor para los deportes",
+     "story": "El presidente Obama disfrutaba pronosticar el torneo de baloncesto universitario con rigor estadístico, pero, como sus predecesores, no aplicaba el mismo rigor a la seguridad nacional, porque cada ámbito tiene normas distintas. George Tenet, director de la CIA, no se habría atrevido a decir que las armas de Irak eran un «clavado seguro» si la Casa Blanca hubiera exigido los estándares de evidencia de un apostador. Decir «clavado seguro» equivale a ofrecer probabilidades infinitas.",
+     "simple": "Si en el fútbol pides números, ¿por qué no pedirlos en las decisiones importantes del trabajo?",
+     "lesson": "Las decisiones importantes merecen al menos el rigor que damos a los pasatiempos.",
+     "life": "Aplica a las decisiones del equipo la misma exigencia de números y evidencia que aplicarías a una apuesta con tu dinero.",
+     "crossRef": "Thinking in Bets: pensar en apuestas."
+    },
+    {
+     "title": "Ni tímido ni temerario",
+     "story": "Los superpronosticadores entienden el riesgo de ambos errores: la falta de confianza (no atreverse a decir 90% cuando hay razones) y el exceso (decir 99% sin fundamento). En la práctica, hay que equilibrar la prudencia con la decisión, sabiendo que no actuar también tiene costos. Y revisar los errores sin sesgo retrospectivo, preguntando qué se sabía entonces.",
+     "simple": "Tan malo es no comprometerse nunca como apostar todo sin motivo.",
+     "lesson": "La calibración exige evitar tanto la timidez como la temeridad.",
+     "life": "Revisa tus estimaciones pasadas: si casi nunca te alejaste del 50%, eres tímido; si fallaste mucho con 90%, eres temerario.",
+     "crossRef": "Cap. 3: calibración y resolución."
+    },
+    {
+     "title": "Practicar y no volverlo dogma",
+     "story": "No se aprende a andar en bicicleta leyendo un libro de física, ni a pronosticar leyendo manuales: hace falta practicar con retroalimentación clara. Y la práctica debe ser deliberada, no rutina. El último mandamiento cita a Moltke: es imposible fijar reglas obligatorias porque dos casos nunca son exactamente iguales. Las guías son lo mejor que hay en un mundo incierto, pero exigen atención constante.",
+     "simple": "Úsalas como guía y practica mucho; no las conviertas en una receta ciega.",
+     "lesson": "Las reglas sirven si se aplican con juicio y se refinan con la práctica.",
+     "life": "Comparte esta lista con tu equipo como punto de partida, y revísenla después de cada proyecto para ver qué funcionó.",
+     "crossRef": "Cap. 10: mando por misión."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Elige dónde estimar",
+     "text": "Concentra el esfuerzo en preguntas de dificultad media y alto impacto."
+    },
+    {
+     "title": "Descompón siempre",
+     "text": "Estima por partes y suma."
+    },
+    {
+     "title": "Lista fuerzas opuestas",
+     "text": "Tres razones a favor y tres en contra antes de recomendar."
+    },
+    {
+     "title": "Exige números",
+     "text": "Pide probabilidades en las decisiones importantes."
+    },
+    {
+     "title": "Revisa tu calibración",
+     "text": "Busca si eres tímido o temerario en tus estimaciones."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Triage",
+     "text": "Piensa donde pensar rinde."
+    },
+    {
+     "title": "Fermi",
+     "text": "Descomponer vence a la intuición en bloque."
+    },
+    {
+     "title": "Contraargumento",
+     "text": "Todo argumento tiene otro lado."
+    },
+    {
+     "title": "Rigor donde importa",
+     "text": "No solo en los deportes."
+    },
+    {
+     "title": "Con criterio",
+     "text": "Las guías no son dogmas."
+    }
+   ],
+   "keyTerms": [
+    "estimacion-de-fermi",
+    "tasa-base",
+    "calibracion",
+    "actualizacion-bayesiana",
+    "superpronosticador"
+   ],
+   "exercises": []
+  }
+ ]
+}
