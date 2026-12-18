@@ -71,7 +71,7 @@ const available = (books: string[]) => progress.value.filter((p) => books.includ
     </section>
 
     <section class="flex flex-col gap-4">
-      <h2 class="text-2xl font-bold">Los cinco niveles</h2>
+      <h2 class="text-2xl font-bold">Los {{ curriculum?.levels.length }} niveles</h2>
       <RouterLink
         v-for="l in curriculum?.levels ?? []"
         :key="l.level"

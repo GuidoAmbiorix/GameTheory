@@ -5,11 +5,11 @@
  "author": "Martin J. Osborne",
  "year": 2003,
  "level": 2,
- "order": 4,
+ "order": 6,
  "sourceNote": "Resumido desde una versión preliminar del libro (2003) que no incluye los capítulos 10 y 16 de la edición publicada.",
  "intro": "El texto introductorio formal más usado en universidades. Presenta el equilibrio de Nash, las estrategias mixtas, los juegos extensivos, los juegos bayesianos, la racionalizabilidad, el equilibrio evolutivo y los juegos repetidos con definiciones precisas y muchos ejemplos de economía y política.",
  "whyItMatters": "Aquí aprendes a modelar: definir jugadores, acciones y preferencias, y calcular equilibrios con rigor. Los ejercicios resueltos te entrenan en la técnica.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,

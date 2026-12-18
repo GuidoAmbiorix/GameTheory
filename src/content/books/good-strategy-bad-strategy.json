@@ -4,11 +4,11 @@
  "titleEs": "Buena estrategia / mala estrategia",
  "author": "Richard Rumelt",
  "year": 2011,
- "level": 4,
- "order": 10,
+ "level": 6,
+ "order": 20,
  "intro": "Rumelt distingue la estrategia de verdad de las metas vacías y los lemas. Una buena estrategia tiene un núcleo: un diagnóstico, una política guía y acciones coherentes. Luego explica las fuentes de poder: apalancamiento, objetivos próximos, sistemas encadenados, diseño, foco, ventaja y dinámica.",
  "whyItMatters": "Te enseña a escribir y defender la estrategia de un equipo o un área: exactamente lo que se espera de un líder técnico. Complementa la teoría de juegos con la estrategia organizacional.",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 0,

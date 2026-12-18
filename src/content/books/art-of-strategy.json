@@ -5,8 +5,8 @@
  "author": "Avinash K. Dixit y Barry J. Nalebuff",
  "year": 2008,
  "level": 1,
- "order": 1,
- "version": 3,
+ "order": 2,
+ "version": 4,
  "intro": "La puerta de entrada a la especialización. Dixit y Nalebuff enseñan a pensar estratégicamente con historias de negocios, política, deportes y vida diaria, sin matemáticas. Cubre las herramientas centrales: razonar hacia atrás, el dilema del prisionero, el equilibrio de Nash, las estrategias mixtas, los compromisos creíbles, la información, las subastas, la negociación, el voto y los incentivos.",
  "whyItMatters": "Te da la intuición de todos los conceptos que luego verás formalizados en Osborne y Bonanno, y aplicados en Schelling, Axelrod, Voss y los demás. Si entiendes este libro, el resto de la especialización tiene dónde apoyarse.",
  "chapters": [

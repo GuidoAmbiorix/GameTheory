@@ -5,10 +5,10 @@
  "author": "Robert B. Cialdini",
  "year": 1984,
  "level": 4,
- "order": 9,
+ "order": 16,
  "intro": "Cialdini estudió durante años a vendedores, reclutadores y publicistas para descubrir los atajos mentales que nos hacen decir sí: reciprocidad, compromiso y coherencia, prueba social, simpatía, autoridad y escasez.",
  "whyItMatters": "La teoría de juegos supone jugadores racionales; Cialdini muestra cómo se mueve la mente real. Te sirve para persuadir con ética y, sobre todo, para defenderte de quien usa estos principios contra ti.",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 0,

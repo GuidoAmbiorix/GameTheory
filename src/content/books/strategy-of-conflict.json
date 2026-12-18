@@ -5,10 +5,10 @@
  "author": "Thomas C. Schelling",
  "year": 1960,
  "level": 3,
- "order": 6,
+ "order": 9,
  "intro": "El clásico de Schelling, Premio Nobel de Economía 2005. Escrito en plena Guerra Fría, transformó la teoría de juegos con ideas sobre el poder de atarse las manos, las amenazas creíbles, los puntos focales y la amenaza que deja algo al azar.",
  "whyItMatters": "Muchas de las ideas de Dixit y Nalebuff nacen aquí. Leer la fuente te da la profundidad para usar el compromiso, la coordinación tácita y la política al borde del abismo con criterio.",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 0,

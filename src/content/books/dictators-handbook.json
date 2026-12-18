@@ -4,11 +4,11 @@
  "titleEs": "El manual del dictador",
  "author": "Bruce Bueno de Mesquita y Alastair Smith",
  "year": 2011,
- "level": 5,
- "order": 12,
+ "level": 6,
+ "order": 23,
  "intro": "Con la teoría del selectorado, los autores explican por qué dictadores, presidentes y directores de empresas se comportan como lo hacen: todo depende de cuántas personas necesitas para mantenerte en el poder y cuánto les tienes que dar.",
  "whyItMatters": "Es teoría de juegos aplicada al poder político y organizacional. Cierra la especialización mostrando cómo las coaliciones y los incentivos explican la conducta de cualquier líder.",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 0,

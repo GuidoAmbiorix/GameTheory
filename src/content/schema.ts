@@ -84,7 +84,7 @@ export interface Book {
   titleEs?: string
   author: string
   year?: number
-  level: 1 | 2 | 3 | 4 | 5
+  level: LevelNumber
   order: number
   version: number
   sourceNote?: string
@@ -98,8 +98,10 @@ export interface Concept {
   english?: string
   definition: string
 }
+export type LevelNumber = 1 | 2 | 3 | 4 | 5 | 6
+export const LEVELS: readonly LevelNumber[] = [1, 2, 3, 4, 5, 6]
 export interface Level {
-  level: 1 | 2 | 3 | 4 | 5
+  level: LevelNumber
   title: string
   subtitle: string
   intro: string
@@ -240,7 +242,7 @@ export function validateBook(b: unknown, conceptSlugs: Set<string>): ValidationI
   c.num(b, 'year', '', true)
   c.num(b, 'order', '')
   if (c.num(b, 'version', '') && (b.version as number) < 1) c.fail('version', 'debe ser 1 o mayor')
-  if (![1, 2, 3, 4, 5].includes(b.level as number)) c.fail('level', 'debe ser un nivel del 1 al 5')
+  if (!LEVELS.includes(b.level as LevelNumber)) c.fail('level', `debe ser un nivel del 1 al ${LEVELS.length}`)
   const chapters = c.arr(b, 'chapters', '')
   if (chapters && chapters.length === 0) c.fail('chapters', 'el libro debe tener al menos un capítulo')
   const seen = new Set<number>()

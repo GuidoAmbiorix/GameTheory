@@ -5,10 +5,10 @@
  "author": "Giacomo Bonanno",
  "year": 2024,
  "level": 2,
- "order": 5,
+ "order": 8,
  "intro": "Un libro de texto riguroso y gratuito que va desde los juegos ordinales en forma estratégica hasta la racionalidad, el conocimiento común, las creencias y los juegos con información incompleta. Cada capítulo trae ejercicios con soluciones completas.",
  "whyItMatters": "Profundiza en los fundamentos lógicos: qué significa ser racional, qué es el conocimiento común y cómo se razona con creencias. Es el nivel que separa entender de dominar.",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 1,

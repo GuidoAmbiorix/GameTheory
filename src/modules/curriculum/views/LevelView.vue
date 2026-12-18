@@ -16,7 +16,7 @@ const info = (slug: string) => progress.value.find((p) => p.book.slug === slug)
 <template>
   <div v-if="level" class="flex flex-col gap-10">
     <header class="flex flex-col gap-4">
-      <span class="eyebrow">Nivel {{ level.level }} de 5</span>
+      <span class="eyebrow">Nivel {{ level.level }} de {{ curriculum?.levels.length }}</span>
       <h1 class="text-[clamp(28px,5vw,46px)] font-extrabold tracking-tight">{{ level.title }}</h1>
       <p class="lede">{{ level.subtitle }}</p>
       <div class="rounded-2xl bg-ink p-6 text-bg">

@@ -5,10 +5,10 @@
  "author": "Robert Axelrod",
  "year": 1984,
  "level": 3,
- "order": 7,
+ "order": 10,
  "intro": "Axelrod organizó torneos en los que programas de computadora jugaban el dilema del prisionero repetido. Ganó la estrategia más simple: ojo por ojo. El libro explica por qué, y muestra la cooperación surgiendo en las trincheras de la Primera Guerra Mundial y en la biología.",
  "whyItMatters": "Es la explicación más clara de cómo nace y se sostiene la cooperación entre egoístas. Base directa para liderar equipos, negociar a largo plazo y diseñar reglas.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,

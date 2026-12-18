@@ -5,11 +5,11 @@
  "author": "Avinash Dixit, Susan Skeath y David Reiley",
  "year": 2009,
  "level": 2,
- "order": 3,
+ "order": 5,
  "sourceNote": "Basado en el temario oficial del libro (3.ª edición), no en su texto completo: el PDF disponible solo trae el índice.",
  "intro": "El libro de texto universitario de los mismos autores de The Art of Strategy. Es el puente entre la intuición y la teoría formal: introduce cada herramienta con notación, diagramas y ejemplos aplicados a negocios, política, deportes y biología.",
  "whyItMatters": "Ordena todo lo intuitivo del nivel 1 en un temario formal y te prepara para la matemática de Osborne y Bonanno. Úsalo como mapa del campo completo.",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 1,
