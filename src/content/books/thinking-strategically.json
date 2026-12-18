@@ -8,7 +8,7 @@
  "order": 2,
  "intro": "La primera versión del enfoque de Dixit y Nalebuff, diecisiete años antes de The Art of Strategy. Comparte muchas ideas con su sucesor, pero trae historias, ejemplos y argumentos propios: la política al borde del abismo y la crisis de los misiles en Cuba, otros casos de votación, negociación e incentivos.",
  "whyItMatters": "Repasa los fundamentos desde otro ángulo y suma material que The Art of Strategy no incluye. Cada capítulo señala qué ya viste y pone el peso en lo nuevo.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 0,
@@ -1107,7 +1107,7 @@
    "keyTerms": [
     "estrategia-dominante",
     "estrategia-dominada",
-    "eliminacion-sucesiva-de-dominadas",
+    "eliminacion-iterada-de-estrategias-dominadas",
     "mejor-respuesta",
     "equilibrio-de-nash",
     "juego-de-coordinacion",

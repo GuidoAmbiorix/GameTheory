@@ -194,6 +194,12 @@
   "definition": "Best Alternative to a Negotiated Agreement: lo mejor que obtienes si no llegas a un acuerdo con esta contraparte. Tu plan B."
  },
  {
+  "slug": "bien-publico",
+  "term": "Bien público",
+  "english": "Public good",
+  "definition": "Bien del que nadie puede ser excluido y cuyo uso por uno no reduce el de otros; por eso tiende a producirse menos de lo que conviene al grupo."
+ },
+ {
   "slug": "bola-baja",
   "term": "Bola baja",
   "english": "Lowball tactic",
@@ -242,6 +248,12 @@
   "slug": "centro-de-gravedad",
   "term": "Centro de gravedad",
   "definition": "La posición promedio de los votantes cuando hay varios temas; el mejor lugar para defender el statu quo."
+ },
+ {
+  "slug": "charla-barata",
+  "term": "Charla barata",
+  "english": "Cheap talk",
+  "definition": "Mensajes que no cuestan nada enviar y no comprometen a nada; por eso un receptor racional solo les cree cuando los intereses de ambos están alineados."
  },
  {
   "slug": "ciclo-superior-de-intercambio",
@@ -387,7 +399,8 @@
  {
   "slug": "control-de-agenda",
   "term": "Control de agenda",
-  "definition": "Poder de decidir qué se vota y en qué orden; puede determinar el resultado."
+  "english": "Agenda setting",
+  "definition": "Poder de decidir qué opciones se ponen sobre la mesa y en qué orden; quien lo tiene suele influir en el resultado más que quienes luego eligen."
  },
  {
   "slug": "cooperar-traicionar",
@@ -451,6 +464,12 @@
   "term": "Creencia común",
   "english": "Common belief",
   "definition": "Todos creen E, todos creen que todos creen E, y así infinitamente. A diferencia del conocimiento común, puede referirse a algo falso."
+ },
+ {
+  "slug": "curva-de-mejor-respuesta",
+  "term": "Curva de mejor respuesta",
+  "english": "Best-response curve",
+  "definition": "Gráfica que muestra, para cada estrategia (o probabilidad de mezcla) del rival, cuál es la mejor respuesta de un jugador. Los equilibrios de Nash están donde se cruzan las curvas de ambos."
  },
  {
   "slug": "delegacion-estrategica",
@@ -548,6 +567,12 @@
   "definition": "Una acción domina débilmente a otra si nunca es peor, sea lo que sea que hagan los demás, y es estrictamente mejor en al menos un caso. A diferencia de la estricta, una acción débilmente dominada puede aparecer en un equilibrio de Nash."
  },
  {
+  "slug": "dominancia-por-mezcla",
+  "term": "Dominancia por una estrategia mixta",
+  "english": "Domination by a mixed strategy",
+  "definition": "Situación en que una estrategia pura rinde menos que cierta combinación aleatoria de otras estrategias frente a cualquier acción del rival, aunque ninguna estrategia pura la domine por sí sola."
+ },
+ {
   "slug": "duopolio-de-stackelberg",
   "term": "Duopolio de Stackelberg",
   "english": "Stackelberg duopoly",
@@ -618,18 +643,6 @@
   "definition": "Quitar opciones dominadas ronda tras ronda hasta simplificar el juego."
  },
  {
-  "slug": "eliminacion-sucesiva-de-dominadas",
-  "term": "Eliminación sucesiva de estrategias dominadas",
-  "english": "Successive elimination of dominated strategies",
-  "definition": "Tachar las estrategias dominadas de cada jugador, luego revisar si en el juego reducido aparecen nuevas dominadas, y repetir hasta que no quede ninguna; simplifica el juego y a veces lo resuelve."
- },
- {
-  "slug": "eliminacion-sucesiva-de-estrategias-dominadas",
-  "term": "Eliminación sucesiva de estrategias dominadas",
-  "english": "Successive (iterated) elimination of dominated strategies",
-  "definition": "Procedimiento que tacha una a una las estrategias dominadas de cada jugador y repite el análisis en el juego reducido. Si queda una sola combinación, el juego es resoluble por dominancia y esa combinación es el equilibrio."
- },
- {
   "slug": "emparejamiento-de-calidad",
   "term": "Emparejamiento de calidad",
   "english": "Quality matching",
@@ -646,6 +659,12 @@
   "term": "Empatía táctica",
   "english": "Tactical empathy",
   "definition": "Entender los sentimientos y la forma de pensar del otro en el momento, y decírselo en voz alta, para ganar influencia en lo que sigue. No implica estar de acuerdo ni sentir compasión."
+ },
+ {
+  "slug": "entropia-organizacional",
+  "term": "Entropía organizacional",
+  "english": "Organizational entropy",
+  "definition": "Tendencia de las organizaciones mal administradas a volverse menos ordenadas y enfocadas con el tiempo, aunque no cambie nada afuera. Se combate con mantenimiento constante."
  },
  {
   "slug": "equilibrio-agrupador-separador-semiseparador",
@@ -808,6 +827,12 @@
   "definition": "Pelear cuando eres el dueño del recurso y ceder cuando eres el intruso; es evolutivamente estable y resuelve disputas sin pelea."
  },
  {
+  "slug": "estrategia-continua",
+  "term": "Estrategia continua",
+  "english": "Continuous strategy",
+  "definition": "Estrategia que puede tomar cualquier valor dentro de un rango, como un precio, una cantidad o un monto de gasto, en vez de elegirse de una lista corta de opciones."
+ },
+ {
   "slug": "estrategia-de-comportamiento",
   "term": "Estrategia de comportamiento",
   "english": "Behavioral strategy",
@@ -957,6 +982,12 @@
   "definition": "Regla que asigna a cada coalición posible el valor total que sus miembros pueden garantizarse actuando juntos, sin ayuda de los demás. Se escribe v(S) para la coalición S."
  },
  {
+  "slug": "funcion-de-mejor-respuesta",
+  "term": "Función de mejor respuesta",
+  "english": "Best-response function",
+  "definition": "Regla que indica, para cada valor posible de la estrategia del rival, cuál es la estrategia que maximiza el pago propio. En juegos con estrategias continuas, el equilibrio de Nash está donde se cruzan las funciones de mejor respuesta."
+ },
+ {
   "slug": "funcion-de-pagos",
   "term": "Función de pagos",
   "english": "Payoff function",
@@ -972,6 +1003,12 @@
   "slug": "ganador-de-condorcet",
   "term": "Ganador de Condorcet",
   "definition": "Candidato que le gana a cada uno de los demás en duelos de dos."
+ },
+ {
+  "slug": "grafica-de-joroba",
+  "term": "Gráfica de joroba",
+  "english": "Hump chart",
+  "definition": "Gráfica de la ganancia acumulada de productos, tiendas o segmentos ordenados de mejor a peor. Si sube y luego baja, revela subsidios cruzados entre unidades."
  },
  {
   "slug": "guerra-de-desgaste",
@@ -1065,6 +1102,30 @@
   "definition": "Situación en la que al rival le da lo mismo cualquiera de sus jugadas. Es la señal de que tu mezcla es la correcta."
  },
  {
+  "slug": "inercia-cultural",
+  "term": "Inercia cultural",
+  "english": "Cultural inertia",
+  "definition": "Resistencia al cambio que nace de normas de trabajo y mentalidades estables del grupo. Se rompe simplificando, fragmentando, haciendo triaje y reemplazando a los líderes informales."
+ },
+ {
+  "slug": "inercia-de-rutina",
+  "term": "Inercia de rutina",
+  "english": "Inertia of routine",
+  "definition": "Resistencia al cambio que nace de los procedimientos establecidos, que limitan la acción a lo conocido y filtran cómo los gerentes perciben los problemas. Se corrige cambiando métodos y personas."
+ },
+ {
+  "slug": "inercia-organizacional",
+  "term": "Inercia organizacional",
+  "english": "Organizational inertia",
+  "definition": "Falta de voluntad o de capacidad de una organización para adaptarse a circunstancias nuevas. Rumelt distingue inercia de rutina, cultural y por los clientes."
+ },
+ {
+  "slug": "inercia-por-los-clientes",
+  "term": "Inercia por los clientes",
+  "english": "Inertia by proxy",
+  "definition": "Cuando una empresa elige no reaccionar a un cambio porque sus clientes son lentos para irse y responder destruiría ganancias todavía valiosas. Puede desaparecer de golpe."
+ },
+ {
   "slug": "informacion-asimetrica",
   "term": "Información asimétrica",
   "english": "Asymmetric information",
@@ -1147,6 +1208,12 @@
   "term": "Juego de coalición",
   "english": "Coalitional game",
   "definition": "Modelo que asigna acciones a cada grupo de jugadores, no solo a cada individuo, y estudia qué acuerdos de todos resisten a que algún grupo se separe."
+ },
+ {
+  "slug": "juego-de-confianza",
+  "term": "Juego de confianza",
+  "english": "Trust game",
+  "definition": "Un jugador decide si confía (entrega algo) y el otro decide si responde bien o se queda con todo. Sin reputación ni juego repetido, la confianza no es racional; con ellas, puede sostenerse."
  },
  {
   "slug": "juego-de-coordinacion",
@@ -1550,6 +1617,12 @@
   "definition": "Cambio exógeno en tecnología, costos, regulación o gustos que ninguna empresa controla y que destruye ventajas viejas y crea posiciones nuevas. Se aprovecha entendiéndolo antes que los rivales."
  },
  {
+  "slug": "oligopolio",
+  "term": "Oligopolio",
+  "english": "Oligopoly",
+  "definition": "Mercado con pocas empresas cuyas decisiones de precio o cantidad se afectan mutuamente. Las empresas ganarían más coludiendo, pero cada una tiene incentivo a desviarse del acuerdo."
+ },
+ {
   "slug": "oligopolio-de-bertrand",
   "term": "Oligopolio de Bertrand",
   "english": "Bertrand oligopoly",
@@ -1718,12 +1791,6 @@
   "definition": "Crear deliberadamente un riesgo compartido de desastre para presionar al otro a ceder."
  },
  {
-  "slug": "politica-del-borde-del-abismo",
-  "term": "Política del borde del abismo",
-  "english": "brinkmanship",
-  "definition": "Crear a propósito un riesgo compartido y subirlo poco a poco hasta que el otro ceda."
- },
- {
   "slug": "politica-guia",
   "term": "Política guía",
   "english": "Guiding policy",
@@ -1764,12 +1831,6 @@
   "term": "Preferencias ordinales",
   "english": "Ordinal preferences",
   "definition": "Preferencias que solo indican el orden entre opciones, no la intensidad. Cualquier transformación creciente de una función de pagos ordinal representa las mismas preferencias."
- },
- {
-  "slug": "pregunta-calibrada",
-  "term": "Pregunta calibrada",
-  "english": "Calibrated question",
-  "definition": "Pregunta abierta, casi siempre con “qué” o “cómo”, diseñada para que el otro piense en tu problema y proponga una solución que te sirve, sin que tengas que pedir nada a cambio."
  },
  {
   "slug": "pregunta-orientada-al-no",
@@ -1843,6 +1904,12 @@
   "definition": "Cuando una parte hace una inversión que solo sirve en esa relación, la otra puede aprovecharse y renegociar a su favor. El miedo a quedar atrapado hace que se invierta menos de lo que conviene."
  },
  {
+  "slug": "problema-principal-agente",
+  "term": "Problema principal-agente",
+  "english": "Principal-agent problem",
+  "definition": "Quien delega (principal) no puede ver todo lo que hace quien actúa por él (agente), y el agente puede perseguir sus propios intereses. Se mitiga con información, incentivos y supervisión."
+ },
+ {
   "slug": "principal-agente",
   "term": "Problema principal-agente",
   "english": "Principal-agent problem",
@@ -1877,6 +1944,12 @@
   "term": "Prueba social",
   "english": "Social proof",
   "definition": "Tendencia a considerar correcta una conducta en la medida en que vemos a otros hacerla. Es más fuerte cuando hay incertidumbre y cuando los otros se parecen a nosotros."
+ },
+ {
+  "slug": "punto-de-inflexion",
+  "term": "Punto de inflexión",
+  "english": "Tipping point",
+  "definition": "Nivel de participación a partir del cual a todos les conviene sumarse, y por debajo del cual a todos les conviene retirarse."
  },
  {
   "slug": "punto-de-pivote",
@@ -2161,6 +2234,12 @@
   "definition": "Ofrecer por debajo de tu valor en una subasta donde pagas lo que ofreces."
  },
  {
+  "slug": "soporte-de-la-mezcla",
+  "term": "Soporte de una mezcla",
+  "english": "Support of a mixed strategy",
+  "definition": "Conjunto de estrategias puras que una estrategia mixta usa con probabilidad positiva. En equilibrio, todas las del soporte rinden lo mismo y ninguna fuera de él rinde más."
+ },
+ {
   "slug": "subasta",
   "term": "Subasta",
   "english": "Auction",
@@ -2200,6 +2279,12 @@
   "term": "Subjuego",
   "english": "Subgame",
   "definition": "Parte de un juego en forma extensiva que empieza en un nodo cuyo conjunto de información es solo ese nodo, incluye todos sus sucesores y no corta ningún conjunto de información. Puede jugarse como un juego por sí misma."
+ },
+ {
+  "slug": "subsidio-cruzado",
+  "term": "Subsidio cruzado",
+  "english": "Cross-subsidy",
+  "definition": "Cuando las ganancias de unas unidades, productos o clientes cubren las pérdidas de otros, a menudo escondido por la forma de medir."
  },
  {
   "slug": "suma-cero",
@@ -2364,6 +2449,12 @@
   "term": "Ventaja competitiva",
   "english": "Competitive advantage",
   "definition": "Una fuerza relativa que multiplica la efectividad de los recursos frente a los rivales y que estos no pueden copiar fácilmente."
+ },
+ {
+  "slug": "ventaja-del-primer-movimiento",
+  "term": "Ventaja del primer movimiento",
+  "english": "First-mover advantage",
+  "definition": "Beneficio que obtiene quien mueve primero en un juego secuencial, normalmente porque su jugada lo compromete y obliga a los demás a adaptarse. En otros juegos ocurre lo contrario: mover segundo da ventaja porque permite responder con información."
  },
  {
   "slug": "vinculacion-de-temas",

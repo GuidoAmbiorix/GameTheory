@@ -8,7 +8,7 @@
  "order": 8,
  "intro": "El exnegociador de rehenes del FBI enseña técnicas concretas: espejo, etiquetas, preguntas calibradas, el poder del no, el modelo Ackerman para regatear y la búsqueda de los cisnes negros, la información oculta que cambia la negociación.",
  "whyItMatters": "Lleva la teoría de la negociación a frases y conductas que puedes usar mañana: con tu jefe, tus proveedores y tu equipo. Lo conectamos con la información, las señales y el compromiso que viste en los niveles anteriores.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -1882,7 +1882,7 @@
     }
    ],
    "keyTerms": [
-    "pregunta-calibrada",
+    "preguntas-calibradas",
     "ilusion-de-control",
     "reciprocidad",
     "informacion-asimetrica",
@@ -2162,7 +2162,7 @@
    "keyTerms": [
     "regla-de-tres",
     "jugadores-detras-de-la-mesa",
-    "pregunta-calibrada",
+    "preguntas-calibradas",
     "senal",
     "credibilidad",
     "compromiso",

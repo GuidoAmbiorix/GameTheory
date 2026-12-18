@@ -37,6 +37,26 @@ for (const slug of readdirSync('work')) {
     /* no es carpeta */
   }
 }
+// Alias: conceptos repetidos con otro slug se unifican en uno solo, en el glosario y en todos los libros.
+const aliases: Record<string, string> = JSON.parse(readFileSync('tools/concept-aliases.json', 'utf8'))
+for (const a of Object.keys(aliases)) all.delete(a)
+for (const f of readdirSync('src/content/books').filter((f) => f.endsWith('.json'))) {
+  const path = join('src/content/books', f)
+  const book: Book = JSON.parse(readFileSync(path, 'utf8'))
+  let changed = false
+  for (const ch of book.chapters) {
+    const mapped = [...new Set(ch.keyTerms.map((t) => aliases[t] ?? t))]
+    if (mapped.join() !== ch.keyTerms.join()) {
+      ch.keyTerms = mapped
+      changed = true
+    }
+  }
+  if (changed) {
+    book.version += 1
+    writeFileSync(path, JSON.stringify(book, null, 1))
+    console.log(`alias aplicados en ${book.slug} (versión ${book.version})`)
+  }
+}
 const sorted = [...all.values()].sort((a, b) => a.term.localeCompare(b.term, 'es'))
 writeFileSync('src/content/concepts.json', JSON.stringify(sorted, null, 1))
 console.log(`glosario: ${sorted.length} conceptos`)
