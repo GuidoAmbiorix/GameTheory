@@ -1,0 +1,1906 @@
+{
+ "slug": "power-pfeffer",
+ "title": "Power: Why Some People Have It and Others Don't",
+ "titleEs": "Poder: por qué unos lo tienen y otros no",
+ "author": "Jeffrey Pfeffer",
+ "year": 2010,
+ "intro": "Un profesor de Stanford resume décadas de investigación sobre cómo se gana poder en las organizaciones: el desempeño no basta, importan las cualidades personales, dónde empiezas, las redes, la reputación y cómo hablas y actúas.",
+ "whyItMatters": "Es la versión basada en evidencia y aplicable al trabajo de lo que Greene cuenta con anécdotas históricas. Ideal para entender la política real de una empresa.",
+ "level": 6,
+ "order": 21,
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Introducción: prepárate para el poder",
+   "lede": "Pfeffer, profesor de Stanford, abre con la historia de una mujer, a quien llama Anne, contadora sin experiencia tecnológica que logró dirigir una startup tecnológica porque supo construir poder. Sostiene que casi cualquier cosa es posible si se tienen las habilidades, y que el poder es una habilidad de supervivencia en organizaciones donde la competencia por estatus y puestos es de suma cero. Identifica tres obstáculos para conseguirlo: creer que el mundo es justo, confiar en los consejos de los líderes famosos y, sobre todo, uno mismo.",
+   "centralIdea": "El poder en las organizaciones no se reparte por mérito de forma automática; se construye con habilidades que se pueden aprender, y el primer paso es abandonar la creencia en un mundo justo y dejar de ser tu propio obstáculo.",
+   "centralNote": "Estudios citados por Pfeffer: las personas con más habilidad política reciben mejores evaluaciones de desempeño y son vistas como líderes más eficaces.",
+   "simple": [
+    "Mucha gente cree que si trabaja bien, la ascenderán. Pfeffer dice que eso es ingenuo: hacer bien el trabajo ayuda, pero quien asciende suele ser quien además sabe construir relaciones e influencia.",
+    "El libro enseña a hacerlo, aunque a muchos les incomode."
+   ],
+   "rules": [
+    {
+     "label": "Tres obstáculos para conseguir poder",
+     "text": "1) La creencia en un mundo justo, que hace pensar que el mérito basta. 2) Los consejos de los líderes, que cuentan versiones idealizadas de cómo llegaron. 3) Uno mismo: el miedo a fracasar y a dañar la propia imagen.",
+     "note": "El tercero es el más importante."
+    },
+    {
+     "label": "Fuente confiable",
+     "text": "Confía en la investigación de ciencias sociales y en tu propia observación de quién tiene éxito y quién no en tu organización.",
+     "note": "Las autobiografías de los líderes suelen ser selectivas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Anne: de contadora a directora tecnológica",
+     "story": "Anne quería dirigir una startup tecnológica, pero era contadora del sector público en un país pequeño, sin formación técnica. Al terminar su maestría, se acercó a una firma de capital de riesgo y ofreció trabajar gratis en proyectos que nadie quería, construyó relaciones con los socios y se volvió útil. Con el tiempo, la firma la colocó en una de sus empresas y llegó a dirigirla. Pfeffer usa su caso para mostrar que, con las habilidades adecuadas, se puede llegar a posiciones de poder en circunstancias muy improbables.",
+     "simple": "Una contadora sin experiencia en tecnología llegó a dirigir una empresa tecnológica porque supo hacerse útil y construir relaciones.",
+     "lesson": "Las habilidades para construir poder pueden compensar la falta de credenciales.",
+     "life": "Si quieres llegar a un rol para el que no tienes el currículum perfecto, busca la forma de hacerte útil a quienes deciden.",
+     "crossRef": "48 Laws of Power: hacerse indispensable."
+    },
+    {
+     "title": "El mundo no es justo",
+     "story": "Muchas personas creen en un mundo justo: que los buenos reciben recompensas y los malos castigos. Esa creencia es reconfortante pero peligrosa, porque lleva a no prepararse para la política organizacional y a no aprender de quienes la manejan bien, a quienes se descalifica. Pfeffer cita a un ejecutivo que tuvo gran éxito en una firma de Hong Kong pero no entendió lo política que era la organización y terminó yéndose. La competencia por puestos es de suma cero: hay un solo director general, un solo socio director.",
+     "simple": "Si crees que el buen trabajo siempre se recompensa, no te preparas para la realidad.",
+     "lesson": "Aceptar que las organizaciones son políticas es el primer paso para desenvolverse en ellas.",
+     "life": "Observa en tu empresa quién asciende y por qué. Si la respuesta no es solo «porque trabaja mejor», toma nota de qué más hacen.",
+     "crossRef": "Dictator's Handbook: la lógica del poder."
+    },
+    {
+     "title": "Desconfía de las historias de los líderes",
+     "story": "Las autobiografías y charlas de líderes exitosos suelen contar versiones idealizadas: trabajo duro, valores, autenticidad. Pfeffer advierte que las personas describen sus conductas de forma favorable y omiten lo que no queda bien, como las maniobras políticas. Recomienda confiar en la investigación de ciencias sociales y en la observación directa: mirar a quienes tienen éxito, a quienes fracasan y a quienes se estancan, y averiguar qué hacen distinto.",
+     "simple": "Los famosos cuentan su historia bonita; observa lo que hacen de verdad.",
+     "lesson": "La observación y la evidencia son mejores guías que los relatos de los poderosos.",
+     "life": "Elige a tres personas que admiras en tu empresa y anota qué hacen concretamente en reuniones y relaciones, no lo que dicen."
+    },
+    {
+     "title": "Quítate del camino",
+     "story": "El tercer obstáculo eres tú mismo. Muchas personas evitan buscar poder para proteger su autoimagen: si no lo intentan, no fracasan. Se autosabotean con excusas o no piden lo que quieren. Pfeffer sostiene que no hace falta convertirse en otra persona, sino actuar de forma un poco más estratégica en cada situación. Como el interés compuesto, pequeñas mejoras sostenidas llevan a un lugar muy distinto con el tiempo.",
+     "simple": "Muchas veces lo que te frena es el miedo a intentarlo y fallar.",
+     "lesson": "Pequeños cambios estratégicos sostenidos producen grandes diferencias de poder.",
+     "life": "Esta semana, pide algo que normalmente no pedirías (una oportunidad, una reunión con un directivo). El peor resultado es un no."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Acepta la política",
+     "text": "Las organizaciones no son meritocracias puras."
+    },
+    {
+     "title": "Observa a los exitosos",
+     "text": "Lo que hacen, no lo que cuentan."
+    },
+    {
+     "title": "Hazte útil a quien decide",
+     "text": "Compensa la falta de credenciales."
+    },
+    {
+     "title": "Pide lo que quieres",
+     "text": "No te autosabotees."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Posible",
+     "text": "El poder se construye con habilidades."
+    },
+    {
+     "title": "Mundo justo",
+     "text": "Creer en él te desarma."
+    },
+    {
+     "title": "Evidencia",
+     "text": "Mejor que las autobiografías."
+    },
+    {
+     "title": "Tú",
+     "text": "El mayor obstáculo."
+    }
+   ],
+   "keyTerms": [
+    "habilidad-politica",
+    "creencia-en-un-mundo-justo",
+    "poder"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "Hace falta más que buen desempeño",
+   "lede": "Rudy Crew transformó el distrito escolar de Miami-Dade: mejoró resultados, finanzas e infraestructura, y en 2008 fue nombrado superintendente del año en Estados Unidos. Meses después, la junta escolar lo despidió. Su error: descuidar las relaciones con quienes tenían poder sobre él. Pfeffer muestra que el desempeño importa menos de lo que creemos en evaluaciones y ascensos, que lo que cuenta es que los poderosos noten tu trabajo, te recuerden y piensen bien de ti, y que el efecto de mera exposición y la similitud influyen mucho.",
+   "centralIdea": "El buen desempeño rara vez basta para avanzar: hay que asegurarse de que quienes tienen poder sobre tu carrera noten tu trabajo, te recuerden y quieran que tengas éxito.",
+   "centralNote": "Estudios citados: los salarios se relacionan más con la edad y la antigüedad que con el desempeño, y la relación con el jefe pesa más en la evaluación que el desempeño mismo.",
+   "simple": [
+    "Puedes ser el mejor del equipo y que nadie lo note, o que lo noten y no les caigas bien. En ambos casos, no avanzas.",
+    "Pfeffer dice que además de trabajar bien hay que hacerlo visible y cuidar la relación con quien decide."
+   ],
+   "rules": [
+    {
+     "label": "El desempeño importa menos de lo que crees",
+     "text": "Las evaluaciones y los ascensos dependen mucho de la relación con el jefe y del compromiso de este contigo.",
+     "note": "Una primera impresión positiva colorea las evaluaciones posteriores."
+    },
+    {
+     "label": "Hazte visible y memorable",
+     "text": "El efecto de mera exposición: la gente prefiere lo familiar. Para que tu trabajo se aprecie, tiene que verse y debes estar presente.",
+     "note": "La gente quiere lo que recuerda."
+    },
+    {
+     "label": "Haz que los poderosos se sientan bien",
+     "text": "Las personas prefieren a quienes las hacen sentir bien consigo mismas y a quienes se les parecen.",
+     "note": "Halagar, con sinceridad, funciona más de lo que creemos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El superintendente del año, despedido",
+     "story": "Rudy Crew llegó en 2004 a dirigir las escuelas de Miami-Dade. Bajo su mando, el distrito fue finalista del premio Broad de educación urbana tres años seguidos, mejoró su calificación crediticia, subió el rendimiento académico y construyó miles de aulas. En 2008 fue nombrado superintendente del año. Pero había descuidado sus relaciones con los miembros de la junta escolar, a los que trataba con cierta distancia. Poco después, la junta lo despidió.",
+     "simple": "Hizo un gran trabajo, pero no cuidó la relación con quienes podían despedirlo, y lo despidieron.",
+     "lesson": "Los resultados no protegen a quien descuida las relaciones con quienes tienen poder sobre él.",
+     "life": "Además de entregar resultados, invierte tiempo en las personas que deciden sobre tu proyecto: tu jefe, su jefe y los clientes internos clave.",
+     "crossRef": "Dictator's Handbook: la coalición que te mantiene en el poder."
+    },
+    {
+     "title": "Lo que dicen los estudios",
+     "story": "Pfeffer resume la investigación. Cuando un supervisor tiene una buena impresión inicial de alguien, esa impresión colorea sus evaluaciones posteriores, más que el desempeño real. Los estudios sobre ascensos muestran que el desempeño explica poco de quién avanza. Medoff y Abraham encontraron en 1980 que los salarios se relacionaban más con la edad y la antigüedad que con el desempeño. Lo que más pesa es el compromiso y la relación del jefe contigo.",
+     "simple": "Tu jefe te evalúa más por lo que piensa de ti que por lo que haces.",
+     "lesson": "La relación con el jefe es un determinante central de las evaluaciones y los ascensos.",
+     "life": "Cuida la primera impresión con cada nuevo jefe: las primeras semanas marcan cómo verá todo tu trabajo después."
+    },
+    {
+     "title": "La mera exposición",
+     "story": "El efecto de mera exposición dice que, en igualdad de condiciones, las personas prefieren lo que les es familiar. La exposición repetida aumenta el afecto positivo y reduce la incertidumbre, y el efecto aparece en muchas culturas y ámbitos. En el trabajo, significa que para que tu buen desempeño sea apreciado debe ser visible, y que estar presente, ser conocido y recordado te da ventaja.",
+     "simple": "A la gente le gusta lo que le resulta conocido, incluido tú. Si no te ven, no te recuerdan.",
+     "lesson": "La visibilidad y la familiaridad aumentan la preferencia de los demás por ti.",
+     "life": "Comparte tus avances en las reuniones y canales donde están los que deciden. El trabajo invisible no se recompensa.",
+     "crossRef": "Influence, cap. 5: simpatía y familiaridad."
+    },
+    {
+     "title": "Similitud y halagos",
+     "story": "Las personas se ven a sí mismas por encima del promedio en casi todo y prefieren a quienes se les parecen, porque eso refuerza su autoimagen. Por eso favorecen a su propio grupo. Y les gusta quien las hace sentir bien consigo mismas. Pfeffer sostiene que el halago funciona mucho más de lo que creemos, incluso cuando es evidente, porque las personas quieren creer cosas buenas de sí mismas. Resaltar similitudes y reconocer los méritos de los poderosos construye relaciones.",
+     "simple": "Nos caen bien quienes se nos parecen y quienes nos hacen sentir bien.",
+     "lesson": "La similitud y el reconocimiento sincero acercan a las personas con poder.",
+     "life": "Cuando un directivo tome una buena decisión, díselo concretamente. Y busca intereses comunes reales con las personas clave."
+    },
+    {
+     "title": "Desempeño más habilidad política",
+     "story": "Pfeffer concluye que quienes más influyen en tu éxito son los que están por encima de ti, con poder para promoverte o bloquearte, y que siempre hay alguien por encima, sin importar tu nivel. Tu trabajo es lograr que esas personas quieran que tengas éxito: hacer buen trabajo, pero también asegurarte de que lo noten, te recuerden y piensen bien de ti. El desempeño por sí solo rara vez basta; combinado con habilidad política, te ayuda a subir.",
+     "simple": "Trabaja bien y, además, logra que quienes deciden quieran que te vaya bien.",
+     "lesson": "El éxito organizacional combina desempeño con habilidad política.",
+     "life": "Pregúntate cada mes: ¿mi jefe y su jefe saben qué logré y tienen motivos para querer que me vaya bien?",
+     "diagram": {
+      "type": "table",
+      "caption": "Lo que pesa en las evaluaciones y los ascensos",
+      "headers": [
+       "Factor",
+       "Peso según la investigación"
+      ],
+      "rows": [
+       [
+        "Desempeño en el puesto",
+        "Menor de lo que se cree"
+       ],
+       [
+        "Relación y compromiso del jefe",
+        "Alto"
+       ],
+       [
+        "Primera impresión",
+        "Colorea evaluaciones posteriores"
+       ],
+       [
+        "Visibilidad y familiaridad",
+        "Aumenta la preferencia"
+       ],
+       [
+        "Similitud con quien decide",
+        "Aumenta la atracción"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuida a quien decide",
+     "text": "Jefe, jefe del jefe y clientes internos."
+    },
+    {
+     "title": "Hazte visible",
+     "text": "Comparte avances donde están los que deciden."
+    },
+    {
+     "title": "Cuida la primera impresión",
+     "text": "Colorea todo lo que viene."
+    },
+    {
+     "title": "Reconoce sinceramente",
+     "text": "A la gente le gusta quien la hace sentir bien."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Desempeño",
+     "text": "Necesario, pero no suficiente."
+    },
+    {
+     "title": "Relación",
+     "text": "Pesa más que los resultados."
+    },
+    {
+     "title": "Visibilidad",
+     "text": "Lo que no se ve no se recompensa."
+    },
+    {
+     "title": "Habilidad política",
+     "text": "Completa el desempeño."
+    }
+   ],
+   "keyTerms": [
+    "habilidad-politica",
+    "efecto-de-mera-exposicion",
+    "poder"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Las cualidades personales que dan influencia",
+   "lede": "Ron Meyer dejó la escuela a los quince años, fue marine y chofer en una agencia de talentos, y terminó siendo presidente de Universal Studios, el jefe de estudio con más años en el cargo. Pfeffer analiza las cualidades personales que llevan al poder y las agrupa en dos: la voluntad (ambición, energía, foco) y la habilidad (conocerse a sí mismo, confianza en uno mismo, leer a los demás, tolerar el conflicto). También advierte que la inteligencia se sobrevalora y puede volverse una trampa cuando lleva a la arrogancia.",
+   "centralIdea": "La influencia depende de cualidades que se pueden desarrollar: la voluntad para buscar el poder (ambición, energía y foco) y las habilidades para obtenerlo (autoconocimiento, confianza, empatía para leer a otros y tolerancia al conflicto).",
+   "centralNote": "Efecto Dunning-Kruger: quienes no saben hacer algo tampoco saben reconocer que no saben; los menos hábiles sobreestiman mucho su desempeño.",
+   "simple": [
+    "Quien llega lejos no siempre es el más inteligente. Suele ser quien quiere llegar, tiene energía, se enfoca, se conoce, entiende a los demás y no le teme a los conflictos.",
+    "Pfeffer muestra que todas esas cualidades se pueden trabajar."
+   ],
+   "rules": [
+    {
+     "label": "Voluntad",
+     "text": "Ambición (querer el poder), energía (trabajar duro y transmitir entusiasmo) y foco (concentrarse en un sector, una empresa o unas pocas habilidades).",
+     "note": "La energía es contagiosa."
+    },
+    {
+     "label": "Habilidad",
+     "text": "Autoconocimiento y reflexión, confianza en uno mismo, capacidad de leer a otros y empatizar, y capacidad de tolerar el conflicto.",
+     "note": "La inteligencia ayuda, pero puede llevar a la arrogancia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "De chofer a presidente de un estudio",
+     "story": "Ron Meyer abandonó la escuela, se alistó en los marines y luego trabajó como chofer en una agencia de talentos. Escuchando las conversaciones de los clientes, aprendió el negocio. Fue agente, cofundó una agencia que llegó a dominar Hollywood y en 1995 pasó a presidir Universal Studios. Pfeffer lo usa para mostrar que el origen no determina el destino: lo que importa son las cualidades que llevan a la influencia.",
+     "simple": "Empezó manejando carros y terminó dirigiendo un gran estudio de cine.",
+     "lesson": "Las cualidades personales pueden superar la falta de credenciales.",
+     "life": "No te limites por tu punto de partida. Aprovecha cada posición para aprender cómo funciona el negocio, como Meyer escuchando desde el volante."
+    },
+    {
+     "title": "No saber lo que no sabes",
+     "story": "Pfeffer cuenta el caso de un profesional talentoso y trabajador que entendía poco de la política interna y no sabía que no sabía. Lo relaciona con la investigación de Kruger y Dunning: las personas sin la habilidad para una tarea tampoco tienen el conocimiento para reconocer su deficiencia. En sus estudios, quienes estaban en el percentil 12 en gramática y lógica se ubicaban a sí mismos en el 62. Por eso el autoconocimiento y la reflexión son el primer paso.",
+     "simple": "Los que menos saben suelen creer que saben mucho, y no ven su error.",
+     "lesson": "El autoconocimiento requiere buscar retroalimentación activamente, porque nuestra propia evaluación es poco fiable.",
+     "life": "Pide a dos colegas de confianza que te digan con franqueza en qué eres menos hábil de lo que crees.",
+     "crossRef": "Superforecasting: calibración y exceso de confianza."
+    },
+    {
+     "title": "Ambición, energía y foco",
+     "story": "La ambición es la voluntad de buscar el poder; sin ella, nadie se esfuerza por conseguirlo. La energía permite trabajar duro y además se contagia: la gente sigue a quien transmite entusiasmo. El foco consiste en concentrarse. Pfeffer cita a un directivo que pasó sus primeros diez años en una sola empresa farmacéutica y toda su carrera en el mismo sector, lo que le dio un conocimiento profundo y una red densa de relaciones. Dispersarse en muchos sectores o habilidades diluye el poder.",
+     "simple": "Querer llegar, tener energía y enfocarte en un área te da ventaja.",
+     "lesson": "La concentración en un campo construye conocimiento y redes que generan poder.",
+     "life": "Elige un área técnica o de negocio en la que quieras ser referente y dedica tu aprendizaje a profundizar en ella durante los próximos años."
+    },
+    {
+     "title": "Leer a los demás",
+     "story": "La empatía, la capacidad de ponerse en el lugar del otro, es clave para el poder. Lyndon Johnson, como líder de la mayoría del Senado, conocía los detalles de sus 99 colegas: quién quería una oficina privada, quién bebía, quién quería ir a cierto viaje. Así podía predecir sus votos y saber qué darle a cada uno para obtener su apoyo. El psicólogo William Ickes estudió la precisión empática: los que mejor leen a otros prestan atención a las señales y las interpretan con cuidado.",
+     "simple": "Conocer lo que cada uno quiere te permite saber cómo conseguir su apoyo.",
+     "lesson": "Entender las necesidades y motivaciones de cada persona es una fuente de influencia.",
+     "life": "Para cada persona clave de tu entorno, anota qué le importa y qué necesita. Úsalo para pensar cómo ayudarla y obtener su apoyo.",
+     "crossRef": "Supercommunicators: escuchar y leer emociones."
+    },
+    {
+     "title": "Confianza, conflicto y los límites de la inteligencia",
+     "story": "La confianza en uno mismo se proyecta y hace que otros crean en ti. La tolerancia al conflicto permite defender posiciones y no ceder ante la presión. En cambio, la inteligencia se sobrevalora: ayuda a construir reputación y a rendir, pero a menudo genera exceso de confianza e insensibilidad. Robert McNamara reconoció que su gran error en Vietnam fue no ver las cosas desde la perspectiva del enemigo. En Enron, quienes se creían los más listos despreciaban a quienes dudaban, y no sobrevivió ningún punto de vista alternativo.",
+     "simple": "Ser seguro y aguantar el conflicto ayuda; creerse el más listo puede hundirte.",
+     "lesson": "La inteligencia sin empatía ni humildad lleva a errores graves.",
+     "life": "Cuando estés muy seguro de tener razón en una discusión técnica, haz un esfuerzo explícito por explicar la postura del otro antes de responder.",
+     "diagram": {
+      "type": "table",
+      "caption": "Cualidades que dan influencia según Pfeffer",
+      "headers": [
+       "Grupo",
+       "Cualidad",
+       "Por qué importa"
+      ],
+      "rows": [
+       [
+        "Voluntad",
+        "Ambición",
+        "Impulsa a buscar el poder"
+       ],
+       [
+        "Voluntad",
+        "Energía",
+        "Permite trabajar duro y se contagia"
+       ],
+       [
+        "Voluntad",
+        "Foco",
+        "Construye conocimiento y redes profundas"
+       ],
+       [
+        "Habilidad",
+        "Autoconocimiento",
+        "Evita no saber lo que no sabes"
+       ],
+       [
+        "Habilidad",
+        "Confianza",
+        "Hace que otros crean en ti"
+       ],
+       [
+        "Habilidad",
+        "Empatía",
+        "Permite saber qué quiere cada uno"
+       ],
+       [
+        "Habilidad",
+        "Tolerancia al conflicto",
+        "Permite sostener posiciones"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca retroalimentación franca",
+     "text": "No confíes solo en tu autoevaluación."
+    },
+    {
+     "title": "Enfócate",
+     "text": "Profundiza en un área."
+    },
+    {
+     "title": "Conoce a cada persona clave",
+     "text": "Qué le importa y qué necesita."
+    },
+    {
+     "title": "Tolera el conflicto",
+     "text": "Sostén tus posiciones con calma."
+    },
+    {
+     "title": "Cuida la humildad",
+     "text": "La inteligencia puede volverse arrogancia."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Origen",
+     "text": "No determina el destino."
+    },
+    {
+     "title": "Voluntad",
+     "text": "Ambición, energía y foco."
+    },
+    {
+     "title": "Habilidad",
+     "text": "Autoconocimiento, confianza, empatía y conflicto."
+    },
+    {
+     "title": "Inteligencia",
+     "text": "Sobrevalorada y riesgosa."
+    }
+   ],
+   "keyTerms": [
+    "efecto-dunning-kruger",
+    "habilidad-politica",
+    "poder"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Elegir dónde empezar",
+   "lede": "Dónde comienzas tu carrera afecta qué tan rápido avanzas y hasta dónde llegas. En dos campus de la Universidad de California, los profesores de departamentos más poderosos subían más rápido en la escala salarial; en una empresa de servicios públicos, los gerentes que empezaron en unidades poderosas progresaron más. Pfeffer explica cómo diagnosticar el poder de los departamentos, por qué el poder cambia de un área a otra con el tiempo y por qué conviene unirse temprano a unidades que están ganando importancia.",
+   "centralIdea": "Las unidades de una organización tienen poder distinto y cambiante; empezar en un área poderosa, o en una que está ganando poder porque resuelve el problema central de la empresa, acelera tu carrera.",
+   "centralNote": "El poder de un área se ve en el salario de su jefe, en su presencia en la junta y en los comités clave, y en el origen de los altos directivos.",
+   "simple": [
+    "Dos personas igual de buenas pueden tener carreras muy distintas según el equipo donde empezaron. Si empiezas en el área que más importa en la empresa, te ven más y subes más rápido.",
+    "Pfeffer enseña a detectar qué áreas tienen poder y cuáles lo están ganando."
+   ],
+   "rules": [
+    {
+     "label": "Indicadores de poder de un área",
+     "text": "Salario de su jefe, representación en la junta directiva y en comités clave, de dónde vienen los altos directivos, ubicación física cercana a la dirección.",
+     "note": "Se pueden observar desde fuera."
+    },
+    {
+     "label": "El poder cambia",
+     "text": "El área poderosa es la que resuelve el problema más crítico de la organización en cada época: producción, luego marketing, luego finanzas.",
+     "note": "Anticipar el cambio da ventaja."
+    },
+    {
+     "label": "Entrar temprano",
+     "text": "Unirse a una unidad en crecimiento cuando es pequeña da visibilidad y oportunidades que llegan tarde a quienes entran después.",
+     "note": "Como Mike Volpi en desarrollo de negocio de Cisco."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El punto de partida importa",
+     "story": "Pfeffer cita estudios. En dos campus de la Universidad de California, la velocidad con que los profesores subían en una escala salarial reglada dependía del poder de su departamento. En una empresa de servicios públicos de 3.500 empleados, 338 gerentes que empezaron en unidades más poderosas tuvieron un crecimiento salarial más rápido y llegaron más alto. La unidad inicial marca la trayectoria.",
+     "simple": "Empezar en el departamento con más peso te hace subir más rápido.",
+     "lesson": "El poder de la unidad donde empiezas condiciona tu progreso.",
+     "life": "Al elegir equipo o proyecto, pregunta qué tan central es para la estrategia de la empresa."
+    },
+    {
+     "title": "Zia Yusuf en SAP",
+     "story": "Zia Yusuf llegó a SAP, una empresa llena de ingenieros brillantes, cuando el gran reto ya no era construir software sino entender a los clientes y venderles. Dirigió una unidad de estrategia, se conectó con firmas de diseño como IDEO cuando la empresa se interesó por el diseño centrado en el usuario, y luego consolidó el ecosistema de socios, reportando a quien después sería director general. Estaba en el área que resolvía el problema nuevo de la empresa, y su carrera despegó.",
+     "simple": "Se puso al frente del problema nuevo que la empresa necesitaba resolver y eso lo hizo poderoso.",
+     "lesson": "Estar en el área que atiende el reto emergente de la organización genera poder.",
+     "life": "Identifica cuál es el problema que más preocupa a la dirección de tu empresa (por ejemplo, la IA, la seguridad, los costos) y busca acercarte a ese tema.",
+     "crossRef": "Good Strategy Bad Strategy: el desafío crucial."
+    },
+    {
+     "title": "El poder se mueve con los problemas",
+     "story": "Pfeffer recuerda la historia de las grandes empresas estadounidenses. Al principio, los directores generales venían de producción, cuando el reto era fabricar. Luego de marketing y ventas, cuando el reto pasó a ser vender lo que se fabricaba. Desde los años sesenta, cada vez más de finanzas, por el peso de los mercados de capitales y la idea de que el valor para el accionista era la medida principal. Cada época da poder al área que resuelve su problema crítico.",
+     "simple": "El área que manda cambia según el problema más importante de cada época.",
+     "lesson": "Anticipar qué problema será central permite posicionarse antes de que el poder cambie.",
+     "life": "Pregúntate qué habilidad será crítica en tu empresa en cinco años y empieza a desarrollarla hoy.",
+     "diagram": {
+      "type": "table",
+      "caption": "De dónde vinieron los directores generales en distintas épocas",
+      "headers": [
+       "Época",
+       "Área dominante",
+       "Problema crítico"
+      ],
+      "rows": [
+       [
+        "Inicios de la industria",
+        "Producción",
+        "Fabricar"
+       ],
+       [
+        "Mediados del siglo XX",
+        "Marketing y ventas",
+        "Vender lo producido"
+       ],
+       [
+        "Desde los años sesenta",
+        "Finanzas",
+        "Mercados de capitales y valor para el accionista"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Cómo diagnosticar el poder de un área",
+     "story": "Hay señales observables. El salario del jefe del área comparado con otros. Quién, además del director general, se sienta en la junta directiva: muchas veces, el único interno es el de finanzas. De qué áreas vienen el director general y el director de operaciones. Quién está en los comités clave. Incluso la ubicación física: quién se sienta cerca de la dirección. Con estos indicadores se puede leer el mapa de poder sin preguntar directamente.",
+     "simple": "Mira quién gana más, quién está en la junta y de dónde vienen los jefes.",
+     "lesson": "El poder de los departamentos se puede leer en señales concretas.",
+     "life": "Revisa de qué áreas vienen los directivos de tu empresa. Te dirá qué trayectorias valora la organización."
+    },
+    {
+     "title": "Entrar temprano a lo que crece",
+     "story": "Mike Volpi se unió en 1994 a la unidad de desarrollo de negocio de Cisco cuando tenía dos personas, justo cuando la empresa empezaba a crecer mediante adquisiciones. Esa unidad tenía enorme visibilidad ante la dirección y la junta, que aprobaban cada compra. Quien entró después tuvo menos ventajas. Pfeffer señala que unirse temprano a una función estratégica en expansión da visibilidad, responsabilidad y relaciones con los más poderosos.",
+     "simple": "Si entras a un equipo nuevo que va a crecer mucho, creces con él.",
+     "lesson": "Las unidades estratégicas nacientes ofrecen las mejores oportunidades a quienes llegan primero.",
+     "life": "Si tu empresa crea un equipo nuevo en un área estratégica, considera ofrecerte desde el principio, aunque sea arriesgado."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Elige áreas centrales",
+     "text": "Cerca de la estrategia de la empresa."
+    },
+    {
+     "title": "Lee el mapa de poder",
+     "text": "Salarios, junta, origen de directivos."
+    },
+    {
+     "title": "Anticipa el próximo problema",
+     "text": "Desarrolla esa habilidad hoy."
+    },
+    {
+     "title": "Entra temprano a lo que crece",
+     "text": "Visibilidad y relaciones."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Inicio",
+     "text": "Condiciona la trayectoria."
+    },
+    {
+     "title": "Problema central",
+     "text": "Da poder a quien lo resuelve."
+    },
+    {
+     "title": "Cambio",
+     "text": "El poder se mueve con los problemas."
+    },
+    {
+     "title": "Temprano",
+     "text": "Llegar primero da ventaja."
+    }
+   ],
+   "keyTerms": [
+    "poder",
+    "poder-departamental"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Entrar: destacar y romper algunas reglas",
+   "lede": "Al salir de Harvard en 1992, Keith Ferrazzi aceptó la oferta de Deloitte con una condición: cenar una vez al año con el jefe de la consultora. Pfeffer usa su caso para mostrar que, para conseguir el puesto o la oportunidad que quieres, hay que destacarse, pedir lo que necesitas y estar dispuesto a romper algunas reglas. La gente subestima cuánto los demás están dispuestos a ayudar, teme la autopromoción y prefiere ser amable, aunque la amabilidad a menudo se percibe como debilidad.",
+   "centralIdea": "Para entrar y avanzar hay que hacerse notar: pedir directamente lo que se quiere (la gente ayuda más de lo que creemos), promocionarse sin vergüenza y no temer mostrar dureza cuando hace falta.",
+   "centralNote": "Estudio de Teresa Amabile, «Brilliant but Cruel»: los críticos negativos de libros fueron percibidos como más inteligentes y competentes que los positivos, aunque sus reseñas no fueran mejores.",
+   "simple": [
+    "Si nunca pides una oportunidad, rara vez te la dan. Y casi siempre la gente está más dispuesta a ayudarte de lo que imaginas.",
+    "Pfeffer anima a pedir, a hacerse visible y a no tener miedo de destacar."
+   ],
+   "rules": [
+    {
+     "label": "Pide",
+     "text": "Las personas subestiman cuántos otros aceptarán ayudarlas; pedir funciona mucho más de lo que se cree.",
+     "note": "En un estudio, se calcularon 10 desconocidos para conseguir 3 préstamos de teléfono; bastaron unos 6."
+    },
+    {
+     "label": "Promociónate",
+     "text": "La autopromoción y la competencia abierta son parte de conseguir puestos de poder.",
+     "note": "Quien se niega a hacer campaña suele perder."
+    },
+    {
+     "label": "No temas parecer duro",
+     "text": "La amabilidad se percibe como calidez, pero a menudo también como debilidad o falta de inteligencia.",
+     "note": "Ser exigente puede aumentar la percepción de competencia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La condición de Ferrazzi",
+     "story": "Keith Ferrazzi tenía ofertas de McKinsey y de Deloitte al graduarse. Antes de aceptar, insistió en reunirse con los jefes de Deloitte. En una cena en Nueva York con Pat Loconto, entonces director de Deloitte Consulting, le dijo que aceptaría con una condición: cenar juntos una vez al año. Loconto aceptó. Ferrazzi se destacó desde el principio y se aseguró acceso directo a la cima, algo que pocos se atreven a pedir.",
+     "simple": "Pidió algo que nadie pide: cenar cada año con el jefe máximo. Y se lo dieron.",
+     "lesson": "Pedir acceso a los poderosos, de forma audaz, puede abrir puertas que parecían cerradas.",
+     "life": "Al entrar a un nuevo trabajo, pide una reunión periódica (aunque sea trimestral) con alguien dos niveles arriba de ti.",
+     "crossRef": "Supercommunicators: conexión con quien decide."
+    },
+    {
+     "title": "Subestimamos la disposición a ayudar",
+     "story": "Pfeffer cita estudios de Francis Flynn y Vanessa Bohns. A los participantes se les pidió que pidieran pequeños favores a desconocidos; era tan incómodo que una de cada cinco personas abandonó el experimento. Pero los que lo hicieron descubrieron que la gente ayudaba mucho más de lo esperado: estimaban que necesitarían pedir el teléfono a diez desconocidos para conseguir tres préstamos, y bastaron unos seis. Lo mismo pasó con pedir que los acompañaran a un lugar del campus.",
+     "simple": "Creemos que la gente dirá que no, pero casi siempre dicen que sí.",
+     "lesson": "El miedo a pedir es mayor que el riesgo real de recibir un no.",
+     "life": "Esta semana, pide ayuda o consejo a alguien de otra área a quien nunca le has pedido nada.",
+     "crossRef": "Influence, cap. 2: reciprocidad."
+    },
+    {
+     "title": "Quien no hace campaña pierde",
+     "story": "Pfeffer cuenta el caso de Caroline Kennedy, que en 2008 buscó el escaño en el Senado que dejaba Hillary Clinton. Pese a su apellido y su trayectoria en causas públicas, no estaba preparada para la competencia abierta ni para la autopromoción que exigía la campaña, y se mostró reacia a hacerla. Terminó retirando su nombre. Pfeffer concluye que la reticencia a promocionarse es un obstáculo frecuente para conseguir posiciones de poder.",
+     "simple": "Aunque tenía todo a su favor, no quiso venderse y perdió la oportunidad.",
+     "lesson": "Conseguir posiciones de poder exige competir y promocionarse abiertamente.",
+     "life": "Si quieres un rol de liderazgo, dilo y explica por qué serías bueno. Nadie te lo ofrecerá si no te postulas."
+    },
+    {
+     "title": "Brillante pero cruel",
+     "story": "Teresa Amabile pidió a personas que evaluaran reseñas de libros. Los autores de reseñas negativas fueron percibidos como más inteligentes, competentes y expertos que los de reseñas positivas, aunque expertos independientes no las juzgaran de mayor calidad. Otros estudios confirman que la amabilidad se percibe como calidez, pero a menudo también como debilidad o menor inteligencia. Pfeffer menciona que Condoleezza Rice, como rectora en Stanford, era conocida por su firmeza, que contribuyó a su autoridad.",
+     "simple": "Al que critica se le ve más listo que al que elogia, aunque no lo sea.",
+     "lesson": "Mostrar firmeza y exigencia puede aumentar la percepción de competencia.",
+     "life": "En revisiones técnicas, no tengas miedo de señalar problemas con claridad. Ser solo amable puede hacer que subestimen tu criterio.",
+     "diagram": {
+      "type": "table",
+      "caption": "Percepciones de la amabilidad y la dureza",
+      "headers": [
+       "Conducta",
+       "Se percibe como",
+       "Riesgo"
+      ],
+      "rows": [
+       [
+        "Amable, elogiosa",
+        "Cálida",
+        "Débil o menos inteligente"
+       ],
+       [
+        "Exigente, crítica",
+        "Competente e inteligente",
+        "Fría si se exagera"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Destacar y romper reglas",
+     "story": "Pfeffer recuerda a Robert Moses, que construyó gran parte de la infraestructura de Nueva York, y cómo cultivó aliados políticos tan cercanos que un líder moribundo quiso verlo solo a él fuera de su familia. Destacar ayuda a conseguir los trabajos y el poder que buscas. Pedir lo que necesitas y preocuparte menos por lo que piensen los demás impulsa el camino al poder. Pero luego se necesitan recursos para recompensar a los aliados y castigar a los enemigos, tema del capítulo siguiente.",
+     "simple": "Hazte notar, pide lo que necesitas y no te preocupes tanto por el qué dirán.",
+     "lesson": "Destacar y pedir son los primeros pasos; después hacen falta recursos.",
+     "life": "Identifica una regla no escrita que te limita (por ejemplo, «los junior no hablan en esa reunión») y piensa si vale la pena romperla con respeto."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pide acceso a la cima",
+     "text": "Una reunión periódica con un directivo."
+    },
+    {
+     "title": "Pide ayuda",
+     "text": "La gente dice que sí más de lo que crees."
+    },
+    {
+     "title": "Postúlate",
+     "text": "Nadie te ofrecerá lo que no pides."
+    },
+    {
+     "title": "Muestra criterio exigente",
+     "text": "La amabilidad sola puede parecer debilidad."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Audacia",
+     "text": "Pedir lo inusual abre puertas."
+    },
+    {
+     "title": "Ayuda",
+     "text": "Subestimamos a los demás."
+    },
+    {
+     "title": "Campaña",
+     "text": "Quien no se promociona pierde."
+    },
+    {
+     "title": "Firmeza",
+     "text": "Aumenta la percepción de competencia."
+    }
+   ],
+   "keyTerms": [
+    "autopromocion",
+    "poder",
+    "habilidad-politica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Hacer algo de la nada: crear recursos",
+   "lede": "En casi cualquier organización, controlar el dinero y los puestos da poder. Willie Brown llegó a dominar la asamblea de California recaudando fondos y repartiéndolos entre sus colegas. Pfeffer explica que el poder viene en buena parte del puesto y de los recursos que controlas, no solo de tus cualidades, y muestra cómo crear recursos cuando no los tienes: asumir tareas que otros consideran aburridas, construir una unidad desde cero y organizar actividades que conecten a otras personas.",
+   "centralIdea": "Los recursos (dinero, puestos, información, contactos) son la base del poder, y se pueden crear desde la nada asumiendo tareas que otros desprecian, haciendo crecer unidades pequeñas y conectando a la gente.",
+   "centralNote": "Cuidado: el poder viene en buena parte del puesto. Confundirlo con el mérito personal lleva a sorpresas cuando se pierde el puesto.",
+   "simple": [
+    "Quien controla el presupuesto, las contrataciones o la información tiene poder. Si no controlas nada de eso, puedes empezar a crearlo: tomar el proyecto que nadie quiere, organizar el evento que nadie organiza, conectar a gente que no se conoce.",
+    "Pfeffer muestra varios casos de personas que lo lograron."
+   ],
+   "rules": [
+    {
+     "label": "Los recursos dan poder",
+     "text": "Dinero, puestos, presupuesto que se puede gastar sin autorización, información y acceso.",
+     "note": "Los sistemas de valoración de puestos miden el número de subordinados y el presupuesto."
+    },
+    {
+     "label": "El poder es del puesto",
+     "text": "Gran parte de tu poder viene de la posición y de lo que controlas por ella, no solo de ti.",
+     "note": "Al dejar el puesto, mucho de ese poder desaparece."
+    },
+    {
+     "label": "Cómo crear recursos",
+     "text": "Asume tareas que otros encuentran aburridas; construye unidades pequeñas; ofrécete en asociaciones; organiza encuentros y conecta personas.",
+     "note": "Ser el primero en hacerlo da ventaja."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El dinero es la leche materna de la política",
+     "story": "Jesse Unruh, político californiano, decía que el dinero era la leche materna de la política. Willie Brown, que dirigió la asamblea de California durante dieciséis años antes de ser alcalde de San Francisco, empezó su campaña para presidirla recaudando mucho dinero. Como su distrito era seguro, no lo necesitaba para sí: se lo dio a sus colegas legisladores, que quedaron agradecidos y lo apoyaron. Controlar recursos que otros necesitan crea lealtad.",
+     "simple": "Brown juntó dinero y lo repartió entre sus colegas; así ganó su apoyo.",
+     "lesson": "Controlar y repartir recursos que otros necesitan genera apoyo y poder.",
+     "life": "Piensa qué recursos controlas o podrías controlar (tiempo de tu equipo, conocimiento, acceso a herramientas) y cómo usarlos para ayudar a otros.",
+     "crossRef": "Dictator's Handbook: recompensar a la coalición."
+    },
+    {
+     "title": "El poder es del puesto",
+     "story": "Los sistemas que valoran los puestos de trabajo miden la responsabilidad por el número de subordinados directos e indirectos y por el presupuesto que se puede gastar sin autorización superior. Pfeffer advierte que, por autoestima, las personas creen que su poder viene de sus cualidades. En realidad, gran parte viene del puesto y de lo que se controla desde él. Cuando se deja el puesto, muchos descubren que la gente ya no les devuelve las llamadas.",
+     "simple": "Mucha gente te escucha por tu cargo, no solo por ti. Cuando lo dejas, lo notas.",
+     "lesson": "Conviene distinguir el poder del puesto del poder personal y no confundirlos.",
+     "life": "Construye relaciones que no dependan de tu cargo actual: ayuda a la gente por quien eres, no solo por lo que controlas."
+    },
+    {
+     "title": "Tomar lo que otros no quieren",
+     "story": "Frank Stanton llegó a CBS en 1935, con veintisiete años y un doctorado, a un departamento de investigación de dos personas. No controlaba muchos recursos, pero tampoco tenía mucha competencia. Siete años después era vicepresidente a cargo de un departamento de investigación de cien personas, además de publicidad, promoción de ventas y relaciones públicas; luego fue presidente de CBS. Pfeffer señala que las tareas que otros consideran aburridas o menores son ideales para empezar a construir una base de poder.",
+     "simple": "Empezó en un departamento pequeño y poco atractivo y lo convirtió en algo enorme.",
+     "lesson": "Las áreas poco valoradas ofrecen espacio para crecer sin competencia.",
+     "life": "Si nadie quiere hacerse cargo de la documentación, la infraestructura de pruebas o las métricas, tómalo y conviértelo en algo valioso y visible."
+    },
+    {
+     "title": "Crear recursos desde una asociación",
+     "story": "Pfeffer cuenta el caso de Dan, que trabajaba en recursos humanos en una universidad y aspiraba a más. Se ofreció como voluntario en la asociación profesional de su sector para organizar la conferencia anual. Fue ascendiendo: vicepresidente de investigación, responsable de los programas y luego presidente. En esos roles conoció a empresas proveedoras, a colegas de todo el país y a expertos, lo que le dio contactos e información que lo hicieron valioso.",
+     "simple": "Organizando la conferencia de su gremio, se volvió alguien conocido y valioso.",
+     "lesson": "Organizar actividades para otros crea redes, información y reconocimiento.",
+     "life": "Ofrécete a organizar el meetup técnico, la charla interna o la comunidad de práctica. Te conectará con muchas personas."
+    },
+    {
+     "title": "Ser el que conecta",
+     "story": "Pfeffer concluye que tomar la iniciativa de crear recursos (buscar conferencistas, organizar reuniones, conectar personas, crear espacios donde otros se conozcan, aprendan y hagan negocios) genera agradecimiento y, a la vez, recursos para tu camino al poder. Reunir a la gente te pone en un rol de intermediario y te hace central en las redes sociales. Funciona mejor si eres el primero en hacerlo.",
+     "simple": "Si eres quien junta a la gente, todos te conocen y te agradecen.",
+     "lesson": "El rol de intermediario en las redes es una fuente de poder.",
+     "life": "Presenta a dos personas de áreas distintas que podrían ayudarse. Hazlo de forma regular.",
+     "crossRef": "Power, cap. 6: redes sociales eficaces.",
+     "diagram": {
+      "type": "table",
+      "caption": "Formas de crear recursos cuando no los tienes",
+      "headers": [
+       "Estrategia",
+       "Ejemplo del libro",
+       "Versión en un equipo técnico"
+      ],
+      "rows": [
+       [
+        "Tomar lo que otros desprecian",
+        "Frank Stanton en CBS",
+        "Hacerse cargo de las pruebas o la observabilidad"
+       ],
+       [
+        "Hacer crecer una unidad pequeña",
+        "Investigación de CBS: de 2 a 100",
+        "Convertir un proyecto lateral en producto"
+       ],
+       [
+        "Ofrecerse en asociaciones",
+        "Dan en su gremio profesional",
+        "Organizar la comunidad técnica interna"
+       ],
+       [
+        "Conectar personas",
+        "Organizar encuentros",
+        "Presentar colegas de distintas áreas"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mapea tus recursos",
+     "text": "Tiempo, conocimiento, acceso."
+    },
+    {
+     "title": "No confundas puesto y persona",
+     "text": "Construye relaciones propias."
+    },
+    {
+     "title": "Toma lo que nadie quiere",
+     "text": "Y hazlo visible."
+    },
+    {
+     "title": "Organiza y conecta",
+     "text": "Sé el intermediario."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Recursos",
+     "text": "Base del poder."
+    },
+    {
+     "title": "Puesto",
+     "text": "Gran parte del poder es prestado."
+    },
+    {
+     "title": "Oportunidad",
+     "text": "Lo aburrido no tiene competencia."
+    },
+    {
+     "title": "Intermediario",
+     "text": "Quien conecta, gana."
+    }
+   ],
+   "keyTerms": [
+    "poder",
+    "intermediacion-en-redes"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Construir redes sociales eficientes y eficaces",
+   "lede": "Heidi Roizen fue directora de una empresa de software, presidenta de una asociación del sector, vicepresidenta en Apple y luego inversionista de capital de riesgo. Lo notable de su carrera era su red de contactos, construida con disciplina. Pfeffer muestra que la capacidad de construir redes es una de las competencias que más predicen el avance profesional, que hay que salir de los hábitos para conocer gente nueva, que la posición en la red (ser central, ser puente entre grupos) da poder, y que conviene combinar muchos lazos débiles con algunos lazos fuertes.",
+   "centralIdea": "Las redes de contactos son una fuente principal de poder y de avance profesional; importan tanto su tamaño como la posición que ocupas en ellas, sobre todo ser el puente entre grupos que no se conectan.",
+   "centralNote": "Investigación de Morten Hansen: una red amplia de lazos débiles es mejor para innovar y encontrar información; una red pequeña de lazos fuertes es mejor para aprovechar conocimiento existente y transferir saber tácito.",
+   "simple": [
+    "Conocer a mucha gente de distintas áreas te da información y oportunidades. Y si eres quien conecta a dos grupos que no se hablan, todos te necesitan.",
+    "Pfeffer muestra que construir redes es una habilidad que se practica, no un don."
+   ],
+   "rules": [
+    {
+     "label": "Las redes predicen el avance",
+     "text": "En varios estudios, la capacidad de construir redes es una de las competencias más relacionadas con el aumento de salario y los ascensos.",
+     "note": "En un estudio de un MBA en Venecia, fue la segunda más importante."
+    },
+    {
+     "label": "Posición en la red",
+     "text": "Ser central (muchas conexiones) y ser puente entre grupos desconectados da control sobre la información y hace que otros te atribuyan poder.",
+     "note": "Contradice la idea de que solo importa el capital humano individual."
+    },
+    {
+     "label": "Lazos débiles y fuertes",
+     "text": "Muchos lazos débiles sirven para innovar y encontrar información; pocos lazos fuertes, para ejecutar y transmitir saber tácito.",
+     "note": "Conviene combinar ambos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Heidi Roizen y el valor de la red",
+     "story": "Heidi Roizen construyó una carrera destacada en software e inversión en Silicon Valley. Su gran activo era una red enorme de contactos, cultivada con constancia: organizaba cenas, presentaba a personas entre sí y mantenía relaciones a lo largo de los años. En un caso de estudio de Stanford, los estudiantes valoraban su capacidad, pero algunos la percibían de forma más crítica que a un hombre con la misma historia, lo que revela que construir redes también se juzga con estereotipos.",
+     "simple": "Su gran ventaja era conocer y conectar a muchísima gente, y cuidarla con constancia.",
+     "lesson": "Una red amplia, construida con disciplina, es un activo de poder.",
+     "life": "Dedica tiempo cada semana a mantener contactos: un mensaje, un café, una presentación entre dos personas.",
+     "crossRef": "Supercommunicators: conexión social."
+    },
+    {
+     "title": "Las redes importan para avanzar",
+     "story": "Pfeffer cita un estudio sobre egresados de un MBA a tiempo parcial en Venecia: las competencias evaluadas por ellos mismos, sus compañeros y observadores predijeron su progreso, y la capacidad de construir redes fue la segunda más importante, después del uso de la tecnología. Estudios en Alemania y Australia confirman que la red es clave en los negocios. Y en organizaciones, la posición en la red de comunicación dentro del departamento predice los ascensos.",
+     "simple": "A quienes saben hacer contactos les va mejor en su carrera, según varios estudios.",
+     "lesson": "La red es una competencia profesional central, no un extra.",
+     "life": "Incluye en tu plan de desarrollo metas de red: conocer a dos personas nuevas de otras áreas cada mes."
+    },
+    {
+     "title": "Salir de los hábitos",
+     "story": "Un obstáculo para construir redes es la costumbre: interactuamos siempre con las mismas personas porque nos resulta cómodo y confiamos en ellas. Pfeffer aconseja salir de esa zona y conocer gente nueva. Cuenta el caso de Katie, que trabajaba en una firma de búsqueda de ejecutivos: para conocer a gerentes de recursos humanos, organizó seminarios breves en los que ellos se conocían entre sí y aprendían algo útil. Así construyó la red que necesitaba para su trabajo.",
+     "simple": "Si siempre hablas con los mismos, tu red no crece. Organiza algo que te ponga frente a gente nueva.",
+     "lesson": "Construir redes exige romper la rutina de interacción y crear ocasiones de encuentro.",
+     "life": "Organiza una charla breve abierta a otras áreas sobre algo que tu equipo hace bien. Conocerás gente nueva."
+    },
+    {
+     "title": "Ser el puente",
+     "story": "La posición en la red importa mucho. Si gran parte de la información y la comunicación pasa por ti, tienes más poder: controlas el flujo de información y los demás te atribuyen poder. Ser puente entre grupos que no se conectan (lo que el sociólogo Ronald Burt llama ocupar agujeros estructurales) da acceso a información distinta y la capacidad de combinarla. Esto contradice la idea de que solo importan la educación, la experiencia y la inteligencia.",
+     "simple": "Si eres el único que conecta a dos grupos, ambos dependen de ti.",
+     "lesson": "La centralidad y el papel de puente en las redes generan poder.",
+     "life": "Identifica dos equipos de tu empresa que no se hablan pero deberían. Conviértete en su enlace.",
+     "diagram": {
+      "type": "table",
+      "caption": "Tipos de lazos y para qué sirven (Hansen)",
+      "headers": [
+       "Tipo de red",
+       "Ventaja",
+       "Úsala para"
+      ],
+      "rows": [
+       [
+        "Muchos lazos débiles",
+        "Información nueva y diversa",
+        "Innovar, buscar oportunidades"
+       ],
+       [
+        "Pocos lazos fuertes",
+        "Confianza y saber tácito",
+        "Ejecutar, transferir conocimiento complejo"
+       ],
+       [
+        "Posición de puente",
+        "Control del flujo de información",
+        "Combinar ideas de grupos distintos"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Lazos débiles y lazos fuertes",
+     "story": "Morten Hansen estudió equipos de desarrollo de producto. Una red grande de lazos débiles ayudaba a encontrar información e innovar, pero cuando el trabajo requería transferir conocimiento complejo, una red pequeña de lazos fuertes permitía terminar más rápido. Pfeffer concluye que conviene combinar ambos. Además, la capacidad de crear y aprovechar lazos depende de cómo te perciben los demás, lo que lleva al siguiente tema: actuar y hablar con poder.",
+     "simple": "Los conocidos lejanos te traen ideas; los cercanos te ayudan a ejecutar.",
+     "lesson": "La estructura de la red debe ajustarse a lo que necesitas lograr.",
+     "life": "Para un proyecto innovador, consulta a muchos conocidos de otras áreas; para ejecutar, apóyate en pocos colegas de confianza."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cultiva la red cada semana",
+     "text": "Mensajes, cafés y presentaciones."
+    },
+    {
+     "title": "Sal de tu círculo",
+     "text": "Conoce gente de otras áreas."
+    },
+    {
+     "title": "Crea ocasiones de encuentro",
+     "text": "Charlas, seminarios, comunidades."
+    },
+    {
+     "title": "Sé el puente",
+     "text": "Conecta equipos que no se hablan."
+    },
+    {
+     "title": "Combina lazos",
+     "text": "Débiles para innovar, fuertes para ejecutar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Red",
+     "text": "Predice el avance profesional."
+    },
+    {
+     "title": "Hábito",
+     "text": "Hay que romperlo para crecer."
+    },
+    {
+     "title": "Puente",
+     "text": "Controlar el flujo da poder."
+    },
+    {
+     "title": "Lazos",
+     "text": "Débiles y fuertes, según la tarea."
+    }
+   ],
+   "keyTerms": [
+    "intermediacion-en-redes",
+    "lazos-debiles",
+    "agujero-estructural",
+    "poder"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Actuar y hablar con poder",
+   "lede": "En 1986, Oliver North fue despedido por el escándalo Irán-Contra y procesado. Pero en su testimonio ante el Congreso, con uniforme, voz firme y sin pedir disculpas, se convirtió en un héroe para muchos. Pfeffer muestra que la forma de actuar y hablar afecta cómo nos perciben: proyectar seguridad, mostrar enojo en lugar de tristeza, usar el lenguaje y el cuerpo con autoridad, y saber quién fija la agenda y las reglas de la conversación. Todo esto se puede aprender con práctica.",
+   "centralIdea": "La gente juzga el poder por cómo actúas y hablas; proyectar seguridad (aunque no la sientas), controlar la agenda y las premisas de la conversación y usar el lenguaje con fuerza hacen que otros te atribuyan poder, y esas habilidades se aprenden practicando.",
+   "centralNote": "Andy Grove, sobre liderar en la incertidumbre: parte es autodisciplina y parte es «engaño»; te animas y pones mejor cara de la que sientes, y el engaño se vuelve realidad.",
+   "simple": [
+    "Dos personas pueden decir lo mismo y una parecer jefe y la otra no, por cómo se paran, cómo hablan y cuánta seguridad muestran.",
+    "Pfeffer explica qué conductas transmiten poder y cómo practicarlas."
+   ],
+   "rules": [
+    {
+     "label": "Proyecta seguridad",
+     "text": "Actúa con confianza aun cuando no estés seguro; la percepción de seguridad atrae apoyo y se vuelve realidad.",
+     "note": "Las dudas visibles debilitan la autoridad."
+    },
+    {
+     "label": "Enojo frente a tristeza",
+     "text": "Mostrar enojo suele transmitir más estatus y competencia que mostrar tristeza o culpa.",
+     "note": "Estudios de Larissa Tiedens; hay matices según el contexto y el género."
+    },
+    {
+     "label": "Tres caras del poder en la conversación",
+     "text": "1) Qué punto de vista prevalece. 2) Quién fija la agenda: qué se discute y qué no. 3) Quién fija las reglas y las premisas de la interacción.",
+     "note": "Cuestionar las premisas del otro es una forma sutil de dominar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Oliver North en el Congreso",
+     "story": "Oliver North fue despedido del Consejo de Seguridad Nacional por su papel en el escándalo Irán-Contra, la venta de armas a Irán para financiar a la contra nicaragüense. En su testimonio ante el Congreso en 1987, apareció con su uniforme de marine, habló con firmeza, no se disculpó y defendió sus acciones como patrióticas. Muchos estadounidenses lo vieron como un héroe. La forma de presentarse transformó la percepción de alguien acusado de delitos graves.",
+     "simple": "Acusado de delitos, se presentó con firmeza y orgullo, y mucha gente lo admiró.",
+     "lesson": "La forma de presentarse puede cambiar radicalmente cómo te perciben.",
+     "life": "En una reunión difícil donde te cuestionan, mantén la postura firme y explica tus razones con calma en lugar de disculparte de entrada.",
+     "crossRef": "48 Laws of Power: la apariencia del poder."
+    },
+    {
+     "title": "Enojo, tristeza y estatus",
+     "story": "Larissa Tiedens estudió cómo las emociones afectan la percepción de estatus. En sus experimentos, las personas que mostraban enojo eran vistas como más competentes y se les atribuía más estatus que a quienes mostraban tristeza o culpa. Bill Clinton, al mostrar enojo en ciertos momentos, ganaba apoyo. Hay matices: algunos estudios encontraron que las mujeres enojadas recibían menos estatus, aunque Tiedens no halló diferencias de género en sus propios estudios. La lección es que mostrar culpa o debilidad suele restar autoridad.",
+     "simple": "Mostrar enojo controlado suele dar más autoridad que mostrarse triste o culpable.",
+     "lesson": "Las emociones que expresamos influyen en el estatus que otros nos atribuyen.",
+     "life": "Cuando algo inaceptable pase en tu equipo, muestra con firmeza que no lo aceptas, en lugar de lamentarte. Sin perder el control."
+    },
+    {
+     "title": "Proyectar seguridad",
+     "story": "Andy Grove, cofundador de Intel, reconoció que nadie puede prever bien el futuro tecnológico. Cuando le preguntaron cómo liderar sin saber hacia dónde iba la empresa, respondió que parte es autodisciplina y parte es engaño: te animas, pones mejor cara de la que sientes, y ese engaño se vuelve realidad. Pfeffer recomienda proyectar seguridad incluso, o sobre todo, cuando no estás seguro, porque la gente sigue a quien parece saber hacia dónde va.",
+     "simple": "Aunque tengas dudas, muestra seguridad: la gente sigue al que parece saber el camino.",
+     "lesson": "Proyectar seguridad atrae apoyo y puede volver real lo que se proyecta.",
+     "life": "Al presentar un plan técnico con incertidumbre, explica los riesgos con claridad pero sin dudar de la dirección elegida."
+    },
+    {
+     "title": "Quién fija la agenda y las reglas",
+     "story": "Pfeffer recoge un análisis de Molotch y Boden sobre las tres caras del poder en la conversación. La primera, más obvia: qué punto de vista prevalece. La segunda, más sutil: quién fija la agenda y decide si un tema se discute o no. La tercera, aún más sutil: quién fija las reglas de la interacción. Una forma de dominar es cuestionar las premisas básicas del argumento del otro, obligándolo a defender sus supuestos en lugar de discutir su propuesta. También ayudan interrumpir, hablar con fuerza y usar un lenguaje concreto y vívido.",
+     "simple": "Tiene poder quien decide de qué se habla y con qué reglas, no solo quien gana la discusión.",
+     "lesson": "Controlar la agenda y las premisas es una forma de poder más profunda que ganar debates.",
+     "life": "Antes de una reunión importante, propón tú la agenda. Decidir qué temas se tratan ya influye en el resultado.",
+     "crossRef": "Thinking Strategically: poder de agenda.",
+     "diagram": {
+      "type": "table",
+      "caption": "Las tres caras del poder en una conversación",
+      "headers": [
+       "Cara",
+       "Pregunta",
+       "Cómo se ejerce"
+      ],
+      "rows": [
+       [
+        "Primera",
+        "¿Qué punto de vista prevalece?",
+        "Argumentar con fuerza"
+       ],
+       [
+        "Segunda",
+        "¿Qué se discute y qué no?",
+        "Fijar la agenda"
+       ],
+       [
+        "Tercera",
+        "¿Con qué reglas y premisas?",
+        "Cuestionar los supuestos del otro"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Se aprende practicando",
+     "story": "Pfeffer insiste en que actuar y hablar con poder es una habilidad que se aprende con experiencia. Recomienda buscar oportunidades para hacer presentaciones en la empresa, dar charlas en clubes o asociaciones profesionales, y pedir a alguien que te observe y te dé retroalimentación sobre lo que haces bien y mal. Evitamos las situaciones incómodas, pero no hay sustituto para la práctica. La forma de hablar y presentarse, junto con las redes, construye la reputación, tema del capítulo siguiente.",
+     "simple": "Nadie nace hablando con autoridad: se practica dando charlas y pidiendo que te corrijan.",
+     "lesson": "La presencia de poder se desarrolla con práctica deliberada y retroalimentación.",
+     "life": "Ofrécete a presentar el próximo resultado de tu equipo y pide a un colega que te dé tres comentarios sobre tu presencia."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mantén la postura",
+     "text": "Explica con calma antes de disculparte."
+    },
+    {
+     "title": "Muestra firmeza ante lo inaceptable",
+     "text": "Sin perder el control."
+    },
+    {
+     "title": "Proyecta dirección",
+     "text": "Reconoce riesgos sin dudar del rumbo."
+    },
+    {
+     "title": "Propón la agenda",
+     "text": "Decide de qué se habla."
+    },
+    {
+     "title": "Practica presentar",
+     "text": "Con retroalimentación."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Presentación",
+     "text": "Cambia la percepción."
+    },
+    {
+     "title": "Emoción",
+     "text": "El enojo da más estatus que la culpa."
+    },
+    {
+     "title": "Seguridad",
+     "text": "Se proyecta y se vuelve real."
+    },
+    {
+     "title": "Agenda",
+     "text": "Poder más profundo que ganar debates."
+    }
+   ],
+   "keyTerms": [
+    "poder",
+    "poder-de-agenda",
+    "habilidad-politica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Construir una reputación: la percepción es la realidad",
+   "lede": "Dos entrenadores de fútbol americano dirigieron casi el mismo número de partidos: uno ganó el 76% y el otro el 61%, y ambos ganaron campeonatos. El de mejor récord, John Madden, dejó de entrenar joven, antes de que lo despidieran; el otro nunca salió de un puesto a la fuerza. La diferencia estaba en la reputación. Pfeffer explica por qué las primeras impresiones se vuelven profecías autocumplidas, cómo decidir qué reputación quieres, cómo construir una imagen pública y por qué conviene que otros hablen bien de ti.",
+   "centralIdea": "La reputación se forma rápido y tiende a confirmarse sola; por eso hay que decidir deliberadamente qué imagen quieres proyectar, cuidar las primeras impresiones, construir presencia pública y lograr que otros te promuevan.",
+   "centralNote": "Las primeras impresiones se sostienen por tres procesos: se interpreta lo que haces según la imagen previa, se descarta la información que no encaja y la gente actúa de formas que confirman su expectativa.",
+   "simple": [
+    "Una vez que la gente decide que eres brillante (o mediocre), interpreta todo lo que haces según esa idea. Por eso la primera impresión pesa tanto.",
+    "Pfeffer enseña a construir la reputación que quieres en lugar de dejarla al azar."
+   ],
+   "rules": [
+    {
+     "label": "Las impresiones se autoconfirman",
+     "text": "1) Se interpreta la conducta según la expectativa. 2) Se descarta la información inconsistente. 3) Las personas actúan de forma que confirma su primera impresión.",
+     "note": "Las primeras semanas en un puesto son decisivas."
+    },
+    {
+     "label": "Define la reputación que quieres",
+     "text": "Piensa qué dimensiones de imagen te convienen y alinea tu tiempo, tus asociaciones y tu conducta con ellas.",
+     "note": "Depende del contexto y de tus fortalezas."
+    },
+    {
+     "label": "Que otros te promuevan",
+     "text": "Es más creíble que alguien más hable de tus logros que hacerlo tú mismo.",
+     "note": "Los agentes y representantes existen por eso."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dos entrenadores, dos reputaciones",
+     "story": "Pfeffer compara a dos entrenadores icónicos de la liga de fútbol americano con trayectorias parecidas. John Madden tuvo un 76% de victorias y dejó de entrenar antes de cumplir cincuenta años, para evitar que el dueño lo despidiera. El otro, con un 61%, nunca tuvo que dejar un puesto por presión. Los resultados no explicaban la diferencia: la reputación, construida y cuidada, sí. La percepción que otros tienen de ti puede pesar más que tu historial.",
+     "simple": "El que ganó más partidos tuvo que irse; el que ganó menos nunca lo echaron. La reputación hizo la diferencia.",
+     "lesson": "La reputación puede pesar más que los resultados en cómo te tratan.",
+     "life": "No supongas que tus resultados hablan solos. Piensa qué historia cuentan los demás sobre ti."
+    },
+    {
+     "title": "Las primeras impresiones se cumplen solas",
+     "story": "Pfeffer explica por qué las primeras impresiones duran. Primero, las personas interpretan lo que haces a la luz de lo que ya creen de ti. Segundo, descartan la información que contradice su idea inicial, sobre todo en decisiones importantes, porque admitir un error daña su autoimagen. Tercero, actúan de formas que hacen que su impresión se cumpla: si creen que eres brillante, te dan mejores proyectos, y terminas luciendo brillante.",
+     "simple": "Si la gente piensa bien de ti desde el inicio, verá lo bueno y te dará oportunidades para confirmarlo.",
+     "lesson": "La reputación inicial genera ciclos que la refuerzan.",
+     "life": "En un nuevo equipo o proyecto, invierte especialmente en entregar algo visible y de calidad en las primeras semanas.",
+     "crossRef": "Thinking in Bets: sesgo de confirmación."
+    },
+    {
+     "title": "Elige tu reputación",
+     "story": "Pfeffer cuenta que John Browne, director de BP, construyó una reputación de brillantez mostrando su capacidad intelectual en reuniones, lo que le sirvió dentro y fuera de la empresa. La reputación útil depende del contexto y de tus fortalezas: puede ser de experto técnico, de quien resuelve crisis, de quien cumple siempre. Lo importante es pensar con cuidado qué dimensiones quieres que te definan y hacer todo lo posible (cómo usas tu tiempo, con quién te asocias, qué proyectos tomas) para proyectar esa imagen.",
+     "simple": "Decide por qué quieres ser conocido y actúa siempre en esa dirección.",
+     "lesson": "La reputación debe construirse de forma deliberada, no dejarse al azar.",
+     "life": "Escribe en una frase la reputación que quieres tener como tech lead (por ejemplo, «el que hace que los proyectos difíciles salgan bien») y revisa si tus acciones la apoyan.",
+     "diagram": {
+      "type": "table",
+      "caption": "Cómo construir una reputación según Pfeffer",
+      "headers": [
+       "Paso",
+       "Qué hacer"
+      ],
+      "rows": [
+       [
+        "1",
+        "Cuidar las primeras impresiones"
+       ],
+       [
+        "2",
+        "Definir las dimensiones de reputación que quieres"
+       ],
+       [
+        "3",
+        "Alinear tiempo, asociaciones y conducta con esa imagen"
+       ],
+       [
+        "4",
+        "Construir presencia pública: artículos, charlas, medios"
+       ],
+       [
+        "5",
+        "Lograr que otros hablen de tus logros"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Presencia pública desde el inicio",
+     "story": "Pfeffer cuenta casos de personas que construyeron una imagen pública desde temprano en su carrera, como un emprendedor brasileño y una académica española que buscaron cobertura en medios. Recomienda tener una estrategia de imagen incluso al principio: contactar a periodistas y a académicos que escriben casos, y escribir artículos o blogs propios. Keith Ferrazzi sugiere escribir porque obliga a clarificar las ideas y te da visibilidad. Pfeffer recuerda que la imagen de algunas empresas famosas era mejor que su realidad, prueba del poder de la percepción.",
+     "simple": "Escribe, da charlas y busca que se hable de tu trabajo; eso construye tu imagen.",
+     "lesson": "La presencia pública amplifica la reputación más allá de la organización.",
+     "life": "Escribe un artículo técnico interno o público sobre algo que tu equipo resolvió. Te da visibilidad y ordena tus ideas."
+    },
+    {
+     "title": "Que otros te promuevan",
+     "story": "Mike Volpi, en la unidad de desarrollo de negocio de Cisco, fue construyendo una reputación fuera de la empresa gracias a una cobertura de prensa favorable. Eso aumentó su influencia dentro de Cisco y ante otros grupos importantes, y los reportes sobre su influencia se volvieron una profecía autocumplida. Pfeffer aclara que no hay que elegir entre reputación y realidad: Volpi era muy exitoso. Una gran reputación ayuda a lograr gran desempeño y viceversa. Es más creíble que otros cuenten tus logros a que lo hagas tú.",
+     "simple": "Si otros cuentan lo bueno que haces, la gente lo cree más que si lo dices tú.",
+     "lesson": "La reputación y el desempeño se refuerzan; los promotores externos dan credibilidad.",
+     "life": "Cuando un colega haga un gran trabajo, cuéntalo en público; y busca aliados que hagan lo mismo por ti. La promoción mutua es más creíble."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuida el inicio",
+     "text": "Entrega algo visible en las primeras semanas."
+    },
+    {
+     "title": "Define tu reputación",
+     "text": "En una frase, y actúa en consecuencia."
+    },
+    {
+     "title": "Escribe y habla en público",
+     "text": "Amplía tu presencia."
+    },
+    {
+     "title": "Promueve a otros",
+     "text": "Y deja que otros te promuevan."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Percepción",
+     "text": "Puede pesar más que los resultados."
+    },
+    {
+     "title": "Primera impresión",
+     "text": "Tiende a confirmarse sola."
+    },
+    {
+     "title": "Deliberación",
+     "text": "La reputación se construye a propósito."
+    },
+    {
+     "title": "Terceros",
+     "text": "Que otros cuenten tus logros."
+    }
+   ],
+   "keyTerms": [
+    "profecia-autocumplida",
+    "reputacion",
+    "poder"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Superar la oposición y los reveses",
+   "lede": "Por valiosos que sean tus objetivos, encontrarás oposición y reveses. Sandy Weill fue rechazado por varias firmas de corretaje y perdió una lucha de poder en American Express antes de llegar a dirigir Citigroup. Pfeffer propone estrategias: ser persistente, recompensar a los rivales en vez de vengarse, ayudarlos a irse a otra parte, permitir que salven la cara, construir varias bases de poder y actuar como si fueras a ganar, porque esa actitud se vuelve una profecía autocumplida. Lo ilustra con Willie Brown, Laura Esserman, Lalit Modi y Jeffrey Sonnenfeld.",
+   "centralIdea": "La oposición es inevitable; se supera con persistencia, convirtiendo a los rivales en aliados o ayudándolos a salir con dignidad, construyendo varias bases de poder y mostrando la determinación de quien está seguro de que ganará.",
+   "centralNote": "Dejar que el otro salve la cara es clave para su autoestima y reduce la oposición futura.",
+   "simple": [
+    "Todos los que llegan lejos han tenido rivales y caídas. Lo que los distingue es cómo responden: no se rinden, no se vengan sin necesidad y siguen actuando como si fueran a ganar.",
+    "Pfeffer da estrategias concretas para manejar la oposición."
+   ],
+   "rules": [
+    {
+     "label": "Recompensa a los rivales",
+     "text": "En lugar de castigar a quienes se opusieron, dales algo que los haga aliados o ayúdalos a moverse a un lugar donde no estorben.",
+     "note": "Willie Brown ayudó a sus rivales a llegar al Congreso."
+    },
+    {
+     "label": "Permite salvar la cara",
+     "text": "Ofrece a los oponentes una salida digna; la humillación genera enemigos permanentes.",
+     "note": "La autoestima de las personas importa."
+    },
+    {
+     "label": "Actúa como si fueras a ganar",
+     "text": "Mostrar confianza en la victoria atrae apoyo y recursos, y se vuelve una profecía autocumplida.",
+     "note": "Nadie apoya a quien parece que va a perder."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Todos tienen reveses",
+     "story": "Sandy Weill, que construyó varias empresas financieras antes de dirigir Citigroup, fue rechazado en los años cincuenta por Merrill Lynch y otras firmas cuando buscaba trabajo como corredor de bolsa. En 1985 renunció a American Express tras perder una lucha de poder, después de haberle vendido su firma. Aun así, volvió a construir y llegó a la cima. Pfeffer subraya que casi todos encuentran oposición y reveses; la diferencia está en la persistencia.",
+     "simple": "Hasta los más exitosos fueron rechazados y perdieron batallas. Siguieron adelante.",
+     "lesson": "Los reveses son parte normal del camino al poder; la persistencia es decisiva.",
+     "life": "Si te rechazan para un rol o pierdes una discusión importante, analiza qué aprender y vuelve a intentarlo con otra estrategia."
+    },
+    {
+     "title": "Recompensar a los rivales",
+     "story": "Cuando Willie Brown se convirtió en presidente de la asamblea de California, en lugar de castigar a quienes compitieron contra él, los recompensó. En la redistribución de distritos ayudó a varios rivales a llegar al Congreso de Estados Unidos y a otros a conseguir escaños seguros en el Senado estatal. Así los alejó de su camino y los convirtió en deudores agradecidos, lo que solidificó su poder. Pfeffer sugiere que ayudar a los oponentes a moverse a otra organización debería estar alto en la lista de opciones.",
+     "simple": "En vez de vengarse de sus rivales, Brown los ayudó a irse a otro lugar, y le quedaron agradecidos.",
+     "lesson": "Convertir a los rivales en aliados o ayudarlos a salir es mejor que la venganza.",
+     "life": "Si alguien compitió contigo por un rol y perdió, busca una forma genuina de ayudarlo a crecer, incluso en otro equipo.",
+     "crossRef": "Evolution of Cooperation: no ser envidioso."
+    },
+    {
+     "title": "Varias bases de poder",
+     "story": "Laura Esserman, cirujana especialista en cáncer de mama en la Universidad de California en San Francisco, quería cambiar cómo se trata la enfermedad. Construyó su poder en varios frentes: dentro de la universidad, en la comunidad local y a nivel nacional. Cuando se frustraba al intentar cambios sistémicos, se enfocaba en ayudar a pacientes uno a uno; cuando la frustraban los límites con los pacientes, volvía a los cambios sistémicos. Usaba el poder de un ámbito para ganar influencia en otro.",
+     "simple": "Tenía poder en varios lugares, así que cuando uno se cerraba, avanzaba por otro.",
+     "lesson": "Varias bases de poder dan resiliencia y permiten usar la influencia de un ámbito en otro.",
+     "life": "Construye influencia en más de un frente: tu equipo, una comunidad técnica de la empresa y una red externa.",
+     "diagram": {
+      "type": "table",
+      "caption": "Estrategias para superar la oposición",
+      "headers": [
+       "Estrategia",
+       "Ejemplo"
+      ],
+      "rows": [
+       [
+        "Persistir tras los reveses",
+        "Sandy Weill"
+       ],
+       [
+        "Recompensar o reubicar a los rivales",
+        "Willie Brown"
+       ],
+       [
+        "Permitir salvar la cara",
+        "Dar salidas dignas a los oponentes"
+       ],
+       [
+        "Construir varias bases de poder",
+        "Laura Esserman"
+       ],
+       [
+        "Actuar como si fueras a ganar",
+        "Jeffrey Sonnenfeld"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Lalit Modi y el control del críquet",
+     "story": "Pfeffer cuenta cómo Lalit Modi, un empresario indio, llegó a controlar el críquet de su país y creó la Indian Premier League, una de las ligas deportivas más lucrativas del mundo. Para lograrlo tuvo que superar a una burocracia deportiva atrincherada, perdiendo varias batallas antes de ganar. Construyó alianzas, consiguió posiciones en asociaciones regionales y usó cada pequeña victoria como plataforma para la siguiente.",
+     "simple": "Perdió varias veces contra los que controlaban el críquet, pero fue ganando posiciones hasta dominarlo.",
+     "lesson": "Las pequeñas victorias acumuladas pueden vencer a instituciones atrincheradas.",
+     "life": "Si quieres cambiar algo grande en tu empresa, empieza por ganar posiciones pequeñas que te den plataforma para el siguiente paso."
+    },
+    {
+     "title": "Actuar como si fueras a ganar",
+     "story": "Jeffrey Sonnenfeld, profesor de la escuela de negocios de Emory y fundador de un instituto de liderazgo famoso por reunir a directores generales, fue acusado falsamente de dañar el nuevo edificio de la escuela; bajo presión, firmó su renuncia. En lugar de rendirse, peleó para limpiar su nombre, trasladó su instituto a Yale y mostró dureza y la convicción de que prevalecería. Esa confianza le ayudó a conseguir financiamiento: nadie dona a una organización que parece que no podrá cumplir su misión. Actuar como si fueras a ganar se vuelve una profecía autocumplida.",
+     "simple": "Lo acusaron injustamente, pero actuó con la seguridad de que ganaría, y eso le trajo apoyo.",
+     "lesson": "La determinación visible atrae recursos y aliados, y ayuda a cumplir lo que proyecta.",
+     "life": "Cuando defiendas un proyecto en dificultades, muestra un plan claro y convicción. Los recursos siguen a quien parece que va a lograrlo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Persiste",
+     "text": "Aprende de cada revés y vuelve a intentarlo."
+    },
+    {
+     "title": "Gana a tus rivales para tu lado",
+     "text": "O ayúdalos a moverse."
+    },
+    {
+     "title": "Deja salvar la cara",
+     "text": "Evita humillar a los oponentes."
+    },
+    {
+     "title": "Diversifica tus bases de poder",
+     "text": "Varios frentes de influencia."
+    },
+    {
+     "title": "Muestra convicción",
+     "text": "Los recursos siguen al que parece ganar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Reveses",
+     "text": "Le pasan a todos."
+    },
+    {
+     "title": "Rivales",
+     "text": "Mejor aliados que enemigos."
+    },
+    {
+     "title": "Bases",
+     "text": "Varias dan resiliencia."
+    },
+    {
+     "title": "Convicción",
+     "text": "Se vuelve profecía autocumplida."
+    }
+   ],
+   "keyTerms": [
+    "salvar-la-cara",
+    "profecia-autocumplida",
+    "poder"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "El precio del poder",
+   "lede": "Milton Friedman decía que no hay almuerzo gratis, y eso vale para el poder. Quien lo busca y lo obtiene paga costos: para conseguirlo, para conservarlo y para dejarlo. Pfeffer describe cinco: la visibilidad y el escrutinio público, la pérdida de autonomía, el tiempo y el esfuerzo (con su efecto en la vida familiar), la dificultad para confiar en los demás y el carácter adictivo del poder. No propone renunciar al poder, sino decidir conscientemente si los beneficios compensan los costos.",
+   "centralIdea": "El poder trae beneficios (salud, riqueza, capacidad de cambiar las cosas) pero también costos importantes; cada persona debe sopesarlos antes de decidir cuánto poder quiere buscar.",
+   "centralNote": "En la introducción, Pfeffer mostró que el poder y el estatus se asocian con mejor salud y vida más larga; este capítulo muestra la otra cara.",
+   "simple": [
+    "Ser jefe da influencia, pero también te pone bajo la lupa, te quita tiempo con tu familia, te hace dudar de quién te quiere de verdad y puede volverse difícil de soltar.",
+    "Pfeffer quiere que decidas sabiendo lo que cuesta."
+   ],
+   "rules": [
+    {
+     "label": "Costo 1: visibilidad",
+     "text": "El poder trae escrutinio público y la obligación de atender a muchas personas y medios.",
+     "note": "Una empresa ganadora de un premio de calidad terminó en quiebra por las distracciones."
+    },
+    {
+     "label": "Costo 2: pérdida de autonomía",
+     "text": "Los poderosos responden a muchos públicos y pierden libertad para hacer y decir lo que quieran.",
+     "note": "Más poder, más ataduras."
+    },
+    {
+     "label": "Costo 3: tiempo y esfuerzo",
+     "text": "Conseguir y mantener el poder exige mucho tiempo, con costos para la familia y la vida personal.",
+     "note": "Afecta de forma desigual a las mujeres."
+    },
+    {
+     "label": "Costo 4: confianza",
+     "text": "Es difícil saber quién te apoya por ti y quién por tu puesto; los rivales acechan.",
+     "note": "La envidia y la competencia aumentan con el poder."
+    },
+    {
+     "label": "Costo 5: adicción",
+     "text": "El poder puede volverse una droga difícil de dejar.",
+     "note": "Muchos no saben qué hacer sin él."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "No hay almuerzo gratis",
+     "story": "Pfeffer pide pensar con cuidado qué buscas y si de verdad lo quieres. Las personas que buscan y obtienen poder pagan un precio por la búsqueda, por mantenerse en sus puestos y por las transiciones difíciles pero inevitables para salir de ellos. Antes de decidir qué harás y qué no para conseguir poder, conviene conocer esos costos.",
+     "simple": "Todo poder tiene un precio; mejor conocerlo antes de pagarlo.",
+     "lesson": "Buscar poder debe ser una decisión consciente que considere sus costos.",
+     "life": "Antes de aspirar a un rol de dirección, conversa con alguien que lo tenga sobre lo que más le cuesta."
+    },
+    {
+     "title": "La visibilidad tiene costo",
+     "story": "Con el poder llega la atención pública. Pfeffer cuenta el caso de una empresa manufacturera que ganó el premio Malcolm Baldrige de calidad, que en su momento atraía mucha prensa. Las visitas, las solicitudes de medios y las conferencias para «difundir el evangelio» fueron tan absorbentes que la empresa terminó en quiebra. Un ejecutivo explicó que abrir el negocio a todos los que querían conocer sus sistemas era bueno, pero si se está luchando por sobrevivir, se vuelve un problema financiero.",
+     "simple": "Ser famoso por algo exige tanto tiempo que puede distraerte de lo que te hizo famoso.",
+     "lesson": "La visibilidad consume recursos y atención que se pierden para el trabajo central.",
+     "life": "Si tu equipo empieza a recibir muchas visitas o pedidos por un éxito, protege el tiempo del trabajo principal."
+    },
+    {
+     "title": "Autonomía, tiempo y familia",
+     "story": "El poder reduce la autonomía: los poderosos responden a muchos públicos y no pueden decir o hacer lo que quieran. También exige mucho tiempo y esfuerzo. Pfeffer cita estudios sobre egresados de escuelas profesionales: la mayoría de las mujeres, quince años después de graduarse, había dejado el mercado laboral al menos temporalmente. Los conflictos entre carrera y familia, sin políticas sociales que ayuden, son una razón por la que casi todos los países industrializados, salvo Francia, tienen tasas de natalidad bajas.",
+     "simple": "Tener mucho poder suele significar menos libertad y menos tiempo para tu familia.",
+     "lesson": "Los costos personales del poder recaen sobre la vida familiar y la libertad.",
+     "life": "Define tus límites (horarios, fines de semana, tiempo familiar) antes de asumir un rol de mayor responsabilidad, no después."
+    },
+    {
+     "title": "Confianza y envidia",
+     "story": "Quien ocupa un puesto que muchos quieren se vuelve blanco de la envidia y de la competencia. Es difícil saber quién te apoya por quién eres y quién por tu puesto. La necesidad de vigilar a los rivales y de cuidar lo que se dice aumenta con el poder. Es otro costo de ocupar una posición codiciada.",
+     "simple": "Arriba, cuesta saber quién es tu amigo de verdad y quién quiere tu puesto.",
+     "lesson": "El poder complica la confianza en las relaciones.",
+     "life": "Cultiva amistades fuera del trabajo y relaciones que no dependan de tu cargo. Te darán perspectiva honesta.",
+     "diagram": {
+      "type": "table",
+      "caption": "Los cinco costos del poder",
+      "headers": [
+       "Costo",
+       "En qué consiste"
+      ],
+      "rows": [
+       [
+        "Visibilidad",
+        "Escrutinio público y demandas de atención"
+       ],
+       [
+        "Pérdida de autonomía",
+        "Responder a muchos públicos"
+       ],
+       [
+        "Tiempo y esfuerzo",
+        "Menos vida personal y familiar"
+       ],
+       [
+        "Confianza",
+        "Dificultad para saber quién te apoya de verdad"
+       ],
+       [
+        "Adicción",
+        "Dificultad para dejar el poder"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "El poder como droga",
+     "story": "Pfeffer cuenta la historia de Nick Binkley, graduado en ciencias políticas y aficionado a componer canciones, que se dedicó a las finanzas porque no podía vivir de la música. Ascendió en un banco de California hasta puestos de gran poder. El poder, dice Pfeffer, puede volverse adictivo: quienes lo pierden a menudo sienten un vacío y no saben qué hacer. En el balance, el poder trae beneficios (mejor salud, riqueza, capacidad de hacer cambios importantes) y costos; cada persona debe decidir su propia relación con él.",
+     "simple": "El poder engancha; cuando se pierde, muchos no saben quiénes son sin él.",
+     "lesson": "Mantener identidades y pasiones fuera del poder protege contra su efecto adictivo.",
+     "life": "Conserva intereses y relaciones que no dependan de tu cargo. Te ayudarán cuando el cargo cambie."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Decide conscientemente",
+     "text": "Sopesa beneficios y costos."
+    },
+    {
+     "title": "Protege el trabajo central",
+     "text": "La visibilidad distrae."
+    },
+    {
+     "title": "Fija límites personales",
+     "text": "Antes de asumir más responsabilidad."
+    },
+    {
+     "title": "Cuida tu identidad fuera del cargo",
+     "text": "Amistades e intereses propios."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Precio",
+     "text": "Todo poder cuesta."
+    },
+    {
+     "title": "Visibilidad",
+     "text": "Consume atención."
+    },
+    {
+     "title": "Familia",
+     "text": "Suele pagar la cuenta."
+    },
+    {
+     "title": "Adicción",
+     "text": "Difícil de soltar."
+    }
+   ],
+   "keyTerms": [
+    "poder",
+    "costos-del-poder"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Cómo y por qué se pierde el poder",
+   "lede": "Llegar a la cima no garantiza quedarse. Aunque los directores generales controlan enormes recursos, la rotación de directores generales aumentó un 59% entre 1995 y 2006. Pfeffer explica cómo se pierde el poder: el exceso de confianza y la arrogancia, confiar demasiado en las personas equivocadas, perder la paciencia, el cansancio y los cambios en el entorno. Y recomienda saber irse a tiempo, con dignidad, para cuidar el legado.",
+   "centralIdea": "El poder se pierde sobre todo por errores propios: arrogancia, exceso de confianza en los demás, impaciencia y agotamiento; quien lo entiende cuida su humildad, no baja la guardia y sabe retirarse a tiempo.",
+   "centralNote": "Consejo que Pfeffer atribuye a su esposa: «irse antes de que termine la fiesta», y hacerlo de forma que otros te recuerden con aprecio.",
+   "simple": [
+    "Muchos que llegan arriba caen porque se creen intocables, confían en quien no deben o se cansan. Otros saben irse a tiempo y dejan un buen recuerdo.",
+    "Pfeffer muestra los errores más comunes para que los evites."
+   ],
+   "rules": [
+    {
+     "label": "Exceso de confianza y arrogancia",
+     "text": "El poder sube a la cabeza: se deja de escuchar, se ofende a otros y se olvida a quién se debe el puesto.",
+     "note": "La humildad protege."
+    },
+    {
+     "label": "Confiar demasiado",
+     "text": "Suponer que los demás no buscarán tu puesto o que cumplirán sus promesas puede costarte el poder.",
+     "note": "Las fusiones son terreno peligroso."
+    },
+    {
+     "label": "Cansancio y cambio",
+     "text": "La energía se agota y el entorno cambia; lo que funcionaba deja de funcionar.",
+     "note": "Hay que reconocer cuándo es hora de irse."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ni los más poderosos están seguros",
+     "story": "Los directores generales en Estados Unidos tienen enorme poder: controlan recursos financieros, pueden traer aliados y despedir a quienes los desafían, e influyen en la elección de sus propias juntas directivas. Aun así, según la consultora Booz Allen, la rotación anual de directores generales aumentó un 59% entre 1995 y 2006. El poder, por grande que sea, es frágil.",
+     "simple": "Hasta los jefes más poderosos pierden su puesto cada vez con más frecuencia.",
+     "lesson": "Mantener el poder exige atención constante; nadie es intocable.",
+     "life": "Aunque tengas una posición sólida, sigue cuidando relaciones y resultados como si tuvieras que ganártela de nuevo."
+    },
+    {
+     "title": "Arrogancia frente a humildad",
+     "story": "Un error común es dejar que el poder se suba a la cabeza y actuar como si uno fuera todopoderoso. Pfeffer contrasta con Safra Catz, que llegó a Oracle en 1999 con un rol indefinido y llegó a presidenta. Oracle había expulsado a varios altos ejecutivos cuyo perfil crecía demasiado. Catz evitaba la publicidad y cualquier cosa que pudiera eclipsar al fundador, Larry Ellison. Esa discreción la protegió.",
+     "simple": "Quien no le hace sombra al jefe dura más que quien busca brillar más que él.",
+     "lesson": "La humildad y la discreción frente a los más poderosos protegen la propia posición.",
+     "life": "Cuando tu equipo tenga un éxito, asegúrate de que tu jefe también se lleve el crédito. No compitas por la atención con quien decide sobre ti.",
+     "crossRef": "48 Laws of Power: no eclipsar al maestro."
+    },
+    {
+     "title": "Confiar en la persona equivocada",
+     "story": "En la fusión de NationsBank con BankAmerica, David Coulter, presidente de BankAmerica, confió en lo que le dijo Hugh McColl, el líder de NationsBank, conocido por su estilo combativo. Tras la fusión, empezaron a aparecer «descubrimientos» de problemas en la antigua BankAmerica, construyendo el caso para sacarlo. Menos de tres semanas después de la fusión, Coulter renunció. Un periodista escribió que McColl y los suyos arrasaron con los confiados ejecutivos de BankAmerica, que olvidaron que la guerra puede ser brutal.",
+     "simple": "Confió en las promesas de su socio en la fusión y en semanas lo sacaron.",
+     "lesson": "En las luchas de poder, la confianza ingenua se paga cara.",
+     "life": "En reorganizaciones o fusiones de equipos, pide por escrito los acuerdos sobre roles y responsabilidades.",
+     "diagram": {
+      "type": "table",
+      "caption": "Cómo se pierde el poder",
+      "headers": [
+       "Causa",
+       "Ejemplo",
+       "Protección"
+      ],
+      "rows": [
+       [
+        "Arrogancia",
+        "Ejecutivos que eclipsan al fundador",
+        "Humildad y discreción"
+       ],
+       [
+        "Confianza ingenua",
+        "David Coulter en BankAmerica",
+        "Acuerdos claros y vigilancia"
+       ],
+       [
+        "Cansancio",
+        "Fundadores agotados",
+        "Reconocer los propios límites"
+       ],
+       [
+        "Cambio del entorno",
+        "Habilidades que dejan de servir",
+        "Adaptarse o irse a tiempo"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "El cansancio",
+     "story": "Pfeffer cuenta el caso de dos codirectores de una startup. Uno de ellos, que se describía como alguien que se lanza a todo, siete días a la semana, reconoció que eso le pasaba factura y terminaba agotándose; calculaba que aguantaba unos cinco años. Cuando anunció que se iba, el otro, también cansado, no buscó quedarse como único director, y la empresa contrató a alguien de fuera. El agotamiento es una causa frecuente y poco reconocida de pérdida de poder.",
+     "simple": "A veces se pierde el poder simplemente porque uno se cansa.",
+     "lesson": "Gestionar la propia energía es parte de mantener el poder.",
+     "life": "Vigila tus señales de agotamiento. Tomar descansos a tiempo te permite durar más en un rol exigente."
+    },
+    {
+     "title": "Irse antes de que termine la fiesta",
+     "story": "Pfeffer recomienda saber cuándo retirarse y hacerlo con dignidad. Jack Welch, tras dejar General Electric, se convirtió en columnista, autor y conferencista sobre gestión. Bill George, exdirector de Medtronic, pasó a ser profesor en Harvard y escritor sobre liderazgo. No siempre se controla cuánto poder se conserva, pero sí cómo se deja el puesto, y eso influye en el legado. Irse a tiempo, de forma que otros te recuerden con aprecio, es una forma de inteligencia.",
+     "simple": "Es mejor irse cuando todavía te aprecian que esperar a que te saquen.",
+     "lesson": "Una salida digna y oportuna protege el legado.",
+     "life": "Cuando dejes un rol o un proyecto, hazlo con una buena transición: documenta, forma a tu reemplazo y agradece. Así te recordarán."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No te creas intocable",
+     "text": "Cuida relaciones y resultados siempre."
+    },
+    {
+     "title": "No eclipses a quien decide",
+     "text": "Comparte el crédito hacia arriba."
+    },
+    {
+     "title": "Pon los acuerdos por escrito",
+     "text": "Sobre todo en reorganizaciones."
+    },
+    {
+     "title": "Gestiona tu energía",
+     "text": "El agotamiento hace caer a muchos."
+    },
+    {
+     "title": "Sal con dignidad",
+     "text": "Buena transición, buen legado."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Fragilidad",
+     "text": "Nadie es intocable."
+    },
+    {
+     "title": "Humildad",
+     "text": "Protege más que el brillo."
+    },
+    {
+     "title": "Confianza",
+     "text": "La ingenua se paga cara."
+    },
+    {
+     "title": "Salida",
+     "text": "Mejor antes de que termine la fiesta."
+    }
+   ],
+   "keyTerms": [
+    "poder",
+    "arrogancia-del-poder"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Dinámicas de poder: ¿buenas para la organización y para ti?",
+   "lede": "A Pfeffer le preguntan a menudo si toda esta conducta política es buena para la organización, aunque sea buena para la carrera de cada uno. Gran parte de la literatura asocia la política con efectos negativos. Pfeffer responde que la jerarquía y la competencia por el estatus son inevitables en cualquier organización, que las luchas de poder aparecen incluso en organizaciones sin fines de lucro dirigidas por mujeres, y que en organizaciones matriciales donde la responsabilidad no coincide con la autoridad, la influencia es indispensable para lograr que las cosas se hagan.",
+   "centralIdea": "La política organizacional es inevitable porque toda organización crea jerarquías y escasez de puestos altos; además, en estructuras complejas donde no tienes autoridad directa, las habilidades de influencia son necesarias para ejecutar, así que dominarlas es bueno para ti y a menudo también para la organización.",
+   "centralNote": "Cuanto más grande el grupo, más diferenciación y jerarquía; la existencia misma de la jerarquía genera competencia por los puestos.",
+   "simple": [
+    "Mucha gente cree que la política en el trabajo es algo malo que habría que eliminar. Pfeffer dice que es imposible: donde hay jerarquía, hay competencia por subir.",
+    "Además, para lograr cosas en empresas complejas, necesitas influir en gente sobre la que no tienes autoridad."
+   ],
+   "rules": [
+    {
+     "label": "La jerarquía es inevitable",
+     "text": "Todas las organizaciones crean jerarquías, y cuanto más grandes, más diferenciadas. La jerarquía genera competencia por los puestos altos.",
+     "note": "Incluso las que practican liderazgo compartido."
+    },
+    {
+     "label": "Responsabilidad sin autoridad",
+     "text": "En organizaciones matriciales, con equipos y grupos de trabajo transversales, la responsabilidad rara vez coincide con la autoridad.",
+     "note": "Ejecutar exige influencia, no solo conocimiento técnico."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "¿Es mala la política?",
+     "story": "Una perspectiva dominante en la investigación sobre organizaciones asocia la política con consecuencias negativas: menos satisfacción, más estrés, peores decisiones. A primera vista, la preocupación parece justificada. Pfeffer no niega los costos, pero sostiene que la pregunta está mal planteada: la política no es una opción que se pueda eliminar, sino una realidad de toda organización. La pregunta útil es cómo desenvolverse en ella.",
+     "simple": "Preguntar si la política es buena o mala no sirve: existe, y hay que saber manejarla.",
+     "lesson": "La política organizacional es una realidad que hay que gestionar, no un defecto que se pueda eliminar.",
+     "life": "En lugar de quejarte de la política en tu empresa, observa cómo funciona y aprende a moverte en ella con ética."
+    },
+    {
+     "title": "Ray y el despido de una sola persona",
+     "story": "Pfeffer cuenta el caso de Ray, que creó un programa de formación muy bien valorado en su empresa y ganó la aprobación del director general. Pero el departamento de recursos humanos, al que pertenecía, resentía su éxito independiente y su acceso a la dirección. Cuando el director general se jubiló, Ray fue objeto de un «recorte de personal» que afectó exactamente a una persona: él. Había ignorado a sus pares, y estos lo eliminaron en cuanto pudieron. Pfeffer añade un caso similar en una organización sin fines de lucro dirigida por mujeres.",
+     "simple": "Le fue muy bien con el jefe máximo, pero se ganó el rencor de su departamento, que lo sacó en cuanto pudo.",
+     "lesson": "El apoyo de arriba no basta si te ganas la enemistad de tus pares.",
+     "life": "Cuando tengas éxito y acceso a la dirección, cuida también a tus compañeros de área. Comparte el crédito y evita que te vean como alguien que los salta.",
+     "crossRef": "Five Dysfunctions: el primer equipo."
+    },
+    {
+     "title": "Toda organización tiene jerarquía",
+     "story": "Pfeffer cita investigaciones que muestran que, incluso en grupos pequeños que se reúnen para algo informal como comentar un libro, surgen diferencias de estatus. Cuanto más grande el grupo, mayor la diferenciación, incluida la jerárquica. Aunque algunas organizaciones intentan practicar el liderazgo compartido y los líderes cambian, todas crean jerarquías, y la existencia misma de la jerarquía implica competencia por quién ocupa los puestos más altos.",
+     "simple": "Donde hay personas, aparecen niveles, y donde hay niveles, hay competencia por subir.",
+     "lesson": "La competencia por el estatus es una consecuencia inevitable de la jerarquía.",
+     "life": "Aunque tu equipo sea «plano», habrá diferencias de influencia. Hazlas explícitas y justas en lugar de negarlas.",
+     "diagram": {
+      "type": "table",
+      "caption": "Por qué la política es inevitable y necesaria",
+      "headers": [
+       "Razón",
+       "Consecuencia"
+      ],
+      "rows": [
+       [
+        "Toda organización crea jerarquía",
+        "Competencia por los puestos altos"
+       ],
+       [
+        "Puestos altos escasos",
+        "Juego de suma cero por el estatus"
+       ],
+       [
+        "Estructuras matriciales",
+        "Responsabilidad sin autoridad directa"
+       ],
+       [
+        "Más demanda de velocidad",
+        "La influencia se vuelve clave para ejecutar"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Lograr cosas sin autoridad",
+     "story": "Pfeffer da el ejemplo de un área de tecnología que debe implantar sistemas en operaciones y finanzas sin tener autoridad sobre ellas. La responsabilidad y la autoridad no siempre coinciden. Con organizaciones más matriciales, con cadenas de mando superpuestas, grupos de trabajo que reúnen distintos saberes y más presión por la velocidad, el valor de la ejecución aumenta. Lograr cosas cuando no tienes autoridad directa exige influencia y habilidad política, no solo conocimiento técnico.",
+     "simple": "Muchas veces tienes que lograr que otros hagan algo aunque no seas su jefe. Para eso necesitas influencia.",
+     "lesson": "La habilidad de influir sin autoridad es esencial en las organizaciones modernas.",
+     "life": "Como tech lead, gran parte de tu trabajo será lograr que otros equipos colaboren sin ser su jefe. Practica la influencia: entiende sus intereses y ofrece algo a cambio.",
+     "crossRef": "Getting to Yes: negociar con intereses."
+    },
+    {
+     "title": "Bueno para ti, a menudo para la organización",
+     "story": "Pfeffer concluye que la gente busca el estatus y que, por eso, la competencia por los puestos escasos es inevitable. Además, las habilidades de poder e influencia son esenciales para lograr cosas en sistemas complejos e interdependientes, y pueden ser una forma eficaz de tomar decisiones comparada con la jerarquía tradicional. El mensaje: domina el conocimiento y las habilidades para ejercer el poder con eficacia. En algunas circunstancias será bueno para la organización; en casi todas, será bueno para ti.",
+     "simple": "Aprender a manejar el poder casi siempre te conviene, y a menudo también le conviene a la empresa.",
+     "lesson": "Dominar las dinámicas de poder es una competencia profesional necesaria.",
+     "life": "Incluye en tu desarrollo profesional, junto con lo técnico, habilidades de influencia: negociar, construir alianzas y comunicar con autoridad."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Acepta la política",
+     "text": "Gestiónala con ética."
+    },
+    {
+     "title": "Cuida a tus pares",
+     "text": "El apoyo de arriba no basta."
+    },
+    {
+     "title": "Haz explícitas las diferencias",
+     "text": "Aunque el equipo sea «plano»."
+    },
+    {
+     "title": "Practica la influencia sin autoridad",
+     "text": "Intereses y reciprocidad."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Inevitable",
+     "text": "Toda organización tiene política."
+    },
+    {
+     "title": "Pares",
+     "text": "Ignorarlos sale caro."
+    },
+    {
+     "title": "Jerarquía",
+     "text": "Genera competencia por subir."
+    },
+    {
+     "title": "Influencia",
+     "text": "Necesaria para ejecutar."
+    }
+   ],
+   "keyTerms": [
+    "poder",
+    "habilidad-politica",
+    "influencia-sin-autoridad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "Es más fácil de lo que crees",
+   "lede": "Pfeffer cierra con un mensaje optimista: no es difícil usar las ideas del libro para aumentar tu poder y tus probabilidades de éxito. Lo sabe porque muchos exalumnos de su curso «Caminos al poder» le han contado cómo las aplicaron. Pero hay que vencer tres obstáculos: no ser objetivo sobre uno mismo, seguir a la multitud y dejar que los sentimientos guíen la conducta ante quienes tienen poder. Termina con un dato contundente: el estudio de Marmot sobre funcionarios británicos muestra que quienes están abajo en la jerarquía tienen un riesgo mucho mayor de morir de enfermedades cardíacas. Busca el poder como si tu vida dependiera de ello, porque depende.",
+   "centralIdea": "Aplicar las ideas del libro es más fácil de lo que parece si eres objetivo sobre ti mismo, no sigues a la multitud y actúas estratégicamente con quienes tienen poder; y vale la pena, porque la posición en la jerarquía afecta incluso la salud y la vida.",
+   "centralNote": "Estudio de Michael Marmot con 18.000 funcionarios británicos: los de la base de la jerarquía tenían cuatro veces más riesgo de morir de enfermedad cardíaca que los de la cima, aun controlando otros factores.",
+   "simple": [
+    "No hace falta cambiar tu personalidad para tener más influencia: basta con hacer algunas cosas de forma un poco más estratégica, de manera constante.",
+    "Y vale la pena, porque estar más arriba o más abajo en una organización afecta hasta tu salud."
+   ],
+   "rules": [
+    {
+     "label": "Tres obstáculos finales",
+     "text": "1) Falta de objetividad sobre uno mismo. 2) Seguir a la multitud por conformidad. 3) Dejar que los sentimientos guíen la conducta ante quienes tienen poder.",
+     "note": "Todos se pueden corregir con práctica."
+    },
+    {
+     "label": "La jerarquía afecta la salud",
+     "text": "La posición social en la vida adulta predice la salud; quienes están abajo enferman y mueren antes.",
+     "note": "Conclusión de Marmot."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Los exalumnos que lo aplicaron",
+     "story": "Pfeffer cita mensajes de exalumnos de su curso. Uno le contó que usaba el material todo el tiempo: le había hecho mucho más estratégico y reflexivo sobre la visibilidad y su posicionamiento en una gran empresa burocrática. Por ejemplo, cuando su jefe se ausentó, aprovechó para asumir más responsabilidades visibles. Otros contaron cómo pidieron lo que querían, construyeron redes o manejaron mejor a sus jefes. Pfeffer concluye que no se trata de convertirse en otra persona, sino de actuar con un poco más de estrategia.",
+     "simple": "Muchos de sus alumnos lograron más influencia aplicando cosas sencillas del libro.",
+     "lesson": "Pequeños cambios estratégicos, aplicados con constancia, producen resultados reales.",
+     "life": "Elige una sola idea del libro (por ejemplo, hacer visible tu trabajo) y aplícala de forma deliberada durante un mes."
+    },
+    {
+     "title": "No seguir a la multitud",
+     "story": "Pfeffer advierte sobre dos obstáculos. Primero, pocas personas son tan objetivas sobre sí mismas como deberían. Segundo, la presión para conformarse es fuerte: si todos hacen algo, parece que debe ser lo correcto. Si todos van a finanzas, tú vas; si todos se van al extranjero, tú también. Pero seguir a la multitud significa competir donde hay más competencia. A veces conviene ir donde otros no van.",
+     "simple": "Si haces lo mismo que todos, compites con todos. A veces lo mejor es ir por otro lado.",
+     "lesson": "La conformidad lleva a competir en los lugares más saturados.",
+     "life": "Si todos en tu equipo quieren trabajar en lo mismo de moda, considera especializarte en algo importante que nadie está atendiendo.",
+     "crossRef": "Power, cap. 5: tomar lo que otros no quieren."
+    },
+    {
+     "title": "No dejes que los sentimientos manden",
+     "story": "Muchas personas no se comportan de forma estratégica con quienes tienen poder sobre ellas, y dejan ver sus verdaderos sentimientos. Un periodista muy capaz le contó a Pfeffer que había expresado su resentimiento hacia sus jefes lejanos, que pasaban el tiempo gestionando hacia arriba y no apoyaban el trabajo de campo. El resultado fue que lo vieron de forma negativa y tuvo aún menos influencia. Como él mismo dijo: o te las arreglas con tu jefe, o te vas a otra empresa.",
+     "simple": "Mostrar tu enojo con tus jefes rara vez te ayuda: te resta influencia.",
+     "lesson": "Gestionar las emociones ante quienes tienen poder es una habilidad estratégica.",
+     "life": "Si estás frustrado con tu jefe, canaliza la frustración en una propuesta concreta en lugar de mostrar resentimiento."
+    },
+    {
+     "title": "Cuando cuesta reclamar el liderazgo",
+     "story": "Pfeffer comparte el caso de una alumna que debía iniciar un proyecto con una directiva. Sabía que si ella sola tenía la primera reunión, sería vista como la persona clave y la líder del proyecto, y su colega quedaría como apoyo. Lo pensó, pero no pudo hacerlo y lo agendó con su colega. Ella misma reconoció que ese era el tipo de situación donde más le costaba buscar poder. Pfeffer muestra que reconocer esos momentos es el primer paso para cambiarlos.",
+     "simple": "Saber dónde te cuesta reclamar el liderazgo es el primer paso para hacerlo.",
+     "lesson": "Identificar los propios bloqueos frente al poder permite superarlos.",
+     "life": "Piensa en la última vez que dejaste pasar una oportunidad de liderar. ¿Qué te frenó? Anótalo para reconocerlo la próxima vez."
+    },
+    {
+     "title": "Busca el poder como si tu vida dependiera de ello",
+     "story": "Pfeffer cierra con la investigación sobre salud. El estudio de Michael Marmot sobre 18.000 funcionarios británicos, todos con trabajos de oficina en la misma sociedad, encontró que los de la base de la jerarquía tenían cuatro veces más riesgo de morir de enfermedad cardíaca que los de la cima. Controlar factores como el tabaquismo, la obesidad o la longevidad de los padres no eliminaba la diferencia. Marmot concluye que las circunstancias sociales en la vida adulta predicen la salud. Pfeffer remata: busca el poder como si tu vida dependiera de ello, porque depende.",
+     "simple": "Estar más abajo en la jerarquía afecta hasta tu salud. Por eso vale la pena buscar influencia.",
+     "lesson": "La posición en la jerarquía tiene efectos reales en la salud y la vida.",
+     "life": "Tener más control sobre tu trabajo y tu carrera no es vanidad: afecta tu bienestar. Busca roles con más autonomía e influencia.",
+     "diagram": {
+      "type": "table",
+      "caption": "Estudio de Marmot (funcionarios británicos)",
+      "headers": [
+       "Posición en la jerarquía",
+       "Riesgo de muerte por enfermedad cardíaca"
+      ],
+      "rows": [
+       [
+        "Cima",
+        "Base de comparación"
+       ],
+       [
+        "Base",
+        "Cerca de cuatro veces mayor"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Aplica una idea a la vez",
+     "text": "Durante un mes, de forma deliberada."
+    },
+    {
+     "title": "No sigas a la multitud",
+     "text": "Busca lo importante que nadie atiende."
+    },
+    {
+     "title": "Gestiona tus emociones hacia arriba",
+     "text": "Propuestas, no resentimiento."
+    },
+    {
+     "title": "Reconoce tus bloqueos",
+     "text": "Dónde te cuesta liderar."
+    },
+    {
+     "title": "Busca autonomía",
+     "text": "Afecta tu bienestar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Fácil",
+     "text": "Pequeños cambios constantes."
+    },
+    {
+     "title": "Conformidad",
+     "text": "Te lleva a competir con todos."
+    },
+    {
+     "title": "Emoción",
+     "text": "Mostrar resentimiento resta influencia."
+    },
+    {
+     "title": "Salud",
+     "text": "La jerarquía afecta la vida."
+    }
+   ],
+   "keyTerms": [
+    "poder",
+    "gradiente-social-de-la-salud"
+   ],
+   "exercises": []
+  }
+ ]
+}

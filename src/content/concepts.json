@@ -59,6 +59,12 @@
   "definition": "Combinar la información dispersa entre muchas personas en un solo juicio, mediante promedios, mercados de predicción o discusión estructurada. Funciona mejor cuanto más diversa e independiente es la información."
  },
  {
+  "slug": "agujero-estructural",
+  "term": "Agujero estructural",
+  "english": "Structural hole",
+  "definition": "Concepto de Ronald Burt: un vacío entre grupos que no están conectados. Quien ocupa ese hueco como puente controla el flujo de información entre ellos y gana poder."
+ },
+ {
   "slug": "aleatorizacion-coordinada",
   "term": "Aleatorización coordinada",
   "definition": "Usar una señal que ambos ven (como la lluvia) para repartirse los equilibrios sin chocar."
@@ -213,6 +219,12 @@
   "definition": "Principios psicológicos (reciprocidad, compromiso y consistencia, prueba social, simpatía, autoridad y escasez) que producen un «sí» casi automático y que otros pueden activar a su favor."
  },
  {
+  "slug": "arrogancia-del-poder",
+  "term": "Arrogancia del poder",
+  "english": "Hubris",
+  "definition": "Exceso de confianza que el poder genera en quien lo tiene: deja de escuchar, ofende a otros y olvida de quién depende. Es una de las principales causas de pérdida del poder."
+ },
+ {
   "slug": "atadura-o-bloqueo",
   "term": "Atadura o bloqueo",
   "english": "lock-in",
@@ -241,6 +253,12 @@
   "term": "Autopercepción",
   "english": "Self-perception",
   "definition": "Usamos nuestras propias acciones como evidencia de quiénes somos: si hice esto, debo ser el tipo de persona que lo hace."
+ },
+ {
+  "slug": "autopromocion",
+  "term": "Autopromoción",
+  "english": "Self-promotion",
+  "definition": "Dar a conocer los propios logros y aspiraciones a quienes deciden. Según Pfeffer, es parte necesaria de conseguir posiciones de poder, aunque muchas personas la evitan por incomodidad."
  },
  {
   "slug": "aversion-a-la-desigualdad",
@@ -671,6 +689,12 @@
   "definition": "Lo que cuesta producir una unidad más. Con competencia entre productos idénticos, el precio tiende a caer hasta ese costo."
  },
  {
+  "slug": "costos-del-poder",
+  "term": "Costos del poder",
+  "english": "Costs of power",
+  "definition": "Según Pfeffer: visibilidad y escrutinio, pérdida de autonomía, tiempo y esfuerzo (con costos familiares), dificultad para confiar y el carácter adictivo del poder."
+ },
+ {
   "slug": "costos-fijos-crecientes",
   "term": "Costos fijos crecientes",
   "english": "Rising fixed costs",
@@ -717,6 +741,12 @@
   "term": "Creencia común",
   "english": "Common belief",
   "definition": "Todos creen E, todos creen que todos creen E, y así infinitamente. A diferencia del conocimiento común, puede referirse a algo falso."
+ },
+ {
+  "slug": "creencia-en-un-mundo-justo",
+  "term": "Creencia en un mundo justo",
+  "english": "Just-world belief",
+  "definition": "Tendencia a creer que las personas reciben lo que merecen. En las organizaciones lleva a suponer que el mérito basta y a no prepararse para la política."
  },
  {
   "slug": "criterio-intuitivo",
@@ -898,10 +928,22 @@
   "definition": "Debilitamiento de un juicio cuando a la información relevante se le agrega información irrelevante: la gente se vuelve menos segura de conclusiones que antes sostenía con razón."
  },
  {
+  "slug": "efecto-de-mera-exposicion",
+  "term": "Efecto de mera exposición",
+  "english": "Mere exposure effect",
+  "definition": "Tendencia a preferir lo que nos resulta familiar. En el trabajo, implica que la visibilidad y la presencia frecuente aumentan la valoración que otros hacen de nosotros."
+ },
+ {
   "slug": "efecto-umbral",
   "term": "Efecto de umbral",
   "english": "Threshold effect",
   "definition": "Situación en la que se necesita un nivel mínimo de esfuerzo para afectar un sistema; por debajo de ese nivel, el esfuerzo casi no produce resultado. Justifica concentrar en vez de repartir."
+ },
+ {
+  "slug": "efecto-dunning-kruger",
+  "term": "Efecto Dunning-Kruger",
+  "english": "Dunning-Kruger effect",
+  "definition": "Las personas con poca habilidad en una tarea tienden a sobreestimar mucho su desempeño, porque les falta el conocimiento necesario para reconocer sus errores."
  },
  {
   "slug": "efecto-eco",
@@ -1516,6 +1558,12 @@
   "definition": "Carrera de dirección de equipos de ingeniería, con etapas distintas (mentor, líder técnico, gerente de personas, de equipos, de gerentes y dirección sénior), cada una con habilidades propias."
  },
  {
+  "slug": "gradiente-social-de-la-salud",
+  "term": "Gradiente social de la salud",
+  "english": "Social gradient in health",
+  "definition": "Hallazgo de Michael Marmot: cuanto más baja es la posición de una persona en la jerarquía social u organizacional, peor es su salud y mayor su riesgo de muerte, incluso controlando otros factores."
+ },
+ {
   "slug": "grafica-de-joroba",
   "term": "Gráfica de joroba",
   "english": "Hump chart",
@@ -1550,6 +1598,12 @@
   "term": "Guerra limitada",
   "english": "Limited war",
   "definition": "Conflicto en el que los adversarios respetan límites (de armas, territorio o blancos) para evitar la destrucción total; esos límites suelen ser tácitos y cualitativos."
+ },
+ {
+  "slug": "habilidad-politica",
+  "term": "Habilidad política",
+  "english": "Political skill",
+  "definition": "Capacidad de entender a otros en el trabajo y usar ese conocimiento para influir en ellos. Los estudios la asocian con mejores evaluaciones y con ser visto como un líder más eficaz."
  },
  {
   "slug": "cheap-talk",
@@ -1721,6 +1775,12 @@
   "definition": "Cuando una empresa elige no reaccionar a un cambio porque sus clientes son lentos para irse y responder destruiría ganancias todavía valiosas. Puede desaparecer de golpe."
  },
  {
+  "slug": "influencia-sin-autoridad",
+  "term": "Influencia sin autoridad",
+  "english": "Influence without authority",
+  "definition": "Capacidad de lograr que otros actúen sin tener mando formal sobre ellos, usando relaciones, intereses compartidos, reciprocidad y reputación. Es clave en organizaciones matriciales."
+ },
+ {
   "slug": "influencia-social",
   "term": "Influencia social",
   "english": "Social influence",
@@ -1791,6 +1851,12 @@
   "term": "Interferencia de señal",
   "english": "signal jamming",
   "definition": "Imitar lo que haría otro tipo de persona para esconder la propia información."
+ },
+ {
+  "slug": "intermediacion-en-redes",
+  "term": "Intermediación en redes",
+  "english": "Network brokerage",
+  "definition": "Posición de quien conecta a personas o grupos que de otro modo no estarían conectados. Da acceso a información, agradecimiento y poder."
  },
  {
   "slug": "invasion",
@@ -2034,6 +2100,12 @@
   "term": "Las tres conversaciones",
   "english": "The three conversations",
   "definition": "Según Duhigg, muchas discusiones contienen tres conversaciones: práctica (¿de qué se trata esto realmente?), emocional (¿cómo nos sentimos?) y social (¿quiénes somos?). Conectar exige estar en la misma que el otro."
+ },
+ {
+  "slug": "lazos-debiles",
+  "term": "Lazos débiles",
+  "english": "Weak ties",
+  "definition": "Relaciones con conocidos lejanos. Aportan información nueva y diversa, útil para innovar y encontrar oportunidades, a diferencia de los lazos fuertes, mejores para ejecutar y transferir conocimiento complejo."
  },
  {
   "slug": "ley-de-conway",
@@ -2692,6 +2764,12 @@
   "definition": "Descartar las ramas que el otro nunca elegiría."
  },
  {
+  "slug": "poder",
+  "term": "Poder (en las organizaciones)",
+  "english": "Power",
+  "definition": "Capacidad de influir en las decisiones y en la conducta de otros para lograr lo que uno quiere. Según Pfeffer, se construye con habilidades que se pueden aprender y no depende solo del mérito."
+ },
+ {
   "slug": "poder-de-agenda",
   "term": "Poder de agenda",
   "english": "Agenda setting power",
@@ -2702,6 +2780,12 @@
   "term": "Poder de negociación",
   "english": "Bargaining power",
   "definition": "Capacidad de una parte para quedarse con una mayor fracción del valor que se crea en una relación. Depende sobre todo de las alternativas que cada uno tiene si no hay acuerdo."
+ },
+ {
+  "slug": "poder-departamental",
+  "term": "Poder departamental",
+  "english": "Departmental power",
+  "definition": "Influencia relativa de un área dentro de una organización, visible en el salario de su jefe, su presencia en la junta y comités y el origen de los altos directivos. Suele corresponder al área que resuelve el problema más crítico."
  },
  {
   "slug": "politica-al-borde-del-abismo",
@@ -2911,6 +2995,12 @@
   "term": "Procedimiento justo",
   "english": "Fair procedure",
   "definition": "Regla para resolver un conflicto de intereses que ambas partes aceptan como imparcial, como «uno corta y el otro escoge», turnarse, sortear o dejar decidir a un tercero."
+ },
+ {
+  "slug": "profecia-autocumplida",
+  "term": "Profecía autocumplida",
+  "english": "Self-fulfilling prophecy",
+  "definition": "Expectativa que provoca conductas que hacen que se cumpla. Por ejemplo, si se cree que alguien es brillante, se le dan mejores oportunidades y termina luciendo brillante."
  },
  {
   "slug": "promedio-descontado",
