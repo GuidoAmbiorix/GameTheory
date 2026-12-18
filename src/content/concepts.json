@@ -665,6 +665,12 @@
   "definition": "Refinamiento de Cho y Kreps: el receptor no debe atribuir un mensaje fuera del equilibrio a un tipo para el que ese mensaje da menos que su pago de equilibrio, cualquiera que sea la respuesta."
  },
  {
+  "slug": "criterios-objetivos",
+  "term": "Criterios objetivos",
+  "english": "Objective criteria",
+  "definition": "Estándares independientes de la voluntad de las partes (valor de mercado, precedentes, opinión experta, costos) que se usan para resolver los conflictos de intereses de forma justa."
+ },
+ {
   "slug": "curva-de-mejor-respuesta",
   "term": "Curva de mejor respuesta",
   "english": "Best-response curve",
@@ -1643,6 +1649,12 @@
   "definition": "Mecanismo para hacer cumplir un acuerdo sin un juez: cada parte deja en manos de la otra algo muy valioso que perdería si incumple. Garantías, depósitos y escrow son versiones civilizadas."
  },
  {
+  "slug": "intereses-vs-posiciones",
+  "term": "Intereses frente a posiciones",
+  "english": "Interests vs. positions",
+  "definition": "La posición es lo que una parte dice que quiere; el interés es por qué lo quiere (necesidades, deseos, temores). Detrás de posiciones opuestas suele haber intereses compatibles."
+ },
+ {
   "slug": "interferencia-de-senal",
   "term": "Interferencia de señal",
   "english": "signal jamming",
@@ -1671,6 +1683,12 @@
   "term": "Jerarquía de objetivos",
   "english": "Hierarchy of objectives",
   "definition": "Cascada en la que los objetivos próximos de un nivel se convierten en metas del nivel inferior, que fija sus propios objetivos más detallados. También ocurre en el tiempo: lograr un objetivo revela el siguiente."
+ },
+ {
+  "slug": "jiu-jitsu-de-negociacion",
+  "term": "Jiu-jitsu de la negociación",
+  "english": "Negotiation jujitsu",
+  "definition": "Técnica de Fisher y Ury para cuando el otro ataca: no resistir ni contraatacar, sino redirigir la energía al problema, tratando su posición como opción, sus críticas como información y usando preguntas y pausas."
  },
  {
   "slug": "juego",
@@ -1886,6 +1904,12 @@
   "definition": "Libertad de expresión, de prensa y de reunión. Son bienes públicos baratos de dar pero peligrosos para un autócrata, porque permiten que la gente diga lo que quiere y se organice para reemplazar al líder."
  },
  {
+  "slug": "lluvia-de-ideas",
+  "term": "Lluvia de ideas",
+  "english": "Brainstorming",
+  "definition": "Técnica para generar muchas opciones en grupo sin criticarlas mientras se proponen; la evaluación se hace después."
+ },
+ {
   "slug": "loteria",
   "term": "Lotería",
   "english": "Lottery",
@@ -1990,6 +2014,12 @@
   "term": "Memoria perfecta",
   "english": "Perfect recall",
   "definition": "Propiedad de un juego en el que ningún jugador olvida lo que sabía ni las acciones que él mismo tomó antes."
+ },
+ {
+  "slug": "mensajes-en-primera-persona",
+  "term": "Mensajes en primera persona",
+  "english": "I-statements",
+  "definition": "Describir cómo te afecta una situación («me sentí defraudado») en lugar de juzgar al otro («rompiste el acuerdo»). Reduce la defensa y abre la conversación."
  },
  {
   "slug": "mente-activamente-abierta",
@@ -2111,6 +2141,12 @@
   "definition": "Asociación estrecha y de beneficio mutuo entre miembros de especies distintas, como el liquen (hongo y alga) o las acacias y sus hormigas."
  },
  {
+  "slug": "necesidades-humanas-basicas",
+  "term": "Necesidades humanas básicas",
+  "english": "Basic human needs",
+  "definition": "Según Fisher y Ury, los intereses más poderosos en una negociación: seguridad, bienestar económico, sentido de pertenencia, reconocimiento y control sobre la propia vida."
+ },
+ {
   "slug": "negociacion",
   "term": "Negociación",
   "english": "Bargaining",
@@ -2120,6 +2156,12 @@
   "slug": "negociacion-de-rubinstein",
   "term": "Negociación de Rubinstein",
   "definition": "Modelo de ofertas alternas sin fecha final; el reparto depende de la paciencia de cada lado."
+ },
+ {
+  "slug": "negociacion-por-principios",
+  "term": "Negociación por principios",
+  "english": "Principled negotiation",
+  "definition": "Método de Fisher y Ury que decide los temas por sus méritos: separa a las personas del problema, se enfoca en intereses, genera opciones de beneficio mutuo y usa criterios objetivos. Es suave con las personas y duro con el problema."
  },
  {
   "slug": "negociacion-por-turnos",
@@ -2264,6 +2306,12 @@
   "term": "Opacidad fiscal",
   "english": "Fiscal opacity",
   "definition": "Desorden deliberado de las cuentas públicas o corporativas. Impide que los rivales igualen los sobornos y que los partidarios sepan cuánto reciben los demás, lo que abarata la lealtad."
+ },
+ {
+  "slug": "opciones-de-beneficio-mutuo",
+  "term": "Opciones de beneficio mutuo",
+  "english": "Options for mutual gain",
+  "definition": "Alternativas de acuerdo diseñadas para satisfacer intereses de ambas partes, a menudo aprovechando que valoran cosas distintas. Se generan antes de decidir, separando la invención de la evaluación."
  },
  {
   "slug": "operador-de-conocimiento",
@@ -2619,6 +2667,18 @@
   "definition": "Técnica de pasar de qué se está haciendo a por qué: identificar el obstáculo que una estrategia intenta superar para descubrir soluciones alternativas."
  },
  {
+  "slug": "procedimiento-de-un-solo-texto",
+  "term": "Procedimiento de un solo texto",
+  "english": "One-text procedure",
+  "definition": "Mediación en la que un tercero redacta un borrador de acuerdo, recoge críticas de cada parte, lo mejora repetidamente y al final pide aceptarlo o rechazarlo. Se usó en Camp David."
+ },
+ {
+  "slug": "procedimiento-justo",
+  "term": "Procedimiento justo",
+  "english": "Fair procedure",
+  "definition": "Regla para resolver un conflicto de intereses que ambas partes aceptan como imparcial, como «uno corta y el otro escoge», turnarse, sortear o dejar decidir a un tercero."
+ },
+ {
   "slug": "promedio-descontado",
   "term": "Promedio descontado",
   "english": "Discounted average",
@@ -2767,6 +2827,12 @@
   "term": "Recurso estratégico",
   "english": "Strategic resource",
   "definition": "Activo duradero que la empresa construyó, desarrolló o descubrió y que los rivales no pueden duplicar sin perder dinero, como una patente sólida o una marca. Los insumos que cualquiera puede comprar no lo son."
+ },
+ {
+  "slug": "regateo-posicional",
+  "term": "Regateo de posiciones",
+  "english": "Positional bargaining",
+  "definition": "Negociar tomando una postura, defendiéndola y haciendo concesiones sucesivas hasta un punto medio. Según Fisher y Ury produce acuerdos poco sensatos, es ineficiente y daña la relación."
  },
  {
   "slug": "regimen-titere",
@@ -2931,6 +2997,12 @@
   "term": "Salida negociada",
   "english": "Golden parachute / exit deal",
   "definition": "Acuerdo que ofrece a un líder acorralado inmunidad, parte de su riqueza y exilio seguro a cambio de dejar el poder pronto. Cambia sus incentivos: sin salida le conviene pelear; con salida, le conviene irse."
+ },
+ {
+  "slug": "salvar-la-cara",
+  "term": "Salvar la cara",
+  "english": "Face-saving",
+  "definition": "Permitir que la otra parte acepte un acuerdo sin parecer que cedió o que contradice lo que dijo antes, por ejemplo presentándolo como coherente con sus valores o principios."
  },
  {
   "slug": "segunda-vuelta",

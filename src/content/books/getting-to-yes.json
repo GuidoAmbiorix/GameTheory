@@ -1,0 +1,1239 @@
+{
+ "slug": "getting-to-yes",
+ "title": "Getting to Yes",
+ "titleEs": "Obtenga el sí",
+ "author": "Roger Fisher y William Ury",
+ "year": 1981,
+ "sourceNote": "Basado en un resumen del libro, no en el texto completo.",
+ "intro": "El clásico del Proyecto de Negociación de Harvard. Propone la negociación por principios: separar a las personas del problema, centrarse en intereses y no en posiciones, inventar opciones de beneficio mutuo, usar criterios objetivos y conocer tu MAAN.",
+ "whyItMatters": "Es la base conceptual de toda negociación moderna. Voss lo discute y lo complementa; juntos te dan método y técnica.",
+ "level": 4,
+ "order": 14,
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Introducción: la negociación por principios",
+   "lede": "Todos negociamos todos los días: con la pareja, con el jefe, con un proveedor, con los hijos. Fisher y Ury, del Proyecto de Negociación de Harvard, proponen un método que no es ni duro ni blando: la negociación por principios, que decide los temas según sus méritos. Busca beneficios mutuos donde sea posible y, donde los intereses chocan, usa criterios justos independientes de la voluntad de cada lado. Su lema: suave con las personas, duro con el problema.",
+   "centralIdea": "Hay una tercera forma de negociar, distinta de ser duro o blando: tratar el desacuerdo como un problema común, separando a las personas del problema, enfocándose en intereses, inventando opciones y usando criterios objetivos.",
+   "centralNote": "Este libro se basa en un resumen de la obra, no en el texto completo; los capítulos siguen la estructura del original.",
+   "simple": [
+    "Imagina que dos hermanos pelean por la última naranja. Si la parten a la mitad, cada uno tiene media. Pero quizá uno quería el jugo y el otro la cáscara para un bizcocho. Preguntando para qué la quieren, ambos obtienen todo lo que necesitan.",
+    "Esa es la idea del libro: negociar por lo que realmente importa a cada uno, no por las posiciones que se dicen en voz alta."
+   ],
+   "rules": [
+    {
+     "label": "Las cuatro reglas del método",
+     "text": "Personas: separa a las personas del problema. Intereses: concéntrate en intereses, no en posiciones. Opciones: genera varias posibilidades antes de decidir. Criterios: insiste en que el resultado se base en algún criterio objetivo.",
+     "note": "Se aplican en cada etapa: análisis, planificación y discusión."
+    },
+    {
+     "label": "Qué es un buen acuerdo",
+     "text": "Uno sensato (satisface los intereses legítimos de ambos, es justo y duradero), eficiente y que mejora, o al menos no daña, la relación.",
+     "note": "Es el criterio para juzgar cualquier método de negociación."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Todos somos negociadores",
+     "story": "Fisher y Ury señalan que la negociación es parte de la vida diaria: acordar con la pareja dónde cenar, con el hijo a qué hora apagar la luz, con el jefe un aumento, con un cliente un precio. Casi todos negocian con una de dos estrategias: la blanda, que evita el conflicto y cede para llegar a un acuerdo pero termina explotada y resentida; o la dura, que ve cada situación como un concurso de voluntades, gana a costa de agotarse y dañar la relación.",
+     "simple": "Negociamos todo el tiempo, y casi siempre elegimos entre ceder o pelear.",
+     "lesson": "Las dos estrategias habituales, ceder o presionar, tienen costos altos.",
+     "life": "Fíjate en cuántas negociaciones tienes en una semana con tu equipo: plazos, prioridades, vacaciones. Mejorar cómo negocias mejora todo eso.",
+     "crossRef": "Never Split the Difference: la negociación en todas partes."
+    },
+    {
+     "title": "Ni duro ni blando: por principios",
+     "story": "El método de los autores, desarrollado en el Proyecto de Negociación de Harvard, decide los temas por sus méritos y no por el regateo sobre lo que cada parte dice que hará o no hará. Es duro con los méritos y suave con las personas. No usa trucos ni posturas: permite obtener lo que te corresponde y ser justo, al mismo tiempo que te protege de quienes quieren aprovecharse de tu honestidad.",
+     "simple": "Trata a la persona con respeto, pero no cedas en lo que es justo.",
+     "lesson": "Se puede ser firme en el fondo y respetuoso con la persona a la vez.",
+     "life": "En una discusión difícil con un colaborador, separa el respeto a la persona de la firmeza sobre el problema: «te valoro, y este plazo no se puede mover sin un plan».",
+     "diagram": {
+      "type": "table",
+      "caption": "Tres formas de negociar",
+      "headers": [
+       "Aspecto",
+       "Blanda",
+       "Dura",
+       "Por principios"
+      ],
+      "rows": [
+       [
+        "Participantes",
+        "Amigos",
+        "Adversarios",
+        "Personas que resuelven un problema"
+       ],
+       [
+        "Objetivo",
+        "Acuerdo",
+        "Victoria",
+        "Resultado sensato y eficiente"
+       ],
+       [
+        "Personas y problema",
+        "Suave con ambos",
+        "Duro con ambos",
+        "Suave con las personas, duro con el problema"
+       ],
+       [
+        "Base",
+        "Confianza",
+        "Desconfianza",
+        "Independiente de la confianza"
+       ],
+       [
+        "Resultado",
+        "Ceder para acordar",
+        "Exigir ganancias",
+        "Opciones de beneficio mutuo y criterios objetivos"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Tres etapas: analizar, planificar, discutir",
+     "story": "Los cuatro elementos del método se aplican en cada etapa de la negociación. En el análisis, se diagnostica la situación: se recoge información, se consideran las percepciones, las emociones y los intereses de cada lado, y se identifican las opciones y los criterios disponibles. En la planificación, se generan ideas y se decide qué hacer. En la discusión, las partes buscan juntas un acuerdo.",
+     "simple": "Antes de sentarte a negociar, entiende la situación y prepara opciones.",
+     "lesson": "La preparación es parte central de la negociación.",
+     "life": "Antes de una reunión para negociar prioridades con otra área, escribe sus intereses probables, los tuyos y tres opciones que podrían servir a ambos.",
+     "crossRef": "Art of Strategy: mirar adelante y razonar hacia atrás."
+    },
+    {
+     "title": "La estructura del libro",
+     "story": "La primera parte explica el problema de negociar sobre posiciones. La segunda presenta el método en cuatro capítulos: personas, intereses, opciones y criterios. La tercera responde a tres objeciones: qué hacer si el otro es más poderoso, si no quiere jugar por principios o si usa trucos sucios. La parte final reúne conclusiones y diez preguntas frecuentes.",
+     "simple": "Primero el problema, luego el método y al final cómo defenderte cuando el otro no juega limpio.",
+     "lesson": "Un método de negociación debe funcionar también cuando el otro no coopera.",
+     "life": "Aprende primero el método para situaciones normales y después las defensas para cuando la otra parte juega duro."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Reconoce tus negociaciones",
+     "text": "Plazos, prioridades y recursos son negociaciones."
+    },
+    {
+     "title": "Suave con la persona",
+     "text": "Duro con el problema."
+    },
+    {
+     "title": "Prepárate",
+     "text": "Analiza intereses y opciones antes de negociar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tercera vía",
+     "text": "Ni ceder ni pelear: negociar por principios."
+    },
+    {
+     "title": "Cuatro reglas",
+     "text": "Personas, intereses, opciones, criterios."
+    },
+    {
+     "title": "Buen acuerdo",
+     "text": "Sensato, eficiente y que cuida la relación."
+    }
+   ],
+   "keyTerms": [
+    "negociacion-por-principios",
+    "intereses-vs-posiciones",
+    "criterios-objetivos",
+    "mejor-alternativa-maan"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "No negocies sobre posiciones",
+   "lede": "La forma habitual de negociar es el regateo de posiciones: cada lado toma una postura, la defiende y hace concesiones hasta llegar a un punto medio, como al regatear en un mercado. Fisher y Ury muestran sus problemas: produce acuerdos poco sensatos, es ineficiente, daña la relación y empeora con muchas partes. Ser blando no es la solución, porque el duro le gana al blando. La alternativa es cambiar el juego: negociar por principios.",
+   "centralIdea": "Cuanto más defiendes una posición, más te comprometes con ella y menos atención pones a los intereses que la motivan; el regateo de posiciones produce peores acuerdos, cuesta más y daña la relación.",
+   "centralNote": "Toda negociación ocurre en dos niveles: la sustancia (qué se acuerda) y el procedimiento (cómo se negocia). Cambiar el procedimiento cambia el juego.",
+   "simple": [
+    "En el mercado, el vendedor pide 1.000 pesos y el cliente ofrece 500; terminan en 750 tras media hora de tira y jala. Nadie sabe si 750 es justo y los dos quedan algo molestos.",
+    "Fisher y Ury dicen que esa forma de negociar funciona mal en casi todo lo importante."
+   ],
+   "rules": [
+    {
+     "label": "Problema 1: acuerdos poco sensatos",
+     "text": "Cuando el ego se mezcla con la posición, salvar la cara se vuelve más importante que satisfacer los intereses.",
+     "note": "Te encierras en tu posición."
+    },
+    {
+     "label": "Problema 2: ineficiencia",
+     "text": "Se empieza con posiciones extremas, se cede poco a poco y cada concesión exige una decisión; se pierde tiempo y aumenta el riesgo de no acordar.",
+     "note": "Incentiva arrastrar los pies."
+    },
+    {
+     "label": "Problema 3: daño a la relación",
+     "text": "Se vuelve un concurso de voluntades; uno cede ante la rigidez del otro y queda resentido.",
+     "note": "Grave cuando la relación continuará."
+    },
+    {
+     "label": "Problema 4: muchas partes",
+     "text": "Con varias partes, las posiciones forman coaliciones y bloques, y cambiar cualquier posición es casi imposible.",
+     "note": "Pasa en organismos multilaterales y en comités."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El regateo de posiciones",
+     "story": "El ejemplo clásico es el de un cliente y un comerciante que regatean el precio de un objeto: cada uno empieza con una cifra, la defiende con argumentos y hace pequeñas concesiones hasta encontrarse en algún punto. Así se negocian también contratos, tratados y conflictos familiares. Funciona para algo: le dice al otro lo que quieres, da un ancla en una situación incierta y puede terminar en un acuerdo. Pero falla en los objetivos de un buen acuerdo.",
+     "simple": "Pedir mucho, ofrecer poco y encontrarse en el medio es la forma más común de negociar, y no la mejor.",
+     "lesson": "El regateo de posiciones es habitual pero no produce buenos acuerdos.",
+     "life": "Cuando un cliente interno pide «todo para el viernes» y tú ofreces «nada hasta el mes que viene», no están negociando, están regateando. Pregunten qué necesita cada uno.",
+     "crossRef": "Never Split the Difference: por qué partir la diferencia es malo."
+    },
+    {
+     "title": "Encerrarse en una posición",
+     "story": "Cuanto más se aclara y defiende una posición, más comprometido queda uno con ella. El ego se identifica con la posición, y aparece un nuevo interés: salvar la cara, conciliar lo que se hace ahora con lo que se dijo antes. Fisher y Ury citan las negociaciones sobre la prohibición de pruebas nucleares en tiempos de Kennedy: se atascaron en cuántas inspecciones anuales se permitirían, cuando el verdadero interés era verificar el cumplimiento, algo que podía lograrse de varias formas.",
+     "simple": "Cuanto más defiendes algo en público, más difícil es cambiarlo sin sentir que pierdes.",
+     "lesson": "El compromiso público con una posición dificulta encontrar mejores acuerdos.",
+     "life": "No anuncies tu posición final al inicio de una discusión con otro equipo. Empieza por los problemas que quieres resolver."
+    },
+    {
+     "title": "Ser amable no es la solución",
+     "story": "Muchos reconocen los costos del regateo duro y prefieren ser amables: tratan al otro como amigo, hacen ofertas y concesiones, confían, ceden para evitar el conflicto. Entre amigos puede funcionar y ser eficiente. Pero el acuerdo puede no ser sensato, y frente a alguien duro, el blando pierde: el juego duro domina al blando. Termina con un acuerdo malo y quizá resentido.",
+     "simple": "Si tú cedes y el otro presiona, el otro gana siempre.",
+     "lesson": "La estrategia blanda es vulnerable frente a la dura; no resuelve el problema del regateo.",
+     "life": "Ser «el buen jefe» que siempre cede ante otras áreas deja a tu equipo sin recursos. La amabilidad debe ir con firmeza en el fondo.",
+     "crossRef": "Evolution of Cooperation: ser amable pero responder."
+    },
+    {
+     "title": "Cambiar el juego",
+     "story": "La respuesta a «¿duro o blando?» es ninguno: cambiar el juego. Toda negociación tiene dos niveles: la sustancia y el juego sobre cómo tratar la sustancia. Cada movimiento que haces no solo trata el tema concreto, también estructura las reglas del juego. La negociación por principios es un juego alternativo, diseñado para producir resultados sensatos de forma eficiente y amistosa, con cuatro elementos: personas, intereses, opciones y criterios.",
+     "simple": "No elijas entre pelear o ceder: cambia las reglas de cómo se negocia.",
+     "lesson": "El procedimiento de la negociación es una decisión estratégica en sí misma.",
+     "life": "Al inicio de una negociación difícil, propón cómo van a negociar: «Primero entendamos qué necesita cada área; luego busquemos opciones».",
+     "crossRef": "Games of Strategy: cambiar el juego.",
+     "diagram": {
+      "type": "table",
+      "caption": "Los cuatro elementos y el problema que resuelve cada uno",
+      "headers": [
+       "Elemento",
+       "Problema del regateo que ataca"
+      ],
+      "rows": [
+       [
+        "Separar personas del problema",
+        "Ego y emociones mezclados con la sustancia"
+       ],
+       [
+        "Intereses, no posiciones",
+        "Posiciones que ocultan lo que realmente se quiere"
+       ],
+       [
+        "Inventar opciones",
+        "Decidir bajo presión con una sola solución"
+       ],
+       [
+        "Criterios objetivos",
+        "Resultado basado en la fuerza de voluntad"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No anuncies posiciones finales",
+     "text": "Empieza por los problemas."
+    },
+    {
+     "title": "Detecta el regateo",
+     "text": "Si se ofrecen cifras extremas, cambia la conversación."
+    },
+    {
+     "title": "No confundas amabilidad con ceder",
+     "text": "Sé respetuoso y firme a la vez."
+    },
+    {
+     "title": "Propón el procedimiento",
+     "text": "Decide cómo van a negociar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Posiciones",
+     "text": "Atrapan el ego y ocultan los intereses."
+    },
+    {
+     "title": "Ineficiencia",
+     "text": "El regateo cuesta tiempo y relaciones."
+    },
+    {
+     "title": "Blando",
+     "text": "Pierde frente al duro."
+    },
+    {
+     "title": "Juego",
+     "text": "Cambia las reglas de la negociación."
+    }
+   ],
+   "keyTerms": [
+    "regateo-posicional",
+    "intereses-vs-posiciones",
+    "negociacion-por-principios"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Separa a las personas del problema",
+   "lede": "Los negociadores son primero personas: tienen emociones, valores, percepciones distintas y son impredecibles. Cada negociador tiene dos intereses: la sustancia y la relación. El problema es que la relación se enreda con la sustancia, y los comentarios sobre el tema se toman como ataques personales. Fisher y Ury proponen tratar los problemas de personas directamente, en tres categorías: percepción, emoción y comunicación, y verse como socios que atacan juntos un problema.",
+   "centralIdea": "Hay que tratar la relación y la sustancia por separado: atender directamente los problemas de percepción, emoción y comunicación, y sentarse del mismo lado de la mesa para atacar juntos el problema.",
+   "centralNote": "Los problemas de personas caen en tres categorías: percepción, emoción y comunicación.",
+   "simple": [
+    "Si tu compañero te dice «este código tiene muchos errores» y tú oyes «eres mal programador», la conversación se vuelve personal y nadie arregla el código.",
+    "Fisher y Ury enseñan a separar a la persona del problema: respetar a la persona y atacar juntos el problema."
+   ],
+   "rules": [
+    {
+     "label": "Percepción",
+     "text": "Ponte en el lugar del otro; no deduzcas sus intenciones de tus temores; no lo culpes de tu problema; discutan las percepciones de cada uno; busca actuar de forma que contradiga sus percepciones; dales participación; que la propuesta sea coherente con sus valores para que puedan salvar la cara.",
+     "note": "El conflicto no está en la realidad objetiva, sino en cómo la ve cada uno."
+    },
+    {
+     "label": "Emoción",
+     "text": "Reconoce y entiende las emociones, las tuyas y las del otro; hazlas explícitas y legítimas; deja que el otro se desahogue; no reacciones a los estallidos; usa gestos simbólicos.",
+     "note": "A veces sentir es más importante que hablar."
+    },
+    {
+     "label": "Comunicación",
+     "text": "Escucha activamente y reconoce lo que se dice; habla para ser entendido; habla de ti, no de ellos; habla con un propósito.",
+     "note": "«Me sentí defraudado» en lugar de «rompiste el acuerdo»."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Negociadores que son personas",
+     "story": "Fisher y Ury recuerdan que del otro lado no hay representantes abstractos, sino personas con emociones, valores, historias y puntos de vista distintos. Esto puede ayudar (se construye confianza y amistad) o dañar (la gente se enoja, se siente amenazada y toma todo como personal). Cada negociador quiere un acuerdo que satisfaga sus intereses sustantivos y también cuidar la relación, sobre todo si va a seguir tratando con el otro.",
+     "simple": "Del otro lado hay una persona, no una posición.",
+     "lesson": "Toda negociación tiene una dimensión de sustancia y otra de relación.",
+     "life": "En cada negociación con otra área, pregúntate qué quieres lograr en el tema y cómo quieres que quede la relación después.",
+     "crossRef": "Supercommunicators: la conversación emocional."
+    },
+    {
+     "title": "Percepción: el conflicto está en las cabezas",
+     "story": "El conflicto no está en la realidad objetiva sino en cómo cada parte la percibe. Por eso hay que ponerse en el lugar del otro, entender su punto de vista con la fuerza con que él lo siente. No hay que deducir las intenciones del otro de los propios temores, ni culparlo de los problemas. Conviene hablar de las percepciones de cada uno, actuar de formas que contradigan los prejuicios del otro, darle participación en el proceso para que sienta suyo el resultado y presentar la propuesta de modo coherente con sus valores para que pueda aceptarla sin parecer que cede.",
+     "simple": "Cada uno ve una realidad distinta; entender la del otro es parte del trabajo.",
+     "lesson": "Las percepciones, no los hechos, definen el conflicto; hay que trabajarlas explícitamente.",
+     "life": "Si otra área cree que tu equipo es lento, actúa contra esa percepción: entrega algo antes de lo esperado y cuéntaselo. Las percepciones cambian con hechos que las contradicen.",
+     "crossRef": "Influence: coherencia y compromiso."
+    },
+    {
+     "title": "Emociones: deja que se desahoguen",
+     "story": "En una negociación tensa, los sentimientos pueden ser más importantes que lo que se dice. Hay que reconocer las emociones propias y las del otro, nombrarlas y aceptarlas como legítimas. Permite que el otro se desahogue y escúchalo sin interrumpir; deja que dé su discurso si lo necesita ante los suyos. No reacciones a los estallidos emocionales, porque eso alimenta el fuego. Usa gestos simbólicos: una nota de condolencia, un café, una disculpa que no cuesta nada y puede desactivar mucho.",
+     "simple": "Si el otro está molesto, déjalo hablar y reconoce lo que siente antes de discutir el tema.",
+     "lesson": "Atender las emociones abre la puerta a resolver la sustancia.",
+     "life": "Cuando un colaborador llegue molesto por una decisión, deja que se exprese completo antes de explicar. Reconocer su frustración no es darle la razón.",
+     "crossRef": "Never Split the Difference: etiquetar emociones."
+    },
+    {
+     "title": "Comunicación: escucha y habla de ti",
+     "story": "Hay tres problemas de comunicación: los negociadores no se hablan entre ellos (hablan para su público), no se escuchan (están preparando su respuesta) o se malinterpretan. Las soluciones: escuchar activamente y confirmar lo que se entendió («si te entendí bien, dices que…»); hablar para ser entendido, no para ganar puntos; hablar de uno mismo, no del otro («me siento defraudado» en lugar de «nos engañaste»); y hablar con un propósito, sabiendo para qué se dice cada cosa.",
+     "simple": "Escucha de verdad, confirma que entendiste y habla de cómo te afecta, no de lo malo que es el otro.",
+     "lesson": "La escucha activa y los mensajes en primera persona evitan malentendidos y defensas.",
+     "life": "En tus correos difíciles, cambia «tu equipo no entregó» por «me preocupa porque no pude avanzar con el cliente». El mensaje se recibe mejor.",
+     "crossRef": "Supercommunicators: escucha y comprobación de entendimiento.",
+     "diagram": {
+      "type": "table",
+      "caption": "Hablar del otro frente a hablar de ti",
+      "headers": [
+       "Hablar del otro (provoca defensa)",
+       "Hablar de ti (abre la conversación)"
+      ],
+      "rows": [
+       [
+        "Rompiste nuestro acuerdo",
+        "Me sentí defraudado con lo que pasó"
+       ],
+       [
+        "Tu equipo siempre se atrasa",
+        "Me preocupa no cumplirle al cliente"
+       ],
+       [
+        "No escuchas",
+        "Siento que no logré explicarme bien"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Prevenir es mejor: socios frente al problema",
+     "story": "Lo mejor es prevenir los problemas de personas. Construye una relación de trabajo antes de negociar: conoce a la persona, toma un café, habla de otros temas. Y enfrenta el problema, no a las personas: véanse como socios que buscan juntos un acuerdo justo. Incluso físicamente, sentarse del mismo lado de la mesa, frente a un papel o una pizarra con el problema, ayuda a cambiar el ánimo de adversarios a colaboradores.",
+     "simple": "Conócelos antes de necesitarlos, y siéntense del mismo lado frente al problema.",
+     "lesson": "Una relación construida antes del conflicto facilita resolverlo.",
+     "life": "Invierte en relaciones con los líderes de otras áreas antes de necesitar negociar con ellos. En la reunión difícil, pon el problema en la pizarra y siéntense frente a él juntos.",
+     "crossRef": "Five Dysfunctions: confianza como base."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Separa relación y sustancia",
+     "text": "Respeta a la persona; ataca el problema."
+    },
+    {
+     "title": "Trabaja las percepciones",
+     "text": "Actúa contra los prejuicios del otro."
+    },
+    {
+     "title": "Deja que se desahoguen",
+     "text": "Reconoce las emociones antes de discutir."
+    },
+    {
+     "title": "Habla de ti",
+     "text": "Usa mensajes en primera persona."
+    },
+    {
+     "title": "Construye antes",
+     "text": "Las relaciones previas facilitan el conflicto."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Personas",
+     "text": "Del otro lado hay alguien, no una posición."
+    },
+    {
+     "title": "Percepción",
+     "text": "El conflicto vive en las cabezas."
+    },
+    {
+     "title": "Emoción",
+     "text": "Sentir a veces importa más que hablar."
+    },
+    {
+     "title": "Comunicación",
+     "text": "Escucha activa y primera persona."
+    },
+    {
+     "title": "Socios",
+     "text": "Del mismo lado frente al problema."
+    }
+   ],
+   "keyTerms": [
+    "negociacion-por-principios",
+    "escucha-activa",
+    "mensajes-en-primera-persona",
+    "salvar-la-cara"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Concéntrate en los intereses, no en las posiciones",
+   "lede": "El problema básico de una negociación no es el choque de posiciones, sino el conflicto entre necesidades, deseos, preocupaciones y temores de cada lado. Las posiciones son lo que decidiste; los intereses son lo que te hizo decidirlo. Detrás de posiciones opuestas suele haber intereses compartidos o compatibles. Fisher y Ury enseñan a identificar intereses preguntando por qué y por qué no, a reconocer que cada lado tiene muchos, y a hablar de ellos con firmeza y flexibilidad.",
+   "centralIdea": "Reconciliar intereses en lugar de posiciones funciona porque para cada interés suele haber varias posiciones posibles que lo satisfacen, y porque detrás de posiciones opuestas hay más intereses compartidos que opuestos.",
+   "centralNote": "Los intereses más poderosos son las necesidades humanas básicas: seguridad, bienestar económico, pertenencia, reconocimiento y control sobre la propia vida.",
+   "simple": [
+    "Dos personas en una biblioteca discuten: una quiere la ventana abierta y la otra cerrada. Discuten si abrirla un poco o a la mitad. La bibliotecaria pregunta por qué: una quiere aire fresco, la otra evitar la corriente. Abre una ventana del cuarto de al lado, y ambos quedan satisfechos.",
+    "Esa historia, que los autores usan, resume el capítulo: pregunta por qué quieren lo que piden."
+   ],
+   "rules": [
+    {
+     "label": "Cómo identificar intereses",
+     "text": "Pregunta por qué ante cada posición; pregunta por qué no han aceptado tu propuesta; analiza las consecuencias de cada decisión tal como las ve el otro.",
+     "note": "Cada lado tiene múltiples intereses."
+    },
+    {
+     "label": "Cómo hablar de intereses",
+     "text": "Hazlos vivos y concretos; reconoce los del otro como parte del problema; pon el problema antes que tu respuesta; mira hacia adelante, no atrás; sé concreto pero flexible; sé duro con el problema y suave con las personas.",
+     "note": "Defender tus intereses con firmeza no es atacar a la persona."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Los intereses definen el problema",
+     "story": "Las posiciones son decisiones concretas; los intereses son las necesidades y temores que las motivan. Un ejemplo de los autores: en las negociaciones entre Egipto e Israel por la península del Sinaí, las posiciones eran incompatibles, porque ambos querían el territorio. Pero el interés de Israel era la seguridad, no tener tanques egipcios en la frontera; el de Egipto, la soberanía, recuperar una tierra que había sido suya. El acuerdo de Camp David devolvió la soberanía a Egipto y desmilitarizó grandes zonas, satisfaciendo ambos intereses.",
+     "simple": "Lo que cada uno dice que quiere no es lo mismo que lo que necesita. Ahí está la salida.",
+     "lesson": "Detrás de posiciones incompatibles puede haber intereses compatibles.",
+     "life": "Si dos equipos quieren el mismo servidor, pregunta para qué: quizá uno necesita capacidad en horario laboral y el otro de noche.",
+     "crossRef": "Art of Strategy: crear valor en la negociación."
+    },
+    {
+     "title": "Hay intereses compartidos detrás de posiciones opuestas",
+     "story": "Solemos suponer que, porque las posiciones chocan, los intereses también. Pero casi siempre hay más intereses compartidos o compatibles que opuestos. El ejemplo del propietario y el inquilino: ambos quieren estabilidad, un lugar bien cuidado y una buena relación. Difieren en el monto del depósito, pero quizá al inquilino no le importa tanto el depósito como la fecha de entrada, y al propietario sí. Cada lado tiene múltiples intereses, y los intereses distintos son la base de los acuerdos.",
+     "simple": "Aunque peleen por algo, casi siempre quieren muchas cosas en común.",
+     "lesson": "Las diferencias de intereses no son un obstáculo; son la materia prima de los acuerdos.",
+     "life": "En una negociación con otra área, lista los intereses que comparten (que el producto salga, que el cliente esté contento) antes de discutir lo que los separa."
+    },
+    {
+     "title": "Pregunta por qué y por qué no",
+     "story": "Para descubrir intereses, pregunta por qué el otro sostiene su posición, no para pedir justificaciones sino para entender sus necesidades. Pregunta también por qué no ha aceptado tu propuesta: qué intereses se lo impiden. Una técnica útil es escribir las consecuencias de aceptar tu propuesta tal como las vería el otro: cómo lo afectaría frente a su jefe, su equipo, su reputación. Recuerda las necesidades humanas básicas: seguridad, bienestar económico, pertenencia, reconocimiento y control.",
+     "simple": "Pregunta para qué lo quieren y qué les impide aceptar tu idea.",
+     "lesson": "Las preguntas por qué y por qué no revelan los intereses ocultos.",
+     "life": "Cuando un colaborador rechaza un cambio, pregúntale qué le preocupa. Muchas veces es reconocimiento o control, no el cambio en sí.",
+     "crossRef": "Supercommunicators: preguntas profundas.",
+     "diagram": {
+      "type": "table",
+      "caption": "Necesidades humanas básicas detrás de las posiciones",
+      "headers": [
+       "Necesidad",
+       "Cómo aparece en el trabajo"
+      ],
+      "rows": [
+       [
+        "Seguridad",
+        "Miedo a perder el puesto o el proyecto"
+       ],
+       [
+        "Bienestar económico",
+        "Salario, bonos, presupuesto"
+       ],
+       [
+        "Pertenencia",
+        "Ser parte del equipo y de las decisiones"
+       ],
+       [
+        "Reconocimiento",
+        "Que se vea su trabajo"
+       ],
+       [
+        "Control",
+        "Decidir sobre su propio trabajo"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Habla de intereses con firmeza",
+     "story": "Para que tus intereses se atiendan, comunícalos de forma viva y concreta. Reconoce los intereses del otro como parte del problema que quieres resolver. Pon el problema antes que tu respuesta: explica tus intereses y razones antes de proponer la conclusión, porque si das la conclusión primero el otro deja de escuchar. Mira hacia adelante: habla de lo que quieres que pase, no de quién tuvo la culpa. Sé concreto pero flexible: lleva opciones específicas, pero no te cases con ellas.",
+     "simple": "Explica primero qué necesitas y por qué; luego propone. Y habla del futuro, no de culpas.",
+     "lesson": "El orden importa: intereses y razones antes que propuestas.",
+     "life": "En tu próxima propuesta a la dirección, empieza por el problema y lo que necesitas resolver, y deja la solución para el final."
+    },
+    {
+     "title": "Duro con el problema, suave con las personas",
+     "story": "Puedes ser tan firme al defender tus intereses como un negociador duro al defender su posición. La diferencia es que la firmeza se dirige al problema, y el apoyo a la persona. Fisher y Ury explican que esta combinación crea una disonancia útil: la gente tiende a resolver la incoherencia de verte atacar el problema mientras la apoyas, y termina separándose del problema para unirse a ti en resolverlo.",
+     "simple": "Puedes ser exigente con el tema y muy respetuoso con la persona al mismo tiempo.",
+     "lesson": "Combinar firmeza en el fondo con apoyo a la persona invita al otro a colaborar.",
+     "life": "«Valoro mucho el trabajo de tu equipo, y este error no puede volver a pasar. ¿Cómo lo evitamos juntos?» es más eficaz que un ataque o que callar.",
+     "crossRef": "Manager's Path: retroalimentación directa y respetuosa."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta por qué",
+     "text": "Descubre el interés detrás de cada posición."
+    },
+    {
+     "title": "Lista intereses compartidos",
+     "text": "Antes de discutir lo que los separa."
+    },
+    {
+     "title": "Atiende necesidades básicas",
+     "text": "Seguridad, reconocimiento, control."
+    },
+    {
+     "title": "Problema antes que respuesta",
+     "text": "Explica razones antes de proponer."
+    },
+    {
+     "title": "Mira adelante",
+     "text": "Habla del futuro, no de culpas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Intereses",
+     "text": "Definen el problema real."
+    },
+    {
+     "title": "Compatibles",
+     "text": "Posiciones opuestas, intereses complementarios."
+    },
+    {
+     "title": "Preguntas",
+     "text": "Por qué y por qué no."
+    },
+    {
+     "title": "Firmeza",
+     "text": "Dura con el problema, suave con la persona."
+    }
+   ],
+   "keyTerms": [
+    "intereses-vs-posiciones",
+    "negociacion-por-principios",
+    "necesidades-humanas-basicas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Inventa opciones de beneficio mutuo",
+   "lede": "Muchos negociadores llegan con una sola respuesta y buscan que el otro la acepte. Fisher y Ury identifican cuatro obstáculos que impiden generar opciones: el juicio prematuro, buscar una única respuesta, suponer que el pastel es fijo y creer que resolver el problema del otro es asunto del otro. Proponen separar la invención de la decisión, ampliar las opciones antes de elegir, buscar beneficios mutuos y facilitar que el otro decida.",
+   "centralIdea": "Antes de decidir, hay que generar muchas opciones; separar el momento de inventar del momento de juzgar, y diseñar opciones que aprovechen las diferencias de intereses, permite encontrar acuerdos mejores para ambos.",
+   "centralNote": "La lluvia de ideas funciona mejor con reglas: sin críticas, con un facilitador, sentados lado a lado frente al problema, registrando todo.",
+   "simple": [
+    "Dos hermanos discuten por la naranja. La única opción que ven es partirla. Si hubieran pensado otras (uno se queda el jugo y el otro la cáscara, uno se la queda hoy y el otro la próxima), habrían encontrado algo mejor.",
+    "Fisher y Ury enseñan a inventar opciones antes de pelear por una sola."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro obstáculos",
+     "text": "1) Juicio prematuro: criticar las ideas apenas aparecen. 2) Buscar una única respuesta. 3) Suponer que el pastel es fijo: lo que gana uno lo pierde el otro. 4) Pensar que resolver su problema es problema de ellos.",
+     "note": "Bloquean la creatividad en la negociación."
+    },
+    {
+     "label": "Cuatro remedios",
+     "text": "1) Separa la invención de la decisión. 2) Amplía las opciones en lugar de buscar la única respuesta. 3) Busca beneficios mutuos. 4) Facilita que el otro decida.",
+     "note": "Primero muchas ideas; después elegir."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Los obstáculos a la creatividad",
+     "story": "En una negociación, la creatividad se bloquea por cuatro motivos. El juicio prematuro: cualquier idea nueva se critica de inmediato, y el miedo a decir algo que revele información o comprometa hace que nadie proponga. La búsqueda de una sola respuesta: se ve la negociación como estrechar posiciones, no como ampliar opciones. El pastel fijo: se supone que todo es ganar o perder. Y la idea de que el problema del otro es asunto suyo: cada uno se preocupa solo de lo propio.",
+     "simple": "Criticamos las ideas antes de tiempo, buscamos una sola solución, creemos que alguien debe perder y no nos importa el problema del otro.",
+     "lesson": "La creatividad en la negociación se pierde por hábitos mentales evitables.",
+     "life": "En reuniones de solución de problemas, observa cuántas ideas se critican en el primer minuto. Ese es tu obstáculo principal."
+    },
+    {
+     "title": "Separar inventar de decidir",
+     "story": "Como juzgar bloquea la imaginación, conviene separar el acto creativo de la evaluación. Los autores recomiendan la lluvia de ideas: un grupo pequeño, un ambiente informal, un facilitador, sentados lado a lado frente al problema, con la regla de no criticar ninguna idea mientras se generan, registrando todo a la vista. Después se marcan las más prometedoras y se mejoran. También se puede hacer con la otra parte, aclarando que proponer una idea no compromete a nadie.",
+     "simple": "Primero se dicen todas las ideas sin criticar; después se eligen las mejores.",
+     "lesson": "Separar la generación de la evaluación multiplica las opciones.",
+     "life": "En tu próxima reunión de planificación, dedica diez minutos solo a proponer ideas, sin comentarios, antes de evaluar.",
+     "crossRef": "Supercommunicators: preguntas abiertas."
+    },
+    {
+     "title": "Ampliar las opciones",
+     "story": "Para ampliar las opciones, Fisher y Ury proponen un diagrama circular: del problema (qué está mal) al análisis (diagnóstico y causas), de ahí a enfoques generales (estrategias posibles) y luego a acciones concretas. Una buena idea general genera varias acciones; una acción concreta inspira nuevos enfoques. También sugieren mirar el problema con los ojos de distintos expertos (un abogado, un banquero, un psicólogo), buscar acuerdos de distinta fuerza (permanente o provisional, total o parcial, de fondo o de procedimiento) y cambiar el alcance del acuerdo.",
+     "simple": "Mira el problema desde varios ángulos y en distintos tamaños; aparecerán más soluciones.",
+     "lesson": "Variar enfoques, perspectivas y alcance genera opciones nuevas.",
+     "life": "Si un acuerdo completo con otra área es imposible, propone uno parcial o provisional: un piloto de tres meses.",
+     "diagram": {
+      "type": "table",
+      "caption": "El diagrama circular para generar opciones",
+      "headers": [
+       "Paso",
+       "Pregunta",
+       "Mundo"
+      ],
+      "rows": [
+       [
+        "1. Problema",
+        "¿Qué está mal? ¿Qué síntomas hay?",
+        "Real"
+       ],
+       [
+        "2. Análisis",
+        "¿Por qué pasa? ¿Qué lo impide?",
+        "Teórico"
+       ],
+       [
+        "3. Enfoques",
+        "¿Qué estrategias podrían funcionar?",
+        "Teórico"
+       ],
+       [
+        "4. Acciones",
+        "¿Qué pasos concretos podemos dar?",
+        "Real"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Buscar beneficios mutuos",
+     "story": "Casi siempre hay intereses compartidos latentes: hay que identificarlos y hacerlos explícitos como metas comunes. Y las diferencias son una oportunidad: si valoran cosas distintas, pueden intercambiar. Fisher y Ury listan tipos de diferencias que permiten acuerdos: intereses distintos, creencias distintas sobre el futuro, distinta valoración del tiempo, distintas previsiones y distinta aversión al riesgo. La técnica es buscar cosas baratas para ti y valiosas para el otro, y al revés.",
+     "simple": "Si a mí me importa más el plazo y a ti el precio, puedo darte precio a cambio de plazo.",
+     "lesson": "Las diferencias de intereses, creencias y prioridades permiten acuerdos que benefician a ambos.",
+     "life": "Pregunta a la otra área qué es barato para ti y valioso para ellos (por ejemplo, acceso a tus datos) y viceversa. Ahí está el intercambio.",
+     "crossRef": "Behavioral Game Theory, cap. 5: acuerdos que cruzan esferas."
+    },
+    {
+     "title": "Facilitar que el otro decida",
+     "story": "Como el éxito depende de que el otro tome la decisión que quieres, hay que hacérsela fácil. Ponte en su lugar: ¿qué decisión exactamente quieres que tome? ¿A quién tiene que convencer él? Ofrece propuestas que pueda aceptar diciendo «sí» de forma sencilla, y que pueda presentar como coherente con sus principios o precedentes. Los autores sugieren escribir el «borrador del sí»: qué tendría que pasar para que el otro pudiera aceptar.",
+     "simple": "No solo pienses en lo que quieres; piensa en cómo el otro va a explicar su «sí» a los suyos.",
+     "lesson": "Facilitar la decisión del otro aumenta la probabilidad de acuerdo.",
+     "life": "Cuando pidas algo a otro gerente, prepárale el argumento que él usará con su jefe para justificar el sí."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No critiques ideas al inicio",
+     "text": "Separa inventar de decidir."
+    },
+    {
+     "title": "Varía el alcance",
+     "text": "Acuerdos parciales o provisionales abren puertas."
+    },
+    {
+     "title": "Intercambia diferencias",
+     "text": "Lo barato para ti puede ser valioso para el otro."
+    },
+    {
+     "title": "Prepara el sí del otro",
+     "text": "Piensa cómo justificará el acuerdo ante los suyos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Obstáculos",
+     "text": "Juicio prematuro, respuesta única, pastel fijo."
+    },
+    {
+     "title": "Lluvia de ideas",
+     "text": "Primero inventar, después juzgar."
+    },
+    {
+     "title": "Diferencias",
+     "text": "Son la base del beneficio mutuo."
+    },
+    {
+     "title": "Decisión fácil",
+     "text": "Ayuda al otro a decir que sí."
+    }
+   ],
+   "keyTerms": [
+    "opciones-de-beneficio-mutuo",
+    "lluvia-de-ideas",
+    "juego-de-suma-variable"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Insiste en usar criterios objetivos",
+   "lede": "Por más que entiendas los intereses del otro y inventes opciones, casi siempre quedará algún conflicto de intereses: el precio, el plazo, quién se queda con qué. Decidirlo por fuerza de voluntad (quién aguanta más) es costoso y daña la relación. Fisher y Ury proponen negociar sobre una base independiente de la voluntad de las partes: criterios objetivos como el valor de mercado, los precedentes, la opinión de expertos o lo que decidiría un tribunal. Y procedimientos justos, como «uno corta y el otro escoge».",
+   "centralIdea": "Cuando los intereses chocan, el acuerdo debe basarse en criterios justos e independientes de la voluntad de las partes; así nadie cede ante la presión del otro, solo ante un principio.",
+   "centralNote": "Ceder ante un principio no hace perder la cara; ceder ante la presión, sí.",
+   "simple": [
+    "Si dos hermanos deben repartirse un bizcocho, en lugar de discutir, uno corta y el otro escoge primero. El que corta lo hará lo más parejo posible.",
+    "Esa es la idea de este capítulo: buscar una regla justa que ambos acepten, en lugar de ver quién presiona más."
+   ],
+   "rules": [
+    {
+     "label": "Criterios justos",
+     "text": "Valor de mercado, precedentes, opinión científica o de expertos, estándares profesionales, eficiencia, costos, lo que decidiría un tribunal, normas morales, igualdad de trato, tradición, reciprocidad.",
+     "note": "Deben ser independientes de la voluntad de las partes, legítimos y prácticos."
+    },
+    {
+     "label": "Procedimientos justos",
+     "text": "Uno corta y el otro escoge; turnarse; echar a suertes; dejar que un tercero decida.",
+     "note": "Útiles cuando no hay un criterio sustantivo claro."
+    },
+    {
+     "label": "Cómo negociar con criterios",
+     "text": "Plantea cada tema como una búsqueda conjunta de criterios objetivos; razona y mantente abierto a la razón sobre qué criterio aplicar; nunca cedas ante la presión, solo ante un principio.",
+     "note": "La presión puede ser sobornos, amenazas o negarse a moverse."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Decidir por voluntad es caro",
+     "story": "Cuando dos partes negocian solo por voluntad, cada una trata de imponerse: quién es más terco, quién aguanta más, quién amenaza más fuerte. Ese juego es costoso, poco eficiente y deja una relación dañada; además, el resultado depende de quién tiene más fuerza, no de lo que es justo. Fisher y Ury proponen cambiar la conversación: no qué quiere cada uno, sino qué es justo según algún estándar que ambos puedan aceptar.",
+     "simple": "Si gana el más terco, todos pierden tiempo y la relación se daña.",
+     "lesson": "Los criterios objetivos sustituyen la pelea de voluntades por una conversación sobre lo justo.",
+     "life": "Cuando dos equipos discuten quién se queda con un recurso, propone un criterio: impacto en el cliente, urgencia medida, costo de retrasar.",
+     "crossRef": "Thinking Strategically: puntos focales."
+    },
+    {
+     "title": "El ejemplo de la conferencia del mar",
+     "story": "Un ejemplo clásico de los autores: en la Conferencia del Derecho del Mar, la India, en nombre de los países en desarrollo, propuso una cuota inicial muy alta para las empresas que explotaran el fondo marino. Estados Unidos se oponía. En lugar de una pelea de voluntades, se usó un modelo económico del MIT sobre la rentabilidad de la minería submarina. El modelo mostró que una cuota tan alta haría inviable la actividad, y la India reconsideró. Al mismo tiempo, el modelo convenció a Estados Unidos de que cierta cuota era razonable. Un criterio objetivo movió a ambos.",
+     "simple": "Un estudio independiente convenció a los dos lados más que cualquier discusión.",
+     "lesson": "Un criterio técnico aceptado por ambos puede desbloquear una negociación atascada.",
+     "life": "Si un desacuerdo técnico se atasca, propongan juntos una prueba o un análisis independiente y acepten de antemano su resultado."
+    },
+    {
+     "title": "Búsqueda conjunta de criterios",
+     "story": "Cada tema se plantea como una búsqueda conjunta: «Tú quieres un precio alto y yo uno bajo; averigüemos qué sería un precio justo. ¿Qué criterio usaríamos?». Pregunta al otro en qué se basa su propuesta. Pónganse de acuerdo primero en los principios; es más fácil acordar una regla que una cifra. Si cada uno propone un criterio distinto, busquen un criterio para elegir entre criterios, o pidan a un tercero que decida cuál aplica.",
+     "simple": "Primero acuerden cómo decidir; después decidan.",
+     "lesson": "Acordar el criterio antes que el resultado reduce el conflicto.",
+     "life": "Antes de repartir el presupuesto del trimestre, acuerden con los demás gerentes los criterios. Luego el reparto casi se hace solo.",
+     "crossRef": "Behavioral Game Theory, cap. 7: justicia meritocrática."
+    },
+    {
+     "title": "Nunca cedas ante la presión",
+     "story": "La presión puede tomar muchas formas: un soborno, una amenaza, una apelación a la confianza («confía en mí»), o simplemente negarse a moverse. En todos los casos, la respuesta por principios es invitar al otro a exponer sus razones, sugerir criterios objetivos que puedan aplicarse y negarse a ceder salvo ante un principio. Si el otro no quiere moverse y no ofrece razones, puede que te convenga más tu mejor alternativa fuera de la negociación.",
+     "simple": "Cede ante una buena razón, nunca ante una amenaza.",
+     "lesson": "La negociación por principios protege contra la presión porque solo acepta razones.",
+     "life": "Si un cliente presiona «o lo haces o me voy», pregunta en qué se basa su exigencia y ofrece un criterio. Si no hay razón, evalúa tu alternativa.",
+     "crossRef": "Never Split the Difference: no ceder ante plazos artificiales.",
+     "diagram": {
+      "type": "table",
+      "caption": "Responder a la presión con principios",
+      "headers": [
+       "Tipo de presión",
+       "Respuesta por principios"
+      ],
+      "rows": [
+       [
+        "Amenaza",
+        "¿Qué criterio justifica eso? Hablemos de lo justo"
+       ],
+       [
+        "Soborno o favor",
+        "Prefiero decidir según un estándar que ambos aceptemos"
+       ],
+       [
+        "«Confía en mí»",
+        "Confío, y aun así usemos un criterio objetivo"
+       ],
+       [
+        "Negarse a moverse",
+        "Expón tus razones; si no las hay, evalúo mi alternativa"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Ceder ante un principio no hace perder la cara",
+     "story": "Una ventaja psicológica de los criterios: aceptar un resultado basado en un estándar justo es más fácil que ceder ante la presión del otro. Nadie pierde la cara por aceptar el valor de mercado o la decisión de un experto. Por eso los criterios objetivos no solo producen acuerdos más justos, sino que también facilitan que ambas partes los acepten y los cumplan.",
+     "simple": "Es fácil aceptar lo que dice una regla justa; es difícil aceptar lo que te impone el otro.",
+     "lesson": "Los criterios objetivos permiten ceder sin humillación.",
+     "life": "Cuando tengas que pedirle a alguien que cambie de postura, ofrécele un criterio que le permita hacerlo sin parecer que perdió."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Acuerden el criterio primero",
+     "text": "Es más fácil que acordar el resultado."
+    },
+    {
+     "title": "Usa estándares externos",
+     "text": "Mercado, precedentes, expertos."
+    },
+    {
+     "title": "Usa procedimientos justos",
+     "text": "Uno corta y el otro escoge."
+    },
+    {
+     "title": "Solo cede ante razones",
+     "text": "Nunca ante la presión."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Voluntad",
+     "text": "Decidir por terquedad es caro."
+    },
+    {
+     "title": "Criterio",
+     "text": "Independiente de las partes."
+    },
+    {
+     "title": "Búsqueda conjunta",
+     "text": "¿Qué sería justo?"
+    },
+    {
+     "title": "Principio",
+     "text": "Ceder ante él no humilla."
+    }
+   ],
+   "keyTerms": [
+    "criterios-objetivos",
+    "procedimiento-justo",
+    "negociacion-por-principios"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "¿Y si el otro es más poderoso? Desarrolla tu MAAN",
+   "lede": "Ningún método de negociación elimina las diferencias de poder. Pero se puede hacer dos cosas: protegerse de aceptar un acuerdo que convendría rechazar y aprovechar al máximo los recursos que se tienen. La protección habitual es fijar un «mínimo» antes de negociar, pero eso vuelve rígido e impide aprender. Fisher y Ury proponen algo mejor: conocer tu Mejor Alternativa a un Acuerdo Negociado (MAAN, o BATNA en inglés). Cuanto mejor sea tu alternativa, más poder tienes.",
+   "centralIdea": "Tu poder en una negociación depende de lo atractiva que sea para ti la opción de no llegar a un acuerdo; conocer y mejorar tu MAAN te protege de malos acuerdos y te da fuerza, aunque el otro tenga más recursos.",
+   "centralNote": "MAAN: Mejor Alternativa a un Acuerdo Negociado (en inglés, BATNA). Es el estándar contra el que se mide cualquier propuesta.",
+   "simple": [
+    "Si buscas trabajo y ya tienes una oferta buena en otra empresa, negocias tu salario con mucha más tranquilidad. Si no tienes nada, aceptas lo que te den.",
+    "Eso es la MAAN: lo que harás si no hay acuerdo. Mejorarla antes de negociar es la mejor forma de ganar poder."
+   ],
+   "rules": [
+    {
+     "label": "El problema del mínimo",
+     "text": "Fijar un límite antes de negociar te protege de aceptar algo muy malo, pero te vuelve rígido, inhibe la creatividad y suele fijarse sin información suficiente.",
+     "note": "Puede llevarte a aceptar algo que deberías rechazar, o a rechazar algo que deberías aceptar."
+    },
+    {
+     "label": "Cómo desarrollar tu MAAN",
+     "text": "1) Inventa una lista de acciones posibles si no hay acuerdo. 2) Mejora las más prometedoras y conviértelas en alternativas prácticas. 3) Elige, tentativamente, la mejor.",
+     "note": "Considera también la MAAN del otro."
+    },
+    {
+     "label": "Regla de decisión",
+     "text": "No aceptes un acuerdo peor que tu MAAN; y considera seriamente cualquier acuerdo mejor que ella.",
+     "note": "La MAAN es la vara de medir."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Protegerse sin volverse rígido",
+     "story": "Para no aceptar un mal acuerdo, muchos fijan un «mínimo»: el peor resultado aceptable, decidido antes de la negociación. El problema es que ese límite suele ser arbitrario o poco realista, porque se fija sin la información que aparece durante la negociación. Además, inhibe la imaginación: no te deja considerar opciones creativas que no encajan en tu límite. Y puede ser demasiado alto (rechazas un acuerdo bueno) o demasiado bajo (aceptas uno malo).",
+     "simple": "Fijar un límite fijo antes de negociar te hace inflexible y puede engañarte.",
+     "lesson": "Los mínimos fijos protegen poco y cuestan creatividad.",
+     "life": "En lugar de decidir «no acepto menos de X» para el presupuesto, pregúntate qué harás si no te lo aprueban. Eso te da un criterio mejor."
+    },
+    {
+     "title": "Conoce tu MAAN",
+     "story": "La razón para negociar es obtener algo mejor que lo que obtendrías sin negociar. ¿Qué obtendrías sin negociar? Esa es tu MAAN. Es el estándar contra el que debes medir cualquier propuesta: te protege de aceptar algo peor y de rechazar algo mejor. A diferencia del mínimo, es flexible, porque compara cada propuesta con una alternativa real, y te deja espacio para explorar soluciones creativas.",
+     "simple": "Antes de negociar, pregúntate: ¿qué hago si no llegamos a un acuerdo?",
+     "lesson": "La MAAN es el criterio correcto para aceptar o rechazar un acuerdo.",
+     "life": "Antes de negociar con un proveedor, ten una cotización de otro. Antes de pedir un aumento, conoce tu valor en el mercado.",
+     "crossRef": "Art of Strategy, cap. 11: la mejor alternativa define el reparto."
+    },
+    {
+     "title": "Tu MAAN es tu poder",
+     "story": "El poder relativo en una negociación depende sobre todo de lo atractiva que sea para cada parte la opción de no llegar a un acuerdo. Una empresa pequeña con una buena alternativa puede negociar con fuerza frente a una grande. Fisher y Ury ponen el ejemplo de una persona que vende su casa: si tiene otra oferta firme, negocia muy distinto que si no tiene ninguna. Por eso el trabajo más importante antes de negociar es mejorar la propia MAAN.",
+     "simple": "Quien puede irse con algo bueno tiene más poder que quien necesita el acuerdo.",
+     "lesson": "Mejorar tu alternativa aumenta tu poder más que cualquier táctica en la mesa.",
+     "life": "Si dependes de un solo equipo para una entrega crítica, tu poder de negociación con ellos es bajo. Desarrolla una alternativa (otro equipo, una solución interna).",
+     "crossRef": "Gibbons, cap. 3: la paciencia como poder de negociación.",
+     "diagram": {
+      "type": "table",
+      "caption": "Cómo desarrollar tu MAAN",
+      "headers": [
+       "Paso",
+       "Qué hacer",
+       "Ejemplo al buscar trabajo"
+      ],
+      "rows": [
+       [
+        "1. Inventar",
+        "Lista de acciones si no hay acuerdo",
+        "Otras empresas, freelance, quedarse"
+       ],
+       [
+        "2. Mejorar",
+        "Convertir las mejores en alternativas reales",
+        "Conseguir una oferta firme"
+       ],
+       [
+        "3. Elegir",
+        "Seleccionar la mejor alternativa",
+        "La oferta de la empresa B"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Conoce también la MAAN del otro",
+     "story": "Pensar en las alternativas del otro te dice cuánto necesita él el acuerdo. Si su MAAN es mala, tiene más incentivo para acordar; si es buena, tendrás que ofrecerle más. A veces conviene ayudar al otro a ver que su alternativa es peor de lo que cree. Y si ambas MAAN son tan buenas que ningún acuerdo supera a las dos, quizá lo mejor es no acordar.",
+     "simple": "Saber qué hará el otro si no acuerdan te dice cuánto puedes pedir.",
+     "lesson": "Comparar ambas MAAN muestra si hay espacio para un acuerdo y quién lo necesita más.",
+     "life": "Antes de negociar con otra área, pregunta qué haría ella si no te ayuda. Si su alternativa es mala, explícaselo con respeto.",
+     "crossRef": "Never Split the Difference."
+    },
+    {
+     "title": "Cuándo no negociar",
+     "story": "Si la MAAN es muy buena, quizá no convenga negociar. Fisher y Ury subrayan que una negociación por principios no busca acordar a toda costa: busca un acuerdo mejor que la alternativa. Si no existe, retirarse es la decisión correcta. Y si la otra parte es muy poderosa y la propia MAAN muy débil, la tarea es mejorarla antes de sentarse a negociar, no después.",
+     "simple": "Si lo que tienes sin acordar es mejor que lo que te ofrecen, no firmes.",
+     "lesson": "No acordar es una opción legítima cuando la alternativa es mejor.",
+     "life": "No aceptes un proyecto que perjudicará a tu equipo solo por cerrar la negociación. Compara siempre con lo que harías sin él."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta qué harás sin acuerdo",
+     "text": "Esa es tu vara de medir."
+    },
+    {
+     "title": "Mejora tu alternativa antes",
+     "text": "El poder se construye fuera de la mesa."
+    },
+    {
+     "title": "Analiza la MAAN del otro",
+     "text": "Te dice cuánto necesita el acuerdo."
+    },
+    {
+     "title": "Sabe retirarte",
+     "text": "No acordar puede ser lo mejor."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Mínimo",
+     "text": "Protege poco y te hace rígido."
+    },
+    {
+     "title": "MAAN",
+     "text": "Lo que harás sin acuerdo."
+    },
+    {
+     "title": "Poder",
+     "text": "Viene de tu mejor alternativa."
+    },
+    {
+     "title": "Retirada",
+     "text": "Es legítima si la alternativa es mejor."
+    }
+   ],
+   "keyTerms": [
+    "mejor-alternativa-maan",
+    "poder-de-negociacion",
+    "negociacion-por-principios"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "¿Y si el otro no quiere jugar? Jiu-jitsu de la negociación",
+   "lede": "Puedes hablar de intereses, opciones y criterios, pero ¿qué pasa si el otro solo repite su posición, ataca tus ideas o te ataca a ti? Fisher y Ury proponen tres enfoques: seguir usando la negociación por principios, que es contagiosa; si no basta, el jiu-jitsu de la negociación, que en lugar de resistir el ataque lo redirige hacia el problema; y si tampoco funciona, un tercero que use el procedimiento de un solo texto.",
+   "centralIdea": "Cuando el otro empuja con su posición o te ataca, no empujes de vuelta: redirige su energía hacia el problema, tratando su posición como una opción más, sus críticas como información y sus ataques personales como ataques al problema.",
+   "centralNote": "El jiu-jitsu de la negociación, como el arte marcial, usa la fuerza del otro en lugar de oponerse a ella.",
+   "simple": [
+    "Si alguien te empuja y tú empujas de vuelta, se quedan trabados. Si te haces a un lado y lo guías, su propio impulso lo lleva a donde quieres.",
+    "Fisher y Ury aplican esa idea a las negociaciones con alguien que solo quiere pelear."
+   ],
+   "rules": [
+    {
+     "label": "Tres enfoques",
+     "text": "1) Concéntrate en los méritos: lo que tú haces puede cambiar el juego. 2) Jiu-jitsu: redirige los ataques hacia el problema. 3) Un tercero con el procedimiento de un solo texto.",
+     "note": "Se aplican en ese orden."
+    },
+    {
+     "label": "Jiu-jitsu",
+     "text": "No ataques su posición: busca qué hay detrás. No defiendas tus ideas: pide críticas y consejo. Convierte los ataques personales en ataques al problema. Haz preguntas y haz pausas.",
+     "note": "Las preguntas generan respuestas; las afirmaciones generan resistencia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La negociación por principios es contagiosa",
+     "story": "El primer enfoque es concentrarse en lo que tú puedes hacer. Si sigues hablando de intereses, opciones y criterios, el otro a menudo termina uniéndose, porque es difícil seguir peleando con alguien que no pelea y que trata el tema como un problema común. Cambiar tu propio juego cambia el juego del otro.",
+     "simple": "Si tú sigues buscando soluciones con calma, el otro a menudo termina haciendo lo mismo.",
+     "lesson": "Tu forma de negociar influye en la del otro.",
+     "life": "Si un colega llega en modo pelea, mantén el tono de solución. A menudo se ajusta en pocos minutos.",
+     "crossRef": "Supercommunicators: igualar y guiar el tono de la conversación."
+    },
+    {
+     "title": "No ataques su posición, mira detrás",
+     "story": "Cuando el otro afirma su posición con fuerza, no la rechaces ni la aceptes: trátala como una opción posible. Busca los intereses que hay detrás, pregunta qué principios refleja y piensa cómo podría mejorarse. Pregunta: «¿Qué interés atiende esta propuesta? ¿Cómo responde a este otro problema?». Así su posición se convierte en materia para resolver el problema en lugar de una muralla.",
+     "simple": "Trata lo que exige el otro como una idea más sobre la mesa, no como algo que hay que derrotar.",
+     "lesson": "Reformular la posición del otro como opción revela sus intereses.",
+     "life": "Si otro gerente dice «necesitamos a dos de tus desarrolladores ya», responde: «Entiendo; ¿qué problema resolverían? Veamos si hay otras formas de resolverlo»."
+    },
+    {
+     "title": "No defiendas tus ideas: pide críticas",
+     "story": "Cuando el otro ataca tus ideas, no te defiendas. Invita su crítica: «¿Qué le ves de malo? ¿Qué haría falta para que te sirviera?». Pide consejo: «¿Qué harías tú en mi lugar?». Las críticas revelan sus intereses y te ayudan a mejorar la propuesta. Además, quien da un consejo se compromete un poco con la solución.",
+     "simple": "Si critican tu idea, pregúntales cómo la mejorarían. Así descubres qué les importa.",
+     "lesson": "Las críticas son información sobre los intereses del otro; pedir consejo lo involucra.",
+     "life": "En la revisión de una propuesta, pregunta a los críticos qué cambiarían. Convertirás oposición en colaboración.",
+     "crossRef": "Influence, cap. 3: compromiso y coherencia."
+    },
+    {
+     "title": "Convierte los ataques personales en ataques al problema",
+     "story": "Cuando el otro te ataca personalmente, no te defiendas ni contraataques. Escucha, deja que se desahogue, muestra que entendiste y luego redirige: trata el ataque contra ti como un ataque al problema. Si te dice que tu propuesta es una ofensa, pregunta qué le parece injusto, y vuelve a los criterios. Dos herramientas clave: hacer preguntas en lugar de afirmaciones, porque las afirmaciones generan resistencia y las preguntas generan respuestas, y hacer pausas, porque el silencio incomoda y suele llevar al otro a explicar más o a ofrecer algo.",
+     "simple": "Si te atacan, no respondas igual: pregunta y espera en silencio.",
+     "lesson": "Las preguntas y los silencios desactivan ataques y revelan información.",
+     "life": "Cuando alguien te critique duramente en una reunión, pregúntale qué resultado busca y espera. Muchas veces el ataque se convierte en una propuesta.",
+     "crossRef": "Never Split the Difference: el poder del silencio y las preguntas calibradas.",
+     "diagram": {
+      "type": "table",
+      "caption": "Jiu-jitsu de la negociación",
+      "headers": [
+       "El otro hace…",
+       "No hagas…",
+       "Haz…"
+      ],
+      "rows": [
+       [
+        "Afirma su posición",
+        "Atacarla",
+        "Buscar los intereses detrás"
+       ],
+       [
+        "Ataca tus ideas",
+        "Defenderlas",
+        "Pedir crítica y consejo"
+       ],
+       [
+        "Te ataca a ti",
+        "Contraatacar",
+        "Redirigir al problema; preguntar; hacer pausas"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "El procedimiento de un solo texto",
+     "story": "Si nada funciona, un tercero puede ayudar con el procedimiento de un solo texto. El mediador no pide concesiones: entrevista a cada parte para entender sus intereses, redacta un borrador de acuerdo y pide críticas, no aceptación. Con las críticas, redacta otro borrador, y así sucesivamente hasta que no puede mejorarlo más. Solo entonces pide a ambas partes que acepten o rechacen el texto final. El ejemplo de los autores es Camp David: Estados Unidos preparó un texto, lo pasó por unas veintitrés versiones con las críticas de Egipto e Israel y logró el acuerdo.",
+     "simple": "Un tercero escribe una propuesta, recoge críticas, la mejora muchas veces y al final pide un sí o un no.",
+     "lesson": "Un mediador que trabaja sobre un solo texto evita el regateo de posiciones entre las partes.",
+     "life": "En un conflicto entre dos equipos, ofrécete como el tercero: escribe una propuesta, recoge críticas de ambos y mejórala hasta que no se pueda más."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mantén el tono de solución",
+     "text": "La negociación por principios contagia."
+    },
+    {
+     "title": "Trata su posición como opción",
+     "text": "Pregunta qué interés atiende."
+    },
+    {
+     "title": "Pide críticas y consejo",
+     "text": "Convierte oposición en colaboración."
+    },
+    {
+     "title": "Pregunta y calla",
+     "text": "Las preguntas y las pausas desarman ataques."
+    },
+    {
+     "title": "Usa un solo texto",
+     "text": "Un borrador que se mejora con críticas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Contagio",
+     "text": "Tu forma de negociar cambia la del otro."
+    },
+    {
+     "title": "Jiu-jitsu",
+     "text": "Redirige, no empujes."
+    },
+    {
+     "title": "Preguntas",
+     "text": "Generan respuestas, no resistencia."
+    },
+    {
+     "title": "Un solo texto",
+     "text": "Mejorar un borrador común."
+    }
+   ],
+   "keyTerms": [
+    "jiu-jitsu-de-negociacion",
+    "procedimiento-de-un-solo-texto",
+    "negociacion-por-principios"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "¿Y si juegan sucio? Trucos, conclusiones y diez preguntas",
+   "lede": "Algunos negociadores usan trucos: mentiras, ataques psicológicos, presión. Las respuestas habituales son aguantar o devolver el golpe. Fisher y Ury proponen otra: reconocer el truco, señalarlo explícitamente y negociar sobre las reglas del juego. El libro cierra con una idea tranquilizadora (ya sabías casi todo esto; ahora lo tienes ordenado) y diez preguntas frecuentes que ayudan a llevarlo a la práctica.",
+   "centralIdea": "Contra los trucos sucios, ni aguantar ni contraatacar: reconocer la táctica, nombrarla y negociar las reglas del juego con los mismos principios con que se negocia la sustancia.",
+   "centralNote": "Se puede verificar sin acusar: pedir pruebas o confirmación por escrito no implica llamar mentiroso al otro.",
+   "simple": [
+    "Si el vendedor te dice «tengo que consultarlo con mi jefe» cada vez que estás por cerrar, y vuelve pidiendo más, puedes decir con calma: «Parece que cada acuerdo se reabre. Antes de seguir, acordemos quién tiene autoridad para decidir».",
+    "Eso es negociar sobre las reglas del juego."
+   ],
+   "rules": [
+    {
+     "label": "Tres pasos contra los trucos",
+     "text": "1) Reconoce la táctica. 2) Señálala explícitamente. 3) Cuestiona su legitimidad y negocia las reglas del juego con principios.",
+     "note": "Separa a la persona del problema también al tratar el truco."
+    },
+    {
+     "label": "Tipos de trucos",
+     "text": "Engaño deliberado (datos falsos, autoridad ambigua, intenciones dudosas); guerra psicológica (situaciones estresantes, ataques personales, el bueno y el malo, amenazas); presión posicional (negarse a negociar, exigencias extremas, exigencias crecientes, compromisos irrevocables, socio rígido, demoras, «lo tomas o lo dejas»).",
+     "note": "Todos buscan una ventaja sin mérito."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ni aguantar ni contraatacar",
+     "story": "Ante un truco, la gente suele hacer una de dos cosas: aguantar para no arruinar la relación, esperando que no se repita (y suele repetirse), o responder con otro truco, lo que lleva a una escalada y a menudo a romper la negociación. Fisher y Ury proponen tratar el truco como cualquier otro problema: reconocerlo, nombrarlo y negociar sobre él.",
+     "simple": "Si aguantas, te lo vuelven a hacer; si contraatacas, escala. Mejor nómbralo.",
+     "lesson": "Los trucos se neutralizan mejor haciéndolos explícitos.",
+     "life": "Si alguien usa plazos falsos para presionarte («la dirección lo necesita hoy»), di con calma que necesitas verificar ese plazo antes de comprometer al equipo."
+    },
+    {
+     "title": "Verificar sin acusar",
+     "story": "Contra el engaño, la defensa es no depender de la confianza. Verifica los datos: pide pruebas, pide que lo pongan por escrito, pide aclaraciones. Aclara la autoridad: pregunta al inicio quién tiene la última palabra. Si dudas de que el otro cumplirá, incluye garantías en el acuerdo. Hacerlo no implica llamar mentiroso a nadie: es un procedimiento normal que protege a ambas partes. La negociación por principios no depende de la confianza.",
+     "simple": "Pide pruebas y garantías como algo normal, no como una acusación.",
+     "lesson": "La verificación protege sin dañar la relación.",
+     "life": "Al acordar con otra área, deja por escrito qué se acordó y quién lo aprobó. No es desconfianza: es claridad.",
+     "crossRef": "Gibbons, cap. 9: hablar barato."
+    },
+    {
+     "title": "Nombrar la táctica y negociar las reglas",
+     "story": "Ante la guerra psicológica (sillas incómodas, el policía bueno y el malo, ataques personales, amenazas) o la presión posicional (exigencias que crecen con cada concesión, «lo tomas o lo dejas», el socio que «no aceptaría»), la respuesta es nombrar lo que pasa: «Parece que estamos jugando al bueno y al malo» o «Cada vez que acordamos algo, aparece una exigencia nueva». Luego, proponer reglas justas para seguir. Nombrar la táctica suele bastar para que pierda su efecto.",
+     "simple": "Di en voz alta lo que el otro está haciendo; el truco pierde fuerza cuando se ve.",
+     "lesson": "Hacer visible una táctica reduce su poder y abre la negociación sobre las reglas.",
+     "life": "Si en una reunión alguien siempre agrega condiciones al final, di: «Antes de seguir, ¿podemos poner todas las condiciones sobre la mesa?».",
+     "crossRef": "48 Laws of Power: conocer las tácticas para defenderse.",
+     "diagram": {
+      "type": "table",
+      "caption": "Trucos comunes y respuesta por principios",
+      "headers": [
+       "Truco",
+       "Cómo nombrarlo y responder"
+      ],
+      "rows": [
+       [
+        "Datos falsos",
+        "Pedir pruebas y verificación por escrito"
+       ],
+       [
+        "Autoridad ambigua",
+        "Preguntar al inicio quién decide"
+       ],
+       [
+        "Bueno y malo",
+        "«Parece que uno de ustedes es el duro»; volver a los criterios"
+       ],
+       [
+        "Exigencias crecientes",
+        "Señalarlo y pedir todas las condiciones juntas"
+       ],
+       [
+        "Lo tomas o lo dejas",
+        "Ignorarlo, seguir hablando de intereses o comparar con tu MAAN"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Ya lo sabías",
+     "story": "En la conclusión, los autores dicen que probablemente ya conocías la mayoría de estas ideas por experiencia; el libro solo las ordena en un marco útil. Lo importante es practicar: la primera vez quizá no obtengas todo lo que quieres, pero se aprende haciendo. Ganar, dicen, no es derrotar al otro, sino tener un mejor proceso para manejar las diferencias.",
+     "simple": "No necesitas talento especial: practica el método y mejorará.",
+     "lesson": "La negociación es una habilidad que se aprende con práctica.",
+     "life": "Elige una negociación pequeña esta semana (horarios, prioridades) y aplica conscientemente los cuatro principios."
+    },
+    {
+     "title": "Diez preguntas para practicar",
+     "story": "El libro termina con diez preguntas frecuentes para reflexionar: si el regateo de posiciones funciona alguna vez; qué hacer si el otro tiene otra idea de lo justo; si hay que ser justo aunque no se quiera; qué hacer si las personas sí son el problema; cuándo conviene no negociar (por ejemplo, con terroristas); cómo ajustar el enfoque según personalidad, género o cultura; cómo decidir cuestiones prácticas como dónde reunirse; cómo pasar de opciones a compromisos; cómo probar estas ideas con poco riesgo; y si la forma de negociar importa de verdad cuando el otro es más poderoso.",
+     "simple": "Usa estas preguntas para revisar cómo aplicarías el método en tu caso.",
+     "lesson": "Las dudas prácticas sobre el método se resuelven aplicando sus principios con criterio.",
+     "life": "Elige dos de estas preguntas y respóndelas pensando en una negociación real que tengas pendiente con tu equipo o con otra área."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Nombra los trucos",
+     "text": "Hacerlos visibles reduce su efecto."
+    },
+    {
+     "title": "Verifica sin acusar",
+     "text": "Por escrito y con autoridad clara."
+    },
+    {
+     "title": "Negocia las reglas",
+     "text": "Cómo se negocia también se negocia."
+    },
+    {
+     "title": "Practica en pequeño",
+     "text": "Aplica los principios en negociaciones cotidianas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Trucos",
+     "text": "Ni aguantar ni contraatacar."
+    },
+    {
+     "title": "Verificar",
+     "text": "No depende de la confianza."
+    },
+    {
+     "title": "Nombrar",
+     "text": "Lo visible pierde fuerza."
+    },
+    {
+     "title": "Práctica",
+     "text": "Se aprende negociando."
+    }
+   ],
+   "keyTerms": [
+    "negociacion-por-principios",
+    "mejor-alternativa-maan",
+    "criterios-objetivos"
+   ],
+   "exercises": []
+  }
+ ]
+}
