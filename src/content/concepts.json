@@ -112,6 +112,12 @@
   "definition": "Amenaza que no promete un castigo seguro sino una probabilidad de desastre. Permite reducir el tamaño de una amenaza demasiado costosa para que sea creíble, siempre que el riesgo quede entre lo efectivo y lo aceptable."
  },
  {
+  "slug": "analisis-de-incidentes-sin-culpa",
+  "term": "Análisis de incidentes sin culpa",
+  "english": "Blameless postmortem",
+  "definition": "Revisión de una falla en producción centrada en entender las causas y evitar que se repita, sin buscar culpables, para que la gente informe los problemas con honestidad."
+ },
+ {
   "slug": "analisis-ecologico",
   "term": "Análisis ecológico",
   "english": "Ecological analysis",
@@ -300,6 +306,12 @@
   "term": "Bola baja",
   "english": "Lowball tactic",
   "definition": "Ofrecer una ventaja para provocar una decisión y retirarla después, cuando la decisión ya generó sus propias justificaciones y se sostiene sola."
+ },
+ {
+  "slug": "brillante-toxico",
+  "term": "Brillante tóxico",
+  "english": "Brilliant jerk",
+  "definition": "Persona muy capaz técnicamente que trata mal a sus compañeros. Según Fournier, degrada al equipo entero y suele costar más de lo que aporta."
  },
  {
   "slug": "bucle-de-comprension",
@@ -725,6 +737,12 @@
   "definition": "Gráfica que muestra, para cada estrategia (o probabilidad de mezcla) del rival, cuál es la mejor respuesta de un jugador. Los equilibrios de Nash están donde se cruzan las curvas de ambos."
  },
  {
+  "slug": "delegacion",
+  "term": "Delegación",
+  "english": "Delegation",
+  "definition": "Asignar a otros tareas o decisiones. Fournier propone delegar lo simple y frecuente, hacer uno mismo lo simple e infrecuente y usar lo complejo para formar a futuros líderes."
+ },
+ {
   "slug": "delegacion-estrategica",
   "term": "Delegación estratégica",
   "english": "Delegation",
@@ -758,6 +776,12 @@
   "term": "Deuda no solicitada",
   "english": "Uninvited debt",
   "definition": "Obligación de devolver que se crea aunque no hayamos pedido el favor ni lo queramos. Quien da primero elige el regalo y luego elige la devolución."
+ },
+ {
+  "slug": "deuda-tecnica",
+  "term": "Deuda técnica",
+  "english": "Technical debt",
+  "definition": "Costo futuro de atajos técnicos tomados hoy (código difícil de mantener, falta de pruebas). Si no se paga, ralentiza la entrega y agota al equipo."
  },
  {
   "slug": "diagnostico",
@@ -1140,6 +1164,12 @@
   "definition": "Escalada que no es una decisión deliberada ni un accidente, sino la consecuencia no buscada de la dinámica de un conflicto en marcha."
  },
  {
+  "slug": "escalera-de-carrera",
+  "term": "Escalera de carrera",
+  "english": "Career ladder",
+  "definition": "Descripción de los niveles profesionales y de lo que se espera en cada uno. Da claridad para crecer, hace más justas las promociones y puede ofrecer caminos técnicos y de gestión equivalentes."
+ },
+ {
   "slug": "escalera-de-competencias",
   "term": "Escalera de competencias",
   "english": "Layering of skills",
@@ -1474,6 +1504,18 @@
   "definition": "Candidato que le gana a cada uno de los demás en duelos de dos."
  },
  {
+  "slug": "gestion-de-proyectos",
+  "term": "Gestión de proyectos",
+  "english": "Project management",
+  "definition": "Dividir un objetivo complejo en piezas más pequeñas, ordenarlas, identificar dependencias y descubrir las incógnitas que pueden retrasarlo, ajustando el plan a medida que se aprende."
+ },
+ {
+  "slug": "gestion-tecnica",
+  "term": "Gestión técnica",
+  "english": "Engineering management",
+  "definition": "Carrera de dirección de equipos de ingeniería, con etapas distintas (mentor, líder técnico, gerente de personas, de equipos, de gerentes y dirección sénior), cada una con habilidades propias."
+ },
+ {
   "slug": "grafica-de-joroba",
   "term": "Gráfica de joroba",
   "english": "Hump chart",
@@ -1543,6 +1585,12 @@
   "term": "Homo economicus",
   "english": "Homo economicus",
   "definition": "Modelo de persona que maximiza solo su propio pago material de forma racional. En los experimentos de Nax, cerca de la mitad de los jugadores se comporta así de forma consistente."
+ },
+ {
+  "slug": "horario-creador-vs-gerente",
+  "term": "Horario de creador frente a horario de gerente",
+  "english": "Maker's schedule vs. manager's schedule",
+  "definition": "El trabajo creativo (programar) requiere bloques largos sin interrupciones; el de coordinación se organiza en reuniones cortas. El líder técnico debe alternar ambos y proteger los bloques de creación."
  },
  {
   "slug": "huelga-virtual",
@@ -1988,6 +2036,12 @@
   "definition": "Según Duhigg, muchas discusiones contienen tres conversaciones: práctica (¿de qué se trata esto realmente?), emocional (¿cómo nos sentimos?) y social (¿quiénes somos?). Conectar exige estar en la misma que el otro."
  },
  {
+  "slug": "ley-de-conway",
+  "term": "Ley de Conway",
+  "english": "Conway's law",
+  "definition": "Las organizaciones diseñan sistemas que reflejan sus propias estructuras de comunicación. Por eso la estructura de los equipos condiciona la arquitectura del software."
+ },
+ {
   "slug": "ley-de-la-opacidad-creciente",
   "term": "Ley de la opacidad creciente",
   "english": "Law of Increasing Opaqueness",
@@ -1998,6 +2052,12 @@
   "term": "Libertades civiles",
   "english": "Civil liberties",
   "definition": "Libertad de expresión, de prensa y de reunión. Son bienes públicos baratos de dar pero peligrosos para un autócrata, porque permiten que la gente diga lo que quiere y se organice para reemplazar al líder."
+ },
+ {
+  "slug": "lider-tecnico",
+  "term": "Líder técnico (tech lead)",
+  "english": "Tech lead",
+  "definition": "Ingeniero que, sin ser necesariamente gerente de personas, es responsable de la dirección técnica y la entrega de un equipo o proyecto. Debe equilibrar su trabajo técnico con planificar, coordinar y comunicar."
  },
  {
   "slug": "lluvia-de-ideas",
@@ -2057,6 +2117,12 @@
   "slug": "masa-critica",
   "term": "Masa crítica",
   "definition": "La cantidad mínima de gente que debe cambiar para que el resto la siga sola."
+ },
+ {
+  "slug": "matriz-de-eisenhower",
+  "term": "Matriz de urgencia e importancia",
+  "english": "Eisenhower matrix",
+  "definition": "Clasificación de tareas en urgentes o no y en importantes o no. El valor estratégico suele estar en lo importante no urgente, que hay que proteger de las distracciones urgentes."
  },
  {
   "slug": "maximin-minimax",
@@ -2130,6 +2196,12 @@
   "definition": "Concepto de Jonathan Baron: buscar activamente evidencia y opiniones contrarias a las propias, y considerar el cambio de opinión como fortaleza, no debilidad."
  },
  {
+  "slug": "mentoria",
+  "term": "Mentoría",
+  "english": "Mentoring",
+  "definition": "Relación en la que una persona con más experiencia guía a otra en lo técnico o en su carrera. Para el mentor es una primera práctica de gestión: escuchar, explicar, calibrar la ayuda y hacer conexiones."
+ },
+ {
   "slug": "mercado-de-prediccion",
   "term": "Mercado de predicción",
   "english": "Prediction market",
@@ -2158,6 +2230,18 @@
   "term": "Método minimax",
   "english": "Minimax method",
   "definition": "Forma de resolver juegos de suma cero: un jugador maximiza su peor pago posible (maximin) y el otro minimiza el máximo que puede perder (minimax). Si ambos valores coinciden hay un punto de silla, que es el equilibrio."
+ },
+ {
+  "slug": "metricas-de-entrega",
+  "term": "Métricas de entrega",
+  "english": "Delivery metrics",
+  "definition": "Indicadores simples de la salud de un equipo de desarrollo, como la frecuencia de despliegues, la frecuencia de integración de código y la frecuencia de incidentes."
+ },
+ {
+  "slug": "microgestion",
+  "term": "Microgestión",
+  "english": "Micromanagement",
+  "definition": "Control excesivo del gerente sobre los detalles del trabajo de su equipo. Reduce la autonomía y la motivación; se evita con estándares claros, revisando datos antes que personas y ajustando la supervisión a cada etapa."
  },
  {
   "slug": "miopia-estrategica",
@@ -2590,6 +2674,12 @@
   "term": "Pie en la puerta",
   "english": "Foot-in-the-door technique",
   "definition": "Técnica de obtener primero un sí a algo pequeño para luego conseguir un sí a algo mucho mayor y relacionado, apoyándose en la nueva imagen que la persona tiene de sí."
+ },
+ {
+  "slug": "plan-de-mejora",
+  "term": "Plan de mejora del desempeño",
+  "english": "Performance improvement plan",
+  "definition": "Acuerdo formal con metas concretas y plazos para que una persona con bajo rendimiento mejore. Debe usarse pronto y con claridad, no como trámite previo al despido."
  },
  {
   "slug": "pluralidad",
@@ -3101,6 +3191,30 @@
   "term": "Retorno de una tragamonedas",
   "english": "payback ratio",
   "definition": "Fracción de cada dólar apostado que la máquina devuelve en premios."
+ },
+ {
+  "slug": "retroalimentacion",
+  "term": "Retroalimentación",
+  "english": "Feedback",
+  "definition": "Información sobre el trabajo o la conducta de alguien, dada para que pueda mejorar. Es más útil cuando es frecuente, concreta y oportuna, no solo en la evaluación anual."
+ },
+ {
+  "slug": "retrospectiva",
+  "term": "Retrospectiva",
+  "english": "Retrospective",
+  "definition": "Reunión del equipo para revisar un proyecto o periodo de trabajo: qué salió bien, qué salió mal y qué cambiar. Sirve también para los procesos del día a día."
+ },
+ {
+  "slug": "reuniones-skip-level",
+  "term": "Reuniones skip-level",
+  "english": "Skip-level meetings",
+  "definition": "Reuniones de un gerente con las personas que reportan a sus gerentes directos, para obtener información de primera mano sin socavar la autoridad del gerente intermedio."
+ },
+ {
+  "slug": "reuniones-uno-a-uno",
+  "term": "Reuniones uno a uno",
+  "english": "One-on-one meetings",
+  "definition": "Reuniones regulares a solas entre un gerente y cada persona de su equipo para crear relación, tratar problemas antes de que crezcan, dar retroalimentación y hablar de carrera. No deben ser solo reportes de estado."
  },
  {
   "slug": "revision-de-creencias",

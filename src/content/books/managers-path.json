@@ -1,0 +1,1441 @@
+{
+ "slug": "managers-path",
+ "title": "The Manager's Path",
+ "titleEs": "El camino del gerente",
+ "author": "Camille Fournier",
+ "year": 2017,
+ "intro": "Una guía escrita por una ex CTO que recorre cada etapa del liderazgo en ingeniería: ser mentor, líder técnico, gerente de personas, gerente de equipos, gerente de gerentes, VP o CTO, y cómo construir cultura.",
+ "whyItMatters": "Es el manual de tu transición profesional: describe exactamente qué se espera en cada paso y cómo hacerlo bien.",
+ "level": 5,
+ "order": 19,
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Introducción: un mapa de la carrera de gestión técnica",
+   "lede": "Camille Fournier cuenta que en 2011 dejó una gran empresa donde trabajaba en sistemas distribuidos para unirse a Rent the Runway, una startup pequeña, y que allí terminó llegando a directora de tecnología (CTO). Aprendió a gestionar sobre la marcha, cometiendo errores. Escribió el libro como el mapa que le habría gustado tener: un recorrido por cada nivel de la gestión técnica, desde ser gestionado y mentorizar, pasando por líder técnico y gerente, hasta dirigir organizaciones enteras.",
+   "centralIdea": "La gestión técnica es una carrera con etapas distintas, cada una con habilidades propias; entender qué exige cada nivel ayuda a crecer sin repetir los errores más comunes.",
+   "centralNote": "El libro intercala secciones recurrentes como «Pregúntale al CTO», que tratan problemas específicos de cada nivel.",
+   "simple": [
+    "Muchos ingenieros pasan a dirigir sin que nadie les explique qué cambia. Fournier ofrece un mapa: qué se espera en cada etapa y cómo hacerlo bien.",
+    "Va desde lo más básico (cómo ser un buen dirigido) hasta lo más alto (cómo crear la cultura de toda un área)."
+   ],
+   "rules": [
+    {
+     "label": "El recorrido",
+     "text": "Gestión 101 (ser gestionado), mentorizar, líder técnico, gestionar personas, gestionar un equipo, gestionar varios equipos, gestionar gerentes, las grandes ligas (dirección sénior) y construir cultura.",
+     "note": "Cada capítulo corresponde a un nivel."
+    },
+    {
+     "label": "Para quién",
+     "text": "Para quien quiere ser buen gerente, para quien ya lo es y quiere crecer, y para quien quiere entender qué hace su propio gerente.",
+     "note": "También útil para quien decide no ser gerente."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "De ingeniera a CTO sin manual",
+     "story": "Fournier venía de trabajar en sistemas distribuidos a gran escala. En Rent the Runway pasó a un equipo pequeño centrado en entregar rápido. A medida que la empresa creció, fue asumiendo roles de gestión cada vez mayores hasta ser CTO. En el camino descubrió que casi nadie le había enseñado lo que significaba gestionar: tuvo que aprender por prueba y error, con buenos y malos ejemplos.",
+     "simple": "Aprendió a dirigir equivocándose, y escribió el libro para que otros no tengan que hacerlo así.",
+     "lesson": "La gestión es una habilidad que se aprende, no un premio que viene con el ascenso.",
+     "life": "Si aspiras a ser tech lead, empieza a aprender gestión antes de tener el título: observa a buenos gerentes y pregúntales cómo deciden.",
+     "crossRef": "Five Dysfunctions: construir equipos."
+    },
+    {
+     "title": "Cada nivel es un trabajo distinto",
+     "story": "Fournier organiza el libro por niveles porque cada uno cambia el trabajo. Mentorizar a un practicante no es lo mismo que liderar técnicamente un equipo; gestionar personas no es lo mismo que gestionar un equipo; gestionar gerentes exige habilidades que un gerente de primera línea todavía no tiene. Un error común es pensar que lo que te hizo exitoso en un nivel te hará exitoso en el siguiente.",
+     "simple": "Lo que te funcionó en un puesto no basta en el siguiente: cada nivel pide cosas nuevas.",
+     "lesson": "Crecer en la gestión exige soltar habilidades viejas y aprender nuevas en cada nivel.",
+     "life": "Cuando pases a tech lead, pregúntate qué dejarás de hacer (escribir todo el código) y qué nuevo tendrás que aprender (planificar, comunicar).",
+     "diagram": {
+      "type": "table",
+      "caption": "Los niveles del libro",
+      "headers": [
+       "Capítulo",
+       "Nivel",
+       "Foco principal"
+      ],
+      "rows": [
+       [
+        "1",
+        "Ser gestionado",
+        "Aprovechar a tu gerente"
+       ],
+       [
+        "2",
+        "Mentor",
+        "Guiar a una persona"
+       ],
+       [
+        "3",
+        "Líder técnico",
+        "Equilibrar código y equipo"
+       ],
+       [
+        "4",
+        "Gerente de personas",
+        "Uno a uno, retroalimentación, carreras"
+       ],
+       [
+        "5",
+        "Gerente de equipo",
+        "Salud y entrega del equipo"
+       ],
+       [
+        "6",
+        "Varios equipos",
+        "Prioridades y tiempo"
+       ],
+       [
+        "7",
+        "Gerente de gerentes",
+        "Responsabilidad sin control directo"
+       ],
+       [
+        "8",
+        "Dirección sénior",
+        "Estrategia y organización"
+       ],
+       [
+        "9",
+        "Cultura",
+        "Valores y estructura del área"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Pregúntale al CTO",
+     "story": "A lo largo del libro aparecen secciones breves llamadas «Pregúntale al CTO», en las que Fournier responde preguntas típicas de cada nivel: cómo manejar a un gerente ausente, si un líder técnico debe seguir programando, cómo despedir a alguien, qué hacer cuando un equipo se atasca. Son consejos prácticos basados en su experiencia.",
+     "simple": "El libro incluye respuestas a preguntas reales que se hacen los gerentes en cada etapa.",
+     "lesson": "Los problemas de gestión son recurrentes y tienen respuestas aprendidas.",
+     "life": "Lleva tu propia lista de «preguntas al CTO»: dudas que te surgen y respuestas que vas encontrando con mentores."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Aprende gestión antes del título",
+     "text": "Observa y pregunta a buenos gerentes."
+    },
+    {
+     "title": "Suelta lo viejo",
+     "text": "Cada nivel exige habilidades nuevas."
+    },
+    {
+     "title": "Lleva un registro",
+     "text": "Tus dudas y respuestas de gestión."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Mapa",
+     "text": "La gestión técnica tiene etapas."
+    },
+    {
+     "title": "Aprendizaje",
+     "text": "Gestionar se aprende."
+    },
+    {
+     "title": "Niveles",
+     "text": "Cada uno es un trabajo distinto."
+    }
+   ],
+   "keyTerms": [
+    "gestion-tecnica",
+    "lider-tecnico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "Gestión 101: qué esperar de un gerente y cómo ser gestionado",
+   "lede": "Antes de gestionar, todos somos gestionados, y esa experiencia es la base de cómo gestionaremos. Fournier describe lo mínimo que se debe esperar de un gerente: reuniones uno a uno, retroalimentación y orientación, y apoyo en la formación y la carrera. Luego explica cómo ser un buen gestionado: pensar en lo que quieres, hacerte responsable de ti mismo, darle un respiro a tu gerente y elegir bien a tus gerentes. Ser gestionado bien es la primera lección para gestionar bien.",
+   "centralIdea": "Un buen gerente ofrece reuniones uno a uno, retroalimentación frecuente y apoyo para crecer; pero tú eres responsable de tu propia carrera, y aprender a ser gestionado es el primer paso para aprender a gestionar.",
+   "centralNote": "Lo único peor que recibir retroalimentación sobre tu conducta es no recibirla, o recibirla solo en la evaluación anual.",
+   "simple": [
+    "Tu jefe debe reunirse contigo, decirte cómo vas y ayudarte a crecer. Pero si esperas que él decida todo sobre tu carrera, te quedarás estancado.",
+    "Fournier enseña qué pedirle a un jefe y qué te toca a ti."
+   ],
+   "rules": [
+    {
+     "label": "Qué esperar de un gerente",
+     "text": "1) Reuniones uno a uno regulares. 2) Retroalimentación y orientación sobre tu trabajo y conducta. 3) Apoyo en formación y crecimiento profesional.",
+     "note": "Es el mínimo de un buen gerente."
+    },
+    {
+     "label": "Cómo ser gestionado",
+     "text": "Piensa en lo que quieres; eres responsable de ti mismo; dale un respiro a tu gerente; elige bien a tus gerentes.",
+     "note": "El gerente no puede adivinar lo que necesitas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Buenos y malos gerentes",
+     "story": "Fournier pregunta si alguna vez tuviste un buen gerente y si sabrías describirlo. Hay gerentes negligentes que te ignoran, evitan reunirse y nunca dan retroalimentación hasta que de repente dicen que no cumples. Hay microgerentes que controlan cada detalle. Y hay buenos gerentes que te enseñan, te dan retroalimentación valiosa y te ayudan a crecer. La experiencia de ser gestionado es la base sobre la que construirás tu propio estilo.",
+     "simple": "Has visto jefes buenos y malos; de ambos aprendes cómo serás tú.",
+     "lesson": "Observar conscientemente a tus gerentes es tu primera escuela de gestión.",
+     "life": "Anota qué hace bien y qué hace mal tu jefe actual. Esa lista será tu guía cuando lideres."
+    },
+    {
+     "title": "Las reuniones uno a uno",
+     "story": "Las reuniones uno a uno con tu gerente son esenciales para una buena relación de trabajo. Sirven para crear una conexión humana, hablar de temas que no caben en las reuniones de grupo, plantear problemas antes de que crezcan y hablar de tu carrera. No deberían ser solo reportes de estado. Si tu gerente las cancela siempre o las usa solo para revisar tareas, pierdes un canal clave.",
+     "simple": "Tu reunión a solas con el jefe es para hablar de lo que importa, no solo para reportar tareas.",
+     "lesson": "Las reuniones uno a uno son el espacio principal de la relación con el gerente.",
+     "life": "Prepara una agenda breve para cada reunión uno a uno: un problema, una idea y una pregunta sobre tu crecimiento.",
+     "crossRef": "Supercommunicators: preguntas profundas en las conversaciones uno a uno."
+    },
+    {
+     "title": "Retroalimentación y orientación",
+     "story": "Lo segundo que debes esperar es retroalimentación, incluida la que se refiere a tu conducta, no solo a tu código. Puede ser incómoda, sobre todo al principio de la carrera. Pero es mucho peor no recibirla o recibirla solo en la evaluación anual. Fournier recomienda llevar registro de la retroalimentación, buena y mala, y usarla al escribir tu autoevaluación. También debes esperar que tu gerente te ayude a entender cómo funciona la empresa y te dé orientación sobre la política interna.",
+     "simple": "Pide que te digan cómo vas seguido, aunque duela, y anótalo.",
+     "lesson": "La retroalimentación frecuente evita sorpresas y acelera el crecimiento.",
+     "life": "Pide a tu jefe una cosa concreta que podrías mejorar cada mes. Anótala y muestra avances."
+    },
+    {
+     "title": "Formación y carrera",
+     "story": "Un buen gerente te ayuda a encontrar oportunidades de formación, a asumir proyectos que te hagan crecer y a avanzar en tu carrera. Pero Fournier advierte que no debes esperar que tu gerente lo haga todo: tiene muchas personas a su cargo y no puede adivinar tus aspiraciones. Si quieres ser líder técnico o gerente, díselo y pide oportunidades concretas para practicar.",
+     "simple": "Tu jefe puede abrirte puertas, pero tú tienes que decirle a cuáles quieres entrar.",
+     "lesson": "El desarrollo profesional es una responsabilidad compartida, y la iniciativa es tuya.",
+     "life": "Dile explícitamente a tu jefe que quieres ser tech lead y pide un proyecto pequeño para liderar."
+    },
+    {
+     "title": "Cómo ser un buen gestionado",
+     "story": "Fournier da cuatro consejos. Dedica tiempo a pensar qué quieres: qué te gusta, qué quieres aprender, a dónde quieres llegar. Eres responsable de ti mismo: tu carrera, tu aprendizaje y tu felicidad no dependen solo del gerente. Dale un respiro a tu gerente: es humano, tiene presiones y no lo sabe todo. Y elige bien a tus gerentes: al cambiar de trabajo, un buen gerente puede valer más que un buen salario o una empresa famosa, porque determina cuánto aprenderás.",
+     "simple": "Sabe lo que quieres, hazte cargo de ti, ten paciencia con tu jefe y elige bien con quién trabajas.",
+     "lesson": "Ser un buen gestionado es una habilidad activa que prepara para gestionar.",
+     "life": "En tu próxima búsqueda de empleo, entrevista a tu futuro jefe tanto como él te entrevista a ti.",
+     "diagram": {
+      "type": "table",
+      "caption": "Qué esperar del gerente y qué te toca a ti",
+      "headers": [
+       "Del gerente",
+       "De ti"
+      ],
+      "rows": [
+       [
+        "Reuniones uno a uno regulares",
+        "Llegar con temas y preguntas"
+       ],
+       [
+        "Retroalimentación frecuente",
+        "Pedirla, registrarla y actuar"
+       ],
+       [
+        "Apoyo para crecer",
+        "Decir qué quieres y buscar oportunidades"
+       ],
+       [
+        "Orientación sobre la empresa",
+        "Darle un respiro y entender sus presiones"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Observa a tus jefes",
+     "text": "Aprende de lo bueno y lo malo."
+    },
+    {
+     "title": "Prepara tus uno a uno",
+     "text": "Problema, idea y pregunta de carrera."
+    },
+    {
+     "title": "Pide retroalimentación",
+     "text": "Seguido y por escrito."
+    },
+    {
+     "title": "Di lo que quieres",
+     "text": "Tu jefe no adivina."
+    },
+    {
+     "title": "Elige a tu jefe",
+     "text": "Pesa más que el salario."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Base",
+     "text": "Ser gestionado enseña a gestionar."
+    },
+    {
+     "title": "Uno a uno",
+     "text": "El canal clave con el gerente."
+    },
+    {
+     "title": "Retroalimentación",
+     "text": "Peor es no recibirla."
+    },
+    {
+     "title": "Responsabilidad",
+     "text": "Tu carrera es tuya."
+    }
+   ],
+   "keyTerms": [
+    "reuniones-uno-a-uno",
+    "retroalimentacion",
+    "gestion-tecnica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Mentoría: el primer acto de gestión",
+   "lede": "Para muchos ingenieros, el primer acto de gestionar personas es informal: por azar, les toca mentorizar a alguien. Fournier explica por qué la mentoría importa para los nuevos y para el mentor, cómo mentorizar a un practicante y a una nueva incorporación, la diferencia entre mentoría técnica y de carrera, y qué deben hacer los gerentes de los mentores. Las claves: escuchar con atención, comunicar con claridad, calibrar la respuesta, ser curioso y hacer conexiones.",
+   "centralIdea": "Mentorizar es practicar en pequeño las habilidades de gestión (escuchar, explicar, calibrar y conectar a la persona con otros), y beneficia tanto al mentorizado como al mentor y a la organización.",
+   "centralNote": "Para los gerentes de mentores: la mentoría es trabajo real; hay que reconocerla y darle tiempo, no tratarla como un favor extra.",
+   "simple": [
+    "Cuando te asignan un practicante, no solo le enseñas: aprendes a explicar, a escuchar y a tener paciencia. Es tu primera práctica como líder.",
+    "Fournier da consejos para que esa primera experiencia salga bien para ambos."
+   ],
+   "rules": [
+    {
+     "label": "Mentorizar a un practicante",
+     "text": "Prepara un proyecto concreto; escucha con atención; comunica con claridad; calibra tu respuesta según su nivel.",
+     "note": "Que se sienta libre de preguntar sin presión."
+    },
+    {
+     "label": "Mentorizar a una nueva incorporación",
+     "text": "Ayúdala a entender el sistema, la cultura y a las personas; actualiza la documentación con sus preguntas; preséntala a otros.",
+     "note": "Los nuevos ven con ojos frescos lo que no funciona."
+    },
+    {
+     "label": "Claves del mentor",
+     "text": "Sé curioso y abierto; escucha y habla su idioma; haz conexiones con otras personas.",
+     "note": "No se trata de mostrar cuánto sabes."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Por qué importa la mentoría",
+     "story": "Los nuevos miembros de un equipo, sobre todo los jóvenes, necesitan a alguien que les explique cómo funciona todo: el código, las herramientas, las normas no escritas. Un buen mentor acelera su productividad y su sentido de pertenencia. Para el mentor, es la primera práctica de habilidades de gestión: enseñar, escuchar, dar retroalimentación. Y para la organización, es una forma de transmitir la cultura y detectar futuros líderes.",
+     "simple": "El mentor ayuda al nuevo a arrancar y, de paso, aprende a liderar.",
+     "lesson": "La mentoría beneficia al mentorizado, al mentor y a la organización.",
+     "life": "Si quieres ser tech lead, ofrécete a mentorizar al próximo practicante o persona nueva de tu equipo.",
+     "crossRef": "Five Dysfunctions: confianza desde el inicio."
+    },
+    {
+     "title": "Mentorizar a un practicante",
+     "story": "Fournier da consejos concretos. Prepara un proyecto antes de que llegue el practicante, con un alcance razonable y algo que se pueda terminar. Que no sienta presión excesiva. Escucha con atención: los practicantes a menudo no saben cómo preguntar, y sus preguntas revelan dónde están perdidos. Comunica con claridad, porque lo que es obvio para ti no lo es para él. Y calibra tu respuesta: no le des toda la solución ni lo dejes perdido demasiado tiempo.",
+     "simple": "Ten listo un proyecto, escucha bien, explica claro y no le resuelvas todo ni lo abandones.",
+     "lesson": "Mentorizar bien exige preparación y calibrar cuánta ayuda dar.",
+     "life": "Antes de que llegue alguien nuevo, prepara una tarea pequeña con resultado visible para su primera semana."
+    },
+    {
+     "title": "Mentorizar a una nueva incorporación",
+     "story": "Con alguien recién contratado, el mentor lo ayuda a entender el sistema, los procesos y a las personas. Fournier sugiere usar sus preguntas para mejorar la documentación: cada duda de un nuevo es una señal de algo que no está claro. Los nuevos tienen ojos frescos y ven problemas que el equipo ya no nota. El mentor también debe presentarle a personas clave de otros equipos, porque conocer a la gente es tan importante como conocer el código.",
+     "simple": "Las preguntas del nuevo muestran qué falta documentar, y presentarlo a otros le ayuda más que cualquier manual.",
+     "lesson": "La incorporación de personas nuevas es una oportunidad para mejorar el equipo.",
+     "life": "Pide a cada persona nueva que anote todo lo que le confundió en su primer mes. Úsalo para mejorar la guía de inicio."
+    },
+    {
+     "title": "Mentoría técnica y de carrera",
+     "story": "Hay mentorías técnicas, centradas en habilidades concretas, y de carrera, centradas en el crecimiento profesional. En ambas, el mentorizado debe saber qué quiere obtener y llegar preparado; el mentor debe ser claro sobre su disponibilidad y lo que puede ofrecer. Fournier recomienda a los mentorizados no esperar que el mentor resuelva todo: deben hacer preguntas concretas y respetar su tiempo.",
+     "simple": "Si tienes un mentor, llega con preguntas concretas y respeta su tiempo.",
+     "lesson": "Una buena mentoría tiene objetivos claros por ambas partes.",
+     "life": "Busca un mentor de carrera fuera de tu equipo (por ejemplo, un tech lead de otra área) y prepara tres preguntas para cada encuentro.",
+     "diagram": {
+      "type": "table",
+      "caption": "Responsabilidades en una mentoría",
+      "headers": [
+       "Mentor",
+       "Mentorizado"
+      ],
+      "rows": [
+       [
+        "Ser claro sobre su disponibilidad",
+        "Saber qué quiere aprender"
+       ],
+       [
+        "Escuchar y calibrar la ayuda",
+        "Llegar con preguntas concretas"
+       ],
+       [
+        "Hacer conexiones con otras personas",
+        "Respetar el tiempo del mentor"
+       ],
+       [
+        "Dar retroalimentación honesta",
+        "Actuar sobre lo aprendido"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Ser curioso y hacer conexiones",
+     "story": "Fournier cierra con claves para el mentor. Sé curioso y de mente abierta: el mentorizado puede enseñarte cosas, y sus preguntas pueden revelar supuestos tuyos que no se sostienen. Escucha y habla su idioma: adapta tu explicación a su nivel y su forma de pensar. Y haz conexiones: un gran valor del mentor es presentar al mentorizado a otras personas que pueden ayudarle. Para los gerentes de mentores: reconozcan ese trabajo y denle tiempo, porque es real.",
+     "simple": "Aprende tú también, explica a su manera y preséntale a otras personas.",
+     "lesson": "El mejor mentor aprende, adapta su lenguaje y amplía la red del mentorizado.",
+     "life": "Si tienes mentores en tu equipo, inclúyelo en sus objetivos y reconócelo en su evaluación."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Ofrécete a mentorizar",
+     "text": "Es la primera práctica de liderazgo."
+    },
+    {
+     "title": "Prepara el primer proyecto",
+     "text": "Pequeño, concreto y terminable."
+    },
+    {
+     "title": "Calibra la ayuda",
+     "text": "Ni resolver todo ni abandonar."
+    },
+    {
+     "title": "Usa sus preguntas",
+     "text": "Mejora la documentación con ellas."
+    },
+    {
+     "title": "Reconoce a los mentores",
+     "text": "Es trabajo real."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Primer paso",
+     "text": "Mentorizar es gestionar en pequeño."
+    },
+    {
+     "title": "Escucha",
+     "text": "Las preguntas revelan dónde está perdido."
+    },
+    {
+     "title": "Ojos frescos",
+     "text": "Los nuevos ven lo que ya no vemos."
+    },
+    {
+     "title": "Conexiones",
+     "text": "Presentar a otros vale mucho."
+    }
+   ],
+   "keyTerms": [
+    "mentoria",
+    "gestion-tecnica",
+    "retroalimentacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Líder técnico: el arte del equilibrio",
+   "lede": "El capítulo más importante para quien quiere ser tech lead. Fournier cuenta que la ascendieron a líder técnico casi por sorpresa, y que el gran truco que todos los buenos líderes técnicos conocen es estar dispuestos a apartarse del código para equilibrar sus compromisos técnicos con lo que necesita el equipo. Describe los tres roles del líder técnico (arquitecto y analista de negocio, planificador de proyectos, desarrollador y líder de equipo), cómo gestionar un proyecto, la decisión de si convertirse en gerente y cómo ser un gran líder técnico.",
+   "centralIdea": "Ser líder técnico es aprender a equilibrar: dejar de depender solo de tus habilidades técnicas para planificar, coordinar, comunicar y decidir por el bien del equipo, sin abandonar del todo el trabajo técnico.",
+   "centralNote": "El líder técnico alterna entre el horario del creador (bloques largos para programar) y el horario del gerente (reuniones y coordinación), y debe dominar su tiempo para tener autonomía.",
+   "simple": [
+    "Si eres el mejor programador del equipo y te nombran líder, tu trabajo ya no es escribir el mejor código: es lograr que el equipo entregue bien. Eso significa programar menos y planificar, explicar y decidir más.",
+    "Fournier explica cómo hacerlo sin perder tu base técnica."
+   ],
+   "rules": [
+    {
+     "label": "Los tres roles",
+     "text": "1) Arquitecto de sistemas y analista de negocio: entender la arquitectura y los requisitos. 2) Planificador de proyectos: dividir el trabajo y ordenar las tareas. 3) Desarrollador y líder de equipo: escribir código y ayudar a los demás a avanzar.",
+     "note": "El peso de cada rol cambia según el proyecto."
+    },
+    {
+     "label": "Gestionar un proyecto",
+     "text": "1) Divide el trabajo en piezas cada vez más pequeñas. 2) Insiste en los detalles y las incógnitas aunque sea tedioso. 3) Ejecuta y ajusta el plan según avanzas; recalcula cuando cambie algo.",
+     "note": "Gestionar proyectos es gestionar la incertidumbre."
+    },
+    {
+     "label": "Cómo ser un gran líder técnico",
+     "text": "Entiende la arquitectura; sé un jugador de equipo; lidera las decisiones técnicas; comunica.",
+     "note": "Las cuatro claves del capítulo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El truco: apartarse del código",
+     "story": "Fournier dice que tener habilidad técnica y madurez no sirve de nada si no aprendes el gran truco del líder técnico: estar dispuesto a apartarte del código y equilibrar tus compromisos técnicos con el trabajo que necesita todo el equipo. Tienes que dejar de depender solo de tus viejas habilidades y aprender nuevas. Es incómodo, porque los humanos preferimos lo que ya dominamos. Algunos días estarás en horario de creador y otros en horario de gerente; con prueba y error, aprenderás a equilibrarlos.",
+     "simple": "El líder técnico tiene que programar menos y ayudar más al equipo, aunque le guste más programar.",
+     "lesson": "El equilibrio entre lo técnico y la coordinación es el desafío central del líder técnico.",
+     "life": "Reserva bloques de tiempo para programar (horario de creador) y otros para reuniones y revisiones (horario de gerente). No mezcles los dos todo el día.",
+     "crossRef": "Good Strategy Bad Strategy: concentrar los recursos."
+    },
+    {
+     "title": "Los tres roles del líder técnico",
+     "story": "Como arquitecto de sistemas y analista de negocio, el líder técnico entiende la arquitectura lo suficiente para tomar decisiones y traduce los requisitos de negocio en soluciones técnicas. Como planificador de proyectos, divide el trabajo y decide el orden. Como desarrollador y líder de equipo, sigue escribiendo código, pero sobre todo ayuda a que los demás avancen: revisa, desbloquea, enseña. La proporción entre los tres cambia según el proyecto y el equipo.",
+     "simple": "Diseña, planifica y programa, pero sobre todo ayuda a que el equipo avance.",
+     "lesson": "El líder técnico combina tres roles y debe ajustar su peso según la situación.",
+     "life": "Al empezar un proyecto, decide qué porcentaje de tu tiempo irá a arquitectura, a planificación y a código. Revísalo cada dos semanas.",
+     "diagram": {
+      "type": "table",
+      "caption": "Los tres roles del líder técnico",
+      "headers": [
+       "Rol",
+       "Qué hace",
+       "Ejemplo"
+      ],
+      "rows": [
+       [
+        "Arquitecto y analista de negocio",
+        "Entiende el sistema y traduce requisitos",
+        "Decide cómo integrar el nuevo módulo de pagos"
+       ],
+       [
+        "Planificador de proyectos",
+        "Divide el trabajo y ordena las tareas",
+        "Arma el plan del rediseño de facturación"
+       ],
+       [
+        "Desarrollador y líder de equipo",
+        "Programa y ayuda a los demás a avanzar",
+        "Revisa código y desbloquea a un compañero"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Gestionar un proyecto",
+     "story": "Gestionar un proyecto es dividir un objetivo complejo en piezas pequeñas, ordenarlas, identificar qué puede hacerse en paralelo y qué en secuencia, y descubrir las incógnitas que podrían retrasarlo o hacerlo fracasar. Fournier propone: dividir el trabajo, empezando por las piezas grandes y descomponiéndolas, pidiendo ayuda a quien conoce cada parte; insistir en los detalles y las incógnitas aunque sea tedioso, porque ahí está el valor; y ejecutar el plan ajustándolo a medida que se aprende, recalculando cuando algo cambia.",
+     "simple": "Divide el trabajo, no te rindas ante los detalles aburridos y ajusta el plan mientras avanzas.",
+     "lesson": "La planificación es gestión de la incertidumbre: lo valioso es descubrir lo desconocido temprano.",
+     "life": "En tu próximo proyecto, haz una lista explícita de «cosas que no sabemos». Cada semana, reduce esa lista.",
+     "crossRef": "Superforecasting, cap. 5: descomponer problemas."
+    },
+    {
+     "title": "¿Convertirse en gerente?",
+     "story": "Fournier compara la vida imaginada y la real de un colaborador individual sénior y de un gerente. Muchos imaginan que el ingeniero sénior pasa el día resolviendo problemas fascinantes, y que el gerente tiene poder y control. En la realidad, el ingeniero sénior también coordina, escribe documentos y participa en muchas reuniones; y el gerente pasa el día en conversaciones, resolviendo problemas de personas y con menos control del que creía. La decisión debe basarse en qué tipo de trabajo te da energía, no en el estatus.",
+     "simple": "Ni el ingeniero sénior solo programa, ni el gerente manda: elige según lo que te gusta hacer cada día.",
+     "lesson": "La decisión entre la vía técnica y la de gestión debe basarse en el trabajo real de cada una.",
+     "life": "Antes de decidir tu camino, pasa un mes observando el día real de un ingeniero sénior y de un gerente en tu empresa."
+    },
+    {
+     "title": "Cómo ser un gran líder técnico",
+     "story": "Fournier resume cuatro claves. Entiende la arquitectura: conoce el sistema lo bastante bien para ver el panorama completo y las consecuencias de cada cambio. Sé un jugador de equipo: no te quedes con los problemas más interesantes; reparte trabajo y ayuda en lo que haga falta, incluso tareas aburridas. Lidera las decisiones técnicas: no tomes todas las decisiones tú solo, pero asegúrate de que se tomen, involucrando al equipo. Y comunica: escribe, explica y mantén informados a los demás, dentro y fuera del equipo.",
+     "simple": "Conoce el sistema, comparte el trabajo bueno, asegura que se decida y comunica mucho.",
+     "lesson": "El gran líder técnico se mide por el éxito del equipo, no por su propio código.",
+     "life": "Esta semana, delega una tarea interesante que habrías hecho tú y dedica ese tiempo a explicar al equipo una decisión técnica pendiente.",
+     "crossRef": "Five Dysfunctions: compromiso y decisiones claras."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Equilibra creador y gerente",
+     "text": "Bloques separados para programar y coordinar."
+    },
+    {
+     "title": "Haz explícitas las incógnitas",
+     "text": "Redúcelas cada semana."
+    },
+    {
+     "title": "Reparte lo interesante",
+     "text": "No te quedes con lo mejor."
+    },
+    {
+     "title": "Asegura que se decida",
+     "text": "Involucra al equipo, pero cierra decisiones."
+    },
+    {
+     "title": "Comunica",
+     "text": "Dentro y fuera del equipo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Equilibrio",
+     "text": "El desafío central del líder técnico."
+    },
+    {
+     "title": "Tres roles",
+     "text": "Arquitecto, planificador y facilitador."
+    },
+    {
+     "title": "Incertidumbre",
+     "text": "Planificar es descubrir lo desconocido."
+    },
+    {
+     "title": "Equipo",
+     "text": "Tu éxito es el del equipo."
+    }
+   ],
+   "keyTerms": [
+    "lider-tecnico",
+    "horario-creador-vs-gerente",
+    "gestion-de-proyectos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Gestionar personas: uno a uno, delegar, retroalimentar y desarrollar carreras",
+   "lede": "Los gerentes nuevos suelen ver el puesto como un ascenso que les da autoridad técnica; esa es la mejor forma de seguir siendo gerentes junior. Gestionar personas es otra cosa: empezar bien cada relación, construir confianza, mantener reuniones uno a uno útiles, delegar sin microgestionar, crear una cultura de retroalimentación continua, escribir buenas evaluaciones, desarrollar carreras y enfrentar a tiempo el bajo rendimiento.",
+   "centralIdea": "Gestionar personas es construir relaciones de confianza en las que cada persona sabe qué se espera, recibe retroalimentación constante, tiene autonomía según su nivel y ve un camino para crecer; los problemas de rendimiento se enfrentan pronto, no se esconden.",
+   "centralNote": "Un gerente nuevo que se ve a sí mismo como el ingeniero más sénior del equipo, y no como alguien al servicio de su gente, se queda estancado.",
+   "simple": [
+    "Cuando te toca dirigir a alguien, tu trabajo no es ser el que más sabe, sino ayudarle a dar lo mejor: conocerlo, decirle cómo va, dejarle espacio y ayudarle a crecer.",
+    "Fournier da herramientas concretas para cada una de esas tareas."
+   ],
+   "rules": [
+    {
+     "label": "Empezar bien con alguien nuevo",
+     "text": "Construye confianza y relación; pídele que actualice la documentación de incorporación; comunica tu estilo y tus expectativas; pídele retroalimentación sobre ti.",
+     "note": "Un plan de 30, 60 y 90 días ayuda a fijar expectativas."
+    },
+    {
+     "label": "Estilos de uno a uno",
+     "text": "Lista de tareas, puesta al día, reunión de retroalimentación, reporte de avance y conocerse. Conviene mezclarlos según la persona y el momento.",
+     "note": "Evita que se vuelvan solo reportes de estado."
+    },
+    {
+     "label": "Evaluaciones de desempeño",
+     "text": "Empieza con tiempo; dedica espacio a logros y fortalezas; evita sorpresas grandes; agenda tiempo suficiente para conversarla.",
+     "note": "Nada en la evaluación debería ser una sorpresa."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Empezar bien cada relación",
+     "story": "Cuando una persona nueva empieza a reportarte, Fournier recomienda construir confianza desde el principio: conocerla, entender qué la motiva y cómo le gusta trabajar. Pídele que actualice la documentación de incorporación con lo que aprende, lo que la hace participar desde el primer día. Comunica con claridad tu estilo y tus expectativas. Y pídele retroalimentación sobre cómo la estás gestionando, para demostrar que valoras su opinión.",
+     "simple": "Conócela, dile cómo trabajas tú y pídele que te diga cómo lo estás haciendo.",
+     "lesson": "Las primeras semanas definen la relación de gestión.",
+     "life": "Con cada persona nueva, ten en la primera semana una conversación sobre cómo le gusta recibir retroalimentación y qué espera de ti.",
+     "crossRef": "Five Dysfunctions: historias personales."
+    },
+    {
+     "title": "Cinco estilos de reunión uno a uno",
+     "story": "Fournier describe varios estilos. La lista de tareas: repasar pendientes, útil pero insuficiente. La puesta al día: conversación libre sobre lo que pasa. La reunión de retroalimentación: dedicada a dar y recibir comentarios. El reporte de avance: revisar el progreso de proyectos. Y la de conocerse: hablar de la persona, su vida y sus metas. Recomienda mezclarlos según la persona: algunos prefieren estructura, otros conversación. Lo importante es que la reunión sirva a la persona, no solo al gerente.",
+     "simple": "No todas las reuniones uno a uno son iguales: a veces revisas tareas, a veces das retroalimentación, a veces solo conversas.",
+     "lesson": "Adaptar el formato de las reuniones uno a uno a cada persona las hace útiles.",
+     "life": "Pregunta a cada persona de tu equipo qué formato de uno a uno le sirve más y varíalo cada mes.",
+     "diagram": {
+      "type": "table",
+      "caption": "Estilos de reunión uno a uno",
+      "headers": [
+       "Estilo",
+       "Para qué sirve",
+       "Riesgo"
+      ],
+      "rows": [
+       [
+        "Lista de tareas",
+        "Repasar pendientes",
+        "Volverse solo un reporte"
+       ],
+       [
+        "Puesta al día",
+        "Conversar lo que pasa",
+        "Falta de foco"
+       ],
+       [
+        "Retroalimentación",
+        "Dar y recibir comentarios",
+        "Incomodidad si es la única"
+       ],
+       [
+        "Reporte de avance",
+        "Revisar proyectos",
+        "Duplicar reuniones de equipo"
+       ],
+       [
+        "Conocerse",
+        "Entender metas y motivaciones",
+        "Parecer poco práctico"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Delegar sin microgestionar",
+     "story": "Fournier advierte contra la microgestión, que mata la autonomía y la motivación. Su consejo: usa las metas del equipo para decidir en qué meterte a fondo; revisa primero los sistemas (tableros, repositorios, tickets) antes de preguntar a las personas; ajusta tu nivel de detalle según la etapa del proyecto (más al inicio, menos cuando avanza bien); y establece estándares de código y sistemas para que la calidad no dependa de que revises todo. La autonomía crece con la confianza y la experiencia de cada persona.",
+     "simple": "No revises todo: fija estándares claros, mira los datos y deja trabajar a la gente.",
+     "lesson": "Delegar bien es dar autonomía con estándares claros y supervisar según la necesidad.",
+     "life": "Elige una decisión técnica que siempre tomas tú y delégala esta semana, con un estándar claro de qué esperas.",
+     "crossRef": "Dictator's Handbook: delegación y control."
+    },
+    {
+     "title": "Retroalimentación continua y evaluaciones",
+     "story": "Una cultura de retroalimentación continua significa dar comentarios pequeños y frecuentes, positivos y de mejora, en lugar de guardarlos para la evaluación anual. Así, la evaluación formal no trae sorpresas. Para escribirla bien: empieza con tiempo, recoge datos y opiniones de compañeros; dedica bastante espacio a los logros y fortalezas; no incluyas sorpresas grandes; y agenda tiempo suficiente para conversarla, no solo entregar un documento.",
+     "simple": "Di cómo va cada persona todo el tiempo; así la evaluación anual no sorprende a nadie.",
+     "lesson": "La retroalimentación frecuente hace que las evaluaciones sean justas y útiles.",
+     "life": "Cada semana, da a cada persona de tu equipo al menos un comentario concreto, positivo o de mejora."
+    },
+    {
+     "title": "Carreras y bajo rendimiento",
+     "story": "Un buen gerente cultiva carreras: entiende qué quiere cada persona, busca proyectos que la hagan crecer y la defiende para ascensos cuando corresponde. Al mismo tiempo, enfrenta el bajo rendimiento pronto. Fournier advierte que tolerar a alguien que no rinde daña a todo el equipo y a la propia persona. Hay que hablar con claridad, documentar, dar un plan de mejora con metas concretas y, si no mejora, actuar. Hacerlo rápido es más amable que dejar que la situación se pudra.",
+     "simple": "Ayuda a crecer a quien rinde y enfrenta pronto a quien no rinde; esperar es peor para todos.",
+     "lesson": "Desarrollar carreras y enfrentar el bajo rendimiento son dos caras de la misma responsabilidad.",
+     "life": "Si alguien de tu equipo no está rindiendo, ten esta semana una conversación clara y propón metas concretas para el próximo mes.",
+     "crossRef": "Five Dysfunctions, cap. 4: Mikey y la rendición de cuentas."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Empieza bien cada relación",
+     "text": "Expectativas claras desde la primera semana."
+    },
+    {
+     "title": "Varía los uno a uno",
+     "text": "Que sirvan a la persona."
+    },
+    {
+     "title": "Delega con estándares",
+     "text": "Sin microgestionar."
+    },
+    {
+     "title": "Retroalimenta cada semana",
+     "text": "Que la evaluación no sorprenda."
+    },
+    {
+     "title": "Enfrenta el bajo rendimiento pronto",
+     "text": "Esperar es peor."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Servicio",
+     "text": "Gestionar no es ser el más sénior."
+    },
+    {
+     "title": "Uno a uno",
+     "text": "Adaptados a cada persona."
+    },
+    {
+     "title": "Autonomía",
+     "text": "Con estándares claros."
+    },
+    {
+     "title": "Retroalimentación",
+     "text": "Continua, no anual."
+    },
+    {
+     "title": "Rendimiento",
+     "text": "Se enfrenta a tiempo."
+    }
+   ],
+   "keyTerms": [
+    "reuniones-uno-a-uno",
+    "retroalimentacion",
+    "microgestion",
+    "plan-de-mejora"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Gestionar un equipo: diagnosticar, decidir y proteger",
+   "lede": "Gestionar un equipo es más que gestionar a cada individuo: ahora eres responsable de la salud y la entrega del grupo. Fournier aborda cómo mantenerse técnico sin estorbar, cómo depurar equipos disfuncionales (no entregan, hay dramas, están agotados o no colaboran), cómo actuar de escudo sin aislar al equipo, cómo impulsar buenas decisiones, cómo manejar conflictos, cómo tratar a los «destructores de equipos» y algunas reglas prácticas de gestión de proyectos avanzada.",
+   "centralIdea": "El gerente de un equipo diagnostica sus disfunciones como un ingeniero depura un sistema, impulsa decisiones basadas en datos y revisión de resultados, maneja el conflicto de frente y no tolera a quienes destruyen el equipo, aunque sean brillantes.",
+   "centralNote": "El «brillante pero tóxico» (brilliant jerk) suele costar más de lo que aporta, porque degrada a todos los demás.",
+   "simple": [
+    "Si un equipo no entrega, no es solo un problema de cada persona: hay algo en el sistema del equipo que falla. El gerente debe encontrarlo como quien busca un error en el código.",
+    "Fournier da una lista de fallas comunes y qué hacer con cada una."
+   ],
+   "rules": [
+    {
+     "label": "Depurar equipos disfuncionales",
+     "text": "No entregan: revisa herramientas, procesos y prioridades. Dramas de personas: enfréntalos rápido. Agotamiento: reduce la carga y la deuda técnica. Problemas de colaboración: aclara objetivos y responsabilidades entre equipos.",
+     "note": "Diagnostica antes de actuar."
+    },
+    {
+     "label": "Impulsar buenas decisiones",
+     "text": "Crea una cultura basada en datos; ejercita tu sentido de producto; mira hacia el futuro; revisa el resultado de decisiones y proyectos; haz retrospectivas del trabajo diario.",
+     "note": "Las decisiones mejoran si se revisan."
+    },
+    {
+     "label": "Destructores de equipos",
+     "text": "El brillante tóxico, el que no se comunica y el que no respeta a los demás. Hay que enfrentarlos y, si no cambian, sacarlos.",
+     "note": "Su costo en el equipo supera su aporte individual."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Mantenerse técnico sin estorbar",
+     "story": "Al gestionar un equipo, el gerente tiene menos tiempo para programar. Fournier recomienda mantenerse lo bastante cerca del código para entender los sistemas, evaluar decisiones y detectar problemas, pero sin ponerse en el camino crítico: no tomes tareas urgentes que el equipo necesita, porque tus reuniones te impedirán terminarlas. Revisar código, escribir pequeñas mejoras o herramientas y participar en diseños son formas de seguir siendo técnico.",
+     "simple": "Sigue tocando código, pero no te quedes con las tareas que bloquean al equipo.",
+     "lesson": "El gerente técnico debe mantenerse actualizado sin convertirse en un cuello de botella.",
+     "life": "Si eres tech lead con muchas reuniones, toma tareas pequeñas y no urgentes, y deja las críticas a quien tenga tiempo de concentrarse."
+    },
+    {
+     "title": "Depurar un equipo disfuncional",
+     "story": "Fournier trata al equipo como un sistema que hay que depurar. Si no entrega, revisa si las herramientas de despliegue son lentas, si los procesos estorban o si las prioridades cambian todo el tiempo. Si hay dramas entre personas, enfréntalos pronto: dejarlos crecer contamina todo. Si el equipo está agotado por exceso de trabajo, reduce la carga, paga deuda técnica y protege tiempo. Si hay problemas de colaboración con otros equipos, aclara objetivos y responsabilidades.",
+     "simple": "Busca la causa del problema del equipo como buscarías un error en el código.",
+     "lesson": "Los problemas de equipo tienen causas sistémicas que se pueden diagnosticar.",
+     "life": "Si tu equipo entrega lento, mide cuánto tarda un cambio pequeño desde el código hasta producción. Ahí suele estar la primera pista.",
+     "diagram": {
+      "type": "table",
+      "caption": "Síntomas comunes y por dónde empezar",
+      "headers": [
+       "Síntoma",
+       "Causa probable",
+       "Primera acción"
+      ],
+      "rows": [
+       [
+        "No entregan",
+        "Herramientas lentas, prioridades cambiantes",
+        "Medir el ciclo de entrega y fijar prioridades"
+       ],
+       [
+        "Dramas de personas",
+        "Conflictos no tratados",
+        "Hablar pronto con los involucrados"
+       ],
+       [
+        "Agotamiento",
+        "Exceso de trabajo, deuda técnica",
+        "Reducir carga y reservar tiempo de mejora"
+       ],
+       [
+        "Problemas de colaboración",
+        "Objetivos y responsabilidades difusos",
+        "Aclarar quién decide qué entre equipos"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "El escudo",
+     "story": "Muchos gerentes creen que su trabajo es proteger al equipo de todo lo que viene de arriba: cambios, política, presión. Fournier advierte que un escudo total aísla al equipo y le quita contexto. Es mejor filtrar: proteger al equipo del ruido innecesario, pero compartir el contexto que necesitan para entender por qué se hacen las cosas y tomar buenas decisiones. Un equipo que nunca sabe lo que pasa en la empresa no puede adaptarse.",
+     "simple": "Protege al equipo del ruido, pero no lo dejes a ciegas sobre lo que pasa.",
+     "lesson": "El gerente filtra la información; no la bloquea del todo.",
+     "life": "En tu reunión semanal, dedica cinco minutos a explicar qué pasa en la empresa y cómo afecta al equipo."
+    },
+    {
+     "title": "Decidir con datos y revisar resultados",
+     "story": "Para impulsar buenas decisiones, Fournier recomienda una cultura basada en datos (métricas de producto y de sistemas), ejercitar el propio sentido de producto para entender qué valoran los usuarios, mirar hacia el futuro para anticipar necesidades y, sobre todo, revisar los resultados de las decisiones y proyectos pasados. Las retrospectivas no deben limitarse a los proyectos: también sirven para el trabajo diario y los procesos.",
+     "simple": "Decide con datos y luego revisa si acertaste, para decidir mejor la próxima vez.",
+     "lesson": "Revisar las decisiones pasadas es la forma de mejorar las futuras.",
+     "life": "Un mes después de cada decisión técnica importante, revisa con el equipo si el resultado fue el esperado y qué aprendieron.",
+     "crossRef": "Thinking in Bets: separar decisiones de resultados."
+    },
+    {
+     "title": "Conflictos y destructores de equipos",
+     "story": "El gerente debe domar los conflictos: no evitarlos ni dejar que escalen, sino tratarlos de frente, escuchar a todos y decidir con claridad. Y debe enfrentar a los destructores de equipos. El brillante tóxico, muy capaz pero que trata mal a los demás, degrada al equipo entero. El que no se comunica deja a otros sin información. El que no respeta a sus compañeros o al gerente envenena el clima. Fournier es clara: hay que darles retroalimentación directa y, si no cambian, sacarlos, aunque sean talentosos.",
+     "simple": "No toleres al genio que maltrata a los demás: el equipo pierde más de lo que él aporta.",
+     "lesson": "Proteger el equipo exige actuar contra conductas destructivas, sin importar el talento.",
+     "life": "Si tienes un «brillante tóxico», dale retroalimentación concreta sobre su impacto en los demás y fija un plazo para ver el cambio.",
+     "crossRef": "Five Dysfunctions, cap. 4: el caso de Mikey."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No seas cuello de botella",
+     "text": "Técnico, pero fuera del camino crítico."
+    },
+    {
+     "title": "Depura el equipo",
+     "text": "Busca la causa del síntoma."
+    },
+    {
+     "title": "Filtra, no bloquees",
+     "text": "Comparte el contexto necesario."
+    },
+    {
+     "title": "Revisa decisiones pasadas",
+     "text": "Aprende de los resultados."
+    },
+    {
+     "title": "Actúa contra los destructores",
+     "text": "Aunque sean brillantes."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sistema",
+     "text": "Los equipos se depuran como el código."
+    },
+    {
+     "title": "Escudo",
+     "text": "Filtra el ruido, comparte el contexto."
+    },
+    {
+     "title": "Decisiones",
+     "text": "Con datos y revisión."
+    },
+    {
+     "title": "Destructores",
+     "text": "Su costo supera su aporte."
+    }
+   ],
+   "keyTerms": [
+    "brillante-toxico",
+    "retrospectiva",
+    "deuda-tecnica",
+    "conflicto-productivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Gestionar varios equipos: tiempo, delegación y salud del desarrollo",
+   "lede": "Al gestionar varios equipos, ya no puedes estar en todos los detalles ni seguir programando de forma regular. Fournier se centra en cómo hacer las cosas: priorizar el tiempo con la matriz de urgencia e importancia, decidir qué delegar y qué hacer uno mismo, aprender a decir que no, entender elementos técnicos más allá del código y medir la salud de los equipos de desarrollo con indicadores simples, como la frecuencia de despliegues y de incidentes.",
+   "centralIdea": "Con varios equipos, el gerente debe administrar su tiempo con dureza, delegar con criterio (lo simple y frecuente, y lo complejo como entrenamiento), decir que no con razones y vigilar la salud técnica de los equipos con métricas de entrega.",
+   "centralNote": "Fournier rescata las virtudes de la «pereza» y la «impaciencia» de los programadores: automatizar lo repetitivo y no tolerar procesos lentos.",
+   "simple": [
+    "Cuando tienes tres equipos a cargo, no puedes estar en todo. Tienes que elegir dónde poner tu tiempo, dejar que otros decidan muchas cosas y medir cómo van sin revisar cada línea de código.",
+    "Fournier da herramientas simples para cada una de esas tareas."
+   ],
+   "rules": [
+    {
+     "label": "Priorizar el tiempo",
+     "text": "Urgente e importante: trabajo obvio, hazlo. Importante no urgente: donde está el valor estratégico, reserva tiempo. Urgente no importante: distracciones tentadoras, delega o limita. Ni urgente ni importante: evítalo.",
+     "note": "La matriz de Eisenhower aplicada a la gestión."
+    },
+    {
+     "label": "Delegar o hacer",
+     "text": "Simple y frecuente: delega. Simple e infrecuente: hazlo tú. Complejo e infrecuente: úsalo para entrenar a futuros líderes. Complejo y frecuente: delega a líderes en desarrollo.",
+     "note": "Delegar también es desarrollar al equipo."
+    },
+    {
+     "label": "Salud del desarrollo",
+     "text": "Mide la frecuencia de despliegues, la frecuencia de integración de código y la frecuencia de incidentes.",
+     "note": "Indicadores simples de un equipo sano."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Priorizar con la matriz de urgencia e importancia",
+     "story": "Con varios equipos, todo parece urgente. Fournier propone clasificar el trabajo. Lo urgente e importante es obvio: hay que hacerlo. Lo importante pero no urgente (planificación, contratación, estrategia) es donde está el valor, pero se posterga si no le reservas tiempo. Lo urgente pero no importante son distracciones tentadoras: pedidos que parecen críticos pero que otro puede resolver. Y lo que no es ni urgente ni importante hay que evitarlo.",
+     "simple": "Reserva tiempo para lo importante que no es urgente, porque si no, nunca lo harás.",
+     "lesson": "El trabajo estratégico del gerente se pierde si no se protege del trabajo urgente.",
+     "life": "Bloquea dos horas a la semana para trabajo importante no urgente (planificación técnica, desarrollo del equipo) y trátalas como una reunión con un cliente.",
+     "diagram": {
+      "type": "matrix",
+      "caption": "Matriz de urgencia e importancia para el gerente",
+      "rowLabel": "Importancia",
+      "colLabel": "Urgencia",
+      "rows": [
+       "Importante",
+       "No importante"
+      ],
+      "cols": [
+       "Urgente",
+       "No urgente"
+      ],
+      "cells": [
+       [
+        {
+         "text": "Trabajo obvio: hazlo"
+        },
+        {
+         "text": "Estrategia: reserva tiempo",
+         "mark": "best"
+        }
+       ],
+       [
+        {
+         "text": "Distracciones: delega o limita",
+         "mark": "trap"
+        },
+        {
+         "text": "Evítalo"
+        }
+       ]
+      ],
+      "note": "El cuadrante de lo importante no urgente es el que más valor aporta y el que más se descuida."
+     }
+    },
+    {
+     "title": "Qué delegar y qué hacer",
+     "story": "Fournier cruza dos dimensiones: simple o complejo, frecuente o infrecuente. Las tareas simples y frecuentes deben delegarse: hacerlas tú es un desperdicio. Las simples e infrecuentes puedes hacerlas tú, porque explicarlas cuesta más. Las complejas e infrecuentes son oportunidades de entrenamiento para líderes en ascenso. Las complejas y frecuentes deben delegarse a líderes en desarrollo, porque necesitas que alguien las domine.",
+     "simple": "Delega lo repetitivo, haz tú lo raro y simple, y usa lo complejo para formar a otros.",
+     "lesson": "Delegar con criterio libera tiempo y desarrolla a los futuros líderes.",
+     "life": "Lista tus tareas recurrentes de la semana. Delega al menos una simple y frecuente, y usa una compleja para formar a alguien.",
+     "crossRef": "Five Dysfunctions: desarrollo del equipo."
+    },
+    {
+     "title": "Aprender a decir que no",
+     "story": "Con más responsabilidad llegan más pedidos. Fournier da estrategias para decir que no: crear políticas que respondan de antemano a pedidos comunes; apelar al presupuesto, mostrando que cada sí implica dejar otra cosa; trabajar en equipo con otros gerentes para dar respuestas consistentes; y no dar largas: un no claro y pronto es mejor que un quizás que nunca se cumple.",
+     "simple": "Di que no con razones, con reglas claras y rápido; no dejes a la gente esperando un quizás.",
+     "lesson": "Decir que no con claridad protege el foco del equipo y la credibilidad del gerente.",
+     "life": "Cuando te pidan algo que no cabe, responde: «Si hacemos esto, dejamos de hacer X. ¿Cuál prefieres?».",
+     "crossRef": "Good Strategy Bad Strategy: elegir es renunciar."
+    },
+    {
+     "title": "Medir la salud de los equipos",
+     "story": "Sin estar en el código, ¿cómo saber si un equipo está sano? Fournier propone indicadores simples: con qué frecuencia despliega a producción, con qué frecuencia integra código y con qué frecuencia tiene incidentes. Un equipo que despliega poco, integra poco y tiene muchos incidentes tiene problemas de proceso o de calidad. También destaca elementos técnicos más allá del código: herramientas, infraestructura, procesos de despliegue y monitoreo.",
+     "simple": "Mira cada cuánto el equipo pone cambios en producción y cada cuánto algo se rompe.",
+     "lesson": "Unas pocas métricas de entrega revelan la salud técnica de un equipo.",
+     "life": "Empieza a medir en tu equipo la frecuencia de despliegues y de incidentes por mes. Úsalas para detectar problemas temprano."
+    },
+    {
+     "title": "Las virtudes de la pereza y la impaciencia",
+     "story": "Fournier recuerda una idea del libro Programming Perl: las grandes virtudes del programador son la pereza, la impaciencia y la arrogancia. La pereza lleva a automatizar lo repetitivo para no tener que hacerlo de nuevo. La impaciencia lleva a no tolerar procesos lentos. Un gerente de varios equipos debe cultivar esas virtudes en la organización: invertir en herramientas, automatizar y eliminar fricciones que hacen perder tiempo a todos.",
+     "simple": "La buena pereza automatiza; la buena impaciencia elimina lo lento.",
+     "lesson": "Invertir en herramientas y automatización multiplica la productividad de varios equipos.",
+     "life": "Identifica una tarea manual que tu equipo repite cada semana y asigna tiempo para automatizarla."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Protege lo importante no urgente",
+     "text": "Bloques fijos en la agenda."
+    },
+    {
+     "title": "Delega con criterio",
+     "text": "Simple y frecuente fuera; complejo para formar."
+    },
+    {
+     "title": "Di no con razones",
+     "text": "Pronto y con alternativas."
+    },
+    {
+     "title": "Mide la entrega",
+     "text": "Despliegues e incidentes."
+    },
+    {
+     "title": "Automatiza",
+     "text": "Elimina la fricción repetitiva."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tiempo",
+     "text": "Lo estratégico se pierde si no se protege."
+    },
+    {
+     "title": "Delegación",
+     "text": "Libera tiempo y forma líderes."
+    },
+    {
+     "title": "No",
+     "text": "Claro y pronto."
+    },
+    {
+     "title": "Métricas",
+     "text": "Pocas y de entrega."
+    }
+   ],
+   "keyTerms": [
+    "matriz-de-eisenhower",
+    "delegacion",
+    "metricas-de-entrega"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Gestionar gerentes: información, responsabilidad y estrategia técnica",
+   "lede": "Al gestionar gerentes, eres responsable de equipos que ya no ves de cerca. Fournier explica cómo obtener información con reuniones con quienes reportan a tus gerentes (skip-level), qué significa pedir cuentas a los gerentes, cómo gestionar a gerentes primerizos y con experiencia, cómo contratar gerentes, cómo depurar organizaciones disfuncionales y cómo mantenerse técnicamente relevante para guiar la estrategia técnica sin estar en el código.",
+   "centralIdea": "El gerente de gerentes trabaja a través de otros: necesita canales de información, expectativas claras de responsabilidad, la capacidad de diagnosticar problemas organizacionales con hipótesis y datos, y suficiente relevancia técnica para hacer preguntas informadas.",
+   "centralNote": "Fournier recomienda High Output Management, de Andy Grove, como lectura clave para este nivel.",
+   "simple": [
+    "Cuando diriges a otros jefes, ya no ves el trabajo directamente. Tienes que preguntar bien, escuchar a la gente de más abajo y exigir a tus gerentes resultados sin hacer su trabajo.",
+    "Fournier explica cómo hacerlo sin perder el contacto con la realidad técnica."
+   ],
+   "rules": [
+    {
+     "label": "Reuniones skip-level",
+     "text": "Reunirse periódicamente con quienes reportan a tus gerentes para conocer su experiencia, detectar problemas y entender la cultura real.",
+     "note": "Sin socavar la autoridad del gerente intermedio."
+    },
+    {
+     "label": "Responsabilidad del gerente",
+     "text": "Tus gerentes responden por la salud y la entrega de sus equipos. Señales de alarma: hoja de ruta inestable, líder técnico errático, modo bombero permanente, gerente complaciente.",
+     "note": "Pedir cuentas no es microgestionar."
+    },
+    {
+     "label": "Depurar organizaciones",
+     "text": "Formula una hipótesis; revisa los datos; observa al equipo; haz preguntas; revisa la dinámica; ayuda directamente si hace falta; sé curioso.",
+     "note": "Como depurar un sistema distribuido."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Saltar un nivel para escuchar",
+     "story": "Al gestionar gerentes, pierdes contacto directo con los ingenieros. Las reuniones skip-level, con las personas que reportan a tus gerentes, te dan información que no llega por la cadena normal: cómo se sienten, qué les preocupa, qué funciona y qué no. Fournier recomienda hacerlas con regularidad, con preguntas abiertas («¿qué cambiarías?», «¿qué te frustra?») y sin convertirlas en un canal para saltarse al gerente: el objetivo es escuchar, no decidir por encima de él.",
+     "simple": "Habla de vez en cuando con la gente de los equipos de tus gerentes para saber cómo están de verdad.",
+     "lesson": "La información directa de los niveles inferiores complementa la de los gerentes intermedios.",
+     "life": "Si llegas a gestionar a otros líderes, agenda una conversación trimestral con cada ingeniero de sus equipos.",
+     "crossRef": "Supercommunicators: preguntas profundas."
+    },
+    {
+     "title": "Pedir cuentas a los gerentes",
+     "story": "Tus gerentes son responsables de que sus equipos estén sanos y entreguen. Fournier describe situaciones que exigen intervenir: una hoja de ruta de producto inestable que hace que el equipo nunca termine nada; un líder técnico errático que desorienta al equipo; un equipo en modo bombero permanente, apagando incendios sin tiempo para mejorar; y un gerente complaciente que dice sí a todo y no protege a su equipo. En cada caso, la responsabilidad es del gerente, y tu trabajo es ayudarle a verlo y corregirlo.",
+     "simple": "Si el equipo de un gerente está mal, pídele cuentas al gerente y ayúdale a arreglarlo.",
+     "lesson": "Pedir cuentas a los gerentes es exigir resultados, no hacer su trabajo.",
+     "life": "Si un equipo vive apagando incendios, pregunta a su líder qué porcentaje del tiempo dedica a prevenir y pídele un plan.",
+     "diagram": {
+      "type": "table",
+      "caption": "Señales de alarma en los equipos de tus gerentes",
+      "headers": [
+       "Señal",
+       "Qué indica"
+      ],
+      "rows": [
+       [
+        "Hoja de ruta inestable",
+        "Falta de claridad de producto o de foco"
+       ],
+       [
+        "Líder técnico errático",
+        "Decisiones técnicas inconsistentes"
+       ],
+       [
+        "Modo bombero permanente",
+        "Deuda técnica o falta de prevención"
+       ],
+       [
+        "Gerente complaciente",
+        "No protege al equipo ni fija límites"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Gerentes nuevos, gerentes con experiencia y contrataciones",
+     "story": "Los gerentes primerizos necesitan más guía: aprender a delegar, dar retroalimentación y dejar de programar todo. Los gerentes con experiencia necesitan contexto y autonomía, pero también que entiendas su estilo y lo adaptes a tu organización. Contratar gerentes es difícil: Fournier recomienda evaluar cómo manejan situaciones de personas, cómo dan retroalimentación y cómo encajan con la cultura, no solo su historial.",
+     "simple": "A los gerentes nuevos guíalos de cerca; a los experimentados dales espacio y contexto.",
+     "lesson": "Cada gerente necesita un tipo distinto de apoyo según su experiencia.",
+     "life": "Si un compañero acaba de ser ascendido a líder, ofrécele una conversación semanal sobre las situaciones de personas que enfrenta."
+    },
+    {
+     "title": "Depurar una organización disfuncional",
+     "story": "Cuando un área no funciona, Fournier propone depurarla como un sistema: formula una hipótesis sobre la causa, revisa los datos (entregas, incidentes, rotación), observa al equipo en sus reuniones, haz preguntas a distintas personas, revisa la dinámica del grupo y, si hace falta, ayuda directamente por un tiempo. Sobre todo, sé curioso: no supongas que ya sabes la respuesta.",
+     "simple": "Investiga el problema con hipótesis, datos y preguntas antes de decidir qué hacer.",
+     "lesson": "El diagnóstico organizacional se beneficia del método de depuración técnica.",
+     "life": "Ante un equipo que va mal, escribe tu hipótesis y dos datos que la confirmarían o refutarían antes de intervenir.",
+     "crossRef": "Superforecasting: hipótesis y actualización."
+    },
+    {
+     "title": "Seguir siendo técnicamente relevante",
+     "story": "Lejos del código, el gerente de gerentes debe seguir guiando la estrategia técnica. Fournier recomienda supervisar la inversión técnica (cuánto se dedica a nuevas funciones, a deuda técnica, a infraestructura); hacer preguntas informadas; analizar y explicar las disyuntivas entre ingeniería y negocio; hacer pedidos específicos en lugar de vagos; y usar tu experiencia como verificación intuitiva: si algo te huele mal, pregunta. También trata cómo manejar la incertidumbre de la hoja de ruta y fijar expectativas de plazos.",
+     "simple": "No necesitas escribir código para guiar la tecnología: necesitas hacer buenas preguntas y explicar los costos.",
+     "lesson": "La relevancia técnica en la dirección consiste en preguntar bien y equilibrar inversiones.",
+     "life": "En cada revisión técnica, pregunta: «¿Qué estamos sacrificando con esta decisión?» y «¿cómo sabremos si funcionó?»."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Escucha dos niveles abajo",
+     "text": "Reuniones skip-level regulares."
+    },
+    {
+     "title": "Pide cuentas sin microgestionar",
+     "text": "La responsabilidad es del gerente."
+    },
+    {
+     "title": "Adapta el apoyo",
+     "text": "Más guía a los nuevos, más contexto a los veteranos."
+    },
+    {
+     "title": "Depura con hipótesis",
+     "text": "Datos, observación y preguntas."
+    },
+    {
+     "title": "Pregunta por las disyuntivas",
+     "text": "¿Qué sacrificamos?"
+    }
+   ],
+   "morals": [
+    {
+     "title": "A través de otros",
+     "text": "Gestionas sin ver el trabajo directo."
+    },
+    {
+     "title": "Información",
+     "text": "Busca canales más allá de la cadena."
+    },
+    {
+     "title": "Diagnóstico",
+     "text": "Como depurar un sistema."
+    },
+    {
+     "title": "Relevancia",
+     "text": "Preguntas informadas, no código."
+    }
+   ],
+   "keyTerms": [
+    "reuniones-skip-level",
+    "deuda-tecnica",
+    "gestion-tecnica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Las grandes ligas: dirección técnica sénior",
+   "lede": "El trabajo de un directivo sénior (vicepresidente de ingeniería o CTO) depende mucho de la empresa. Fournier usa el marco de Andy Grove sobre las actividades del gerente (reunir y compartir información, empujar, decidir y ser modelo), describe distintos modelos de CTO y de vicepresidente, explica cómo fijar una estrategia técnica, por qué el equipo de pares directivos es tu primer equipo, cómo actuar como «eco» del liderazgo, cómo corregir una cultura de miedo y cómo mantener un «norte verdadero» de calidad técnica.",
+   "centralIdea": "En la dirección sénior, el trabajo es dar dirección y coherencia: reunir información, fijar una estrategia, alinearse con los pares de otras áreas, transmitir mensajes coherentes y sostener estándares técnicos no negociables, mientras se evita una cultura de miedo.",
+   "centralNote": "Fournier recomienda High Output Management (Grove), The Effective Executive (Drucker), What Got You Here Won't Get You There (Goldsmith) y The Five Dysfunctions of a Team (Lencioni).",
+   "simple": [
+    "En la cima, ya no resuelves problemas técnicos tú mismo: decides hacia dónde va el área, te pones de acuerdo con los otros directores y cuidas que la calidad no se negocie.",
+    "Fournier explica qué significa hacer bien ese trabajo."
+   ],
+   "rules": [
+    {
+     "label": "Actividades del gerente (Grove)",
+     "text": "Reunir información, compartir información, empujar (nudging) a otros en la dirección correcta, tomar decisiones y ser modelo de conducta.",
+     "note": "La producción del gerente es la producción de su organización."
+    },
+    {
+     "label": "Fijar la estrategia",
+     "text": "Investiga mucho; combina la investigación con tus ideas; redacta un borrador de estrategia; considera el estilo de comunicación de tu junta.",
+     "note": "La estrategia se itera con otros."
+    },
+    {
+     "label": "Norte verdadero técnico",
+     "text": "Estándares no negociables: evitar puntos únicos de falla, errores conocidos sin resolver, sistemas que no toleran carga, pérdida de datos, código sin pruebas y rendimiento lento.",
+     "note": "El directivo técnico es su guardián."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El trabajo según Grove",
+     "story": "Fournier toma de Andy Grove las actividades básicas de un directivo: reunir información (saber qué pasa en la organización y fuera de ella), compartirla (para que otros decidan bien), empujar a las personas y equipos en la dirección correcta con sugerencias más que órdenes, tomar decisiones y ser modelo de los valores que quiere ver. Grove sostiene que la producción de un gerente es la producción de la organización que dirige, no su trabajo individual.",
+     "simple": "El directivo se mide por lo que logra toda su organización, no por lo que hace él solo.",
+     "lesson": "La palanca del directivo está en la información, la influencia, las decisiones y el ejemplo.",
+     "life": "Pregúntate cada semana: ¿qué información compartí que ayudó a otros a decidir mejor?",
+     "crossRef": "Power (Pfeffer): influencia en las organizaciones."
+    },
+    {
+     "title": "Modelos de CTO y de vicepresidente",
+     "story": "No hay un solo tipo de CTO. Algunos son líderes de investigación y desarrollo, centrados en la innovación técnica. Otros son gerentes de infraestructura y operaciones. Otros son ejecutivos de negocio que conectan tecnología y estrategia. Del mismo modo, el vicepresidente de ingeniería puede centrarse en la gestión de personas y la entrega. Lo importante es entender qué necesita la empresa y qué rol te corresponde, y adaptarte cuando las prioridades cambien.",
+     "simple": "Hay muchas formas de ser director de tecnología; elige según lo que necesita la empresa.",
+     "lesson": "El rol de directivo técnico se define según las necesidades de la organización.",
+     "life": "Si aspiras a la dirección técnica, identifica qué tipo de rol te atrae: innovación, operaciones, personas o negocio."
+    },
+    {
+     "title": "Fijar una estrategia técnica",
+     "story": "Para fijar la estrategia, Fournier recomienda investigar mucho: el negocio, los sistemas, el equipo, el mercado. Luego combinar esa investigación con tus propias ideas y redactar un borrador que puedas discutir con otros. También hay que considerar cómo se comunica la junta directiva: algunas quieren datos, otras historias. La estrategia no es un documento perfecto que se impone, sino un borrador que se mejora con los pares y el equipo.",
+     "simple": "Investiga, piensa, escribe un borrador y mejóralo con otros.",
+     "lesson": "La estrategia técnica se construye con investigación y se refina en diálogo.",
+     "life": "Escribe una página con la estrategia técnica de tu equipo para el próximo año y pide comentarios a tres personas.",
+     "crossRef": "Good Strategy Bad Strategy: diagnóstico, política guía y acciones coherentes."
+    },
+    {
+     "title": "Tus pares son tu primer equipo y tú eres un eco",
+     "story": "Fournier recomienda The Five Dysfunctions of a Team: en la dirección sénior, tu primer equipo son tus pares de otras áreas, no la organización que diriges. Debes trabajar con ellos para que la empresa funcione. Además, el directivo actúa como un eco: transmite a su organización los mensajes y decisiones del liderazgo de forma coherente, aunque haya discrepado en privado. Si cada directivo cuenta una versión distinta, la organización se confunde.",
+     "simple": "Trabaja en equipo con los otros directores y, una vez que deciden algo, defiéndelo igual ante tu gente.",
+     "lesson": "La coherencia entre directivos es indispensable para la claridad de la organización.",
+     "life": "Cuando tu jefe y sus pares decidan algo con lo que no estabas de acuerdo, discútelo en privado y luego comunícalo a tu equipo como propio.",
+     "crossRef": "Five Dysfunctions, cap. 3: el primer equipo; cap. 6: mensajes en cascada."
+    },
+    {
+     "title": "Contra la cultura del miedo y por el norte verdadero",
+     "story": "Una cultura de miedo, donde la gente oculta problemas para no ser castigada, es peligrosa en tecnología, porque los errores escondidos crecen. Fournier recomienda corregirla reaccionando con calma a las malas noticias y premiando a quien las trae temprano. Al mismo tiempo, el directivo técnico debe sostener un norte verdadero: estándares que no se negocian, como evitar puntos únicos de falla, no dejar errores conocidos sin atender, soportar carga alta, no perder datos, no lanzar código sin pruebas y no tolerar lentitud.",
+     "simple": "Que la gente no tenga miedo de contar problemas, pero que nadie baje los estándares de calidad.",
+     "lesson": "Seguridad psicológica y estándares técnicos firmes se refuerzan mutuamente.",
+     "life": "Agradece públicamente a quien reporta un problema temprano, y define con tu equipo tres estándares técnicos que nunca se negocian.",
+     "diagram": {
+      "type": "table",
+      "caption": "El norte verdadero técnico",
+      "headers": [
+       "Estándar",
+       "Riesgo que evita"
+      ],
+      "rows": [
+       [
+        "Sin puntos únicos de falla",
+        "Caídas totales por un componente"
+       ],
+       [
+        "Errores conocidos atendidos",
+        "Problemas que crecen en silencio"
+       ],
+       [
+        "Tolerancia a carga alta",
+        "Caídas en los momentos críticos"
+       ],
+       [
+        "No perder datos",
+        "Daño irreversible a clientes"
+       ],
+       [
+        "Código con pruebas",
+        "Fallas en producción"
+       ],
+       [
+        "Buen rendimiento",
+        "Mala experiencia del usuario"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Comparte información",
+     "text": "Ayuda a otros a decidir mejor."
+    },
+    {
+     "title": "Escribe la estrategia",
+     "text": "Borrador, comentarios, mejora."
+    },
+    {
+     "title": "Sé un eco coherente",
+     "text": "Discute en privado, comunica en una voz."
+    },
+    {
+     "title": "Premia las malas noticias tempranas",
+     "text": "Corrige la cultura del miedo."
+    },
+    {
+     "title": "Define estándares no negociables",
+     "text": "Tu norte verdadero técnico."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Palanca",
+     "text": "Información, influencia, decisión y ejemplo."
+    },
+    {
+     "title": "Estrategia",
+     "text": "Investigada y dialogada."
+    },
+    {
+     "title": "Pares",
+     "text": "Tu primer equipo."
+    },
+    {
+     "title": "Norte",
+     "text": "Calidad que no se negocia."
+    }
+   ],
+   "keyTerms": [
+    "primer-equipo",
+    "seguridad-psicologica",
+    "gestion-tecnica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Construir la cultura y conclusión",
+   "lede": "Como líder técnico sénior, parte de tu trabajo es definir la cultura de tu área. Un error común de los CTO primerizos es subestimar la importancia de ser claros sobre los valores. Los equipos pequeños funcionan casi solos porque son homogéneos, se comunican mucho y están poco especializados; al crecer, esas ventajas se pierden. Fournier explica cómo evaluar tu rol, crear valores, aplicarlos en políticas, escribir una escalera de carrera, estructurar equipos multifuncionales teniendo en cuenta la ley de Conway y desarrollar procesos de ingeniería como la revisión de código, el análisis de incidentes y la revisión de arquitectura.",
+   "centralIdea": "La cultura no aparece sola al crecer: hay que definir valores explícitos y traducirlos en estructuras (escalera de carrera, equipos multifuncionales) y procesos (revisión de código, análisis de incidentes, revisión de arquitectura) que la sostengan.",
+   "centralNote": "Ley de Conway: las organizaciones diseñan sistemas que reflejan sus propias estructuras de comunicación.",
+   "simple": [
+    "Cuando un equipo tiene cinco personas, todos saben cómo se hacen las cosas sin escribirlo. Cuando tiene cincuenta, si no escribes los valores y los procesos, cada uno hará lo suyo.",
+    "Fournier explica cómo construir esa cultura de forma deliberada."
+   ],
+   "rules": [
+    {
+     "label": "Por qué los equipos pequeños funcionan",
+     "text": "Son pequeños y homogéneos, tienen mucha comunicación y poca especialización. Al crecer, estas condiciones desaparecen.",
+     "note": "La cultura implícita deja de bastar."
+    },
+    {
+     "label": "Construir cultura",
+     "text": "Define valores centrales; aplícalos en políticas; escribe una escalera de carrera; estructura equipos multifuncionales; desarrolla procesos de ingeniería.",
+     "note": "Los valores sin estructura no se sostienen."
+    },
+    {
+     "label": "Procesos clave",
+     "text": "Revisión de código, análisis de incidentes sin culpa (postmortem) y revisión de arquitectura.",
+     "note": "Deben servir al equipo, no ser burocracia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Lo que se pierde al crecer",
+     "story": "Los equipos pequeños tienen ventajas naturales: son homogéneos, se comunican constantemente y todos hacen un poco de todo. La cultura existe sin que nadie la escriba. Al crecer, llegan personas con experiencias distintas, la comunicación se fragmenta y aparecen especialistas. Lo que antes era obvio deja de serlo. Fournier recomienda evaluar tu situación: las personas, la edad de la empresa, el tamaño de la infraestructura existente y la tolerancia al riesgo.",
+     "simple": "Lo que funcionaba solo en un equipo chico deja de funcionar cuando crece.",
+     "lesson": "El crecimiento exige hacer explícita la cultura que antes era implícita.",
+     "life": "Si tu equipo va a crecer, escribe ahora tres cosas que «todos saben» sobre cómo trabajan. Esas son las que se perderán primero."
+    },
+    {
+     "title": "Valores y políticas",
+     "story": "Fournier recomienda definir valores centrales para el área de ingeniería y luego aplicarlos de forma concreta: en cómo se contrata, cómo se evalúa, cómo se decide. Los valores sirven cuando ayudan a tomar decisiones difíciles. Por ejemplo, si un valor es la responsabilidad sobre lo que se construye, entonces los equipos atienden sus propios sistemas en producción. Las políticas culturales convierten los valores en reglas prácticas.",
+     "simple": "Escribe tus valores y úsalos para decidir de verdad: contratar, evaluar y organizar.",
+     "lesson": "Los valores importan solo cuando guían decisiones concretas.",
+     "life": "Elige un valor de tu equipo y revisa si se refleja en cómo contratan y evalúan. Si no, ajusta.",
+     "crossRef": "Complexity of Cooperation, cap. 3: normas y mecanismos."
+    },
+    {
+     "title": "La escalera de carrera",
+     "story": "Una escalera de carrera describe los niveles de ingeniería y qué se espera en cada uno: habilidades técnicas, impacto, liderazgo, comunicación. Da claridad a las personas sobre cómo crecer y hace más justas las promociones. Fournier sugiere considerar que las habilidades de gestión de personas sean una competencia de mitad de carrera, y que la vía técnica (ingeniero sénior, principal) tenga el mismo prestigio que la de gestión, para que nadie se vuelva gerente solo para ascender.",
+     "simple": "Escribe qué se espera en cada nivel para que todos sepan cómo crecer, y que se pueda crecer sin ser jefe.",
+     "lesson": "Una escalera de carrera clara hace justas las promociones y ofrece caminos técnicos y de gestión.",
+     "life": "Si tu empresa no tiene escalera de carrera, propone una simple con tres o cuatro niveles y lo que se espera en cada uno.",
+     "diagram": {
+      "type": "table",
+      "caption": "Ejemplo simplificado de escalera de carrera",
+      "headers": [
+       "Nivel",
+       "Alcance",
+       "Liderazgo esperado"
+      ],
+      "rows": [
+       [
+        "Ingeniero",
+        "Tareas definidas",
+        "Aprender y pedir ayuda"
+       ],
+       [
+        "Ingeniero sénior",
+        "Funcionalidades completas",
+        "Mentorizar a otros"
+       ],
+       [
+        "Líder técnico o staff",
+        "Sistemas y proyectos de equipo",
+        "Guiar decisiones técnicas"
+       ],
+       [
+        "Principal o gerente",
+        "Varios equipos o el área",
+        "Estrategia y desarrollo de personas"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Equipos multifuncionales y la ley de Conway",
+     "story": "La ley de Conway dice que las organizaciones diseñan sistemas que reflejan sus estructuras de comunicación: si tienes un equipo de base de datos, otro de backend y otro de frontend, tu sistema tendrá esas capas separadas y fricciones entre ellas. Fournier recomienda equipos multifuncionales, organizados alrededor de productos o capacidades, con las habilidades necesarias para entregar de principio a fin. Así se reduce la dependencia entre equipos y se acelera la entrega.",
+     "simple": "Tu software se parecerá a tu organigrama, así que organiza los equipos como quieres que sea el sistema.",
+     "lesson": "La estructura de los equipos determina la arquitectura del sistema.",
+     "life": "Antes de rediseñar un sistema, revisa si la estructura de los equipos lo permite. A veces hay que reorganizar a las personas primero."
+    },
+    {
+     "title": "Procesos de ingeniería y conclusión",
+     "story": "Fournier recomienda tres procesos. La revisión de código, para compartir conocimiento y mantener la calidad, no para humillar. El análisis de incidentes, para aprender de las caídas sin buscar culpables, entendiendo las causas y evitando que se repitan. Y la revisión de arquitectura, para que las decisiones grandes se discutan con quienes tienen contexto. En la conclusión, Fournier recuerda que gestionar es una habilidad que se aprende, que nunca se termina de aprender y que empieza por gestionarse a uno mismo.",
+     "simple": "Revisa código, aprende de las fallas sin culpar y discute las decisiones grandes. Y nunca dejes de aprender a gestionar.",
+     "lesson": "Los procesos bien diseñados sostienen la cultura; la gestión es un aprendizaje continuo.",
+     "life": "Después del próximo incidente en producción, haz un análisis sin culpables: qué pasó, por qué y qué cambiarán para que no se repita.",
+     "crossRef": "Thinking in Bets: aprender de los resultados sin buscar culpables."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Escribe lo implícito",
+     "text": "Antes de que el crecimiento lo borre."
+    },
+    {
+     "title": "Usa los valores para decidir",
+     "text": "Contratar, evaluar, organizar."
+    },
+    {
+     "title": "Crea una escalera de carrera",
+     "text": "Con vía técnica y de gestión."
+    },
+    {
+     "title": "Organiza según el sistema",
+     "text": "Ley de Conway."
+    },
+    {
+     "title": "Analiza incidentes sin culpa",
+     "text": "Aprende y evita repeticiones."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Crecimiento",
+     "text": "Exige cultura explícita."
+    },
+    {
+     "title": "Valores",
+     "text": "Solo sirven si guían decisiones."
+    },
+    {
+     "title": "Conway",
+     "text": "El sistema refleja la organización."
+    },
+    {
+     "title": "Procesos",
+     "text": "Sostienen la cultura."
+    }
+   ],
+   "keyTerms": [
+    "ley-de-conway",
+    "escalera-de-carrera",
+    "analisis-de-incidentes-sin-culpa",
+    "retrospectiva"
+   ],
+   "exercises": []
+  }
+ ]
+}
