@@ -11,7 +11,7 @@ defineProps<{ slug: string; progress?: BookProgress; detailed?: boolean }>()
     <span class="font-bold">{{ progress.book.title }}</span>
     <span class="text-sm text-muted">{{ progress.book.author }}<template v-if="progress.book.year"> · {{ progress.book.year }}</template></span>
     <p v-if="detailed" class="text-[15px]">{{ progress.book.whyItMatters }}</p>
-    <span v-if="progress.book.sourceNote" class="pill self-start bg-gold-soft text-gold">Basado en el temario</span>
+    <span v-if="progress.book.sourceNote?.includes('temario')" class="pill self-start bg-gold-soft text-gold">Basado en el temario</span>
     <ProgressBar :pct="progress.pct" />
     <span class="font-mono text-xs text-muted">{{ progress.read }}/{{ progress.total }} capítulos · {{ progress.pct }}%</span>
   </RouterLink>

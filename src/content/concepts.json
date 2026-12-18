@@ -17,6 +17,12 @@
   "definition": "Anuncios de lo que de todos modos te convendría hacer. Informan, no manipulan."
  },
  {
+  "slug": "agenda-binaria",
+  "term": "Agenda binaria",
+  "english": "Binary agenda",
+  "definition": "Procedimiento de votación en etapas en el que cada votación es entre dos opciones y su resultado determina la siguiente votación o la decisión final."
+ },
+ {
   "slug": "agente-con-mandato",
   "term": "Agente con mandato",
   "english": "mandated agent",
@@ -68,6 +74,12 @@
   "term": "Aprovechado",
   "english": "Free rider",
   "definition": "Quien disfruta del esfuerzo común sin aportar."
+ },
+ {
+  "slug": "aptitud-biologica",
+  "term": "Aptitud biológica",
+  "english": "Fitness",
+  "definition": "Éxito reproductivo de un organismo, medido por el número esperado de descendientes; es el pago en los juegos evolutivos."
  },
  {
   "slug": "aptitud-inclusiva",
@@ -253,6 +265,18 @@
   "definition": "Obligación de ceder ante quien cedió primero. Facilita el compromiso entre partes, pero puede fingirse para obtener un sí."
  },
  {
+  "slug": "conjunto-de-ciclo-superior",
+  "term": "Conjunto de ciclo superior",
+  "english": "Top cycle set",
+  "definition": "Conjunto de alternativas que vencen por mayoría a todas las demás, de forma directa o a través de una cadena de victorias; contiene todo resultado posible del voto sofisticado en agendas binarias."
+ },
+ {
+  "slug": "conjunto-de-informacion",
+  "term": "Conjunto de información",
+  "english": "Information set",
+  "definition": "Grupo de nodos de decisión de un mismo jugador que él no puede distinguir cuando le toca mover. Como no sabe en cuál está, debe elegir la misma acción en todos."
+ },
+ {
   "slug": "conocimiento-comun",
   "term": "Conocimiento común",
   "english": "Common knowledge",
@@ -327,6 +351,12 @@
   "definition": "Que al otro le parezca que de verdad cumplirás tu amenaza o promesa cuando llegue el momento."
  },
  {
+  "slug": "creencia",
+  "term": "Creencia",
+  "english": "Belief",
+  "definition": "Distribución de probabilidad que un jugador (o un tipo) asigna a los estados posibles o a las acciones de los demás. Es la base para calcular pagos esperados y escoger la mejor respuesta."
+ },
+ {
   "slug": "delegacion-estrategica",
   "term": "Delegación estratégica",
   "english": "Delegation",
@@ -384,6 +414,12 @@
   "term": "Disuasión",
   "english": "Deterrence",
   "definition": "Influir en lo que otro decide haciéndole creer que tu reacción a su acto le saldrá más cara que abstenerse; busca que algo no ocurra."
+ },
+ {
+  "slug": "dominancia-debil",
+  "term": "Dominancia débil",
+  "english": "Weak domination",
+  "definition": "Una acción domina débilmente a otra si nunca es peor, sea lo que sea que hagan los demás, y es estrictamente mejor en al menos un caso. A diferencia de la estricta, una acción débilmente dominada puede aparecer en un equilibrio de Nash."
  },
  {
   "slug": "duopolio-de-stackelberg",
@@ -455,10 +491,28 @@
   "definition": "Todos hacen lo mismo / cada tipo hace algo distinto / la acción da información a medias."
  },
  {
+  "slug": "equilibrio-bayesiano-de-nash",
+  "term": "Equilibrio bayesiano de Nash",
+  "english": "Bayesian Nash equilibrium",
+  "definition": "Equilibrio de Nash de un juego bayesiano: la acción de cada tipo de cada jugador maximiza su pago esperado, dada su creencia sobre el estado y las acciones de todos los tipos de los demás jugadores."
+ },
+ {
   "slug": "equilibrio-de-nash",
   "term": "Equilibrio de Nash",
   "english": "Nash equilibrium",
   "definition": "Combinación de estrategias en la que ningún jugador gana cambiando solo la suya, dado lo que hacen los demás."
+ },
+ {
+  "slug": "equilibrio-de-nash-estricto",
+  "term": "Equilibrio de Nash estricto",
+  "english": "Strict Nash equilibrium",
+  "definition": "Equilibrio de Nash en el que cada jugador pierde estrictamente si cambia de acción: su acción es su única mejor respuesta."
+ },
+ {
+  "slug": "equilibrio-simetrico",
+  "term": "Equilibrio de Nash simétrico",
+  "english": "Symmetric Nash equilibrium",
+  "definition": "Equilibrio de Nash en el que todos los jugadores eligen la misma acción. Es el concepto relevante cuando los jugadores salen de una única población homogénea."
  },
  {
   "slug": "equilibrio-de-respuesta-cuantica",
@@ -477,12 +531,6 @@
   "term": "Equilibrio perfecto en subjuegos",
   "english": "Subgame perfect equilibrium",
   "definition": "Equilibrio de Nash que también es equilibrio en cada parte del juego; descarta amenazas no creíbles."
- },
- {
-  "slug": "equilibrio-simetrico",
-  "term": "Equilibrio simétrico",
-  "english": "Symmetric equilibrium",
-  "definition": "Equilibrio en un juego donde todos tienen las mismas acciones y todos usan la misma estrategia (pura o mixta). Modela a una población homogénea cuyos miembros se encuentran al azar."
  },
  {
   "slug": "equivalencia-de-ingresos",
@@ -542,6 +590,18 @@
   "term": "Estrategia amable",
   "english": "Nice strategy",
   "definition": "Estrategia que nunca es la primera en traicionar. En los torneos de Axelrod fue la propiedad que más separó a las reglas exitosas de las fracasadas."
+ },
+ {
+  "slug": "estrategia-burguesa",
+  "term": "Estrategia burguesa",
+  "english": "Bourgeois strategy",
+  "definition": "Pelear cuando eres el dueño del recurso y ceder cuando eres el intruso; es evolutivamente estable y resuelve disputas sin pelea."
+ },
+ {
+  "slug": "estrategia-de-comportamiento",
+  "term": "Estrategia de comportamiento",
+  "english": "Behavioral strategy",
+  "definition": "Lista de distribuciones de probabilidad, una por cada conjunto de información del jugador: aleatoriza decisión por decisión en vez de sortear un plan completo."
  },
  {
   "slug": "estrategia-dominada",
@@ -627,6 +687,12 @@
   "definition": "Prueba que pone el que no sabe para que el otro, al actuar, revele su información."
  },
  {
+  "slug": "forma-estrategica",
+  "term": "Forma estratégica",
+  "english": "Strategic form",
+  "definition": "Tabla que convierte un juego extensivo en uno simultáneo: cada estrategia completa pasa a ser una acción y el pago es el de la historia terminal que resulta. Sus equilibrios de Nash coinciden con los del juego extensivo."
+ },
+ {
   "slug": "funcion-de-pagos",
   "term": "Función de pagos",
   "english": "Payoff function",
@@ -662,6 +728,12 @@
   "definition": "Mensajes que no cuestan nada enviar ni obligan a nada. Solo son creíbles cuando los intereses del que habla y del que escucha están alineados."
  },
  {
+  "slug": "halcon-paloma",
+  "term": "Halcón–Paloma",
+  "english": "Hawk–Dove",
+  "definition": "Juego en el que dos rivales disputan un recurso y cada uno puede pelear o ceder; si el costo de pelear supera el valor del recurso, la población estable mezcla peleadores y pacíficos en proporción v/c."
+ },
+ {
   "slug": "handicap",
   "term": "Hándicap",
   "definition": "El punto de partida distinto de cada lado, dado por su alternativa fuera de la mesa."
@@ -671,6 +743,12 @@
   "term": "Heurística (atajo mental)",
   "english": "Heuristic / judgmental shortcut",
   "definition": "Regla práctica que permite decidir rápido mirando una sola señal (precio, una razón, lo que hacen otros) en vez de analizar todo. Suele acertar, pero puede ser explotada."
+ },
+ {
+  "slug": "historia-terminal",
+  "term": "Historia terminal",
+  "english": "Terminal history",
+  "definition": "Secuencia completa de acciones, desde el inicio hasta el final, que puede ocurrir en un juego extensivo. Las preferencias de los jugadores se definen sobre ellas."
  },
  {
   "slug": "huelga-virtual",
@@ -729,6 +807,12 @@
   "definition": "Cuando un jugador sabe algo relevante que el otro no sabe."
  },
  {
+  "slug": "informacion-imperfecta",
+  "term": "Información imperfecta",
+  "english": "Imperfect information",
+  "definition": "Juego en el que al menos un jugador debe decidir sin conocer alguna jugada anterior; es decir, tiene algún conjunto de información con dos o más nodos."
+ },
+ {
   "slug": "intercambio-de-rehenes",
   "term": "Intercambio de rehenes",
   "english": "Exchange of hostages",
@@ -763,6 +847,12 @@
   "term": "Juego",
   "english": "Game",
   "definition": "Situación con dos o más jugadores cuyas decisiones se afectan mutuamente."
+ },
+ {
+  "slug": "juego-bayesiano",
+  "term": "Juego bayesiano",
+  "english": "Bayesian game",
+  "definition": "Juego estratégico con información imperfecta: hay estados que nadie observa directamente, cada jugador recibe una señal privada sobre el estado y tiene una creencia (probabilidades) sobre los estados compatibles con su señal."
  },
  {
   "slug": "juego-de-adelantarse",
@@ -806,6 +896,12 @@
   "definition": "Juego en el que el total que reciben los jugadores no es fijo: hay resultados mejores o peores para todos a la vez, así que conviven el conflicto y el interés común."
  },
  {
+  "slug": "juego-del-ciempies",
+  "term": "Juego del ciempiés",
+  "english": "Centipede game",
+  "definition": "Juego en el que dos jugadores se turnan para parar o continuar un pastel creciente; la inducción hacia atrás predice parar de inmediato, pero en experimentos la gente continúa varias etapas."
+ },
+ {
   "slug": "juego-del-dictador",
   "term": "Juego del dictador",
   "definition": "Uno reparte y el otro no puede rechazar. Mide la generosidad pura."
@@ -814,6 +910,24 @@
   "slug": "juego-del-ultimatum",
   "term": "Juego del ultimátum",
   "definition": "Uno propone un reparto; el otro acepta o ambos se quedan sin nada."
+ },
+ {
+  "slug": "juego-estrategico",
+  "term": "Juego estratégico",
+  "english": "Strategic game",
+  "definition": "Modelo con un conjunto de jugadores, un conjunto de acciones para cada uno y preferencias de cada jugador sobre los perfiles de acciones. Todos eligen una vez y a la vez, sin ver lo que eligen los demás."
+ },
+ {
+  "slug": "juego-estrictamente-competitivo",
+  "term": "Juego estrictamente competitivo",
+  "english": "Strictly competitive game",
+  "definition": "Juego de dos jugadores con preferencias diametralmente opuestas: siempre que uno prefiere un resultado a otro, el otro prefiere lo contrario. Con estrategias mixtas, equivale a poder escribir los pagos de modo que sumen cero."
+ },
+ {
+  "slug": "juego-con-movimientos-simultaneos",
+  "term": "Juego extensivo con movimientos simultáneos",
+  "english": "Extensive game with perfect information and simultaneous moves",
+  "definition": "Juego por etapas en el que, después de algunas historias, varios jugadores eligen a la vez conociendo todo lo ocurrido antes pero no la jugada simultánea de los demás."
  },
  {
   "slug": "juego-repetido",
@@ -832,6 +946,18 @@
   "term": "Juego simultáneo",
   "english": "Simultaneous game",
   "definition": "Los jugadores deciden a la vez, sin ver lo que eligen los demás."
+ },
+ {
+  "slug": "jugada-de-azar",
+  "term": "Jugada de azar (Naturaleza)",
+  "english": "Chance move (Nature)",
+  "definition": "Evento aleatorio dentro de un juego, modelado como las elecciones de un jugador ficticio llamado Naturaleza que elige con probabilidades conocidas y no tiene pagos."
+ },
+ {
+  "slug": "movimiento-de-la-naturaleza",
+  "term": "Jugada de la Naturaleza",
+  "english": "Chance move (move of Nature)",
+  "definition": "Nodo de un árbol de juego donde no decide ningún jugador sino el azar, con probabilidades conocidas. Sirve para modelar incertidumbre dentro del juego."
  },
  {
   "slug": "jugador",
@@ -864,6 +990,12 @@
   "definition": "Cuando la colusión o la regulación fija las dimensiones más visibles de la competencia, la competencia se muda a dimensiones menos observables, como calidad, servicio o trabas administrativas."
  },
  {
+  "slug": "loteria",
+  "term": "Lotería",
+  "english": "Lottery",
+  "definition": "Resultado incierto: una lista de resultados posibles con la probabilidad de cada uno, que suman 1. Si los resultados son sumas de dinero, se llama lotería de dinero."
+ },
+ {
   "slug": "maldicion-del-ganador",
   "term": "Maldición del ganador",
   "english": "Winner's curse",
@@ -880,6 +1012,12 @@
   "definition": "Subir tu peor resultado posible / bajar el mejor resultado posible del rival."
  },
  {
+  "slug": "maxminimizacion",
+  "term": "Maxminimización",
+  "english": "Maxminimization",
+  "definition": "Criterio de decisión que escoge la estrategia cuyo peor resultado posible es el mejor. La estrategia maxminimizadora maximiza el pago que un jugador puede garantizarse sin importar lo que hagan los demás."
+ },
+ {
   "slug": "mejor-alternativa-maan",
   "term": "Mejor alternativa a un acuerdo (MAAN)",
   "english": "BATNA",
@@ -890,6 +1028,12 @@
   "term": "Mejor respuesta",
   "english": "Best response",
   "definition": "La estrategia que más le conviene a un jugador dado lo que hacen los demás."
+ },
+ {
+  "slug": "memoria-perfecta",
+  "term": "Memoria perfecta",
+  "english": "Perfect recall",
+  "definition": "Propiedad de un juego en el que ningún jugador olvida lo que sabía ni las acciones que él mismo tomó antes."
  },
  {
   "slug": "metas-comunes",
@@ -927,10 +1071,22 @@
   "definition": "Acción previa que cambia el juego para lograr un mejor resultado para quien la hace."
  },
  {
+  "slug": "movimiento-de-azar",
+  "term": "Movimiento de azar",
+  "english": "Chance move",
+  "definition": "Nudo de un juego en el que la naturaleza elige una acción con probabilidades conocidas; los jugadores evalúan los resultados por su valor esperado."
+ },
+ {
   "slug": "movimiento-estrategico",
   "term": "Movimiento estratégico",
   "english": "Strategic move",
   "definition": "Acción que cambia el juego para alterar lo que esperan y hacen los demás: compromiso, amenaza o promesa."
+ },
+ {
+  "slug": "movimiento-incondicional",
+  "term": "Movimiento incondicional",
+  "english": "Unconditional move",
+  "definition": "Comprometerse a una acción fija antes de que el otro decida, sin importar lo que él haga; convierte un juego simultáneo en uno donde tú mueves primero."
  },
  {
   "slug": "mutualismo",
@@ -960,6 +1116,12 @@
   "term": "Negociación tácita",
   "english": "Tacit bargaining",
   "definition": "Negociación en la que la comunicación es incompleta o imposible: las partes se ponen de acuerdo con acciones y expectativas compartidas, no con palabras."
+ },
+ {
+  "slug": "neutralidad-al-riesgo",
+  "term": "Neutralidad al riesgo",
+  "english": "Risk neutrality",
+  "definition": "Actitud de quien considera una lotería de dinero tan buena como recibir con certeza su valor esperado; ordena las loterías solo por su promedio."
  },
  {
   "slug": "normas-emergentes",
@@ -1019,6 +1181,12 @@
   "slug": "paradoja-de-condorcet",
   "term": "Paradoja de Condorcet",
   "definition": "Ciclo en el que cada opción pierde contra alguna otra por mayoría, así que ninguna gana a todas."
+ },
+ {
+  "slug": "paradoja-de-la-cadena-de-tiendas",
+  "term": "Paradoja de la cadena de tiendas",
+  "english": "Chain-store paradox",
+  "definition": "Por inducción hacia atrás, una cadena que enfrenta entrantes en muchos mercados debería aceptarlos a todos, aunque la intuición sugiere que combatir a los primeros crearía una reputación disuasoria."
  },
  {
   "slug": "paradoja-de-la-ventaja-estrategica",
@@ -1169,6 +1337,12 @@
   "term": "Principio de indiferencia",
   "english": "Indifference condition",
   "definition": "En un equilibrio mixto, todas las acciones que un jugador usa con probabilidad positiva le dan el mismo pago esperado, y las que no usa le dan igual o menos. Por eso la mezcla de cada jugador se calcula para dejar indiferente al otro."
+ },
+ {
+  "slug": "problema-de-coase",
+  "term": "Problema de Coase",
+  "english": "Coase conjecture (durable-goods monopoly)",
+  "definition": "Un monopolista que vende bienes durables compite con su propio futuro: los clientes esperan rebajas, y eso lo empuja a bajar precios, salvo que se comprometa a no hacerlo, por ejemplo alquilando en vez de vender."
  },
  {
   "slug": "problema-de-retencion",
@@ -1422,6 +1596,12 @@
   "definition": "Sobre cerrado; gana la oferta más alta y paga la segunda. Conviene ofrecer el valor real."
  },
  {
+  "slug": "subjuego",
+  "term": "Subjuego",
+  "english": "Subgame",
+  "definition": "Parte de un juego en forma extensiva que empieza en un nodo cuyo conjunto de información es solo ese nodo, incluye todos sus sucesores y no corta ningún conjunto de información. Puede jugarse como un juego por sí misma."
+ },
+ {
   "slug": "suma-cero",
   "term": "Suma cero",
   "english": "Zero-sum game",
@@ -1474,6 +1654,18 @@
   "definition": "Estudio de los juegos mediante experimentos con personas reales. Schelling sostiene que en los juegos de motivos mixtos es indispensable, porque lo que dos mentes pueden coordinar no se deduce solo con lógica."
  },
  {
+  "slug": "teoria-de-juegos-no-cooperativa",
+  "term": "Teoría de juegos no cooperativa",
+  "english": "Non-cooperative game theory",
+  "definition": "Rama de la teoría de juegos que modela situaciones en las que los jugadores no pueden comunicarse o, si pueden, no pueden firmar acuerdos vinculantes; cada uno decide por su cuenta. Se opone a la teoría cooperativa, que supone coaliciones y contratos que se hacen cumplir."
+ },
+ {
+  "slug": "tipo-de-jugador",
+  "term": "Tipo de jugador",
+  "english": "Type",
+  "definition": "Un jugador después de recibir una señal concreta. Cada tipo tiene su propia creencia sobre los estados y escoge su propia acción; en el análisis se trata a cada tipo como un jugador separado."
+ },
+ {
   "slug": "torneo-por-computadora",
   "term": "Torneo por computadora",
   "english": "Computer tournament",
@@ -1496,6 +1688,18 @@
   "term": "Última oportunidad clara",
   "english": "Last clear chance",
   "definition": "Doctrina legal que Schelling usa para explicar el compromiso: atarte a una posición deja al otro como el único que todavía puede evitar el desastre, y por eso tiene que ceder."
+ },
+ {
+  "slug": "utilidad-esperada",
+  "term": "Utilidad esperada",
+  "english": "Expected utility",
+  "definition": "Promedio de las utilidades de los resultados posibles, ponderado por sus probabilidades. Con utilidades de von Neumann-Morgenstern, un jugador prefiere la lotería con mayor utilidad esperada."
+ },
+ {
+  "slug": "valor-del-juego",
+  "term": "Valor del juego",
+  "english": "Value of the game",
+  "definition": "En un juego estrictamente competitivo donde máx mín = mín máx, ese número común: el pago que el jugador 1 puede garantizarse y al que el jugador 2 puede limitarlo. Coincide con el pago de equilibrio del jugador 1."
  },
  {
   "slug": "valor-o-numero-de-retirada",
