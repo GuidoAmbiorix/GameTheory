@@ -225,6 +225,12 @@
   "definition": "Hacer una lista de lo peor que el otro podría decir o pensar de ti y decirlo tú primero, para desactivarlo antes de que se convierta en un obstáculo."
  },
  {
+  "slug": "ausencia-de-confianza",
+  "term": "Ausencia de confianza",
+  "english": "Absence of trust",
+  "definition": "Primera disfunción de Lencioni: los miembros del equipo no se muestran vulnerables, no admiten errores ni debilidades y gastan energía en protegerse. Su síntoma es la invulnerabilidad."
+ },
+ {
   "slug": "autopercepcion",
   "term": "Autopercepción",
   "english": "Self-perception",
@@ -504,6 +510,12 @@
   "term": "Conexión social",
   "english": "Social connection",
   "definition": "Grado en que una persona mantiene relaciones cercanas y de calidad con otros. Según el estudio de desarrollo adulto de Harvard, es el factor más consistente de salud, felicidad y longevidad."
+ },
+ {
+  "slug": "confianza-basada-en-vulnerabilidad",
+  "term": "Confianza basada en la vulnerabilidad",
+  "english": "Vulnerability-based trust",
+  "definition": "Seguridad de que los compañeros tienen buenas intenciones, que permite admitir errores, debilidades y necesidad de ayuda sin miedo a que se usen en contra de uno."
  },
  {
   "slug": "conflicto-productivo",
@@ -922,6 +934,12 @@
   "definition": "Un resultado es Pareto superior a otro si nadie está peor y al menos alguien está mejor (estrictamente superior si todos están mejor). Un resultado es Pareto eficiente si ningún otro resultado es Pareto superior a él."
  },
  {
+  "slug": "historias-personales",
+  "term": "Ejercicio de historias personales",
+  "english": "Personal histories exercise",
+  "definition": "Ejercicio de bajo riesgo en el que cada miembro del equipo comparte datos de su vida (dónde creció, hermanos, primer trabajo, retos de la infancia) para conocerse como personas y empezar a construir confianza."
+ },
+ {
   "slug": "el-pastel",
   "term": "El pastel",
   "definition": "El valor extra que crea el acuerdo por encima de la suma de los BATNA de todos."
@@ -1332,6 +1350,12 @@
   "definition": "Evaluación (σ, µ) que es el límite de perfiles completamente mixtos y de sus creencias bayesianas. Extiende la regla de Bayes a situaciones de probabilidad cero tratándolas como el resultado de errores que tienden a desaparecer."
  },
  {
+  "slug": "evitar-rendicion-de-cuentas",
+  "term": "Evitar la rendición de cuentas",
+  "english": "Avoidance of accountability",
+  "definition": "Cuarta disfunción de Lencioni: sin compromiso claro, los miembros no se llaman la atención entre sí por conductas o resultados que perjudican al equipo, y los estándares bajan."
+ },
+ {
   "slug": "excedente-de-negociacion",
   "term": "Excedente de negociación",
   "english": "Bargaining surplus",
@@ -1371,6 +1395,18 @@
   "term": "Factor limitante",
   "english": "Limiting factor",
   "definition": "El elemento que pone techo al valor de todo lo demás, como el ruido de una autopista junto a una casa bonita. Conviene buscar los que se pueden corregir barato."
+ },
+ {
+  "slug": "falta-de-atencion-a-resultados",
+  "term": "Falta de atención a los resultados",
+  "english": "Inattention to results",
+  "definition": "Quinta disfunción de Lencioni: los miembros priorizan su estatus, su ego o su área sobre los resultados colectivos del equipo."
+ },
+ {
+  "slug": "falta-de-compromiso",
+  "term": "Falta de compromiso",
+  "english": "Lack of commitment",
+  "definition": "Tercera disfunción de Lencioni: sin haber debatido, los miembros no se comprometen de verdad con las decisiones; hay ambigüedad sobre qué se decidió y quién hace qué."
  },
  {
   "slug": "fenotipo",
@@ -1940,6 +1976,12 @@
   "definition": "Valoramos más aquello que nos costó trabajo, dolor o vergüenza conseguir."
  },
  {
+  "slug": "cinco-disfunciones",
+  "term": "Las cinco disfunciones de un equipo",
+  "english": "The five dysfunctions of a team",
+  "definition": "Modelo de Lencioni en forma de pirámide: ausencia de confianza, temor al conflicto, falta de compromiso, evitar la rendición de cuentas y falta de atención a los resultados. Cada una alimenta a la siguiente."
+ },
+ {
   "slug": "tres-conversaciones",
   "term": "Las tres conversaciones",
   "english": "The three conversations",
@@ -2068,6 +2110,12 @@
   "term": "Memoria perfecta",
   "english": "Perfect recall",
   "definition": "Propiedad de un juego en el que ningún jugador olvida lo que sabía ni las acciones que él mismo tomó antes."
+ },
+ {
+  "slug": "mensajes-en-cascada",
+  "term": "Mensajes en cascada",
+  "english": "Cascading messaging",
+  "definition": "Práctica de Lencioni: al final de cada reunión, el equipo acuerda qué se decidió y qué comunicará cada miembro a su gente, para que el mensaje llegue igual a toda la organización."
  },
  {
   "slug": "mensajes-en-primera-persona",
@@ -2656,9 +2704,21 @@
   "definition": "Técnica de planificación que consiste en imaginar que el proyecto ya fracasó y preguntar por qué. Ayuda a descubrir riesgos que el optimismo o la presión social ocultan."
  },
  {
+  "slug": "presion-de-pares",
+  "term": "Presión de los pares",
+  "english": "Peer pressure (peer accountability)",
+  "definition": "Influencia de los compañeros sobre la conducta de cada miembro. Según Lencioni, el miedo a defraudar a colegas respetados es el mecanismo más eficaz para mantener altos estándares."
+ },
+ {
   "slug": "prima-de-eficiencia",
   "term": "Prima de eficiencia",
   "definition": "La parte del salario que excede lo que la persona ganaría afuera."
+ },
+ {
+  "slug": "primer-equipo",
+  "term": "Primer equipo",
+  "english": "First team",
+  "definition": "Idea de Lencioni: para un directivo, su equipo prioritario es el de sus pares en la dirección, no el departamento que dirige."
  },
  {
   "slug": "autoridad",
@@ -3343,6 +3403,12 @@
   "definition": "Frecuencia con que algo ocurre en casos parecidos. Es el mejor punto de partida para una estimación (la visión desde fuera), antes de ajustar por los detalles del caso."
  },
  {
+  "slug": "temor-al-conflicto",
+  "term": "Temor al conflicto",
+  "english": "Fear of conflict",
+  "definition": "Segunda disfunción de Lencioni: sin confianza, el equipo evita el debate apasionado de ideas, mantiene una armonía artificial y discute a escondidas."
+ },
+ {
   "slug": "ataque-sorpresa",
   "term": "Temor recíproco al ataque sorpresa",
   "english": "Reciprocal fear of surprise attack",
@@ -3424,6 +3490,12 @@
   "term": "Torneo por computadora",
   "english": "Computer tournament",
   "definition": "Experimento de Axelrod en el que programas con distintas estrategias para el dilema del prisionero repetido se enfrentaron todos contra todos para ver cuál sumaba más puntos."
+ },
+ {
+  "slug": "trabajo-en-equipo",
+  "term": "Trabajo en equipo",
+  "english": "Teamwork",
+  "definition": "Capacidad de un grupo de personas de actuar de forma coordinada hacia resultados colectivos. Según Lencioni, es la ventaja competitiva definitiva porque es poderosa y escasa."
  },
  {
   "slug": "tragedia-de-los-comunes",

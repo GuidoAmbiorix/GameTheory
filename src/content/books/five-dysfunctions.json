@@ -1,0 +1,958 @@
+{
+ "slug": "five-dysfunctions",
+ "title": "The Five Dysfunctions of a Team",
+ "titleEs": "Las cinco disfunciones de un equipo",
+ "author": "Patrick Lencioni",
+ "year": 2002,
+ "intro": "Una fábula sobre una nueva directora general que debe convertir a un equipo directivo brillante pero disfuncional en un equipo real. Presenta una pirámide: falta de confianza, miedo al conflicto, falta de compromiso, evitar rendir cuentas y desatención a los resultados.",
+ "whyItMatters": "Es el modelo más usado para diagnosticar equipos. Conecta con la cooperación de Axelrod: sin confianza no hay conflicto sano, y sin conflicto no hay compromiso real.",
+ "level": 5,
+ "order": 18,
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Introducción: el trabajo en equipo como ventaja competitiva",
+   "lede": "Lencioni abre con una afirmación: ni las finanzas, ni la estrategia, ni la tecnología; el trabajo en equipo es la ventaja competitiva definitiva, porque es tan poderoso como escaso. Un amigo suyo, fundador de una empresa de mil millones, le dijo que si lograbas que toda la gente de una organización remara en la misma dirección, podrías dominar cualquier industria, en cualquier mercado, contra cualquier competidor, en cualquier momento. El problema es que los equipos son humanos y, por tanto, disfuncionales. El libro, una fábula seguida de un modelo, explica cómo superarlo.",
+   "centralIdea": "El trabajo en equipo no se logra con teorías complicadas sino con disciplina y valentía para enfrentar cinco disfunciones humanas muy comunes; quien lo logra obtiene una ventaja que pocos competidores pueden igualar.",
+   "centralNote": "El libro se presenta como una fábula de liderazgo: la historia de Kathryn Petersen, nueva directora general de una empresa tecnológica, seguida de un resumen del modelo.",
+   "simple": [
+    "Si todos en una empresa remaran hacia el mismo lado, no habría competidor que la alcanzara. Pero casi nunca pasa, porque las personas desconfían, evitan pelear, no se comprometen, no se exigen y piensan en sí mismas.",
+    "Lencioni cuenta una historia para mostrar cómo una líder arregla eso."
+   ],
+   "rules": [
+    {
+     "label": "Premisa",
+     "text": "El trabajo en equipo es la ventaja competitiva definitiva porque es poderoso y escaso.",
+     "note": "No requiere genialidad, sino disciplina y persistencia."
+    },
+    {
+     "label": "Formato",
+     "text": "Una fábula realista sobre un equipo directivo, seguida de una explicación del modelo de las cinco disfunciones y herramientas para superarlas.",
+     "note": "La historia hace más fácil reconocer las disfunciones en la vida real."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Remar en la misma dirección",
+     "story": "Lencioni cita a un amigo fundador de una empresa que llegó a facturar mil millones de dólares al año: si se logra que toda la gente de una organización reme en la misma dirección, se puede dominar cualquier industria, en cualquier mercado, contra cualquier competidor, en cualquier momento. Lencioni dice que cada vez que repite la frase, la gente asiente con desesperación: entienden que es verdad y, a la vez, que casi nunca lo logran.",
+     "simple": "Un equipo unido le gana a cualquiera, pero casi nadie logra tener un equipo unido.",
+     "lesson": "La alineación del equipo es más valiosa y más escasa que el talento o la estrategia.",
+     "life": "Antes de buscar otra herramienta o metodología, pregúntate si tu equipo rema en la misma dirección. Si no, ese es el problema principal.",
+     "crossRef": "Good Strategy Bad Strategy: acciones coherentes."
+    },
+    {
+     "title": "Los equipos son humanos, por tanto disfuncionales",
+     "story": "El trabajo en equipo es difícil de lograr porque los equipos están formados por seres humanos imperfectos. No se puede comprar ni contratar: hay que construirlo. Lencioni señala que la buena noticia es que no es complicado; el problema es que requiere niveles poco comunes de disciplina y persistencia. Los líderes suelen subestimar el esfuerzo necesario y abandonan antes de ver resultados.",
+     "simple": "No es complicado tener un buen equipo, pero sí es difícil, porque exige constancia.",
+     "lesson": "Construir un equipo exige disciplina sostenida más que conocimientos especiales.",
+     "life": "Si aplicas una práctica de equipo (retrospectivas, reuniones uno a uno) y la abandonas al mes, no verás efecto. Comprométete a sostenerla."
+    },
+    {
+     "title": "Una fábula para reconocer el problema",
+     "story": "Lencioni eligió contar una historia ficticia pero realista porque la gente aprende mejor cuando se ve reflejada. La fábula sigue a Kathryn Petersen, que asume la dirección de DecisionTech, una empresa con más talento y dinero que sus competidores pero con un equipo directivo disfuncional. Después de la historia, una sección resume el modelo de las cinco disfunciones, incluye una evaluación del equipo y propone herramientas para superar cada disfunción.",
+     "simple": "Es más fácil ver tus problemas en la historia de otro.",
+     "lesson": "Las historias ayudan a reconocer dinámicas propias que serían difíciles de admitir en abstracto.",
+     "life": "Al leer la fábula, piensa en qué personaje se parece a ti y a cada miembro de tu equipo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide la alineación",
+     "text": "¿Rema el equipo en la misma dirección?"
+    },
+    {
+     "title": "Sé constante",
+     "text": "El trabajo en equipo se construye con disciplina."
+    },
+    {
+     "title": "Búscate en la historia",
+     "text": "Reconoce tus propias disfunciones."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Ventaja",
+     "text": "El trabajo en equipo es poderoso y escaso."
+    },
+    {
+     "title": "Humanos",
+     "text": "Los equipos son imperfectos por naturaleza."
+    },
+    {
+     "title": "Disciplina",
+     "text": "No es complicado, pero sí difícil."
+    }
+   ],
+   "keyTerms": [
+    "cinco-disfunciones",
+    "trabajo-en-equipo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "Parte uno: bajo rendimiento",
+   "lede": "DecisionTech, en Half Moon Bay, tenía todo para triunfar: el equipo directivo más experimentado y talentoso del sector, más dinero que sus competidores, mejor tecnología y una junta poderosa. Aun así, dos años después de fundada, iba retrasada en ingresos y clientes, y el ambiente era tóxico. La junta reemplazó al fundador, Jeff, por Kathryn Petersen, una ejecutiva de cincuenta y siete años sin experiencia en tecnología. Kathryn pasa sus primeras semanas observando a un equipo de directivos brillantes que no confían entre sí, evitan los conflictos reales y no trabajan como equipo.",
+   "centralIdea": "Un equipo de individuos brillantes puede rendir por debajo de equipos menos talentosos si no funciona como equipo; el primer paso de un líder es observar y diagnosticar antes de intervenir.",
+   "centralNote": "Los personajes: Jeff (fundador, ahora en desarrollo de negocio), Martin (tecnología), JR (ventas), Mikey (marketing), Nick (operaciones), Carlos (atención al cliente) y Jan (finanzas).",
+   "simple": [
+    "Imagina un equipo de béisbol con todas las estrellas de la liga que pierde contra equipos de barrio, porque cada uno juega para sí. Eso era DecisionTech.",
+    "Kathryn llega a arreglarlo, y lo primero que hace es mirar con atención antes de cambiar nada."
+   ],
+   "rules": [
+    {
+     "label": "El diagnóstico",
+     "text": "Talento y recursos no garantizan resultados; un equipo disfuncional los desperdicia.",
+     "note": "DecisionTech iba detrás de dos competidores en ingresos y clientes."
+    },
+    {
+     "label": "La primera decisión de Kathryn",
+     "text": "Observar durante semanas, sin cambiar nada, para entender cómo funciona el equipo realmente.",
+     "note": "Luego organiza una serie de reuniones fuera de la oficina en Napa."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Una empresa con todo y sin resultados",
+     "story": "DecisionTech tenía ejecutivos con currículos impresionantes, un financiamiento envidiable, tecnología superior y una junta con buenos contactos. Pero dos años después de su fundación, las metas de ingresos no se cumplían, los clientes clave se perdían y los empleados más valiosos empezaban a irse. La junta decidió que el problema no era la estrategia ni la tecnología. Jeff, el cofundador y director general, aceptó dejar el cargo y quedarse como jefe de desarrollo de negocio.",
+     "simple": "Tenían a los mejores, el dinero y la tecnología, y aun así perdían.",
+     "lesson": "Cuando hay talento y recursos pero no resultados, el problema suele estar en cómo funciona el equipo.",
+     "life": "Si tu equipo tiene buenos ingenieros y buenas herramientas pero entrega mal, revisa las dinámicas antes de cambiar la tecnología.",
+     "crossRef": "Manager's Path: la gestión de equipos de alto rendimiento."
+    },
+    {
+     "title": "Una directora inesperada",
+     "story": "La junta eligió a Kathryn Petersen, de cincuenta y siete años, que había dirigido operaciones en una empresa industrial y había trabajado en la industria automotriz. No conocía la tecnología ni la cultura de Silicon Valley, y muchos lo vieron como un error. Kathryn tenía algo que importaba más: experiencia construyendo equipos. Su marido era entrenador de baloncesto de secundaria, y ella había aprendido que un equipo de jugadores medios unidos puede vencer a uno de estrellas desunidas.",
+     "simple": "Contrataron a alguien que no sabía de tecnología, pero sí sabía construir equipos.",
+     "lesson": "Para arreglar un equipo, saber construir equipos importa más que saber del producto.",
+     "life": "Como líder técnico, tu valor no es solo tu conocimiento técnico, sino tu capacidad de hacer que el equipo funcione."
+    },
+    {
+     "title": "Observar antes de actuar",
+     "story": "Durante sus primeras semanas, Kathryn casi no hizo nada visible: asistió a reuniones, habló con la gente y observó. Vio a Martin, el genio técnico, escribiendo en su computadora durante las reuniones sin prestar atención. Vio que las reuniones eran aburridas y sin conflicto real: todos eran educados, pero nadie decía lo que pensaba. Vio que las discusiones importantes se daban después, en los pasillos, a espaldas de los demás. Algunos ejecutivos empezaron a pensar que Kathryn no sabía qué hacer.",
+     "simple": "Kathryn primero miró cómo se comportaba el equipo, aunque algunos creyeran que estaba perdida.",
+     "lesson": "Un diagnóstico cuidadoso antes de intervenir evita soluciones equivocadas.",
+     "life": "Al asumir un equipo nuevo, pasa las primeras semanas escuchando y observando. Anota patrones: quién habla, quién calla, dónde se toman las decisiones reales.",
+     "crossRef": "Good Strategy Bad Strategy, cap. 5: el diagnóstico."
+    },
+    {
+     "title": "Los síntomas del equipo",
+     "story": "Kathryn notó síntomas concretos. Nadie admitía debilidades ni pedía ayuda. Las reuniones carecían de debate y las decisiones se tomaban sin compromiso real; luego se cuestionaban a escondidas. Nadie llamaba la atención a un compañero por su bajo desempeño. Cada ejecutivo defendía su área más que los resultados de la empresa. Mikey, la jefa de marketing, era brillante pero despectiva con los demás. JR, el de ventas, prometía cosas que no cumplía. Nick, el de operaciones, sentía que su talento estaba desperdiciado.",
+     "simple": "Nadie confiaba, nadie discutía de verdad, nadie se comprometía, nadie exigía y cada uno miraba lo suyo.",
+     "lesson": "Las cinco disfunciones se manifiestan en conductas observables en las reuniones.",
+     "life": "En tu próxima reunión, observa: ¿alguien admite un error? ¿Hay desacuerdo abierto? ¿Se sale con un compromiso claro? ¿Alguien pide cuentas? ¿Se habla de los resultados del equipo?",
+     "diagram": {
+      "type": "table",
+      "caption": "Síntomas que observó Kathryn",
+      "headers": [
+       "Conducta observada",
+       "Disfunción que revela"
+      ],
+      "rows": [
+       [
+        "Nadie admite debilidades ni pide ayuda",
+        "Ausencia de confianza"
+       ],
+       [
+        "Reuniones aburridas sin debate",
+        "Temor al conflicto"
+       ],
+       [
+        "Decisiones cuestionadas a escondidas",
+        "Falta de compromiso"
+       ],
+       [
+        "Nadie señala el bajo desempeño de otros",
+        "Evitar la rendición de cuentas"
+       ],
+       [
+        "Cada uno defiende su área",
+        "Falta de atención a los resultados"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "La convocatoria a Napa",
+     "story": "Kathryn anunció una serie de reuniones de dos días fuera de la oficina, en el valle de Napa, para el equipo directivo. Varios protestaron: había demasiado trabajo, clientes que atender, productos que lanzar. Kathryn no cedió: dijo que esas reuniones eran el trabajo más importante que tenían. Así terminaba la primera parte: un equipo talentoso, escéptico y molesto, y una líder decidida a cambiarlo.",
+     "simple": "Kathryn obligó al equipo a dedicar tiempo a trabajar como equipo, aunque se quejaran.",
+     "lesson": "Construir un equipo requiere tiempo dedicado, aunque parezca que hay cosas más urgentes.",
+     "life": "Reserva tiempo regular (aunque sea medio día al trimestre) para trabajar con tu equipo en cómo funcionan juntos, no solo en tareas."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diagnostica antes de cambiar",
+     "text": "Observa semanas antes de intervenir."
+    },
+    {
+     "title": "Mira las conductas",
+     "text": "Las disfunciones se ven en las reuniones."
+    },
+    {
+     "title": "Dedica tiempo al equipo",
+     "text": "Es trabajo, no distracción."
+    },
+    {
+     "title": "Valora la habilidad de construir equipos",
+     "text": "Pesa más que saber del producto."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Talento",
+     "text": "No basta sin equipo."
+    },
+    {
+     "title": "Observación",
+     "text": "El diagnóstico va primero."
+    },
+    {
+     "title": "Síntomas",
+     "text": "Las disfunciones se ven en conductas."
+    },
+    {
+     "title": "Tiempo",
+     "text": "El equipo se construye dedicándole tiempo."
+    }
+   ],
+   "keyTerms": [
+    "cinco-disfunciones",
+    "trabajo-en-equipo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Parte dos (I): encender el fuego. La primera prueba y la confianza",
+   "lede": "Antes del primer retiro, Martin anuncia por correo que él y JR irán a ver a un cliente potencial el mismo día del retiro, sin pedir permiso. Kathryn le dice que el retiro es más importante y que deben asistir; el cliente puede esperar. En Napa, Kathryn da su discurso: tienen más talento y dinero que sus competidores pero van detrás, y el problema es que no son un equipo. Fija reglas (estar presentes y participar), presenta la primera disfunción, la ausencia de confianza, y lanza el ejercicio de historias personales. Martin descubre cómo lo ven los demás; Mikey se burla y empieza a quedar aislada.",
+   "centralIdea": "La base de un equipo es la confianza basada en la vulnerabilidad: estar dispuestos a admitir debilidades, errores y necesidad de ayuda sin miedo; un líder la construye siendo vulnerable primero y con ejercicios que ayudan a conocerse como personas.",
+   "centralNote": "Para Lencioni, confianza no es predecir cómo se comportará alguien, sino tener la seguridad de que sus intenciones son buenas y que no hay razón para protegerse de él.",
+   "simple": [
+    "En un equipo donde nadie admite que se equivocó, todos gastan energía cubriéndose. Si el jefe dice «me equivoqué en esto», los demás se atreven a hacerlo también.",
+    "Kathryn empieza por ahí: hacer que su equipo se conozca como personas y se muestre vulnerable."
+   ],
+   "rules": [
+    {
+     "label": "Reglas de las reuniones",
+     "text": "Estar presente y participar: atención total al tema, sin computadoras ni distracciones.",
+     "note": "Kathryn las hizo cumplir desde el primer día."
+    },
+    {
+     "label": "Confianza basada en la vulnerabilidad",
+     "text": "Los miembros del equipo admiten debilidades y errores, piden ayuda y reconocen las habilidades de los demás sin miedo a que se use en su contra.",
+     "note": "Es la base de la pirámide."
+    },
+    {
+     "label": "Historias personales",
+     "text": "Cada miembro comparte dónde creció, cuántos hermanos tiene, su pasatiempo, su primer trabajo y su peor trabajo o un reto importante de su infancia.",
+     "note": "Un ejercicio de bajo riesgo que humaniza a los compañeros."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La primera prueba",
+     "story": "Martin, el jefe técnico, envió un correo a todo el equipo: él y JR irían a reunirse con ASA Manufacturing, un posible cliente, durante el primer día y medio del retiro. No pidió permiso ni mencionó el conflicto. Kathryn lo llamó y le dijo que el retiro tenía prioridad; si el cliente era serio, entendería un cambio de fecha. Martin protestó, pero Kathryn se mantuvo firme. La mañana del retiro, Kathryn temió que Martin no apareciera; llegó a las 8:59.",
+     "simple": "Kathryn dejó claro desde el principio que trabajar en el equipo era la prioridad, aunque hubiera un cliente en juego.",
+     "lesson": "El líder debe demostrar con decisiones concretas que el trabajo de equipo es prioritario.",
+     "life": "Si cancelas la retrospectiva cada vez que hay una urgencia, el equipo aprende que no importa. Protege esos espacios.",
+     "crossRef": "Good Strategy Bad Strategy: elegir y renunciar."
+    },
+    {
+     "title": "El discurso",
+     "story": "Kathryn empezó con una idea que repetiría muchas veces: tenemos más dinero, más experiencia, mejor tecnología y mejores contactos que nuestros competidores, y aun así dos de ellos van por delante. La razón es que no funcionamos como equipo. Anunció que su objetivo era convertirlos en un equipo y que eso exigiría cambios incómodos. Martin abrió su computadora; cuando Kathryn le preguntó si estaba revisando correos, él dijo que tomaba notas. Kathryn aprovechó para establecer las reglas: estar presentes y participar.",
+     "simple": "Les dijo la verdad: tenían todo para ganar y estaban perdiendo porque no eran un equipo.",
+     "lesson": "Nombrar el problema con claridad y repetirlo es parte del liderazgo.",
+     "life": "Repite el mensaje central a tu equipo una y otra vez. Lo que parece redundante para ti apenas empieza a calar en ellos."
+    },
+    {
+     "title": "La pirámide y la primera disfunción",
+     "story": "Kathryn dibujó un triángulo con cinco niveles. En la base, la ausencia de confianza: los miembros no se muestran vulnerables, no admiten errores ni debilidades. Sin confianza, aparece el temor al conflicto: no se debaten ideas con pasión. Sin conflicto, falta compromiso: la gente no se compromete con decisiones en las que no participó. Sin compromiso, se evita la rendición de cuentas: nadie llama la atención a otros. Y sin eso, falta atención a los resultados: cada uno prioriza su ego o su área.",
+     "simple": "Las cinco disfunciones se apilan: sin confianza no hay debate, sin debate no hay compromiso, sin compromiso nadie exige, y sin exigencia cada uno mira lo suyo.",
+     "lesson": "Las disfunciones están encadenadas; la confianza es la base de todo.",
+     "life": "Si tu equipo no discute abiertamente, no empieces por técnicas de debate: revisa si hay confianza.",
+     "diagram": {
+      "type": "table",
+      "caption": "La pirámide de las cinco disfunciones (de la base a la cima)",
+      "headers": [
+       "Nivel",
+       "Disfunción",
+       "Síntoma"
+      ],
+      "rows": [
+       [
+        "1 (base)",
+        "Ausencia de confianza",
+        "Invulnerabilidad"
+       ],
+       [
+        "2",
+        "Temor al conflicto",
+        "Armonía artificial"
+       ],
+       [
+        "3",
+        "Falta de compromiso",
+        "Ambigüedad"
+       ],
+       [
+        "4",
+        "Evitar la rendición de cuentas",
+        "Estándares bajos"
+       ],
+       [
+        "5 (cima)",
+        "Falta de atención a los resultados",
+        "Estatus y ego"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Historias personales",
+     "story": "Para empezar a construir confianza, Kathryn pidió a cada uno que contara dónde creció, cuántos hermanos tenía, sus pasatiempos, su primer trabajo y su peor trabajo. Fue un ejercicio sencillo y de bajo riesgo, pero revelador: los ejecutivos llevaban dos años trabajando juntos y no sabían casi nada unos de otros. Al oír de dónde venía cada uno, empezaron a verse como personas y no solo como rivales por recursos.",
+     "simple": "Contar cosas simples de la vida de cada uno hizo que se vieran como personas.",
+     "lesson": "Conocerse como personas es el primer paso hacia la confianza.",
+     "life": "En tu próxima reunión de equipo, dedica quince minutos a que cada uno cuente algo de su historia (dónde creció, su primer trabajo). Es simple y cambia el clima.",
+     "crossRef": "Supercommunicators, cap. 3: preguntas profundas."
+    },
+    {
+     "title": "Martin y Mikey: el espejo",
+     "story": "Al hablar de estilos de comportamiento, el equipo le dijo a Martin, con cuidado, que su forma de trabajar hacía que la gente sintiera que no le interesaban. Martin se mostró sorprendido y apenado: no era su intención, y no sabía cómo cambiarlo. Fue un momento de vulnerabilidad real. Mikey rompió el momento con un comentario burlón sobre la arrogancia de los jefes técnicos. Nadie se rió, salvo Martin, avergonzado. Kathryn se reprochó después no haber corregido a Mikey: era claro que su conducta afectaba al grupo.",
+     "simple": "Martin se abrió y Mikey se burló. Kathryn notó que Mikey dañaba la confianza del equipo.",
+     "lesson": "Un solo miembro que castiga la vulnerabilidad puede frenar la confianza de todo el equipo.",
+     "life": "Si alguien de tu equipo se burla cuando otro admite un error, corrígelo en el momento. Si no, nadie más se arriesgará."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Protege el tiempo de equipo",
+     "text": "No lo sacrifiques por urgencias."
+    },
+    {
+     "title": "Repite el mensaje",
+     "text": "Lo que parece redundante apenas empieza a calar."
+    },
+    {
+     "title": "Sé vulnerable primero",
+     "text": "El equipo sigue el ejemplo del líder."
+    },
+    {
+     "title": "Corrige a quien castiga la vulnerabilidad",
+     "text": "En el momento."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Prioridad",
+     "text": "El equipo va antes que la urgencia."
+    },
+    {
+     "title": "Pirámide",
+     "text": "Las disfunciones se encadenan."
+    },
+    {
+     "title": "Historias",
+     "text": "Conocerse genera confianza."
+    },
+    {
+     "title": "Vulnerabilidad",
+     "text": "Hay que protegerla."
+    }
+   ],
+   "keyTerms": [
+    "cinco-disfunciones",
+    "ausencia-de-confianza",
+    "confianza-basada-en-vulnerabilidad",
+    "historias-personales"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Parte dos (II): resultados, conflicto, compromiso y una meta común",
+   "lede": "En el segundo día del retiro, Kathryn salta a la cima de la pirámide: la falta de atención a los resultados colectivos, cuando cada uno busca reconocimiento individual o defiende su área. Luego vuelve al temor al conflicto con una comparación inolvidable: las reuniones deberían ser tan interesantes como las películas, porque ambas tratan de conflicto. Presenta la falta de compromiso y, para practicar, pide al equipo un debate real: elegir una sola meta común para el resto del año. Tras discutir entre cuota de mercado, producto y costos, el equipo acuerda una meta: conseguir nuevos clientes.",
+   "centralIdea": "Un equipo necesita un ego colectivo mayor que los egos individuales, debates apasionados sobre ideas y decisiones claras con las que todos se comprometan, aunque no todos estén de acuerdo; una sola meta común ordena todo lo demás.",
+   "centralNote": "Kathryn: «Si todo es importante, nada lo es». La meta común debe ser una sola.",
+   "simple": [
+    "Si cada jugador de un equipo de fútbol solo quiere meter goles para su estadística, el equipo pierde. Hay que querer que gane el equipo.",
+    "Kathryn enseña que para eso hay que discutir con pasión, decidir con claridad y tener una sola meta compartida."
+   ],
+   "rules": [
+    {
+     "label": "Falta de atención a los resultados",
+     "text": "Los miembros buscan reconocimiento individual o defienden su área en lugar de los resultados del equipo.",
+     "note": "La clave es que el ego colectivo sea mayor que el individual."
+    },
+    {
+     "label": "Temor al conflicto",
+     "text": "Sin confianza, los equipos evitan el debate apasionado de ideas y recurren a una armonía artificial; las discusiones ocurren a escondidas.",
+     "note": "El conflicto de ideas no es pelea personal."
+    },
+    {
+     "label": "Falta de compromiso",
+     "text": "Sin debate, la gente no se compromete de verdad con las decisiones: finge estar de acuerdo y luego no las sigue.",
+     "note": "Compromiso no es consenso: es claridad y aceptación."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El ego colectivo",
+     "story": "Kathryn explicó la disfunción de la cima: la tendencia a buscar reconocimiento individual a costa de los resultados del equipo. Nick preguntó si se trataba de ego. Kathryn respondió que el ego tiene su lugar, pero que el ego colectivo debe ser mayor que el individual. Propuso un marcador común: metas y medidas compartidas que se usen para tomar decisiones a diario. Preguntó cuántas veces habían movido recursos de un departamento a otro a mitad de trimestre para salvar una meta en riesgo. La respuesta fue nunca: cada uno protegía su presupuesto.",
+     "simple": "Cada uno cuidaba su área; nadie movía recursos para que la empresa ganara.",
+     "lesson": "Los resultados colectivos requieren metas comunes que guíen las decisiones diarias.",
+     "life": "Pregunta a tu equipo: ¿alguna vez cedimos recursos a otro equipo para que la empresa cumpliera una meta? Si la respuesta es no, hay un problema de resultados.",
+     "crossRef": "Dictator's Handbook: intereses individuales frente a colectivos."
+    },
+    {
+     "title": "El primer equipo",
+     "story": "Kathryn insistió en que, para cada ejecutivo, su primer equipo debía ser el equipo directivo, no el departamento que dirigía. Esto les costó: estaban acostumbrados a verse como representantes de sus áreas, defendiendo sus intereses en las reuniones. Cuando Kathryn preguntó por qué no habían movido recursos para cumplir metas comunes, Mikey se puso a la defensiva. Hubo un momento de tensión que se apagó sin discusión. «Así es como funciona», pensó Kathryn: el conflicto se ahogaba antes de nacer.",
+     "simple": "El equipo de cada director debe ser el de los directores, no su departamento.",
+     "lesson": "Los líderes deben priorizar el equipo del que son pares sobre el equipo que dirigen.",
+     "life": "Como líder técnico, tu primer equipo puede ser el de otros líderes de producto y diseño. Defiende las metas comunes, no solo las de tus desarrolladores."
+    },
+    {
+     "title": "Reuniones como películas",
+     "story": "Kathryn preguntó cuántos preferían ir a una reunión antes que a una película. Nadie levantó la mano. Su hijo, que estudió cine, le enseñó que una película dura más o menos lo que una reunión, pero es interesante porque tiene conflicto; sin conflicto, al público no le importa qué pasa a los personajes. Las reuniones, que además son interactivas, deberían ser al menos igual de interesantes. Jan y Carlos señalaron que llevaban meses hablando de tercerizar la informática sin decidir, porque nadie quería molestar a nadie, y eso era lo que más molestaba. Kathryn prometió que desde ese día todas las reuniones tendrían conflicto.",
+     "simple": "Las reuniones aburren porque nadie discute de verdad. Con debate real, se vuelven interesantes y útiles.",
+     "lesson": "Evitar el conflicto alarga las decisiones y empeora el clima; el debate de ideas es necesario.",
+     "life": "Si un tema se repite en cada reunión sin decidirse, es señal de conflicto evitado. Ponlo en la mesa y oblíguense a debatirlo.",
+     "crossRef": "Supercommunicators, cap. 5: conflicto productivo."
+    },
+    {
+     "title": "Una sola meta para el año",
+     "story": "Kathryn pidió al equipo definir una meta común para el resto del año. Nick y JR propusieron cuota de mercado; Martin, mejorar el producto; Jan, contener costos. Carlos preguntó si podían tener varias; Kathryn respondió que si todo es importante, nada lo es. El debate fue el más productivo que Kathryn había visto en la empresa. Jeff, el antiguo director, se atrevió a decir que la cuota de mercado no era la medida correcta, porque no conocían bien el tamaño del mercado: lo que necesitaban eran más buenos clientes. JR le dio la razón, y el equipo se comprometió con una meta concreta de nuevos clientes.",
+     "simple": "Discutieron de verdad y eligieron una sola meta: conseguir buenos clientes.",
+     "lesson": "Una meta común única, elegida tras un debate real, alinea al equipo.",
+     "life": "Define con tu equipo una sola meta prioritaria para el trimestre, después de un debate real. Escríbela y úsala para decidir.",
+     "crossRef": "Good Strategy Bad Strategy: elegir un foco.",
+     "diagram": {
+      "type": "table",
+      "caption": "El debate sobre la meta común",
+      "headers": [
+       "Propuesta",
+       "Quién",
+       "Argumento"
+      ],
+      "rows": [
+       [
+        "Cuota de mercado",
+        "Nick y JR",
+        "Si quedamos atrás, el producto no importa"
+       ],
+       [
+        "Mejorar el producto",
+        "Martin",
+        "Sin producto, no hay mercado"
+       ],
+       [
+        "Contener costos",
+        "Jan",
+        "Hay que cuidar el dinero"
+       ],
+       [
+        "Nuevos clientes",
+        "Jeff",
+        "No conocemos el mercado; necesitamos buenos clientes"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Lo que viene será peor",
+     "story": "Al cerrar el retiro, Kathryn advirtió que durante las dos semanas siguientes sería intolerante con la falta de confianza y el ego individual, que fomentaría el conflicto, exigiría compromisos claros y esperaba que se pidieran cuentas entre ellos. Sabía que las cosas probablemente empeorarían antes de mejorar. Lencioni adelanta que uno de los ejecutivos no estaría en el siguiente retiro, y que no sería Mikey.",
+     "simple": "Kathryn sabía que el cambio iba a doler antes de dar resultados.",
+     "lesson": "Construir un equipo implica un periodo incómodo; el líder debe anticiparlo y sostenerse.",
+     "life": "Cuando empieces a exigir más franqueza y responsabilidad, espera resistencia. No retrocedas en las primeras semanas."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pon un marcador común",
+     "text": "Metas compartidas para decidir a diario."
+    },
+    {
+     "title": "Define el primer equipo",
+     "text": "Tus pares van antes que tu área."
+    },
+    {
+     "title": "Busca el conflicto de ideas",
+     "text": "Los temas eternos son conflictos evitados."
+    },
+    {
+     "title": "Una sola meta",
+     "text": "Si todo es importante, nada lo es."
+    },
+    {
+     "title": "Sostén el cambio",
+     "text": "Empeorará antes de mejorar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Ego colectivo",
+     "text": "Mayor que el individual."
+    },
+    {
+     "title": "Conflicto",
+     "text": "Hace interesantes y útiles las reuniones."
+    },
+    {
+     "title": "Compromiso",
+     "text": "Nace del debate."
+    },
+    {
+     "title": "Foco",
+     "text": "Una sola meta común."
+    }
+   ],
+   "keyTerms": [
+    "falta-de-atencion-a-resultados",
+    "temor-al-conflicto",
+    "falta-de-compromiso",
+    "primer-equipo",
+    "conflicto-productivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Parte tres: el trabajo pesado. Rendición de cuentas, Nick, JR y Mikey",
+   "lede": "De vuelta en la oficina, el avance de Napa parece evaporarse: el equipo actúa como si le diera vergüenza haberse abierto. Kathryn sabe que es normal. Nick convoca una reunión para proponer comprar una empresa competidora y estalla cuando el equipo lo cuestiona; JR renuncia de golpe, y Nick, que ya había pensado en irse, asume las ventas. En el segundo retiro, el equipo enfrenta a Martin sobre los recursos de producto, practica la rendición de cuentas entre pares y Kathryn finalmente despide a Mikey, que amenaza con pelear. El equipo aprende a discutir sobre ideas sin que se vuelva personal.",
+   "centralIdea": "La rendición de cuentas entre pares es la presión más eficaz para el desempeño, pero solo funciona si hay confianza, debate y compromiso; y a veces construir un equipo exige sacar a alguien que, por talentoso que sea, destruye la confianza.",
+   "centralNote": "Kathryn: pelear por los temas es el trabajo de los directivos; si no lo hacen, sus equipos quedan con problemas que no pueden resolver.",
+   "simple": [
+    "Si un compañero no cumple y nadie se lo dice, los demás bajan su nivel. Lo más poderoso no es que el jefe lo regañe, sino que sus compañeros le pidan cuentas.",
+    "Kathryn enseña al equipo a exigirse entre sí, y toma la decisión más difícil: despedir a alguien brillante que daña al equipo."
+   ],
+   "rules": [
+    {
+     "label": "Evitar la rendición de cuentas",
+     "text": "Cuando no hay compromiso claro, ni siquiera las personas más enfocadas se atreven a llamar la atención a sus pares por acciones que perjudican al equipo.",
+     "note": "Síntoma: estándares bajos."
+    },
+    {
+     "label": "Presión de los pares",
+     "text": "La forma más eficaz de mantener altos estándares es la presión de los compañeros, no la del jefe.",
+     "note": "El miedo a defraudar a colegas respetados motiva más que la autoridad."
+    },
+    {
+     "label": "Recaída esperada",
+     "text": "Tras un avance en un retiro, el equipo suele retroceder al volver a la rutina. Es normal; el líder debe sostener el esfuerzo.",
+     "note": "Kathryn lo había visto muchas veces."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La recaída",
+     "story": "De vuelta en la oficina, Kathryn se sorprendió de lo rápido que se desvaneció el progreso. Hubo destellos, como una reunión conjunta de Carlos y Martin con sus equipos sobre satisfacción del cliente, pero en general el equipo estaba a la defensiva, como avergonzado de haberse mostrado vulnerable. Kathryn había vivido esto antes: es el patrón típico después de un primer retiro. No se desanimó; sabía que había que seguir empujando.",
+     "simple": "Después del retiro, todos volvieron a sus viejas costumbres, como si nada hubiera pasado.",
+     "lesson": "Los cambios de equipo retroceden al principio; la persistencia del líder es clave.",
+     "life": "Si después de una buena retrospectiva el equipo vuelve a lo de siempre, no concluyas que no funcionó. Repite y sostén."
+    },
+    {
+     "title": "Nick, la adquisición y el estallido",
+     "story": "Nick, el jefe de operaciones, se sentía desperdiciado. Convocó una reunión para proponer comprar una empresa competidora. Kathryn cuestionó la idea: dijo que la adquisición agravaría los problemas políticos internos. Otros se sumaron. Nick estalló, frustrado de que su experiencia no se valorara y dando a entender que había pensado en irse. Kathryn sospechaba que Nick renunciaría. Pero el conflicto abierto, aunque doloroso, fue un paso adelante: por primera vez, alguien decía lo que pensaba en la mesa.",
+     "simple": "Nick explotó porque sentía que no lo valoraban. Fue duro, pero al fin habló claro.",
+     "lesson": "El conflicto abierto, aunque incómodo, es mejor que el resentimiento oculto.",
+     "life": "Cuando alguien estalla en una reunión, no lo castigues de inmediato: busca qué frustración real hay detrás."
+    },
+    {
+     "title": "JR renuncia y Nick asume ventas",
+     "story": "En la reunión siguiente faltaban Nick y JR. Nick llegó y anunció que JR había renunciado la noche anterior. Alguien sugirió que JR temía no saber vender el producto. El equipo debía decidir quién se haría cargo de ventas. Jeff dijo que nunca había dirigido ventas. Mikey recordó que Nick había dirigido equipos de ventas y operaciones de campo. Martin recordó que Nick había querido dejar esa etiqueta. Tras debatirlo, Nick aceptó asumir ventas. Jan comentó después que, si alguien hubiera predicho que JR se iría y Nick lo reemplazaría, habría pensado que todo estaba planeado.",
+     "simple": "Se fue el de ventas y Nick, que se sentía desaprovechado, tomó su lugar.",
+     "lesson": "Un equipo que debate abiertamente puede resolver crisis rápido y reasignar talento.",
+     "life": "Cuando alguien clave se vaya, discute con el equipo quién puede asumir su rol. A veces el mejor candidato es alguien que se siente desaprovechado."
+    },
+    {
+     "title": "Pedir cuentas entre pares",
+     "story": "En el segundo retiro, el equipo enfrentó a Martin: cuestionaron cuántos recursos dedicaba a tecnología futura en lugar de hacer que el mercado adoptara la actual. Martin se defendía como si dudaran de su inteligencia. Kathryn intervino: nadie, por inteligente que sea, puede saber la respuesta correcta sin escuchar a los demás. El equipo practicó la rendición de cuentas: un ejercicio en el que cada uno nombraba la contribución más importante de cada compañero y lo que debía mejorar por el bien del equipo. Fue incómodo, pero útil. Jan dijo que parecía que se estaban peleando; Kathryn respondió que sí, sobre temas, y que ese era su trabajo.",
+     "simple": "Aprendieron a decirse en la cara qué hacía bien y qué debía mejorar cada uno.",
+     "lesson": "La rendición de cuentas entre pares sostiene los estándares mejor que la autoridad del jefe.",
+     "life": "Prueba el ejercicio de efectividad del equipo: cada uno dice la mayor fortaleza y el mayor punto de mejora de cada compañero, con respeto.",
+     "diagram": {
+      "type": "table",
+      "caption": "Ejercicio de efectividad del equipo",
+      "headers": [
+       "Paso",
+       "Qué se hace"
+      ],
+      "rows": [
+       [
+        "1",
+        "Cada miembro piensa en la contribución más importante de cada compañero al equipo"
+       ],
+       [
+        "2",
+        "Cada miembro piensa en lo que cada compañero debe mejorar o eliminar por el bien del equipo"
+       ],
+       [
+        "3",
+        "Se comparte persona por persona, empezando por el líder"
+       ],
+       [
+        "4",
+        "Se discute qué se aprendió y cómo se aplicará"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "La última batalla de Mikey",
+     "story": "Mikey era brillante en marketing, pero despreciaba a sus compañeros, se burlaba de los esfuerzos del equipo y destruía la confianza. Kathryn habló con ella en privado: le dijo que no encajaba en el equipo que estaban construyendo y que probablemente sería más feliz en otro lugar. Mikey respondió que no renunciaría, que tendrían que despedirla y que su esposo era abogado. Pidió tres meses de indemnización, sus opciones de acciones y que constara que había renunciado. Kathryn se mantuvo firme y con respeto. Mikey se fue. Kathryn reconoció ante el equipo que había errado al no haberla corregido antes.",
+     "simple": "Kathryn despidió a la directora más talentosa porque dañaba al equipo.",
+     "lesson": "A veces el líder debe sacar a una persona talentosa que impide que el equipo funcione.",
+     "life": "Si alguien muy capaz envenena el clima del equipo y no cambia tras hablarlo, tu responsabilidad es actuar. El costo de no hacerlo lo pagan todos.",
+     "crossRef": "Manager's Path: gestionar a las personas difíciles."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Sostén tras la recaída",
+     "text": "Retroceder al principio es normal."
+    },
+    {
+     "title": "Busca la frustración detrás del estallido",
+     "text": "No castigues el conflicto honesto."
+    },
+    {
+     "title": "Practica la rendición de cuentas entre pares",
+     "text": "Fortalezas y mejoras de cada uno."
+    },
+    {
+     "title": "Actúa con quien destruye la confianza",
+     "text": "Aunque sea talentoso."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Recaída",
+     "text": "El cambio retrocede antes de avanzar."
+    },
+    {
+     "title": "Conflicto",
+     "text": "Mejor abierto que oculto."
+    },
+    {
+     "title": "Pares",
+     "text": "La presión de los compañeros sostiene estándares."
+    },
+    {
+     "title": "Decisión",
+     "text": "El equipo va antes que el talento individual."
+    }
+   ],
+   "keyTerms": [
+    "evitar-rendicion-de-cuentas",
+    "rendicion-de-cuentas",
+    "presion-de-pares",
+    "conflicto-productivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Parte cuatro: tracción. La cosecha y la prueba de fuego",
+   "lede": "En el último retiro en Napa, Kathryn repite su discurso y advierte que aún no han salido del bosque: hace falta disciplina y persistencia. Durante dos días el equipo discute con intensidad temas de negocio, a veces cooperando y a veces chocando, pero casi no habla de trabajo en equipo, lo que Kathryn toma como señal de progreso. Tres meses después llega la prueba de fuego: la empresa que Nick quería comprar ofrece comprar DecisionTech. El equipo, ya unido, rechaza la oferta. Un año después, Kathryn reduce su equipo directo a cinco personas y saca a Jeff de él, explicando por qué.",
+   "centralIdea": "Un equipo sano se reconoce no por hablar de trabajo en equipo sino por discutir intensamente los temas reales, mantenerse unido y enfocarse en resultados; y el líder debe ajustar la composición del equipo cuando la organización crece, aunque duela.",
+   "centralNote": "Kathryn: cuanto más grande la empresa, más pequeño debe ser el equipo de la cima.",
+   "simple": [
+    "Cuando un equipo funciona, ya no necesita hablar de cómo trabajar juntos: simplemente discute los problemas reales, se ríe y se queda junto en los descansos.",
+    "La historia termina mostrando ese equipo y una última decisión difícil de Kathryn."
+   ],
+   "rules": [
+    {
+     "label": "Señales de progreso",
+     "text": "El equipo discute temas de negocio con intensidad, se mantiene unido en los descansos, se ríe y agenda reuniones entre sí al volver.",
+     "note": "Ya no hace falta hablar del trabajo en equipo."
+    },
+    {
+     "label": "Tamaño del equipo directivo",
+     "text": "Cuanto más grande la empresa, más pequeño debe ser el equipo de la cima, para que las discusiones sigan siendo fluidas y sustanciales.",
+     "note": "Kathryn pasa de ocho a cinco reportes directos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Todavía no salimos del bosque",
+     "story": "Kathryn empezó el último retiro con su discurso habitual: más experiencia, más dinero, mejor tecnología, y aun así detrás de dos competidores en ingresos y clientes. Advirtió que era demasiado pronto para ver resultados en la cuenta de resultados y que había visto muchos equipos más avanzados retroceder. Durante los dos días, el equipo trabajó los temas de negocio con discusiones intensas, a veces cooperando y a veces a punto de pelear. Casi no hablaron de trabajo en equipo directamente, lo que Kathryn interpretó como progreso.",
+     "simple": "Kathryn no los dejó confiarse: el cambio de conducta tarda en verse en los números.",
+     "lesson": "La disciplina debe mantenerse aunque haya avances; los resultados tardan en llegar.",
+     "life": "Cuando tu equipo mejore en cómo trabaja, no bajes la guardia. Los resultados de negocio llegan meses después."
+    },
+    {
+     "title": "Ruido y risas",
+     "story": "Kathryn notó dos señales en los descansos. Primero, el equipo se quedaba junto en lugar de dispersarse como en los retiros anteriores. Segundo, eran más ruidosos que nunca, y uno de los sonidos más frecuentes era la risa. Al terminar, aunque agotados, todos querían agendar reuniones entre ellos al volver a la oficina. El equipo empezaba a ser un equipo.",
+     "simple": "Cuando un equipo se une, se nota: están juntos, discuten y se ríen.",
+     "lesson": "Las señales informales (cercanía, humor, iniciativa de reunirse) revelan la salud del equipo.",
+     "life": "Observa los descansos y los canales informales de tu equipo. Si hay risas y colaboración espontánea, vas por buen camino."
+    },
+    {
+     "title": "La prueba de fuego",
+     "story": "Tres meses después, con un nuevo vicepresidente de marketing, Joseph, Kathryn anunció una sorpresa: Green Banana, la empresa que Nick había propuesto comprar, había conseguido financiamiento y ofrecía comprar DecisionTech por bastante más de lo que valía. La junta dejaba la decisión al equipo. Martin reaccionó con pasión: no entregaría todo a una empresa con nombre de fruta verde. Jan pidió no descartarlo tan rápido: era dinero real. Jeff explicó que la junta quería saber si tenían el fuego en el vientre, si estaban comprometidos con la empresa y entre ellos. Uno a uno votaron en contra, entre risas.",
+     "simple": "Les ofrecieron vender la empresa con ganancia, y todos decidieron quedarse porque creían en su equipo.",
+     "lesson": "Un equipo cohesionado está dispuesto a apostar por sí mismo.",
+     "life": "Si tu equipo rechaza una salida fácil para seguir con un proyecto difícil, es señal de compromiso real. Cuídalo.",
+     "crossRef": "Thinking in Bets: decisiones bajo incertidumbre."
+    },
+    {
+     "title": "Un equipo más pequeño",
+     "story": "Más de un año después, con más de 250 empleados, la rotación había bajado y la moral subía, con una baja temporal cuando la empresa no cumplió sus números. Kathryn decidió que su equipo directo, ya de ocho personas, era demasiado grande para discusiones fluidas. Reorganizó: Nick volvió a ser director de operaciones, con ventas y atención al cliente a su cargo; recursos humanos pasó a Jan. Quedaron cinco reportes directos. Y anunció que Jeff, el fundador, ya no asistiría a las reuniones del equipo directivo, sin haber renunciado ni haber sido despedido.",
+     "simple": "Al crecer la empresa, Kathryn achicó su equipo para que siguiera funcionando bien.",
+     "lesson": "El tamaño del equipo directivo debe permitir debates reales; a mayor organización, menor equipo en la cima.",
+     "life": "Si tus reuniones de liderazgo tienen demasiada gente para debatir de verdad, reorganiza: menos personas en la mesa, más claridad.",
+     "crossRef": "Manager's Path: estructuras de equipos que crecen.",
+     "diagram": {
+      "type": "table",
+      "caption": "El equipo de Kathryn tras la reorganización",
+      "headers": [
+       "Persona",
+       "Rol"
+      ],
+      "rows": [
+       [
+        "Martin",
+        "Director de tecnología"
+       ],
+       [
+        "Jan",
+        "Directora financiera (con recursos humanos)"
+       ],
+       [
+        "Nick",
+        "Director de operaciones (con ventas y atención al cliente)"
+       ],
+       [
+        "Joseph",
+        "Vicepresidente de marketing"
+       ],
+       [
+        "Jeff",
+        "Desarrollo de negocio (fuera de las reuniones del equipo directivo)"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Decisiones difíciles sin drama",
+     "story": "El equipo se sorprendió de que Kathryn anunciara el cambio de Jeff con tan poca emoción, y preguntó si había renunciado o si lo había despedido. No: simplemente su rol ya no requería estar en el equipo directivo. Kathryn había hablado con cada uno antes, con delicadeza pero con seguridad. La historia muestra que un líder de equipo no evita las decisiones incómodas; las toma con claridad y las explica.",
+     "simple": "Kathryn tomó otra decisión difícil, la explicó con calma y siguió adelante.",
+     "lesson": "Las decisiones de estructura deben tomarse por el bien del equipo, con claridad y respeto.",
+     "life": "Cuando cambies roles en tu equipo, habla primero con cada persona afectada y luego explícalo al grupo con claridad."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No te confíes",
+     "text": "Mantén la disciplina aunque haya avances."
+    },
+    {
+     "title": "Lee las señales informales",
+     "text": "Risas, cercanía, iniciativa."
+    },
+    {
+     "title": "Pon a prueba el compromiso",
+     "text": "Los momentos difíciles revelan la cohesión."
+    },
+    {
+     "title": "Ajusta el tamaño",
+     "text": "Equipos pequeños en la cima."
+    },
+    {
+     "title": "Explica las decisiones",
+     "text": "Con claridad y respeto."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Persistencia",
+     "text": "Los resultados tardan."
+    },
+    {
+     "title": "Señales",
+     "text": "Un equipo sano se nota."
+    },
+    {
+     "title": "Compromiso",
+     "text": "Un equipo unido apuesta por sí mismo."
+    },
+    {
+     "title": "Estructura",
+     "text": "Menos personas, mejores debates."
+    }
+   ],
+   "keyTerms": [
+    "cinco-disfunciones",
+    "primer-equipo",
+    "falta-de-atencion-a-resultados"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "El modelo: entender y superar las cinco disfunciones",
+   "lede": "La última parte resume el modelo de forma práctica. Construir un equipo cohesionado es difícil pero no complicado. Lencioni describe cada disfunción, sus síntomas, lo que gana un equipo que la supera, herramientas concretas para trabajarla y el papel del líder. También ofrece una evaluación para que cualquier equipo diagnostique sus disfunciones. Visto en positivo, un equipo funcional confía, debate ideas sin filtro, se compromete con decisiones, se exige mutuamente y se enfoca en resultados colectivos.",
+   "centralIdea": "Las cinco disfunciones se superan con herramientas simples y un líder que da el ejemplo: vulnerabilidad primero, permiso para el conflicto, claridad en las decisiones, presión entre pares y foco público en los resultados.",
+   "centralNote": "En positivo: los miembros de un equipo cohesionado confían entre sí, debaten ideas sin filtro, se comprometen con las decisiones, se piden cuentas y se centran en los resultados colectivos.",
+   "simple": [
+    "Para cada uno de los cinco problemas hay herramientas sencillas: contar historias personales, nombrar los desacuerdos escondidos, cerrar cada reunión diciendo qué se decidió, revisar avances con regularidad y publicar los resultados del equipo.",
+    "Lo más importante es que el líder dé el ejemplo en cada una."
+   ],
+   "rules": [
+    {
+     "label": "Confianza",
+     "text": "Herramientas: historias personales, ejercicio de efectividad del equipo, perfiles de personalidad y comportamiento, retroalimentación de 360 grados. Líder: mostrarse vulnerable primero.",
+     "note": "Los ejercicios vivenciales como las cuerdas sirven poco por sí solos."
+    },
+    {
+     "label": "Conflicto",
+     "text": "Herramientas: minar el conflicto (sacar a la luz desacuerdos enterrados), permiso en tiempo real (animar a no retroceder en un debate sano), instrumentos de estilos de conflicto. Líder: no proteger a los demás del conflicto; modelarlo.",
+     "note": "El conflicto productivo es sobre ideas, no personas."
+    },
+    {
+     "label": "Compromiso",
+     "text": "Herramientas: mensajes en cascada (al final de cada reunión, acordar qué se comunicará), plazos claros, análisis de contingencia y peor escenario, decisiones en temas de bajo riesgo. Líder: estar cómodo con decidir aunque haya incertidumbre.",
+     "note": "Compromiso es claridad y aceptación, no consenso."
+    },
+    {
+     "label": "Rendición de cuentas",
+     "text": "Herramientas: publicar metas y estándares, revisiones de avance simples y regulares, recompensas por logros del equipo. Líder: dejar que el equipo sea el primer mecanismo de rendición de cuentas, pero ser el árbitro final.",
+     "note": "La presión de los pares es la más eficaz."
+    },
+    {
+     "label": "Resultados",
+     "text": "Herramientas: declaración pública de resultados, recompensas basadas en resultados. Líder: poner el foco en los resultados y reconocer solo a quienes contribuyen a las metas del equipo.",
+     "note": "Evitar el estatus y el ego individuales."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Difícil, pero no complicado",
+     "story": "Lencioni insiste en que construir un equipo cohesionado no es complicado; mantenerlo simple es esencial, sea un comité ejecutivo, un departamento o un equipo cualquiera. Lo difícil es la disciplina para practicar lo que se sabe. El modelo puede verse en positivo: un equipo funcional confía, debate ideas sin filtro, se compromete con las decisiones y los planes, se piden cuentas entre sí y se enfoca en los resultados colectivos. Incluye una evaluación de quince preguntas para que el equipo identifique en qué disfunción está más débil.",
+     "simple": "Las ideas son simples; lo difícil es practicarlas de forma constante.",
+     "lesson": "El valor del modelo está en su sencillez y en la disciplina de aplicarlo.",
+     "life": "Haz con tu equipo la evaluación de las cinco disfunciones y elige trabajar la más débil durante un trimestre.",
+     "diagram": {
+      "type": "table",
+      "caption": "Disfunción, síntoma y conducta del equipo sano",
+      "headers": [
+       "Disfunción",
+       "Síntoma",
+       "Equipo sano"
+      ],
+      "rows": [
+       [
+        "Ausencia de confianza",
+        "Invulnerabilidad",
+        "Admite errores y pide ayuda"
+       ],
+       [
+        "Temor al conflicto",
+        "Armonía artificial",
+        "Debate ideas sin filtro"
+       ],
+       [
+        "Falta de compromiso",
+        "Ambigüedad",
+        "Decide con claridad y se alinea"
+       ],
+       [
+        "Evitar la rendición de cuentas",
+        "Estándares bajos",
+        "Se piden cuentas entre pares"
+       ],
+       [
+        "Falta de atención a los resultados",
+        "Estatus y ego",
+        "Se enfoca en resultados colectivos"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Construir confianza",
+     "story": "Un equipo con confianza admite debilidades y errores, pide ayuda, acepta preguntas sobre su área, da el beneficio de la duda, reconoce las habilidades de los demás y ofrece y acepta disculpas. Las herramientas: el ejercicio de historias personales, el ejercicio de efectividad del equipo, los perfiles de personalidad y la retroalimentación de 360 grados. Lencioni critica los ejercicios vivenciales como los cursos de cuerdas: pueden ayudar, pero rara vez bastan. Lo más importante: el líder debe mostrarse vulnerable primero, de forma genuina, arriesgándose a perder prestigio.",
+     "simple": "Para que el equipo confíe, el jefe tiene que ser el primero en admitir sus errores.",
+     "lesson": "La vulnerabilidad del líder es el detonante de la confianza en el equipo.",
+     "life": "En tu próxima reunión, admite un error tuyo concreto y qué aprendiste. Es la herramienta más poderosa que tienes para construir confianza.",
+     "crossRef": "Supercommunicators, cap. 1: vulnerabilidad compartida."
+    },
+    {
+     "title": "Hacer productivo el conflicto",
+     "story": "Los equipos que temen al conflicto tienen reuniones aburridas, dejan que la política florezca, ignoran temas controvertidos y pierden tiempo con posturas. Los que lo abrazan tienen reuniones vivas, sacan ideas de todos y resuelven rápido. Herramientas: el «minero de conflictos», alguien que saca a la luz desacuerdos enterrados; el permiso en tiempo real, interrumpir un debate tenso para recordar que es sano; e instrumentos que muestran los estilos de conflicto de cada persona. El líder debe resistir la tentación de proteger a los demás del conflicto: interrumpir un debate impide que el equipo aprenda a manejarlo.",
+     "simple": "Saca los desacuerdos escondidos y recuerda en el momento que discutir ideas es bueno.",
+     "lesson": "El conflicto productivo se cultiva con roles explícitos y con un líder que no lo corta.",
+     "life": "Designa en cada reunión importante a alguien que pregunte: «¿Quién no está de acuerdo y no lo ha dicho?»."
+    },
+    {
+     "title": "Lograr compromiso",
+     "story": "El compromiso no exige consenso ni certeza: exige claridad y aceptación. Las personas aceptan decisiones con las que no estaban de acuerdo si sintieron que se escucharon sus ideas. Herramientas: los mensajes en cascada, que al final de cada reunión aclaran qué se decidió y qué se comunicará a los equipos; plazos claros para decidir; análisis de contingencias y del peor escenario para reducir el miedo a equivocarse; y practicar decisiones rápidas en temas de bajo riesgo. El líder debe sentirse cómodo decidiendo aunque la decisión resulte equivocada.",
+     "simple": "No hace falta que todos estén de acuerdo; hace falta que todos sepan qué se decidió y lo apoyen.",
+     "lesson": "La claridad y los plazos generan compromiso más que la búsqueda de consenso.",
+     "life": "Cierra cada reunión con cinco minutos para responder: ¿qué decidimos?, ¿quién hace qué?, ¿qué les diremos a nuestros equipos?",
+     "crossRef": "Getting to Yes: del acuerdo a la acción."
+    },
+    {
+     "title": "Rendición de cuentas y resultados",
+     "story": "Para la rendición de cuentas, Lencioni propone herramientas clásicas: publicar las metas y los estándares para que sea fácil señalar desviaciones; revisiones de avance simples y regulares; y recompensas por los logros del equipo en lugar de individuales. El líder debe permitir que el equipo sea el primer mecanismo de rendición de cuentas, pero intervenir como árbitro cuando sea necesario. Para los resultados, recomienda declarar públicamente las metas, lo que aumenta el compromiso, y vincular las recompensas a los resultados. El líder debe ser el primero en mostrar que solo le importan los resultados colectivos.",
+     "simple": "Publica las metas, revisa avances con frecuencia, premia al equipo y declara en público lo que quieren lograr.",
+     "lesson": "Lo visible y compartido se cumple más que lo privado e individual.",
+     "life": "Publica en un tablero visible las metas del trimestre de tu equipo y revísenlas cada semana en cinco minutos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Evalúa al equipo",
+     "text": "Identifica la disfunción más débil."
+    },
+    {
+     "title": "Sé vulnerable primero",
+     "text": "Admite tus errores."
+    },
+    {
+     "title": "No cortes el debate",
+     "text": "Deja que el equipo aprenda a discutir."
+    },
+    {
+     "title": "Cierra con claridad",
+     "text": "Qué se decidió y qué se comunica."
+    },
+    {
+     "title": "Haz visibles las metas",
+     "text": "Publicadas y revisadas con frecuencia."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sencillez",
+     "text": "Difícil, pero no complicado."
+    },
+    {
+     "title": "Confianza",
+     "text": "Empieza por el líder."
+    },
+    {
+     "title": "Conflicto",
+     "text": "Se cultiva, no se evita."
+    },
+    {
+     "title": "Compromiso",
+     "text": "Claridad, no consenso."
+    },
+    {
+     "title": "Resultados",
+     "text": "Visibles y colectivos."
+    }
+   ],
+   "keyTerms": [
+    "cinco-disfunciones",
+    "confianza-basada-en-vulnerabilidad",
+    "conflicto-productivo",
+    "mensajes-en-cascada",
+    "presion-de-pares"
+   ],
+   "exercises": []
+  }
+ ]
+}
