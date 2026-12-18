@@ -8,7 +8,7 @@
  "order": 6,
  "intro": "El clásico de Schelling, Premio Nobel de Economía 2005. Escrito en plena Guerra Fría, transformó la teoría de juegos con ideas sobre el poder de atarse las manos, las amenazas creíbles, los puntos focales y la amenaza que deja algo al azar.",
  "whyItMatters": "Muchas de las ideas de Dixit y Nalebuff nacen aquí. Leer la fuente te da la profundidad para usar el compromiso, la coordinación tácita y la política al borde del abismo con criterio.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 0,
@@ -191,7 +191,7 @@
      "simple": "Disuadir es hacer que el otro no actúe porque cree que tu reacción le saldrá cara, y que si se porta bien no le harás nada.",
      "lesson": "Toda amenaza disuasiva lleva escondida una promesa: si no lo haces, no te castigo.",
      "life": "Si le dices a un desarrollador que la próxima vez que rompa producción sin pruebas pierde acceso a desplegar, la amenaza solo funciona si es creíble (lo harás de verdad) y si va con la promesa clara de que, cumpliendo el proceso, conserva su autonomía. Una amenaza que lo acorrala sin salida produce resistencia o renuncia.",
-     "crossRef": "The Art of Strategy (cap. 5, Movimientos estratégicos) formaliza esta lista: amenaza, promesa, compromiso y la necesidad de credibilidad."
+     "crossRef": "The Art of Strategy (cap. 6, Movimientos estratégicos) formaliza esta lista: amenaza, promesa, compromiso y la necesidad de credibilidad."
     },
     {
      "title": "Una teoría del no uso hábil de la fuerza",
@@ -247,7 +247,7 @@
      "simple": "Si el extorsionador sabe que de verdad no puedes pagar, deja de extorsionarte.",
      "lesson": "Quitarte opciones a la vista del otro puede protegerte o darte poder.",
      "life": "Cuando un cliente presiona por un cambio urgente fuera de proceso, decir la regla del equipo es que nada entra a producción sin pasar por QA, y yo no tengo forma de saltarla funciona mejor que discutir caso por caso. Al no poder ceder, dejas de ser blanco de la presión. Úsalo con honestidad: la regla debe ser real.",
-     "crossRef": "The Art of Strategy (cap. 6, Compromisos creíbles) recoge esta idea: quemar las naves, delegar en agentes, cortar la comunicación. Nixon la llevó al extremo con su teoría del loco."
+     "crossRef": "The Art of Strategy (cap. 7, Cómo hacer creíbles las estrategias) recoge esta idea: quemar las naves, delegar en agentes, cortar la comunicación. Nixon la llevó al extremo con su teoría del loco."
     },
     {
      "title": "Paradojas: voto secreto, negociadores atados y puentes quemados",
@@ -555,7 +555,7 @@
      "simple": "Poder ser castigado si no cumples es lo que hace que los demás confíen en tus promesas. Si no confías, empiecen con algo chiquito y vayan subiendo.",
      "lesson": "La capacidad de obligarte es un activo: quien no puede prometer creíblemente no puede hacer buenos tratos.",
      "life": "Un freelancer sin contrato ni historial no consigue proyectos grandes aunque sea brillante, porque nadie puede hacerle cumplir. Ofrecer penalidades, pagos por hitos o un sprint piloto es lo que le abre la puerta. Y cuidado al medir lo observable: si premias tickets cerrados o líneas de código, eso es lo que tendrás.",
-     "crossRef": "Es la salida al dilema del prisionero: con promesas exigibles, cooperar se vuelve posible. The Art of Strategy (cap. 5) distingue amenaza y promesa por quién quiere el compromiso y qué pasa si funciona. Dividir el trato en pasos crea artificialmente un juego repetido, como en La evolución de la cooperación (Axelrod); atar pagos a lo observable es el problema de riesgo moral."
+     "crossRef": "Es la salida al dilema del prisionero: con promesas exigibles, cooperar se vuelve posible. The Art of Strategy (cap. 6) distingue amenaza y promesa por quién quiere el compromiso y qué pasa si funciona. Dividir el trato en pasos crea artificialmente un juego repetido, como en La evolución de la cooperación (Axelrod); atar pagos a lo observable es el problema de riesgo moral."
     },
     {
      "title": "El juego ilustrativo: compromiso, amenaza, promesa y vinculación",
@@ -563,7 +563,7 @@
      "simple": "Con cuatro casillas se ven todas las jugadas: atarse primero, amenazar con hacer daño a ambos, prometer no traicionar y usar un juego para presionar en otro.",
      "lesson": "Para cada situación pregúntate si necesitas un compromiso, una amenaza, una promesa o una combinación, y si las reglas permiten comunicarlas.",
      "life": "Antes de una negociación con otra área, dibuja la matriz: qué puede hacer cada uno, qué resultado prefiere cada uno, y si te falta compromiso (mover primero), amenaza (respuesta condicional dañina) o promesa (garantía de no traicionar). La matriz te dice qué movimiento estratégico necesitas.",
-     "crossRef": "Estas figuras anticipan la clasificación de movimientos estratégicos de The Art of Strategy (cap. 5): compromisos incondicionales, amenazas y promesas condicionales, y su combinación.",
+     "crossRef": "Estas figuras anticipan la clasificación de movimientos estratégicos de The Art of Strategy (cap. 6): compromisos incondicionales, amenazas y promesas condicionales, y su combinación.",
      "diagram": {
       "type": "matrix",
       "caption": "Figura 1, negociación ordinaria (números ilustrativos; las figuras no vienen en el texto)",
@@ -2157,7 +2157,7 @@
      "simple": "Para frenar a alguien basta con plantarte. Para moverlo tienes que empezar a empujar, y el empujón tiene que doler hasta que se mueva.",
      "lesson": "Obligar es más difícil que disuadir: exige iniciar una presión continua que solo el cumplimiento del otro detiene.",
      "life": "Para evitar que un equipo despliegue sin pruebas, basta un pipeline que bloquee el merge (disuasión pasiva). Para que el equipo pague la deuda técnica acumulada, tienes que iniciar algo: por ejemplo, congelar features nuevas hasta que la cobertura suba.",
-     "crossRef": "Thinking Strategically / The Art of Strategy (cap. 5, Strategic Moves) distingue igual amenazas disuasivas y compulsivas; Schelling desarrolla el término compellence en Arms and Influence (1966).",
+     "crossRef": "Thinking Strategically / The Art of Strategy (cap. 6, Strategic Moves) distingue igual amenazas disuasivas y compulsivas; Schelling desarrolla el término compellence en Arms and Influence (1966).",
      "diagram": {
       "type": "table",
       "caption": "Disuasión frente a compelencia",
@@ -2211,7 +2211,7 @@
      "simple": "No se trata de que el otro dude de si tú quieres saltar. Se trata de que los dos estén en un terreno donde cualquiera se puede resbalar.",
      "lesson": "La ambigüedad sobre tu voluntad parece farol; la ambigüedad sobre un proceso que nadie domina genera riesgo real.",
      "life": "Ética y práctica: la política al borde del abismo solo es legítima si el riesgo que creas es proporcional a lo que defiendes y si el otro tiene una salida clara. En el trabajo, casi siempre es mejor reservarla para conflictos serios; usada por costumbre, quema relaciones y, tarde o temprano, alguien se resbala de verdad.",
-     "crossRef": "Dixit y Nalebuff (Thinking Strategically / The Art of Strategy, cap. 8 Brinkmanship) aplican esta definición a la crisis de los misiles de Cuba de 1962, posterior a este libro, y formalizan la zona aceptable de riesgo: suficientemente alta para disuadir, suficientemente baja para que el que amenaza la tolere.",
+     "crossRef": "Dixit y Nalebuff (Thinking Strategically / The Thinking Strategically, cap. 8 Brinkmanship) aplican esta definición a la crisis de los misiles de Cuba de 1962, posterior a este libro, y formalizan la zona aceptable de riesgo: suficientemente alta para disuadir, suficientemente baja para que el que amenaza la tolere.",
      "diagram": {
       "type": "tree",
       "caption": "Tres maneras de amenazar con la guerra",
