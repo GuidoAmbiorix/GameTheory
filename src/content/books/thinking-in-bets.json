@@ -1,0 +1,860 @@
+{
+ "slug": "thinking-in-bets",
+ "title": "Thinking in Bets",
+ "titleEs": "Pensar en apuestas",
+ "author": "Annie Duke",
+ "year": 2018,
+ "intro": "Una campeona de póker explica por qué la vida se parece más al póker que al ajedrez: decidimos con información incompleta y con suerte de por medio. Enseña a separar la calidad de una decisión de su resultado y a pensar cada decisión como una apuesta.",
+ "whyItMatters": "Es la base de todo lo demás: antes de jugar contra otros, hay que aprender a decidir bien con incertidumbre. Para un líder técnico, cambia cómo se evalúan proyectos, errores y personas.",
+ "level": 1,
+ "order": 1,
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "La vida es póker, no ajedrez",
+   "lede": "Annie Duke dejó un doctorado en psicología cognitiva y fue jugadora profesional de póker durante veinte años, con más de 4 millones de dólares en premios. Su tesis: lo que nos pasa depende de dos cosas, la calidad de nuestras decisiones y la suerte, y casi nunca sabemos separarlas. Este primer capítulo presenta el error central, juzgar una decisión por su resultado (lo que los jugadores llaman resulting), explica por qué el cerebro cae en él y propone ver la vida como el póker de von Neumann: información oculta, azar y engaño, no un tablero de ajedrez donde todo está a la vista.",
+   "centralIdea": "Un buen resultado no prueba una buena decisión, ni un mal resultado prueba una mala: la vida mezcla calidad de decisión y suerte, y hay que aprender a separarlas.",
+   "centralNote": "En teoría de juegos: la vida es un juego de información incompleta con movimientos de la naturaleza; evaluar por el resultado ignora la probabilidad con que cada resultado podía ocurrir.",
+   "simple": [
+    "Piensa en un gerente que decide no hacer un despliegue el viernes por la tarde y el lunes un competidor lanza la misma función antes. Todos dicen que «se equivocó». Pero si la regla de no desplegar viernes evita caídas nueve de cada diez veces, la decisión fue buena aunque esta vez saliera mal.",
+    "Duke dice que el ajedrez no se parece a la vida: ahí todo está a la vista y casi no hay azar. La vida se parece al póker: no ves las cartas del otro, sale la carta que sale y aun así debes decidir. Por eso hay que juzgar el proceso, no solo el resultado."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Por qué este no es un libro de póker",
+     "story": "Duke cuenta que a los 26 años, enferma antes de terminar su tesis, se mudó a Montana y empezó a jugar póker en el sótano de un bar de Billings por recomendación de su hermano Howard, jugador profesional. Lo que iba a ser un descanso fueron veinte años de carrera: ganó un brazalete de la Serie Mundial y el Torneo de Campeones. Una mano dura unos dos minutos y puede tener hasta veinte decisiones, con un resultado inmediato: el póker fue su laboratorio para estudiar cómo aprendemos y decidimos.",
+     "simple": "El póker da mucha retroalimentación, pero engañosa: se gana con malas manos y se pierde con buenas.",
+     "lesson": "Lo que determina cómo nos va son dos cosas: la calidad de nuestras decisiones y la suerte.",
+     "life": "En tu trabajo también recibes resultados todo el tiempo (despliegues, entregas, evaluaciones). Pregúntate cuánto de cada resultado fue decisión y cuánto azar antes de sacar conclusiones.",
+     "crossRef": "La teoría de juegos de von Neumann nació de una versión simplificada del póker."
+    },
+    {
+     "title": "Pete Carroll y la «peor jugada» del Super Bowl",
+     "story": "En el Super Bowl XLIX de 2015, con 26 segundos por jugar y cuatro puntos abajo en la yarda uno, el entrenador de Seattle Pete Carroll pidió un pase en vez de darle el balón a Marshawn Lynch. Lo interceptaron y perdieron. Los titulares lo llamaron la peor decisión de la historia. Pero en esa temporada, de 66 pases desde la yarda uno, ninguno había sido interceptado, y en quince temporadas la tasa era de cerca de 2%. El pase tenía alta probabilidad de touchdown o de pase incompleto, que dejaba dos jugadas más. Carroll dijo después que fue el peor resultado de una jugada, no la peor jugada.",
+     "simple": "Si el pase se completaba, lo habrían llamado genio. La decisión era la misma; solo cambió la suerte.",
+     "lesson": "Juzgar una decisión solo por su resultado es «resultadismo», y casi todos lo hacemos.",
+     "life": "En la revisión de un incidente, primero reconstruye qué se sabía y qué opciones había al momento de decidir, antes de mirar cómo salió.",
+     "crossRef": "Valor esperado: una buena decisión maximiza el resultado promedio, no garantiza el resultado de una sola vez."
+    },
+    {
+     "title": "Los peligros del resultadismo",
+     "story": "Duke pide a ejecutivos traer su mejor y su peor decisión del año. Siempre traen su mejor y su peor resultado. Un director general dijo que su peor decisión fue despedir al presidente de su empresa porque los reemplazos fueron malos y las ventas cayeron. Al revisar el proceso, había hecho un buen análisis: había evaluado alternativas, consultado y pensado en el riesgo de no encontrar reemplazo. El resultado fue malo, pero la decisión fue razonable. El resultadismo nos hace cambiar estrategias buenas por pocos malos resultados y premiar decisiones malas que salieron bien.",
+     "simple": "Si siempre conectas lo malo con decisiones malas, vas a cambiar lo que funciona y repetir lo que tuvo suerte.",
+     "lesson": "Una relación demasiado estrecha entre resultado y calidad de decisión distorsiona el aprendizaje.",
+     "life": "Cuando evalúes a alguien de tu equipo, separa su proceso (análisis, información usada, alternativas) del resultado. Así no castigas buenas decisiones con mala suerte ni premias la imprudencia afortunada.",
+     "crossRef": "Superforecasting: medir la calidad del juicio con muchas predicciones, no con una sola."
+    },
+    {
+     "title": "Un cerebro que no fue hecho para la racionalidad",
+     "story": "Duke usa la idea de Kahneman de dos sistemas: el reflexivo, rápido y automático, y el deliberativo, lento y costoso. Colin Camerer, economista conductual, le dijo que la delgada capa de corteza prefrontal ya está sobrecargada: no podemos simplemente pensar más. Los atajos del sistema rápido nos mantuvieron vivos, pero cuestan: por ejemplo, despachamos a un compañero que nos interrumpe sin escuchar si traía información útil. Como en la ilusión de Müller-Lyer, saber que hay un sesgo no lo hace desaparecer.",
+     "simple": "No basta con saber que tienes sesgos. Necesitas herramientas, como una regla para medir líneas que parecen distintas.",
+     "lesson": "El objetivo no es cambiar el cerebro, sino trabajar con sus límites usando prácticas que alineen la reacción rápida con las metas de largo plazo.",
+     "life": "Crea «reglas de bolsillo» para decisiones repetidas (listas de verificación antes de desplegar, criterios para aprobar cambios) que hagan el trabajo cuando no tienes tiempo de pensar.",
+     "crossRef": "Influence (Cialdini): los atajos automáticos que otros explotan."
+    },
+    {
+     "title": "Póker frente a ajedrez",
+     "story": "Jacob Bronowski cuenta que le preguntó a von Neumann si la teoría de juegos era sobre juegos como el ajedrez. Von Neumann respondió que el ajedrez no es un juego sino un cálculo bien definido; los juegos reales, como la vida, tienen faroles, pequeñas tácticas de engaño y la pregunta de qué cree el otro que voy a hacer. En el ajedrez no hay información oculta y casi no hay suerte: si pierdes, hubo mejores jugadas que no viste. En el póker puedes jugar perfecto y perder; un novato puede ganarle a un campeón en una mano.",
+     "simple": "En el ajedrez, perder significa que jugaste peor. En el póker, perder puede significar solo que te tocó mala carta.",
+     "lesson": "La calidad de vida es la suma de la calidad de las decisiones más la suerte, y la información oculta hace difícil aprender de los resultados.",
+     "life": "La mayoría de las decisiones de liderazgo (contratar, priorizar, estimar) son póker: información incompleta y azar. No esperes certeza de ajedrez para decidir.",
+     "crossRef": "Juegos de información incompleta (Osborne y Gibbons): no conoces el tipo del otro ni todos los movimientos de la naturaleza."
+    },
+    {
+     "title": "«No estoy segura»: usar la incertidumbre a nuestro favor",
+     "story": "En la escuela, «no sé» es una respuesta incorrecta. Duke cita al neurocientífico Stuart Firestein y a Maxwell: la ignorancia consciente es el preludio de todo avance. Los buenos jugadores no buscan estar seguros, sino saber cuán inseguros están y estimar las probabilidades de cada resultado. La experiencia afina esas estimaciones, pero nadie sabe cómo saldrá la próxima mano. A veces la mejor opción tiene poca probabilidad de éxito, como una empresa emergente o un abogado con un caso difícil que elige la estrategia menos mala.",
+     "simple": "Decir «no estoy seguro, creo que hay 70% de que funcione» es más preciso y más útil que decir «sí» o «no».",
+     "lesson": "Aceptar la incertidumbre representa mejor el mundo y evita el pensamiento en blanco y negro.",
+     "life": "En reuniones de planificación, pide estimaciones con probabilidad o rango («entre 3 y 5 semanas, 80% de confianza») en vez de fechas únicas.",
+     "crossRef": "Estrategias mixtas y valor esperado: decidir con probabilidades, no con certezas."
+    },
+    {
+     "title": "Redefinir el error",
+     "story": "Si una decisión es una apuesta, no es «correcta» o «incorrecta» por cómo salió una vez. Un mal resultado puede venir de mala suerte, de información oculta, de elegir lo mejor entre opciones malas o de apostar a algo poco probable con un gran premio. La segunda mejor opción no es un error: está entre los extremos. Duke compara pensar en correcto o incorrecto con una báscula que solo marca 50 o 500 libras. A cambio, hay que renunciar al placer de «yo tenía razón» cuando algo sale bien.",
+     "simple": "No estuviste mal solo porque salió mal, y no estuviste bien solo porque salió bien.",
+     "lesson": "Tomar mejores decisiones es calibrar entre tonos de gris, no acertar entre correcto e incorrecto.",
+     "life": "Elimina de tu vocabulario de equipo el «te lo dije». Reemplázalo por «¿qué sabíamos y qué probabilidad le dábamos?».",
+     "crossRef": "Distribuciones de resultados: en juegos con azar, el criterio es la estrategia, no la realización."
+    },
+    {
+     "title": "Perder duele el doble",
+     "story": "Un gran jugador con ventaja clara sobre la mesa igual pierde más del 40% del tiempo al final de ocho horas. Los mejores inversionistas en empresas emergentes tienen mayoría de malos resultados. Si nos medimos por resultados, sentiremos que nos equivocamos mucho. Y según la aversión a la pérdida de Kahneman y Tversky, perder duele cerca del doble de lo que alegra ganar: ganar 100 dólares se siente como perder 50. Necesitaríamos dos resultados buenos por cada malo solo para quedar emocionalmente igual.",
+     "simple": "Si cada mal resultado lo vives como un error personal, vas a sufrir mucho más de lo que disfrutas.",
+     "lesson": "Separar decisión y resultado no solo mejora el aprendizaje: también estabiliza las emociones.",
+     "life": "Cuando un proyecto falle, celebra igual el buen proceso del equipo. Si solo celebras los éxitos, enseñas a la gente a esconder los riesgos.",
+     "crossRef": "Aversión a la pérdida y teoría prospectiva: los pagos no se sienten simétricos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Evalúa el proceso",
+     "text": "En revisiones y evaluaciones, reconstruye qué se sabía y qué opciones había antes de mirar el resultado."
+    },
+    {
+     "title": "Pide probabilidades",
+     "text": "Cambia las promesas de certeza por estimaciones con rango y nivel de confianza."
+    },
+    {
+     "title": "Crea reglas para el sistema rápido",
+     "text": "Listas de verificación y criterios previos protegen las decisiones que tomas bajo presión."
+    },
+    {
+     "title": "No castigues la mala suerte",
+     "text": "Distingue el error de proceso del resultado desafortunado al dar retroalimentación."
+    },
+    {
+     "title": "Celebra buenas decisiones",
+     "text": "Reconoce el buen proceso aunque el resultado no acompañe."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Dos ingredientes",
+     "text": "Lo que te pasa depende de tus decisiones y de la suerte."
+    },
+    {
+     "title": "Resultadismo",
+     "text": "Juzgar una decisión por su resultado es el error más común."
+    },
+    {
+     "title": "Póker, no ajedrez",
+     "text": "La vida tiene información oculta y azar."
+    },
+    {
+     "title": "Saber que no sabes",
+     "text": "«No estoy seguro» es el inicio de una buena decisión."
+    },
+    {
+     "title": "Tonos de gris",
+     "text": "Las decisiones se calibran, no se aciertan o fallan."
+    },
+    {
+     "title": "Perder duele más",
+     "text": "Medirte por resultados te hará sufrir el doble."
+    }
+   ],
+   "keyTerms": [
+    "resultadismo",
+    "informacion-incompleta",
+    "valor-esperado",
+    "aversion-a-la-perdida",
+    "sesgo-cognitivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "¿Apostamos?",
+   "lede": "Este capítulo establece que toda decisión es una apuesta: elegimos entre futuros posibles con información incompleta y ponemos en juego dinero, tiempo, reputación o felicidad. El problema es que nuestras apuestas son tan buenas como nuestras creencias, y formamos creencias de manera descuidada: creemos lo que oímos, casi nunca lo verificamos y, cuando aparece información nueva, la torcemos para que confirme lo que ya creíamos. Ser inteligente empeora el problema. La herramienta de Duke es la pregunta «¿apostamos?» y expresar la confianza como un porcentaje.",
+   "centralIdea": "Toda decisión es una apuesta sobre el futuro, y las apuestas solo son tan buenas como las creencias en que se basan; por eso hay que examinar y calibrar las creencias.",
+   "centralNote": "En teoría de juegos: decidir es elegir una estrategia según creencias sobre estados del mundo; la actualización bayesiana exige que la evidencia cambie las creencias, no al revés.",
+   "simple": [
+    "Piensa en un equipo convencido de que la base de datos es la causa de la lentitud de la aplicación. Nadie lo midió, pero «todo el mundo lo sabe». Si alguien dijera «¿apostamos 1.000 pesos?», de pronto todos pedirían ver los datos.",
+    "Duke propone justamente eso: tratar cada creencia como algo por lo que estarías dispuesto a apostar, y decir cuán seguro estás en porcentaje. Así te obligas a revisar lo que crees y dejas espacio para que otros te corrijan."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Treinta días en Des Moines",
+     "story": "John Hennigan, jugador legendario apodado «Johnny World», vivía de noche en Las Vegas. En una partida, sus compañeros le apostaron a que no aguantaría un mes en Des Moines, Iowa, encerrado en una sola calle con un hotel, un restaurante y un bar que cerraban a las diez de la noche. Aceptó por 30.000 dólares. A los dos días negoció pagar la mitad para volver. Duke usa la historia para mostrar que Hennigan apostaba sobre su propio futuro: comparaba la versión de sí mismo en Des Moines con la que se quedaba en Las Vegas.",
+     "simple": "Hennigan no solo apostó contra sus amigos: apostó a cómo se sentiría él en una vida distinta, y se equivocó.",
+     "lesson": "Una apuesta es una decisión sobre un futuro incierto, con algo en juego.",
+     "life": "Aceptar un nuevo trabajo, mudarte o cambiar de tecnología son apuestas sobre tu futuro. Escribe qué esperas ganar y qué te haría reconocer que te equivocaste.",
+     "crossRef": "Decisiones contra la naturaleza: el resultado depende de un estado incierto, no de otro jugador."
+    },
+    {
+     "title": "Todas las decisiones son apuestas",
+     "story": "Pensamos que apostar es solo el juego de suma cero de un casino. Pero la definición amplia es elegir entre alternativas inciertas arriesgando algo valioso. Pedir pollo en vez de carne, contratar a alguien, invertir, son apuestas. La mayoría no son contra otra persona, sino contra las versiones de nosotros mismos que no elegimos: el yo que se queda, el yo que se va. El arrepentimiento («sabía que debía elegir lo otro») es la voz de una de esas versiones.",
+     "simple": "Cada vez que eliges, apuestas a que el futuro que escoges será mejor que los que dejas.",
+     "lesson": "Hacer explícito el riesgo en cada decisión ayuda a decidir mejor que ignorarlo.",
+     "life": "Para decisiones importantes del equipo, escribe las alternativas reales que estás descartando y qué tendría que pasar para que hubieran sido mejores.",
+     "crossRef": "Costo de oportunidad: el pago de una opción se mide contra las alternativas descartadas."
+    },
+    {
+     "title": "Nuestras apuestas valen lo que valen nuestras creencias",
+     "story": "En un episodio de la comedia WKRP en Cincinnati, el gerente de la radio lanza pavos vivos desde un helicóptero para el Día de Acción de Gracias, creyendo que los pavos vuelan. Caen como piedras. Duke dice que así funcionan muchas creencias: suenan razonables y nadie las verifica. En póker, muchos jugadores creían que las cartas consecutivas del mismo palo eran buenas porque las veían ganar en televisión; cuando llevaron su registro de ganancias, descubrieron que perdían con ellas. Algo parecido pasó con las dietas bajas en grasa, impulsadas en parte por investigación financiada en secreto por la industria del azúcar.",
+     "simple": "Si tu creencia es falsa, tu apuesta será mala aunque decidas con cuidado.",
+     "lesson": "Una decisión es tan buena como la información y las creencias que la sostienen.",
+     "life": "Antes de una decisión técnica grande, lista las creencias clave («los usuarios usan esta función», «el servidor aguanta») y verifica al menos las dos más críticas con datos.",
+     "crossRef": "Equilibrio con creencias erradas: la mejor respuesta a una creencia falsa es mala respuesta a la realidad."
+    },
+    {
+     "title": "Escuchar es creer",
+     "story": "Creemos que formamos creencias en tres pasos: oímos algo, lo pensamos y verificamos, y luego lo creemos. En realidad, según la investigación de Daniel Gilbert, el orden es: oímos, creemos y, solo a veces, verificamos. Nuestro punto de partida es «es verdad». En un experimento, personas leyeron que un incendio empezó cerca de un clóset con pintura y gas; aunque cinco mensajes después se aclaró que el clóset estaba vacío, seguían culpando a la pintura. Por eso las rectificaciones de noticias falsas casi nunca funcionan.",
+     "simple": "Primero creemos lo que oímos. Revisarlo es un paso extra que casi nunca damos.",
+     "lesson": "Por defecto aceptamos la información, y una vez creída cuesta mucho corregirla.",
+     "life": "Cuando circule un rumor en la empresa (recortes, cambios de jefes), separa lo que oíste de lo que verificaste antes de actuar o transmitirlo.",
+     "crossRef": "Influence: la prueba social y la autoridad aceleran la creencia sin verificación."
+    },
+    {
+     "title": "«Vieron un partido» y la terquedad de las creencias",
+     "story": "En 1951, Dartmouth y Princeton jugaron un partido de fútbol americano muy violento. Los psicólogos Hastorf y Cantril mostraron la misma grabación a estudiantes de ambas universidades. Los de Princeton vieron el doble de faltas de Dartmouth que los de Dartmouth. No vieron el mismo partido: cada uno interpretó lo que vio según su lealtad. Es el razonamiento motivado: en vez de ajustar las creencias a la información, ajustamos la interpretación de la información a las creencias.",
+     "simple": "Dos personas pueden ver el mismo dato y sacar conclusiones opuestas, según qué querían creer.",
+     "lesson": "Buscar la verdad no es natural: el cerebro protege lo que ya creemos.",
+     "life": "En una discusión de arquitectura entre dos equipos, cada uno verá en los datos lo que favorece su propuesta. Pide que alguien neutral defina antes qué datos decidirían el tema.",
+     "crossRef": "Actualización bayesiana: la regla de Bayes exige que la evidencia mueva las creencias, no que las creencias filtren la evidencia."
+    },
+    {
+     "title": "Ser inteligente lo empeora",
+     "story": "Investigadores encontraron que reconocemos los sesgos en los demás pero no en nosotros (el punto ciego del sesgo), y que este punto ciego es mayor en personas con más capacidad cognitiva. Dan Kahan dio a personas datos inventados sobre una crema para la piel: los más hábiles con los números interpretaron mejor. Cuando cambió la crema por prohibir armas ocultas, con los mismos datos, la ideología dominó, y los más hábiles con los números se equivocaron más, porque eran mejores torciendo los datos a su favor.",
+     "simple": "Ser listo no te protege de los sesgos; te da más herramientas para justificarlos.",
+     "lesson": "La inteligencia y la conciencia del sesgo no bastan; hacen falta prácticas que nos obliguen a contrastar.",
+     "life": "Como ingeniero hábil, desconfía especialmente de tus argumentos brillantes a favor de lo que ya querías hacer. Pide que alguien argumente en contra.",
+     "crossRef": "Superforecasting: los mejores pronosticadores no son los más inteligentes, sino los más dispuestos a cambiar de opinión."
+    },
+    {
+     "title": "¿Apostamos?",
+     "story": "La pregunta «¿apostamos?» cambia la conversación. Cuando alguien afirma algo con seguridad y le ofrecen una apuesta, empieza a pensar en lo que podría no saber, en otras explicaciones y en qué tan seguro está realmente. Duke dice que no hace falta apostar de verdad: basta con imaginar que hay algo en juego. Esa pregunta mental nos lleva a examinar la creencia, a buscar información que la contradiga y a reducir la confianza excesiva.",
+     "simple": "Si tuvieras que poner dinero, ¿seguirías tan seguro? Esa pregunta te hace pensar mejor.",
+     "lesson": "Imaginar una apuesta obliga a verificar las creencias y a reconocer la incertidumbre.",
+     "life": "Ante una afirmación categórica en una reunión («esto estará listo el viernes»), pregunta con cortesía: «¿cuánto apostarías?». Abre la conversación sobre riesgos sin acusar a nadie.",
+     "crossRef": "Charla barata frente a compromiso: una apuesta convierte una afirmación gratuita en una señal costosa."
+    },
+    {
+     "title": "Redefinir la confianza",
+     "story": "En vez de creer en todo o nada, Duke propone expresar la confianza en una escala: «estoy 76% seguro», o dar un rango de valores plausibles. Así la creencia se puede ajustar poco a poco con nueva información, sin la vergüenza de admitir que estábamos equivocados. Además, decir que no estamos seguros invita a otros a aportar lo que saben sin tener que decirnos «estás mal». Los científicos hacen esto con valores p e intervalos de confianza, y por eso la ciencia avanza rápido.",
+     "simple": "Si dices «estoy 80% seguro», otros se animan a contarte el 20% que te falta.",
+     "lesson": "Expresar la incertidumbre mejora nuestras creencias y las de quienes nos escuchan.",
+     "life": "Comunica estimaciones con nivel de confianza («80% de que llegamos a la fecha»). Le da al equipo permiso para traer malas noticias temprano.",
+     "crossRef": "Probabilidad subjetiva y calibración: Tetlock mide justamente qué tan bien coinciden esos porcentajes con la realidad."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Haz explícitas las apuestas",
+     "text": "En decisiones grandes, escribe qué crees, con qué probabilidad y qué te haría cambiar de idea."
+    },
+    {
+     "title": "Verifica las creencias clave",
+     "text": "Identifica las suposiciones críticas y compruébalas con datos antes de comprometer recursos."
+    },
+    {
+     "title": "Pregunta «¿apostamos?»",
+     "text": "Usa la pregunta para abrir la conversación sobre riesgos sin acusar."
+    },
+    {
+     "title": "Habla en porcentajes",
+     "text": "Comunica estimaciones con rangos y niveles de confianza."
+    },
+    {
+     "title": "Desconfía de tu brillantez",
+     "text": "Pide que alguien argumente en contra de lo que tú quieres hacer."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Todo es apuesta",
+     "text": "Cada decisión arriesga algo en un futuro incierto."
+    },
+    {
+     "title": "Apostar contra ti",
+     "text": "La mayoría de las apuestas son contra los futuros que no elegimos."
+    },
+    {
+     "title": "Creencias primero",
+     "text": "Una apuesta no es mejor que la creencia que la sostiene."
+    },
+    {
+     "title": "Oír es creer",
+     "text": "Aceptamos lo que oímos y casi nunca lo verificamos."
+    },
+    {
+     "title": "Razonamiento motivado",
+     "text": "Torcemos la evidencia para proteger lo que ya creemos."
+    },
+    {
+     "title": "Confianza en porcentajes",
+     "text": "Decir cuán seguro estás invita a que te corrijan."
+    }
+   ],
+   "keyTerms": [
+    "razonamiento-motivado",
+    "actualizacion-bayesiana",
+    "sesgo-cognitivo",
+    "calibracion",
+    "charla-barata"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Apostar para aprender: clasificar el futuro que se despliega",
+   "lede": "La experiencia es una gran maestra solo si sabemos leer los resultados. El capítulo explica que cada resultado hay que «clasificarlo»: ¿se debió a mi habilidad (y debo aprender de él) o a la suerte (y no debo cambiar nada)? Lo hacemos mal y siempre a nuestro favor: lo bueno es mérito propio, lo malo es mala suerte; y con los demás al revés. Duke propone cambiar el hábito: sentirnos bien por ser precisos al clasificar, no por tener razón, como hace Phil Ivey analizando sus errores después de ganar.",
+   "centralIdea": "Para aprender de los resultados hay que clasificarlos con honestidad entre habilidad y suerte, y cambiar la fuente de satisfacción de «tener razón» a «ser preciso».",
+   "centralNote": "En teoría de juegos: es un problema de inferencia bajo ruido; el sesgo de autoservicio hace que actualicemos las creencias de forma asimétrica según nos convenga.",
+   "simple": [
+    "Imagina dos líderes cuyos proyectos salieron mal. Uno dice «fue culpa del cliente, que cambió los requisitos». El otro se pregunta «¿qué parte fue nuestra y qué parte no?». En un año, el segundo habrá aprendido diez cosas y el primero ninguna.",
+    "Duke dice que nadie quiere sentirse mal consigo mismo, así que hay que cambiar el premio: en vez de sentirte bien por «no fue mi culpa», sentirte bien por haber encontrado algo que mejorar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Nick el Griego y las creencias que no se corrigen",
+     "story": "En el sótano del Crystal Lounge de Billings, en 1992, jugaba Nick el Griego, gerente del hotel de enfrente. Creía que la sorpresa lo era todo: decía que el par de ases, la mejor mano posible, era la peor porque todos lo esperan, y que la mejor era siete y dos de distinto palo, la peor mano matemáticamente. Cuando ganaba con siete-dos, era su genialidad; cuando perdía, que era casi siempre, era mala suerte. Nunca cambió su estrategia y casi nunca ganaba. Era el rival perfecto.",
+     "simple": "Si todo lo bueno es mérito tuyo y todo lo malo es suerte, nunca vas a cambiar nada.",
+     "lesson": "Los errores al clasificar resultados nos impiden cuestionar nuestras creencias.",
+     "life": "Revisa si tu equipo tiene un «siete-dos»: una práctica en la que todos creen y que nunca se mide. Ponle una métrica antes de defenderla.",
+     "crossRef": "Estrategias mixtas mal entendidas: ser impredecible no significa jugar mal, sino mezclar buenas opciones."
+    },
+    {
+     "title": "Los resultados son retroalimentación, pero ruidosa",
+     "story": "Para aprender, cada resultado debe ir a una de dos cubetas: habilidad o suerte. Si fue habilidad, hay que aprender; si fue suerte, no hay que cambiar. El problema es que trabajar hacia atrás desde el resultado es difícil, porque se puede llegar al mismo lugar por caminos distintos. En los noventa, muchos engordaron comiendo galletas SnackWell's bajas en grasa; con la información que tenían, no podían saber si el aumento de peso era por la galleta o por mala suerte metabólica. Las cartas seguían ocultas.",
+     "simple": "Un resultado malo puede venir de una mala decisión o de mala suerte, y desde fuera se ven iguales.",
+     "lesson": "Los resultados no dicen por sí solos qué fue nuestra culpa y qué no.",
+     "life": "Cuando una métrica cambie (más incidentes, menos ventas), antes de atribuirlo a la última decisión, lista otras causas posibles y busca datos que las distingan.",
+     "crossRef": "Inferencia con ruido: un solo dato rara vez separa dos hipótesis; Bayes pide considerar todas."
+    },
+    {
+     "title": "La incertidumbre frena el aprendizaje",
+     "story": "En experimentos clásicos, si una rata recibe comida cada diez presiones de la palanca, aprende rápido; y si se retira la comida, deja de presionar pronto. Pero si la recompensa llega en promedio cada diez presiones, de forma variable, le cuesta mucho más aprender y también dejar de presionar cuando ya no hay comida. La incertidumbre hace lo mismo con nosotros: con recompensas irregulares, seguimos haciendo lo mismo aunque ya no funcione.",
+     "simple": "Cuando el premio llega a veces sí y a veces no, es difícil saber si lo que haces sirve.",
+     "lesson": "La suerte e información oculta nos dan espacio para engañarnos sobre por qué ganamos o perdemos.",
+     "life": "Las prácticas que «a veces funcionan» (horas extra, presión al equipo) son las más difíciles de abandonar. Mídelas en muchos casos, no en el último.",
+     "crossRef": "Juegos repetidos con ruido (Complexity of Cooperation): el ruido complica saber si el otro desertó o fue un error."
+    },
+    {
+     "title": "«Si no fuera por la suerte, ganaría todas»",
+     "story": "Clasificamos con sesgo de autoservicio: lo bueno a nuestra habilidad, lo malo a la suerte. Duke cita estudios de choques de autos: el 91% de los conductores que provocaron accidentes con un solo vehículo culparon a otros factores. En póker, los jugadores cuentan sus malas rachas como mala suerte y las buenas como talento. Además pensamos en blanco y negro: o fue 100% suerte o 100% habilidad, cuando casi siempre es una mezcla.",
+     "simple": "Nos contamos la historia que nos deja bien parados, y además la contamos en extremos.",
+     "lesson": "El sesgo de autoservicio y el pensamiento todo o nada nos roban oportunidades de aprender.",
+     "life": "En las retrospectivas, pide a cada persona una cosa que dependió de ella y salió mal, y una que salió bien por suerte. Rompe el hábito de atribuir todo hacia afuera.",
+     "crossRef": "Sesgo de atribución: Good Strategy Bad Strategy (cap. 18) sobre la visión desde dentro."
+    },
+    {
+     "title": "Mirar a los demás: Bartman",
+     "story": "En póker, un buen jugador juega solo cerca del 20% de las manos; el resto del tiempo observa, y aprender de los demás es gratis. Pero aplicamos el sesgo al revés: el fracaso ajeno es culpa de ellos y su éxito es suerte. En 2003 los Cachorros de Chicago estaban a cinco outs de la Serie Mundial cuando el aficionado Steve Bartman desvió una pelota que podía atrapar el jardinero. Los Cachorros perdieron ese juego y el siguiente, y 40.000 personas lo culparon a él, aunque otros fanáticos también intentaron atraparla y el equipo cometió errores después.",
+     "simple": "Cuando a otro le va mal, lo culpamos a él; cuando le va bien, decimos que tuvo suerte.",
+     "lesson": "Observar a otros es valioso, pero lo distorsionamos para sentirnos mejor que ellos.",
+     "life": "Cuando otro equipo falle, analiza qué harías tú en su lugar con la información que tenían. Cuando otro equipo triunfe, busca qué hicieron bien en vez de llamarlo suerte.",
+     "crossRef": "Comparación social y envidia (48 Laws, ley 46)."
+    },
+    {
+     "title": "Lo que les pasa a otros se refleja en nosotros",
+     "story": "Duke explica que nos comparamos todo el tiempo y que preferimos ganar relativamente aunque sea menos en absoluto. Cita estudios donde la gente prefiere ganar 50.000 si los demás ganan 25.000 que ganar 100.000 si los demás ganan 250.000. Ese deseo de quedar bien frente a los demás alimenta los sesgos: culparlos de sus fracasos y quitarles mérito de sus éxitos nos hace sentir mejor.",
+     "simple": "Nos importa más estar por encima de otros que estar bien. Eso nos hace interpretar mal lo que les pasa.",
+     "lesson": "La competencia con los pares es una fuente de sesgo que hay que reconocer.",
+     "life": "Cuando un colega ascienda, en vez de buscar razones para restarle mérito, pregúntate qué habilidad mostró que tú podrías desarrollar.",
+     "crossRef": "Preferencias por la posición relativa (48 Laws, ley 46)."
+    },
+    {
+     "title": "Cambiar el hábito: el caso de Phil Ivey",
+     "story": "Phil Ivey, con diez brazaletes de la Serie Mundial, después de ganar un torneo de medio millón de dólares pasó la cena analizando con el hermano de Duke cada jugada en la que pudo decidir mejor. Duke usa el bucle de hábito de Charles Duhigg (señal, rutina, recompensa): la regla de oro para cambiar un hábito es conservar la señal y la recompensa, pero cambiar la rutina. Nuestro cerebro busca sentirse bien con su historia; podemos sentirnos bien por clasificar con precisión, por encontrar errores o por reconocer el mérito de un rival.",
+     "simple": "No se trata de dejar de querer sentirse bien, sino de sentirse bien por otra cosa: por aprender.",
+     "lesson": "Se puede reentrenar la satisfacción para que provenga de la precisión y no de tener razón.",
+     "life": "Al cerrar un proyecto exitoso, haz igual una revisión de lo que pudo salir mejor. Celebra públicamente a quien encuentre el error más valioso.",
+     "crossRef": "Supercommunicators y Five Dysfunctions: los equipos que hablan de errores aprenden más."
+    },
+    {
+     "title": "Un poco mejor se acumula",
+     "story": "Pensar en apuestas no elimina el sesgo de autoservicio ni el razonamiento motivado, pero los reduce. Si en una partida hay cien oportunidades de aprender y atrapas diez, te pierdes el 90%, pero igual le ganas a alguien que no atrapa ninguna. Como un barco de Nueva York a Londres que se desvía un grado: al principio no se nota, pero al final yerra por millas. Pequeñas correcciones se acumulan como el interés compuesto. Y es más fácil si no lo haces solo.",
+     "simple": "No necesitas ser perfecto: aprender un poco más que los demás, de forma constante, hace una gran diferencia.",
+     "lesson": "Las pequeñas mejoras en la calidad de decisión se acumulan con el tiempo.",
+     "life": "Agrega una sola pregunta fija a tus revisiones: «¿qué parte fue suerte?». En un año, habrás corregido muchos grados de rumbo.",
+     "crossRef": "El capítulo 4 (el grupo de apoyo) explica cómo hacerlo con otros."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Clasifica cada resultado",
+     "text": "Pregunta qué parte fue decisión y qué parte suerte o información oculta."
+    },
+    {
+     "title": "Mide las creencias del equipo",
+     "text": "Pon métricas a las prácticas que todos defienden pero nadie ha medido."
+    },
+    {
+     "title": "Rompe el autoservicio",
+     "text": "En retrospectivas, pide errores propios y éxitos por suerte."
+    },
+    {
+     "title": "Aprende de los demás con justicia",
+     "text": "Analiza fracasos y éxitos ajenos con la información que tenían."
+    },
+    {
+     "title": "Premia encontrar errores",
+     "text": "Haz que descubrir una mejora sea motivo de reconocimiento."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Dos cubetas",
+     "text": "Cada resultado se clasifica entre habilidad y suerte."
+    },
+    {
+     "title": "Ruido",
+     "text": "Un resultado aislado dice poco de la decisión."
+    },
+    {
+     "title": "A nuestro favor",
+     "text": "Atribuimos lo bueno a nosotros y lo malo a la suerte."
+    },
+    {
+     "title": "Al revés con otros",
+     "text": "Su éxito es suerte y su fracaso, culpa suya."
+    },
+    {
+     "title": "Nuevo premio",
+     "text": "Sentirse bien por ser preciso, no por tener razón."
+    },
+    {
+     "title": "Interés compuesto",
+     "text": "Aprender un poco más cada vez cambia el rumbo."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-autoservicio",
+    "resultadismo",
+    "actualizacion-bayesiana",
+    "preferencias-relativas",
+    "sesgo-cognitivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "El sistema de compañeros",
+   "lede": "Solos, nos cuesta ver nuestros sesgos. Este capítulo propone formar un grupo pequeño de «buscadores de la verdad» con un acuerdo explícito: premiar la precisión, pedir cuentas y exponerse a puntos de vista distintos. Duke se apoya en la investigación de Tetlock y Lerner sobre el pensamiento exploratorio frente al confirmatorio, en el ejemplo de Alcohólicos Anónimos, en jueces federales que se polarizan cuando deciden con colegas del mismo partido y en mercados de apuestas que predicen mejor que la revisión entre pares.",
+   "centralIdea": "Decidimos mejor con un grupo que, por acuerdo explícito, premia la precisión, pide cuentas y aporta diversidad de puntos de vista; sin ese acuerdo, el grupo solo amplifica nuestros sesgos.",
+   "centralNote": "En teoría de juegos: el acuerdo del grupo cambia los pagos sociales; si el grupo premia la precisión, decir la verdad incómoda pasa a ser la mejor respuesta.",
+   "simple": [
+    "Piensa en dos grupos de WhatsApp de colegas. En uno, cuando alguien se queja de su jefe, todos le dan la razón. En el otro, alguien pregunta: «¿y tú qué pudiste hacer distinto?». El primero se siente mejor; el segundo te hace mejor.",
+    "Duke propone buscar el segundo tipo de grupo, con reglas claras desde el inicio, para que las críticas se entiendan como ayuda y no como ataque."
+   ],
+   "rules": [
+    {
+     "label": "Acuerdo del grupo 1",
+     "text": "Premiar la búsqueda de la precisión y la verdad, no el tener razón.",
+     "note": "La aprobación del grupo se da por clasificar bien los resultados y reconocer incertidumbre."
+    },
+    {
+     "label": "Acuerdo del grupo 2",
+     "text": "Rendir cuentas de las creencias y decisiones ante el grupo.",
+     "note": "Saber de antemano que habrá que explicar el razonamiento mejora el razonamiento."
+    },
+    {
+     "label": "Acuerdo del grupo 3",
+     "text": "Exponerse a puntos de vista diversos.",
+     "note": "La diversidad protege contra el pensamiento de grupo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "«¿Tal vez el problema eres tú?»",
+     "story": "En 2008, Lauren Conrad, estrella del programa The Hills, habló con David Letterman de todo el drama de su vida: peleas, rumores, amistades rotas. Letterman preguntó: «¿Tal vez el problema eres tú?». Ella se ofendió y preguntó si la estaba llamando idiota. Letterman contó que durante años pensó que todos eran idiotas, hasta que se preguntó si el idiota era él. La reacción de Conrad muestra lo difícil que es aceptar esa pregunta, sobre todo cuando no la pedimos.",
+     "simple": "Nadie quiere oír que el problema es él, sobre todo si no pidió la opinión.",
+     "lesson": "La crítica que no se ha pactado se siente como ataque; por eso el grupo necesita un acuerdo previo.",
+     "life": "Antes de dar retroalimentación dura a alguien de tu equipo, establece con él cómo quiere recibirla. Sin ese acuerdo, la verdad se escucha como agresión.",
+     "crossRef": "Supercommunicators: la conversación emocional exige preparar el terreno."
+    },
+    {
+     "title": "La pastilla roja o la azul",
+     "story": "Como en Matrix, podemos elegir la pastilla azul (seguir creyendo lo cómodo) o la roja (ver la realidad, aunque duela). Duke cuenta que al empezar en el póker quería quejarse de sus malas manos, y su grupo de jugadores expertos, como Erik Seidel, no la dejaba: solo escuchaban análisis de decisiones, no lamentos sobre la suerte. Al principio le molestó; luego entendió que ese era el trato que la haría mejor. Un grupo así funciona porque todos aceptaron las reglas de antemano.",
+     "simple": "Un buen grupo no te consuela con «qué mala suerte»; te pregunta «¿qué decidiste y por qué?».",
+     "lesson": "El grupo útil es el que pacta buscar la verdad, no el que da compañía en la queja.",
+     "life": "Forma un pequeño grupo de pares (dos o tres líderes técnicos) que se reúna a revisar decisiones con una regla: se discuten procesos, no culpables.",
+     "crossRef": "Five Dysfunctions: sin confianza no hay conflicto productivo."
+    },
+    {
+     "title": "No todos los grupos son iguales",
+     "story": "Alcohólicos Anónimos nació cuando Bill W. entendió que, para mantenerse sobrio, necesitaba hablar con otro alcohólico; así ayudó al Dr. Bob y luego a millones. Un grupo puede ser mejor que la suma de sus miembros, pero no automáticamente. Tetlock y Lerner distinguen dos estilos: el pensamiento confirmatorio, que busca justificar lo que ya creemos, y el exploratorio, que considera con imparcialidad varios puntos de vista. El exploratorio surge cuando sabemos de antemano que rendiremos cuentas ante un público cuya opinión desconocemos, que le importa la precisión y que está bien informado.",
+     "simple": "Un grupo puede ayudarte a ver tus errores o ayudarte a reforzarlos. Depende de sus reglas.",
+     "lesson": "El pensamiento exploratorio requiere rendir cuentas ante alguien interesado en la precisión, cuya opinión no conoces de antemano.",
+     "life": "Cuando presentes una propuesta, hazlo ante alguien que no sepas si estará de acuerdo y que conozca el tema. Prepararte para eso mejora tu análisis.",
+     "crossRef": "Superforecasting, cap. 9: los superequipos funcionan por estas mismas normas."
+    },
+    {
+     "title": "El grupo premia la precisión",
+     "story": "Nuestro cerebro busca la aprobación del grupo. Si el grupo aprueba la precisión, la autocrítica y la incertidumbre bien expresada, empezamos a sentirnos bien por hacerlo, incluso cuando estamos solos. Duke lo compara con el perro de Pávlov: después de suficientes aprobaciones por pensar en apuestas, la sensación agradable aparece sola. El grupo es un entrenador de hábitos.",
+     "simple": "Si tu grupo aplaude cuando reconoces un error, terminas buscando tus errores por gusto.",
+     "lesson": "Interiorizamos la aprobación del grupo y repetimos las conductas que la ganan.",
+     "life": "Reconoce en público a quien admite un error temprano o cambia de opinión con datos. Esa conducta se volverá norma del equipo.",
+     "crossRef": "Complexity of Cooperation: las normas se sostienen por aprobación y sanción del grupo."
+    },
+    {
+     "title": "Cien hamburguesas: rendir cuentas",
+     "story": "El jugador David Grey cuenta que, de madrugada en Nueva Jersey, un grupo apostó si «Ira la Ballena» podía comer 100 hamburguesas de White Castle. Casi todos apostaron en contra, unos 2.000 dólares. Grey apostó 200 a favor. Supo que ganaría cuando Ira pidió las primeras veinte con papas y batido. Comió las cien y pidió veinte más «para la señora Ballena». Una apuesta es una forma de rendir cuentas: cuesta caro estar enamorado de tus opiniones.",
+     "simple": "Cuando sabes que tendrás que responder por lo que dices, piensas más antes de decirlo.",
+     "lesson": "Rendir cuentas (como una apuesta) aumenta la vigilancia sobre la propia confianza.",
+     "life": "Registra las predicciones del equipo (fechas, impacto de una función) y revísalas después. Rendir cuentas de las estimaciones las mejora con el tiempo.",
+     "crossRef": "Señal costosa: comprometerse con una apuesta da credibilidad a la creencia."
+    },
+    {
+     "title": "Diversidad de puntos de vista: los jueces",
+     "story": "Cass Sunstein estudió las decisiones de tribunales federales de apelación en Estados Unidos, donde deciden paneles de tres jueces. Los jueces votaban de forma más extrema cuando estaban con dos colegas nombrados por el mismo partido, y más moderada cuando había uno del partido contrario. En la Corte Suprema, antes de Roberts, algunos jueces conservadores como Powell contrataban a propósito asistentes liberales para que les presentaran la otra cara; esa práctica se perdió y la corte se polarizó.",
+     "simple": "Si todos en el grupo piensan igual, el grupo se va al extremo sin darse cuenta.",
+     "lesson": "La diversidad de opiniones razonables protege del pensamiento de grupo y la polarización.",
+     "life": "Al armar un equipo o un comité técnico, incluye a propósito a alguien con otra formación o experiencia. Y pídele que te contradiga.",
+     "crossRef": "Efecto manada (Good Strategy Bad Strategy, cap. 18)."
+    },
+    {
+     "title": "Desviación confirmatoria y Heterodox Academy",
+     "story": "Duke cita a Jonathan Haidt y otros psicólogos sociales que notaron que su disciplina estaba muy inclinada hacia un lado político, lo que sesgaba qué preguntas se investigaban y cómo se interpretaban los datos. Fundaron Heterodox Academy para promover la diversidad de puntos de vista. Un grupo homogéneo puede derivar sin darse cuenta hacia la confirmación de sus creencias, aunque sus miembros sean científicos dedicados a la verdad.",
+     "simple": "Hasta los científicos se equivocan en grupo si todos piensan igual.",
+     "lesson": "La deriva confirmatoria afecta a cualquier grupo homogéneo, por más capaz que sea.",
+     "life": "Revisa si tu equipo siempre elige las mismas tecnologías o soluciones. Invita de vez en cuando a alguien de otro equipo a cuestionarlas.",
+     "crossRef": "Superforecasting: la diversidad de información mejora el pronóstico agregado."
+    },
+    {
+     "title": "¿Apostamos (por la ciencia)?",
+     "story": "En un experimento sobre el proyecto de reproducibilidad en psicología, expertos opinaron si 44 estudios se replicarían. Su revisión tradicional acertó el 58% de las veces. Los mismos expertos, apostando dinero en un mercado de predicción, acertaron el 71%. Empresas como Google, Microsoft, General Electric, Eli Lilly, Pfizer y Siemens usan mercados de predicción internos porque la gente da su opinión real cuando el objetivo es ganar la apuesta y no llevarse bien en la sala.",
+     "simple": "Con dinero en juego, los mismos expertos piensan mejor que cuando solo opinan.",
+     "lesson": "Hacer explícito el riesgo vuelve a la gente más objetiva.",
+     "life": "Prueba una votación secreta con probabilidades antes de decisiones grandes («¿qué probabilidad le das a que esto llegue a tiempo?»). Recoges opiniones que nadie diría en voz alta.",
+     "crossRef": "Superforecasting: la agregación de pronósticos y los mercados de predicción."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pacta la retroalimentación",
+     "text": "Acuerda con tu equipo cómo se dan y reciben críticas antes de necesitarlas."
+    },
+    {
+     "title": "Discute procesos, no culpables",
+     "text": "En revisiones, analiza decisiones y no lamentos sobre la suerte."
+    },
+    {
+     "title": "Rinde cuentas de las estimaciones",
+     "text": "Registra predicciones y revísalas para mejorar la calibración del equipo."
+    },
+    {
+     "title": "Busca diversidad",
+     "text": "Incluye voces distintas y pídeles que te contradigan."
+    },
+    {
+     "title": "Premia la honestidad",
+     "text": "Reconoce a quien admite errores o cambia de opinión con datos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "El acuerdo primero",
+     "text": "La crítica no pactada se siente como ataque."
+    },
+    {
+     "title": "Pastilla roja",
+     "text": "Un buen grupo te muestra la verdad, no te consuela."
+    },
+    {
+     "title": "Exploratorio",
+     "text": "Rendir cuentas ante alguien imparcial mejora el razonamiento."
+    },
+    {
+     "title": "Aprobación entrenada",
+     "text": "Terminamos haciendo lo que el grupo premia."
+    },
+    {
+     "title": "Diversidad",
+     "text": "Los grupos homogéneos se van al extremo."
+    },
+    {
+     "title": "Apostar aclara",
+     "text": "Con algo en juego, la gente dice lo que de verdad piensa."
+    }
+   ],
+   "keyTerms": [
+    "pensamiento-exploratorio",
+    "rendicion-de-cuentas",
+    "efecto-manada",
+    "mercado-de-prediccion",
+    "calibracion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Disentir para ganar",
+   "lede": "Si el capítulo anterior explicó por qué necesitamos un grupo, este da sus reglas de convivencia. Duke toma las normas CUDOS que el sociólogo Robert Merton, ex mago aficionado, propuso para la ciencia: compartir los datos, juzgar las ideas sin importar quién las dice, vigilar los conflictos de interés y practicar un escepticismo organizado. Luego explica cómo comunicarse con quienes no aceptaron ese pacto: expresar incertidumbre, validar antes de cuestionar y hablar del futuro en vez de culpar por el pasado.",
+   "centralIdea": "Un grupo decide mejor cuando comparte toda la información, evalúa las ideas por su mérito, desconfía de los intereses propios y convierte el desacuerdo en una práctica organizada y respetuosa.",
+   "centralNote": "En teoría de juegos: el grupo es un mecanismo para agregar información privada; las normas CUDOS reducen los incentivos a ocultarla o distorsionarla.",
+   "simple": [
+    "Imagina una revisión de un incidente en producción. Si la persona que hizo el despliegue cuenta solo lo que la deja bien parada, el equipo no aprende. Si cuenta todos los detalles, y el equipo juzga los hechos y no a la persona, todos mejoran.",
+    "Las reglas de Merton son eso: compartir todo, juzgar el mensaje y no al mensajero, sospechar de nuestros propios intereses y tener a alguien cuyo papel sea llevar la contraria."
+   ],
+   "rules": [
+    {
+     "label": "C · Comunismo de datos",
+     "text": "Los datos pertenecen al grupo: comparte toda la información relevante, también la que te deja mal.",
+     "note": "Más detalle permite evaluar mejor la calidad de la decisión."
+    },
+    {
+     "label": "U · Universalismo",
+     "text": "Aplica los mismos criterios a cualquier idea, venga de quien venga.",
+     "note": "No dispares al mensaje por el mensajero."
+    },
+    {
+     "label": "D · Desinterés",
+     "text": "Vigila los conflictos de interés, incluidos los de tu propio cerebro.",
+     "note": "Contar el caso sin decir cómo terminó ayuda a evaluarlo sin sesgo."
+    },
+    {
+     "label": "OS · Escepticismo organizado",
+     "text": "Promueve el desacuerdo como práctica del grupo, sin confrontación.",
+     "note": "Abogado del diablo, equipos rojos y canales de disenso."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "CUDOS: las normas de un mago",
+     "story": "Meyer Schkolnick, nacido en Filadelfia en 1910, hacía magia en fiestas infantiles con el nombre de Robert Merton y se convirtió en uno de los sociólogos más influyentes del siglo XX: acuñó «modelo a seguir», «profecía autocumplida», «consecuencias no intencionadas» y «grupo focal». Habiendo visto cómo el nacionalismo contaminaba la ciencia, propuso en 1942 y 1973 las normas CUDOS para que la ciencia se corrija a sí misma. Duke las adopta como reglas para cualquier grupo que busque la verdad.",
+     "simple": "Merton escribió las reglas para que los científicos se corrijan entre sí. Sirven igual para un equipo de trabajo.",
+     "lesson": "Un grupo necesita reglas explícitas para que el desacuerdo produzca aprendizaje y no peleas.",
+     "life": "Escribe con tu equipo unas reglas mínimas para revisar decisiones (qué se comparte, cómo se critica, quién lleva la contraria) y léanlas al inicio de cada retrospectiva.",
+     "crossRef": "Five Dysfunctions: el conflicto productivo necesita confianza y reglas."
+    },
+    {
+     "title": "Comunismo de datos: más es más",
+     "story": "Tendemos a contar solo lo que nos favorece. Cuando dos jugadores expertos analizan una mano, dan detalles casi obsesivos: posiciones, tamaño de cada apuesta, historial del rival, cuántas fichas tenía cada uno, cómo venían jugando. Usan una plantilla fija, así que es difícil omitir lo inconveniente. John Madden contó que Vince Lombardi habló ocho horas de una sola jugada de fútbol americano y él salió sintiendo que no sabía nada de fútbol. El grupo de Duke la premiaba con aprobación cuando compartía detalles que la dejaban mal.",
+     "simple": "Si cuentas toda la historia, incluida la parte que te avergüenza, los demás pueden ayudarte de verdad.",
+     "lesson": "Compartir todos los datos, con una plantilla común, mejora la evaluación y reduce el sesgo de quien cuenta.",
+     "life": "Usa una plantilla fija para analizar incidentes (cronología, información disponible, decisiones, alternativas) para que nadie elija qué contar.",
+     "crossRef": "Agregación de información: un grupo solo decide mejor si la información privada se comparte."
+    },
+    {
+     "title": "Universalismo: no dispares al mensaje",
+     "story": "Juzgamos una idea según quién la dice: si viene de alguien que no nos agrada, la rechazamos; si viene de un aliado, la aceptamos. Duke cuenta que al principio menospreciaba a jugadores que consideraba malos y así se perdía estrategias útiles que ellos usaban. La regla es aplicar los mismos estándares a cualquier afirmación. Un ejercicio: imagina que la idea viene de alguien que respetas, o que la tuya viene de alguien que no te cae bien, y revisa si tu juicio cambia.",
+     "simple": "Una buena idea es buena aunque la diga alguien que no te cae bien.",
+     "lesson": "Evaluar las ideas por su mérito exige separarlas de quien las propone.",
+     "life": "En una revisión de propuestas técnicas, presenta las opciones sin nombre del autor cuando sea posible, y juzga primero los argumentos.",
+     "crossRef": "Ley 9 de Greene: el ego en las discusiones; aquí el antídoto es el universalismo."
+    },
+    {
+     "title": "Desinterés: todos tenemos conflictos de interés",
+     "story": "En 1967, tres científicos de Harvard publicaron en el New England Journal of Medicine una revisión que culpaba a la grasa y absolvía al azúcar en las enfermedades cardíacas. En 2016 se supo que una asociación de la industria del azúcar les había pagado. La revista no exigía declarar conflictos hasta 1984. Duke dice que nuestro cerebro también tiene conflictos de interés: queremos confirmar lo que creemos, quedar bien y que el mundo tenga sentido. Una técnica es contar un caso sin decir cómo terminó, para que el grupo juzgue la decisión sin el resultado.",
+     "simple": "No solo el dinero nos sesga: también el orgullo y las ganas de tener razón.",
+     "lesson": "Hay que vigilar los conflictos de interés, incluidos los psicológicos.",
+     "life": "Cuando pidas opinión sobre una decisión ya tomada, cuéntala sin el resultado. Escucharás un juicio más limpio.",
+     "crossRef": "Problema principal-agente: quien informa puede tener incentivos distintos a quien decide."
+    },
+    {
+     "title": "Escepticismo organizado: discrepar sin pelear",
+     "story": "Ser escéptico no es ser cínico ni confrontativo. Richard Feynman pedía «inclinarse hacia atrás» para buscar dónde podríamos estar equivocados, sobre todo con la información que nos da la razón. Si partimos de la incertidumbre, el desacuerdo se expresa como «no estoy seguro de eso» o «¿consideraste esta otra forma?», en vez de «estás equivocado». Las organizaciones pueden institucionalizarlo: el abogado del diablo nació en la Iglesia para argumentar contra una canonización; la CIA tiene equipos rojos y el Departamento de Estado un Canal de Disenso.",
+     "simple": "Si nadie tiene permiso para llevar la contraria, nadie lo hará.",
+     "lesson": "El desacuerdo útil se organiza y se expresa como incertidumbre, no como ataque.",
+     "life": "Asigna en cada revisión de diseño a una persona que argumente por qué la propuesta podría fallar. Rota el papel para que no se vuelva personal.",
+     "crossRef": "Good Strategy Bad Strategy (cap. 17): someter la estrategia a crítica como hipótesis."
+    },
+    {
+     "title": "Hablar con quienes no firmaron el pacto",
+     "story": "Fuera del grupo, la gente no aceptó recibir la pastilla roja. Duke propone: expresar incertidumbre al opinar, empezar por lo que compartimos («sí, y...» en vez de «pero»), pedir permiso antes de dar una opinión dura y centrarse en el futuro en vez del pasado. Con su hijo, que culpaba a la maestra de sus malas notas, no le decía que el problema era él; le decía «debe ser difícil tener una maestra así, ¿qué podrías hacer para mejorar la próxima nota?».",
+     "simple": "Valida primero lo que siente el otro y luego pregunta qué puede hacer distinto en adelante.",
+     "lesson": "Con quien no pidió crítica, la puerta es validar y mirar al futuro, no revisar el pasado.",
+     "life": "Con un colega frustrado por un fracaso, en vez de señalar su error, pregúntale qué haría distinto la próxima vez. Llegará solo a la lección.",
+     "crossRef": "Never Split the Difference: etiquetar emociones y preguntas calibradas; Supercommunicators: la conversación emocional."
+    },
+    {
+     "title": "Rendir cuentas como máquina del tiempo",
+     "story": "Saber que tendremos que explicar nuestras decisiones al grupo nos hace pensar antes en cómo será esa conversación. Ese ensayo anticipado mejora la decisión en el momento en que tomamos la decisión, cuando quizá no seríamos tan racionales. Duke lo presenta como un puente hacia el último capítulo: usar versiones pasadas y futuras de nosotros mismos para decidir mejor.",
+     "simple": "Si sabes que mañana tendrás que explicarlo, hoy decides con más cuidado.",
+     "lesson": "La rendición de cuentas futura mejora las decisiones presentes.",
+     "life": "Antes de una decisión importante, escribe el correo que mandarías explicándola dentro de tres meses. Si no te convence, reconsidera.",
+     "crossRef": "Thinking in Bets, cap. 6: viajes mentales en el tiempo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Usa plantillas de análisis",
+     "text": "Un formato fijo evita contar solo lo que conviene."
+    },
+    {
+     "title": "Juzga ideas sin autor",
+     "text": "Evalúa propuestas por sus argumentos antes de mirar quién las hizo."
+    },
+    {
+     "title": "Declara conflictos",
+     "text": "Pide que cada uno diga qué gana o pierde con cada opción."
+    },
+    {
+     "title": "Institucionaliza el disenso",
+     "text": "Abogado del diablo rotativo o canal anónimo para objeciones."
+    },
+    {
+     "title": "Valida y mira adelante",
+     "text": "Con quien no pidió crítica, valida y pregunta por el futuro."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Compartir todo",
+     "text": "Los datos son del grupo, incluso los que te avergüenzan."
+    },
+    {
+     "title": "El mensaje, no el mensajero",
+     "text": "Una idea vale por su mérito, no por su autor."
+    },
+    {
+     "title": "Conflictos internos",
+     "text": "El orgullo sesga tanto como el dinero."
+    },
+    {
+     "title": "Disenso organizado",
+     "text": "Si nadie tiene el papel de contradecir, nadie lo hará."
+    },
+    {
+     "title": "Duda en vez de ataque",
+     "text": "«¿Estás seguro?» abre más que «estás mal»."
+    },
+    {
+     "title": "Futuro antes que pasado",
+     "text": "Con quien no pidió crítica, habla de lo que puede hacer."
+    }
+   ],
+   "keyTerms": [
+    "escepticismo-organizado",
+    "equipo-rojo",
+    "principal-agente",
+    "pensamiento-exploratorio",
+    "rendicion-de-cuentas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Aventuras en el viaje mental en el tiempo",
+   "lede": "El último capítulo convierte al yo pasado y al yo futuro en compañeros de decisión. En el momento, las emociones agrandan lo inmediato: una mala racha parece el fin del mundo y una ganancia, la prueba de genialidad. Duke propone herramientas para ganar perspectiva: la técnica 10-10-10, no mirar la cotización minuto a minuto, reconocer el «tilt», los contratos de Ulises para comprometerse por adelantado, la alcancía de groserías, la planificación de escenarios, el backcasting, el premortem y no podar con hachazo el árbol de decisiones después de que algo ocurre.",
+   "centralIdea": "Decidimos mejor cuando hacemos que el yo pasado y el futuro participen en la decisión del presente, con herramientas que enfrían la emoción y obligan a mirar todos los futuros posibles.",
+   "centralNote": "En teoría de juegos: el yo futuro es otro jugador; los contratos de Ulises son compromisos que restringen las propias opciones, y planificar desde el final es inducción hacia atrás.",
+   "simple": [
+    "Piensa en un jefe que, después de una reunión tensa, escribe un correo furioso a otra área. Si se preguntara «¿cómo me sentiré con este correo en 10 minutos, 10 meses y 10 años?», probablemente lo borraría.",
+    "Duke propone varios trucos de ese tipo: imaginar el futuro, comprometerse por adelantado contra nuestras debilidades, y planificar imaginando que el proyecto ya fracasó para descubrir por qué."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Que Marty McFly se encuentre con Marty McFly",
+     "story": "En Volver al futuro la regla es no encontrarse nunca con uno mismo, porque se rompería el universo. En las decisiones pasa lo contrario: aislarnos de nuestras decisiones pasadas y de las consecuencias futuras nos deja atrapados en el momento. Duke propone provocar ese choque: traer al presente lo que aprendimos antes y lo que sentiremos después. Así como el grupo nos hace rendir cuentas, nuestros yo pasado y futuro pueden ser nuestros mejores compañeros de decisión.",
+     "simple": "Antes de decidir, pregúntale a tu yo de ayer qué aprendió y a tu yo de mañana qué va a pensar.",
+     "lesson": "La perspectiva temporal reduce el peso exagerado del momento presente.",
+     "life": "Antes de una decisión de alto impacto, revisa tus notas de decisiones parecidas del pasado. Si no tienes, empieza un registro de decisiones.",
+     "crossRef": "Razonar hacia atrás: el yo futuro es un jugador cuya reacción hay que anticipar."
+    },
+    {
+     "title": "El Jerry de la noche y el arrepentimiento por adelantado",
+     "story": "Jerry Seinfeld tiene un chiste: el «Jerry de la noche» se queda despierto hasta tarde y el «Jerry de la mañana» paga las consecuencias, sin poder hacer nada. El problema del arrepentimiento es que llega tarde, después de decidir. Duke propone moverlo antes: imaginar cómo nos sentiremos con las consecuencias para que el arrepentimiento ayude a decidir, en vez de solo hacernos sufrir después. La técnica 10-10-10 de Suzy Welch pregunta: ¿qué consecuencias tendrá esto en 10 minutos, 10 meses y 10 años?",
+     "simple": "El arrepentimiento solo sirve si lo sientes antes de decidir, no después.",
+     "lesson": "Imaginar las consecuencias a distintos plazos enfría la emoción del momento.",
+     "life": "Antes de responder un mensaje en caliente, aplica 10-10-10. La mayoría de las veces esperarás una hora y responderás distinto.",
+     "crossRef": "Inconsistencia temporal: el yo presente y el futuro tienen preferencias distintas."
+    },
+    {
+     "title": "Una llanta pinchada y la cotización de la bolsa",
+     "story": "Una llanta pinchada en una noche de lluvia parece una catástrofe en el momento; vista en el contexto de un año, es una anécdota. Duke compara la felicidad con la acción de Berkshire Hathaway: si miras su gráfico desde 1964, sube sin parar; si miras un día cualquiera de enero de 2017, o la crisis de 2008–2009, las caídas parecen terribles. Somos observadores obsesivos de la cotización de nuestra propia vida: agrandamos cada movimiento pequeño.",
+     "simple": "Si miras tu vida minuto a minuto, todo parece una crisis. Si la miras por años, la tendencia es lo que importa.",
+     "lesson": "Mira las decisiones y los resultados con lente de gran angular, no de zoom.",
+     "life": "No juzgues a tu equipo por una mala semana de métricas. Mira la tendencia de varios meses antes de cambiar el rumbo.",
+     "crossRef": "Superforecasting: distinguir señal de ruido."
+    },
+    {
+     "title": "«¿Y qué has hecho por mí últimamente?» y el tilt",
+     "story": "Duke cuenta que si en una noche iba ganando mucho y terminaba ganando menos, se sentía perdedora; y si iba perdiendo mucho y terminaba perdiendo poco, se sentía ganadora. Juzgamos según el punto de referencia más reciente, no por el resultado total. Además está el «tilt»: el estado en que, después de una mala mano, el jugador se deja llevar por la emoción y juega peor. Reconocer las señales físicas y mentales del tilt (calor en la cara, pensamientos de injusticia) permite retirarse antes de tomar decisiones dañinas.",
+     "simple": "Cuando estás molesto por un mal resultado, tus siguientes decisiones suelen ser peores. Hay que detectarlo y parar.",
+     "lesson": "Las emociones de un resultado reciente contaminan las decisiones siguientes.",
+     "life": "Después de una reunión difícil o un incidente grave, no tomes decisiones importantes en la siguiente hora. Pon la regla por escrito para tu equipo.",
+     "crossRef": "Ley 39 de Greene: la calma como ventaja."
+    },
+    {
+     "title": "Contratos de Ulises: comprometerse por adelantado",
+     "story": "Ulises pidió a su tripulación que lo atara al mástil para oír a las sirenas sin lanzarse al mar. Un contrato de Ulises es una decisión del yo pasado que limita al yo futuro. Pueden ser barreras (no tener dulces en casa), reglas que obligan a pensar antes de actuar, o acuerdos con otros. Los jugadores profesionales fijan antes de empezar un límite de pérdida a partir del cual se levantan de la mesa.",
+     "simple": "Si sabes que en cierto momento vas a ser débil, decide antes y átate las manos.",
+     "lesson": "Comprometerse por adelantado protege las decisiones de nuestras debilidades previsibles.",
+     "life": "Define antes de cada proyecto criterios para pararlo («si a la semana 6 no tenemos X, cancelamos»). Así no te atrapa el costo hundido.",
+     "crossRef": "Compromiso estratégico (Schelling; Art of Strategy, cap. 7): limitar las propias opciones puede mejorar el resultado."
+    },
+    {
+     "title": "La alcancía de groserías",
+     "story": "Duke propone una alcancía para ciertas frases que delatan malas decisiones: hablar en absolutos («siempre», «nunca», «el peor»), exceso de confianza, culpar a la suerte o atribuirse todo el mérito, quejarse solo para recibir consuelo, descalificar a alguien («idiota») para rechazar su idea, decir «es de sentido común» sin pruebas, «todo el mundo está de acuerdo conmigo», o la palabra «equivocado», que es una conclusión y no un argumento. Cada vez que aparezcan, hay que detenerse a pensar.",
+     "simple": "Algunas palabras son alarmas: cuando las dices, probablemente estás decidiendo con emoción y no con razón.",
+     "lesson": "Detectar ciertas frases permite frenar el pensamiento sesgado a tiempo.",
+     "life": "Acuerda con tu equipo una lista de frases «prohibidas» en las revisiones («es obvio», «siempre ha sido así», «eso es culpa de...») y señálenlas con buen humor.",
+     "crossRef": "Five Dysfunctions: normas explícitas para el conflicto productivo."
+    },
+    {
+     "title": "Reconocimiento del terreno: planificar escenarios",
+     "story": "Antes de decidir, hay que explorar los futuros posibles: identificar los escenarios, estimar su probabilidad y su impacto. Duke cuenta cómo ayudó a una organización benéfica que dependía de subvenciones a estimar cuánto esperaba recibir de cada solicitud, combinando el monto con la probabilidad de aprobación, para priorizar dónde gastar esfuerzo. La planificación de escenarios nos obliga a ver el árbol completo y nos recuerda que el futuro es incierto.",
+     "simple": "Antes de decidir, dibuja los futuros posibles y cuánto vale y cuán probable es cada uno.",
+     "lesson": "Mapear escenarios con probabilidades mejora la asignación de recursos.",
+     "life": "Prioriza tu backlog multiplicando impacto esperado por probabilidad de éxito, no solo por impacto.",
+     "crossRef": "Valor esperado y árboles de decisión (Games of Strategy, cap. 3)."
+    },
+    {
+     "title": "Backcasting, premortem y la poda del árbol",
+     "story": "Mirar el futuro desde el presente distorsiona, como el famoso mapa de The New Yorker donde Manhattan ocupa medio mundo. Es mejor imaginarse en el final y mirar hacia atrás. El backcasting imagina que lograste la meta y pregunta cómo llegaste. El premortem imagina que fracasaste y pregunta por qué: según Mitchell, Russo y Pennington, imaginar que algo ya ocurrió aumenta en 30% la capacidad de identificar sus causas. Y cuando algo ocurre, no hay que podar el árbol: en 2016 Clinton tenía entre 60% y 70% de probabilidad según FiveThirtyEight; ganó Trump, y muchos dijeron que los encuestadores se equivocaron, olvidando que 30% a 40% no es imposible.",
+     "simple": "Imagina que el proyecto ya salió bien y pregunta cómo; imagina que ya fracasó y pregunta por qué. Y cuando pase algo, recuerda que los otros caminos también eran posibles.",
+     "lesson": "Trabajar hacia atrás desde el futuro mejora la planificación, y conservar el árbol completo evita el sesgo retrospectivo.",
+     "life": "Haz un premortem al inicio de cada proyecto importante: diez minutos para que cada persona escriba por qué podría fracasar. Guarda las probabilidades que estimaron para revisarlas al final.",
+     "crossRef": "Inducción hacia atrás (Ley 29 de Greene y Art of Strategy): razonar desde el final del juego."
+    }
+   ],
+   "case": {
+    "title": "Premortem de una migración a la nube",
+    "setup": "Ejemplo ilustrativo. Un equipo va a migrar su sistema principal a la nube en seis meses. Todos están entusiasmados y el plan parece sólido.",
+    "steps": [
+     "Backcasting: imaginar que es diciembre y la migración salió perfecta. ¿Qué pasó? Pruebas tempranas, migración por partes, apoyo de operaciones.",
+     "Premortem: imaginar que es diciembre y la migración fracasó. Cada persona escribe en silencio tres razones: costos fuera de control, dependencias no documentadas, renuncia de la persona clave.",
+     "Estimar la probabilidad e impacto de cada razón y decidir qué mitigar ahora (documentar dependencias, alertas de costo, segundo responsable).",
+     "Fijar un contrato de Ulises: si al mes 3 no se migró el primer módulo, se revisa el plan completo.",
+     "Guardar el árbol de escenarios para revisarlo al final, sin podarlo según lo que ocurra."
+    ],
+    "solution": "El premortem saca a la luz riesgos que nadie decía por entusiasmo o por no parecer negativo, y el contrato de Ulises protege al equipo del costo hundido. Guardar las probabilidades permite evaluar después la calidad de la planificación, no solo el resultado.",
+    "life": "Úsalo en tu próximo proyecto: veinte minutos al inicio pueden ahorrarte meses."
+   },
+   "leaderChecks": [
+    {
+     "title": "Aplica 10-10-10",
+     "text": "Antes de decidir en caliente, piensa en las consecuencias a 10 minutos, 10 meses y 10 años."
+    },
+    {
+     "title": "Detecta el tilt",
+     "text": "Después de un golpe emocional, pospone las decisiones importantes."
+    },
+    {
+     "title": "Fija criterios de parada",
+     "text": "Define por adelantado cuándo se cancela o revisa un proyecto."
+    },
+    {
+     "title": "Haz premortems",
+     "text": "Imagina el fracaso para descubrir sus causas antes de empezar."
+    },
+    {
+     "title": "Guarda el árbol",
+     "text": "Registra escenarios y probabilidades para evaluar después sin sesgo retrospectivo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Viajar en el tiempo",
+     "text": "El yo pasado y el futuro son buenos compañeros de decisión."
+    },
+    {
+     "title": "Arrepentirse antes",
+     "text": "El arrepentimiento útil es el que llega antes de decidir."
+    },
+    {
+     "title": "Gran angular",
+     "text": "La vida no se mide minuto a minuto."
+    },
+    {
+     "title": "Atarse al mástil",
+     "text": "Comprometerse antes protege de las debilidades previsibles."
+    },
+    {
+     "title": "Mirar desde el final",
+     "text": "Imaginar el resultado ayuda a ver el camino."
+    },
+    {
+     "title": "No podar el árbol",
+     "text": "Lo que no pasó también era posible."
+    }
+   ],
+   "keyTerms": [
+    "contrato-de-ulises",
+    "premortem",
+    "compromiso",
+    "razonar-hacia-atras",
+    "valor-esperado"
+   ],
+   "exercises": []
+  }
+ ]
+}

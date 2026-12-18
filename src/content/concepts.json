@@ -236,6 +236,12 @@
   "definition": "Ofrecer una ventaja para provocar una decisión y retirarla después, cuando la decisión ya generó sus propias justificaciones y se sostiene sola."
  },
  {
+  "slug": "calibracion",
+  "term": "Calibración",
+  "english": "Calibration",
+  "definition": "Grado en que la confianza que expresas coincide con la frecuencia real de acierto: si dices 70% en muchos casos, deberías acertar en cerca del 70% de ellos."
+ },
+ {
   "slug": "capacidad-de-segundo-golpe",
   "term": "Capacidad de segundo golpe",
   "english": "Second-strike capability",
@@ -474,6 +480,12 @@
   "term": "Contraste perceptivo",
   "english": "Perceptual contrast",
   "definition": "Juzgamos algo en comparación con lo que vimos justo antes: después de algo malo, lo regular parece bueno."
+ },
+ {
+  "slug": "contrato-de-ulises",
+  "term": "Contrato de Ulises",
+  "english": "Ulysses contract",
+  "definition": "Decisión tomada por adelantado que limita nuestras opciones futuras para protegernos de una debilidad previsible, como Ulises atado al mástil para resistir a las sirenas."
  },
  {
   "slug": "control-de-agenda",
@@ -913,6 +925,12 @@
   "definition": "Equilibrio en estrategias puras en el que cada tipo del jugador informado actúa distinto, de modo que su conducta revela su tipo."
  },
  {
+  "slug": "equipo-rojo",
+  "term": "Equipo rojo",
+  "english": "Red team",
+  "definition": "Grupo encargado de argumentar en contra de un plan, buscar sus debilidades o simular al adversario, para descubrir fallas antes de que ocurran."
+ },
+ {
   "slug": "equivalencia-de-ingresos",
   "term": "Equivalencia de ingresos",
   "definition": "Con valores privados y jugadores simétricos, los formatos principales dan al vendedor el mismo ingreso promedio."
@@ -952,6 +970,12 @@
   "term": "Escasez como señal de valor",
   "english": "Scarcity",
   "definition": "Lo que es difícil de conseguir se percibe como más valioso. En juegos de señales, limitar la disponibilidad puede comunicar calidad, aunque también puede ser un truco sin respaldo."
+ },
+ {
+  "slug": "escepticismo-organizado",
+  "term": "Escepticismo organizado",
+  "english": "Organized skepticism",
+  "definition": "Norma de Robert Merton por la que un grupo promueve de forma sistemática el cuestionamiento de las ideas, incluidas las propias, sin volverlo confrontación personal."
  },
  {
   "slug": "escucha-activa",
@@ -1740,6 +1764,12 @@
   "definition": "Propiedad de un juego en el que ningún jugador olvida lo que sabía ni las acciones que él mismo tomó antes."
  },
  {
+  "slug": "mercado-de-prediccion",
+  "term": "Mercado de predicción",
+  "english": "Prediction market",
+  "definition": "Mercado en el que las personas compran y venden contratos sobre eventos futuros; el precio refleja la probabilidad que el grupo asigna al evento. Suele predecir mejor que las opiniones individuales."
+ },
+ {
   "slug": "metas-comunes",
   "term": "Metas comunes",
   "english": "Superordinate goals",
@@ -2089,6 +2119,12 @@
   "definition": "Decidir cómo usar tus habilidades sabiendo que otros también deciden y reaccionan."
  },
  {
+  "slug": "pensamiento-exploratorio",
+  "term": "Pensamiento exploratorio",
+  "english": "Exploratory thought",
+  "definition": "Según Tetlock y Lerner, considerar con imparcialidad varios puntos de vista antes de decidir. Surge cuando sabemos que rendiremos cuentas ante alguien informado, interesado en la precisión y cuya opinión desconocemos. Se opone al pensamiento confirmatorio, que solo busca justificar lo que ya creemos."
+ },
+ {
   "slug": "perdida-de-control-controlada",
   "term": "Pérdida de control controlada",
   "definition": "La esencia del borde del abismo: decides el tamaño del riesgo, no el resultado."
@@ -2204,6 +2240,12 @@
   "term": "Preguntas calibradas",
   "english": "Calibrated questions",
   "definition": "Preguntas abiertas, casi siempre con «¿Cómo…?» o «¿Qué…?», que no se responden con sí o no y obligan al otro a pensar en tu problema mientras siente que tiene el control."
+ },
+ {
+  "slug": "premortem",
+  "term": "Premortem",
+  "english": "Premortem",
+  "definition": "Técnica de planificación que consiste en imaginar que el proyecto ya fracasó y preguntar por qué. Ayuda a descubrir riesgos que el optimismo o la presión social ocultan."
  },
  {
   "slug": "prima-de-eficiencia",
@@ -2385,6 +2427,12 @@
   "definition": "Detalle específico (un sonido, un color, una palabra, un precio) que basta para activar una respuesta automática, aunque el resto de la situación no corresponda."
  },
  {
+  "slug": "razonamiento-motivado",
+  "term": "Razonamiento motivado",
+  "english": "Motivated reasoning",
+  "definition": "Interpretar la información para que confirme lo que ya creemos o queremos creer, en vez de ajustar las creencias a la evidencia."
+ },
+ {
   "slug": "razonar-hacia-atras",
   "term": "Razonar hacia atrás",
   "english": "Backward induction",
@@ -2450,6 +2498,12 @@
   "definition": "Reformulación superficial de lo obvio adornada con palabras rimbombantes y jerga, que simula pensamiento estratégico sin tener sustancia."
  },
  {
+  "slug": "rendicion-de-cuentas",
+  "term": "Rendición de cuentas",
+  "english": "Accountability",
+  "definition": "Obligación o disposición de responder ante otros por nuestras creencias y decisiones. Saber de antemano que habrá que explicarlas mejora el razonamiento."
+ },
+ {
   "slug": "renegociacion",
   "term": "Renegociación",
   "english": "renegotiation",
@@ -2507,6 +2561,12 @@
   "slug": "restriccion-de-participacion",
   "term": "Restricción de participación",
   "definition": "Condición de que a cada tipo le siga conviniendo participar o comprar."
+ },
+ {
+  "slug": "resultadismo",
+  "term": "Resultadismo",
+  "english": "Resulting",
+  "definition": "Juzgar la calidad de una decisión por su resultado. Ignora que una buena decisión puede salir mal por suerte o información oculta, y que una mala puede salir bien."
  },
  {
   "slug": "resumen-tactico",
@@ -2601,6 +2661,12 @@
   "term": "Sesgo cognitivo",
   "english": "Cognitive bias",
   "definition": "Atajo mental inconsciente que distorsiona de forma sistemática cómo percibimos y decidimos."
+ },
+ {
+  "slug": "sesgo-de-autoservicio",
+  "term": "Sesgo de autoservicio",
+  "english": "Self-serving bias",
+  "definition": "Tendencia a atribuir los éxitos propios a la habilidad y los fracasos a la mala suerte o a otros, lo que impide aprender de los resultados."
  },
  {
   "slug": "sesgo-del-statu-quo",
