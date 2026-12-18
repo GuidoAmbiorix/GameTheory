@@ -94,6 +94,18 @@
   "definition": "Tendencia a ajustar nuestras estimaciones a partir del primer número o referencia que escuchamos. Un ancla extrema hace que una oferta menos extrema parezca razonable."
  },
  {
+  "slug": "anomalia",
+  "term": "Anomalía",
+  "english": "Anomaly",
+  "definition": "Hecho que no encaja con lo que se cree. Aparece al comparar los datos con expectativas precisas y suele señalar una oportunidad de aprender algo valioso."
+ },
+ {
+  "slug": "anticipacion",
+  "term": "Anticipación",
+  "english": "Anticipation",
+  "definition": "Prever aspectos predecibles del comportamiento de otros (clientes, rivales) o de tendencias en marcha para convertirlos en ventaja."
+ },
+ {
   "slug": "anuncio-publico",
   "term": "Anuncio público",
   "english": "Public announcement",
@@ -209,7 +221,7 @@
   "slug": "bien-publico",
   "term": "Bien público",
   "english": "Public good",
-  "definition": "Beneficio que llega a todos sin poder excluir a nadie: carreteras, salud básica, estado de derecho, libertades. Es la forma eficiente de premiar a una coalición grande."
+  "definition": "Beneficio que alcanza a todos a la vez y del que no se puede excluir a nadie: seguridad, carreteras, agua limpia, libertad de prensa. Es la forma eficiente de comprar apoyo cuando la coalición ganadora es grande."
  },
  {
   "slug": "bienes-privados",
@@ -274,10 +286,22 @@
   "definition": "Mensajes que no cuestan nada enviar y no comprometen a nada; por eso un receptor racional solo les cree cuando los intereses de ambos están alineados."
  },
  {
+  "slug": "chivo-expiatorio",
+  "term": "Chivo expiatorio",
+  "english": "Scapegoat",
+  "definition": "Persona a la que se le carga la culpa de un error ajeno para proteger la reputación del verdadero responsable. Funciona cuando los observadores no saben quién decidió; en grupos que se comunican, suele descubrirse y destruye la confianza."
+ },
+ {
   "slug": "ciclo-superior-de-intercambio",
   "term": "Ciclo superior de intercambio",
   "english": "Top trading cycle procedure",
   "definition": "Procedimiento en el que cada persona señala al dueño de su objeto favorito, se ejecutan los intercambios en los ciclos que se forman y se repite con quienes quedan; produce el único reparto del núcleo fuerte en el intercambio de casas."
+ },
+ {
+  "slug": "cierre-prematuro",
+  "term": "Cierre prematuro",
+  "english": "Quick closure",
+  "definition": "Tendencia a quedarse con la primera idea ante un problema complejo porque alivia la incomodidad, y a gastar el esfuerzo en justificarla en vez de cuestionarla."
  },
  {
   "slug": "cisne-negro",
@@ -416,6 +440,12 @@
   "definition": "Requisito de que, dentro de cada nivel de un orden de plausibilidad, las creencias salgan por regla de Bayes de una sola distribución coherente con las estrategias: Bayes «mientras se pueda», también después de una sorpresa."
  },
  {
+  "slug": "consistencia-de-harsanyi",
+  "term": "Consistencia de Harsanyi",
+  "english": "Harsanyi consistency",
+  "definition": "Propiedad de las creencias de los tipos cuando existe un prior común sobre los perfiles de tipos del que cada creencia se obtiene condicionando en el propio tipo."
+ },
+ {
   "slug": "conteo-de-borda",
   "term": "Conteo de Borda",
   "english": "Borda count",
@@ -483,6 +513,12 @@
   "term": "Costos fijos crecientes",
   "english": "Rising fixed costs",
   "definition": "Aumento fuerte de los costos que no dependen del volumen, como el desarrollo de producto. Fuerza la consolidación porque solo los grandes pueden cubrirlos."
+ },
+ {
+  "slug": "crear-destruir",
+  "term": "Crear-destruir",
+  "english": "Create-destroy",
+  "definition": "Disciplina de intentar destruir las propias alternativas exponiendo sus fallas, para crear otras nuevas que corrijan esas debilidades."
  },
  {
   "slug": "credibilidad",
@@ -716,6 +752,18 @@
   "definition": "Entender los sentimientos y la forma de pensar del otro en el momento, y decírselo en voz alta, para ganar influencia en lo que sigue. No implica estar de acuerdo ni sentir compasión."
  },
  {
+  "slug": "empirismo-cientifico",
+  "term": "Empirismo científico",
+  "english": "Scientific empiricism",
+  "definition": "Creer en lo que muestran los sentidos y los datos, y someter las ideas a pruebas que podrían refutarlas. En estrategia, explorar activamente el propio terreno para generar conocimiento."
+ },
+ {
+  "slug": "enfoque",
+  "term": "Enfoque",
+  "english": "Focus",
+  "definition": "Atacar un segmento del mercado con un sistema de negocio que le da más valor que cualquier otro jugador. Tiene dos sentidos: políticas coordinadas que se refuerzan entre sí, y la aplicación de esa fuerza al blanco correcto."
+ },
+ {
   "slug": "entropia-organizacional",
   "term": "Entropía organizacional",
   "english": "Organizational entropy",
@@ -852,10 +900,28 @@
   "definition": "Idea de Rumelt de que las habilidades de coordinación se acumulan como peldaños: solo puedes concentrarte en un reto superior cuando los inferiores ya son rutina. Por eso lo que es próximo para una organización puede ser inalcanzable para otra."
  },
  {
+  "slug": "escasez",
+  "term": "Escasez como señal de valor",
+  "english": "Scarcity",
+  "definition": "Lo que es difícil de conseguir se percibe como más valioso. En juegos de señales, limitar la disponibilidad puede comunicar calidad, aunque también puede ser un truco sin respaldo."
+ },
+ {
   "slug": "escucha-activa",
   "term": "Escucha activa",
   "english": "Active listening",
   "definition": "Escuchar con toda la atención puesta en el otro, mostrando que lo entiendes, para que se sienta seguro y revele lo que piensa, quiere y necesita."
+ },
+ {
+  "slug": "espacio-de-estados",
+  "term": "Espacio de estados",
+  "english": "State space",
+  "definition": "Forma de representar la información incompleta con un conjunto de estados del mundo, una partición de información para cada jugador y creencias sobre cada celda; a cada estado se le asocia un juego. Es equivalente al espacio de tipos."
+ },
+ {
+  "slug": "espacio-de-tipos",
+  "term": "Espacio de tipos",
+  "english": "Type space",
+  "definition": "Forma de Harsanyi de representar la información incompleta: cada jugador tiene un conjunto de tipos, y cada tipo especifica sus pagos y su creencia sobre los tipos de los demás."
  },
  {
   "slug": "espejo",
@@ -918,6 +984,12 @@
   "definition": "Configuración hábil de recursos y acciones que produce ventaja en una situación difícil. Se construye ajustando muchas piezas para que funcionen juntas, más que escogiendo entre alternativas dadas."
  },
  {
+  "slug": "estrategia-como-hipotesis",
+  "term": "Estrategia como hipótesis",
+  "english": "Strategy as hypothesis",
+  "definition": "Idea de Rumelt de que una estrategia es una apuesta educada sobre lo que funcionará y que su implementación es un experimento del que se aprende y se ajusta."
+ },
+ {
   "slug": "estrategia-continua",
   "term": "Estrategia continua",
   "english": "Continuous strategy",
@@ -928,6 +1000,12 @@
   "term": "Estrategia de comportamiento",
   "english": "Behavioral strategy",
   "definition": "Lista de distribuciones de probabilidad, una por cada conjunto de información del jugador: aleatoriza decisión por decisión en vez de sortear un plan completo."
+ },
+ {
+  "slug": "estrategia-de-plantilla",
+  "term": "Estrategia de plantilla",
+  "english": "Template-style strategy",
+  "definition": "Planificación de llenar espacios en blanco: visión, misión, valores y «estrategias» que en realidad son aspiraciones. Sustituye el análisis y la acción coordinada."
  },
  {
   "slug": "estrategia-dominada",
@@ -1067,6 +1145,12 @@
   "definition": "Prueba que pone el que no sabe para que el otro, al actuar, revele su información."
  },
  {
+  "slug": "fondo-discrecional",
+  "term": "Fondo discrecional",
+  "english": "Discretionary resources",
+  "definition": "Lo que le sobra al líder después de pagar a su coalición lo necesario para retenerla. Puede guardarlo, gastarlo en proyectos favoritos o en bienes públicos; es mayor cuanto más pequeña es la proporción W/S."
+ },
+ {
   "slug": "forma-estrategica",
   "term": "Forma estratégica",
   "english": "Strategic (normal) form",
@@ -1154,6 +1238,12 @@
   "definition": "Se sigue trabajando, pero trabajadores y empresa renuncian a sus ingresos mientras dura el conflicto."
  },
  {
+  "slug": "identificacion-de-la-estrategia",
+  "term": "Identificación de la estrategia",
+  "english": "Strategy identification",
+  "definition": "Método de Rumelt para descubrir la estrategia real de una organización: listar sus políticas que se apartan de la norma de la industria y encontrar el blanco común al que apuntan, sin fiarse de la explicación oficial."
+ },
+ {
   "slug": "ignorancia-pluralista",
   "term": "Ignorancia pluralista",
   "english": "Pluralistic ignorance",
@@ -1211,6 +1301,12 @@
   "definition": "Situación en la que al rival le da lo mismo cualquiera de sus jugadas. Es la señal de que tu mezcla es la correcta."
  },
  {
+  "slug": "induccion-cientifica",
+  "term": "Inducción científica",
+  "english": "Scientific induction",
+  "definition": "Ciclo de aprendizaje de hipótesis, datos, anomalía y nueva hipótesis, que va reemplazando la idea original por muchas ideas mejor ajustadas a la realidad."
+ },
+ {
   "slug": "inercia-cultural",
   "term": "Inercia cultural",
   "english": "Cultural inertia",
@@ -1257,6 +1353,18 @@
   "term": "Información perfecta",
   "english": "Perfect information",
   "definition": "Propiedad de un juego dinámico en la que, cada vez que a un jugador le toca mover, conoce todas las jugadas anteriores. El ajedrez y las damas son ejemplos."
+ },
+ {
+  "slug": "informacion-privilegiada",
+  "term": "Información privilegiada",
+  "english": "Privileged information",
+  "definition": "Conocimiento que tiene una organización y no sus rivales, generado legítimamente al operar: sobre sus clientes, productos y procesos."
+ },
+ {
+  "slug": "integracion-vertical",
+  "term": "Integración vertical",
+  "english": "Vertical integration",
+  "definition": "Poseer y controlar varias etapas de la cadena de un negocio. Conviene cuando hay que ajustar varios elementos juntos y aprender de sus interacciones; si no, suele ser un desperdicio."
  },
  {
   "slug": "intercambio-de-rehenes",
@@ -1584,6 +1692,12 @@
   "definition": "Forma de resolver juegos de suma cero: un jugador maximiza su peor pago posible (maximin) y el otro minimiza el máximo que puede perder (minimax). Si ambos valores coinciden hay un punto de silla, que es el equilibrio."
  },
  {
+  "slug": "miopia-estrategica",
+  "term": "Miopía estratégica",
+  "english": "Myopia",
+  "definition": "Limitación de atención y juicio que nos hace ver solo lo inmediato. Para Rumelt, ser estratégico es ser menos miope que tu yo no deliberado y que tus rivales."
+ },
+ {
   "slug": "modelo",
   "term": "Modelo",
   "english": "Model",
@@ -1675,7 +1789,7 @@
   "slug": "norma-de-lealtad",
   "term": "Norma de lealtad",
   "english": "Loyalty norm",
-  "definition": "Cuanto más pequeña es la coalición frente al selectorado del que se saca, más leales son sus miembros: si traicionan y pierden el puesto, la probabilidad de volver a entrar con el nuevo líder es mínima. Por eso los regímenes de coalición pequeña y selectorado grande son tan estables."
+  "definition": "En la teoría del selectorado, el apego de los esenciales al líder actual cuando W/S es pequeña: si desertan hacia un rival, su probabilidad de entrar en la nueva coalición es aproximadamente W/S, así que arriesgan perderlo todo. Cuanto menor W/S, más fuerte la lealtad y más barato comprarla."
  },
  {
   "slug": "normas-emergentes",
@@ -1700,6 +1814,12 @@
   "term": "Núcleo fuerte",
   "english": "Strong core",
   "definition": "Acuerdos que ninguna coalición puede cambiar mejorando a algunos de sus miembros sin empeorar a ninguno; es más exigente que el núcleo."
+ },
+ {
+  "slug": "nuevo-pensamiento",
+  "term": "Nuevo Pensamiento",
+  "english": "New Thought",
+  "definition": "Movimiento del siglo XIX según el cual pensar en el éxito produce éxito y pensar en el fracaso lo atrae. Rumelt lo ve detrás de la fe en la «visión compartida» que desplaza el análisis."
  },
  {
   "slug": "nunca-mejor-respuesta",
@@ -1816,6 +1936,12 @@
   "definition": "Capacidad de infligir pérdidas o retener ganancias al otro, tal como él la percibe. Puede ser positiva (dar lo que quiere), negativa (poder hacerle daño) o normativa (usar sus propias normas)."
  },
  {
+  "slug": "panel-de-expertos",
+  "term": "Panel de expertos virtual",
+  "english": "Virtual panel of experts",
+  "definition": "Grupo imaginario de personas respetadas cuyas críticas y consejos se simulan mentalmente para cuestionar y mejorar las propias ideas."
+ },
+ {
   "slug": "paradoja-de-allais",
   "term": "Paradoja de Allais",
   "english": "Allais paradox",
@@ -1849,6 +1975,12 @@
   "term": "Parámetro de descuento (w)",
   "english": "Discount parameter",
   "definition": "Cuánto vale la próxima jugada comparada con la actual, entre 0 y 1. Baja porque la relación puede terminar y porque preferimos beneficios inmediatos."
+ },
+ {
+  "slug": "pares-o-nones",
+  "term": "Pares o nones",
+  "english": "Matching pennies",
+  "definition": "Juego de suma cero donde uno gana si coinciden las elecciones y el otro si no. No hay equilibrio en estrategias puras: lo óptimo es ser impredecible y elegir al azar."
  },
  {
   "slug": "particion-de-informacion",
@@ -1922,6 +2054,12 @@
   "term": "Poder de agenda",
   "english": "Agenda setting power",
   "definition": "Capacidad de quien fija el orden de las votaciones para influir, e incluso decidir, el resultado cuando las preferencias del grupo son cíclicas."
+ },
+ {
+  "slug": "poder-de-negociacion",
+  "term": "Poder de negociación",
+  "english": "Bargaining power",
+  "definition": "Capacidad de una parte para quedarse con una mayor fracción del valor que se crea en una relación. Depende sobre todo de las alternativas que cada uno tiene si no hay acuerdo."
  },
  {
   "slug": "politica-al-borde-del-abismo",
@@ -2007,12 +2145,6 @@
   "definition": "Si dos cosas se presentan una tras otra y son distintas, percibimos la segunda como más diferente de lo que es: lo barato tras lo caro parece más barato."
  },
  {
-  "slug": "escasez",
-  "term": "Principio de escasez",
-  "english": "Scarcity principle",
-  "definition": "Las oportunidades nos parecen más valiosas cuando su disponibilidad es limitada, sobre todo si la escasez es reciente o si competimos por ellas."
- },
- {
   "slug": "principio-de-indiferencia",
   "term": "Principio de indiferencia",
   "english": "Opponent's indifference property",
@@ -2055,6 +2187,12 @@
   "definition": "Relación en la que un principal delega en un agente que tiene información privada sobre sí mismo o sobre sus acciones, y debe diseñar incentivos para alinear sus intereses."
  },
  {
+  "slug": "problema-solucion",
+  "term": "Problema-solución",
+  "english": "Problem-solution",
+  "definition": "Técnica de pasar de qué se está haciendo a por qué: identificar el obstáculo que una estrategia intenta superar para descubrir soluciones alternativas."
+ },
+ {
   "slug": "promedio-descontado",
   "term": "Promedio descontado",
   "english": "Discounted average",
@@ -2071,6 +2209,18 @@
   "term": "Propiedad de una sola desviación",
   "english": "One-deviation property",
   "definition": "Un perfil es equilibrio perfecto en subjuegos si y solo si nadie gana cambiando su acción una sola vez tras alguna historia, manteniendo el resto de su estrategia."
+ },
+ {
+  "slug": "proporcion-w-s",
+  "term": "Proporción W/S",
+  "english": "W/S ratio",
+  "definition": "Tamaño de la coalición ganadora (W) dividido entre el del selectorado (S). Si es pequeña, cada esencial es fácil de reemplazar y su lealtad sale barata; si es grande, la lealtad es cara y el líder tiene que ofrecer más, sobre todo bienes públicos."
+ },
+ {
+  "slug": "proveedor-cautivo",
+  "term": "Proveedor cautivo",
+  "english": "Captive producer",
+  "definition": "Proveedor que dedica sus instalaciones a un solo comprador que, además, tiene otros proveedores o podría producir él mismo. Por eso pierde casi todo el poder de negociación y obtiene márgenes bajos."
  },
  {
   "slug": "provocabilidad",
@@ -2111,8 +2261,8 @@
  {
   "slug": "quemar-los-puentes",
   "term": "Quemar los puentes",
-  "english": "burning bridges",
-  "definition": "Eliminar tu propia opción de retirarte para que tu decisión sea creíble."
+  "english": "Burning bridges",
+  "definition": "Eliminar a propósito tus vías de retirada para que todos sepan que no puedes echarte atrás; da credibilidad, pero te deja sin salida si las circunstancias cambian."
  },
  {
   "slug": "racionalidad",
@@ -2316,9 +2466,9 @@
  },
  {
   "slug": "selectorado-real",
-  "term": "Selectorado real (los influyentes)",
-  "english": "Real selectorate",
-  "definition": "El subconjunto del selectorado nominal que de verdad pesa en la elección del líder: el partido, la junta, los grandes accionistas. El libro los llama «influyentes»."
+  "term": "Selectorado real (influyentes)",
+  "english": "Real selectorate (influentials)",
+  "definition": "El grupo que de verdad elige al líder: los que votan, los miembros del partido, la familia real o los grandes accionistas. Es un subconjunto del selectorado nominal."
  },
  {
   "slug": "senal",
@@ -2378,6 +2528,12 @@
   "slug": "sniping",
   "term": "Sniping",
   "definition": "Ofertar en el último segundo para no revelar información."
+ },
+ {
+  "slug": "solucion-de-esquina",
+  "term": "Solución de esquina",
+  "english": "Corner solution",
+  "definition": "Estrategia que privilegia el enfoque sobre el compromiso: se concentra en un aspecto de la situación en vez de intentar ser todo para todos."
  },
  {
   "slug": "solucion-de-negociacion-de-nash",
@@ -2654,6 +2810,12 @@
   "term": "Ventaja del segundo en mover",
   "english": "Second-mover advantage",
   "definition": "Situación en la que conviene elegir después de ver la jugada del otro, porque permite reaccionar a ella. Típica de juegos de suma cero donde la sorpresa importa."
+ },
+ {
+  "slug": "ventaja-del-titular",
+  "term": "Ventaja del titular",
+  "english": "Incumbency advantage",
+  "definition": "Ventaja del que ya ocupa el cargo: sus esenciales saben que seguirá pagándoles, mientras las promesas de un rival no son creíbles. Se esfuma si el líder enferma, se queda sin dinero o anuncia purgas."
  },
  {
   "slug": "vinculacion-de-temas",
