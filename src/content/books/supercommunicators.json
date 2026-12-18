@@ -1,0 +1,1210 @@
+{
+ "slug": "supercommunicators",
+ "title": "Supercommunicators",
+ "titleEs": "Supercomunicadores",
+ "author": "Charles Duhigg",
+ "year": 2024,
+ "intro": "Duhigg explica que toda conversación es en realidad uno de tres tipos: práctica (¿de qué se trata esto?), emocional (¿cómo nos sentimos?) o social (¿quiénes somos?). Los supercomunicadores detectan cuál está ocurriendo y se ajustan.",
+ "whyItMatters": "Un líder técnico pasa el día conversando: reuniones uno a uno, conflictos, decisiones. Este libro da un mapa práctico para conectar y hacer que las conversaciones difíciles salgan bien.",
+ "level": 5,
+ "order": 17,
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Prólogo: las tres conversaciones",
+   "lede": "Duhigg abre con Felix, un funcionario del FBI con quien todo el mundo quería hablar: la gente salía de cada conversación sintiéndose más lista y escuchada. Unos científicos lo entrevistaron para entender su secreto y él, en lugar de explicarlo, terminó haciéndoles preguntas y conectando con ellos. A partir de casos así, el libro sostiene que los «supercomunicadores» no nacen con un don: entienden que muchas conversaciones son en realidad tres distintas, prácticas, emocionales y sociales, y que conectar exige estar en la misma al mismo tiempo.",
+   "centralIdea": "Muchas discusiones contienen tres conversaciones distintas (¿de qué se trata esto realmente?, ¿cómo nos sentimos?, ¿quiénes somos?); para conectar, hay que reconocer en cuál está el otro y acompañarlo en esa.",
+   "centralNote": "Cuando conectamos con alguien, nuestros cerebros y cuerpos se sincronizan (entrainment neural): pupilas, pulso y emociones se alinean.",
+   "simple": [
+    "Si tu pareja te cuenta un problema del trabajo y tú le das soluciones cuando solo quería desahogarse, ambos terminan frustrados. Estaban en conversaciones distintas: tú en la práctica, ella en la emocional.",
+    "Duhigg enseña a darse cuenta de qué conversación se está teniendo y a cambiar de una a otra a tiempo."
+   ],
+   "rules": [
+    {
+     "label": "Las tres conversaciones",
+     "text": "¿De qué se trata esto realmente? (práctica, toma de decisiones). ¿Cómo nos sentimos? (emocional). ¿Quiénes somos? (social, identidades).",
+     "note": "Entramos y salimos de las tres a lo largo de un diálogo."
+    },
+    {
+     "label": "Las cuatro reglas de una conversación de aprendizaje",
+     "text": "1) Presta atención a qué tipo de conversación ocurre. 2) Comparte tus metas y pregunta qué buscan los demás. 3) Pregunta por los sentimientos de los demás y comparte los tuyos. 4) Explora si las identidades son importantes en la discusión.",
+     "note": "Son la base de todo el libro."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Felix, el hombre con quien todos querían hablar",
+     "story": "Felix había pasado dos décadas en el FBI y era conocido por su facilidad para conectar: lograba declaraciones de testigos reacios y calmaba conflictos internos. Cuando un grupo de científicos lo entrevistó para entender su habilidad, Felix pasó la reunión haciendo preguntas, compartiendo historias propias cuando los otros compartían algo personal y escuchando con atención. Contó que de niño fue muy tímido, pero que aprendió imitando a su padre vendedor. Al final, una psicóloga le preguntó por qué todos lo recomendaban; él respondió devolviéndole una pregunta sobre algo que ella había mencionado de pasada.",
+     "simple": "El mejor comunicador no habla mucho de sí: pregunta, escucha y comparte cuando el otro comparte.",
+     "lesson": "La habilidad de conectar se aprende y consiste en atención, preguntas y reciprocidad.",
+     "life": "En tus reuniones uno a uno, haz más preguntas que afirmaciones, y cuando alguien comparta algo personal, comparte algo tuyo.",
+     "crossRef": "Manager's Path, cap. 1: las reuniones uno a uno."
+    },
+    {
+     "title": "Nuestros cerebros buscan conectar",
+     "story": "Cuando conectamos con alguien, ocurre la sincronización neural: las pupilas se dilatan al mismo ritmo, el pulso se iguala, sentimos las mismas emociones e incluso completamos mentalmente las frases del otro. Se siente muy bien. A veces pasa sin saber por qué; otras, por más que lo intentamos, no ocurre. Duhigg cita a George Bernard Shaw: el mayor problema de la comunicación es la ilusión de que ha ocurrido. Pero la ciencia ya sabe mucho de cómo funcionan las buenas conversaciones.",
+     "simple": "Cuando hay conexión, hasta el cuerpo se sincroniza. Y eso se puede aprender a provocar.",
+     "lesson": "La conexión tiene una base biológica y puede facilitarse con habilidades concretas.",
+     "life": "No supongas que porque hablaste, te entendieron. Verifica que la conversación conectó."
+    },
+    {
+     "title": "Tres conversaciones en una",
+     "story": "La idea central del libro: muchas discusiones son en realidad tres conversaciones. Las prácticas, de toma de decisiones, responden a ¿de qué se trata esto realmente? Las emocionales responden a ¿cómo nos sentimos? Las sociales exploran ¿quiénes somos?: cómo nos vemos y cómo nos ven, qué identidades importan. Cada una funciona con su propia lógica y requiere habilidades distintas. Si no estamos en la misma conversación que el otro al mismo tiempo, no conectamos.",
+     "simple": "A veces hablamos del qué, a veces de lo que sentimos, a veces de quiénes somos. Hay que estar en la misma.",
+     "lesson": "Identificar qué tipo de conversación está ocurriendo es la primera habilidad del buen comunicador.",
+     "life": "Cuando un colaborador se queje de un plazo, pregúntate si quiere una solución (práctica), que reconozcas su cansancio (emocional) o que lo trates como profesional senior (social).",
+     "diagram": {
+      "type": "table",
+      "caption": "Las tres conversaciones de Duhigg",
+      "headers": [
+       "Conversación",
+       "Pregunta central",
+       "Qué necesita"
+      ],
+      "rows": [
+       [
+        "Práctica",
+        "¿De qué se trata esto realmente?",
+        "Aclarar metas y decidir juntos"
+       ],
+       [
+        "Emocional",
+        "¿Cómo nos sentimos?",
+        "Reconocer y compartir emociones"
+       ],
+       [
+        "Social",
+        "¿Quiénes somos?",
+        "Entender identidades y cómo influyen"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Las conversaciones de aprendizaje",
+     "story": "El objetivo es tener conversaciones de aprendizaje: diálogos en los que intentamos entender qué pasa en la cabeza del otro y compartir lo que pasa en la nuestra. Duhigg resume cuatro reglas: prestar atención a qué tipo de conversación ocurre; compartir tus metas y preguntar las del otro; preguntar por los sentimientos ajenos y compartir los tuyos; y explorar si las identidades importan en la discusión. Los supercomunicadores no nacieron así: pensaron más que otros en cómo se desarrollan las conversaciones.",
+     "simple": "Una buena conversación es aquella en la que ambos aprenden qué piensa y siente el otro.",
+     "lesson": "Las cuatro reglas de la conversación de aprendizaje pueden practicarse.",
+     "life": "Antes de una conversación importante con tu equipo, repasa las cuatro reglas: tipo de conversación, metas, sentimientos, identidades.",
+     "crossRef": "Getting to Yes, cap. 2: percepción, emoción y comunicación."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta más que afirmas",
+     "text": "Los supercomunicadores preguntan y escuchan."
+    },
+    {
+     "title": "Identifica la conversación",
+     "text": "Práctica, emocional o social."
+    },
+    {
+     "title": "Comparte cuando el otro comparte",
+     "text": "La reciprocidad crea conexión."
+    },
+    {
+     "title": "Verifica que conectaste",
+     "text": "No confundas hablar con comunicar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Aprendible",
+     "text": "Comunicar bien no es un don."
+    },
+    {
+     "title": "Sincronía",
+     "text": "Conectar alinea cerebros y cuerpos."
+    },
+    {
+     "title": "Tres conversaciones",
+     "text": "Qué, cómo nos sentimos, quiénes somos."
+    },
+    {
+     "title": "Aprendizaje",
+     "text": "Entender al otro y mostrarse."
+    }
+   ],
+   "keyTerms": [
+    "tres-conversaciones",
+    "conversacion-de-aprendizaje",
+    "sincronizacion-neural"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "El principio de coincidencia: cómo fracasar reclutando espías",
+   "lede": "Jim Lawler era un pésimo reclutador de espías para la CIA. Hacía ofertas, presionaba y fallaba. El cambio llegó cuando, frente a una mujer extranjera que acababa de rechazarlo, dejó de intentar convencerla y le contó sus propias frustraciones, igualando su vulnerabilidad. Duhigg conecta esta historia con la investigación de Beau Sievers sobre la sincronización en conversaciones: los grupos que mejor se entienden tienen personas «centrales» que igualan a los demás. El principio de coincidencia: para conectar, hay que estar en la misma conversación que el otro.",
+   "centralIdea": "La comunicación funciona cuando igualamos el tipo de conversación del otro: si comparte emociones, compartimos emociones; si busca decidir, decidimos; los supercomunicadores detectan qué conversación ocurre y se alinean con ella.",
+   "centralNote": "El principio de coincidencia (matching principle): conectar requiere reconocer qué tipo de conversación tiene el otro y acompañarlo en ella.",
+   "simple": [
+    "Si tu amigo te cuenta que tiene miedo de perder el trabajo y tú le das una lista de consejos, no conectas. Si le cuentas que tú también sentiste ese miedo una vez, sí.",
+    "Duhigg llama a esto el principio de coincidencia: estar en la misma conversación que el otro."
+   ],
+   "rules": [
+    {
+     "label": "Principio de coincidencia",
+     "text": "Para conectar, identifica qué tipo de conversación tiene el otro (práctica, emocional o social) y únete a ella.",
+     "note": "Igualar no es imitar; es acompañar."
+    },
+    {
+     "label": "¿Ayuda, abrazo o escucha?",
+     "text": "Pregunta directamente qué necesita el otro: que lo ayuden, que lo abracen o que lo escuchen.",
+     "note": "Así se inicia una conversación de aprendizaje."
+    },
+    {
+     "label": "Tres mentalidades",
+     "text": "Toma de decisiones (práctica), emocional y social, cada una con distintas redes cerebrales activas.",
+     "note": "Simplificación útil de lo que pasa en el cerebro al conversar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El reclutador que no sabía reclutar",
+     "story": "En 1982, Jim Lawler llevaba dos años como oficial de casos de la CIA en Europa y no lograba reclutar a nadie. Abordaba a funcionarios extranjeros con torpeza y vivía con miedo a ser despedido. Lo habían contratado no por sus notas sino por su persistencia: había pagado su propio vuelo a la entrevista final. Su problema era que trataba cada acercamiento como una venta: presentaba ofertas y presionaba, sin conectar con lo que la otra persona sentía.",
+     "simple": "Intentaba convencer a la gente sin entenderla, y nadie quería trabajar con él.",
+     "lesson": "Presionar sin conectar no convence; la gente coopera con quien la entiende.",
+     "life": "Si estás intentando que alguien de otra área apoye tu proyecto y no funciona, deja de vender y pregunta qué le preocupa."
+    },
+    {
+     "title": "Yasmin y la vulnerabilidad compartida",
+     "story": "Lawler conoció a una mujer, a quien Duhigg llama Yasmin, que trabajaba en una embajada de un país hostil y le confió su angustia por tener que volver a casa. Él le ofreció ayuda a cambio de información, y ella lo rechazó. En una cena posterior, ya sin esperar nada, Lawler cambió de enfoque: le contó sus propias frustraciones, su miedo a no servir para el trabajo, su vergüenza por sus errores, su deseo de una vida que importara. No intentaba manipularla; había dejado de intentar convencerla. Ella lo escuchó, sintió que la entendía y terminó aceptando colaborar.",
+     "simple": "Cuando él dejó de convencerla y le habló de sus propios miedos, ella sintió que la entendía.",
+     "lesson": "Igualar la vulnerabilidad del otro crea la conexión que la persuasión no logra.",
+     "life": "Si un colaborador te confía una preocupación, no respondas con una solución inmediata: comparte algo tuyo parecido. La confianza crece.",
+     "crossRef": "Five Dysfunctions: confianza basada en la vulnerabilidad."
+    },
+    {
+     "title": "La ciencia de la sincronización",
+     "story": "El investigador Beau Sievers estudió grupos de estudiantes que debían ponerse de acuerdo sobre el significado de unos videoclips ambiguos. Midió su actividad cerebral y encontró que los grupos que llegaban a un consenso se sincronizaban: sus cerebros empezaban a funcionar de forma parecida. Algo similar se había visto en guitarristas que tocaban a dúo en el Instituto Max Planck: sus ondas cerebrales, su respiración y sus latidos se alineaban. Sievers notó que en los grupos que se sincronizaban había personas de «alta centralidad», que hacían muchas preguntas e igualaban el ánimo de los demás.",
+     "simple": "Cuando un grupo se entiende, sus cerebros se parecen. Y hay personas que provocan esa sincronía.",
+     "lesson": "La conexión tiene un correlato medible, y ciertas personas la facilitan.",
+     "life": "En tus reuniones, observa quién hace que el grupo llegue a acuerdos. Suelen ser los que preguntan y escuchan, no los que más hablan."
+    },
+    {
+     "title": "Los supercomunicadores",
+     "story": "Las personas de alta centralidad del estudio de Sievers tenían redes sociales más grandes, eran elegidas con más frecuencia para cargos de autoridad y los demás las buscaban para pedir consejo. Eran supercomunicadores. Su habilidad no era hablar bien, sino escuchar lo dicho y lo no dicho, hacer buenas preguntas, reconocer e igualar el ánimo de los demás y hacer visibles sus propios sentimientos. Es difícil, pero se aprende.",
+     "simple": "A quien es fácil hablarle, todos quieren hablarle. Por eso esas personas terminan liderando.",
+     "lesson": "La capacidad de conectar lleva a la influencia y al liderazgo.",
+     "life": "Como aspirante a líder técnico, tu centralidad en el equipo depende de cuán fácil es hablar contigo. Hazlo fácil.",
+     "crossRef": "Power (Pfeffer): redes y centralidad."
+    },
+    {
+     "title": "¿Quieres ayuda, un abrazo o que te escuche?",
+     "story": "Duhigg cuenta que algunos maestros preguntan a los alumnos que llegan alterados: «¿Quieres que te ayude, que te abrace o que te escuche?». Cada respuesta corresponde a un tipo de conversación: ayudar es práctica, abrazar es emocional, escuchar puede ser emocional o social. Preguntar directamente qué necesita el otro inicia una conversación de aprendizaje. Con amigos cercanos lo intuimos sin preguntar, pero en las conversaciones más importantes y difíciles conviene hacerlo explícito.",
+     "simple": "Si no sabes qué necesita el otro, pregúntale: ¿solución, apoyo o que te escuche?",
+     "lesson": "Preguntar qué tipo de conversación busca el otro evita desencuentros.",
+     "life": "Cuando alguien del equipo llegue con un problema, pregúntale: «¿Quieres que te ayude a resolverlo o prefieres primero contarme?».",
+     "diagram": {
+      "type": "table",
+      "caption": "Ayuda, abrazo o escucha",
+      "headers": [
+       "Necesidad",
+       "Tipo de conversación",
+       "Qué hacer"
+      ],
+      "rows": [
+       [
+        "Ayuda",
+        "Práctica",
+        "Analizar opciones y decidir"
+       ],
+       [
+        "Abrazo",
+        "Emocional",
+        "Reconocer y acompañar el sentimiento"
+       ],
+       [
+        "Escucha",
+        "Emocional o social",
+        "Escuchar sin resolver; entender quién es"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Deja de vender",
+     "text": "Pregunta qué le preocupa al otro."
+    },
+    {
+     "title": "Iguala la vulnerabilidad",
+     "text": "Comparte cuando el otro comparte."
+    },
+    {
+     "title": "Haz fácil hablar contigo",
+     "text": "Tu centralidad depende de eso."
+    },
+    {
+     "title": "Pregunta qué necesitan",
+     "text": "¿Ayuda, abrazo o escucha?"
+    }
+   ],
+   "morals": [
+    {
+     "title": "Coincidencia",
+     "text": "Estar en la misma conversación."
+    },
+    {
+     "title": "Vulnerabilidad",
+     "text": "Conecta más que la persuasión."
+    },
+    {
+     "title": "Sincronía",
+     "text": "Los grupos que se entienden se alinean."
+    },
+    {
+     "title": "Centralidad",
+     "text": "Los que conectan terminan liderando."
+    }
+   ],
+   "keyTerms": [
+    "principio-de-coincidencia",
+    "tres-conversaciones",
+    "conversacion-de-aprendizaje",
+    "sincronizacion-neural"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "¿De qué se trata esto realmente? Toda conversación es una negociación",
+   "lede": "La primera de las tres conversaciones tiene dos objetivos: decidir de qué queremos hablar (qué necesita cada uno) y cómo vamos a hablar (qué normas aceptamos y cómo decidiremos). Duhigg la llama una negociación silenciosa, cuyo premio no es ganar sino descubrir qué quiere cada uno. Lo ilustra con el urólogo Behfar Ehdaie, que no lograba que sus pacientes de cáncer de próstata evitaran cirugías innecesarias hasta que empezó a preguntarles qué significaba el diagnóstico para ellos, y con un jurado real en el que un miembro paciente logró que todos revelaran sus valores antes de votar.",
+   "centralIdea": "En cada conversación hay una negociación silenciosa sobre qué tema importa de verdad y con qué reglas se habla; descubrir lo que el otro quiere, con preguntas abiertas y experimentos, es el primer paso para conectar.",
+   "centralNote": "Muchas conversaciones tienen un tema de superficie y otro más profundo; sacar a la luz el profundo revela lo que cada uno quiere de verdad.",
+   "simple": [
+    "Un paciente al que le dicen que tiene cáncer quizá no quiere estadísticas: quiere saber cómo decírselo a su familia sin asustarla. Si el médico solo da datos, no lo escucha.",
+    "Duhigg enseña a descubrir de qué se trata realmente la conversación antes de intentar resolverla."
+   ],
+   "rules": [
+    {
+     "label": "Dos objetivos",
+     "text": "1) Determinar qué temas queremos discutir: qué necesita cada uno. 2) Acordar cómo se desarrollará la conversación: normas, turnos y forma de decidir.",
+     "note": "Suele ocurrir al inicio, pero puede surgir en cualquier momento."
+    },
+    {
+     "label": "Cómo reconocerla y llevarla",
+     "text": "Fíjate si el otro está en modo práctico (decisiones, costos y beneficios) o emocional; escucha los cambios de tema y las preguntas repetidas; experimenta con una broma, una pregunta inesperada o un tema nuevo y mira si el otro te sigue.",
+     "note": "Los experimentos revelan las normas que el otro acepta."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El médico que no escuchaba",
+     "story": "Behfar Ehdaie, urólogo en un centro oncológico, veía que muchos pacientes con cáncer de próstata de bajo riesgo pedían operarse, aunque la vigilancia activa era más recomendable y la cirugía podía causar incontinencia o impotencia. Cerca del 40% de esos pacientes elige cirugías innecesarias. Ehdaie les explicaba los datos con claridad y aun así elegían operarse. Concluyó que el problema no eran los pacientes: era él, que estaba fallando en la conversación.",
+     "simple": "Daba buena información, pero la gente no la escuchaba, porque no era lo que necesitaba oír.",
+     "lesson": "La información correcta no basta si no responde a lo que el otro necesita.",
+     "life": "Si tus recomendaciones técnicas no se siguen, pregúntate si estás respondiendo a lo que el otro realmente quiere saber.",
+     "crossRef": "Superforecasting y Thinking in Bets: comunicar probabilidades."
+    },
+    {
+     "title": "Preguntar qué significa para el otro",
+     "story": "Ehdaie pidió ayuda a Deepak Malhotra, profesor de negociación de Harvard, quien le explicó que el primer paso de toda negociación es averiguar qué quieren todos, y que no hay que empezar suponiendo que uno ya lo sabe. Le sugirió hacer preguntas abiertas sobre valores. Ehdaie empezó a preguntar: «¿Qué significa para usted este diagnóstico?». Un paciente habló de su padre, que murió joven, y de no querer hacer sufrir a su familia; lo que quería saber era qué tratamiento preocuparía menos a su esposa e hijos. En seis meses, las cirugías elegidas por sus pacientes bajaron un 30%.",
+     "simple": "Cuando el médico preguntó qué le importaba al paciente, la conversación cambió y las decisiones también.",
+     "lesson": "Las preguntas abiertas sobre valores revelan el tema real de la conversación.",
+     "life": "Antes de presentar opciones a un cliente o a tu jefe, pregunta: «¿Qué es lo más importante para ti en esta decisión?».",
+     "crossRef": "Getting to Yes, cap. 3: intereses, no posiciones."
+    },
+    {
+     "title": "La negociación silenciosa",
+     "story": "Duhigg describe que en cada conversación ocurre una negociación silenciosa: yo hago un comentario, tú respondes, yo cambio el tono, y vamos decidiendo juntos qué normas aceptamos. Malhotra explica que un líder sindical puede decir que quiere salarios más altos, pero con el tiempo aparecen otros objetivos: quedar bien con sus afiliados, ganar poder interno, más autonomía. A veces hay que hacer la misma pregunta de varias formas hasta que el otro revela lo que le importa. Algunos pacientes querían tranquilidad, otros control, otros saber qué habían decidido personas como ellos.",
+     "simple": "Lo que la gente dice que quiere al principio no siempre es lo que más le importa.",
+     "lesson": "Los deseos reales se descubren con preguntas repetidas y paciencia.",
+     "life": "Si una persona del equipo pide «más salario», explora qué más busca: crecimiento, reconocimiento, flexibilidad. Puede haber soluciones mejores."
+    },
+    {
+     "title": "El supercomunicador del jurado",
+     "story": "Duhigg analiza la grabación de un jurado real en Wisconsin, en el caso de Leroy Reed, un hombre con antecedentes penales y dificultades de lectura que compró un arma para trabajar como detective privado tras un curso por correspondencia. El presidente del jurado propuso no votar de inmediato, sino compartir impresiones. Un jurado, bombero, insistía en la culpabilidad. Otro jurado, un hombre llamado Boly, no discutió: hizo preguntas abiertas. Al preguntarle al bombero por sus razones, este reveló su valor profundo: le preocupaba que dejar de aplicar la ley llevara al desorden. Una vez visibles los valores de todos, el jurado pudo deliberar de verdad y terminó absolviendo a Reed.",
+     "simple": "En lugar de discutir, uno de los jurados hizo preguntas, y así todos mostraron qué les importaba de verdad.",
+     "lesson": "Hacer visibles los valores de fondo transforma una discusión de posiciones en una deliberación.",
+     "life": "En una reunión donde todos defienden posiciones, pregunta a cada uno qué le preocupa más. Las posiciones se suavizan cuando aparecen los valores."
+    },
+    {
+     "title": "Experimentar para descubrir las normas",
+     "story": "Las conversaciones avanzan a base de pequeños experimentos: una broma, una pregunta inesperada, un tema nuevo, una concesión. Cada experimento revela qué acepta el otro y cómo quiere que siga la conversación. Michele Gelfand, de Stanford, dice que los grandes negociadores son artistas que llevan la conversación por caminos inesperados: si se atascan en salarios, proponen días de enfermedad o trabajo remoto. Duhigg cita a Fisher: el desafío no es eliminar el conflicto sino transformarlo.",
+     "simple": "Prueba cosas en la conversación (una pregunta, un tema nuevo) y mira si el otro te sigue.",
+     "lesson": "Introducir temas nuevos amplía las posibilidades y revela las preferencias del otro.",
+     "life": "Si una negociación con otra área está trabada en un punto, trae otro tema a la mesa: plazos, alcance, apoyo. Puede desbloquearse.",
+     "crossRef": "Getting to Yes, cap. 4: inventar opciones.",
+     "diagram": {
+      "type": "table",
+      "caption": "Cómo llevar la conversación ¿de qué se trata esto realmente?",
+      "headers": [
+       "Paso",
+       "Qué hacer",
+       "Ejemplo"
+      ],
+      "rows": [
+       [
+        "Detecta el modo",
+        "¿Práctico o emocional?",
+        "¿Habla de opciones o de cómo se siente?"
+       ],
+       [
+        "Escucha los cambios de tema",
+        "Señalan lo que el otro quiere discutir",
+        "Vuelve una y otra vez a su familia"
+       ],
+       [
+        "Pregunta abierto",
+        "Sobre valores y significado",
+        "¿Qué significa esto para ti?"
+       ],
+       [
+        "Experimenta",
+        "Broma, tema nuevo, pregunta inesperada",
+        "¿Y si en lugar de salario hablamos de flexibilidad?"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No supongas lo que quieren",
+     "text": "Pregunta antes de dar información."
+    },
+    {
+     "title": "Pregunta por el significado",
+     "text": "¿Qué significa esto para ti?"
+    },
+    {
+     "title": "Haz visibles los valores",
+     "text": "Antes de decidir, que todos digan qué les importa."
+    },
+    {
+     "title": "Experimenta",
+     "text": "Introduce temas nuevos cuando haya bloqueo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Negociación silenciosa",
+     "text": "Decidimos juntos de qué y cómo hablar."
+    },
+    {
+     "title": "Preguntas abiertas",
+     "text": "Revelan el tema real."
+    },
+    {
+     "title": "Valores",
+     "text": "Visibles, transforman la discusión."
+    },
+    {
+     "title": "Experimentos",
+     "text": "Muestran las normas aceptadas."
+    }
+   ],
+   "keyTerms": [
+    "negociacion-silenciosa",
+    "tres-conversaciones",
+    "preguntas-abiertas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "¿Cómo nos sentimos? La cura de escuchar y las preguntas profundas",
+   "lede": "Las emociones dan forma a cada conversación: guían lo que decimos y cómo oímos. Duhigg abre la parte emocional del libro con el psicólogo Nicholas Epley enseñando a un auditorio de gestores de fondos de inversión, personas alérgicas a lo «sentimental», a hacer preguntas profundas. Un gestor había perdido 20 millones porque no notó, en varios almuerzos, que su socio estaba estresado y su firma quebraba. Con el «procedimiento de amigos rápidos» de Arthur y Elaine Aron, Duhigg muestra que las preguntas sobre valores, creencias y experiencias, respondidas por turnos, crean conexión rápida.",
+   "centralIdea": "Para conectar emocionalmente, haz preguntas profundas (sobre valores, creencias y experiencias que te cambiaron), escucha y luego comparte algo tuyo: la vulnerabilidad recíproca crea vínculos más rápido de lo que imaginamos.",
+   "centralNote": "Las preguntas profundas invitan a respuestas emocionales sin obligarlas; por eso funcionan incluso en ambientes de trabajo.",
+   "simple": [
+    "Si a un compañero le preguntas «¿a qué te dedicas?», te responde un dato. Si luego preguntas «¿te gusta?» o «¿qué harías si pudieras?», en dos preguntas llegas a sus sueños.",
+    "Duhigg muestra que esas preguntas, seguidas de compartir algo tuyo, crean conexión real."
+   ],
+   "rules": [
+    {
+     "label": "Preguntas profundas",
+     "text": "Pregunta por creencias, valores, sentimientos y experiencias significativas; reformula las preguntas superficiales en profundas; haz preguntas de seguimiento.",
+     "note": "«¿Qué es lo que más te gusta de tu trabajo?» en lugar de «¿dónde trabajas?»."
+    },
+    {
+     "label": "Reciprocidad",
+     "text": "Cuando el otro muestre vulnerabilidad, revela algo de ti. Las preguntas deben ir en ambos sentidos.",
+     "note": "El procedimiento de amigos rápidos solo funcionaba si los participantes se turnaban."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Los gestores que perdían dinero por no preguntar",
+     "story": "Epley habló ante los empleados de un fondo de inversión de Connecticut. Contó el caso de un gestor que había almorzado varias veces con un socio que daba explicaciones razonables a cada pregunta; resultó que su firma se hundía y el gestor perdió 20 millones de dólares. Si le hubiera preguntado cómo se sentía, probablemente habría notado su estrés. Epley quería que esos profesionales, poco dados a lo emocional, probaran conversaciones de ¿cómo nos sentimos?",
+     "simple": "Preguntar cómo está el otro no es blandura: puede evitar errores caros.",
+     "lesson": "Ignorar las emociones de los demás deja fuera información valiosa.",
+     "life": "En tus reuniones con proveedores o con el equipo, pregunta cómo están de verdad. El estrés de alguien puede anticipar un retraso o un problema.",
+     "crossRef": "Thinking in Bets: buscar información que contradiga la historia."
+    },
+    {
+     "title": "Las preguntas que cambiaron a Epley",
+     "story": "De adolescente, Epley pasó por una época difícil y fue a terapia. El terapeuta nunca le pidió que describiera sus emociones, pero sus preguntas sobre creencias, valores, miedos y planes lo obligaban a sentir. Salía agotado y confundido. Esas sesiones le abrieron algo: empezó a hablar con sus padres de lo que sentía y a escucharlos. Su padre le contó el día en que él salió de casa sin avisar y faltaba un rifle; sus padres temieron que fuera a suicidarse, aunque él solo había ido de cacería. Epley entendió por primera vez lo que sentían.",
+     "simple": "Las preguntas correctas hacen sentir sin pedir que se hable de sentimientos.",
+     "lesson": "Las preguntas sobre valores y experiencias abren la conversación emocional de forma natural.",
+     "life": "En una conversación difícil con un colaborador, en lugar de preguntar «¿cómo te sientes?», pregunta «¿qué es lo que más te importa de este proyecto?»."
+    },
+    {
+     "title": "Treinta y seis preguntas para ser amigos",
+     "story": "En la Universidad de Stony Brook, Arthur y Elaine Aron diseñaron el procedimiento de amigos rápidos: treinta y seis preguntas que dos desconocidos se hacen por turnos y que se van volviendo más personales. La última pide compartir un problema personal y pedir consejo; para entonces, muchos lloraban. El procedimiento se hizo famoso como «las 36 preguntas que llevan al amor». Los investigadores descubrieron que distinguen las preguntas emocionales de las superficiales: las que piden describir creencias, valores o experiencias significativas producen respuestas emocionales; las que piden opiniones o experiencias cotidianas, no.",
+     "simple": "Un grupo de preguntas cada vez más personales, hechas por turnos, puede volver amigos a dos desconocidos en una hora.",
+     "lesson": "La profundidad de la pregunta y el turno recíproco crean la conexión.",
+     "life": "En la integración de un nuevo miembro del equipo, organiza una conversación con preguntas sobre experiencias significativas en lugar de solo presentaciones de currículum.",
+     "diagram": {
+      "type": "table",
+      "caption": "Preguntas superficiales y profundas",
+      "headers": [
+       "Superficial (respuesta de dato)",
+       "Profunda (invita a compartir)"
+      ],
+      "rows": [
+       [
+        "¿Dónde trabajas?",
+        "¿Qué es lo que más te gusta de tu trabajo?"
+       ],
+       [
+        "¿Dónde estudiaste?",
+        "¿Qué experiencia de esa época te cambió?"
+       ],
+       [
+        "¿Cómo celebraste el último cumpleaños?",
+        "¿Qué te gustaría que tus amigos dijeran de ti?"
+       ],
+       [
+        "¿Dónde vives?",
+        "¿Por qué elegiste vivir ahí?"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "La alegría de la reciprocidad",
+     "story": "Epley puso a los gestores a conversar diez minutos con un desconocido usando preguntas profundas. Antes, la mayoría predijo que sería incómodo y aburrido. Después dijeron que fue mucho más agradable e interesante de lo esperado, y que se sintieron más cerca de su compañero. Las investigaciones de Epley muestran que subestimamos sistemáticamente cuánto les interesará a otros conversar en profundidad con nosotros. El procedimiento de los Aron funcionaba solo si las preguntas iban en ambos sentidos: si uno solo preguntaba y el otro solo respondía, no había conexión.",
+     "simple": "Creemos que hablar en serio con desconocidos será incómodo; casi siempre es mejor de lo que pensamos.",
+     "lesson": "Subestimamos el valor de las conversaciones profundas; la reciprocidad es lo que las hace funcionar.",
+     "life": "No temas hacer una pregunta personal a un colega en el café. Y cuando responda, comparte algo tuyo.",
+     "crossRef": "Influence, cap. 2: reciprocidad."
+    },
+    {
+     "title": "Preguntas profundas y estereotipos",
+     "story": "Duhigg señala que las preguntas profundas también ayudan con un problema: en muchos ambientes, a las mujeres y a otros grupos se les penaliza por expresar emociones, porque refuerza estereotipos. Las preguntas profundas permiten respuestas vulnerables sin exigirlas, no parecen fuera de lugar en una oficina y obligan a todos a pensar un poco más su respuesta. El capítulo termina con la guía práctica: pregunta por creencias y valores, por experiencias que cambiaron a las personas, por cómo se sienten más que por hechos; haz seguimiento y comparte algo tuyo.",
+     "simple": "Las buenas preguntas dejan que todos se abran sin que nadie quede mal por hacerlo.",
+     "lesson": "Las preguntas profundas crean un espacio seguro para la vulnerabilidad en el trabajo.",
+     "life": "En tus retrospectivas, usa preguntas como «¿qué fue lo más difícil para ti en este sprint?» para que todos puedan compartir sin exponerse de más."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta cómo están de verdad",
+     "text": "Las emociones son información."
+    },
+    {
+     "title": "Reformula preguntas",
+     "text": "De datos a valores y experiencias."
+    },
+    {
+     "title": "Haz seguimiento",
+     "text": "La segunda pregunta abre más que la primera."
+    },
+    {
+     "title": "Comparte también",
+     "text": "La reciprocidad crea el vínculo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Emociones",
+     "text": "Dan forma a toda conversación."
+    },
+    {
+     "title": "Preguntas profundas",
+     "text": "Sobre valores, creencias y experiencias."
+    },
+    {
+     "title": "Turnos",
+     "text": "Sin reciprocidad no hay conexión."
+    },
+    {
+     "title": "Subestimación",
+     "text": "Hablar en serio es mejor de lo que creemos."
+    }
+   ],
+   "keyTerms": [
+    "preguntas-profundas",
+    "procedimiento-de-amigos-rapidos",
+    "reciprocidad",
+    "conversacion-de-aprendizaje"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Cómo oír las emociones que nadie dice: The Big Bang Theory",
+   "lede": "Muchas emociones no se dicen: se ven en el cuerpo, el tono, los gestos. Duhigg cuenta cómo el primer piloto de The Big Bang Theory fracasó con el público de prueba, que encontró tóxicos a los personajes, y cómo los creadores lo rehicieron para que los personajes mostraran claramente sus emociones y se notara que se preocupaban unos por otros. Lo conecta con la NASA, que en los años noventa empezó a seleccionar astronautas por su inteligencia emocional: si notaban y acompañaban el ánimo y la energía del entrevistador.",
+   "centralIdea": "Las emociones concretas son difíciles de leer, pero el ánimo (positivo o negativo) y la energía (alta o baja) se perciben rápido; igualar el ánimo y la energía del otro, y mostrar los nuestros con claridad, es la base para conectar emocionalmente.",
+   "centralNote": "Hillary Anger Elfenbein: las emociones específicas son muy difíciles de leer con precisión; por eso el cerebro se apoya en el ánimo y la energía.",
+   "simple": [
+    "Si tu compañero entra a la reunión cabizbajo y hablando bajito, y tú llegas eufórico a contar tu idea, no van a conectar. Primero baja un poco tu energía y reconoce cómo está.",
+    "Duhigg muestra que leer el ánimo y la energía del otro, y acompañarlos, es más fácil y más útil que adivinar su emoción exacta."
+   ],
+   "rules": [
+    {
+     "label": "Ánimo y energía",
+     "text": "El ánimo puede ser positivo o negativo; la energía, alta o baja. Juntos forman cuatro cuadrantes que percibimos rápidamente a través de señales no verbales.",
+     "note": "Es más fácil igualar el ánimo y la energía que adivinar una emoción concreta."
+    },
+    {
+     "label": "Igualar sin imitar",
+     "text": "Muestra que notas el ánimo del otro y acompáñalo: si está bajo y tenso, no llegues alto y alegre; reconoce y ajusta.",
+     "note": "Es lo que hace el «sí, y…» de la improvisación."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El piloto que el público odió",
+     "story": "Chuck Lorre y Bill Prady, que había sido programador, crearon una comedia sobre genios torpes en lo social. El primer piloto incluía a Katie, una vecina amargada recién separada, y a Gilda, una física muy directa sobre el sexo. El público de prueba detestó a los personajes, sobre todo a Katie y Gilda, que le parecieron tóxicas y amenazantes, y no entendía qué sentían los protagonistas. Los ejecutivos les dieron una segunda oportunidad: reescribir y volver a grabar.",
+     "simple": "El público no conectó porque no veía qué sentían los personajes ni que se quisieran.",
+     "lesson": "Si las emociones no se ven, la gente no conecta, aunque la historia sea buena.",
+     "life": "Si presentas un proyecto solo con datos, sin mostrar por qué te importa, el equipo puede no conectar. Muestra tu entusiasmo o tu preocupación de forma visible."
+    },
+    {
+     "title": "NASA busca astronautas que conecten",
+     "story": "Las misiones espaciales mostraban que los conflictos y la mala comunicación podían ser peligrosos: una misión soviética se canceló en 1976 por problemas de la tripulación, y en la misión Apolo 7 el comandante peleó con el control de tierra. El psiquiatra Terence McGuire empezó a evaluar la inteligencia emocional de los candidatos. Les preguntaba cuándo habían sido más felices o si habían estado deprimidos, y luego él mismo respondía, mostrando su emoción. Observaba si el candidato igualaba su ánimo y energía: si sonreía con él, si lo consolaba. Casi todos eran brillantes, pero pocos tenían esa sensibilidad.",
+     "simple": "La NASA eligió astronautas que no solo fueran listos, sino que notaran cómo se sentían los demás.",
+     "lesson": "La capacidad de percibir e igualar el ánimo de otros es clave en equipos bajo presión.",
+     "life": "Al entrevistar candidatos para tu equipo, observa si notan tu estado de ánimo y responden a él. Es una señal de cómo trabajarán en equipo.",
+     "crossRef": "Five Dysfunctions: la dinámica del equipo pesa más que el talento individual."
+    },
+    {
+     "title": "Ánimo y energía: lo que se lee rápido",
+     "story": "Elfenbein explica que las emociones específicas son muy difíciles de leer: ¿frunce el ceño porque está ansioso o porque se concentra? Pero el cerebro detecta muy rápido dos cosas: el ánimo (positivo o negativo) y la energía (alta o baja). Con solo una mirada sabemos si alguien está tenso y agitado o tranquilo y contento. Esa lectura rápida evolucionó para decidir si huir o acercarse. Igualar ánimo y energía es la forma práctica de mostrar que estamos escuchando emocionalmente.",
+     "simple": "No necesitas saber exactamente qué siente el otro: basta con notar si está bien o mal, y si está acelerado o apagado.",
+     "lesson": "Igualar ánimo y energía es más fácil y eficaz que adivinar emociones exactas.",
+     "life": "Antes de empezar una reunión uno a uno, toma diez segundos para notar el ánimo y la energía de la persona, y ajusta tu forma de empezar.",
+     "diagram": {
+      "type": "table",
+      "caption": "Los cuatro cuadrantes de ánimo y energía",
+      "headers": [
+       "Ánimo / energía",
+       "Energía alta",
+       "Energía baja"
+      ],
+      "rows": [
+       [
+        "Ánimo positivo",
+        "Entusiasmado, emocionado",
+        "Tranquilo, satisfecho"
+       ],
+       [
+        "Ánimo negativo",
+        "Enojado, ansioso",
+        "Triste, cansado"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "El nuevo piloto: emociones visibles",
+     "story": "Para el segundo piloto, Lorre y Prady cambiaron el enfoque. Crearon a Penny, una vecina cálida, y escribieron escenas donde los protagonistas mostraban claramente sus emociones: su torpeza, su deseo de agradar, su cariño mutuo. Hicieron que los personajes se notaran unos a otros y respondieran a sus estados de ánimo. El público entendió qué sentían y los quiso. La serie se convirtió en una de las comedias más exitosas de la historia. Lorre dijo que funcionó porque los personajes eran adorables y hacían que estuviera bien mostrar cariño.",
+     "simple": "Cuando los personajes mostraron lo que sentían y se notaron entre ellos, el público se enamoró.",
+     "lesson": "Hacer visibles las emociones y responder a las del otro crea conexión.",
+     "life": "Cuando reconozcas el trabajo de alguien, muestra la emoción: «me alegró mucho ver esto» conecta más que un «buen trabajo» neutro.",
+     "crossRef": "Manager's Path: el reconocimiento en el equipo."
+    },
+    {
+     "title": "Sí, y…",
+     "story": "Duhigg relaciona estas lecciones con la regla de la improvisación teatral: responder «sí, y…», aceptando lo que el compañero propone y construyendo sobre ello. También con los políticos que dicen «siento tu dolor». Cuando dejamos claro que intentamos oír las emociones del otro, cuando igualamos o reconocemos su ánimo y energía, empezamos a sincronizarnos. Pero queda una pregunta difícil: ¿qué hacer cuando estamos en conflicto o tenemos valores opuestos? El capítulo siguiente responde.",
+     "simple": "Acepta lo que el otro trae y construye sobre eso.",
+     "lesson": "Reconocer el estado del otro antes de responder favorece la sincronía.",
+     "life": "En una lluvia de ideas, responde a cada propuesta con «sí, y…» antes de evaluar. Mantiene la energía del grupo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Lee ánimo y energía",
+     "text": "Antes de empezar, nota cómo está el otro."
+    },
+    {
+     "title": "Iguala sin imitar",
+     "text": "Ajusta tu tono al estado del otro."
+    },
+    {
+     "title": "Haz visibles tus emociones",
+     "text": "Que el equipo sepa qué te importa."
+    },
+    {
+     "title": "Usa el sí, y…",
+     "text": "Construye sobre lo que el otro propone."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Lo no dicho",
+     "text": "El cuerpo y el tono hablan."
+    },
+    {
+     "title": "Ánimo y energía",
+     "text": "Más fáciles de leer que las emociones."
+    },
+    {
+     "title": "Igualar",
+     "text": "Muestra que escuchas."
+    },
+    {
+     "title": "Visibilidad",
+     "text": "Las emociones visibles conectan."
+    }
+   ],
+   "keyTerms": [
+    "animo-y-energia",
+    "inteligencia-emocional",
+    "principio-de-coincidencia",
+    "sincronizacion-neural"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Conectar en medio del conflicto: hablar de armas con el enemigo",
+   "lede": "Melanie Jeffcoat sobrevivió de adolescente a un tiroteo en su escuela y se convirtió en activista por el control de armas. En 2018, el fin de semana de las marchas contra la violencia armada, participó en un experimento en Washington: activistas de ambos bandos se sentaron a hablar no de estadísticas, sino de sus historias y emociones. Duhigg explica la técnica central, el «bucle de comprensión» (looping for understanding), y lo que la investigación sobre matrimonios enseña sobre los conflictos: lo que distingue a las parejas felices no es pelear menos, sino controlar cómo pelean.",
+   "centralIdea": "En los conflictos, conectar exige demostrar que escuchamos (repitiendo con nuestras palabras lo que el otro dijo y preguntando si entendimos bien) y mantener el control de nosotros mismos, del entorno y de los límites de la discusión.",
+   "centralNote": "El bucle de comprensión tiene tres pasos: preguntar, reflejar lo que escuchaste con tus palabras y pedir confirmación de que entendiste.",
+   "simple": [
+    "Si discutes con alguien que piensa muy distinto, no basta con escuchar en silencio: tienes que demostrarle que entendiste. Di «si te entendí bien, lo que te preocupa es…» y pregunta si es así.",
+    "Duhigg muestra que esa simple técnica cambia conversaciones que parecían imposibles."
+   ],
+   "rules": [
+    {
+     "label": "Bucle de comprensión",
+     "text": "1) Haz preguntas sobre lo que el otro siente y vivió. 2) Repite con tus palabras lo que escuchaste, destilando lo esencial. 3) Pregunta si lo entendiste bien.",
+     "note": "Según los estudios, es la técnica más eficaz para demostrar que queremos escuchar."
+    },
+    {
+     "label": "Controlar el conflicto",
+     "text": "Las parejas felices controlan tres cosas: a sí mismas (sus reacciones), el entorno (dónde y cuándo discuten) y los límites del conflicto (un tema a la vez, reglas claras).",
+     "note": "No pelean menos; pelean de otra forma."
+    },
+    {
+     "label": "Conversaciones en línea",
+     "text": "Haz explícitas tus emociones (el sarcasmo no se oye); expresa gratitud, saludos, disculpas y matices; evita criticar en foros públicos.",
+     "note": "La crítica pública en línea se vuelve norma negativa."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Hablar con el enemigo sobre armas",
+     "story": "En marzo de 2018, mientras dos millones de personas marchaban a favor o en contra del control de armas, activistas de ambos bandos se reunieron en el Newseum de Washington. Los organizadores no querían un debate de datos: querían que compartieran historias personales, las emociones y valores detrás de sus creencias, para ver si cambiaba el tono. Melanie Jeffcoat, superviviente de un tiroteo escolar, se sentó con personas que defendían el derecho a portar armas. Lo que les pidieron fue escuchar y demostrar que escuchaban.",
+     "simple": "Pusieron a hablar a personas que se odiaban en redes, pero contando sus historias en lugar de pelear por datos.",
+     "lesson": "Los conflictos de valores se suavizan cuando se comparten historias y emociones.",
+     "life": "En un conflicto entre equipos, organiza una conversación en la que cada lado cuente qué experiencia lo llevó a su posición antes de discutir soluciones.",
+     "crossRef": "Getting to Yes, cap. 2: separar a las personas del problema."
+    },
+    {
+     "title": "El bucle de comprensión",
+     "story": "Mientras alguien habla, el que escucha suele dar señales (asentir, mirar), pero el que habla está tan concentrado que no las nota. Por eso, para demostrar que escuchamos, hay que hacerlo cuando el otro termina: repetir con nuestras palabras lo que dijo y preguntar si lo entendimos bien. No se trata de repetir textualmente sino de destilar lo esencial. Un estudio de 2020 encontró que usar esta técnica al inicio de una conversación previene la escalada del conflicto al final. Sheila Heen la enseña en Harvard porque saca a la luz los temas emocionales que descarrilan las negociaciones.",
+     "simple": "Cuando el otro termine, di lo que entendiste y pregunta si es así. Así sabe que lo escuchaste.",
+     "lesson": "Demostrar la escucha, no solo escuchar, es lo que genera confianza en un conflicto.",
+     "life": "En tu próxima discusión técnica tensa, antes de responder di: «Entiendo que te preocupa X porque Y, ¿es así?». Verás cómo baja la tensión.",
+     "crossRef": "Never Split the Difference: reflejar y etiquetar.",
+     "diagram": {
+      "type": "table",
+      "caption": "Los tres pasos del bucle de comprensión",
+      "headers": [
+       "Paso",
+       "Qué hacer",
+       "Ejemplo"
+      ],
+      "rows": [
+       [
+        "Preguntar",
+        "Explorar emociones y experiencias",
+        "¿Qué viviste que te hace pensar así?"
+       ],
+       [
+        "Reflejar",
+        "Resumir con tus palabras lo esencial",
+        "Lo que escucho es que temes por tu familia"
+       ],
+       [
+        "Confirmar",
+        "Verificar que entendiste",
+        "¿Lo entendí bien?"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Lo que enseñan los matrimonios",
+     "story": "Investigadores como Howard Markman y Scott Stanley grabaron más de mil discusiones de parejas. Casi todas peleaban. Para algunas, las peleas no dejaban huella; para otras, cualquier discusión se volvía venenosa. Primero pensaron que las parejas infelices peleaban por temas más graves: falso, todas peleaban por dinero, salud y vacaciones. Luego, que las felices resolvían mejor sus conflictos: también falso, algunas parejas felices nunca resolvían nada. La diferencia estaba en el control: las parejas felices controlaban cómo peleaban.",
+     "simple": "Las parejas felices pelean igual que las infelices, pero saben cómo pelear sin hacerse daño.",
+     "lesson": "Lo que destruye relaciones no es el conflicto, sino perder el control del conflicto.",
+     "life": "En tu equipo habrá conflictos. No intentes eliminarlos: establece reglas de cómo se discute."
+    },
+    {
+     "title": "Controlarse a uno mismo, al entorno y los límites",
+     "story": "Las parejas que mantenían relaciones sanas ejercían tres tipos de control: sobre sí mismas, frenando sus reacciones cuando se enojaban; sobre el entorno, eligiendo dónde y cuándo discutir; y sobre los límites del conflicto, hablando de un tema a la vez y con reglas acordadas. En el experimento de las armas, los moderadores de los grupos en línea aplicaron esto: pedían respirar antes de responder, sugerían lenguaje menos polarizante («defensor del derecho a las armas» en lugar de términos cargados) y mantenían la conversación en un tema. Las conversaciones mejoraron y hubo menos ataques.",
+     "simple": "Respira antes de responder, elige bien el momento y discute un tema a la vez.",
+     "lesson": "El control sobre uno mismo, el entorno y los límites convierte un conflicto destructivo en una conversación productiva.",
+     "life": "Si una reunión se calienta, propón una pausa, cambia a una sala tranquila o limita la discusión a un solo punto. Las tres cosas bajan la tensión.",
+     "crossRef": "Five Dysfunctions: conflicto productivo."
+    },
+    {
+     "title": "Conversar en línea sin destruir",
+     "story": "Duhigg dedica una sección a las conversaciones digitales, donde los conflictos escalan con facilidad. Recomendaciones basadas en estudios: haz explícitas tus emociones, porque el sarcasmo y el tono que oímos en nuestra cabeza no llegan al lector; expresa más gratitud, saludos, disculpas y matices («creo que…»); y evita criticar en foros públicos, porque la crítica pública en línea genera más negatividad y la vuelve norma. Todo esto también sirve cara a cara, pero en línea se olvida porque escribimos rápido.",
+     "simple": "Por escrito, tu tono no se oye: agradece, saluda, matiza y no critiques en público.",
+     "lesson": "La comunicación escrita requiere más cuidado emocional explícito que la oral.",
+     "life": "Antes de enviar un comentario en una revisión de código o en el chat del equipo, reléelo pensando cómo sonará sin tu tono de voz. Haz las críticas en privado."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Haz el bucle",
+     "text": "Pregunta, refleja y confirma."
+    },
+    {
+     "title": "Pon reglas al conflicto",
+     "text": "Un tema a la vez, en el lugar adecuado."
+    },
+    {
+     "title": "Controla tus reacciones",
+     "text": "Respira antes de responder."
+    },
+    {
+     "title": "Cuida lo escrito",
+     "text": "Gratitud, matices y críticas en privado."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Historias",
+     "text": "Suavizan los conflictos de valores."
+    },
+    {
+     "title": "Bucle",
+     "text": "Demostrar la escucha genera confianza."
+    },
+    {
+     "title": "Control",
+     "text": "Lo que importa es cómo se pelea."
+    },
+    {
+     "title": "En línea",
+     "text": "El tono no viaja; hazlo explícito."
+    }
+   ],
+   "keyTerms": [
+    "bucle-de-comprension",
+    "escucha-activa",
+    "conflicto-productivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "¿Quiénes somos? Las identidades sociales moldean nuestro mundo",
+   "lede": "En cada conversación importante traemos nuestras identidades sociales: familia, comunidad, causas, grupos que amamos o rechazamos. El pediatra Jay Rosenbloom aprendió que decirles a padres antivacunas «yo sé más que usted» no funcionaba: su rechazo era parte de su identidad, y la arrogancia del médico venía también de una identidad, la del experto. Duhigg combina esta historia con la investigación sobre la amenaza del estereotipo y con un torneo de fútbol en Irak que mezcló a jugadores cristianos y musulmanes, para mostrar cómo usar las identidades para conectar en lugar de dividir.",
+   "centralIdea": "Las identidades sociales influyen en lo que decimos, oímos y pensamos; para conectar, hay que reconocer la identidad del otro sin atacarla, buscar identidades compartidas y recordar que cada persona contiene muchas identidades.",
+   "centralNote": "Identidad social: la parte de nuestro concepto de nosotros mismos que viene de pertenecer a grupos, del valor que les damos y de lo que significan emocionalmente para nosotros.",
+   "simple": [
+    "Si le dices a alguien que su grupo (su partido, su iglesia, su equipo) está equivocado, no lo convences: se defiende. Si encuentras algo que comparten (ser padres, ser del mismo barrio), puede escucharte.",
+    "Duhigg muestra cómo las identidades pueden cerrar o abrir una conversación."
+   ],
+   "rules": [
+    {
+     "label": "No exijas renunciar a la identidad",
+     "text": "Nadie cambiará de conducta si, como requisito, tiene que admitir que todo lo que creía estaba mal.",
+     "note": "Matt Motta, sobre el escepticismo hacia las vacunas."
+    },
+    {
+     "label": "Recuerda las multitudes",
+     "text": "Recordarle a alguien sus muchas identidades reduce el peso de un estereotipo amenazante.",
+     "note": "Los mapas de autoconcepto con muchos nodos neutralizaron la amenaza del estereotipo."
+    },
+    {
+     "label": "Crea identidades compartidas",
+     "text": "Experiencias comunes con metas compartidas, como un equipo, generan una identidad nueva que cruza las divisiones.",
+     "note": "Como en el torneo de fútbol de Qaraqosh."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Vacunar a los antivacunas",
+     "story": "Jay Rosenbloom empezó su residencia de pediatría en los noventa y pronto se encontró con padres que rechazaban las vacunas. Un médico veterano le aconsejó decirles «yo sé más que usted». No funcionaba. Un estudio de 2021 muestra que identificarse como escéptico de las vacunas da beneficios psicológicos, como autoestima y sentido de comunidad, y que esas personas ven a los expertos médicos como un grupo ajeno y amenazante. Rosenbloom se dio cuenta de que la arrogancia de su mentor también venía de una identidad: la del experto que se siente superior.",
+     "simple": "Los padres no rechazaban las vacunas por falta de datos, sino porque era parte de quiénes eran.",
+     "lesson": "Las creencias ligadas a la identidad no cambian con datos; cambian con conexión.",
+     "life": "Si un equipo rechaza una práctica nueva (por ejemplo, pruebas automatizadas) como parte de su identidad («nosotros somos rápidos»), no los ataques con datos: busca una identidad compartida.",
+     "crossRef": "Influence: la autoridad que genera rechazo."
+    },
+    {
+     "title": "El escenario cambia el comportamiento",
+     "story": "Las identidades no son fijas: el contexto activa unas u otras. Claude Steele estudió la amenaza del estereotipo: cuando a las mujeres se les recuerda el estereotipo de que los hombres son mejores en matemáticas, rinden peor en un examen de matemáticas. Steele encontró formas de reducir esa amenaza en el aula haciendo menos visibles los estereotipos, pero reconoció que es difícil hacerlo en una sociedad donde todos los conocen.",
+     "simple": "Si te recuerdan un prejuicio sobre tu grupo justo antes de una prueba, puedes rendir peor.",
+     "lesson": "El contexto activa identidades que afectan el desempeño y la comunicación.",
+     "life": "Cuida qué identidades activas en tu equipo: comentarios como «los de QA siempre se quejan» empeoran el trabajo de esas personas."
+    },
+    {
+     "title": "Contenemos multitudes",
+     "story": "En 2005, en la Universidad Cristiana de Texas, la investigadora Dana Gresky recordó a estudiantes de matemáticas el estereotipo de que los hombres rinden más. Un grupo hizo el examen de inmediato; otro describió cómo se veía a sí mismo antes del examen; un tercero dibujó un mapa de autoconcepto con muchas identidades (hija, amiga, deportista, estudiante, voluntaria). Las mujeres que dibujaron mapas con muchos nodos rindieron significativamente mejor: la amenaza del estereotipo se neutralizó al recordarles todas sus identidades.",
+     "simple": "Recordar que eres muchas cosas a la vez te protege de los prejuicios sobre una sola de ellas.",
+     "lesson": "Activar la diversidad de identidades de una persona reduce el poder de los estereotipos.",
+     "life": "En conversaciones de desarrollo profesional, habla de las múltiples facetas de la persona (técnica, mentora, comunicadora), no solo de su rol.",
+     "diagram": {
+      "type": "table",
+      "caption": "El experimento de Gresky (2005)",
+      "headers": [
+       "Grupo",
+       "Qué hicieron antes del examen",
+       "Resultado para las mujeres"
+      ],
+      "rows": [
+       [
+        "1",
+        "Nada",
+        "Peor rendimiento por la amenaza del estereotipo"
+       ],
+       [
+        "2",
+        "Mapa de autoconcepto con pocas identidades",
+        "Sin mejora"
+       ],
+       [
+        "3",
+        "Mapa de autoconcepto con muchas identidades",
+        "Rendimiento significativamente mejor"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Fútbol entre cristianos y musulmanes",
+     "story": "La politóloga Salma Mousa organizó en Qaraqosh, Irak, tras la ocupación del Estado Islámico, una liga de fútbol en la que algunos equipos cristianos recibieron jugadores musulmanes. Al principio hubo tensión, pero pronto los compañeros se sentaron juntos, celebraron juntos e incluso un equipo eligió a un musulmán como capitán. Los cristianos en equipos mixtos tenían 26 puntos más de probabilidad de votar por un jugador musulmán para un premio de deportividad y 49 puntos más de entrenar con musulmanes seis meses después. Los prejuicios hacia musulmanes desconocidos no desaparecieron, pero la identidad de equipo cruzó la división.",
+     "simple": "Jugar en el mismo equipo creó una identidad nueva («somos el equipo») más fuerte que la religión.",
+     "lesson": "Las metas compartidas crean identidades nuevas que reducen los prejuicios entre grupos.",
+     "life": "Para unir dos equipos que se desconfían, dales un objetivo común con éxito compartido. La identidad de «nosotros» crece con el trabajo conjunto.",
+     "crossRef": "Complexity of Cooperation, cap. 7: cultura compartida."
+    },
+    {
+     "title": "Rosenbloom aprende a conectar",
+     "story": "Rosenbloom cambió de enfoque. En lugar de presentarse como el experto que sabe más, preguntaba a los padres qué les preocupaba, compartía que él también era padre y que había tenido dudas, y buscaba lo que tenían en común: el deseo de proteger a sus hijos. Les hacía preguntas y, cuando respondían, compartía sus propias opiniones. En una consulta, después de una conversación así, los padres decidieron empezar el calendario de vacunas ese mismo día. Funcionó, dijo, porque se sintieron escuchados.",
+     "simple": "Cuando el médico habló como padre y no como experto, los padres lo escucharon.",
+     "lesson": "Conectar desde una identidad compartida abre a la persuasión.",
+     "life": "Cuando necesites convencer a alguien, habla desde lo que compartes con esa persona (ser padre, ser del equipo, querer que el producto funcione), no desde tu cargo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No ataques identidades",
+     "text": "Nadie cambia si debe admitir que todo lo que creía era falso."
+    },
+    {
+     "title": "Cuida los estereotipos",
+     "text": "Los comentarios sobre grupos afectan el desempeño."
+    },
+    {
+     "title": "Recuerda las multitudes",
+     "text": "Cada persona es muchas cosas."
+    },
+    {
+     "title": "Crea un «nosotros»",
+     "text": "Metas compartidas cruzan las divisiones."
+    },
+    {
+     "title": "Habla desde lo común",
+     "text": "No desde el cargo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Identidad",
+     "text": "Moldea lo que decimos y oímos."
+    },
+    {
+     "title": "Amenaza",
+     "text": "Los estereotipos afectan el desempeño."
+    },
+    {
+     "title": "Multitudes",
+     "text": "Muchas identidades protegen."
+    },
+    {
+     "title": "Equipo",
+     "text": "Las metas comunes crean identidad."
+    }
+   ],
+   "keyTerms": [
+    "identidad-social",
+    "amenaza-del-estereotipo",
+    "tres-conversaciones"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Cómo hacer más seguras las conversaciones más difíciles: el problema de Netflix",
+   "lede": "En 2018, en una reunión del departamento de comunicación de Netflix, el jefe de comunicaciones explicó por qué un especial de comedia era ofensivo y, al hacerlo, usó un insulto racial. Su intención era tratar el tema con seriedad, pero hirió a varias personas. Fue despedido, y la empresa, famosa por su cultura de franqueza radical, descubrió que no sabía cómo hablar de identidad, raza y prejuicios. Duhigg sigue el programa de inclusión que Netflix construyó y un estudio con amigos de distintas razas que hablan de raza, para mostrar cómo preparar y llevar las conversaciones más difíciles.",
+   "centralIdea": "Las conversaciones sobre identidad y prejuicio no se vuelven seguras eliminando la incomodidad, sino dando un marco para atravesarla: acordar normas, explicitar metas, aceptar que la incomodidad es natural, reconocer las múltiples identidades y asegurar que todos hablen en igualdad.",
+   "centralNote": "Kiara Sanchez: el objetivo no es neutralizar la incomodidad sino dar a la gente un marco para perseverar a través de ella; la incomodidad puede ser útil.",
+   "simple": [
+    "Hablar de temas delicados (raza, religión, género, salario) da miedo porque podemos decir algo mal. Por eso muchos lo evitan, y los problemas siguen.",
+    "Duhigg propone preparar esas conversaciones: poner reglas, decir qué buscamos y aceptar que será incómodo, para que valga la pena."
+   ],
+   "rules": [
+    {
+     "label": "Al comenzar",
+     "text": "1) Establece normas: nadie culpa, avergüenza ni ataca; cada uno habla de su experiencia; no se generaliza ni se minimiza. 2) Explicita las metas: emocionales, prácticas y de grupo. 3) Reconoce que la incomodidad es natural y útil.",
+     "note": "Se puede designar un moderador."
+    },
+    {
+     "label": "Durante la conversación",
+     "text": "Saca a la luz las múltiples identidades de cada uno; asegura que todos estén en igualdad (sin presumir cargo ni privilegios); busca similitudes y profundízalas; reconoce las experiencias del otro; gestiona el entorno.",
+     "note": "Cambiar de un grupo a una charla personal o empezar con temas cotidianos cambia lo que se siente seguro."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Una palabra en la reunión de Netflix",
+     "story": "En febrero de 2018, Netflix vivía su mejor año, con más de 15 mil millones de ingresos. En una reunión semanal, Jonathan Friedland, jefe de comunicaciones, habló de un especial de comedia que ofendía a personas con discapacidad, y subrayó que había que tomar en serio esas quejas. Al hablar de palabras ofensivas, usó un insulto racial contra las personas negras. La sala cambió; él no pareció notarlo. Dos empleados le dijeron después que esa palabra era inaceptable en cualquier contexto. Tras un segundo incidente, Reed Hastings lo despidió y envió un correo a toda la empresa.",
+     "simple": "Un jefe quiso hablar de lenguaje ofensivo y terminó usando un insulto. No se dio cuenta del daño.",
+     "lesson": "La buena intención no basta: en los temas de identidad, lo que se dice puede herir aunque el propósito sea bueno.",
+     "life": "Al tratar temas sensibles con tu equipo, piensa en cómo sonarán tus palabras para cada persona presente, no solo en tu intención.",
+     "crossRef": "Manager's Path: el impacto de las palabras del jefe."
+    },
+    {
+     "title": "Una cultura de franqueza que no sabía hablar de identidad",
+     "story": "Netflix era famosa por su cultura de franqueza: los empleados debían decirse las cosas directamente. Pero el incidente mostró que nadie sabía las reglas para hablar de raza o identidad. ¿Se podía decir el título de un especial que incluía un insulto? ¿Se podía citar a un personaje? El correo de Hastings no lo aclaró. La empresa ya había añadido a su documento de cultura una sección de inclusión que pedía ser curiosos sobre cómo los distintos orígenes nos afectan, pero reconocía que no lo estaba logrando. Contrató a Vernā Myers para crear un área de inclusión.",
+     "simple": "Una empresa que sabía hablar sin rodeos de todo no sabía cómo hablar de raza.",
+     "lesson": "La franqueza sin un marco para los temas de identidad genera confusión y daño.",
+     "life": "Si tu equipo valora la franqueza, define también cómo se hablan los temas sensibles. La franqueza no es permiso para herir."
+    },
+    {
+     "title": "Amigos que hablan de raza",
+     "story": "La investigadora Kiara Sanchez y sus colegas pidieron a parejas de amigos, uno negro y uno blanco, que hablaran de raza. Algunos participantes recibieron una breve preparación. Las conversaciones no tuvieron grandes momentos dramáticos: eran dos amigos hablando de algo difícil en lugar de evitarlo. Un amigo blanco simplemente reconoció lo que su amigo le contaba, y este respondió que con ellos se sentía libre de las presiones raciales. Después, los participantes se sentían más cerca y más cómodos hablando de raza; los participantes negros, sobre todo los preparados, sentían que podían ser más auténticos.",
+     "simple": "Hablar de lo difícil, con apoyo y sin dramatismo, acercó a los amigos.",
+     "lesson": "Las conversaciones difíciles bien llevadas fortalecen las relaciones.",
+     "life": "No evites temas difíciles con colegas de confianza. Escuchar y decir «siento que te haya pasado eso» puede acercarlos más."
+    },
+    {
+     "title": "La incomodidad es útil",
+     "story": "Vernā Myers dice que la mayor parte del trabajo consiste en ser consciente de uno mismo, de la propia cultura y de la de los demás, y de reconocer los propios sesgos. Sanchez explica que el objetivo no es eliminar la incomodidad sino darle a la gente un marco para seguir adelante a pesar de ella. La incomodidad obliga a pensar antes de hablar y a entender cómo otros oyen las cosas. Para 2021, casi todos los empleados de Netflix habían recibido formación y había grupos de recursos para muchas comunidades; a diferencia de programas breves que fallan, el esfuerzo sostenido tuvo efecto.",
+     "simple": "Sentirse incómodo en esas conversaciones es normal y hasta bueno: te hace pensar.",
+     "lesson": "Aceptar la incomodidad como parte del proceso permite sostener conversaciones difíciles.",
+     "life": "Cuando abras una conversación delicada con tu equipo, di desde el inicio que puede ser incómoda y que está bien. Baja la presión de hacerlo perfecto.",
+     "crossRef": "Five Dysfunctions: el conflicto incómodo pero necesario."
+    },
+    {
+     "title": "Guía para conversaciones difíciles",
+     "story": "Duhigg resume una guía. Al comenzar: acordar normas (no culpar, no atacar, hablar de la propia experiencia, no minimizar los problemas del otro), explicitar las metas emocionales, prácticas y de grupo, y reconocer que la incomodidad es natural. Durante la conversación: sacar a la luz las múltiples identidades de cada uno, asegurar que todos hablen en igualdad sin presumir de rango o privilegios, buscar similitudes y profundizarlas («la secundaria fue dura para mí, ¿cómo fue para ti?»), reconocer las experiencias del otro y gestionar el entorno, por ejemplo pasando de un grupo grande a una charla personal o empezando con temas cotidianos.",
+     "simple": "Pon reglas, di qué buscas, acepta la incomodidad, escucha a todos por igual y cuida el lugar.",
+     "lesson": "Las conversaciones difíciles se vuelven posibles con preparación y estructura.",
+     "life": "Para una conversación sobre un conflicto de equipo, prepara: normas, metas de cada uno, un moderador y un lugar tranquilo.",
+     "diagram": {
+      "type": "table",
+      "caption": "Cómo preparar y llevar una conversación difícil",
+      "headers": [
+       "Momento",
+       "Qué hacer"
+      ],
+      "rows": [
+       [
+        "Al inicio",
+        "Acordar normas: no culpar ni atacar; hablar de la propia experiencia"
+       ],
+       [
+        "Al inicio",
+        "Explicitar metas emocionales, prácticas y de grupo"
+       ],
+       [
+        "Al inicio",
+        "Reconocer que la incomodidad es natural"
+       ],
+       [
+        "Durante",
+        "Sacar a la luz múltiples identidades"
+       ],
+       [
+        "Durante",
+        "Asegurar igualdad de voz"
+       ],
+       [
+        "Durante",
+        "Buscar y profundizar similitudes; reconocer experiencias"
+       ],
+       [
+        "Durante",
+        "Gestionar el entorno"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Piensa en el impacto",
+     "text": "No solo en tu intención."
+    },
+    {
+     "title": "Define cómo se habla de lo sensible",
+     "text": "La franqueza necesita un marco."
+    },
+    {
+     "title": "Acepta la incomodidad",
+     "text": "Dilo al inicio de la conversación."
+    },
+    {
+     "title": "Iguala las voces",
+     "text": "No uses tu cargo en estas conversaciones."
+    },
+    {
+     "title": "Prepara el entorno",
+     "text": "Lugar, momento y moderador."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Intención",
+     "text": "No basta: importa el impacto."
+    },
+    {
+     "title": "Franqueza",
+     "text": "Necesita reglas para lo sensible."
+    },
+    {
+     "title": "Incomodidad",
+     "text": "Útil si hay un marco."
+    },
+    {
+     "title": "Preparación",
+     "text": "Normas, metas y entorno."
+    }
+   ],
+   "keyTerms": [
+    "identidad-social",
+    "amenaza-del-estereotipo",
+    "seguridad-psicologica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Epílogo: lo que enseña el estudio de Harvard sobre la vida buena",
+   "lede": "En 1937, el empresario Billy Grant financió en Harvard un estudio para descubrir qué hacía a algunos hombres jóvenes más exitosos, con la esperanza de elegir mejores gerentes para sus tiendas. El estudio siguió a sus participantes durante más de ochenta años. Las predicciones iniciales fallaron: algunos que parecían destinados al éxito terminaron solos y deprimidos, y otros que parecían condenados llegaron a la vejez felices y rodeados de gente. El factor que mejor predijo la salud, la felicidad y la longevidad fue la calidad de las relaciones, sostenidas en buena parte por conversaciones.",
+   "centralIdea": "Las buenas relaciones son el factor más consistente de salud, felicidad y longevidad, y se construyen y mantienen a través de conversaciones; aprender a conectar es una de las habilidades más valiosas de la vida.",
+   "centralNote": "Resumen del estudio de Harvard (2023): las buenas relaciones nos mantienen más sanos y más felices.",
+   "simple": [
+    "Los investigadores esperaban que el dinero, la inteligencia o la familia de origen explicaran quién tendría una buena vida. No fue así: lo que más importó fue tener relaciones cercanas.",
+    "Y esas relaciones se construyen conversación a conversación."
+   ],
+   "rules": [
+    {
+     "label": "Hallazgo central",
+     "text": "La calidad de las relaciones predice la salud física, la salud mental y la longevidad mejor que la mayoría de los otros factores estudiados.",
+     "note": "Replicado en cientos de estudios."
+    },
+    {
+     "label": "Qué hacían los más felices",
+     "text": "Llamaban a otros con regularidad, organizaban almuerzos y cenas, enviaban notas de orgullo o de apoyo y tenían muchas conversaciones que los acercaban.",
+     "note": "Conductas sencillas y sostenidas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Un estudio para elegir gerentes",
+     "story": "Billy Grant, que había dejado la secundaria y se había hecho rico con tiendas de artículos baratos, ofreció a Harvard una donación para investigación, con la condición de que lo ayudaran a elegir mejores gerentes. Harvard aceptó y empezó a seguir a un grupo de estudiantes con exámenes físicos, psicológicos y entrevistas. Grant terminó frustrado porque el estudio no le dio respuestas útiles sobre gerentes, y retiró el dinero en 1954. Los investigadores buscaron otras fuentes de financiamiento y el estudio siguió durante décadas.",
+     "simple": "Un empresario quería saber a quién contratar; el estudio terminó descubriendo qué hace buena una vida.",
+     "lesson": "Las preguntas prácticas a veces llevan a descubrimientos más importantes.",
+     "life": "Las preguntas sobre a quién promover o contratar llevan a otra pregunta: qué hace que alguien prospere a largo plazo."
+    },
+    {
+     "title": "Las predicciones que fallaron",
+     "story": "Los investigadores hicieron predicciones sobre los participantes. A uno, llamado Camille en el estudio, lo veían como alguien con una infancia difícil, destinado a la soledad y la depresión. A otro, Marsden, de familia prestigiosa, lo veían como futuro líder. Décadas después, algunos que parecían destinados al éxito estaban solos e insatisfechos, y otros que enfrentaron enfermedad o pobreza estaban felices, exitosos y rodeados de familia. Camille, que había sufrido mucho, dijo al final de su vida que había aprendido a amar.",
+     "simple": "Los que parecían destinados al éxito no siempre fueron felices, y los que parecían perdidos a veces sí.",
+     "lesson": "El origen y los talentos iniciales predicen mal la felicidad a largo plazo.",
+     "life": "No encasilles a las personas de tu equipo por su punto de partida. La capacidad de crecer y conectar cambia trayectorias.",
+     "crossRef": "Superforecasting: las predicciones a largo plazo fallan."
+    },
+    {
+     "title": "Las relaciones son lo que más importa",
+     "story": "Con siete décadas de datos, los investigadores encontraron correlaciones esperadas: tener padres cariñosos, buena salud genética, ejercicio, educación. Pero el factor que más consistentemente se asoció con la salud física, la salud mental y la longevidad fue la calidad de las relaciones. Los participantes más felices llamaban a otros, organizaban comidas, enviaban notas de orgullo o de apoyo y tenían muchas conversaciones que los acercaban. Cientos de estudios posteriores confirman que la conexión social tiene un efecto protector comparable al de los factores de salud más conocidos.",
+     "simple": "Lo que más protege la salud y la felicidad son las buenas relaciones.",
+     "lesson": "La conexión social es un determinante central del bienestar.",
+     "life": "Como líder, las relaciones que construyes con tu equipo no son un extra: afectan su bienestar y su permanencia. Dedica tiempo a conversaciones que no sean solo de tareas.",
+     "diagram": {
+      "type": "table",
+      "caption": "Lo que encontró el estudio de Harvard",
+      "headers": [
+       "Factor",
+       "Relación con una buena vida"
+      ],
+      "rows": [
+       [
+        "Padres cariñosos",
+        "Ayuda"
+       ],
+       [
+        "Genética y ejercicio",
+        "Ayudan"
+       ],
+       [
+        "Educación y aprendizaje continuo",
+        "Ayudan"
+       ],
+       [
+        "Calidad de las relaciones",
+        "El factor más consistente"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "No hay una única forma correcta de conectar",
+     "story": "Duhigg cierra diciendo que no hay una sola manera correcta de conectar. Hay habilidades que hacen las conversaciones más fáciles y consejos que aumentan la probabilidad de entender y ser entendido, pero su eficacia depende del entorno, del tipo de conversación y de la relación que buscamos. A veces lo logramos y a veces no. Lo importante es querer conectar, querer entender al otro y tener conversaciones profundas aunque sean difíciles o dé miedo. Esa conexión auténtica, sea amor, amistad o una gran conversación, es lo más importante de la vida.",
+     "simple": "No hay receta perfecta. Lo que cuenta es querer entender al otro y seguir intentándolo.",
+     "lesson": "El deseo de conectar, más que la técnica perfecta, sostiene las buenas conversaciones.",
+     "life": "Usa las herramientas del libro (las tres conversaciones, el bucle de comprensión, las preguntas profundas), pero sobre todo muestra que de verdad quieres entender a tu equipo.",
+     "crossRef": "Manager's Path y Five Dysfunctions: el liderazgo como relación."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Invierte en relaciones",
+     "text": "No solo en tareas."
+    },
+    {
+     "title": "No encasilles",
+     "text": "El punto de partida no define el destino."
+    },
+    {
+     "title": "Pequeños gestos",
+     "text": "Notas de reconocimiento, comidas, llamadas."
+    },
+    {
+     "title": "Quiere entender",
+     "text": "La intención de conectar pesa más que la técnica."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Relaciones",
+     "text": "El mejor predictor de una buena vida."
+    },
+    {
+     "title": "Predicciones",
+     "text": "El origen predice mal la felicidad."
+    },
+    {
+     "title": "Conversaciones",
+     "text": "Construyen y sostienen las relaciones."
+    },
+    {
+     "title": "Conexión",
+     "text": "Lo más importante de la vida."
+    }
+   ],
+   "keyTerms": [
+    "tres-conversaciones",
+    "conversacion-de-aprendizaje",
+    "conexion-social"
+   ],
+   "exercises": []
+  }
+ ]
+}

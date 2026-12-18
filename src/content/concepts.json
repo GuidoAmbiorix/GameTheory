@@ -88,6 +88,12 @@
   "definition": "Anuncio de que castigarás al otro si hace algo que no quieres."
  },
  {
+  "slug": "amenaza-del-estereotipo",
+  "term": "Amenaza del estereotipo",
+  "english": "Stereotype threat",
+  "definition": "Riesgo de confirmar un estereotipo negativo sobre el propio grupo, que al activarse reduce el desempeño. Se neutraliza, por ejemplo, recordando a la persona sus múltiples identidades."
+ },
+ {
   "slug": "amenaza-fraccionaria",
   "term": "Amenaza fraccionaria",
   "english": "Fractional (probabilistic) threat",
@@ -116,6 +122,12 @@
   "term": "Anclaje",
   "english": "Anchoring",
   "definition": "Tendencia a ajustar nuestras estimaciones a partir del primer número o referencia que escuchamos. Un ancla extrema hace que una oferta menos extrema parezca razonable."
+ },
+ {
+  "slug": "animo-y-energia",
+  "term": "Ánimo y energía",
+  "english": "Mood and energy",
+  "definition": "Dos dimensiones del estado emocional que se perciben rápido por señales no verbales: ánimo positivo o negativo y energía alta o baja. Igualarlas muestra que escuchamos emocionalmente."
  },
  {
   "slug": "anomalia",
@@ -282,6 +294,12 @@
   "term": "Bola baja",
   "english": "Lowball tactic",
   "definition": "Ofrecer una ventaja para provocar una decisión y retirarla después, cuando la decisión ya generó sus propias justificaciones y se sostiene sola."
+ },
+ {
+  "slug": "bucle-de-comprension",
+  "term": "Bucle de comprensión",
+  "english": "Looping for understanding",
+  "definition": "Técnica para demostrar que se escucha: preguntar por lo que el otro siente o vivió, repetir con palabras propias lo esencial de lo que dijo y preguntar si se entendió bien."
  },
  {
   "slug": "burbuja-financiera",
@@ -482,6 +500,18 @@
   "definition": "Perdón total o parcial de la deuda de un país. Según Bueno de Mesquita y Smith, en autocracias alivia la presión financiera que podría forzar reformas y permite volver a endeudarse."
  },
  {
+  "slug": "conexion-social",
+  "term": "Conexión social",
+  "english": "Social connection",
+  "definition": "Grado en que una persona mantiene relaciones cercanas y de calidad con otros. Según el estudio de desarrollo adulto de Harvard, es el factor más consistente de salud, felicidad y longevidad."
+ },
+ {
+  "slug": "conflicto-productivo",
+  "term": "Conflicto productivo",
+  "english": "Productive conflict",
+  "definition": "Desacuerdo abierto sobre ideas y decisiones, con reglas y respeto, que mejora los resultados del grupo en lugar de dañar las relaciones."
+ },
+ {
   "slug": "conjunto-de-ciclo-superior",
   "term": "Conjunto de ciclo superior",
   "english": "Top cycle set",
@@ -558,6 +588,12 @@
   "term": "Control de agenda",
   "english": "Agenda setting",
   "definition": "Poder de decidir qué opciones se ponen sobre la mesa y en qué orden; quien lo tiene suele influir en el resultado más que quienes luego eligen."
+ },
+ {
+  "slug": "conversacion-de-aprendizaje",
+  "term": "Conversación de aprendizaje",
+  "english": "Learning conversation",
+  "definition": "Diálogo cuyo objetivo es entender lo que pasa en la mente del otro y mostrar lo que pasa en la propia. Sigue cuatro reglas: atender al tipo de conversación, compartir metas, preguntar y compartir sentimientos, y explorar identidades."
  },
  {
   "slug": "cooperacion-condicional",
@@ -1484,6 +1520,12 @@
   "definition": "Reconocer los límites de lo que uno sabe y lo difícil que es conocer la realidad, sin que eso implique falta de confianza en la propia capacidad."
  },
  {
+  "slug": "identidad-social",
+  "term": "Identidad social",
+  "english": "Social identity",
+  "definition": "Parte del concepto de uno mismo que proviene de pertenecer a grupos sociales, del valor que se les da y de lo que significan emocionalmente. Influye en cómo hablamos, oímos y pensamos."
+ },
+ {
   "slug": "identificacion-de-la-estrategia",
   "term": "Identificación de la estrategia",
   "english": "Strategy identification",
@@ -1641,6 +1683,12 @@
   "term": "Integración vertical",
   "english": "Vertical integration",
   "definition": "Poseer y controlar varias etapas de la cadena de un negocio. Conviene cuando hay que ajustar varios elementos juntos y aprender de sus interacciones; si no, suele ser un desperdicio."
+ },
+ {
+  "slug": "inteligencia-emocional",
+  "term": "Inteligencia emocional",
+  "english": "Emotional intelligence",
+  "definition": "Capacidad de percibir, entender y manejar las emociones propias y ajenas, y de usarlas para guiar el pensamiento y la conducta."
  },
  {
   "slug": "intercambio-de-rehenes",
@@ -1890,6 +1938,12 @@
   "term": "Justificación del esfuerzo",
   "english": "Effort justification",
   "definition": "Valoramos más aquello que nos costó trabajo, dolor o vergüenza conseguir."
+ },
+ {
+  "slug": "tres-conversaciones",
+  "term": "Las tres conversaciones",
+  "english": "The three conversations",
+  "definition": "Según Duhigg, muchas discusiones contienen tres conversaciones: práctica (¿de qué se trata esto realmente?), emocional (¿cómo nos sentimos?) y social (¿quiénes somos?). Conectar exige estar en la misma que el otro."
  },
  {
   "slug": "ley-de-la-opacidad-creciente",
@@ -2168,6 +2222,12 @@
   "term": "Negociación por turnos",
   "english": "Alternating-offers bargaining",
   "definition": "Negociación en la que las partes se alternan haciendo ofertas mientras el valor en juego se reduce con cada ronda; razonando hacia atrás se predice que la primera oferta se acepta."
+ },
+ {
+  "slug": "negociacion-silenciosa",
+  "term": "Negociación silenciosa",
+  "english": "Quiet negotiation",
+  "definition": "Proceso, a menudo implícito, por el que los participantes de una conversación deciden juntos de qué hablarán y con qué normas, mediante preguntas, cambios de tema y pequeños experimentos."
  },
  {
   "slug": "negociacion-tacita",
@@ -2572,10 +2632,22 @@
   "definition": "Pregunta formulada para que la respuesta natural sea «no» y ese «no» te favorezca, como «¿Es mal momento para hablar?». Da al otro sensación de seguridad y control."
  },
  {
+  "slug": "preguntas-abiertas",
+  "term": "Preguntas abiertas",
+  "english": "Open-ended questions",
+  "definition": "Preguntas que no se responden con sí o no ni con un dato, y que invitan al otro a explicar sus valores, razones o experiencias. Revelan lo que realmente quiere de la conversación."
+ },
+ {
   "slug": "preguntas-calibradas",
   "term": "Preguntas calibradas",
   "english": "Calibrated questions",
   "definition": "Preguntas abiertas, casi siempre con «¿Cómo…?» o «¿Qué…?», que no se responden con sí o no y obligan al otro a pensar en tu problema mientras siente que tiene el control."
+ },
+ {
+  "slug": "preguntas-profundas",
+  "term": "Preguntas profundas",
+  "english": "Deep questions",
+  "definition": "Preguntas sobre creencias, valores, sentimientos o experiencias significativas. Invitan a respuestas emocionales sin exigirlas y facilitan la conexión."
  },
  {
   "slug": "premortem",
@@ -2593,6 +2665,12 @@
   "term": "Principio de autoridad",
   "english": "Authority principle",
   "definition": "Tendencia a obedecer de forma casi automática a quien percibimos como autoridad legítima, incluso cuando solo vemos sus símbolos (títulos, uniformes, adornos)."
+ },
+ {
+  "slug": "principio-de-coincidencia",
+  "term": "Principio de coincidencia",
+  "english": "Matching principle",
+  "definition": "Idea de Duhigg: para comunicarse bien hay que reconocer qué tipo de conversación tiene el otro (práctica, emocional o social) y acompañarlo en ella."
  },
  {
   "slug": "consistencia",
@@ -2665,6 +2743,12 @@
   "term": "Problema-solución",
   "english": "Problem-solution",
   "definition": "Técnica de pasar de qué se está haciendo a por qué: identificar el obstáculo que una estrategia intenta superar para descubrir soluciones alternativas."
+ },
+ {
+  "slug": "procedimiento-de-amigos-rapidos",
+  "term": "Procedimiento de amigos rápidos",
+  "english": "Fast Friends Procedure",
+  "definition": "Conjunto de 36 preguntas cada vez más personales, diseñado por Arthur y Elaine Aron, que dos personas se hacen por turnos y que genera cercanía rápida. Solo funciona si las preguntas son recíprocas."
  },
  {
   "slug": "procedimiento-de-un-solo-texto",
@@ -3011,6 +3095,12 @@
   "definition": "Si nadie saca mayoría absoluta, se enfrentan los dos más votados."
  },
  {
+  "slug": "seguridad-psicologica",
+  "term": "Seguridad psicológica",
+  "english": "Psychological safety",
+  "definition": "Creencia compartida en un equipo de que se puede hablar, preguntar, admitir errores o discrepar sin ser castigado ni humillado. Facilita las conversaciones difíciles y el aprendizaje."
+ },
+ {
   "slug": "seleccion-adversa",
   "term": "Selección adversa",
   "english": "Adverse selection",
@@ -3093,6 +3183,12 @@
   "term": "Simpatía (principio de agrado)",
   "english": "Liking",
   "definition": "Tendencia a decir que sí a las personas que conocemos y nos caen bien. Se fabrica con atractivo, similitud, halagos, contacto y cooperación, y asociaciones positivas."
+ },
+ {
+  "slug": "sincronizacion-neural",
+  "term": "Sincronización neural",
+  "english": "Neural entrainment",
+  "definition": "Alineación de la actividad cerebral y de señales corporales (pupilas, pulso, respiración) entre personas que conectan en una conversación o actividad conjunta."
  },
  {
   "slug": "sistema-1-y-sistema-2",
