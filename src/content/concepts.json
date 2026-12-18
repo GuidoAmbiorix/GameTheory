@@ -142,6 +142,18 @@
   "definition": "Según Rumelt, el poder que obtiene una estrategia al concentrar esfuerzo, en el momento justo, sobre un objetivo clave que desata una cascada de resultados. Nace de la anticipación, de identificar un punto de pivote y de la concentración."
  },
  {
+  "slug": "aprendizaje-desacoplado",
+  "term": "Aprendizaje desacoplado",
+  "english": "Uncoupled learning",
+  "definition": "Proceso de aprendizaje en el que cada jugador ajusta su conducta usando solo su propio pago, sin información sobre las estrategias o los pagos de los demás."
+ },
+ {
+  "slug": "aprendizaje-direccional",
+  "term": "Aprendizaje direccional",
+  "english": "Directional learning",
+  "definition": "Regla de ajuste en la que el jugador sigue cambiando su acción en la dirección que antes aumentó su pago y la invierte si el pago bajó. No requiere conocer el juego ni a los demás."
+ },
+ {
   "slug": "aprovechado",
   "term": "Aprovechado",
   "english": "Free rider",
@@ -207,6 +219,12 @@
   "definition": "Usamos nuestras propias acciones como evidencia de quiénes somos: si hice esto, debo ser el tipo de persona que lo hace."
  },
  {
+  "slug": "aversion-a-la-desigualdad",
+  "term": "Aversión a la desigualdad",
+  "english": "Inequality aversion",
+  "definition": "Preferencia por resultados más parejos: la persona está dispuesta a sacrificar algo de su pago para reducir diferencias, sobre todo las que no corresponden al esfuerzo."
+ },
+ {
   "slug": "aversion-a-la-perdida",
   "term": "Aversión a la pérdida",
   "english": "Loss aversion",
@@ -266,6 +284,12 @@
   "definition": "Ofrecer una ventaja para provocar una decisión y retirarla después, cuando la decisión ya generó sus propias justificaciones y se sostiene sola."
  },
  {
+  "slug": "burbuja-financiera",
+  "term": "Burbuja financiera",
+  "english": "Financial bubble",
+  "definition": "Periodo en que los precios de un activo suben impulsados por expectativas de ganancias futuras más que por la realidad presente, hasta que la subida se vuelve insostenible y el precio cae bruscamente."
+ },
+ {
   "slug": "calibracion",
   "term": "Calibración",
   "english": "Calibration",
@@ -303,6 +327,12 @@
   "slug": "castigo-esperado",
   "term": "Castigo esperado",
   "definition": "La multa multiplicada por la probabilidad de ser atrapado."
+ },
+ {
+  "slug": "causalidad-de-granger",
+  "term": "Causalidad de Granger",
+  "english": "Granger causality",
+  "definition": "Una serie causa a otra en sentido de Granger si sus valores pasados mejoran la predicción de la otra más allá de lo que predicen los valores pasados de la propia serie. Indica precedencia predictiva, no causalidad en sentido fuerte."
  },
  {
   "slug": "caza-del-ciervo",
@@ -530,6 +560,12 @@
   "definition": "Poder de decidir qué opciones se ponen sobre la mesa y en qué orden; quien lo tiene suele influir en el resultado más que quienes luego eligen."
  },
  {
+  "slug": "cooperacion-condicional",
+  "term": "Cooperación condicional",
+  "english": "Conditional cooperation",
+  "definition": "Tendencia a aportar más a un bien común cuanto más aportan los demás. Nax muestra que buena parte desaparece cuando las consecuencias del juego se hacen claras, lo que sugiere que es en parte imitación por confusión."
+ },
+ {
   "slug": "cooperar-traicionar",
   "term": "Cooperar / traicionar",
   "definition": "Los dos nombres clásicos de las jugadas del dilema."
@@ -597,6 +633,12 @@
   "term": "Crecimiento sano",
   "english": "Healthy growth",
   "definition": "Según Rumelt, el crecimiento que resulta de una ventaja real: mejores productos, más eficiencia o una demanda que crece por méritos propios. Es la recompensa de competir bien, no un objetivo que se compra."
+ },
+ {
+  "slug": "crecimiento-superexponencial",
+  "term": "Crecimiento superexponencial",
+  "english": "Super-exponential growth",
+  "definition": "Crecimiento cuya tasa aumenta con el tiempo. Es insostenible y, en precios o expectativas, es señal de burbuja."
  },
  {
   "slug": "credibilidad",
@@ -872,6 +914,12 @@
   "definition": "Asignación de parejas en la que nadie prefiere estar solo y ninguna pareja de personas se prefiere mutuamente a sus parejas actuales; es el núcleo de un juego de emparejamiento."
  },
  {
+  "slug": "emparejamiento-meritocratico",
+  "term": "Emparejamiento meritocrático",
+  "english": "Meritocratic matching",
+  "definition": "Mecanismo que forma grupos ordenando a los jugadores según su contribución, con una precisión β entre 0 (al azar) y 1 (los que aportan siempre juntos). Aumenta los incentivos a cooperar."
+ },
+ {
   "slug": "empatia-tactica",
   "term": "Empatía táctica",
   "english": "Tactical empathy",
@@ -953,6 +1001,12 @@
   "term": "Equilibrio del terror (estable)",
   "english": "(Stable) balance of terror",
   "definition": "Situación en que cada potencia puede destruir a la otra. Solo disuade de forma estable si ninguna puede, golpeando primero, destruir la capacidad de respuesta de la otra."
+ },
+ {
+  "slug": "equilibrio-k-fuerte",
+  "term": "Equilibrio k-fuerte",
+  "english": "k-strong equilibrium",
+  "definition": "Combinación de estrategias en la que ningún grupo de hasta k jugadores puede desviarse conjuntamente y mejorar a todos sus miembros. Con k = 1 es Nash; con k igual al total de jugadores, el equilibrio fuerte de Aumann."
  },
  {
   "slug": "equilibrio-de-mano-temblorosa",
@@ -1253,6 +1307,12 @@
   "definition": "Costo (o beneficio) que tu acción impone a otros sin que lo pagues tú, como un carro más en un atasco."
  },
  {
+  "slug": "externalidad-cruzada",
+  "term": "Externalidad cruzada",
+  "english": "Cross externality",
+  "definition": "Efecto que la formación de coaliciones en una esfera de cooperación tiene sobre el valor de las coaliciones en otra esfera, cuando los jugadores pertenecen a varias a la vez."
+ },
+ {
   "slug": "externalidad-o-efecto-secundario",
   "term": "Externalidad o efecto secundario",
   "english": "spillover",
@@ -1383,6 +1443,12 @@
   "definition": "El punto de partida distinto de cada lado, dado por su alternativa fuera de la mesa."
  },
  {
+  "slug": "heterogeneidad-de-jugadores",
+  "term": "Heterogeneidad de jugadores",
+  "english": "Player heterogeneity",
+  "definition": "Existencia de distintos tipos de jugadores en una misma población (egoístas, prosociales, antisociales, inconsistentes), que responden de forma distinta a los mismos incentivos."
+ },
+ {
   "slug": "heuristica",
   "term": "Heurística (atajo mental)",
   "english": "Heuristic / judgmental shortcut",
@@ -1393,6 +1459,12 @@
   "term": "Historia terminal",
   "english": "Terminal history",
   "definition": "Secuencia completa de acciones, desde el inicio hasta el final, que puede ocurrir en un juego extensivo. Las preferencias de los jugadores se definen sobre ellas."
+ },
+ {
+  "slug": "homo-economicus",
+  "term": "Homo economicus",
+  "english": "Homo economicus",
+  "definition": "Modelo de persona que maximiza solo su propio pago material de forma racional. En los experimentos de Nax, cerca de la mitad de los jugadores se comporta así de forma consistente."
  },
  {
   "slug": "huelga-virtual",
@@ -1623,6 +1695,18 @@
   "term": "Juego de adelantarse",
   "english": "preemption",
   "definition": "Quien actúa primero puede quedarse con todo, pero actuar antes de tiempo aumenta el riesgo de fallar."
+ },
+ {
+  "slug": "juego-de-asignacion",
+  "term": "Juego de asignación",
+  "english": "Assignment game",
+  "definition": "Juego cooperativo de Shapley y Shubik en el que compradores y vendedores forman parejas que generan un valor que se reparten. Su núcleo nunca está vacío."
+ },
+ {
+  "slug": "juego-de-bienes-publicos",
+  "term": "Juego de bienes públicos",
+  "english": "Public goods game",
+  "definition": "Experimento en el que cada jugador decide cuánto aportar a un fondo común que se multiplica y se reparte por igual. Si el retorno individual de cada aporte es menor que 1, no aportar es dominante aunque todos ganarían aportando."
  },
  {
   "slug": "juego-de-coalicion",
@@ -2086,6 +2170,12 @@
   "definition": "Acuerdos que ninguna coalición puede cambiar mejorando a algunos de sus miembros sin empeorar a ninguno; es más exigente que el núcleo."
  },
  {
+  "slug": "nucleo-minimo",
+  "term": "Núcleo mínimo",
+  "english": "Least core",
+  "definition": "Subconjunto del núcleo formado por los repartos que maximizan el margen de estabilidad de la coalición más tentada a desviarse; suele interpretarse como el reparto más equitativo dentro del núcleo."
+ },
+ {
   "slug": "nuevo-pensamiento",
   "term": "Nuevo Pensamiento",
   "english": "New Thought",
@@ -2420,6 +2510,12 @@
   "term": "Preferencias por la posición relativa",
   "english": "Relative (positional) preferences",
   "definition": "Cuando a un jugador le importa no solo lo que obtiene sino cómo le va frente a otros. Con estas preferencias, la ganancia ajena se vive como pérdida propia, lo que explica la envidia y la disposición a dañar al otro aunque cueste."
+ },
+ {
+  "slug": "preferencias-sociales",
+  "term": "Preferencias sociales",
+  "english": "Social preferences",
+  "definition": "Preferencias que dependen también de los pagos de los demás: prosociales (valoran que otros ganen) o antisociales (valoran que otros ganen menos que uno)."
  },
  {
   "slug": "pregunta-orientada-al-no",
