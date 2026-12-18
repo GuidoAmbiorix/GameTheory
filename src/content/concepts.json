@@ -622,6 +622,12 @@
   "definition": "Explicación de la naturaleza del desafío que simplifica la realidad señalando qué aspectos son críticos. Es un juicio sobre el significado de los hechos, no una prueba."
  },
  {
+  "slug": "diferenciacion",
+  "term": "Diferenciación",
+  "english": "Differentiation",
+  "definition": "Hacer que tu oferta o tu identidad se distinga de la de otros en algo que el público valora, para no competir en el mismo terreno ni ser comparado directamente."
+ },
+ {
   "slug": "diferencial-compra-venta",
   "term": "Diferencial compra-venta",
   "english": "Bid-ask spread",
@@ -2200,6 +2206,12 @@
   "definition": "Preferencias que solo indican el orden entre opciones, no la intensidad. Cualquier transformación creciente de una función de pagos ordinal representa las mismas preferencias."
  },
  {
+  "slug": "preferencias-relativas",
+  "term": "Preferencias por la posición relativa",
+  "english": "Relative (positional) preferences",
+  "definition": "Cuando a un jugador le importa no solo lo que obtiene sino cómo le va frente a otros. Con estas preferencias, la ganancia ajena se vive como pérdida propia, lo que explica la envidia y la disposición a dañar al otro aunque cueste."
+ },
+ {
   "slug": "pregunta-orientada-al-no",
   "term": "Pregunta orientada al «no»",
   "english": "No-oriented question",
@@ -2567,6 +2579,12 @@
   "definition": "Cuando la información oculta hace que lleguen justo los participantes menos deseados."
  },
  {
+  "slug": "seleccion-de-socios",
+  "term": "Selección de socios",
+  "english": "Partner selection",
+  "definition": "Elegir con quién interactuar en juegos repetidos. Como los pagos dependen de la conducta del otro y la reputación se contagia por asociación, escoger bien a los socios es tan importante como jugar bien."
+ },
+ {
   "slug": "seleccion-por-parentesco",
   "term": "Selección por parentesco",
   "english": "Kin selection",
@@ -2601,6 +2619,12 @@
   "term": "Sesgo cognitivo",
   "english": "Cognitive bias",
   "definition": "Atajo mental inconsciente que distorsiona de forma sistemática cómo percibimos y decidimos."
+ },
+ {
+  "slug": "sesgo-del-statu-quo",
+  "term": "Sesgo del statu quo",
+  "english": "Status quo bias",
+  "definition": "Preferencia por dejar las cosas como están, aunque el cambio sea conveniente. Hace que las reformas bruscas generen resistencia y que convenga introducir lo nuevo con apariencia de continuidad."
  },
  {
   "slug": "sesgos-de-pronostico",
@@ -2866,6 +2890,12 @@
   "term": "Valor de la información",
   "english": "Value of information",
   "definition": "Cuánto mejora tu resultado esperado saber algo antes de decidir. Si la información no cambia tu decisión, no vale nada; si la cambia, vale la diferencia."
+ },
+ {
+  "slug": "valor-de-opcion",
+  "term": "Valor de opción",
+  "english": "Option value",
+  "definition": "El valor de mantener abiertas varias posibilidades en vez de comprometerse ya. Es alto cuando hay incertidumbre y la decisión es difícil de revertir, pero puede costar confianza si se estira demasiado."
  },
  {
   "slug": "valor-de-shapley",
