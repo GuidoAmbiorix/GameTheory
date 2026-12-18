@@ -1,0 +1,409 @@
+{
+ "slug": "logic-of-collective-action",
+ "title": "The Logic of Collective Action",
+ "titleEs": "La lógica de la acción colectiva",
+ "author": "Mancur Olson",
+ "year": 1965,
+ "intro": "Olson desmontó la idea de que los grupos con intereses comunes actúan para lograrlos. Mostró que, en grupos grandes, cada individuo prefiere que otros paguen el costo, y que solo los incentivos selectivos o los grupos pequeños logran acción colectiva.",
+ "whyItMatters": "Es el fundamento del problema del polizón y de por qué es tan difícil coordinar a mucha gente. Explica sindicatos, grupos de presión y equipos grandes, y es base de Bueno de Mesquita.",
+ "sourceNote": "Cubre la introducción y el capítulo 1 (la teoría de grupos y organizaciones); el archivo disponible no incluye los capítulos 2 a 6.",
+ "level": 3,
+ "order": 12,
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Introducción: por qué los grupos no actúan solos por su interés común",
+   "lede": "Olson ataca una idea que casi todos daban por obvia: que los grupos con un interés común actúan para lograrlo, igual que los individuos actúan por su interés propio. Esa idea sostenía teorías de los sindicatos, de las clases sociales en Marx y de los grupos de presión. Olson muestra que no se deduce del supuesto de racionalidad individual. Al contrario: en un grupo grande, personas racionales y egoístas no contribuirán voluntariamente al objetivo común, salvo que haya coerción o incentivos selectivos.",
+   "centralIdea": "Que todos en un grupo ganen si se logra el objetivo común no implica que cada uno actúe para lograrlo; en grupos grandes, cada individuo racional prefiere que otros paguen el costo, y el objetivo común no se alcanza sin coerción o incentivos separados.",
+   "centralNote": "Esta versión cubre la introducción y el capítulo 1 del libro (la teoría de grupos y organizaciones), que es lo que contiene el archivo disponible.",
+   "simple": [
+    "Todos los vecinos de un residencial quieren que se arregle la calle. Pero si uno pone dinero y los demás no, la calle se arregla igual para todos. Cada uno piensa: «que pongan otros». Resultado: nadie pone y la calle sigue rota.",
+    "Olson explica por qué pasa esto y por qué en los grupos pequeños es más fácil evitarlo."
+   ],
+   "rules": [
+    {
+     "label": "Tesis central",
+     "text": "Salvo que el grupo sea muy pequeño, o que haya coerción u otro mecanismo especial, individuos racionales y egoístas no actuarán para lograr sus intereses comunes de grupo.",
+     "note": "Vale aunque todos estén de acuerdo en el objetivo y en los medios."
+    },
+    {
+     "label": "Grupos pequeños",
+     "text": "En los grupos pequeños puede haber acción voluntaria, pero suele quedarse por debajo del nivel óptimo, y los pequeños tienden a «explotar» a los grandes.",
+     "note": "Los miembros grandes cargan con una parte desproporcionada del costo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La idea que todos daban por cierta",
+     "story": "Olson señala que, en economía, ciencia política y sociología, se daba por hecho que los grupos actúan por sus intereses comunes. Las teorías de los sindicatos, las clases en Marx, el «poder compensatorio» y la teoría de los grupos de presión de la ciencia política estadounidense se apoyaban en esa idea. Se suponía que seguía lógicamente de que los individuos actúan por interés propio.",
+     "simple": "Casi todos creían que si un grupo quiere algo, el grupo se organiza para conseguirlo.",
+     "lesson": "Una suposición muy extendida puede ser lógicamente falsa.",
+     "life": "No supongas que porque todo el equipo quiere algo (mejor documentación, menos reuniones), alguien lo va a impulsar. Asigna un responsable.",
+     "crossRef": "Five Dysfunctions: falta de compromiso y de responsabilidad."
+    },
+    {
+     "title": "La contradicción con la racionalidad",
+     "story": "Olson argumenta que la idea no solo no se deduce de la racionalidad individual, sino que la contradice. Si los miembros de un grupo grande buscan racionalmente su bienestar, no actuarán para lograr el objetivo común, porque cada uno recibirá el beneficio aunque no contribuya, y su aporte individual apenas cambia el resultado. Paradójicamente, grupos de personas altruistas o irracionales sí podrían actuar por el interés común, pero Olson anticipa que esa posibilidad tiene poca importancia práctica.",
+     "simple": "Justamente porque cada uno es racional, nadie pone su parte en un grupo grande.",
+     "lesson": "La racionalidad individual puede producir irracionalidad colectiva.",
+     "life": "Si una tarea beneficia a todo el departamento y nadie es responsable, la racionalidad individual garantiza que nadie la hará.",
+     "crossRef": "Dilema del prisionero (Gibbons, cap. 1; Art of Strategy, cap. 3)."
+    },
+    {
+     "title": "Coerción e incentivos selectivos",
+     "story": "Para que un grupo grande actúe, Olson identifica dos salidas: la coerción (obligar a contribuir, como los impuestos o la afiliación obligatoria a un sindicato) o incentivos separados, que se dan solo a quienes contribuyen. Los grupos grandes tampoco formarán organizaciones para sus fines comunes sin estos mecanismos. Olson anuncia que el libro aplicará esta lógica a los sindicatos, a la teoría de clases de Marx, a la teoría de los grupos en ciencia política y a una nueva teoría de los grupos de presión como «subproducto» de otras actividades.",
+     "simple": "La gente contribuye a lo común si la obligan o si recibe algo solo por contribuir.",
+     "lesson": "Sin coerción o incentivos selectivos, los grupos grandes no producen bienes comunes.",
+     "life": "Para que la gente contribuya a la base de conocimiento del equipo, da reconocimiento individual a quien contribuye o hazlo parte del proceso obligatorio.",
+     "crossRef": "Complexity of Cooperation, cap. 3: normas y metanormas."
+    },
+    {
+     "title": "Un economista hablando a otras disciplinas",
+     "story": "Olson aclara que, aunque usa herramientas de la economía, sus conclusiones son tan relevantes para sociólogos y politólogos como para economistas. Por eso evita el lenguaje matemático salvo en una o dos partes breves del primer capítulo. Su objetivo es mostrar una lógica general de la acción colectiva que se aplica a cualquier grupo con un interés común.",
+     "simple": "La lógica sirve para empresas, sindicatos, partidos y vecinos.",
+     "lesson": "La lógica de la acción colectiva cruza disciplinas.",
+     "life": "Los problemas de acción colectiva aparecen en tu equipo, en la empresa y en tu comunidad. La misma lógica los explica."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No supongas acción espontánea",
+     "text": "Que todos quieran algo no significa que alguien lo hará."
+    },
+    {
+     "title": "Asigna responsables",
+     "text": "Lo común sin dueño no se hace."
+    },
+    {
+     "title": "Usa incentivos selectivos",
+     "text": "Reconoce a quien contribuye a lo común."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Interés común",
+     "text": "No basta para actuar."
+    },
+    {
+     "title": "Racionalidad",
+     "text": "Puede producir inacción colectiva."
+    },
+    {
+     "title": "Salidas",
+     "text": "Coerción o incentivos selectivos."
+    }
+   ],
+   "keyTerms": [
+    "accion-colectiva",
+    "bien-publico",
+    "aprovechado",
+    "incentivo-selectivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "Para qué sirven las organizaciones y por qué fallan los grupos grandes",
+   "lede": "Olson empieza por el propósito de las organizaciones: promover los intereses comunes de sus miembros. Pero el interés común tiene un rasgo especial: es un bien colectivo, que llega a todos los del grupo aunque no hayan contribuido. Lo ilustra con las empresas de un mercado competitivo, que comparten el interés en un precio alto pero no logran restringir su producción, y con el Estado, que ni con todo su prestigio puede financiarse sin impuestos obligatorios. Luego critica la teoría tradicional de los grupos, que atribuía su existencia a un «instinto» gregario o a la evolución de la sociedad moderna.",
+   "centralIdea": "Las organizaciones existen para proveer bienes colectivos a sus miembros, pero como esos bienes llegan a todos sin importar quién paga, cada miembro prefiere que paguen los demás; por eso los grupos grandes no se financian voluntariamente.",
+   "centralNote": "Un bien colectivo o público es aquel que, si lo recibe cualquier miembro del grupo, no se le puede negar a los demás miembros.",
+   "simple": [
+    "Si todos los colmados del barrio subieran un poco el precio de la cerveza, todos ganarían más. Pero a cada colmado le conviene vender más barato que los otros para llevarse los clientes. Resultado: el precio no sube.",
+    "Olson muestra que la misma lógica explica por qué el Estado necesita impuestos obligatorios y por qué los grandes grupos rara vez se organizan solos."
+   ],
+   "rules": [
+    {
+     "label": "Propósito de la organización",
+     "text": "Casi todas las organizaciones con un fin económico existen para promover los intereses comunes de sus miembros.",
+     "note": "Los intereses puramente individuales se atienden mejor con acción individual."
+    },
+    {
+     "label": "Bien colectivo",
+     "text": "Si un miembro del grupo lo consume, no se puede excluir a los demás miembros. Por eso todos lo reciben, hayan pagado o no.",
+     "note": "Es la razón por la que cada uno prefiere que paguen los demás."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Las organizaciones existen para lo común",
+     "story": "Olson observa que hay organizaciones de todo tipo, pero casi todas comparten un propósito: promover los intereses de sus miembros. Algunas fallan por ignorancia o porque los líderes las usan para sí mismos; Max Weber notó que algunas siguen existiendo cuando ya no tienen sentido porque alguien vive de ellas. Pero el propósito típico es lo común: un sindicato busca mejores salarios para todos sus miembros, una asociación de productores busca mejores precios. Los intereses puramente individuales se atienden mejor actuando solo; la organización sirve cuando hay un interés común.",
+     "simple": "Nos organizamos para conseguir lo que queremos todos, no lo que quiere uno solo.",
+     "lesson": "La razón de ser de una organización es el interés común de sus miembros.",
+     "life": "Si un comité interno no sirve a un interés común claro de sus miembros, probablemente sobrevive por inercia. Revisa para qué existe.",
+     "crossRef": "Manager's Path: propósito de los equipos."
+    },
+    {
+     "title": "El mercado competitivo: interés común, acción opuesta",
+     "story": "Las empresas de una industria competitiva tienen un interés común en un precio más alto. Pero cada una quiere vender tanto como pueda mientras el precio supere su costo. Si todas aumentan la producción, el precio baja, y si la demanda es inelástica, el ingreso total de la industria cae. Cada empresa actuó racionalmente y todas terminaron peor. Olson subraya que esto es aceptado por los economistas: empresas que maximizan su ganancia pueden actuar contra su interés como grupo.",
+     "simple": "Todas querían precios altos, pero cada una vendió más para ganar, y los precios cayeron para todas.",
+     "lesson": "En un mismo grupo puede haber un interés común (el precio) y un interés opuesto (la cantidad); el opuesto suele ganar.",
+     "life": "Todos los equipos quieren que la plataforma compartida sea estable, pero cada uno empuja sus cambios urgentes. Sin reglas, la estabilidad se pierde.",
+     "crossRef": "Gibbons, cap. 1: Cournot; tragedia de los comunes."
+    },
+    {
+     "title": "El Estado no se financia con donaciones",
+     "story": "Ningún Estado importante ha logrado sostenerse con contribuciones voluntarias. Los impuestos, pagos obligatorios por definición, son tan inevitables como la muerte, según el viejo dicho. Si el Estado, con todos los recursos emocionales y patrióticos a su disposición, no puede financiar sus actividades básicas sin coerción, es difícil que las grandes organizaciones privadas logren que sus miembros contribuyan voluntariamente. Olson cita a Weber: la mayoría de las personas no actúa por motivos ideológicos de forma sostenida.",
+     "simple": "Si ni el patriotismo logra que la gente pague impuestos voluntariamente, una asociación grande tampoco logrará cuotas voluntarias.",
+     "lesson": "Los bienes colectivos de grupos grandes requieren contribuciones obligatorias.",
+     "life": "Si las contribuciones a una tarea común del área son voluntarias, espera que pocos contribuyan. Hazlas parte del trabajo asignado.",
+     "crossRef": "Complexity of Cooperation, cap. 3: la ley como mecanismo de normas."
+    },
+    {
+     "title": "Por qué cada uno prefiere que pague el otro",
+     "story": "El argumento central: en un grupo grande, la contribución de un solo miembro apenas cambia la cantidad de bien colectivo que se obtiene, y ese miembro recibirá el beneficio aunque no contribuya. Por tanto, aunque todos ganarían si el grupo actuara, ninguno tiene incentivo para pagar su parte. Esto ocurre incluso si todos están de acuerdo en el objetivo y en cómo lograrlo. El problema no es el desacuerdo, sino la estructura de incentivos.",
+     "simple": "Tu aporte es una gota en el mar y recibes el beneficio igual. Entonces, ¿para qué aportar?",
+     "lesson": "El problema del aprovechado surge de la estructura de incentivos, no del desacuerdo ni de la maldad.",
+     "life": "No culpes a las personas por no contribuir a lo común; cambia la estructura para que contribuir les convenga o sea visible.",
+     "crossRef": "Evolution of Cooperation: el dilema del prisionero de muchos jugadores.",
+     "diagram": {
+      "type": "table",
+      "caption": "Por qué un miembro de un grupo grande no contribuye",
+      "headers": [
+       "Si contribuye",
+       "Si no contribuye"
+      ],
+      "rows": [
+       [
+        "Paga su parte del costo",
+        "No paga nada"
+       ],
+       [
+        "El bien apenas aumenta por su aporte",
+        "El bien casi no disminuye"
+       ],
+       [
+        "Recibe el beneficio",
+        "Recibe el beneficio igual"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Contra la teoría tradicional de los grupos",
+     "story": "La teoría tradicional explicaba los grupos de dos maneras. La versión informal hablaba de un «instinto» humano de juntarse: Mosca hablaba del instinto de agruparse y pelear con otros grupos, Aristóteles del hombre como animal político, Simmel y Bentley de la afiliación como algo universal. La versión formal veía las asociaciones modernas como evolución de los grupos primarios de las sociedades tradicionales: a medida que la familia perdió funciones, surgieron asociaciones para cumplirlas. Olson responde que ninguna explica por qué individuos racionales pagarían el costo de un bien que recibirían de todos modos.",
+     "simple": "Decir que nos juntamos por instinto no explica por qué pagaríamos por algo que nos llega gratis.",
+     "lesson": "Explicar los grupos por instinto o evolución ignora el problema de incentivos.",
+     "life": "No supongas que la gente participará en una iniciativa porque «a todos les gusta colaborar». Diseña los incentivos.",
+     "crossRef": "Behavioral Game Theory: lo que muestran los experimentos de bienes públicos."
+    },
+    {
+     "title": "La pregunta que queda abierta: el tamaño",
+     "story": "Si el problema del bien colectivo es universal, ¿no daría igual el tamaño del grupo? Olson reconoce que la intuición dice que los grupos suficientemente pequeños a veces sí se proveen bienes colectivos. Para responder, hay que estudiar costos y beneficios de los individuos en grupos de distintos tamaños, con algo de herramienta económica. Esa es la tarea de la sección siguiente.",
+     "simple": "Sabemos que los grupos grandes fallan. Falta ver por qué los pequeños a veces no.",
+     "lesson": "El tamaño del grupo es la variable clave por estudiar.",
+     "life": "Si una iniciativa común no avanza, prueba con un grupo más pequeño de personas con más interés en el resultado."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa el propósito",
+     "text": "Cada grupo interno debe servir a un interés común claro."
+    },
+    {
+     "title": "Haz obligatorio lo esencial",
+     "text": "Las contribuciones voluntarias a lo común serán pocas."
+    },
+    {
+     "title": "Cambia la estructura, no culpes",
+     "text": "El aprovechado responde a incentivos."
+    },
+    {
+     "title": "Reduce el tamaño",
+     "text": "Grupos pequeños logran más lo común."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Propósito",
+     "text": "Las organizaciones sirven a lo común."
+    },
+    {
+     "title": "Mercado",
+     "text": "El interés común pierde frente al individual."
+    },
+    {
+     "title": "Estado",
+     "text": "Ni el patriotismo reemplaza los impuestos."
+    },
+    {
+     "title": "Aprovechado",
+     "text": "Cada uno prefiere que pague el otro."
+    }
+   ],
+   "keyTerms": [
+    "bien-publico",
+    "accion-colectiva",
+    "aprovechado",
+    "incentivo-selectivo",
+    "tragedia-de-los-comunes"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Grupos pequeños, grupos excluyentes e incluyentes y una taxonomía",
+   "lede": "Olson estudia formalmente cómo cambia la acción colectiva según el tamaño del grupo. En un grupo pequeño, un miembro puede ganar tanto con el bien colectivo que le conviene pagarlo aunque los demás no paguen; pero la provisión queda por debajo del óptimo y los pequeños se aprovechan de los grandes. Distingue los bienes colectivos excluyentes (en el mercado, donde los miembros quieren que el grupo sea pequeño) de los incluyentes (fuera del mercado, donde más miembros es mejor). Termina con su taxonomía: grupos privilegiados, intermedios y latentes, y los incentivos selectivos como la única forma de movilizar a los latentes.",
+   "centralIdea": "Los grupos pequeños son cualitativamente distintos de los grandes: en ellos, algún miembro puede ganar lo suficiente para proveer el bien común por su cuenta, o la acción de cada uno se nota; en los grandes, solo los incentivos selectivos movilizan a la gente.",
+   "centralNote": "Notación de Olson: V_g es el valor del bien para el grupo, V_i para el individuo, F_i = V_i/V_g la fracción que recibe el individuo y C el costo. Al individuo le conviene proveer el bien si V_i > C.",
+   "simple": [
+    "En un edificio de cuatro apartamentos, si la bomba de agua se daña, quizá el vecino que más agua usa la arregle solo, aunque los demás no paguen. En una torre de doscientos apartamentos, nadie lo hará por su cuenta.",
+    "Olson explica por qué el tamaño cambia todo y qué se necesita para movilizar a los grupos grandes."
+   ],
+   "rules": [
+    {
+     "label": "Condición de provisión",
+     "text": "Un individuo provee el bien colectivo por su cuenta si su beneficio V_i = F_i·V_g supera el costo C.",
+     "note": "Ocurre cuando su fracción del beneficio es grande, típico de grupos pequeños o de miembros muy grandes."
+    },
+    {
+     "label": "Explotación del grande por el pequeño",
+     "text": "En grupos pequeños, el miembro con mayor F_i carga con una parte desproporcionada del costo, porque es el que más pierde si el bien no se provee.",
+     "note": "Los pequeños se benefician sin pagar lo proporcional."
+    },
+    {
+     "label": "Taxonomía",
+     "text": "Privilegiado: algún miembro gana tanto que provee el bien solo. Intermedio: nadie lo provee solo, pero la acción de cada uno se nota y puede haber coordinación. Latente: grupo grande donde nadie nota la contribución de otro; solo los incentivos selectivos lo movilizan.",
+     "note": "El tamaño y la distribución de beneficios definen el tipo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cuándo a alguien le conviene pagar todo",
+     "story": "Olson analiza el caso en que cada miembro valora el bien colectivo de forma distinta y el costo crece con la cantidad. Si para algún miembro la fracción F_i del beneficio total es mayor que la razón entre el costo y el beneficio del grupo, a ese miembro le conviene proveer el bien aunque los demás no paguen nada. Eso es más probable en grupos pequeños o con miembros muy desiguales. Hay, además, costos fijos iniciales (crear una organización) que hacen cara la primera unidad del bien.",
+     "simple": "Si a ti te beneficia tanto que vale la pena pagarlo solo, lo pagas aunque los demás se aprovechen.",
+     "lesson": "Un grupo puede obtener su bien común si algún miembro valora tanto el resultado que paga por todos.",
+     "life": "Si un proyecto común no tiene dueño, busca al equipo que más gana con él: es el más probable impulsor.",
+     "crossRef": "Gibbons, cap. 1: la tragedia de los comunes."
+    },
+    {
+     "title": "Los pequeños explotan a los grandes",
+     "story": "Incluso en grupos pequeños, la provisión voluntaria queda por debajo del nivel óptimo para el grupo, porque cada uno solo compara su propio beneficio marginal con el costo. Además, el miembro más grande carga con más de lo proporcional. En la negociación, el pequeño puede amenazar con no contribuir, y el grande no puede amenazar creíblemente, porque si reduce su aporte se perjudica más que el pequeño. Olson llama a esto la «explotación del grande por el pequeño».",
+     "simple": "El que más gana con algo termina pagándolo casi todo, y los pequeños lo saben.",
+     "lesson": "En grupos desiguales, el miembro más grande subsidia a los pequeños.",
+     "life": "El equipo que más depende de una plataforma compartida termina manteniéndola casi solo. Reconócelo y negocia contribuciones de los demás antes de que se agote.",
+     "crossRef": "Dictator's Handbook: distribución de cargas en coaliciones."
+    },
+    {
+     "title": "Bienes excluyentes e incluyentes",
+     "story": "En el mercado, el bien colectivo de las empresas es un precio alto, pero la cantidad que se puede vender a ese precio es fija: cada empresa nueva reduce la parte de las demás. Por eso los miembros quieren que el grupo sea pequeño y tratan de excluir a otros: es un bien colectivo excluyente. Fuera del mercado, por ejemplo una ley que beneficia a un sector, el beneficio no disminuye cuando entran más miembros, y cada nuevo miembro puede ayudar a pagar el costo: es un bien colectivo incluyente. Los grupos con bienes incluyentes quieren crecer; los de bienes excluyentes, achicarse.",
+     "simple": "Si el pastel es fijo, quieres menos comensales; si el beneficio no se gasta, quieres más socios para pagar.",
+     "lesson": "La naturaleza del bien colectivo determina si el grupo busca crecer o cerrarse.",
+     "life": "Un equipo que compite por un presupuesto fijo querrá excluir a otros; uno que impulsa una mejora para toda la empresa querrá sumar aliados.",
+     "crossRef": "Complexity of Cooperation, cap. 5: alianzas que evitan rivales.",
+     "diagram": {
+      "type": "table",
+      "caption": "Bienes colectivos excluyentes e incluyentes según Olson",
+      "headers": [
+       "Tipo",
+       "Ejemplo",
+       "Qué quieren los miembros"
+      ],
+      "rows": [
+       [
+        "Excluyente",
+        "Precio alto en un mercado (ventas fijas)",
+        "Un grupo más pequeño"
+       ],
+       [
+        "Incluyente",
+        "Ley favorable para un sector",
+        "Un grupo más grande que comparta el costo"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "La taxonomía: privilegiados, intermedios y latentes",
+     "story": "Olson clasifica los grupos. En un grupo privilegiado, algún miembro gana tanto que le conviene proveer el bien solo; el bien se obtiene, aunque no en cantidad óptima. En un grupo intermedio, nadie gana lo suficiente para pagarlo solo, pero el grupo es lo bastante pequeño para que cada uno note si otro no contribuye; el resultado es indeterminado y depende de la coordinación. En un grupo latente, grande, nadie nota la contribución de otro y nadie la echa de menos; el bien no se provee voluntariamente.",
+     "simple": "Si hay alguien a quien le conviene pagar todo, se hace; si son pocos y se ven, quizá se organizan; si son muchos, no se hace.",
+     "lesson": "El tamaño del grupo y la distribución del beneficio determinan si el bien colectivo se obtiene.",
+     "life": "Antes de lanzar una iniciativa común, identifica qué tipo de grupo tienes. Si es latente, necesitarás incentivos o reglas desde el inicio.",
+     "crossRef": "Five Dysfunctions: equipos pequeños con rendición de cuentas mutua.",
+     "diagram": {
+      "type": "table",
+      "caption": "La taxonomía de grupos de Olson",
+      "headers": [
+       "Tipo de grupo",
+       "Rasgo",
+       "¿Se obtiene el bien?"
+      ],
+      "rows": [
+       [
+        "Privilegiado",
+        "Algún miembro gana más que el costo total",
+        "Sí, aunque por debajo del óptimo"
+       ],
+       [
+        "Intermedio",
+        "Pocos miembros; la acción de cada uno se nota",
+        "Depende de la coordinación"
+       ],
+       [
+        "Latente",
+        "Muchos miembros; ninguna acción se nota",
+        "No, salvo con incentivos selectivos"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Incentivos selectivos: movilizar al grupo latente",
+     "story": "Un grupo latente solo se moviliza con incentivos selectivos: premios o castigos que se aplican a cada individuo según contribuya o no, a diferencia del bien común, que llega a todos. Pueden ser negativos (sanciones, cuotas obligatorias) o positivos (beneficios solo para miembros, como seguros o publicaciones). Funcionan si su valor para el individuo supera su parte del costo. Olson concluye que los grupos pequeños no son solo cuantitativamente distintos de los grandes, sino cualitativamente: la existencia de grandes asociaciones no se explica con los mismos factores que la de los pequeños grupos.",
+     "simple": "A los grupos grandes los mueve lo que cada uno recibe por participar, no el objetivo común.",
+     "lesson": "Los grupos grandes necesitan incentivos individuales; el bien común no basta.",
+     "life": "Para que una comunidad de práctica grande funcione, ofrece algo individual a quien participa (visibilidad, aprendizaje, reconocimiento en la evaluación).",
+     "crossRef": "Influence: reciprocidad y compromiso; Manager's Path."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca al más interesado",
+     "text": "Quien más gana suele impulsar lo común."
+    },
+    {
+     "title": "No dejes que el grande pague todo",
+     "text": "Negocia aportes de los equipos pequeños."
+    },
+    {
+     "title": "Identifica el tipo de grupo",
+     "text": "Privilegiado, intermedio o latente."
+    },
+    {
+     "title": "Da incentivos individuales",
+     "text": "Los grupos grandes no se mueven por el bien común."
+    },
+    {
+     "title": "Mantén equipos pequeños",
+     "text": "La contribución de cada uno se nota."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tamaño",
+     "text": "Cambia la naturaleza del grupo."
+    },
+    {
+     "title": "Explotación",
+     "text": "Los pequeños se aprovechan del grande."
+    },
+    {
+     "title": "Excluyente o incluyente",
+     "text": "Define si el grupo quiere crecer."
+    },
+    {
+     "title": "Latente",
+     "text": "Solo se moviliza con incentivos selectivos."
+    }
+   ],
+   "keyTerms": [
+    "grupo-privilegiado",
+    "grupo-latente",
+    "incentivo-selectivo",
+    "bien-publico",
+    "aprovechado"
+   ],
+   "exercises": []
+  }
+ ]
+}

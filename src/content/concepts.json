@@ -1348,6 +1348,18 @@
   "definition": "Capacidad de distinguir entre probabilidades cercanas (como 60% y 65%). En los torneos de Tetlock, una mayor granularidad se asoció con mayor precisión."
  },
  {
+  "slug": "grupo-latente",
+  "term": "Grupo latente",
+  "english": "Latent group",
+  "definition": "Grupo grande en el que la contribución de ningún miembro se nota; no provee voluntariamente su bien colectivo y solo puede movilizarse con incentivos selectivos."
+ },
+ {
+  "slug": "grupo-privilegiado",
+  "term": "Grupo privilegiado",
+  "english": "Privileged group",
+  "definition": "Grupo en el que al menos un miembro gana con el bien colectivo más de lo que cuesta proveerlo, por lo que le conviene pagarlo solo aunque los demás no contribuyan."
+ },
+ {
   "slug": "guerra-de-desgaste",
   "term": "Guerra de desgaste",
   "english": "War of attrition",
@@ -1433,6 +1445,12 @@
   "term": "Incentivo no lineal",
   "english": "cuota",
   "definition": "Se cobra un premio solo al pasar un umbral o meta."
+ },
+ {
+  "slug": "incentivo-selectivo",
+  "term": "Incentivo selectivo",
+  "english": "Selective incentive",
+  "definition": "Beneficio o castigo que se aplica solo a quienes contribuyen (o no contribuyen) al bien colectivo, a diferencia del bien común, que llega a todos. Según Olson, es lo que moviliza a los grupos grandes."
  },
  {
   "slug": "incentivos",
