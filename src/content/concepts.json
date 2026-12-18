@@ -224,12 +224,6 @@
   "definition": "Beneficio que alcanza a todos a la vez y del que no se puede excluir a nadie: seguridad, carreteras, agua limpia, libertad de prensa. Es la forma eficiente de comprar apoyo cuando la coalición ganadora es grande."
  },
  {
-  "slug": "bienes-privados",
-  "term": "Bienes privados",
-  "english": "Private goods",
-  "definition": "Recompensas que solo reciben los miembros de la coalición: dinero, contratos, permisos para robar, impunidad. Son la forma más barata de comprar lealtad cuando la coalición es pequeña."
- },
- {
   "slug": "bola-baja",
   "term": "Bola baja",
   "english": "Lowball tactic",
@@ -396,6 +390,12 @@
   "term": "Concesiones recíprocas",
   "english": "Reciprocal concessions",
   "definition": "Obligación de ceder ante quien cedió primero. Facilita el compromiso entre partes, pero puede fingirse para obtener un sí."
+ },
+ {
+  "slug": "condonacion-de-deuda",
+  "term": "Condonación de deuda",
+  "english": "Debt relief",
+  "definition": "Perdón total o parcial de la deuda de un país. Según Bueno de Mesquita y Smith, en autocracias alivia la presión financiera que podría forzar reformas y permite volver a endeudarse."
  },
  {
   "slug": "conjunto-de-ciclo-superior",
@@ -608,12 +608,6 @@
   "term": "Dinámica del replicador",
   "english": "Replicator dynamics",
   "definition": "Regla según la cual la proporción de cada fenotipo crece o decrece según su aptitud esté por encima o por debajo del promedio de la población."
- },
- {
-  "slug": "dinero-discrecional",
-  "term": "Dinero discrecional",
-  "english": "Discretionary funds",
-  "definition": "Lo que le queda al líder después de pagar a su coalición. Puede guardarlo para sí (cleptocracia) o gastarlo en proyectos para la gente; con coaliciones pequeñas sobra mucho."
  },
  {
   "slug": "discriminacion-de-precios",
@@ -1262,6 +1256,12 @@
   "definition": "Usar tus ventajas relativas para obligar al rival a gastar de forma desproporcionada en contrarrestarte, complicando su problema de competir contigo."
  },
  {
+  "slug": "impuesto-indirecto",
+  "term": "Impuesto indirecto",
+  "english": "Indirect tax",
+  "definition": "Impuesto cuyo costo se traslada a alguien distinto de quien lo paga formalmente, como un impuesto a las ventas o una junta que compra la cosecha barata y la revende cara. Permite recaudar sin una gran burocracia."
+ },
+ {
   "slug": "incentivo-lineal",
   "term": "Incentivo lineal",
   "definition": "Cada unidad extra de resultado paga lo mismo: comisión, pago por error, porcentaje de ganancias."
@@ -1592,6 +1592,12 @@
   "definition": "Cuando la colusión o la regulación fija las dimensiones más visibles de la competencia, la competencia se muda a dimensiones menos observables, como calidad, servicio o trabas administrativas."
  },
  {
+  "slug": "libertades-civiles",
+  "term": "Libertades civiles",
+  "english": "Civil liberties",
+  "definition": "Libertad de expresión, de prensa y de reunión. Son bienes públicos baratos de dar pero peligrosos para un autócrata, porque permiten que la gente diga lo que quiere y se organice para reemplazar al líder."
+ },
+ {
   "slug": "loteria",
   "term": "Lotería",
   "english": "Lottery",
@@ -1610,10 +1616,22 @@
   "definition": "Según Rumelt, una forma identificable de pensar y escribir «estrategia» que es larga en metas y corta en política y acción. Sus rasgos: relleno, no enfrentar el desafío, confundir metas con estrategia y malos objetivos estratégicos."
  },
  {
+  "slug": "maldicion-de-los-recursos",
+  "term": "Maldición de los recursos",
+  "english": "Resource curse",
+  "definition": "Fenómeno por el que los países con recursos naturales fáciles de extraer (petróleo, diamantes) crecen menos, tienen más guerras civiles y se vuelven más autoritarios: el líder obtiene ingresos sin depender del trabajo de la gente."
+ },
+ {
   "slug": "maldicion-del-ganador",
   "term": "Maldición del ganador",
   "english": "Winner's curse",
   "definition": "Ganar una subasta porque fuiste quien más sobrevaloró el objeto."
+ },
+ {
+  "slug": "manipulacion-de-distritos",
+  "term": "Manipulación de distritos",
+  "english": "Gerrymandering",
+  "definition": "Redibujar los límites de las circunscripciones electorales para concentrar o dispersar a los votantes opositores y asegurar la victoria del titular."
  },
  {
   "slug": "marco-de-juego",
@@ -1888,6 +1906,12 @@
   "definition": "Modelo en el que pocas empresas compiten eligiendo cuánto producir y el precio lo fija el mercado según la producción total. En equilibrio el precio supera el costo y se acerca a él a medida que aumenta el número de empresas."
  },
  {
+  "slug": "opacidad-fiscal",
+  "term": "Opacidad fiscal",
+  "english": "Fiscal opacity",
+  "definition": "Desorden deliberado de las cuentas públicas o corporativas. Impide que los rivales igualen los sobornos y que los partidarios sepan cuánto reciben los demás, lo que abarata la lealtad."
+ },
+ {
   "slug": "operador-de-conocimiento",
   "term": "Operador de conocimiento",
   "english": "Knowledge operator",
@@ -1993,6 +2017,12 @@
   "term": "Patrón de acción fija",
   "english": "Fixed-action pattern",
   "definition": "Secuencia de conducta que se ejecuta siempre igual y en el mismo orden cuando aparece un rasgo detonante, como si fuera una cinta grabada."
+ },
+ {
+  "slug": "paz-democratica",
+  "term": "Paz democrática",
+  "english": "Democratic peace",
+  "definition": "Regularidad histórica por la que las democracias casi nunca se hacen la guerra entre sí. Según Bueno de Mesquita y Smith se explica porque un demócrata solo pelea si está casi seguro de ganar, y frente a otra democracia que también se esforzará rara vez lo está."
  },
  {
   "slug": "pendiente-resbaladiza",
@@ -2259,6 +2289,12 @@
   "definition": "La opción que a todos se les ocurre de forma natural y permite coordinarse sin hablar."
  },
  {
+  "slug": "purga-de-coalicion",
+  "term": "Purga de coalición",
+  "english": "Coalition purge",
+  "definition": "Expulsión (o eliminación) de miembros de la coalición que ayudaron a un líder a llegar al poder, para reemplazarlos por partidarios más leales y baratos."
+ },
+ {
   "slug": "quemar-los-puentes",
   "term": "Quemar los puentes",
   "english": "Burning bridges",
@@ -2325,6 +2361,12 @@
   "definition": "Activo duradero que la empresa construyó, desarrolló o descubrió y que los rivales no pueden duplicar sin perder dinero, como una patente sólida o una marca. Los insumos que cualquiera puede comprar no lo son."
  },
  {
+  "slug": "regimen-titere",
+  "term": "Régimen títere",
+  "english": "Puppet regime",
+  "definition": "Gobierno instalado o sostenido por una potencia extranjera para que aplique las políticas que esta desea. Suele tener una coalición pequeña, porque así es más barato comprar su obediencia."
+ },
+ {
   "slug": "regla-de-bayes",
   "term": "Regla de Bayes",
   "definition": "Fórmula para actualizar una probabilidad después de observar algo."
@@ -2384,6 +2426,12 @@
   "definition": "Lo que los demás esperan de ti según tu historial; vale como compromiso en juegos repetidos."
  },
  {
+  "slug": "rescate-economico",
+  "term": "Rescate económico",
+  "english": "Bailout",
+  "definition": "Ayuda financiera (préstamos, ayuda externa o cambios fiscales) a un gobierno o economía en crisis. En coaliciones grandes suele venir con reformas; en pequeñas suele servir para que el líder siga pagando a su coalición."
+ },
+ {
   "slug": "responsabilidad-interna",
   "term": "Responsabilidad interna",
   "english": "Inner responsibility",
@@ -2439,6 +2487,12 @@
   "slug": "salario-de-eficiencia",
   "term": "Salario de eficiencia",
   "definition": "Sueldo por encima del mercado para que perder el empleo duela y no convenga vaguear."
+ },
+ {
+  "slug": "salida-negociada",
+  "term": "Salida negociada",
+  "english": "Golden parachute / exit deal",
+  "definition": "Acuerdo que ofrece a un líder acorralado inmunidad, parte de su riqueza y exilio seguro a cambio de dejar el poder pronto. Cambia sus incentivos: sin salida le conviene pelear; con salida, le conviene irse."
  },
  {
   "slug": "segunda-vuelta",
@@ -2828,6 +2882,12 @@
   "term": "Vivir y dejar vivir",
   "english": "Live-and-let-live system",
   "definition": "Sistema de contención mutua tácita entre unidades enemigas en las trincheras de la Primera Guerra Mundial, basado en la reciprocidad y no en acuerdos explícitos."
+ },
+ {
+  "slug": "votacion-en-bloque",
+  "term": "Votación en bloque",
+  "english": "Bloc voting",
+  "definition": "Práctica en la que un notable local, líder sindical o religioso entrega el voto de su comunidad a un partido a cambio de beneficios. Reduce los influyentes reales a unos pocos líderes de grupo."
  },
  {
   "slug": "votante-mediano",
