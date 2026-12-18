@@ -9,7 +9,7 @@ export default defineConfig({
   server: { port: 5180, strictPort: true },
   // El contenido de los libros va en su propio archivo para no mezclarlo con el código de la app.
   build: {
-    chunkSizeWarningLimit: 4000,
+    chunkSizeWarningLimit: 6000,
     rollupOptions: { output: { manualChunks: (id) => (id.includes('/src/content/') ? 'content' : undefined) } },
   },
 })

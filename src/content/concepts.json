@@ -533,12 +533,6 @@
   "definition": "Aumento fuerte de los costos que no dependen del volumen, como el desarrollo de producto. Fuerza la consolidación porque solo los grandes pueden cubrirlos."
  },
  {
-  "slug": "costos-hundidos",
-  "term": "Costos hundidos",
-  "english": "Sunk costs",
-  "definition": "Costos ya pagados que no se recuperan, decida lo que se decida. No deberían influir en las decisiones futuras; por eso una planta o un cable ya construido sigue operando aunque el precio no cubra su inversión."
- },
- {
   "slug": "crear-destruir",
   "term": "Crear-destruir",
   "english": "Create-destroy",
@@ -1193,12 +1187,6 @@
   "definition": "Diseñar opciones para que el otro revele su tipo según lo que elija."
  },
  {
-  "slug": "filtro",
-  "term": "Filtro",
-  "english": "screening",
-  "definition": "Prueba que pone el que no sabe para que el otro, al actuar, revele su información."
- },
- {
   "slug": "fondo-discrecional",
   "term": "Fondo discrecional",
   "english": "Discretionary resources",
@@ -1262,12 +1250,6 @@
   "term": "Guerra limitada",
   "english": "Limited war",
   "definition": "Conflicto en el que los adversarios respetan límites (de armas, territorio o blancos) para evitar la destrucción total; esos límites suelen ser tácitos y cualitativos."
- },
- {
-  "slug": "habla-barata",
-  "term": "Habla barata",
-  "english": "Cheap talk",
-  "definition": "Mensajes que no cuestan nada enviar ni obligan a nada. Solo son creíbles cuando los intereses del que habla y del que escucha están alineados."
  },
  {
   "slug": "handicap",

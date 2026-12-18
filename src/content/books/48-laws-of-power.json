@@ -8,7 +8,7 @@
  "order": 11,
  "intro": "Greene recopila 48 leyes sobre cómo se gana, se usa y se pierde el poder, ilustradas con historias de cortes, generales, estafadores y artistas. Cada ley trae ejemplos de quienes la cumplieron y de quienes la violaron.",
  "whyItMatters": "Lo leemos con lentes de teoría de juegos: qué juego describe cada ley, por qué funciona y dónde está su límite ético. Sirve para reconocer estas jugadas en la política de una organización, no para volverte manipulador.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 0,
@@ -3667,7 +3667,7 @@
    ],
    "keyTerms": [
     "senal",
-    "habla-barata",
+    "charla-barata",
     "informacion-asimetrica",
     "incentivos",
     "juego-repetido",
