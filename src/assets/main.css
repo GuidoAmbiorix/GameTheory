@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tokens RGB (canales separados para que Tailwind aplique opacidad). Claro por defecto; .dark los redefine. */
+:root {
+  --gt-bg: 242 244 249;
+  --gt-surface: 255 255 255;
+  --gt-ink: 27 31 59;
+  --gt-muted: 91 96 128;
+  --gt-line: 217 221 234;
+  --gt-red: 217 71 47;
+  --gt-teal: 20 128 122;
+  --gt-gold: 185 127 5;
+  --gt-violet: 90 79 207;
+  --gt-red-soft: 251 229 224;
+  --gt-teal-soft: 220 240 238;
+  --gt-gold-soft: 251 239 210;
+  --gt-violet-soft: 230 228 251;
+  color-scheme: light;
+}
+.dark {
+  --gt-bg: 18 20 42;
+  --gt-surface: 27 30 58;
+  --gt-ink: 233 234 246;
+  --gt-muted: 163 167 199;
+  --gt-line: 46 50 88;
+  --gt-red: 255 122 98;
+  --gt-teal: 79 209 199;
+  --gt-gold: 242 189 71;
+  --gt-violet: 165 156 255;
+  --gt-red-soft: 59 31 34;
+  --gt-teal-soft: 18 52 54;
+  --gt-gold-soft: 58 47 18;
+  --gt-violet-soft: 38 36 77;
+  color-scheme: dark;
+}
+
+@layer base {
+  html { font-size: 17px; }
+  body { line-height: 1.6; }
+  h1, h2, h3, h4 { font-family: theme('fontFamily.display'); line-height: 1.15; text-wrap: balance; }
+  :focus-visible { outline: 3px solid rgb(var(--gt-violet)); outline-offset: 2px; }
+}
+
+@layer components {
+  .eyebrow { @apply font-mono text-[12.5px] uppercase tracking-[0.1em] text-muted; }
+  .card { @apply rounded-2xl border border-line bg-surface p-5; }
+  .lede { @apply text-[19px] text-muted max-w-[66ch]; }
+  .prose-gt p { @apply max-w-[68ch]; }
+  .btn { @apply inline-flex items-center gap-2 rounded-xl px-4 py-2 font-extrabold text-[15px] transition disabled:opacity-50 disabled:cursor-default; }
+  .btn-primary { @apply btn bg-teal text-white hover:brightness-110; }
+  .btn-red { @apply btn bg-red text-white hover:brightness-110; }
+  .btn-ghost { @apply btn border-2 border-line text-ink hover:border-violet; }
+  .chip { @apply grid h-11 w-11 flex-none place-items-center rounded-full font-display text-[16px] font-extrabold text-white; }
+  .pill { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-bold; }
+  .soft-box { @apply rounded-xl px-4 py-3 text-[15.5px]; }
+  .field { @apply w-full rounded-xl border-2 border-line bg-bg px-3 py-2 text-ink focus:border-violet focus:outline-none; }
+}
