@@ -1,10 +1,12 @@
 <script setup lang="ts">
 import { ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { IconHome, IconRoute, IconBooks, IconBulb, IconPencil, IconNotes, IconSearch, IconMoon, IconSun, IconMenu2, IconX } from '@tabler/icons-vue'
+import { IconHome, IconRoute, IconBooks, IconBulb, IconPencil, IconNotes, IconSearch, IconMoon, IconSun, IconMenu2, IconX, IconLock } from '@tabler/icons-vue'
 import { useLayoutStore } from '@/stores/layout'
+import { useLockStore } from '@/stores/lock'
 
 const layout = useLayoutStore()
+const lock = useLockStore()
 const route = useRoute()
 const router = useRouter()
 const q = ref('')
@@ -56,6 +58,9 @@ watch(() => route.fullPath, () => (layout.sidebarOpen = false))
       <button class="btn-ghost mt-auto justify-center" @click="layout.toggleDark()">
         <IconSun v-if="layout.isDark" :size="18" /><IconMoon v-else :size="18" />
         {{ layout.isDark ? 'Modo claro' : 'Modo oscuro' }}
+      </button>
+      <button class="btn-ghost -mt-4 justify-center" @click="lock.lock()">
+        <IconLock :size="18" /> Bloquear
       </button>
     </aside>
     <div v-if="layout.sidebarOpen" class="fixed inset-0 z-20 bg-black/40 lg:hidden" @click="layout.sidebarOpen = false"></div>
