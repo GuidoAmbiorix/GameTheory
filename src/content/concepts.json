@@ -102,6 +102,12 @@
   "definition": "Grado en que el software y sus prácticas permiten avanzar con rapidez y seguridad; se gestiona con intervenciones escalonadas, desde arreglar puntos calientes hasta programas de calidad."
  },
  {
+  "slug": "camino-a-la-accion",
+  "term": "Camino a la acción",
+  "english": "Path to action",
+  "definition": "Secuencia que va de ver y oír, a contarse una historia, a sentir una emoción y a actuar; como la historia está en medio, revisarla permite cambiar la emoción y la conducta."
+ },
+ {
   "slug": "capacidades-accelerate",
   "term": "Capacidades de Accelerate",
   "english": "Accelerate capabilities",
@@ -154,6 +160,12 @@
   "term": "Contabilidad mental",
   "english": "Mental accounting",
   "definition": "Tendencia a organizar el dinero y los resultados en cuentas mentales separadas que se tratan con reglas distintas, aunque el dinero sea intercambiable."
+ },
+ {
+  "slug": "conversacion-crucial",
+  "term": "Conversación crucial",
+  "english": "Crucial conversation",
+  "definition": "Conversación entre dos o más personas donde hay mucho en juego, las opiniones son distintas y las emociones son fuertes; tendemos a evitarla o manejarla mal."
  },
  {
   "slug": "costo-de-oportunidad",
@@ -328,6 +340,18 @@
   "term": "Falacia narrativa",
   "english": "Narrative fallacy",
   "definition": "Tendencia a construir historias simples y coherentes sobre el pasado que exageran el papel del talento y las intenciones y minimizan la suerte, creando una ilusión de comprensión."
+ },
+ {
+  "slug": "falsa-eleccion",
+  "term": "Falsa elección (dilema del tonto)",
+  "english": "Fool's choice",
+  "definition": "Creencia de que en una conversación difícil solo se puede elegir entre decir la verdad y dañar la relación o callar para mantenerla; casi siempre existe una forma de lograr ambas cosas."
+ },
+ {
+  "slug": "fondo-comun-de-significado",
+  "term": "Fondo común de significado",
+  "english": "Pool of shared meaning",
+  "definition": "Conjunto de hechos, ideas, sentimientos y opiniones que un grupo comparte en un diálogo; cuanto más completo, mejores son las decisiones y mayor el compromiso con ellas."
  },
  {
   "slug": "franqueza-radical",
@@ -678,6 +702,12 @@
   "definition": "Riesgo de quien quiere objetos complementarios y los puja por separado: puede ganar solo una parte a un precio alto que, sin el resto, no le sirve."
  },
  {
+  "slug": "proposito-y-respeto-mutuo",
+  "term": "Propósito y respeto mutuo",
+  "english": "Mutual purpose and mutual respect",
+  "definition": "Las dos condiciones de seguridad en una conversación crucial: que el otro crea que te importan sus objetivos (propósito mutuo) y que se sienta respetado (respeto mutuo)."
+ },
+ {
   "slug": "protocolo-de-evaluaciones-mediadoras",
   "term": "Protocolo de evaluaciones mediadoras",
   "english": "Mediating assessments protocol",
@@ -790,6 +820,12 @@
   "term": "Sesgo optimista",
   "english": "Optimistic bias",
   "definition": "Tendencia a creer que los propios planes y capacidades son mejores que el promedio y a subestimar la probabilidad de fracaso; impulsa la innovación pero distorsiona la evaluación de riesgos."
+ },
+ {
+  "slug": "silencio-y-violencia",
+  "term": "Silencio y violencia",
+  "english": "Silence and violence",
+  "definition": "Dos formas en que las personas abandonan el diálogo cuando no se sienten seguras: el silencio retiene información (enmascarar, evitar, retirarse) y la violencia intenta imponer ideas (controlar, etiquetar, atacar)."
  },
  {
   "slug": "sistema-sociotecnico",

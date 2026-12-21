@@ -1,0 +1,944 @@
+{
+ "title": "Crucial Conversations",
+ "titleEs": "Conversaciones cruciales",
+ "author": "Kerry Patterson, Joseph Grenny, Ron McMillan y Al Switzler",
+ "year": 2002,
+ "level": 10,
+ "order": 36,
+ "intro": "Explica cómo manejar las conversaciones donde hay mucho en juego, opiniones opuestas y emociones fuertes: empezar por lo que de verdad quieres, notar cuándo se pierde la seguridad, controlar tus propias historias, expresar tu punto sin imponerlo y convertir el diálogo en acción.",
+ "whyItMatters": "Las decisiones más importantes de un equipo se juegan en conversaciones difíciles. Para un líder, dominarlas evita que los problemas se pudran en silencio o exploten.",
+ "slug": "crucial-conversations",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "¿Qué es una conversación crucial?",
+   "lede": "Una conversación crucial es una conversación entre dos o más personas donde hay mucho en juego, las opiniones son distintas y las emociones son fuertes. Son las conversaciones que más influyen en nuestra vida y nuestro trabajo, y también las que peor manejamos: o las evitamos, o las enfrentamos y las manejamos mal. Los autores sostienen que las personas y los equipos más eficaces se distinguen por cómo manejan estas conversaciones.",
+   "centralIdea": "Las conversaciones donde hay mucho en juego, opiniones opuestas y emociones fuertes son las que más influyen en los resultados, y la habilidad para manejarlas distingue a las personas y equipos eficaces.",
+   "simple": [
+    "Decirle a tu jefe que el plazo que prometió al cliente es imposible, hablar con un compañero que siempre llega tarde a las reuniones o negociar tu aumento: son conversaciones cruciales.",
+    "Evitarlas o manejarlas mal tiene consecuencias."
+   ],
+   "rules": [
+    {
+     "label": "Tres rasgos de una conversación crucial",
+     "text": "1) Hay mucho en juego. 2) Las opiniones son distintas. 3) Las emociones son fuertes.",
+     "note": "Cuando aparecen juntos, tendemos a manejar mal la conversación."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Qué la hace crucial",
+     "simple": "Una conversación se vuelve crucial cuando los resultados son importantes, hay desacuerdo y las emociones se encienden. En esas condiciones, el cuerpo reacciona como ante una amenaza y pensamos peor justo cuando más falta hace pensar bien.",
+     "lesson": "En las conversaciones cruciales pensamos peor justo cuando más importa.",
+     "life": "Reconoce cuándo una conversación se está volviendo crucial: sube el tono, cambian las caras o se hace silencio. Es la señal para frenar.",
+     "crossRef": "Conecta con el Sistema 1 de Kahneman."
+    },
+    {
+     "title": "Tres formas de enfrentarlas",
+     "simple": "Ante una conversación crucial, podemos evitarla, enfrentarla y manejarla mal, o enfrentarla y manejarla bien. La mayoría elige las dos primeras. Aprender a manejarla bien cambia los resultados.",
+     "lesson": "Evitar o manejar mal son las salidas más comunes; se puede aprender a manejarlas bien.",
+     "life": "Haz una lista de las conversaciones difíciles que has estado evitando en el trabajo. Elige una para preparar.",
+     "crossRef": "Conecta con la empatía ruinosa de Radical Candor."
+    },
+    {
+     "title": "El impacto en los resultados",
+     "simple": "Muchos problemas de las organizaciones, como proyectos que fracasan, bajo rendimiento o falta de seguridad, se deben a conversaciones cruciales que no se tuvieron o se tuvieron mal. Los equipos que hablan con franqueza de los temas difíciles obtienen mejores resultados.",
+     "lesson": "Detrás de muchos problemas hay una conversación que no se tuvo.",
+     "life": "Cuando un proyecto se complique, pregunta qué conversación difícil se está evitando.",
+     "crossRef": "Conecta con Five Dysfunctions."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Reconoce las señales",
+     "text": "Tono, caras, silencios."
+    },
+    {
+     "title": "Lista lo que evitas",
+     "text": "Conversaciones pendientes."
+    },
+    {
+     "title": "Busca la conversación ausente",
+     "text": "Detrás de los problemas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Crucial",
+     "text": "Mucho en juego, opiniones y emociones."
+    },
+    {
+     "title": "Opciones",
+     "text": "Evitar, manejar mal o manejar bien."
+    },
+    {
+     "title": "Resultados",
+     "text": "Dependen de estas conversaciones."
+    }
+   ],
+   "keyTerms": [
+    "conversacion-crucial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Dominar las conversaciones cruciales: el fondo común de significado",
+   "lede": "Las personas que manejan bien las conversaciones cruciales logran que todos aporten su información relevante a un «fondo común de significado»: el conjunto de hechos, ideas, sentimientos y opiniones que el grupo comparte. Cuanto más completo es ese fondo, mejores son las decisiones y más comprometidas están las personas con ellas. El diálogo es el libre flujo de significado entre las personas.",
+   "centralIdea": "El diálogo llena un fondo común de significado con la información de todos, y cuanto más completo es, mejores son las decisiones y mayor el compromiso.",
+   "simple": [
+    "Si en una reunión de planificación nadie dice que la base de datos no aguantará la carga porque teme contradecir al jefe, el plan se hace con información incompleta. El fondo común quedó vacío justo donde importaba.",
+    "Las buenas decisiones necesitan toda la información."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El fondo común de significado",
+     "simple": "Cada persona llega a una conversación con sus propias opiniones, sentimientos y datos. El diálogo consiste en que todos aporten esa información a un fondo común. Cuando el fondo está completo, el grupo entiende mejor la situación y decide mejor.",
+     "lesson": "Decidir bien requiere que todos aporten su información.",
+     "life": "En las reuniones importantes, asegúrate de escuchar a todos los que tienen información relevante, no solo a los que hablan más.",
+     "crossRef": "Conecta con la agregación de Noise."
+    },
+    {
+     "title": "Más significado, mejores decisiones",
+     "simple": "Cuando las personas comparten lo que piensan, incluso lo incómodo, el grupo toma decisiones más inteligentes. Cuando se calla información por miedo, las decisiones se basan en datos incompletos.",
+     "lesson": "Lo que se calla empeora las decisiones.",
+     "life": "Pregunta explícitamente en las reuniones: «¿hay algo que sepamos y no hayamos dicho?».",
+     "crossRef": "Conecta con WYSIATI de Kahneman."
+    },
+    {
+     "title": "Compromiso por participación",
+     "simple": "Las personas se comprometen más con las decisiones en cuya construcción participaron. Si su información fue escuchada, aunque la decisión no sea la que preferían, están más dispuestas a apoyarla.",
+     "lesson": "Quien fue escuchado se compromete más.",
+     "life": "Aunque decidas tú, escucha antes a quienes ejecutarán la decisión. Su compromiso será mayor.",
+     "crossRef": "Conecta con el apoyo total de Grove."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Escucha a todos",
+     "text": "No solo a los que hablan más."
+    },
+    {
+     "title": "Pregunta lo no dicho",
+     "text": "Al final de las reuniones."
+    },
+    {
+     "title": "Escucha antes de decidir",
+     "text": "Para ganar compromiso."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Fondo común",
+     "text": "Todos aportan información."
+    },
+    {
+     "title": "Calidad",
+     "text": "Lo callado empeora la decisión."
+    },
+    {
+     "title": "Compromiso",
+     "text": "Escuchar compromete."
+    }
+   ],
+   "keyTerms": [
+    "fondo-comun-de-significado",
+    "conversacion-crucial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Empezar por el corazón",
+   "lede": "El primer paso para manejar una conversación crucial es empezar por uno mismo. Cuando las emociones se encienden, tendemos a cambiar de objetivo sin darnos cuenta: de resolver el problema a ganar, castigar o mantener la paz. Hay que preguntarse qué se quiere realmente para uno, para el otro y para la relación, y rechazar la falsa elección entre decir la verdad o mantener la relación.",
+   "centralIdea": "Para manejar una conversación crucial hay que preguntarse qué se quiere de verdad y rechazar la falsa elección entre decir la verdad y cuidar la relación.",
+   "simple": [
+    "En medio de una discusión con un compañero, de pronto lo que quieres es demostrar que tienes razón, aunque al empezar querías terminar el proyecto a tiempo. Detente y pregúntate qué quieres de verdad.",
+    "El objetivo cambia sin que lo notes."
+   ],
+   "rules": [
+    {
+     "label": "Preguntas para empezar por el corazón",
+     "text": "¿Qué quiero realmente para mí? ¿Qué quiero para la otra persona? ¿Qué quiero para la relación? ¿Cómo me comportaría si de verdad quisiera eso?",
+     "note": "Luego busca una opción que logre tus objetivos sin caer en la falsa elección."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Trabajar primero en uno mismo",
+     "simple": "El único que puedes controlar en una conversación eres tú. Antes de intentar cambiar a los demás, hay que revisar las propias intenciones y emociones, porque son las que más influyen en cómo saldrá la conversación.",
+     "lesson": "Empieza por cambiarte a ti mismo.",
+     "life": "Antes de una conversación difícil, dedica unos minutos a revisar qué sientes y qué quieres lograr.",
+     "crossRef": "Conecta con dominar las emociones de Greene."
+    },
+    {
+     "title": "Cuando el objetivo cambia",
+     "simple": "Bajo presión, el objetivo cambia sin que lo notemos: de resolver el problema a ganar la discusión, castigar al otro o evitar el conflicto. Detectar ese cambio permite volver al objetivo original.",
+     "lesson": "Bajo presión cambiamos de objetivo sin notarlo.",
+     "life": "Si te descubres queriendo ganar la discusión, pregúntate si eso te acerca a lo que realmente quieres.",
+     "crossRef": "Conecta con el escalamiento de Meadows."
+    },
+    {
+     "title": "La falsa elección",
+     "simple": "Muchas veces creemos que solo hay dos opciones: decir la verdad y dañar la relación, o callar para mantenerla. Esa es una falsa elección. Casi siempre existe una forma de decir la verdad cuidando la relación.",
+     "lesson": "Se puede ser honesto y cuidar la relación a la vez.",
+     "life": "Cuando pienses «si lo digo, se rompe la relación», busca cómo decirlo de una forma que la cuide.",
+     "crossRef": "Conecta con la franqueza radical de Kim Scott."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa tus intenciones",
+     "text": "Antes de hablar."
+    },
+    {
+     "title": "Detecta el cambio de objetivo",
+     "text": "¿Quieres ganar o resolver?"
+    },
+    {
+     "title": "Rechaza la falsa elección",
+     "text": "Verdad y relación juntas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Uno mismo",
+     "text": "Lo único que controlas."
+    },
+    {
+     "title": "Objetivo",
+     "text": "Cambia bajo presión."
+    },
+    {
+     "title": "Elección",
+     "text": "No hay que elegir entre verdad y relación."
+    }
+   ],
+   "keyTerms": [
+    "falsa-eleccion",
+    "conversacion-crucial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Aprender a mirar",
+   "lede": "Para manejar una conversación crucial hay que notar cuándo se vuelve crucial y cuándo deja de ser segura. Cuando las personas se sienten inseguras, se alejan del diálogo de dos formas: el silencio, que oculta información (evitar, enmascarar, retirarse), y la violencia, que intenta imponer las propias ideas (controlar, etiquetar, atacar). También hay que observar el propio estilo bajo presión.",
+   "centralIdea": "Hay que notar cuándo una conversación deja de ser segura, lo que se ve en el silencio o la violencia, y observar también el propio comportamiento bajo presión.",
+   "simple": [
+    "Si un compañero deja de opinar en la reunión y solo dice «está bien», probablemente no se siente seguro. Si otro empieza a levantar la voz y a interrumpir, tampoco. Ambos son señales de que el diálogo se rompió.",
+    "El silencio y la agresión son señales."
+   ],
+   "rules": [
+    {
+     "label": "Silencio y violencia",
+     "text": "Silencio: enmascarar (decir solo una parte, sarcasmo), evitar (cambiar de tema), retirarse (salir de la conversación). Violencia: controlar (imponer, monopolizar), etiquetar (encasillar al otro), atacar (amenazar, menospreciar).",
+     "note": "Ambos indican que la persona no se siente segura."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ver el contenido y las condiciones",
+     "simple": "En una conversación crucial hay que atender a dos cosas a la vez: el contenido de lo que se habla y las condiciones en que se habla, es decir, si las personas se sienten seguras. Concentrarse solo en el contenido hace que no se note cuando la conversación se rompe.",
+     "lesson": "Atiende al contenido y a la seguridad al mismo tiempo.",
+     "life": "Mientras discutes un tema técnico, observa las caras y el tono de los demás. Si alguien se cierra, la discusión perdió seguridad.",
+     "crossRef": "Conecta con el capítulo 5."
+    },
+    {
+     "title": "Silencio",
+     "simple": "El silencio es cualquier forma de retener información del fondo común: enmascarar lo que se piensa con sarcasmo o medias verdades, evitar el tema o retirarse de la conversación. Es una señal de que la persona no se siente segura para hablar.",
+     "lesson": "El silencio oculta información que el grupo necesita.",
+     "life": "Si alguien responde con un «como quieras», no lo tomes como acuerdo: es una señal de que no se siente seguro para opinar.",
+     "crossRef": "Conecta con la ignorancia pluralista de Influence."
+    },
+    {
+     "title": "Violencia",
+     "simple": "La violencia, en este sentido, es cualquier intento de imponer las propias ideas: controlar la conversación, etiquetar al otro con calificativos o atacarlo. También indica que la persona no se siente segura y está forzando el resultado.",
+     "lesson": "Imponer, etiquetar o atacar indican que el diálogo se rompió.",
+     "life": "Si te descubres diciendo «tú siempre…» o interrumpiendo, estás pasando a la violencia. Detente y vuelve a la seguridad.",
+     "crossRef": "Conecta con la agresión desagradable de Radical Candor."
+    },
+    {
+     "title": "Observar el propio estilo",
+     "simple": "Cada persona tiende bajo presión a refugiarse en el silencio o en la violencia. Conocer el propio estilo permite detectar a tiempo cuándo se está alejando del diálogo y corregirse.",
+     "lesson": "Conoce tu reacción típica bajo presión.",
+     "life": "Pregúntate si bajo presión tiendes a callarte o a imponerte. Pide a alguien de confianza que te avise cuando lo hagas.",
+     "crossRef": "Conecta con el autoconocimiento de la ley 25."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Observa las condiciones",
+     "text": "Además del contenido."
+    },
+    {
+     "title": "Detecta el silencio",
+     "text": "«Como quieras» no es acuerdo."
+    },
+    {
+     "title": "Detecta la violencia",
+     "text": "Etiquetas, interrupciones, ataques."
+    },
+    {
+     "title": "Conoce tu estilo",
+     "text": "¿Callas o te impones?"
+    }
+   ],
+   "morals": [
+    {
+     "title": "Mirar",
+     "text": "Contenido y seguridad."
+    },
+    {
+     "title": "Silencio",
+     "text": "Oculta información."
+    },
+    {
+     "title": "Violencia",
+     "text": "Impone ideas."
+    },
+    {
+     "title": "Estilo",
+     "text": "Conoce tu reacción."
+    }
+   ],
+   "keyTerms": [
+    "silencio-y-violencia",
+    "conversacion-crucial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Hacer que sea seguro",
+   "lede": "Cuando una conversación deja de ser segura, hay que salir del contenido y restaurar la seguridad. La seguridad depende de dos condiciones: el propósito mutuo, que el otro crea que te importan sus objetivos, y el respeto mutuo, que se sienta respetado. Para restaurarlas, los autores proponen disculparse cuando corresponde, usar el contraste para aclarar malentendidos y crear un propósito mutuo cuando los objetivos parecen opuestos.",
+   "centralIdea": "La seguridad en una conversación depende del propósito mutuo y del respeto mutuo, y cuando se pierde hay que restaurarla antes de volver al tema.",
+   "simple": [
+    "Si un compañero se pone a la defensiva cuando le comentas un problema en su código, quizás cree que lo estás atacando. Antes de seguir con el tema, aclara: «no estoy diciendo que tu trabajo sea malo; quiero que el lanzamiento salga bien para los dos».",
+    "Primero la seguridad, después el tema."
+   ],
+   "rules": [
+    {
+     "label": "Las dos condiciones de la seguridad",
+     "text": "Propósito mutuo: la otra persona cree que te importan sus objetivos e intereses. Respeto mutuo: la otra persona cree que la respetas.",
+     "note": "Si falta alguna, la conversación no es segura."
+    },
+    {
+     "label": "Crear propósito mutuo",
+     "text": "1) Comprometerse a buscar un propósito mutuo. 2) Reconocer el propósito detrás de la estrategia de cada uno. 3) Inventar un propósito mutuo más amplio. 4) Generar nuevas estrategias juntos.",
+     "note": "Separa lo que cada uno pide de lo que de verdad quiere."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Salir del contenido",
+     "simple": "Cuando la seguridad se pierde, insistir en el tema solo empeora la situación. Hay que pausar el contenido, restaurar la seguridad y luego volver al tema. Es como apartarse de la discusión para arreglar la relación por un momento.",
+     "lesson": "Cuando se pierde la seguridad, primero hay que restaurarla.",
+     "life": "Si una discusión técnica se calienta, di: «parece que esto se está poniendo tenso; quiero asegurarme de que estamos buscando lo mismo».",
+     "crossRef": "Conecta con el capítulo 4."
+    },
+    {
+     "title": "Disculparse",
+     "simple": "Si cometiste un error que afectó al otro, una disculpa sincera restaura el respeto. No es aceptar toda la culpa, sino reconocer lo que hiciste mal.",
+     "lesson": "Una disculpa sincera restaura el respeto.",
+     "life": "Si interrumpiste o fuiste duro, discúlpate de inmediato y vuelve al tema con calma.",
+     "crossRef": "Conecta con la vulnerabilidad de Radical Candor."
+    },
+    {
+     "title": "El contraste",
+     "simple": "El contraste aclara un malentendido diciendo primero lo que no quieres decir y luego lo que sí. Por ejemplo: «no quiero decir que no valoro tu trabajo; quiero decir que este punto necesita revisión». Restaura la seguridad sin abandonar el mensaje.",
+     "lesson": "Decir lo que no quieres decir aclara lo que sí quieres decir.",
+     "life": "Antes de una crítica, usa el contraste: «no es que el diseño esté mal; es que necesitamos considerar la carga».",
+     "crossRef": "Conecta con el encuadre de Kahneman."
+    },
+    {
+     "title": "Propósito mutuo",
+     "simple": "Cuando los objetivos parecen opuestos, hay que buscar el propósito que hay detrás de lo que cada uno pide. A menudo los intereses de fondo son compatibles, y se puede inventar un objetivo más amplio que sirva a ambos.",
+     "lesson": "Detrás de posiciones opuestas suele haber intereses compatibles.",
+     "life": "Si producto quiere lanzar ya y tú quieres más pruebas, busca el propósito común: un lanzamiento que no dañe la confianza del cliente.",
+     "crossRef": "Conecta con los intereses de Getting to Yes."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pausa el contenido",
+     "text": "Cuando se pierde la seguridad."
+    },
+    {
+     "title": "Discúlpate si fallaste",
+     "text": "Restaura el respeto."
+    },
+    {
+     "title": "Usa el contraste",
+     "text": "Lo que no y lo que sí quieres decir."
+    },
+    {
+     "title": "Busca el propósito común",
+     "text": "Detrás de las posiciones."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Seguridad",
+     "text": "Primero restaurarla."
+    },
+    {
+     "title": "Disculpa",
+     "text": "Restaura el respeto."
+    },
+    {
+     "title": "Contraste",
+     "text": "Aclara malentendidos."
+    },
+    {
+     "title": "Propósito",
+     "text": "Intereses compatibles."
+    }
+   ],
+   "keyTerms": [
+    "proposito-y-respeto-mutuo",
+    "intereses-vs-posiciones"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Dominar mis historias",
+   "lede": "Las emociones no aparecen solas: vienen de las historias que nos contamos sobre lo que vemos. Los autores describen el camino a la acción: vemos y oímos algo, nos contamos una historia sobre ello, sentimos una emoción y actuamos. Como la historia está en medio, podemos cambiar la emoción cambiando la historia. Hay tres historias engañosas típicas: la de víctima, la de villano y la de impotente.",
+   "centralIdea": "Nuestras emociones vienen de las historias que nos contamos sobre los hechos, y podemos cambiarlas revisando esas historias, sobre todo las de víctima, villano e impotente.",
+   "simple": [
+    "Tu compañero no respondió tu mensaje en todo el día. Te cuentas que te está ignorando y te enojas. Pero quizás estaba en una reunión larga. El enojo vino de la historia, no del hecho.",
+    "La historia decide la emoción."
+   ],
+   "rules": [
+    {
+     "label": "El camino a la acción",
+     "text": "1) Ver y oír (los hechos). 2) Contarse una historia (interpretación). 3) Sentir (la emoción). 4) Actuar.",
+     "note": "Para cambiar la emoción, hay que revisar la historia."
+    },
+    {
+     "label": "Tres historias engañosas",
+     "text": "De víctima: «no es mi culpa». De villano: «es culpa del otro, que es malo o tonto». De impotente: «no hay nada que pueda hacer».",
+     "note": "Para contar una historia completa, pregunta tu parte, por qué una persona razonable haría eso y qué quieres de verdad."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Las historias producen las emociones",
+     "simple": "Entre lo que vemos y lo que sentimos hay una historia, una interpretación rápida que hacemos casi sin darnos cuenta. No son los hechos los que nos enojan, sino la historia que nos contamos sobre ellos.",
+     "lesson": "No te enoja el hecho, sino tu historia sobre él.",
+     "life": "Cuando sientas una emoción fuerte en el trabajo, pregúntate: ¿cuál es el hecho y cuál es mi interpretación?",
+     "crossRef": "Conecta con la falacia narrativa de Kahneman."
+    },
+    {
+     "title": "Separar hechos de historias",
+     "simple": "Los hechos son lo que se puede observar y verificar; las historias son las conclusiones que sacamos. Volver a los hechos permite revisar si la historia es correcta y calmar las emociones.",
+     "lesson": "Vuelve a los hechos para revisar tu historia.",
+     "life": "Antes de hablar con alguien que te molestó, escribe solo los hechos observables, sin adjetivos ni intenciones.",
+     "crossRef": "Conecta con el capítulo 7."
+    },
+    {
+     "title": "Víctima, villano e impotente",
+     "simple": "Las historias de víctima nos eximen de responsabilidad, las de villano demonizan al otro y las de impotente justifican no hacer nada. Son tentadoras porque nos hacen sentir bien, pero nos impiden resolver el problema.",
+     "lesson": "Las historias cómodas impiden resolver el problema.",
+     "life": "Si te descubres pensando «es un incompetente» o «no puedo hacer nada», revisa si es una historia de villano o de impotente.",
+     "crossRef": "Conecta con el sesgo de autoservicio."
+    },
+    {
+     "title": "Contar la historia completa",
+     "simple": "Para corregir las historias engañosas, hay que preguntarse qué parte del problema es propia, por qué una persona razonable y decente haría lo que hizo el otro, y qué se quiere realmente. Esto produce una historia más completa y emociones más útiles.",
+     "lesson": "Pregunta por qué alguien razonable haría eso.",
+     "life": "Cuando un compañero haga algo que te molesta, pregúntate por qué una persona razonable haría eso. A menudo hay una buena razón.",
+     "crossRef": "Conecta con la empatía táctica de Never Split the Difference."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Separa hecho e interpretación",
+     "text": "Ante emociones fuertes."
+    },
+    {
+     "title": "Escribe solo hechos",
+     "text": "Antes de hablar."
+    },
+    {
+     "title": "Detecta historias cómodas",
+     "text": "Víctima, villano, impotente."
+    },
+    {
+     "title": "Busca la razón del otro",
+     "text": "¿Por qué alguien razonable haría eso?"
+    }
+   ],
+   "morals": [
+    {
+     "title": "Historias",
+     "text": "Producen las emociones."
+    },
+    {
+     "title": "Hechos",
+     "text": "Permiten revisar la historia."
+    },
+    {
+     "title": "Cómodas",
+     "text": "Impiden resolver."
+    },
+    {
+     "title": "Completa",
+     "text": "Incluye tu parte y la razón del otro."
+    }
+   ],
+   "keyTerms": [
+    "camino-a-la-accion",
+    "falacia-narrativa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Expresar mi camino",
+   "lede": "Cuando hay que decir algo difícil, los autores proponen una secuencia para expresarlo de forma persuasiva sin ser agresivo: compartir los hechos, contar la propia historia o conclusión, preguntar por el punto de vista del otro, hablar con tono tentativo y animar a que el otro cuestione lo dicho. Esta secuencia permite ser franco y a la vez abierto, lo que mantiene la seguridad.",
+   "centralIdea": "Para decir algo difícil hay que empezar por los hechos, contar la propia conclusión con tono tentativo, pedir el punto de vista del otro y animarlo a cuestionarlo.",
+   "simple": [
+    "En lugar de decir «siempre entregas tarde», di: «las últimas tres entregas llegaron después de la fecha acordada (hecho). Me preocupa que no estemos estimando bien (tu historia). ¿Cómo lo ves tú?».",
+    "Hechos primero, opinión después, pregunta al final."
+   ],
+   "rules": [
+    {
+     "label": "Expresar el propio camino",
+     "text": "1) Compartir los hechos. 2) Contar la propia historia o conclusión. 3) Preguntar por el camino del otro. 4) Hablar de forma tentativa. 5) Animar a cuestionar lo dicho.",
+     "note": "Las tres primeras son qué decir; las dos últimas, cómo decirlo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Empezar por los hechos",
+     "simple": "Los hechos son la parte menos polémica y más persuasiva de lo que queremos decir. Empezar por ellos, en lugar de por conclusiones o acusaciones, reduce la defensa del otro y prepara el terreno para la conversación.",
+     "lesson": "Los hechos son el punto de partida menos polémico.",
+     "life": "Abre una conversación difícil describiendo lo que observaste, sin adjetivos ni conclusiones.",
+     "crossRef": "Conecta con el capítulo 6."
+    },
+    {
+     "title": "Contar la propia historia",
+     "simple": "Después de los hechos, hay que compartir la propia conclusión, aunque sea incómoda. Callarla no ayuda: el otro necesita saber qué piensas para poder responder. La clave es hacerlo con confianza pero sin imponerla.",
+     "lesson": "Comparte tu conclusión, aunque sea incómoda.",
+     "life": "Después de los hechos, di qué conclusión estás sacando: «me preocupa que…» o «empiezo a pensar que…».",
+     "crossRef": "Conecta con la franqueza radical."
+    },
+    {
+     "title": "Hablar de forma tentativa",
+     "simple": "Presentar la propia historia como una opinión y no como un hecho, con frases como «me parece» o «empiezo a pensar», invita al otro a responder sin ponerse a la defensiva. No es debilidad: es reconocer que uno puede estar equivocado.",
+     "lesson": "El tono tentativo invita al diálogo.",
+     "life": "Cambia «estás equivocado» por «quizás me estoy perdiendo algo, pero me parece que…».",
+     "crossRef": "Conecta con la mentalidad abierta de Noise."
+    },
+    {
+     "title": "Pedir y animar a cuestionar",
+     "simple": "Después de compartir la propia visión, hay que pedir sinceramente la del otro y animarlo a cuestionar lo dicho. Esto muestra que se busca la verdad y no ganar la discusión, y suele revelar información que faltaba.",
+     "lesson": "Pedir que te cuestionen muestra que buscas la verdad.",
+     "life": "Termina tu planteamiento con «¿qué me estoy perdiendo?» o «¿lo ves distinto?», y escucha de verdad la respuesta.",
+     "crossRef": "Conecta con el capítulo 8."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Abre con hechos",
+     "text": "Sin adjetivos."
+    },
+    {
+     "title": "Di tu conclusión",
+     "text": "No la calles."
+    },
+    {
+     "title": "Usa tono tentativo",
+     "text": "Me parece, empiezo a pensar."
+    },
+    {
+     "title": "Pide que te cuestionen",
+     "text": "¿Qué me estoy perdiendo?"
+    }
+   ],
+   "morals": [
+    {
+     "title": "Hechos",
+     "text": "El punto de partida."
+    },
+    {
+     "title": "Historia",
+     "text": "Compártela."
+    },
+    {
+     "title": "Tentativo",
+     "text": "Invita al diálogo."
+    },
+    {
+     "title": "Cuestionar",
+     "text": "Busca la verdad."
+    }
+   ],
+   "keyTerms": [
+    "camino-a-la-accion",
+    "conversacion-crucial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Explorar el camino del otro",
+   "lede": "Cuando el otro se cierra en el silencio o pasa a la violencia, hay que ayudarlo a expresar su camino. Los autores proponen cuatro herramientas de escucha: preguntar, reflejar sus emociones, parafrasear lo que dijo y, si sigue sin abrirse, proponer una hipótesis de lo que podría estar pensando. Y cuando llega el momento de responder, recomiendan acordar donde se coincide, construir sobre lo dicho y comparar las diferencias, en lugar de discutir cada desacuerdo.",
+   "centralIdea": "Para que el otro se abra hay que preguntar, reflejar, parafrasear y proponer hipótesis, y al responder hay que acordar, construir y comparar en lugar de discutir.",
+   "simple": [
+    "Si un miembro del equipo responde con monosílabos después de una decisión, pregúntale qué piensa; si sigue cerrado, refleja lo que ves («pareces molesto con el cambio»); si responde, repite con tus palabras lo que dijo para confirmar que entendiste.",
+    "Escuchar también es una técnica."
+   ],
+   "rules": [
+    {
+     "label": "Herramientas para escuchar",
+     "text": "1) Preguntar: invitar a que hable. 2) Reflejar: señalar la emoción que se percibe. 3) Parafrasear: repetir con tus palabras lo que dijo. 4) Proponer: ofrecer una hipótesis de lo que podría pensar, si no se abre.",
+     "note": "Se usan de menos a más, según qué tan cerrada esté la persona."
+    },
+    {
+     "label": "Cómo responder",
+     "text": "Acordar: empezar por lo que se comparte. Construir: si falta algo, agregarlo. Comparar: si hay diferencias, compararlas sin decir que el otro está equivocado.",
+     "note": "La mayoría de los desacuerdos son menores de lo que parecen."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Preguntar",
+     "simple": "La forma más simple de que el otro comparta su visión es preguntarle con interés genuino. Muchas veces basta con una pregunta sincera para que la persona se abra.",
+     "lesson": "A veces basta con preguntar de verdad.",
+     "life": "Cuando alguien parezca incómodo con una decisión, pregúntale directamente qué piensa.",
+     "crossRef": "Conecta con las preguntas calibradas."
+    },
+    {
+     "title": "Reflejar y parafrasear",
+     "simple": "Reflejar es señalar con calma la emoción que se percibe en el otro, para invitarlo a hablar de ella. Parafrasear es repetir con las propias palabras lo que dijo, lo que demuestra que se escuchó y ayuda a corregir malentendidos.",
+     "lesson": "Reflejar y parafrasear demuestran que escuchas.",
+     "life": "Después de que alguien explique su punto, resume: «entonces lo que te preocupa es…». Si te corrige, mejor.",
+     "crossRef": "Conecta con la escucha activa y el etiquetado."
+    },
+    {
+     "title": "Proponer una hipótesis",
+     "simple": "Si la persona sigue sin abrirse, se puede proponer una hipótesis sobre lo que podría estar pensando o sintiendo. Hacerlo con tono tentativo le da una puerta para corregir o confirmar.",
+     "lesson": "Una hipótesis tentativa abre la puerta a quien no habla.",
+     "life": "Si alguien no dice nada, prueba: «¿puede ser que sientas que no se tuvo en cuenta tu opinión?».",
+     "crossRef": "Conecta con el etiquetado de Never Split the Difference."
+    },
+    {
+     "title": "Acordar, construir y comparar",
+     "simple": "Al responder, conviene empezar por lo que se comparte, agregar lo que falta y comparar las diferencias sin declarar al otro equivocado. Muchas discusiones convierten pequeñas diferencias en grandes desacuerdos por no reconocer lo que ya se comparte.",
+     "lesson": "Empieza por el acuerdo; la diferencia suele ser menor.",
+     "life": "En una revisión de diseño, di primero en qué estás de acuerdo y luego qué agregarías o verías distinto.",
+     "crossRef": "Conecta con Getting to Yes."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta de verdad",
+     "text": "Con interés genuino."
+    },
+    {
+     "title": "Refleja y parafrasea",
+     "text": "Demuestra que escuchas."
+    },
+    {
+     "title": "Propón hipótesis",
+     "text": "Si no se abre."
+    },
+    {
+     "title": "Acuerda primero",
+     "text": "Luego construye y compara."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Preguntar",
+     "text": "A veces basta."
+    },
+    {
+     "title": "Reflejar",
+     "text": "Muestra que escuchas."
+    },
+    {
+     "title": "Hipótesis",
+     "text": "Abre la puerta."
+    },
+    {
+     "title": "Acuerdo",
+     "text": "Las diferencias son menores."
+    }
+   ],
+   "keyTerms": [
+    "escucha-activa",
+    "etiquetado"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Pasar a la acción",
+   "lede": "El diálogo no es una decisión. Después de llenar el fondo común de significado, hay que convertirlo en acción, y muchas conversaciones fracasan en este paso porque no queda claro cómo se decidirá ni quién hará qué. Los autores recomiendan acordar el método de decisión (orden, consulta, votación o consenso) y terminar con un plan claro: quién hace qué, para cuándo y cómo se hará el seguimiento.",
+   "centralIdea": "El diálogo debe terminar en acción: acordar cómo se decidirá y cerrar con quién hace qué, para cuándo y cómo se hará el seguimiento.",
+   "simple": [
+    "Una reunión donde todos opinaron bien pero nadie sabe qué se decidió ni quién hace qué es una reunión perdida. Al final hay que dejar claro: qué se decidió, quién lo hará, cuándo y cómo sabremos que se hizo.",
+    "Sin acción, el diálogo no sirve."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro métodos de decisión",
+     "text": "Orden: decide alguien sin consultar. Consulta: alguien decide después de escuchar a otros. Votación: decide la mayoría. Consenso: todos deben estar de acuerdo.",
+     "note": "Hay que acordar el método antes de decidir."
+    },
+    {
+     "label": "Cerrar con un plan",
+     "text": "Quién hará qué, para cuándo, y cómo se hará el seguimiento.",
+     "note": "Escríbelo y compártelo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El diálogo no es decisión",
+     "simple": "Compartir ideas no es lo mismo que decidir. Si no se aclara cómo se tomará la decisión, las personas pueden salir con expectativas distintas: unos creen que se decidió y otros que solo se habló.",
+     "lesson": "Aclara cuándo se habla y cuándo se decide.",
+     "life": "Al final de una discusión, di: «hasta aquí opinamos; ahora decidamos cómo vamos a decidir».",
+     "crossRef": "Conecta con separar debate y decisión de Radical Candor."
+    },
+    {
+     "title": "Elegir el método de decisión",
+     "simple": "Cada método tiene su lugar: la orden para decisiones simples o urgentes, la consulta para decisiones donde hace falta información de otros, la votación cuando hay muchas opciones buenas y el consenso para decisiones muy importantes donde hace falta el compromiso de todos.",
+     "lesson": "Elige el método de decisión según la situación.",
+     "life": "Para decisiones técnicas importantes del equipo, usa la consulta: escucha a todos y luego decide tú o el responsable.",
+     "crossRef": "Conecta con el modelo de decisión de Grove."
+    },
+    {
+     "title": "Quién hace qué y para cuándo",
+     "simple": "Las decisiones solo se cumplen si se asignan con claridad: una persona responsable por tarea, una fecha concreta y una forma de seguimiento. Asignar algo a «todos» equivale a no asignarlo.",
+     "lesson": "Lo que es de todos no es de nadie.",
+     "life": "Al cerrar cada reunión, revisa que cada acción tenga un nombre y una fecha.",
+     "crossRef": "Conecta con la falta de responsabilidad de Five Dysfunctions."
+    },
+    {
+     "title": "Seguimiento",
+     "simple": "Acordar cómo se hará el seguimiento, por ejemplo una fecha de revisión, aumenta la probabilidad de que las acciones se cumplan. Y cuando alguien incumple, hay que tener la conversación sobre el compromiso, no dejarlo pasar.",
+     "lesson": "Sin seguimiento, los acuerdos se olvidan.",
+     "life": "Comparte por escrito los acuerdos de cada reunión y revisa su avance en la siguiente.",
+     "crossRef": "Conecta con la responsabilidad de Accelerate."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Separa hablar y decidir",
+     "text": "Anuncia el paso."
+    },
+    {
+     "title": "Acuerda el método",
+     "text": "Orden, consulta, votación o consenso."
+    },
+    {
+     "title": "Un nombre y una fecha",
+     "text": "Por cada acción."
+    },
+    {
+     "title": "Haz seguimiento",
+     "text": "Acuerdos por escrito."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Decisión",
+     "text": "El diálogo no decide solo."
+    },
+    {
+     "title": "Método",
+     "text": "Según la situación."
+    },
+    {
+     "title": "Responsable",
+     "text": "Lo de todos es de nadie."
+    },
+    {
+     "title": "Seguimiento",
+     "text": "Sin él, se olvida."
+    }
+   ],
+   "keyTerms": [
+    "fondo-comun-de-significado",
+    "modelo-de-decision-en-tres-etapas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Juntarlo todo y casos difíciles",
+   "lede": "Los autores reúnen todas las herramientas en un modelo y las aplican a situaciones difíciles. Recuerdan que no hace falta dominarlas todas a la vez: basta con empezar por notar cuándo una conversación se vuelve crucial y cuándo deja de ser segura. Luego abordan casos complejos como hablar de temas muy sensibles, responder cuando alguien no cumple sus compromisos o cuando el otro no quiere dialogar, y cómo mantener el diálogo con personas que tienen más poder.",
+   "centralIdea": "Las herramientas del diálogo se aprenden poco a poco, empezando por notar cuándo la conversación se vuelve crucial y cuándo pierde seguridad, y se aplican incluso a los casos más difíciles.",
+   "simple": [
+    "No hace falta recordar todas las técnicas en medio de una discusión. Basta con notar «esto se está poniendo tenso» y preguntarse «¿qué quiero de verdad?». Ese solo paso cambia muchas conversaciones.",
+    "Empieza por notar."
+   ],
+   "rules": [
+    {
+     "label": "Resumen de las herramientas",
+     "text": "1) Empezar por el corazón. 2) Aprender a mirar. 3) Hacer que sea seguro. 4) Dominar mis historias. 5) Expresar mi camino. 6) Explorar el camino del otro. 7) Pasar a la acción.",
+     "note": "Las dos más importantes para empezar: notar cuándo es crucial y cuándo deja de ser seguro."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Empezar por notar",
+     "simple": "La habilidad más importante es darse cuenta de que una conversación se volvió crucial y de que se está perdiendo la seguridad. Sin ese primer paso, ninguna otra herramienta se activa.",
+     "lesson": "Notar es el primer paso de todo.",
+     "life": "Elige una señal personal, como sentir calor en la cara, que te avise de que una conversación se volvió crucial.",
+     "crossRef": "Conecta con el capítulo 4."
+    },
+    {
+     "title": "Hablar de lo sensible",
+     "simple": "Algunos temas, como la higiene personal, el comportamiento en el equipo o los problemas personales que afectan el trabajo, son especialmente difíciles. Las mismas herramientas funcionan: empezar por la seguridad, los hechos y el propósito mutuo.",
+     "lesson": "Lo sensible también se puede hablar con las mismas herramientas.",
+     "life": "Si tienes que hablar de un tema delicado con alguien del equipo, empieza aclarando que quieres ayudarlo y que es una conversación privada.",
+     "crossRef": "Conecta con el capítulo 5."
+    },
+    {
+     "title": "Compromisos incumplidos",
+     "simple": "Cuando alguien no cumple lo que prometió, hay que hablar del incumplimiento empezando por los hechos y explorando las causas, sin asumir mala intención. Ignorarlo enseña que los compromisos no importan.",
+     "lesson": "Los compromisos incumplidos se hablan, no se ignoran.",
+     "life": "Si alguien incumple una fecha acordada, conversa con él: «acordamos el viernes y no llegó; ¿qué pasó?».",
+     "crossRef": "Conecta con la responsabilidad de Five Dysfunctions."
+    },
+    {
+     "title": "Hablar con quien tiene más poder",
+     "simple": "Las conversaciones con jefes o personas con más poder parecen más arriesgadas, pero las herramientas funcionan igual: propósito mutuo, respeto, hechos y tono tentativo. Mostrar que buscas el mismo objetivo que el otro reduce el riesgo.",
+     "lesson": "Con quien tiene poder, el propósito mutuo protege.",
+     "life": "Si tienes que decirle a tu jefe que un plan no funcionará, empieza por el objetivo que ambos comparten y luego presenta los hechos.",
+     "crossRef": "Conecta con mantenerse alineado de Staff Engineer."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Define tu señal",
+     "text": "Que te avise de lo crucial."
+    },
+    {
+     "title": "Aborda lo sensible",
+     "text": "Con seguridad y propósito."
+    },
+    {
+     "title": "Habla de los incumplimientos",
+     "text": "Sin asumir mala intención."
+    },
+    {
+     "title": "Empieza por el objetivo común",
+     "text": "Con quien tiene más poder."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Notar",
+     "text": "El primer paso."
+    },
+    {
+     "title": "Sensible",
+     "text": "Mismas herramientas."
+    },
+    {
+     "title": "Compromisos",
+     "text": "Se hablan."
+    },
+    {
+     "title": "Poder",
+     "text": "El propósito común protege."
+    }
+   ],
+   "keyTerms": [
+    "conversacion-crucial",
+    "proposito-y-respeto-mutuo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Cambiar tu vida: convertir las ideas en hábitos",
+   "lede": "Leer sobre el diálogo no basta: hay que practicarlo hasta que se vuelva un hábito. Los autores recomiendan practicar primero en conversaciones de bajo riesgo, enfocarse en una herramienta a la vez, buscar a alguien que dé retroalimentación y preparar con anticipación las conversaciones importantes. Con práctica, el diálogo deja de ser una técnica y se vuelve una forma natural de relacionarse, en el trabajo y en la vida.",
+   "centralIdea": "El diálogo se aprende practicando una herramienta a la vez, empezando por conversaciones de bajo riesgo y preparando las importantes, hasta que se vuelve un hábito.",
+   "simple": [
+    "Nadie aprende a manejar conversaciones difíciles leyendo un libro. Practica una técnica, como empezar por los hechos, en conversaciones sencillas esta semana, y cuando te salga natural, agrega otra.",
+    "Practicar convierte la técnica en hábito."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Practicar en lo pequeño",
+     "simple": "Es más fácil aprender las herramientas en conversaciones de bajo riesgo, donde los errores cuestan poco. Cuando se vuelven naturales, se pueden usar en las conversaciones importantes.",
+     "lesson": "Practica en lo pequeño para estar listo en lo grande.",
+     "life": "Esta semana, usa el tono tentativo y el empezar por hechos en conversaciones cotidianas del equipo.",
+     "crossRef": "Conecta con los objetivos próximos de Rumelt."
+    },
+    {
+     "title": "Una herramienta a la vez",
+     "simple": "Intentar aplicar todas las herramientas a la vez es abrumador. Es mejor enfocarse en una durante un tiempo, dominarla y luego pasar a la siguiente.",
+     "lesson": "Domina una herramienta antes de pasar a otra.",
+     "life": "Elige una herramienta del libro para practicar durante un mes y anota cada vez que la uses.",
+     "crossRef": "Conecta con las prácticas de Accelerate."
+    },
+    {
+     "title": "Preparar las conversaciones importantes",
+     "simple": "Las conversaciones cruciales que se pueden anticipar conviene prepararlas: aclarar qué se quiere, cuáles son los hechos, qué historia uno se está contando y cómo se creará seguridad.",
+     "lesson": "Lo importante se prepara.",
+     "life": "Antes de una conversación difícil, escribe en una hoja: qué quiero, cuáles son los hechos y cómo voy a empezar.",
+     "crossRef": "Conecta con la preparación de Never Split the Difference."
+    },
+    {
+     "title": "Del trabajo a la vida",
+     "simple": "Las herramientas del diálogo sirven en el trabajo y también en la familia, la pareja y la comunidad. Con práctica, dejan de ser técnicas y se vuelven una forma de relacionarse con los demás.",
+     "lesson": "El diálogo mejora todas las relaciones.",
+     "life": "Prueba las herramientas también en conversaciones familiares difíciles. Verás que funcionan igual.",
+     "crossRef": "Cierra el nivel 10 y la especialización."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Practica en lo cotidiano",
+     "text": "Conversaciones de bajo riesgo."
+    },
+    {
+     "title": "Una herramienta al mes",
+     "text": "Y anota su uso."
+    },
+    {
+     "title": "Prepara lo importante",
+     "text": "Por escrito."
+    },
+    {
+     "title": "Llévalo a tu vida",
+     "text": "No solo al trabajo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Práctica",
+     "text": "Lo pequeño prepara lo grande."
+    },
+    {
+     "title": "Foco",
+     "text": "Una herramienta a la vez."
+    },
+    {
+     "title": "Preparación",
+     "text": "Lo importante se prepara."
+    },
+    {
+     "title": "Vida",
+     "text": "El diálogo mejora todo."
+    }
+   ],
+   "keyTerms": [
+    "conversacion-crucial",
+    "fondo-comun-de-significado"
+   ],
+   "exercises": []
+  }
+ ]
+}
