@@ -1,0 +1,697 @@
+{
+ "title": "Radical Candor",
+ "titleEs": "Franqueza radical",
+ "author": "Kim Scott",
+ "year": 2017,
+ "level": 10,
+ "order": 35,
+ "intro": "Propone una forma de liderar que combina preocuparte personalmente por la gente y desafiarla directamente. Explica cómo dar y pedir retroalimentación, cómo construir relaciones de confianza y cómo organizar el trabajo del equipo.",
+ "whyItMatters": "La retroalimentación es el juego repetido más importante de un líder. Este libro da el marco para hacerlo bien sin caer en la agresividad ni en la falsa amabilidad.",
+ "slug": "radical-candor",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Construir relaciones de franqueza radical",
+   "lede": "Kim Scott propone un marco para la relación entre jefe y equipo basado en dos dimensiones: preocuparse personalmente por cada persona y desafiarla directamente. Cuando se combinan ambas, se logra la franqueza radical. Si falta el desafío, se cae en la empatía ruinosa; si falta la preocupación, en la agresión desagradable; si faltan ambas, en la falsedad manipuladora. La mayoría de los gerentes falla por empatía ruinosa: por no querer herir, no dicen lo que hace falta.",
+   "centralIdea": "La franqueza radical combina preocuparse personalmente por la gente y desafiarla directamente; sin ambas, se cae en la empatía ruinosa, la agresión o la falsedad.",
+   "simple": [
+    "Si un compañero va a presentar a la dirección con un error grave en sus diapositivas y no le dices nada por no incomodarlo, no lo estás cuidando: lo estás dejando fallar. Decírselo con respeto, antes de la reunión, es cuidarlo de verdad.",
+    "Ser claro es una forma de ser amable."
+   ],
+   "rules": [
+    {
+     "label": "Los cuatro cuadrantes",
+     "text": "Franqueza radical: preocupación personal y desafío directo. Agresión desagradable: desafío sin preocupación. Empatía ruinosa: preocupación sin desafío. Falsedad manipuladora: ni preocupación ni desafío.",
+     "note": "La empatía ruinosa es el error más común de los gerentes."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Preocuparse personalmente",
+     "simple": "Preocuparse personalmente significa ver a cada persona como un ser humano completo, con una vida y metas más allá del trabajo, y construir una relación de confianza. No es ser amigo de todos, sino interesarse de verdad por la persona.",
+     "lesson": "La relación de confianza es la base para poder ser franco.",
+     "life": "Dedica tiempo a conocer las metas y la situación de cada persona de tu equipo, no solo su trabajo.",
+     "crossRef": "Conecta con Supercommunicators."
+    },
+    {
+     "title": "Desafiar directamente",
+     "simple": "Desafiar directamente significa decir lo que no está bien, dar retroalimentación crítica, tomar decisiones difíciles y exigir buen trabajo. Es incómodo, pero es lo que permite a las personas crecer y al equipo rendir.",
+     "lesson": "Decir lo que no está bien es parte de cuidar a alguien.",
+     "life": "Si algo del trabajo de alguien no cumple el estándar, díselo pronto y con claridad, no lo dejes pasar.",
+     "crossRef": "Conecta con la evaluación de desempeño de Grove."
+    },
+    {
+     "title": "Empatía ruinosa",
+     "simple": "La empatía ruinosa ocurre cuando se cuida a la persona pero no se le dice la verdad, por miedo a herirla. Parece amable, pero deja a la persona sin saber qué mejorar, y a menudo termina en un despido que la sorprende.",
+     "lesson": "Callar por no herir termina haciendo más daño.",
+     "life": "Si te descubres suavizando tanto una crítica que la persona no la entiende, estás en empatía ruinosa. Sé claro.",
+     "crossRef": "Conecta con la ausencia de conflicto de Five Dysfunctions."
+    },
+    {
+     "title": "Agresión y falsedad",
+     "simple": "La agresión desagradable es decir la verdad sin cuidado, lo que hiere y genera resentimiento. La falsedad manipuladora es no cuidar ni desafiar: elogiar sin sinceridad o criticar a espaldas. Ambas destruyen la confianza.",
+     "lesson": "Sin cuidado la franqueza hiere; sin ambas, se vuelve manipulación.",
+     "life": "Nunca critiques a alguien a sus espaldas. Si tienes algo que decir, díselo a la persona.",
+     "crossRef": "Conecta con la ley 12 de Greene y su límite ético."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Conoce a cada persona",
+     "text": "Más allá del trabajo."
+    },
+    {
+     "title": "Di lo que no está bien",
+     "text": "Pronto y con claridad."
+    },
+    {
+     "title": "Detecta la empatía ruinosa",
+     "text": "No suavices hasta borrar el mensaje."
+    },
+    {
+     "title": "Nunca a espaldas",
+     "text": "Habla con la persona."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cuidar",
+     "text": "La base de la franqueza."
+    },
+    {
+     "title": "Desafiar",
+     "text": "Parte de cuidar."
+    },
+    {
+     "title": "Ruinosa",
+     "text": "Callar daña."
+    },
+    {
+     "title": "Agresión",
+     "text": "Sin cuidado, hiere."
+    }
+   ],
+   "keyTerms": [
+    "franqueza-radical",
+    "retroalimentacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Pedir, dar y fomentar la retroalimentación",
+   "lede": "La retroalimentación, que Scott llama guía, es el centro del trabajo del jefe. El orden importa: primero hay que pedir retroalimentación, para demostrar que uno la acepta; luego darla, tanto elogios como críticas; y finalmente fomentar que el equipo se la dé entre sí. Scott ofrece técnicas concretas para cada paso y recomienda que la guía sea humilde, inmediata, en persona, en privado para criticar y en público para elogiar, y sin atacar la personalidad.",
+   "centralIdea": "Un buen jefe primero pide retroalimentación, luego la da con humildad e inmediatez, y finalmente fomenta que el equipo se la dé entre sí.",
+   "simple": [
+    "Si nunca le pides a tu equipo que te diga qué haces mal, cuando tú les critiques sentirán que es injusto. Si primero pides y aceptas sus críticas, ellos aceptarán las tuyas.",
+    "Primero pide, después da."
+   ],
+   "rules": [
+    {
+     "label": "Cómo dar buena guía",
+     "text": "Humilde: puedes estar equivocado. Útil: ayuda a mejorar. Inmediata: cerca del momento. En persona: no por escrito si se puede evitar. Elogio en público, crítica en privado. Sobre el trabajo, no sobre la personalidad.",
+     "note": "Lo que importa es cómo lo recibe la otra persona, no solo lo que dices."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pedir primero",
+     "simple": "Antes de criticar, el jefe debe pedir críticas sobre su propio trabajo y aceptarlas bien. Esto demuestra que la retroalimentación va en ambos sentidos, construye confianza y enseña al jefe cómo se siente recibirla.",
+     "lesson": "Pide críticas antes de darlas.",
+     "life": "En tu próximo uno a uno, pregunta: «¿Qué podría hacer o dejar de hacer para que sea más fácil trabajar conmigo?» y espera la respuesta en silencio.",
+     "crossRef": "Conecta con la vulnerabilidad de Five Dysfunctions."
+    },
+    {
+     "title": "Recibir bien la crítica",
+     "simple": "Cuando alguien te critica, hay que escuchar para entender, no para defenderse, agradecer y actuar sobre lo que se dijo. Si reaccionas mal, la gente dejará de decirte la verdad.",
+     "lesson": "Cómo recibes una crítica decide si te dirán la próxima.",
+     "life": "Cuando alguien te critique, di «gracias, cuéntame más» antes de explicar nada. Luego muestra qué cambiaste.",
+     "crossRef": "Conecta con la mentalidad abierta de Noise."
+    },
+    {
+     "title": "Dar elogios y críticas",
+     "simple": "El elogio debe ser específico y sincero, no genérico. La crítica debe ser clara, inmediata y sobre el trabajo, no sobre la persona. Ambos ayudan a crecer: el elogio muestra qué repetir y la crítica qué cambiar.",
+     "lesson": "El elogio específico y la crítica clara ayudan a crecer.",
+     "life": "En lugar de «buen trabajo», di «el diagrama de tu documento hizo que todos entendieran la propuesta en cinco minutos».",
+     "crossRef": "Conecta con el refuerzo de conductas."
+    },
+    {
+     "title": "Fomentar la guía entre pares",
+     "simple": "El objetivo final es que el equipo se dé retroalimentación entre sí, sin depender del jefe. El jefe no debe mediar en cada conflicto, sino enseñar al equipo a hablar directamente.",
+     "lesson": "Un buen equipo se da retroalimentación sin el jefe.",
+     "life": "Cuando alguien se queje de un compañero contigo, pregúntale si ya se lo dijo a él y ayúdale a preparar esa conversación.",
+     "crossRef": "Conecta con Crucial Conversations."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pide críticas",
+     "text": "Y espera la respuesta."
+    },
+    {
+     "title": "Recibe bien",
+     "text": "Agradece y actúa."
+    },
+    {
+     "title": "Sé específico",
+     "text": "En elogios y críticas."
+    },
+    {
+     "title": "No medies todo",
+     "text": "Enseña a hablar directo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Pedir",
+     "text": "Antes de dar."
+    },
+    {
+     "title": "Recibir",
+     "text": "Decide si te dirán más."
+    },
+    {
+     "title": "Específico",
+     "text": "Elogio y crítica claros."
+    },
+    {
+     "title": "Pares",
+     "text": "El equipo se guía solo."
+    }
+   ],
+   "keyTerms": [
+    "franqueza-radical",
+    "retroalimentacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Entender qué motiva a cada persona",
+   "lede": "No todas las personas quieren crecer de la misma forma. Scott distingue dos trayectorias: las «superestrellas», que buscan un crecimiento rápido y nuevos desafíos, y las «estrellas de rock», que buscan estabilidad y excelencia en lo que hacen. Ambas son valiosas y un equipo necesita las dos. El error es tratar a todos igual o pensar que todos deben querer ascender. El jefe debe entender la trayectoria de cada persona y gestionar su crecimiento en consecuencia.",
+   "centralIdea": "Cada persona tiene su propia trayectoria de crecimiento, rápida o estable, y un buen jefe la entiende y la gestiona sin suponer que todos quieren ascender.",
+   "simple": [
+    "Un desarrollador quiere liderar un equipo en dos años; otro quiere ser el mejor experto en la base de datos y no le interesa gestionar. Ambos son valiosos, pero necesitan oportunidades distintas.",
+    "No todos quieren lo mismo."
+   ],
+   "rules": [
+    {
+     "label": "Dos trayectorias de crecimiento",
+     "text": "Superestrellas: crecimiento rápido, buscan nuevos desafíos y oportunidades. Estrellas de rock: crecimiento gradual, buscan estabilidad y excelencia en su rol.",
+     "note": "Las trayectorias cambian con la vida de las personas; no son etiquetas permanentes."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Superestrellas",
+     "simple": "Las personas en una trayectoria de crecimiento rápido buscan nuevos desafíos y responsabilidades. Para retenerlas, hay que darles oportunidades de crecer, aunque eso signifique que pronto se vayan a otro rol.",
+     "lesson": "A quien crece rápido hay que darle nuevos desafíos.",
+     "life": "Si alguien de tu equipo está aprendiendo muy rápido, dale un proyecto que lo exija más, aunque implique que dejará tu equipo antes.",
+     "crossRef": "Conecta con la autorrealización de Grove."
+    },
+    {
+     "title": "Estrellas de rock",
+     "simple": "Las personas en una trayectoria estable quieren hacer muy bien lo que hacen y valoran la estabilidad. Son la base del equipo. El error es presionarlas para ascender o no reconocerlas porque no buscan crecer en jerarquía.",
+     "lesson": "Quien busca estabilidad y excelencia también merece reconocimiento.",
+     "life": "Reconoce y recompensa a tus expertos estables. No los obligues a gestionar para crecer en compensación.",
+     "crossRef": "Conecta con el principio de Peter de Grove."
+    },
+    {
+     "title": "Las trayectorias cambian",
+     "simple": "La trayectoria de una persona no es fija: depende de su momento de vida. Alguien puede querer crecer rápido en una etapa y buscar estabilidad en otra, por ejemplo al tener hijos. No hay que etiquetar a las personas para siempre.",
+     "lesson": "Lo que alguien quiere cambia con su vida.",
+     "life": "Pregunta a cada persona, al menos una vez al año, qué quiere de su carrera en este momento.",
+     "crossRef": "Conecta con el capítulo 7."
+    },
+    {
+     "title": "Conocer los sueños",
+     "simple": "Para gestionar el crecimiento, hay que conocer las metas de vida de cada persona, no solo las laborales. Conversaciones sobre su historia, sus sueños y su plan ayudan a conectar su trabajo con lo que quieren lograr.",
+     "lesson": "Conectar el trabajo con los sueños motiva.",
+     "life": "Ten una conversación de carrera con cada persona: dónde está, qué quiere lograr y cómo su trabajo actual le ayuda.",
+     "crossRef": "Conecta con las conversaciones de carrera del capítulo 7."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Identifica trayectorias",
+     "text": "Rápida o estable."
+    },
+    {
+     "title": "Desafía a los que crecen",
+     "text": "Aunque se vayan."
+    },
+    {
+     "title": "Reconoce a los estables",
+     "text": "Sin obligarlos a gestionar."
+    },
+    {
+     "title": "Pregunta cada año",
+     "text": "Qué quieren ahora."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Superestrellas",
+     "text": "Necesitan desafíos."
+    },
+    {
+     "title": "Rock",
+     "text": "Necesitan reconocimiento."
+    },
+    {
+     "title": "Cambio",
+     "text": "Las trayectorias varían."
+    },
+    {
+     "title": "Sueños",
+     "text": "Conectan trabajo y vida."
+    }
+   ],
+   "keyTerms": [
+    "trayectorias-de-crecimiento",
+    "franqueza-radical"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Lograr resultados en colaboración",
+   "lede": "El jefe no logra resultados imponiendo decisiones, sino guiando un proceso colaborativo. Scott propone la «rueda para hacer las cosas»: escuchar, aclarar, debatir, decidir, persuadir, ejecutar y aprender. Cada paso tiene su propósito, y saltarse alguno lleva a malas decisiones o a falta de compromiso. Un punto clave es separar el debate de la decisión, y que las decisiones las tome quien está más cerca de los hechos.",
+   "centralIdea": "Los resultados se logran con un proceso colaborativo de escuchar, aclarar, debatir, decidir, persuadir, ejecutar y aprender, donde decide quien está más cerca de los hechos.",
+   "simple": [
+    "Si impones una decisión sin escuchar a tu equipo, quizás decidas mal y nadie se comprometa. Si escuchas, aclaras las ideas, las debaten, alguien decide, convences a los demás y luego ejecutan y aprenden, el resultado es mejor.",
+    "La colaboración tiene pasos."
+   ],
+   "rules": [
+    {
+     "label": "La rueda para hacer las cosas",
+     "text": "1) Escuchar: crear espacio para que surjan ideas. 2) Aclarar: ayudar a que las ideas se entiendan. 3) Debatir: discutir las ideas a fondo. 4) Decidir: tomar una decisión, idealmente quien está cerca de los hechos. 5) Persuadir: convencer a quienes deben ejecutar. 6) Ejecutar: hacerlo. 7) Aprender: revisar los resultados y volver a empezar.",
+     "note": "Saltarse pasos cuesta caro."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Escuchar y aclarar",
+     "simple": "Las buenas ideas a menudo empiezan confusas. El jefe debe crear espacio para que la gente comparta sus ideas sin miedo y ayudar a aclararlas, en lugar de descartarlas porque no están bien formuladas.",
+     "lesson": "Las ideas necesitan espacio y ayuda para aclararse.",
+     "life": "Cuando alguien proponga algo confuso, pregunta «¿qué problema quieres resolver?» antes de opinar sobre la solución.",
+     "crossRef": "Conecta con la ley de Conway y el pensar primero en el problema."
+    },
+    {
+     "title": "Separar debate y decisión",
+     "simple": "El debate y la decisión son momentos distintos. Debatir permite explorar a fondo sin presión; decidir requiere cerrar. Mezclarlos hace que se decida antes de explorar o que se debata sin fin.",
+     "lesson": "Debatir y decidir son momentos distintos.",
+     "life": "En una reunión, anuncia cuándo termina el debate y empieza la decisión. Así nadie confunde una opinión con una decisión.",
+     "crossRef": "Conecta con el modelo de decisión de Grove."
+    },
+    {
+     "title": "Decide quien está cerca de los hechos",
+     "simple": "Las decisiones deben tomarse lo más cerca posible de quienes conocen los hechos, no siempre por el jefe. Escalar todas las decisiones al jefe las hace más lentas y peores.",
+     "lesson": "Las mejores decisiones se toman cerca de los hechos.",
+     "life": "Deja que los desarrolladores que conocen el código decidan los detalles técnicos. Tú interviene solo si hay desacuerdo grave.",
+     "crossRef": "Conecta con la delegación de Grove."
+    },
+    {
+     "title": "Persuadir, ejecutar y aprender",
+     "simple": "Una decisión no sirve si quienes deben ejecutarla no están convencidos. Hay que persuadir con razones y emociones, luego ejecutar con disciplina y finalmente aprender de los resultados para mejorar el próximo ciclo.",
+     "lesson": "Decidir no basta: hay que convencer, ejecutar y aprender.",
+     "life": "Después de cada proyecto, haz una retrospectiva sobre qué aprendieron y qué cambiarán en el siguiente ciclo.",
+     "crossRef": "Conecta con la mejora continua de Accelerate."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Da espacio a las ideas",
+     "text": "Escucha y aclara."
+    },
+    {
+     "title": "Separa debate y decisión",
+     "text": "Anuncia el cambio."
+    },
+    {
+     "title": "Delega decisiones",
+     "text": "A quien conoce los hechos."
+    },
+    {
+     "title": "Cierra el ciclo",
+     "text": "Persuade, ejecuta y aprende."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Escuchar",
+     "text": "Las ideas necesitan espacio."
+    },
+    {
+     "title": "Separar",
+     "text": "Debate y decisión."
+    },
+    {
+     "title": "Cercanía",
+     "text": "Decide quien sabe."
+    },
+    {
+     "title": "Ciclo",
+     "text": "Aprender y repetir."
+    }
+   ],
+   "keyTerms": [
+    "rueda-de-resultados",
+    "modelo-de-decision-en-tres-etapas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Herramientas para las relaciones",
+   "lede": "La segunda parte del libro ofrece herramientas prácticas. Para las relaciones, Scott recomienda que el jefe cuide su propio equilibrio para poder cuidar a otros, que respete los límites personales sin dejar de mostrar interés genuino, y que aprenda a dar y recibir confianza. Una buena relación de trabajo no requiere amistad, pero sí respeto, interés y honestidad.",
+   "centralIdea": "Las buenas relaciones de trabajo se construyen cuidando el propio equilibrio, mostrando interés genuino con respeto a los límites y siendo honesto.",
+   "simple": [
+    "Un jefe agotado y estresado no puede escuchar bien a su equipo. Cuidarse no es egoísmo: es la condición para poder cuidar a los demás.",
+    "Primero tu propio equilibrio."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cuidarse para cuidar",
+     "simple": "Un jefe que no cuida su salud, su descanso y su equilibrio termina reaccionando mal, sin paciencia ni capacidad de escuchar. Cuidarse es necesario para poder estar presente con el equipo.",
+     "lesson": "No puedes cuidar a otros si no te cuidas tú.",
+     "life": "Protege en tu calendario tiempo para descansar y pensar. Tu equipo nota cuando estás agotado.",
+     "crossRef": "Conecta con el agotamiento de Accelerate."
+    },
+    {
+     "title": "Interés sin invadir",
+     "simple": "Mostrar interés genuino por la persona no significa invadir su vida privada. Hay que respetar los límites de cada uno: algunas personas quieren compartir más y otras menos, y ambas cosas están bien.",
+     "lesson": "Interésate de verdad, pero respeta los límites.",
+     "life": "Pregunta por la vida de las personas, pero sigue su ritmo: si alguien prefiere no hablar de lo personal, respétalo.",
+     "crossRef": "Conecta con Supercommunicators."
+    },
+    {
+     "title": "Ser uno mismo",
+     "simple": "Las relaciones auténticas requieren que el jefe sea él mismo y no actúe un papel. Mostrar algo de vulnerabilidad, como admitir errores o dudas, hace que los demás también se sientan libres de ser auténticos.",
+     "lesson": "La autenticidad invita a la autenticidad.",
+     "life": "Cuando te equivoques, admítelo ante tu equipo. Eso les da permiso para admitir los suyos.",
+     "crossRef": "Conecta con la confianza basada en vulnerabilidad de Five Dysfunctions."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Protege tu equilibrio",
+     "text": "Descanso y tiempo para pensar."
+    },
+    {
+     "title": "Respeta los límites",
+     "text": "Sigue el ritmo de cada uno."
+    },
+    {
+     "title": "Admite tus errores",
+     "text": "Da permiso a los demás."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cuidarse",
+     "text": "Para poder cuidar."
+    },
+    {
+     "title": "Límites",
+     "text": "Interés con respeto."
+    },
+    {
+     "title": "Autenticidad",
+     "text": "Invita a la autenticidad."
+    }
+   ],
+   "keyTerms": [
+    "franqueza-radical",
+    "confianza-basada-en-vulnerabilidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Herramientas para la guía",
+   "lede": "Scott ofrece técnicas concretas para la retroalimentación. Para pedirla: hacer una pregunta específica, aguantar el silencio incómodo, escuchar para entender y recompensar la franqueza actuando sobre ella. Para darla: hacerlo de forma breve e inmediata en conversaciones de pocos minutos, distinguir el elogio de la crítica, y no confundir la guía con la evaluación de desempeño. Para fomentarla: crear espacios donde el equipo se dé retroalimentación entre sí.",
+   "centralIdea": "La retroalimentación funciona mejor cuando se pide con preguntas concretas, se da de forma breve e inmediata y se fomenta como hábito del equipo.",
+   "simple": [
+    "Una conversación de dos minutos justo después de una reunión («en la presentación hablaste muy rápido; la próxima, haz pausas») vale más que una crítica larga en la evaluación anual.",
+    "Lo breve e inmediato funciona mejor."
+   ],
+   "rules": [
+    {
+     "label": "Técnicas para pedir retroalimentación",
+     "text": "Ten una pregunta preparada. Aguanta el silencio hasta que respondan. Escucha para entender, no para responder. Agradece. Actúa sobre lo que te dijeron y muéstralo.",
+     "note": "Si no actúas, dejarán de decirte la verdad."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pedir con una pregunta concreta",
+     "simple": "Preguntar «¿tienes algún comentario?» casi siempre recibe un «no». Es mejor una pregunta concreta, como «¿qué podría hacer para que nuestras reuniones sean más útiles?», y aguantar el silencio hasta que la persona responda.",
+     "lesson": "Una pregunta concreta y paciencia obtienen respuestas reales.",
+     "life": "Prepara una pregunta concreta para tus uno a uno y no llenes el silencio después de hacerla.",
+     "crossRef": "Conecta con las preguntas calibradas de Never Split the Difference."
+    },
+    {
+     "title": "Breve e inmediata",
+     "simple": "La retroalimentación más eficaz es breve y cercana al momento: unos pocos minutos justo después de lo ocurrido. Esperar a una reunión formal hace que pierda contexto y se acumule.",
+     "lesson": "La guía breve e inmediata es la más útil.",
+     "life": "Después de una reunión o una revisión, toma dos minutos para dar un comentario concreto a quien corresponda.",
+     "crossRef": "Conecta con la retroalimentación rápida de Kahneman."
+    },
+    {
+     "title": "Guía no es evaluación",
+     "simple": "La retroalimentación diaria es distinta de la evaluación formal de desempeño. Si solo se da guía en la evaluación, llega tarde y la persona se sorprende. La evaluación debería resumir lo que ya se habló.",
+     "lesson": "Nada en la evaluación debería sorprender.",
+     "life": "Si vas a mencionar algo en la evaluación anual que nunca hablaste antes, falló tu retroalimentación diaria.",
+     "crossRef": "Conecta con la evaluación de desempeño de Grove."
+    },
+    {
+     "title": "Fomentar la guía en el equipo",
+     "simple": "Para que el equipo se dé retroalimentación entre sí, el jefe puede modelarla, crear espacios para ello y no resolver los conflictos por los demás, sino ayudarles a conversar directamente.",
+     "lesson": "El jefe enseña a darse guía, no la da por todos.",
+     "life": "En las retrospectivas, incluye un momento para que cada uno dé un elogio y una sugerencia a un compañero.",
+     "crossRef": "Conecta con el capítulo 2."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Prepara una pregunta",
+     "text": "Y aguanta el silencio."
+    },
+    {
+     "title": "Da guía en dos minutos",
+     "text": "Justo después."
+    },
+    {
+     "title": "Sin sorpresas",
+     "text": "En la evaluación."
+    },
+    {
+     "title": "Crea espacios de guía",
+     "text": "Entre pares."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Concreto",
+     "text": "Preguntas específicas."
+    },
+    {
+     "title": "Inmediato",
+     "text": "Breve y a tiempo."
+    },
+    {
+     "title": "Evaluación",
+     "text": "Sin sorpresas."
+    },
+    {
+     "title": "Equipo",
+     "text": "Guía entre pares."
+    }
+   ],
+   "keyTerms": [
+    "retroalimentacion",
+    "franqueza-radical"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Herramientas para el equipo",
+   "lede": "Construir un gran equipo requiere entender lo que motiva a cada persona y gestionar su crecimiento. Scott propone conversaciones de carrera en tres partes: la historia de vida de la persona, sus sueños a largo plazo y un plan para los próximos meses. También recomienda contratar con cuidado, despedir con humanidad cuando hace falta y ascender de forma justa, reconociendo tanto a quienes buscan crecer como a quienes buscan estabilidad.",
+   "centralIdea": "Un gran equipo se construye con conversaciones de carrera profundas, contrataciones cuidadosas, despidos humanos y ascensos justos.",
+   "simple": [
+    "Si sabes que alguien de tu equipo sueña con tener su propia empresa algún día, puedes darle proyectos que le enseñen a gestionar presupuestos o clientes. Su trabajo de hoy lo acerca a su sueño.",
+    "Conocer los sueños guía el crecimiento."
+   ],
+   "rules": [
+    {
+     "label": "Conversaciones de carrera en tres partes",
+     "text": "1) Historia de vida: qué decisiones tomó y por qué, para entender sus valores. 2) Sueños: qué quiere lograr en su vida a largo plazo. 3) Plan: qué puede aprender en los próximos meses que lo acerque a esos sueños.",
+     "note": "Se hacen en sesiones separadas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Conversaciones de carrera",
+     "simple": "Conocer la historia, los valores y los sueños de cada persona permite ayudarla a crecer en la dirección que quiere. El plan conecta el trabajo actual con esos sueños, aunque estén fuera de la empresa.",
+     "lesson": "Ayuda a cada persona a avanzar hacia sus propios sueños.",
+     "life": "Agenda con cada persona de tu equipo una conversación sobre sus sueños a largo plazo, sin hablar de tareas.",
+     "crossRef": "Conecta con el capítulo 3."
+    },
+    {
+     "title": "Contratar con cuidado",
+     "simple": "Contratar bien es una de las decisiones más importantes del jefe. Hay que definir con claridad qué se busca, evaluar con un proceso consistente y no contratar solo por presión de tiempo.",
+     "lesson": "Una mala contratación cuesta mucho más que esperar.",
+     "life": "No bajes el estándar porque llevas meses buscando. Una mala contratación afecta a todo el equipo.",
+     "crossRef": "Conecta con la contratación de Noise y An Elegant Puzzle."
+    },
+    {
+     "title": "Despedir con humanidad",
+     "simple": "Cuando alguien no funciona en un rol pese a la retroalimentación clara, mantenerlo perjudica al equipo y a la persona. Despedir es duro, pero debe hacerse con respeto, sin sorpresas y ayudando a la persona a encontrar un lugar donde pueda rendir.",
+     "lesson": "Mantener a alguien que no funciona daña a todos.",
+     "life": "Si alguien no mejora tras varias conversaciones claras, toma la decisión con respeto en lugar de postergarla.",
+     "crossRef": "Conecta con la empatía ruinosa del capítulo 1."
+    },
+    {
+     "title": "Ascensos justos",
+     "simple": "Los ascensos deben basarse en criterios claros y reconocer distintas formas de valor. No hay que ascender solo a quienes buscan visibilidad, y hay que recompensar también a quienes destacan en su rol sin querer cambiar de puesto.",
+     "lesson": "Asciende con criterios claros y reconoce el valor estable.",
+     "life": "Revisa si en tu equipo los ascensos premian a quien más se promociona o a quien más aporta.",
+     "crossRef": "Conecta con el principio de Peter de Grove."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Conoce los sueños",
+     "text": "Conversación de carrera."
+    },
+    {
+     "title": "No bajes el estándar",
+     "text": "Al contratar."
+    },
+    {
+     "title": "No postergues decisiones",
+     "text": "Despide con respeto."
+    },
+    {
+     "title": "Revisa los ascensos",
+     "text": "Aporte, no autopromoción."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sueños",
+     "text": "Guían el crecimiento."
+    },
+    {
+     "title": "Contratar",
+     "text": "Esperar sale más barato."
+    },
+    {
+     "title": "Despedir",
+     "text": "Con humanidad."
+    },
+    {
+     "title": "Ascender",
+     "text": "Con criterios claros."
+    }
+   ],
+   "keyTerms": [
+    "trayectorias-de-crecimiento",
+    "franqueza-radical"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Herramientas para los resultados",
+   "lede": "Para lograr resultados, Scott propone herramientas concretas para cada paso de la rueda: reuniones uno a uno donde la persona trae la agenda, reuniones de equipo para revisar métricas y tomar decisiones, reuniones de debate separadas de las de decisión, tiempo protegido para pensar y ejecutar, y espacios para aprender. También recomienda no permitir que la gestión llene todo el calendario: el jefe necesita tiempo para pensar y para hacer.",
+   "centralIdea": "Los resultados se sostienen con reuniones bien diseñadas para cada propósito y con tiempo protegido para pensar y ejecutar.",
+   "simple": [
+    "Si tu semana está llena de reuniones, no te queda tiempo para pensar ni para hacer. Bloquear tiempo en el calendario para trabajo profundo es tan importante como las reuniones.",
+    "Proteger el tiempo es parte de liderar."
+   ],
+   "rules": [
+    {
+     "label": "Reuniones con propósito",
+     "text": "Uno a uno: la persona trae la agenda. Reunión de equipo: revisar métricas, actualizaciones y decisiones clave. Reunión de debate: explorar a fondo un tema sin decidir. Reunión de decisión: decidir con la información del debate. Espacios para aprender y celebrar.",
+     "note": "Cada reunión tiene un propósito distinto."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Uno a uno con agenda ajena",
+     "simple": "El uno a uno es el espacio de la persona, no del jefe. La persona trae los temas que le importan, y el jefe escucha y ayuda. Si el jefe usa ese tiempo para pedir actualizaciones, se pierde su valor.",
+     "lesson": "El uno a uno es tiempo de la otra persona.",
+     "life": "Pide a cada persona que traiga sus temas al uno a uno y guarda las actualizaciones de estado para otro espacio.",
+     "crossRef": "Conecta con High Output Management."
+    },
+    {
+     "title": "Separar debate y decisión en reuniones",
+     "simple": "Las reuniones de debate permiten explorar a fondo un tema sin presión de decidir. Las de decisión usan lo debatido para elegir. Mezclarlas hace que se decida sin explorar o que se debata sin cerrar.",
+     "lesson": "Una reunión para debatir y otra para decidir.",
+     "life": "Para decisiones importantes, programa primero una reunión de debate y, días después, una de decisión.",
+     "crossRef": "Conecta con el capítulo 4."
+    },
+    {
+     "title": "Tiempo para pensar y hacer",
+     "simple": "Un jefe que llena su calendario de reuniones no tiene tiempo para pensar ni para ejecutar. Hay que proteger bloques de tiempo para el trabajo profundo y para la reflexión.",
+     "lesson": "Sin tiempo para pensar, el jefe solo reacciona.",
+     "life": "Bloquea al menos dos mañanas por semana sin reuniones para pensar y trabajar en lo importante.",
+     "crossRef": "Conecta con la gestión del tiempo de An Elegant Puzzle."
+    },
+    {
+     "title": "Aprender y celebrar",
+     "simple": "El último paso de la rueda es aprender de los resultados. Las retrospectivas, la revisión de métricas y la celebración de los logros cierran el ciclo y preparan el siguiente.",
+     "lesson": "Aprender y celebrar cierran el ciclo.",
+     "life": "Al terminar un proyecto, reúnete con el equipo para revisar qué aprendieron y celebrar lo logrado.",
+     "crossRef": "Conecta con la regla del pico y el final de Kahneman."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Uno a uno de la persona",
+     "text": "Ella trae la agenda."
+    },
+    {
+     "title": "Debate y decisión separados",
+     "text": "En reuniones distintas."
+    },
+    {
+     "title": "Bloquea tiempo profundo",
+     "text": "Dos mañanas por semana."
+    },
+    {
+     "title": "Celebra los cierres",
+     "text": "Aprende y reconoce."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Uno a uno",
+     "text": "Tiempo de la otra persona."
+    },
+    {
+     "title": "Separar",
+     "text": "Debatir y decidir."
+    },
+    {
+     "title": "Tiempo",
+     "text": "Pensar no es opcional."
+    },
+    {
+     "title": "Cierre",
+     "text": "Aprender y celebrar."
+    }
+   ],
+   "keyTerms": [
+    "rueda-de-resultados",
+    "reuniones-uno-a-uno"
+   ],
+   "exercises": []
+  }
+ ]
+}

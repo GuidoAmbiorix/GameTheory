@@ -330,6 +330,12 @@
   "definition": "Tendencia a construir historias simples y coherentes sobre el pasado que exageran el papel del talento y las intenciones y minimizan la suerte, creando una ilusión de comprensión."
  },
  {
+  "slug": "franqueza-radical",
+  "term": "Franqueza radical",
+  "english": "Radical candor",
+  "definition": "Forma de liderar que combina preocuparse personalmente por las personas y desafiarlas directamente. Sin desafío se cae en la empatía ruinosa; sin preocupación, en la agresión desagradable; sin ambas, en la falsedad manipuladora."
+ },
+ {
   "slug": "heuristica-de-disponibilidad",
   "term": "Heurística de disponibilidad",
   "english": "Availability heuristic",
@@ -732,6 +738,12 @@
   "definition": "Roles de liderazgo técnico por encima del nivel senior (Staff, Principal, Distinguished) que permiten crecer en impacto sin gestionar personas."
  },
  {
+  "slug": "rueda-de-resultados",
+  "term": "Rueda para hacer las cosas",
+  "english": "Get Stuff Done wheel",
+  "definition": "Proceso colaborativo de Kim Scott para lograr resultados: escuchar, aclarar, debatir, decidir, persuadir, ejecutar y aprender, separando el debate de la decisión."
+ },
+ {
   "slug": "ruido",
   "term": "Ruido (en el juicio)",
   "english": "Noise",
@@ -838,6 +850,12 @@
   "term": "Transacción repugnante",
   "english": "Repugnant transaction",
   "definition": "Intercambio que algunas personas quieren hacer pero que otras rechazan por razones morales, aunque no les afecte directamente, sobre todo cuando involucra dinero."
+ },
+ {
+  "slug": "trayectorias-de-crecimiento",
+  "term": "Trayectorias de crecimiento",
+  "english": "Growth trajectories (rock stars and superstars)",
+  "definition": "Distinción de Kim Scott entre personas en crecimiento rápido, que buscan nuevos desafíos (superestrellas), y personas en crecimiento gradual, que buscan estabilidad y excelencia (estrellas de rock); ambas son valiosas y cambian con la vida."
  },
  {
   "slug": "valoracion-virtual",
