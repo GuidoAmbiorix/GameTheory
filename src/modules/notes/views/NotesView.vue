@@ -3,7 +3,7 @@ import { computed, ref } from 'vue'
 import { IconDownload, IconUpload, IconBookmarkFilled, IconTrash } from '@tabler/icons-vue'
 import { useLive } from '@/modules/shared/composables/useLive'
 import { db } from '@/db/database'
-import { deleteNote } from '@/db/queries'
+import { deleteBookmark, deleteNote } from '@/db/queries'
 import { exportUserData, importUserData } from '@/db/backup'
 import PageHeader from '@/modules/shared/components/PageHeader.vue'
 
@@ -71,7 +71,7 @@ async function confirmImport(mode: 'merge' | 'replace') {
       <div v-for="b in bookmarks" :key="b.id" class="card flex items-center gap-3 !p-4">
         <IconBookmarkFilled :size="20" class="flex-none text-gold" />
         <RouterLink :to="b.route" class="min-w-0 flex-1 font-semibold hover:underline">{{ b.label }}</RouterLink>
-        <button class="text-muted hover:text-red" :aria-label="`Quitar marcador ${b.label}`" @click="db.bookmarks.delete(b.id!)"><IconTrash :size="18" /></button>
+        <button class="text-muted hover:text-red" :aria-label="`Quitar marcador ${b.label}`" @click="deleteBookmark(b.id!)"><IconTrash :size="18" /></button>
       </div>
     </section>
 

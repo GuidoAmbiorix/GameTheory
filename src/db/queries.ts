@@ -1,4 +1,5 @@
 import { db, type BookRow, type ChapterRow, type MissionRow, type NoteRow, type ReadingPosRow } from './database'
+import { tombKey, type SyncTable } from '@/modules/sync/merge'
 import type { Curriculum } from '@/content/schema'
 
 export const key = (bookSlug: string, chapter: number) => `${bookSlug}#${chapter}`
@@ -31,9 +32,17 @@ export async function readSet(): Promise<Set<string>> {
   return new Set((await db.progress.toArray()).map((p) => key(p.bookSlug, p.chapter)))
 }
 
+/** Deja constancia de un borrado para que la sincronización lo propague. */
+async function bury(table: SyncTable, key: string) {
+  await db.tombstones.put({ key: tombKey(table, key), deletedAt: new Date().toISOString() })
+}
+
 export async function toggleRead(bookSlug: string, chapter: number, read: boolean) {
-  if (read) await db.progress.put({ bookSlug, chapter, readAt: new Date().toISOString() })
-  else await db.progress.delete([bookSlug, chapter])
+  if (read) return db.progress.put({ bookSlug, chapter, readAt: new Date().toISOString() })
+  await db.transaction('rw', db.progress, db.tombstones, async () => {
+    await db.progress.delete([bookSlug, chapter])
+    await bury('progress', key(bookSlug, chapter))
+  })
 }
 
 export interface BookProgress {
@@ -73,12 +82,24 @@ export async function updateNote(id: number, text: string) {
   return db.notes.update(id, { text, updatedAt: new Date().toISOString() })
 }
 export async function deleteNote(id: number) {
-  return db.notes.delete(id)
+  await db.transaction('rw', db.notes, db.tombstones, async () => {
+    const n = await db.notes.get(id)
+    await db.notes.delete(id)
+    if (n?.uid) await bury('notes', n.uid)
+  })
+}
+
+export async function deleteBookmark(id: number) {
+  await db.transaction('rw', db.bookmarks, db.tombstones, async () => {
+    const b = await db.bookmarks.get(id)
+    await db.bookmarks.delete(id)
+    if (b?.uid) await bury('bookmarks', b.uid)
+  })
 }
 
 export async function toggleBookmark(route: string, label: string) {
   const existing = await db.bookmarks.where('route').equals(route).first()
-  if (existing?.id) await db.bookmarks.delete(existing.id)
+  if (existing?.id) await deleteBookmark(existing.id)
   else await db.bookmarks.add({ route, label, createdAt: new Date().toISOString() })
 }
 
@@ -106,5 +127,9 @@ export async function missionsOf(bookSlug: string, chapter: number): Promise<Set
 export async function toggleMission(m: Omit<MissionRow, 'id' | 'doneAt'>, done: boolean) {
   const id = missionId(m.bookSlug, m.chapter, m.idea)
   if (done) await db.missions.put({ ...m, id, doneAt: new Date().toISOString() })
-  else await db.missions.delete(id)
+  else
+    await db.transaction('rw', db.missions, db.tombstones, async () => {
+      await db.missions.delete(id)
+      await bury('missions', id)
+    })
 }

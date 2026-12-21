@@ -24,6 +24,8 @@ export interface ProgressRow {
 }
 export interface NoteRow {
   id?: number
+  /** Identificador estable entre dispositivos (el `id` numérico es local). */
+  uid?: string
   bookSlug?: string
   chapter?: number
   conceptSlug?: string
@@ -33,6 +35,7 @@ export interface NoteRow {
 }
 export interface BookmarkRow {
   id?: number
+  uid?: string
   label: string
   route: string
   createdAt: string
@@ -60,6 +63,13 @@ export interface ProfileRow {
   value: unknown
   updatedAt: string
 }
+/** Borrado pendiente de propagar a otros dispositivos. key = `${tabla}:${clave}`. */
+export interface TombstoneRow {
+  key: string
+  deletedAt: string
+}
+export const newUid = () => (crypto.randomUUID ? crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`)
+
 export interface MetaRow {
   key: string
   value: unknown
@@ -67,7 +77,7 @@ export interface MetaRow {
 
 /** Tablas de contenido: se reconstruyen al sembrar. Las de usuario (progress, notes, bookmarks) nunca se tocan al sembrar. */
 export const CONTENT_TABLES = ['books', 'chapters', 'concepts', 'conceptLinks', 'exercises', 'meta'] as const
-export const USER_TABLES = ['progress', 'notes', 'bookmarks', 'readingPos', 'missions', 'profile'] as const
+export const USER_TABLES = ['progress', 'notes', 'bookmarks', 'readingPos', 'missions', 'profile', 'tombstones'] as const
 
 export class GTDatabase extends Dexie {
   books!: Table<BookRow, string>
@@ -82,6 +92,7 @@ export class GTDatabase extends Dexie {
   readingPos!: Table<ReadingPosRow, [string, number]>
   missions!: Table<MissionRow, string>
   profile!: Table<ProfileRow, string>
+  tombstones!: Table<TombstoneRow, string>
 
   constructor(name = 'game-theory') {
     super(name)
@@ -101,6 +112,19 @@ export class GTDatabase extends Dexie {
       missions: 'id,bookSlug,level',
       profile: 'key',
     })
+    this.version(3)
+      .stores({
+        notes: '++id,uid,bookSlug,conceptSlug,[bookSlug+chapter]',
+        bookmarks: '++id,uid,route',
+        tombstones: 'key',
+      })
+      .upgrade(async (tx) => {
+        await tx.table('notes').toCollection().modify((n: NoteRow) => { n.uid ??= newUid() })
+        await tx.table('bookmarks').toCollection().modify((b: BookmarkRow) => { b.uid ??= newUid() })
+      })
+    // Toda nota o marcador nuevo (incluidos los de un respaldo) recibe su uid.
+    this.notes.hook('creating', (_k, obj) => { obj.uid ??= newUid() })
+    this.bookmarks.hook('creating', (_k, obj) => { obj.uid ??= newUid() })
   }
 }
 

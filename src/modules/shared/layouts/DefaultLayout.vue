@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref, watch } from 'vue'
+import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import {
   IconHome, IconRoute, IconBooks, IconBulb, IconPencil, IconNotes, IconSearch, IconLock,
@@ -9,6 +9,7 @@ import { useLayoutStore } from '@/stores/layout'
 import { useLockStore } from '@/stores/lock'
 import PlayerChip from '@/modules/rpg/components/PlayerChip.vue'
 import RpgToasts from '@/modules/rpg/components/RpgToasts.vue'
+import { useSyncStore } from '@/stores/sync'
 
 const layout = useLayoutStore()
 const lock = useLockStore()
@@ -36,6 +37,14 @@ function search() {
   if (q.value.trim()) router.push({ name: 'search', query: { q: q.value.trim() } })
 }
 watch(() => route.fullPath, () => (layout.sidebarOpen = false))
+
+const sync = useSyncStore()
+onMounted(() => sync.start())
+const link = computed(() =>
+  sync.status === 'off' ? { text: 'PARTIDA LOCAL', dot: 'bg-muted' }
+  : sync.status === 'error' ? { text: 'SIN SINCRONIZAR', dot: 'bg-red' }
+  : sync.status === 'offline' ? { text: 'SIN CONEXIÓN', dot: 'bg-gold' }
+  : { text: 'CONECTADO', dot: 'bg-teal shadow-[0_0_10px_rgb(var(--gt-teal))]' })
 </script>
 
 <template>
@@ -46,9 +55,9 @@ watch(() => route.fullPath, () => (layout.sidebarOpen = false))
         <span class="grid h-9 w-9 place-items-center rounded-lg border border-teal/50 bg-teal-soft text-teal"><IconChessKnight :size="20" /></span>
         <span class="font-display text-[18px] font-bold leading-none">Game <span class="text-teal">Theory</span></span>
       </RouterLink>
-      <div class="flex items-center gap-2 font-mono text-[11px] text-teal">
-        <span class="h-2 w-2 rounded-full bg-teal shadow-[0_0_10px_rgb(var(--gt-teal))]"></span> JUGADOR 1 · CONECTADO
-      </div>
+      <RouterLink to="/partida" class="flex items-center gap-2 font-mono text-[11px] text-teal hover:underline">
+        <span class="h-2 w-2 rounded-full" :class="link.dot"></span> JUGADOR 1 · {{ link.text }}
+      </RouterLink>
       <PlayerChip />
       <nav class="flex flex-col gap-0.5" aria-label="Principal">
         <RouterLink
