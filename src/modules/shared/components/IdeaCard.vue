@@ -13,9 +13,8 @@ const color = colorAt(props.index)
       <span class="chip" :class="chipBg[color]">{{ index + 1 }}</span>
       <h3 class="text-[19px] font-bold">{{ idea.title }}</h3>
     </div>
-    <p class="text-[16px]">{{ idea.story }}</p>
     <DiagramView v-if="idea.diagram" :diagram="idea.diagram" />
-    <p class="soft-box bg-bg"><b class="text-violet">En palabras simples:</b> {{ idea.simple }}</p>
+    <p class="text-[16px]">{{ idea.simple }}</p>
     <div class="soft-box" :class="softBg[color]">
       <b class="mb-1 block font-mono text-[11.5px] uppercase tracking-wider">Lección</b>
       {{ idea.lesson }}

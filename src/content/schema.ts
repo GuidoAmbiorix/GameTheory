@@ -37,7 +37,7 @@ export type Diagram = MatrixDiagram | TreeDiagram | BarsDiagram | TableDiagram
 
 export interface Idea {
   title: string
-  story: string
+  story?: string
   simple: string
   lesson: string
   life: string
@@ -269,7 +269,8 @@ export function validateBook(b: unknown, conceptSlugs: Set<string>): ValidationI
     ideas?.forEach((idea, j) => {
       const q = `${p}.ideas[${j}]`
       if (!isObj(idea)) return c.fail(q, 'debe ser un objeto')
-      for (const k of ['title', 'story', 'simple', 'lesson', 'life']) c.str(idea, k, q)
+      for (const k of ['title', 'simple', 'lesson', 'life']) c.str(idea, k, q)
+      c.str(idea, 'story', q, true)
       c.str(idea, 'crossRef', q, true)
       if (idea.diagram !== undefined) checkDiagram(c, idea.diagram, `${q}.diagram`)
     })

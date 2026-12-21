@@ -25,7 +25,7 @@ const books: Book[] = [
         lede: 'l',
         simple: [],
         rules: [],
-        ideas: [{ title: 'La pelota de Lucy', story: 'Charlie confía en una amenaza poco creíble.', simple: 's', lesson: 'l', life: 'v' }],
+        ideas: [{ title: 'La pelota de Lucy', simple: 'Charlie confía en una amenaza poco creíble.', lesson: 'l', life: 'v' }],
         leaderChecks: [],
         morals: [],
         keyTerms: [],

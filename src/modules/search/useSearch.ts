@@ -39,9 +39,9 @@ export function search(query: string, books: Book[], concepts: Concept[], limit 
       if (has(ch.title)) hits.push({ kind: 'chapter', title: ch.title, context: ctx, snippet: ch.centralIdea, route, score: 80 })
       else if (has(ch.centralIdea) || has(ch.lede)) hits.push({ kind: 'chapter', title: ch.title, context: ctx, snippet: snippetAround(has(ch.centralIdea) ? ch.centralIdea : ch.lede, q), route, score: 50 })
       for (const idea of ch.ideas) {
-        if (has(idea.title)) hits.push({ kind: 'idea', title: idea.title, context: `${ctx}: ${ch.title}`, snippet: snippetAround(idea.story, q), route, score: 70 })
+        if (has(idea.title)) hits.push({ kind: 'idea', title: idea.title, context: `${ctx}: ${ch.title}`, snippet: snippetAround(idea.simple, q), route, score: 70 })
         else {
-          const field = [idea.story, idea.simple, idea.lesson].find((s) => has(s))
+          const field = [idea.simple, idea.lesson, idea.life].find((s) => has(s))
           if (field) hits.push({ kind: 'idea', title: idea.title, context: `${ctx}: ${ch.title}`, snippet: snippetAround(field, q), route, score: 30 })
         }
       }
