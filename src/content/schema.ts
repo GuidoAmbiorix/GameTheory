@@ -98,8 +98,8 @@ export interface Concept {
   english?: string
   definition: string
 }
-export type LevelNumber = 1 | 2 | 3 | 4 | 5 | 6
-export const LEVELS: readonly LevelNumber[] = [1, 2, 3, 4, 5, 6]
+export type LevelNumber = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+export const LEVELS: readonly LevelNumber[] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 export interface Level {
   level: LevelNumber
   title: string

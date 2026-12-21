@@ -244,5 +244,138 @@
   "whyItMatters": "Es la versión basada en evidencia y aplicable al trabajo de lo que Greene cuenta con anécdotas históricas. Ideal para entender la política real de una empresa.",
   "level": 6,
   "order": 21
+ },
+ "who-gets-what": {
+  "title": "Who Gets What — and Why",
+  "titleEs": "Quién obtiene qué y por qué",
+  "author": "Alvin E. Roth",
+  "year": 2015,
+  "level": 7,
+  "order": 24,
+  "intro": "Un premio Nobel de Economía explica los mercados de emparejamiento: aquellos donde no basta con pagar el precio, porque también tienes que elegir y ser elegido, como el trabajo, la escuela, la pareja o un riñón. Muestra por qué estos mercados fallan y cómo se rediseñan para que funcionen.",
+  "whyItMatters": "Es teoría de juegos aplicada a diseñar reglas reales. Para un líder técnico, enseña a pensar cualquier proceso de asignación (proyectos, guardias, contrataciones) como un mercado que puede diseñarse bien o mal."
+ },
+ "undercover-economist": {
+  "title": "The Undercover Economist",
+  "titleEs": "El economista camuflado",
+  "author": "Tim Harford",
+  "year": 2005,
+  "level": 7,
+  "order": 25,
+  "sourceNote": "Resumen basado en la edición en español (Temas de Hoy, 2008).",
+  "intro": "Harford usa situaciones cotidianas para explicar las ideas centrales de la economía: escasez, poder de mercado, discriminación de precios, externalidades, información asimétrica y por qué algunos países son pobres. Es la base económica de la teoría de los incentivos.",
+  "whyItMatters": "Antes de diseñar reglas hay que entender cómo responden las personas a precios, escasez e información. Para un líder técnico, explica proveedores, licencias, precios de la nube y por qué ciertas decisiones de la empresa tienen sentido económico."
+ },
+ "algorithmic-game-theory": {
+  "title": "Twenty Lectures on Algorithmic Game Theory",
+  "titleEs": "Veinte lecciones de teoría algorítmica de juegos",
+  "author": "Tim Roughgarden",
+  "year": 2016,
+  "level": 7,
+  "order": 26,
+  "sourceNote": "Resumen basado en las notas del curso CS364A de Stanford (2013), base del libro.",
+  "intro": "Roughgarden une teoría de juegos y ciencias de la computación: diseño de mecanismos y subastas, cuánto se pierde cuando cada quien actúa por su cuenta en redes y sistemas, y qué equilibrios se pueden calcular de verdad. Es el libro más técnico del nivel.",
+  "whyItMatters": "Es teoría de juegos hecha por y para ingenieros. Explica las subastas de anuncios, el enrutamiento en redes, los sistemas de reputación y por qué un sistema distribuido con agentes egoístas puede comportarse mal."
+ },
+ "thinking-fast-and-slow": {
+  "title": "Thinking, Fast and Slow",
+  "titleEs": "Pensar rápido, pensar despacio",
+  "author": "Daniel Kahneman",
+  "year": 2011,
+  "level": 8,
+  "order": 27,
+  "intro": "Kahneman resume décadas de investigación sobre cómo pensamos: un sistema rápido e intuitivo y otro lento y deliberado. Explica los atajos mentales y sesgos que producen errores predecibles, la teoría de las perspectivas sobre cómo valoramos pérdidas y ganancias, y la diferencia entre el yo que vive y el yo que recuerda.",
+  "whyItMatters": "La teoría de juegos clásica supone jugadores racionales; este libro muestra cómo nos desviamos de esa racionalidad. Para un líder, es el manual para detectar sesgos propios y del equipo en estimaciones, decisiones y evaluaciones."
+ },
+ "noise": {
+  "title": "Noise: A Flaw in Human Judgment",
+  "titleEs": "Ruido: un fallo en el juicio humano",
+  "author": "Daniel Kahneman, Olivier Sibony y Cass R. Sunstein",
+  "year": 2021,
+  "level": 8,
+  "order": 28,
+  "intro": "Además del sesgo, los juicios humanos tienen ruido: variabilidad no deseada entre personas que deberían coincidir, y en la misma persona según el momento. El libro explica cómo medirlo, de dónde viene y cómo reducirlo con higiene de decisiones.",
+  "whyItMatters": "Evaluaciones de desempeño, entrevistas, estimaciones y revisiones de código son juicios llenos de ruido. Para un líder, reducirlo hace las decisiones más justas y más precisas."
+ },
+ "thinking-in-systems": {
+  "title": "Thinking in Systems",
+  "titleEs": "Pensar en sistemas",
+  "author": "Donella H. Meadows",
+  "year": 2008,
+  "level": 8,
+  "order": 29,
+  "intro": "Meadows explica los sistemas con stocks, flujos y ciclos de retroalimentación: por qué se comportan como se comportan, las trampas en que caen una y otra vez y los puntos de palanca donde intervenir. Es una introducción clara al pensamiento sistémico.",
+  "whyItMatters": "Los equipos, las organizaciones y el software son sistemas. Para un líder técnico, enseña a ver ciclos como el de la deuda técnica y a intervenir donde de verdad cambia el comportamiento."
+ },
+ "staff-engineer": {
+  "title": "Staff Engineer",
+  "titleEs": "Staff Engineer: liderazgo más allá de la gerencia",
+  "author": "Will Larson",
+  "year": 2021,
+  "level": 9,
+  "order": 30,
+  "intro": "Larson describe el camino técnico de liderazgo sin gente a cargo: los arquetipos de staff engineer, qué hacen en el día a día, cómo trabajan en lo que importa, cómo escriben estrategia técnica, cómo ganan influencia y cómo llegan al rol.",
+  "whyItMatters": "Es el mapa directo de tu meta. Explica qué se espera de un líder técnico y cómo se gana influencia sin autoridad formal, que es un juego de reputación y coaliciones."
+ },
+ "elegant-puzzle": {
+  "title": "An Elegant Puzzle",
+  "titleEs": "Un rompecabezas elegante: sistemas de gestión de ingeniería",
+  "author": "Will Larson",
+  "year": 2019,
+  "level": 9,
+  "order": 31,
+  "sourceNote": "Resumen basado en notas públicas del libro y en los ensayos del autor.",
+  "intro": "Una colección de ensayos sobre cómo gestionar organizaciones de ingeniería: tamaño de equipos, deuda técnica, migraciones, planificación, métricas, contratación y desarrollo de carrera. Trata la gestión como un problema de diseño de sistemas.",
+  "whyItMatters": "Da herramientas concretas para los problemas que un líder técnico enfrenta cada semana, con la mentalidad de un ingeniero."
+ },
+ "team-topologies": {
+  "title": "Team Topologies",
+  "titleEs": "Topologías de equipos",
+  "author": "Matthew Skelton y Manuel Pais",
+  "year": 2019,
+  "level": 9,
+  "order": 32,
+  "intro": "Propone diseñar la organización para el flujo rápido de cambios: cuatro tipos de equipo, tres modos de interacción, la carga cognitiva como límite y la ley de Conway como herramienta para alinear equipos y arquitectura.",
+  "whyItMatters": "La estructura de los equipos decide la arquitectura del software y la velocidad de entrega. Para un líder técnico, es el vocabulario para rediseñar equipos con criterio."
+ },
+ "accelerate": {
+  "title": "Accelerate",
+  "titleEs": "Acelerar: la ciencia del software lean y DevOps",
+  "author": "Nicole Forsgren, Jez Humble y Gene Kim",
+  "year": 2018,
+  "level": 9,
+  "order": 33,
+  "intro": "Con años de encuestas y análisis estadístico, los autores muestran qué distingue a las organizaciones de software de alto rendimiento: cuatro métricas de entrega y veinticuatro capacidades técnicas, de procesos, de gestión y de cultura que las mejoran.",
+  "whyItMatters": "Convierte opiniones sobre cómo trabajar en evidencia. Para un líder técnico, da las métricas para medir a su equipo y la lista de capacidades donde invertir."
+ },
+ "high-output-management": {
+  "title": "High Output Management",
+  "titleEs": "Gestión de alto rendimiento",
+  "author": "Andrew S. Grove",
+  "year": 1983,
+  "level": 10,
+  "order": 34,
+  "intro": "El exdirector de Intel trata la gestión como un proceso de producción: el resultado de un gerente es el resultado de su equipo y de los equipos que influye. Explica indicadores, apalancamiento, reuniones, decisiones, planificación, organización y evaluación del desempeño.",
+  "whyItMatters": "Es el manual clásico de la gestión para ingenieros. Para un líder técnico, enseña a elegir dónde poner su tiempo para que rinda más."
+ },
+ "radical-candor": {
+  "title": "Radical Candor",
+  "titleEs": "Franqueza radical",
+  "author": "Kim Scott",
+  "year": 2017,
+  "level": 10,
+  "order": 35,
+  "intro": "Propone una forma de liderar que combina preocuparte personalmente por la gente y desafiarla directamente. Explica cómo dar y pedir retroalimentación, cómo construir relaciones de confianza y cómo organizar el trabajo del equipo.",
+  "whyItMatters": "La retroalimentación es el juego repetido más importante de un líder. Este libro da el marco para hacerlo bien sin caer en la agresividad ni en la falsa amabilidad."
+ },
+ "crucial-conversations": {
+  "title": "Crucial Conversations",
+  "titleEs": "Conversaciones cruciales",
+  "author": "Kerry Patterson, Joseph Grenny, Ron McMillan y Al Switzler",
+  "year": 2002,
+  "level": 10,
+  "order": 36,
+  "intro": "Explica cómo manejar las conversaciones donde hay mucho en juego, opiniones opuestas y emociones fuertes: empezar por lo que de verdad quieres, notar cuándo se pierde la seguridad, controlar tus propias historias, expresar tu punto sin imponerlo y convertir el diálogo en acción.",
+  "whyItMatters": "Las decisiones más importantes de un equipo se juegan en conversaciones difíciles. Para un líder, dominarlas evita que los problemas se pudran en silencio o exploten."
  }
 }

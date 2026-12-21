@@ -91,5 +91,57 @@ export const catalog: Record<string, { title: string; author: string }> = {
   "dictators-handbook": {
     "title": "The Dictator's Handbook",
     "author": "Bruce Bueno de Mesquita y Alastair Smith"
+  },
+  "who-gets-what": {
+    "title": "Who Gets What — and Why",
+    "author": "Alvin E. Roth"
+  },
+  "undercover-economist": {
+    "title": "The Undercover Economist",
+    "author": "Tim Harford"
+  },
+  "algorithmic-game-theory": {
+    "title": "Twenty Lectures on Algorithmic Game Theory",
+    "author": "Tim Roughgarden"
+  },
+  "thinking-fast-and-slow": {
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman"
+  },
+  "noise": {
+    "title": "Noise: A Flaw in Human Judgment",
+    "author": "Daniel Kahneman, Olivier Sibony y Cass R. Sunstein"
+  },
+  "thinking-in-systems": {
+    "title": "Thinking in Systems",
+    "author": "Donella H. Meadows"
+  },
+  "staff-engineer": {
+    "title": "Staff Engineer",
+    "author": "Will Larson"
+  },
+  "elegant-puzzle": {
+    "title": "An Elegant Puzzle",
+    "author": "Will Larson"
+  },
+  "team-topologies": {
+    "title": "Team Topologies",
+    "author": "Matthew Skelton y Manuel Pais"
+  },
+  "accelerate": {
+    "title": "Accelerate",
+    "author": "Nicole Forsgren, Jez Humble y Gene Kim"
+  },
+  "high-output-management": {
+    "title": "High Output Management",
+    "author": "Andrew S. Grove"
+  },
+  "radical-candor": {
+    "title": "Radical Candor",
+    "author": "Kim Scott"
+  },
+  "crucial-conversations": {
+    "title": "Crucial Conversations",
+    "author": "Kerry Patterson, Joseph Grenny, Ron McMillan y Al Switzler"
   }
 }

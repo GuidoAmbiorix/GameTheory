@@ -1,6 +1,6 @@
 {
  "title": "Game Theory",
- "intro": "23 libros ordenados en 6 niveles: primero aprendes a decidir y anticipar, luego dominas la teoría formal y sus clásicos sobre cooperación, y después la llevas a la negociación, la comunicación, el liderazgo de equipos, la estrategia y el poder. Cada nivel se apoya en el anterior.",
+ "intro": "36 libros ordenados en 10 niveles: primero aprendes a decidir y anticipar, luego dominas la teoría formal y sus clásicos sobre cooperación, y después la llevas a la negociación, la comunicación, el liderazgo de equipos, la estrategia y el poder. Los últimos niveles te enseñan a diseñar reglas e incentivos, a pensar con claridad, a ejercer el liderazgo técnico y a dirigir personas. Cada nivel se apoya en el anterior.",
  "levels": [
   {
    "level": 1,
@@ -189,6 +189,131 @@
      {
       "title": "Mapa de poder",
       "text": "Dibuja la coalición que sostiene las decisiones técnicas de tu empresa: quiénes son esenciales, quiénes influyentes y qué los motiva."
+     }
+    ]
+   }
+  },
+  {
+   "level": 7,
+   "title": "Diseñar las reglas",
+   "subtitle": "Incentivos, mercados y diseño de mecanismos",
+   "books": [
+    "who-gets-what",
+    "undercover-economist",
+    "algorithmic-game-theory"
+   ],
+   "intro": "Hasta aquí aprendiste a jugar bien dentro de las reglas. Este nivel te enseña a diseñarlas: cómo funcionan los mercados y los incentivos (Harford), cómo se diseñan mercados de emparejamiento que no fallan (Roth) y cómo la teoría de juegos se vuelve algoritmo en subastas, redes y sistemas (Roughgarden). Un líder técnico diseña reglas todo el tiempo: procesos, métricas, bonos y sistemas.",
+   "outcomes": [
+    "Explicar cómo los precios, la escasez y la información asimétrica mueven las decisiones",
+    "Reconocer por qué un mercado falla: se adelanta, se congestiona o no es seguro participar",
+    "Entender las subastas, la compatibilidad de incentivos y el diseño de mecanismos",
+    "Medir el costo de dejar que cada quien actúe por su cuenta (el precio de la anarquía)"
+   ],
+   "capstone": {
+    "title": "Proyecto integrador: rediseña una regla de tu organización",
+    "text": "Elige un proceso que asigna algo escaso en tu trabajo: prioridades del backlog, guardias, presupuesto, ascensos o asignación de proyectos. Describe a los participantes, la información que tiene cada uno y los incentivos actuales. Identifica dónde la regla invita a mentir, adelantarse o manipular, y propone una regla nueva en la que decir la verdad sea la mejor estrategia.",
+    "cases": [
+     {
+      "title": "Asignación de proyectos",
+      "text": "Diseña cómo repartir proyectos entre desarrolladores según sus preferencias y las necesidades de los líderes, sin que nadie gane mintiendo sobre lo que quiere."
+     },
+     {
+      "title": "Métricas que se manipulan",
+      "text": "Toma una métrica de tu equipo (velocidad, tickets cerrados, cobertura) y analiza cómo la gente la puede inflar. Rediséñala para que mejorarla coincida con mejorar el trabajo."
+     }
+    ]
+   }
+  },
+  {
+   "level": 8,
+   "title": "Pensar con claridad",
+   "subtitle": "Sesgos, ruido y sistemas",
+   "books": [
+    "thinking-fast-and-slow",
+    "noise",
+    "thinking-in-systems"
+   ],
+   "intro": "Un líder decide todo el día y lidera sistemas que se comportan de formas que nadie eligió. Este nivel te enseña cómo se equivoca tu propia mente (Kahneman), por qué personas distintas juzgan distinto el mismo caso y cómo reducir esa variabilidad (Noise), y cómo funcionan los sistemas con ciclos de retroalimentación, retrasos y puntos de palanca (Meadows).",
+   "outcomes": [
+    "Reconocer cuándo decides con el Sistema 1 y cuándo conviene activar el Sistema 2",
+    "Distinguir sesgo de ruido y aplicar higiene de decisiones en evaluaciones y estimaciones",
+    "Dibujar un sistema con sus stocks, flujos y ciclos de retroalimentación",
+    "Encontrar los puntos de palanca donde un cambio pequeño produce un efecto grande"
+   ],
+   "capstone": {
+    "title": "Proyecto integrador: audita una decisión recurrente",
+    "text": "Escoge una decisión que tu equipo toma muchas veces: estimar tareas, evaluar candidatos, priorizar incidentes o revisar código. Mide cuánto varían los juicios entre personas, identifica los sesgos que la afectan y dibuja el sistema que la rodea. Propón un protocolo que reduzca el ruido y un cambio en el sistema que mejore el resultado.",
+    "cases": [
+     {
+      "title": "Auditoría de ruido en estimaciones",
+      "text": "Pide a varios desarrolladores que estimen las mismas cinco tareas por separado. Compara la dispersión y diseña una forma de estimar que la reduzca."
+     },
+     {
+      "title": "El ciclo de la deuda técnica",
+      "text": "Dibuja el ciclo que conecta presión por entregar, atajos, deuda técnica y velocidad. Identifica el retraso que engaña al equipo y el punto de palanca para romperlo."
+     }
+    ]
+   }
+  },
+  {
+   "level": 9,
+   "title": "Liderazgo técnico",
+   "subtitle": "Staff engineer, organizaciones de ingeniería y entrega de software",
+   "books": [
+    "staff-engineer",
+    "elegant-puzzle",
+    "team-topologies",
+    "accelerate"
+   ],
+   "intro": "Este es el salto directo a tu meta. Aprendes qué hace un líder técnico sin gente a cargo y cómo gana influencia (Larson), cómo se gestionan equipos, deuda técnica y planificación en una organización de ingeniería (Larson), cómo diseñar equipos según la arquitectura del software (Skelton y Pais) y qué prácticas predicen equipos de alto rendimiento según la evidencia (Forsgren, Humble y Kim).",
+   "outcomes": [
+    "Identificar el arquetipo de staff engineer que encaja contigo y cómo se gana influencia sin autoridad",
+    "Dimensionar equipos, manejar la deuda técnica y planificar con sistemas de ingeniería",
+    "Diseñar equipos con baja carga cognitiva y formas de interacción claras",
+    "Medir el desempeño de entrega con las cuatro métricas clave y mejorarlas con capacidades concretas"
+   ],
+   "capstone": {
+    "title": "Proyecto integrador: tu plan como líder técnico",
+    "text": "Escribe un documento de estrategia técnica para tu área: diagnóstico del estado actual con las cuatro métricas de entrega, mapa de equipos y su carga cognitiva, las dos o tres apuestas técnicas más importantes y cómo vas a construir el apoyo para llevarlas a cabo sin depender de autoridad formal.",
+    "cases": [
+     {
+      "title": "Rediseño de equipos",
+      "text": "Mapea los equipos de tu área según los cuatro tipos de equipo. Detecta dónde la estructura obliga a demasiadas dependencias y propone un cambio."
+     },
+     {
+      "title": "Línea base de entrega",
+      "text": "Mide frecuencia de despliegue, tiempo de entrega, tasa de fallos en cambios y tiempo de recuperación de tu equipo, y elige la capacidad que más las mejoraría."
+     }
+    ]
+   }
+  },
+  {
+   "level": 10,
+   "title": "Dirigir personas",
+   "subtitle": "Gestión de alto rendimiento, retroalimentación y conversaciones difíciles",
+   "books": [
+    "high-output-management",
+    "radical-candor",
+    "crucial-conversations"
+   ],
+   "intro": "El último nivel trata de lo que más pesa cuando lideras: la gente. Aprendes a ver la gestión como un sistema de producción con apalancamiento (Grove), a dar retroalimentación directa sin destruir la relación (Scott) y a manejar las conversaciones donde hay mucho en juego, opiniones opuestas y emociones fuertes (Patterson y coautores). Aquí se cierra el círculo con la teoría de juegos: liderar es jugar un juego repetido con las mismas personas.",
+   "outcomes": [
+    "Medir tu trabajo como gerente por el resultado de tu equipo y elegir actividades de alto apalancamiento",
+    "Usar reuniones uno a uno, delegación y evaluaciones como herramientas de gestión",
+    "Dar y pedir retroalimentación con cuidado personal y desafío directo",
+    "Mantener el diálogo seguro en conversaciones difíciles y convertirlo en acuerdos y acción"
+   ],
+   "capstone": {
+    "title": "Proyecto integrador: tu sistema de gestión",
+    "text": "Diseña tu sistema personal como líder: qué indicadores mirarás, qué reuniones mantendrás y con qué frecuencia, cómo darás retroalimentación y cómo prepararás las conversaciones difíciles. Aplícalo durante un mes y ajusta según lo que aprendas.",
+    "cases": [
+     {
+      "title": "La conversación pendiente",
+      "text": "Elige una conversación difícil que has evitado con alguien de tu equipo o con tu jefe. Prepárala: qué quieres de verdad, qué hechos tienes, cómo mantendrás la seguridad y qué acuerdo buscas."
+     },
+     {
+      "title": "Uno a uno que sirve",
+      "text": "Rediseña tus reuniones uno a uno para que la agenda sea de la otra persona y salgan problemas reales antes de que crezcan."
      }
     ]
    }
