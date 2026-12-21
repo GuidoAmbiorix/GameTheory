@@ -1,0 +1,1315 @@
+{
+ "title": "Accelerate",
+ "titleEs": "Acelerar: la ciencia del software lean y DevOps",
+ "author": "Nicole Forsgren, Jez Humble y Gene Kim",
+ "year": 2018,
+ "level": 9,
+ "order": 33,
+ "intro": "Con años de encuestas y análisis estadístico, los autores muestran qué distingue a las organizaciones de software de alto rendimiento: cuatro métricas de entrega y veinticuatro capacidades técnicas, de procesos, de gestión y de cultura que las mejoran.",
+ "whyItMatters": "Convierte opiniones sobre cómo trabajar en evidencia. Para un líder técnico, da las métricas para medir a su equipo y la lista de capacidades donde invertir.",
+ "slug": "accelerate",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Acelerar",
+   "lede": "Todas las empresas dependen cada vez más del software, y la capacidad de entregar software con rapidez y calidad es una ventaja competitiva. Los autores investigaron durante años, con encuestas a miles de profesionales y análisis estadístico, qué distingue a las organizaciones de alto rendimiento. Su conclusión: el desempeño en la entrega de software se puede medir, predice el desempeño de la organización y se puede mejorar con un conjunto de capacidades concretas.",
+   "centralIdea": "La entrega de software rápida y estable es una ventaja competitiva medible, y se mejora desarrollando capacidades concretas, no siguiendo modelos de madurez.",
+   "simple": [
+    "Dos bancos lanzan la misma funcionalidad. Uno la tiene en producción en días y la corrige en horas si falla; el otro tarda meses y cada error es una crisis. El primero aprende y se adapta más rápido.",
+    "La forma de entregar software es una ventaja."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El software como ventaja",
+     "simple": "Hoy casi toda empresa es una empresa de software, porque su capacidad de competir depende de cómo construye y entrega software. Entregar rápido y con calidad permite experimentar, responder a los clientes y adaptarse antes que la competencia.",
+     "lesson": "Entregar software bien es una ventaja competitiva.",
+     "life": "Cuando argumentes inversiones en automatización o calidad, conéctalas con la capacidad de la empresa de responder al mercado.",
+     "crossRef": "Conecta con las ventajas de Rumelt."
+    },
+    {
+     "title": "Capacidades, no madurez",
+     "simple": "Los modelos de madurez suponen que hay un estado final al que llegar y tratan a todas las organizaciones igual. Los autores proponen en cambio un modelo de capacidades: mejorar continuamente las capacidades que más impacto tienen en el contexto propio, porque la tecnología y el entorno cambian.",
+     "lesson": "Mejora capacidades de forma continua en lugar de perseguir un nivel de madurez.",
+     "life": "En lugar de buscar una certificación de madurez, identifica las dos o tres capacidades que más limitan a tu equipo y trabaja en ellas.",
+     "crossRef": "Conecta con el apéndice de capacidades."
+    },
+    {
+     "title": "Investigación con evidencia",
+     "simple": "El libro se basa en años de encuestas a profesionales de tecnología, analizadas con métodos estadísticos rigurosos para encontrar qué prácticas predicen el alto rendimiento. Así, las recomendaciones se apoyan en evidencia y no en opiniones.",
+     "lesson": "Las prácticas de ingeniería se pueden evaluar con evidencia.",
+     "life": "Cuando alguien proponga una práctica nueva, pregunta qué evidencia hay de que mejora los resultados.",
+     "crossRef": "Conecta con la parte 2 del libro."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Conecta con el negocio",
+     "text": "La entrega de software es ventaja competitiva."
+    },
+    {
+     "title": "Elige capacidades",
+     "text": "Las que más limitan a tu equipo."
+    },
+    {
+     "title": "Pide evidencia",
+     "text": "Para las prácticas propuestas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Ventaja",
+     "text": "Entregar bien es competir mejor."
+    },
+    {
+     "title": "Capacidades",
+     "text": "Mejora continua, no niveles."
+    },
+    {
+     "title": "Evidencia",
+     "text": "Las prácticas se pueden medir."
+    }
+   ],
+   "keyTerms": [
+    "desempeno-de-entrega",
+    "capacidades-accelerate"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Medir el desempeño",
+   "lede": "Muchas formas de medir la productividad del software fallan: contar líneas de código, medir la velocidad del equipo o la utilización de las personas incentiva conductas equivocadas. Los autores proponen cuatro métricas que miden resultados globales: tiempo de entrega, frecuencia de despliegue, tiempo para restaurar el servicio y tasa de fallos en cambios. Encontraron que velocidad y estabilidad no se oponen: los equipos de alto rendimiento son mejores en ambas, y su desempeño predice el desempeño de la organización.",
+   "centralIdea": "Cuatro métricas (tiempo de entrega, frecuencia de despliegue, tiempo de recuperación y tasa de fallos) miden el desempeño de entrega, y la velocidad y la estabilidad van juntas.",
+   "simple": [
+    "Medir a un equipo por cuántas líneas de código escribe premia el código largo. Medir por qué tan rápido llega un cambio a producción y qué tan seguido falla mide lo que de verdad importa.",
+    "Hay que medir resultados, no actividad."
+   ],
+   "rules": [
+    {
+     "label": "Las cuatro métricas clave",
+     "text": "1) Tiempo de entrega: desde que el código se confirma hasta que corre en producción. 2) Frecuencia de despliegue: cada cuánto se despliega a producción. 3) Tiempo para restaurar el servicio: cuánto se tarda en recuperarse de una falla. 4) Tasa de fallos en cambios: qué porcentaje de cambios causa una falla.",
+     "note": "Las dos primeras miden velocidad; las dos últimas, estabilidad."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Las malas métricas",
+     "simple": "Las líneas de código premian el código innecesario; la velocidad del equipo en puntos es relativa a cada equipo y se infla con facilidad; la utilización alta deja sin margen para imprevistos y alarga las colas. Todas miden actividad local, no resultados globales.",
+     "lesson": "Medir actividad incentiva conductas equivocadas.",
+     "life": "Si comparas equipos por puntos de historia, inflarán sus estimaciones. Mide resultados de entrega en su lugar.",
+     "crossRef": "Conecta con perseguir la meta equivocada de Meadows."
+    },
+    {
+     "title": "Medir resultados globales",
+     "simple": "Una buena medida de desempeño se centra en resultados globales, que obligan a los equipos a colaborar, y no en resultados locales que pueden enfrentarlos. Las cuatro métricas miden el flujo completo del cambio hasta producción.",
+     "lesson": "Las buenas métricas miden resultados globales, no locales.",
+     "life": "Mide el tiempo de entrega de punta a punta, no el tiempo de cada etapa por separado.",
+     "crossRef": "Conecta con la optimización global de Meadows."
+    },
+    {
+     "title": "Velocidad y estabilidad van juntas",
+     "simple": "La creencia común es que moverse rápido sacrifica estabilidad. La investigación muestra lo contrario: los equipos de alto rendimiento despliegan más seguido, con menor tiempo de entrega, y además tienen menos fallos y se recuperan más rápido.",
+     "lesson": "Velocidad y estabilidad no se oponen.",
+     "life": "Si alguien argumenta que hay que ir más lento para ser más estable, recuerda que los mejores equipos logran ambas cosas con cambios pequeños y automatizados.",
+     "crossRef": "Conecta con las prácticas técnicas del capítulo 4."
+    },
+    {
+     "title": "El desempeño de entrega importa al negocio",
+     "simple": "Las organizaciones con mejor desempeño de entrega tienen más probabilidad de superar sus metas de rentabilidad, cuota de mercado y productividad, y también metas no comerciales como la satisfacción del cliente.",
+     "lesson": "Entregar mejor se traduce en mejores resultados de negocio.",
+     "life": "Usa las cuatro métricas para mostrar a la dirección el impacto de invertir en la plataforma de entrega.",
+     "crossRef": "Conecta con el capítulo 1."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Deja las métricas de actividad",
+     "text": "Líneas, puntos, utilización."
+    },
+    {
+     "title": "Mide las cuatro clave",
+     "text": "Velocidad y estabilidad."
+    },
+    {
+     "title": "Mide de punta a punta",
+     "text": "Resultados globales."
+    },
+    {
+     "title": "Conecta con el negocio",
+     "text": "Muestra el impacto en resultados."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Actividad",
+     "text": "Medirla incentiva mal."
+    },
+    {
+     "title": "Global",
+     "text": "Mide el flujo completo."
+    },
+    {
+     "title": "Juntas",
+     "text": "Velocidad y estabilidad."
+    },
+    {
+     "title": "Negocio",
+     "text": "Entregar bien rinde."
+    }
+   ],
+   "keyTerms": [
+    "cuatro-metricas-clave",
+    "desempeno-de-entrega"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Medir y cambiar la cultura",
+   "lede": "La cultura organizacional se puede medir. Los autores usan la tipología de Westrum, que clasifica las culturas según cómo fluye la información: patológicas, orientadas al poder; burocráticas, orientadas a las reglas; y generativas, orientadas al desempeño. Las culturas generativas predicen mejor desempeño de entrega y de la organización. Y la cultura se puede cambiar cambiando lo que la gente hace, por ejemplo adoptando prácticas técnicas y de gestión lean.",
+   "centralIdea": "Una cultura generativa, donde la información fluye y los errores se usan para aprender, predice mejor desempeño, y se puede construir cambiando las prácticas de trabajo.",
+   "simple": [
+    "En un equipo donde el que da una mala noticia es castigado, nadie avisa de los problemas hasta que explotan. En uno donde se agradece al mensajero, los problemas se detectan temprano.",
+    "Cómo fluye la información define la cultura."
+   ],
+   "rules": [
+    {
+     "label": "Tipología de Westrum",
+     "text": "Patológica (orientada al poder): poca cooperación, se castiga al mensajero, se evitan responsabilidades. Burocrática (orientada a las reglas): cooperación modesta, se ignora al mensajero, responsabilidades estrechas. Generativa (orientada al desempeño): alta cooperación, se entrena al mensajero, se comparten los riesgos, los fallos llevan a investigar.",
+     "note": "La cultura generativa predice mejor desempeño."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La cultura se mide",
+     "simple": "La cultura parece algo intangible, pero se puede medir preguntando a las personas sobre cómo fluye la información, cómo se tratan los errores y cómo se coopera entre equipos. Esas medidas permiten seguir los cambios culturales en el tiempo.",
+     "lesson": "La cultura se puede medir con preguntas concretas.",
+     "life": "Haz una encuesta breve a tu equipo con preguntas sobre si se comparte la información y cómo se tratan los errores.",
+     "crossRef": "Conecta con la medición del capítulo 2."
+    },
+    {
+     "title": "Culturas generativas",
+     "simple": "En una cultura generativa, la información fluye libremente, se coopera entre equipos, se comparten los riesgos, los fallos llevan a investigar y no a culpar, y se buscan ideas nuevas. Estas culturas tienen mejor desempeño.",
+     "lesson": "La cultura que aprende de los fallos rinde más.",
+     "life": "Haz los análisis de incidentes sin culpables, enfocados en cómo mejorar el sistema.",
+     "crossRef": "Conecta con la seguridad psicológica."
+    },
+    {
+     "title": "Cambiar la cultura cambiando prácticas",
+     "simple": "No se cambia la cultura pidiéndole a la gente que piense distinto, sino cambiando lo que hace. Adoptar prácticas como la entrega continua y la gestión lean mejora la cultura, porque cambia cómo se trabaja y cómo se colabora.",
+     "lesson": "Se cambia la cultura cambiando lo que la gente hace.",
+     "life": "En lugar de dar charlas sobre colaboración, introduce prácticas que la requieran, como revisiones de código entre equipos.",
+     "crossRef": "Conecta con modelar, documentar y compartir de An Elegant Puzzle."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide la cultura",
+     "text": "Flujo de información y trato de los errores."
+    },
+    {
+     "title": "Agradece al mensajero",
+     "text": "Premia las malas noticias tempranas."
+    },
+    {
+     "title": "Postmortems sin culpables",
+     "text": "Enfocados en el sistema."
+    },
+    {
+     "title": "Cambia prácticas",
+     "text": "Para cambiar la cultura."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Medición",
+     "text": "La cultura se mide."
+    },
+    {
+     "title": "Generativa",
+     "text": "Aprender de los fallos rinde."
+    },
+    {
+     "title": "Prácticas",
+     "text": "Cambian la cultura."
+    }
+   ],
+   "keyTerms": [
+    "tipologia-de-westrum",
+    "desempeno-de-entrega"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Prácticas técnicas",
+   "lede": "La entrega continua es un conjunto de capacidades que permiten llevar cambios a producción de forma segura, rápida y sostenible. Incluye control de versiones de todo, automatización de despliegues, integración continua, desarrollo sobre la rama principal, pruebas automatizadas, gestión de datos de prueba, seguridad integrada desde el inicio y gestión del cambio de bases de datos. Los autores encontraron que la entrega continua mejora el desempeño, reduce el agotamiento y el dolor de desplegar, y mejora la cultura.",
+   "centralIdea": "La entrega continua, basada en automatización, integración continua, pruebas y control de versiones, mejora la velocidad, la estabilidad, la cultura y el bienestar del equipo.",
+   "simple": [
+    "Si cada despliegue requiere un fin de semana de trabajo manual y nervios, el equipo despliega poco y con miedo. Si desplegar es automático y frecuente, se vuelve rutina y los errores son pequeños y fáciles de corregir.",
+    "La entrega continua quita el miedo a desplegar."
+   ],
+   "rules": [
+    {
+     "label": "Principios de la entrega continua",
+     "text": "Construir la calidad desde el principio. Trabajar en lotes pequeños. Automatizar el trabajo repetitivo. Mejorar continuamente. Todos son responsables.",
+     "note": "Requiere bases sólidas: automatización de despliegue, integración continua y pruebas automatizadas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Lotes pequeños",
+     "simple": "Trabajar en cambios pequeños y frecuentes reduce el riesgo de cada cambio, acelera la retroalimentación y facilita encontrar y corregir errores. Los cambios grandes acumulan riesgo y son difíciles de revisar y revertir.",
+     "lesson": "Cambios pequeños, riesgo pequeño.",
+     "life": "Divide las funcionalidades grandes en cambios que puedan llegar a producción en uno o dos días.",
+     "crossRef": "Conecta con la gestión lean del capítulo 7."
+    },
+    {
+     "title": "Integración continua y rama principal",
+     "simple": "Integrar el código a la rama principal con frecuencia, al menos una vez al día, con pruebas automáticas que se ejecutan en cada cambio, evita los conflictos dolorosos de las ramas largas. Los equipos de alto rendimiento trabajan con ramas de vida corta.",
+     "lesson": "Integrar seguido evita los conflictos grandes.",
+     "life": "Si las ramas de tu equipo viven semanas, establece la meta de integrarlas en menos de un día.",
+     "crossRef": "Conecta con los lotes pequeños."
+    },
+    {
+     "title": "Automatizar despliegues y pruebas",
+     "simple": "Automatizar el despliegue y las pruebas hace que llevar un cambio a producción sea repetible y confiable. Las pruebas automatizadas confiables, mantenidas por los propios desarrolladores, son clave para tener confianza en cada cambio.",
+     "lesson": "La automatización hace los despliegues confiables.",
+     "life": "Si tu despliegue tiene pasos manuales, automatízalos uno por uno empezando por los que más errores causan.",
+     "crossRef": "Conecta con la carga extrínseca de Team Topologies."
+    },
+    {
+     "title": "Control de versiones de todo",
+     "simple": "No solo el código: la configuración, los scripts, la infraestructura y los datos de prueba también deben estar en control de versiones. Así cualquier entorno se puede reproducir y cualquier cambio se puede rastrear.",
+     "lesson": "Lo que no está versionado no es reproducible.",
+     "life": "Pon la configuración de tus entornos y tu infraestructura en el repositorio, junto al código.",
+     "crossRef": "Conecta con la infraestructura como código."
+    },
+    {
+     "title": "Menos dolor y agotamiento",
+     "simple": "La entrega continua no solo mejora el desempeño: también reduce el dolor de desplegar y el agotamiento del equipo, y mejora la identificación con la organización. Desplegar sin miedo mejora la vida de los ingenieros.",
+     "lesson": "La buena ingeniería también es bienestar.",
+     "life": "Pregunta a tu equipo cuánto les asusta desplegar. Si la respuesta es «mucho», ahí hay una inversión que mejora resultados y bienestar.",
+     "crossRef": "Conecta con el capítulo 9."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Achica los cambios",
+     "text": "Que lleguen a producción en uno o dos días."
+    },
+    {
+     "title": "Integra a diario",
+     "text": "Ramas de vida corta."
+    },
+    {
+     "title": "Automatiza",
+     "text": "Despliegue y pruebas."
+    },
+    {
+     "title": "Versiona todo",
+     "text": "Configuración e infraestructura."
+    },
+    {
+     "title": "Mide el miedo a desplegar",
+     "text": "Indicador de bienestar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Lotes",
+     "text": "Pequeños es seguro."
+    },
+    {
+     "title": "Integración",
+     "text": "Seguido evita conflictos."
+    },
+    {
+     "title": "Automatización",
+     "text": "Repetible y confiable."
+    },
+    {
+     "title": "Versiones",
+     "text": "Todo reproducible."
+    },
+    {
+     "title": "Bienestar",
+     "text": "Ingeniería que cuida."
+    }
+   ],
+   "keyTerms": [
+    "entrega-continua",
+    "cuatro-metricas-clave"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Arquitectura",
+   "lede": "El tipo de sistema, sea moderno o heredado, importa menos de lo que se cree. Lo que predice el alto rendimiento es una arquitectura poco acoplada: que los equipos puedan probar y desplegar sus servicios de forma independiente, sin coordinar con otros equipos ni depender de entornos integrados complejos. Además, los equipos que pueden elegir sus propias herramientas rinden mejor. La arquitectura y la estructura de los equipos deben diseñarse juntas.",
+   "centralIdea": "Lo que predice el alto rendimiento no es la tecnología sino una arquitectura poco acoplada que permite a cada equipo probar y desplegar por su cuenta.",
+   "simple": [
+    "Si para desplegar tu servicio tienes que esperar a que otros tres equipos terminen y probar todo junto en un entorno compartido, cualquier retraso de ellos te frena. Si puedes desplegar solo, avanzas a tu ritmo.",
+    "La independencia es lo que importa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La tecnología importa menos",
+     "simple": "Los equipos con sistemas heredados pueden tener alto rendimiento, y los que tienen tecnologías modernas pueden tenerlo bajo. Lo determinante no es la antigüedad del sistema sino su arquitectura y las prácticas del equipo.",
+     "lesson": "No es la tecnología, es cómo está organizada.",
+     "life": "No justifiques el bajo rendimiento por tener un sistema viejo. Pregunta si los equipos pueden probar y desplegar por su cuenta.",
+     "crossRef": "Conecta con Team Topologies."
+    },
+    {
+     "title": "Arquitectura poco acoplada",
+     "simple": "Una arquitectura poco acoplada permite que los equipos hagan cambios grandes en sus sistemas sin pedir permiso ni coordinar con otros, que prueben por su cuenta y que desplieguen de forma independiente. Esa capacidad es uno de los mayores predictores del desempeño.",
+     "lesson": "Poder cambiar, probar y desplegar sin depender de otros predice el rendimiento.",
+     "life": "Mide cuántos despliegues de tu equipo necesitan coordinarse con otros. Reducir ese número es una prioridad de arquitectura.",
+     "crossRef": "Conecta con la ley de Conway."
+    },
+    {
+     "title": "Escalar equipos y productividad",
+     "simple": "Con arquitecturas poco acopladas, la productividad puede crecer al agregar ingenieros, porque cada equipo avanza sin bloquear a otros. Con arquitecturas acopladas, agregar gente aumenta la coordinación y la productividad por persona cae.",
+     "lesson": "El bajo acoplamiento permite crecer sin perder productividad.",
+     "life": "Antes de contratar mucho, asegúrate de que la arquitectura permita que los nuevos equipos trabajen sin bloquearse entre sí.",
+     "crossRef": "Conecta con el crecimiento de An Elegant Puzzle."
+    },
+    {
+     "title": "Dejar elegir las herramientas",
+     "simple": "Los equipos que pueden elegir sus propias herramientas tienen mejor desempeño, porque eligen lo que mejor sirve a su trabajo. Esto no impide tener estándares, pero los estándares deben ganarse por su utilidad, no imponerse.",
+     "lesson": "La autonomía en las herramientas mejora el desempeño.",
+     "life": "Si tienes una plataforma estándar, hazla tan buena que los equipos la elijan por gusto, no por obligación.",
+     "crossRef": "Conecta con las libertades de An Elegant Puzzle."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No culpes a la tecnología",
+     "text": "Revisa la arquitectura y las prácticas."
+    },
+    {
+     "title": "Mide la dependencia",
+     "text": "Despliegues que requieren coordinación."
+    },
+    {
+     "title": "Prepara antes de crecer",
+     "text": "Arquitectura que permita equipos independientes."
+    },
+    {
+     "title": "Gana los estándares",
+     "text": "Que se elijan por utilidad."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tecnología",
+     "text": "Importa menos de lo que crees."
+    },
+    {
+     "title": "Acoplamiento",
+     "text": "La independencia predice el rendimiento."
+    },
+    {
+     "title": "Escala",
+     "text": "Bajo acoplamiento permite crecer."
+    },
+    {
+     "title": "Herramientas",
+     "text": "Autonomía mejora resultados."
+    }
+   ],
+   "keyTerms": [
+    "arquitectura-poco-acoplada",
+    "ley-de-conway"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Integrar la seguridad en el ciclo de entrega",
+   "lede": "En muchas organizaciones, la seguridad de la información interviene al final del proceso, como una revisión que frena la entrega. Los autores encontraron que integrar la seguridad desde el principio, con los equipos de seguridad participando en el diseño, revisando de forma continua y ofreciendo herramientas y bibliotecas preaprobadas, mejora el desempeño de entrega y la seguridad a la vez.",
+   "centralIdea": "Integrar la seguridad desde el diseño, con herramientas que los equipos puedan usar solos, mejora a la vez la seguridad y la velocidad de entrega.",
+   "simple": [
+    "Si el equipo de seguridad solo revisa al final, encuentra problemas cuando corregirlos es caro y todos se frustran. Si participa desde el diseño y ofrece librerías seguras listas para usar, los problemas no aparecen.",
+    "La seguridad funciona mejor desde el inicio."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Desplazar la seguridad a la izquierda",
+     "simple": "Integrar la seguridad al principio del ciclo, en el diseño y el desarrollo, permite detectar los problemas cuando son baratos de corregir. Esperar al final convierte la seguridad en un cuello de botella.",
+     "lesson": "La seguridad temprana es más barata y rápida.",
+     "life": "Invita a alguien de seguridad a las revisiones de diseño de funcionalidades sensibles, no solo a la revisión final.",
+     "crossRef": "Conecta con la calidad desde el principio."
+    },
+    {
+     "title": "Herramientas preaprobadas",
+     "simple": "Cuando el equipo de seguridad ofrece bibliotecas, paquetes y herramientas ya revisadas que los desarrolladores pueden usar por su cuenta, la seguridad se vuelve parte del trabajo diario sin frenarlo.",
+     "lesson": "Lo seguro debe ser lo fácil de usar.",
+     "life": "Crea una plantilla de servicio con autenticación, registro y dependencias aprobadas. Así lo seguro es lo predeterminado.",
+     "crossRef": "Conecta con el poder de lo predeterminado de Kahneman."
+    },
+    {
+     "title": "Seguridad y velocidad juntas",
+     "simple": "Igual que con la estabilidad, la seguridad no tiene por qué oponerse a la velocidad. Los equipos que integran la seguridad en su proceso tienen mejor desempeño y dedican menos tiempo a corregir problemas de seguridad.",
+     "lesson": "La seguridad integrada no frena, acelera.",
+     "life": "Si tu equipo pasa semanas corrigiendo hallazgos de una auditoría, integra controles automáticos en el pipeline.",
+     "crossRef": "Conecta con el capítulo 2."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Seguridad en el diseño",
+     "text": "Desde el inicio."
+    },
+    {
+     "title": "Ofrece plantillas seguras",
+     "text": "Lo seguro por defecto."
+    },
+    {
+     "title": "Automatiza controles",
+     "text": "En el pipeline."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Temprano",
+     "text": "Más barato y rápido."
+    },
+    {
+     "title": "Fácil",
+     "text": "Lo seguro, lo predeterminado."
+    },
+    {
+     "title": "Juntas",
+     "text": "Seguridad y velocidad."
+    }
+   ],
+   "keyTerms": [
+    "entrega-continua",
+    "desempeno-de-entrega"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Prácticas de gestión para el software",
+   "lede": "Las prácticas de gestión lean, adaptadas al software, mejoran el desempeño de entrega. Los autores identifican varias: limitar el trabajo en curso, usar tableros visuales para mostrar el estado del trabajo, usar datos de monitoreo para tomar decisiones de negocio, y aplicar un proceso de aprobación de cambios ligero. Encontraron que las aprobaciones externas pesadas, como los comités de cambios, no mejoran la estabilidad y sí frenan la entrega.",
+   "centralIdea": "La gestión lean (limitar el trabajo en curso, visualizar el trabajo, decidir con datos y aprobar cambios con revisión entre pares) mejora el desempeño; los comités de aprobación externos lo empeoran.",
+   "simple": [
+    "Si cada cambio debe pasar por un comité que se reúne una vez por semana, los cambios se acumulan, se vuelven grandes y riesgosos. La revisión entre compañeros del mismo equipo es más rápida y no es menos segura.",
+    "Más burocracia no da más estabilidad."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Limitar el trabajo en curso",
+     "simple": "Tener demasiadas tareas abiertas a la vez alarga el tiempo de cada una, oculta los cuellos de botella y aumenta el cambio de contexto. Limitar el trabajo en curso obliga a terminar antes de empezar y hace visibles los obstáculos.",
+     "lesson": "Menos trabajo en paralelo, más trabajo terminado.",
+     "life": "Pon un límite de tareas en curso por persona en el tablero del equipo y respétalo.",
+     "crossRef": "Conecta con los ciclos de balance de Meadows."
+    },
+    {
+     "title": "Visualizar el trabajo",
+     "simple": "Los tableros visuales que muestran el estado del trabajo y la calidad hacen que todos vean dónde están los problemas y facilitan la colaboración. La información visible permite actuar rápido.",
+     "lesson": "Lo visible se gestiona mejor.",
+     "life": "Ten un tablero visible con el trabajo en curso, los bloqueos y las métricas de calidad del equipo.",
+     "crossRef": "Conecta con los flujos de información de Meadows."
+    },
+    {
+     "title": "Decidir con datos de producción",
+     "simple": "Usar los datos de monitoreo de las aplicaciones y la infraestructura para tomar decisiones de negocio, no solo para detectar fallas, conecta el trabajo técnico con los resultados.",
+     "lesson": "Los datos de producción informan decisiones de negocio.",
+     "life": "Comparte con producto los datos de uso real de las funcionalidades para decidir qué mejorar o retirar.",
+     "crossRef": "Conecta con el capítulo 8."
+    },
+    {
+     "title": "Aprobaciones ligeras",
+     "simple": "Los procesos de aprobación externos, como un comité de cambios, no se asocian con mayor estabilidad y sí con menor velocidad. La revisión entre pares dentro del equipo, apoyada en automatización, logra lo mismo con mucho menos costo.",
+     "lesson": "Los comités de cambios frenan sin aportar estabilidad.",
+     "life": "Si tu empresa tiene un comité de cambios para todo, propón reemplazarlo por revisión entre pares y controles automáticos para los cambios de bajo riesgo.",
+     "crossRef": "Conecta con las reglas que eluden su propósito de Meadows."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Limita el trabajo en curso",
+     "text": "Termina antes de empezar."
+    },
+    {
+     "title": "Haz visible el trabajo",
+     "text": "Tableros con bloqueos y calidad."
+    },
+    {
+     "title": "Comparte datos de uso",
+     "text": "Con producto."
+    },
+    {
+     "title": "Aligera las aprobaciones",
+     "text": "Pares y automatización."
+    }
+   ],
+   "morals": [
+    {
+     "title": "WIP",
+     "text": "Menos en paralelo, más terminado."
+    },
+    {
+     "title": "Visible",
+     "text": "Se gestiona mejor."
+    },
+    {
+     "title": "Datos",
+     "text": "Producción informa al negocio."
+    },
+    {
+     "title": "Comités",
+     "text": "Frenan sin estabilizar."
+    }
+   ],
+   "keyTerms": [
+    "limite-de-trabajo-en-curso",
+    "desempeno-de-entrega"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Desarrollo de producto",
+   "lede": "Las prácticas lean de desarrollo de producto también mejoran el desempeño. Los autores destacan cuatro: dividir el trabajo en lotes pequeños que se puedan completar rápido, hacer visible el flujo de trabajo desde la idea hasta el cliente, recoger y usar la retroalimentación de los clientes, y dar a los equipos autoridad para experimentar y cambiar las especificaciones durante el desarrollo. Estas prácticas mejoran el desempeño de entrega y el de la organización.",
+   "centralIdea": "Trabajar en lotes pequeños, hacer visible el flujo, escuchar al cliente y dejar experimentar a los equipos mejora el desarrollo de producto y el desempeño de la organización.",
+   "simple": [
+    "En lugar de pasar seis meses construyendo una funcionalidad completa según una especificación fija, se puede lanzar una versión pequeña en dos semanas, ver cómo la usan los clientes y ajustar.",
+    "Experimentar en pequeño reduce el riesgo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lotes pequeños de producto",
+     "simple": "Dividir las funcionalidades en piezas que se puedan completar y lanzar en menos de una semana permite aprender rápido de los usuarios y reducir el riesgo de construir algo que nadie quiere.",
+     "lesson": "Piezas pequeñas de producto permiten aprender rápido.",
+     "life": "Antes de planificar una funcionalidad grande, define cuál es la versión mínima que se puede lanzar en una semana.",
+     "crossRef": "Conecta con los lotes pequeños del capítulo 4."
+    },
+    {
+     "title": "Visibilidad del flujo",
+     "simple": "Los equipos que entienden y ven el flujo completo de trabajo, desde la idea hasta el cliente, toman mejores decisiones y detectan antes los obstáculos.",
+     "lesson": "Ver el flujo completo mejora las decisiones.",
+     "life": "Mapea con tu equipo el recorrido de una idea hasta producción y marca dónde se detiene más tiempo.",
+     "crossRef": "Conecta con el mapa de flujo de valor."
+    },
+    {
+     "title": "Retroalimentación del cliente",
+     "simple": "Recoger de forma activa la opinión y el comportamiento de los clientes y usarla para ajustar el producto mejora los resultados. Sin esa retroalimentación, el equipo construye según suposiciones.",
+     "lesson": "Construir sin escuchar al cliente es construir a ciegas.",
+     "life": "Incluye en cada lanzamiento una forma de medir el uso y recoger la opinión de los usuarios.",
+     "crossRef": "Conecta con la validación de producto de An Elegant Puzzle."
+    },
+    {
+     "title": "Autoridad para experimentar",
+     "simple": "Los equipos que tienen autoridad para crear y cambiar especificaciones durante el desarrollo, sin pedir permiso para cada ajuste, tienen mejor desempeño. La experimentación necesita autonomía.",
+     "lesson": "Experimentar requiere autonomía para cambiar el plan.",
+     "life": "Da a tu equipo la autoridad para ajustar el alcance de una funcionalidad según lo que aprendan, dentro de un objetivo claro.",
+     "crossRef": "Conecta con la autoorganización de Meadows."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Define la versión mínima",
+     "text": "Lanzable en una semana."
+    },
+    {
+     "title": "Mapea el flujo",
+     "text": "De la idea al cliente."
+    },
+    {
+     "title": "Mide el uso",
+     "text": "En cada lanzamiento."
+    },
+    {
+     "title": "Da autonomía",
+     "text": "Para ajustar el alcance."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Pequeño",
+     "text": "Aprender rápido."
+    },
+    {
+     "title": "Flujo",
+     "text": "Ver todo el camino."
+    },
+    {
+     "title": "Cliente",
+     "text": "Escuchar o construir a ciegas."
+    },
+    {
+     "title": "Autonomía",
+     "text": "Para experimentar."
+    }
+   ],
+   "keyTerms": [
+    "desempeno-de-entrega",
+    "capacidades-accelerate"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Hacer el trabajo sostenible",
+   "lede": "El trabajo de entrega de software puede ser doloroso y agotador. Los autores estudian el «dolor de desplegar», el miedo y la ansiedad al llevar cambios a producción, y el agotamiento. Encontraron que las prácticas técnicas y de gestión que mejoran el desempeño también reducen el dolor de desplegar y el agotamiento. El agotamiento no es solo un problema individual: lo causan factores organizacionales que los líderes pueden cambiar.",
+   "centralIdea": "El dolor de desplegar y el agotamiento se reducen con buenas prácticas técnicas y de gestión; el agotamiento es un problema organizacional que los líderes pueden atacar.",
+   "simple": [
+    "Si cada despliegue se hace de noche, con todo el equipo despierto y con miedo, la gente se agota. Si desplegar es automático y rutinario, ese estrés desaparece.",
+    "El bienestar depende de cómo se trabaja."
+   ],
+   "rules": [
+    {
+     "label": "Factores organizacionales del agotamiento",
+     "text": "Sobrecarga de trabajo, falta de control, recompensas insuficientes, ruptura de la comunidad, falta de justicia y conflicto de valores.",
+     "note": "Los líderes pueden actuar sobre ellos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El dolor de desplegar",
+     "simple": "Cuando desplegar es difícil, manual y riesgoso, los equipos lo sienten como algo temido. Ese dolor indica problemas en el proceso y se asocia con peor desempeño y peor cultura. Las prácticas de entrega continua lo reducen.",
+     "lesson": "El miedo a desplegar señala un proceso roto.",
+     "life": "Pregunta a tu equipo cómo se siente antes de cada despliegue. Si hay miedo, prioriza automatizar y achicar los cambios.",
+     "crossRef": "Conecta con el capítulo 4."
+    },
+    {
+     "title": "Agotamiento",
+     "simple": "El agotamiento es un estado de cansancio físico y emocional causado por el estrés prolongado en el trabajo. No se resuelve solo con que las personas descansen más: sus causas son organizacionales y requieren cambios en el entorno.",
+     "lesson": "El agotamiento es un problema de la organización, no solo de la persona.",
+     "life": "Si alguien del equipo está agotado, además de darle tiempo libre, revisa qué del entorno lo está causando.",
+     "crossRef": "Conecta con los héroes de An Elegant Puzzle."
+    },
+    {
+     "title": "Lo que los líderes pueden hacer",
+     "simple": "Los líderes pueden reducir el agotamiento atacando sus causas: limitar la sobrecarga, dar control a las personas sobre su trabajo, reconocer el esfuerzo, fomentar la comunidad, asegurar la justicia y alinear los valores. También invirtiendo en las prácticas que reducen el dolor de desplegar.",
+     "lesson": "Los líderes tienen palancas concretas contra el agotamiento.",
+     "life": "Revisa los seis factores del agotamiento en tu equipo y elige uno para mejorar este trimestre.",
+     "crossRef": "Conecta con el bienestar de Kahneman."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide el miedo a desplegar",
+     "text": "Señal de proceso roto."
+    },
+    {
+     "title": "Ataca las causas",
+     "text": "No solo des descanso."
+    },
+    {
+     "title": "Revisa los seis factores",
+     "text": "Elige uno por trimestre."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Dolor",
+     "text": "Señala un proceso roto."
+    },
+    {
+     "title": "Agotamiento",
+     "text": "Es organizacional."
+    },
+    {
+     "title": "Palancas",
+     "text": "Los líderes pueden actuar."
+    }
+   ],
+   "keyTerms": [
+    "agotamiento",
+    "entrega-continua"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Satisfacción, identidad y compromiso",
+   "lede": "Las organizaciones de alto rendimiento tienen empleados más satisfechos y comprometidos. Los autores midieron la lealtad de los empleados con la pregunta de si recomendarían su organización como lugar de trabajo, y encontraron que es mayor en las organizaciones de alto rendimiento. Las prácticas técnicas y de gestión aumentan la identificación de las personas con su organización. También destacan el valor de la diversidad y la inclusión para el desempeño.",
+   "centralIdea": "Las buenas prácticas de entrega y gestión aumentan la satisfacción, la identificación y el compromiso de las personas, que a su vez sostienen el alto rendimiento.",
+   "simple": [
+    "En un equipo donde el trabajo fluye, los despliegues no dan miedo y la gente tiene voz sobre cómo trabaja, las personas recomiendan su empresa a sus amigos. Esa recomendación es una señal de salud.",
+    "Las buenas prácticas también retienen talento."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lealtad de los empleados",
+     "simple": "Una medida útil es preguntar a los empleados qué tan probable es que recomienden su organización como lugar de trabajo. Las organizaciones de alto rendimiento obtienen puntuaciones mucho más altas en esa pregunta.",
+     "lesson": "Que tu gente recomiende la empresa es señal de salud.",
+     "life": "Pregunta a tu equipo, de forma anónima, si recomendaría trabajar en él. Revisa la respuesta cada trimestre.",
+     "crossRef": "Conecta con la medición de la cultura."
+    },
+    {
+     "title": "Identificación con la organización",
+     "simple": "Las personas que se identifican con su organización, que sienten que sus valores coinciden y que su trabajo importa, trabajan mejor. Las prácticas de entrega continua y gestión lean aumentan esa identificación.",
+     "lesson": "Las buenas prácticas hacen que la gente sienta que su trabajo importa.",
+     "life": "Conecta el trabajo diario de tu equipo con su impacto en los usuarios. Muéstrales cómo se usa lo que construyen.",
+     "crossRef": "Conecta con Radical Candor."
+    },
+    {
+     "title": "Diversidad e inclusión",
+     "simple": "Los equipos diversos y los entornos inclusivos se asocian con mejor desempeño. La diversidad no basta por sí sola: hace falta un entorno donde todas las personas se sientan incluidas y puedan contribuir.",
+     "lesson": "La diversidad rinde cuando hay inclusión.",
+     "life": "Además de contratar con diversidad, asegúrate de que todas las voces se escuchen en las reuniones del equipo.",
+     "crossRef": "Conecta con la oportunidad y pertenencia de An Elegant Puzzle."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide la lealtad",
+     "text": "¿Recomendarían el equipo?"
+    },
+    {
+     "title": "Muestra el impacto",
+     "text": "Cómo se usa lo que construyen."
+    },
+    {
+     "title": "Incluye todas las voces",
+     "text": "No solo contrates diverso."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Lealtad",
+     "text": "Señal de salud."
+    },
+    {
+     "title": "Identidad",
+     "text": "El trabajo que importa."
+    },
+    {
+     "title": "Inclusión",
+     "text": "La diversidad necesita inclusión."
+    }
+   ],
+   "keyTerms": [
+    "desempeno-de-entrega",
+    "tipologia-de-westrum"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Líderes y gerentes",
+   "lede": "El liderazgo transformacional influye en el desempeño a través de las capacidades técnicas y de gestión que habilita. Los autores miden cinco dimensiones: visión, comunicación inspiradora, estímulo intelectual, liderazgo de apoyo y reconocimiento personal. Los equipos con líderes débiles en estas dimensiones tienen menos probabilidad de alto rendimiento. Los líderes no pueden lograr el alto desempeño solos, pero crean las condiciones para que los equipos lo logren.",
+   "centralIdea": "El liderazgo transformacional (visión, comunicación inspiradora, estímulo intelectual, apoyo y reconocimiento) crea las condiciones para que los equipos adopten las prácticas que llevan al alto rendimiento.",
+   "simple": [
+    "Un líder que explica hacia dónde va el equipo, lo desafía a pensar distinto, lo apoya cuando hay problemas y reconoce los logros, crea un entorno donde la gente se atreve a mejorar los procesos.",
+    "El líder no hace el trabajo, crea las condiciones."
+   ],
+   "rules": [
+    {
+     "label": "Cinco dimensiones del liderazgo transformacional",
+     "text": "1) Visión: claridad sobre hacia dónde va la organización. 2) Comunicación inspiradora: motiva aun en la incertidumbre. 3) Estímulo intelectual: desafía a pensar de nuevas formas. 4) Liderazgo de apoyo: se preocupa por las necesidades de las personas. 5) Reconocimiento personal: elogia y reconoce los logros.",
+     "note": "Los líderes débiles en estas dimensiones hacen menos probable el alto rendimiento."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Liderazgo transformacional",
+     "simple": "El liderazgo transformacional motiva a las personas a superar sus expectativas apelando a sus valores y su sentido de propósito. No actúa directamente sobre el desempeño, sino habilitando las prácticas técnicas y de gestión que lo producen.",
+     "lesson": "El buen liderazgo habilita las prácticas que producen resultados.",
+     "life": "Evalúa tu liderazgo en las cinco dimensiones y elige la más débil para trabajarla este trimestre.",
+     "crossRef": "Conecta con Radical Candor."
+    },
+    {
+     "title": "Los líderes crean condiciones",
+     "simple": "Los líderes no pueden lograr el alto desempeño solos. Su papel es crear un entorno donde los equipos puedan adoptar buenas prácticas: dar tiempo y recursos para mejorar, proteger de las presiones que impiden la calidad y alinear los objetivos.",
+     "lesson": "El líder crea el entorno; el equipo crea los resultados.",
+     "life": "Reserva explícitamente tiempo del equipo para mejorar sus procesos, no solo para entregar funcionalidades.",
+     "crossRef": "Conecta con High Output Management."
+    },
+    {
+     "title": "Lo que hacen los buenos gerentes",
+     "simple": "Los gerentes pueden mejorar el desempeño invirtiendo en el desarrollo de su gente, dando autonomía, reduciendo el miedo a fallar, facilitando la colaboración entre equipos y creando espacio para aprender, por ejemplo con presupuestos de formación y tiempo para experimentar.",
+     "lesson": "Invertir en las personas mejora el desempeño.",
+     "life": "Asigna a cada persona del equipo un presupuesto y tiempo de aprendizaje, y pregúntale cómo lo usará.",
+     "crossRef": "Conecta con An Elegant Puzzle."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Evalúa las cinco dimensiones",
+     "text": "Trabaja la más débil."
+    },
+    {
+     "title": "Reserva tiempo de mejora",
+     "text": "No solo de entrega."
+    },
+    {
+     "title": "Invierte en aprendizaje",
+     "text": "Presupuesto y tiempo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Transformacional",
+     "text": "Habilita las prácticas."
+    },
+    {
+     "title": "Condiciones",
+     "text": "El líder crea el entorno."
+    },
+    {
+     "title": "Personas",
+     "text": "Invertir en ellas rinde."
+    }
+   ],
+   "keyTerms": [
+    "liderazgo-transformacional",
+    "desempeno-de-entrega"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "La ciencia detrás del libro",
+   "lede": "La segunda parte del libro explica cómo se hizo la investigación. Los autores distinguen entre investigación descriptiva, que describe lo que pasa, investigación inferencial, que busca relaciones y predicciones a partir de teoría, y la mera correlación. Su estudio es inferencial y predictivo: proponen modelos basados en teoría y los prueban con datos, lo que permite afirmar que ciertas prácticas predicen el desempeño, aunque no se pueda probar causalidad en sentido estricto.",
+   "centralIdea": "La investigación de Accelerate es inferencial y predictiva: propone modelos basados en teoría y los prueba con datos, lo que permite decir qué prácticas predicen el desempeño.",
+   "simple": [
+    "Decir «los equipos que despliegan seguido tienen menos fallos» es una correlación. Proponer por qué ocurre, construir un modelo y probarlo con muchos datos es lo que permite decir que desplegar seguido predice menos fallos.",
+    "La teoría da sentido a los datos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tipos de investigación",
+     "simple": "La investigación cualitativa describe con detalle sin medir; la cuantitativa usa números. Dentro de la cuantitativa, la descriptiva resume lo que pasa, la inferencial predice relaciones a partir de teoría y la experimental prueba causalidad con control. Cada una permite conclusiones distintas.",
+     "lesson": "Cada tipo de investigación permite conclusiones distintas.",
+     "life": "Cuando leas un estudio sobre prácticas de ingeniería, pregunta si es descriptivo, inferencial o experimental antes de creer sus conclusiones.",
+     "crossRef": "Conecta con la evidencia de Superforecasting."
+    },
+    {
+     "title": "Correlación no es causalidad",
+     "simple": "Que dos cosas aparezcan juntas no prueba que una cause la otra: puede haber una tercera causa o una coincidencia. La investigación inferencial, guiada por teoría, reduce ese riesgo, aunque no lo elimina por completo.",
+     "lesson": "Que dos cosas vayan juntas no prueba que una cause la otra.",
+     "life": "Si los equipos con más reuniones rinden menos, no concluyas que las reuniones causan el bajo rendimiento sin considerar otras explicaciones.",
+     "crossRef": "Conecta con el pensamiento causal de Kahneman."
+    },
+    {
+     "title": "Modelos basados en teoría",
+     "simple": "Los autores primero propusieron, con base en teoría y experiencia, qué prácticas deberían mejorar el desempeño y por qué, y luego probaron esos modelos con los datos. Este enfoque evita encontrar patrones casuales en los datos.",
+     "lesson": "Proponer la teoría antes de mirar los datos evita patrones casuales.",
+     "life": "Antes de analizar las métricas de tu equipo, escribe qué esperas encontrar y por qué. Así evitarás inventar explicaciones después.",
+     "crossRef": "Conecta con la estrategia como hipótesis de Rumelt."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Clasifica la evidencia",
+     "text": "Descriptiva, inferencial o experimental."
+    },
+    {
+     "title": "Desconfía de la correlación",
+     "text": "Busca otras explicaciones."
+    },
+    {
+     "title": "Escribe tu hipótesis primero",
+     "text": "Antes de mirar los datos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tipos",
+     "text": "Cada investigación dice cosas distintas."
+    },
+    {
+     "title": "Correlación",
+     "text": "No es causalidad."
+    },
+    {
+     "title": "Teoría",
+     "text": "Primero la hipótesis."
+    }
+   ],
+   "keyTerms": [
+    "desempeno-de-entrega"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "Introducción a la psicometría",
+   "lede": "Muchos conceptos importantes, como la cultura o el liderazgo, no se pueden medir directamente. La psicometría mide estos constructos latentes mediante varias preguntas que capturan distintos aspectos del mismo concepto. Los autores explican cómo verifican que sus medidas son válidas, que miden lo que dicen medir, y confiables, que dan resultados consistentes, y por qué eso permite confiar en los datos de encuestas.",
+   "centralIdea": "Los conceptos que no se pueden observar directamente se miden con varias preguntas bien diseñadas, verificando que la medida sea válida y confiable.",
+   "simple": [
+    "No hay un termómetro para medir la confianza en un equipo. Pero si preguntas varias cosas relacionadas («¿te sientes cómodo admitiendo errores?», «¿se comparte la información?») y las respuestas van juntas, estás midiendo algo real.",
+    "Lo invisible se mide con varias preguntas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Constructos latentes",
+     "simple": "Un constructo latente es un concepto que no se puede observar directamente, como la cultura o la satisfacción. Se mide con varias preguntas que capturan sus distintas facetas, y se combinan para obtener una medida más robusta que una sola pregunta.",
+     "lesson": "Lo que no se ve se mide con varias preguntas.",
+     "life": "Para medir el clima de tu equipo, usa varias preguntas relacionadas en lugar de una sola.",
+     "crossRef": "Conecta con la medición de la cultura del capítulo 3."
+    },
+    {
+     "title": "Validez",
+     "simple": "Una medida es válida si mide lo que dice medir. Se verifica comprobando que las preguntas de un mismo concepto se relacionan entre sí y que se distinguen de las de otros conceptos.",
+     "lesson": "Una medida válida mide lo que dice medir.",
+     "life": "Si tu encuesta de satisfacción en realidad mide el ánimo del día, no es válida. Revisa que las preguntas apunten al concepto.",
+     "crossRef": "Conecta con la ilusión de validez de Kahneman."
+    },
+    {
+     "title": "Confiabilidad",
+     "simple": "Una medida es confiable si da resultados consistentes: las personas responden de forma coherente a las preguntas del mismo concepto. Sin confiabilidad, los resultados varían por ruido y no por cambios reales.",
+     "lesson": "Una medida confiable no depende del ruido.",
+     "life": "Repite las mismas preguntas en cada encuesta para poder comparar en el tiempo.",
+     "crossRef": "Conecta con Noise."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Usa varias preguntas",
+     "text": "Para medir lo invisible."
+    },
+    {
+     "title": "Verifica la validez",
+     "text": "Que mida lo que dice."
+    },
+    {
+     "title": "Mantén las preguntas",
+     "text": "Para comparar en el tiempo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Latente",
+     "text": "Lo invisible se mide."
+    },
+    {
+     "title": "Validez",
+     "text": "Mide lo que dice."
+    },
+    {
+     "title": "Confiabilidad",
+     "text": "Sin ruido."
+    }
+   ],
+   "keyTerms": [
+    "constructo-latente",
+    "ruido"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 14,
+   "title": "¿Por qué usar una encuesta?",
+   "lede": "Se suele desconfiar de las encuestas y preferir los datos de los sistemas. Los autores defienden las encuestas: permiten recoger datos de muchas organizaciones de forma rápida, medir cosas que los sistemas no registran como la cultura, y obtener una visión completa del proceso. Los datos de sistemas también tienen problemas: pueden estar incompletos, ser difíciles de comparar entre organizaciones y no medir lo que importa. Lo ideal es combinar ambos.",
+   "centralIdea": "Las encuestas bien diseñadas miden lo que los sistemas no registran y permiten comparar muchas organizaciones; lo ideal es combinarlas con datos de sistemas.",
+   "simple": [
+    "Tu sistema de despliegue registra cuántas veces despliegas, pero no si el equipo siente miedo al hacerlo ni si confía en sus compañeros. Para eso hay que preguntar.",
+    "Algunas cosas solo se saben preguntando."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo que solo se sabe preguntando",
+     "simple": "Los sistemas registran eventos técnicos, pero no la cultura, la satisfacción, el miedo o la percepción de las personas. Para medir esos factores, que influyen mucho en el desempeño, las encuestas son la herramienta adecuada.",
+     "lesson": "La percepción y la cultura solo se miden preguntando.",
+     "life": "Complementa tus métricas técnicas con una encuesta breve al equipo sobre su experiencia de trabajo.",
+     "crossRef": "Conecta con la medición de la cultura."
+    },
+    {
+     "title": "Los datos de sistemas también fallan",
+     "simple": "Los datos de sistemas pueden estar incompletos, variar en su definición entre equipos o no capturar lo que importa. Además, el sistema solo ve lo que registra; si una parte del proceso es manual, no aparece.",
+     "lesson": "Los datos de sistemas no son automáticamente más verdaderos.",
+     "life": "Antes de confiar en una métrica automática, verifica qué parte del proceso no queda registrada.",
+     "crossRef": "Conecta con WYSIATI de Kahneman."
+    },
+    {
+     "title": "Combinar fuentes",
+     "simple": "La mejor visión combina encuestas y datos de sistemas: los sistemas dan precisión sobre eventos técnicos y las encuestas dan contexto sobre las personas y el proceso. Cada fuente compensa los puntos ciegos de la otra.",
+     "lesson": "Combinar encuestas y sistemas da la visión más completa.",
+     "life": "Usa las métricas del pipeline junto con una encuesta trimestral para entender el desempeño de tu equipo.",
+     "crossRef": "Conecta con la agregación de Noise."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Encuesta la experiencia",
+     "text": "Complementa las métricas técnicas."
+    },
+    {
+     "title": "Revisa los puntos ciegos",
+     "text": "Qué no registran los sistemas."
+    },
+    {
+     "title": "Combina fuentes",
+     "text": "Sistemas y encuestas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Preguntar",
+     "text": "Lo humano se mide preguntando."
+    },
+    {
+     "title": "Sistemas",
+     "text": "No son infalibles."
+    },
+    {
+     "title": "Combinar",
+     "text": "La visión más completa."
+    }
+   ],
+   "keyTerms": [
+    "constructo-latente",
+    "desempeno-de-entrega"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 15,
+   "title": "Los datos del proyecto",
+   "lede": "Los autores describen cómo recogieron los datos: encuestas anuales difundidas ampliamente entre profesionales de tecnología de distintos tamaños de organización, industrias y países. Explican el muestreo por bola de nieve que usaron y cómo manejaron sus limitaciones. Una muestra grande y diversa, aunque no sea aleatoria, permite encontrar patrones que se repiten en muchos contextos.",
+   "centralIdea": "Una muestra grande y diversa de profesionales de tecnología, recogida durante varios años, permite encontrar patrones de desempeño que se repiten en muchos contextos.",
+   "simple": [
+    "Si solo preguntas a los equipos de tu empresa, no sabrás si lo que encuentras vale en otras. Preguntando a miles de profesionales de muchas industrias y países, los patrones que se repiten son más confiables.",
+    "Más diversidad de datos, conclusiones más generales."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Muestras grandes y diversas",
+     "simple": "Recoger datos de muchas organizaciones de distintos tamaños, industrias y países permite encontrar patrones que no dependen de un contexto particular. Lo que se repite en contextos muy distintos es más probable que sea general.",
+     "lesson": "Lo que se repite en muchos contextos es más confiable.",
+     "life": "Antes de adoptar una práctica que funcionó en otra empresa, pregunta si se ha visto funcionar en contextos parecidos al tuyo.",
+     "crossRef": "Conecta con la vista externa de Kahneman."
+    },
+    {
+     "title": "Muestreo por bola de nieve",
+     "simple": "Los autores difundieron las encuestas a través de redes de profesionales que a su vez las compartieron con otros. Este muestreo no es aleatorio, lo que tiene limitaciones, pero permite llegar a una población amplia y difícil de alcanzar de otro modo.",
+     "lesson": "Todo método de muestreo tiene límites que hay que reconocer.",
+     "life": "Cuando hagas una encuesta interna, reconoce quién podría no haber respondido y cómo eso afecta los resultados.",
+     "crossRef": "Conecta con la ley de los pequeños números."
+    },
+    {
+     "title": "Varios años de datos",
+     "simple": "Repetir la investigación durante varios años permite verificar si los resultados se mantienen y detectar tendencias. Los hallazgos que se confirman año tras año son más sólidos.",
+     "lesson": "Los resultados que se repiten en el tiempo son más sólidos.",
+     "life": "Mide las métricas de tu equipo de forma continua durante meses antes de sacar conclusiones fuertes.",
+     "crossRef": "Conecta con la regresión a la media."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca evidencia en contextos parecidos",
+     "text": "Antes de adoptar prácticas."
+    },
+    {
+     "title": "Reconoce los límites de tu muestra",
+     "text": "Quién no respondió."
+    },
+    {
+     "title": "Mide en el tiempo",
+     "text": "Antes de concluir."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Diversidad",
+     "text": "Lo que se repite es general."
+    },
+    {
+     "title": "Límites",
+     "text": "Todo muestreo los tiene."
+    },
+    {
+     "title": "Tiempo",
+     "text": "Lo que se mantiene es sólido."
+    }
+   ],
+   "keyTerms": [
+    "ley-de-los-pequenos-numeros",
+    "vista-externa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 16,
+   "title": "Liderazgo y gestión de alto rendimiento",
+   "lede": "La última parte del libro muestra cómo se ve una transformación hacia el alto rendimiento en la práctica. Los autores describen un sistema de gestión basado en rituales de equipo: tableros visuales, reuniones breves diarias para detectar obstáculos, ciclos de mejora continua y líderes que dedican su tiempo a apoyar a los equipos en lugar de controlarlos. La transformación no se logra copiando prácticas, sino cambiando la forma de trabajar y aprender en todos los niveles.",
+   "centralIdea": "Una transformación de alto rendimiento se logra con un sistema de gestión basado en rituales de mejora continua y líderes que apoyan a los equipos, no copiando prácticas.",
+   "simple": [
+    "Un equipo que cada mañana revisa en un tablero qué lo frena, y cuyo líder se dedica a quitar esos obstáculos, mejora un poco cada semana. Al cabo de un año, la diferencia es enorme.",
+    "La mejora continua se construye con rituales."
+   ],
+   "rules": [
+    {
+     "label": "Elementos del sistema de gestión",
+     "text": "Tableros visuales del trabajo y los obstáculos. Reuniones breves y frecuentes para detectar problemas. Ciclos de mejora continua con experimentos pequeños. Líderes que apoyan y eliminan obstáculos. Alineación de objetivos en todos los niveles.",
+     "note": "Los rituales crean el hábito de mejorar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "No copiar prácticas",
+     "simple": "Las transformaciones que copian las prácticas visibles de las organizaciones exitosas suelen fracasar, porque esas prácticas funcionan dentro de un sistema de valores, hábitos y liderazgo. Hay que construir ese sistema, no solo copiar sus herramientas.",
+     "lesson": "Copiar las prácticas sin el sistema que las sostiene no funciona.",
+     "life": "Antes de adoptar un marco de trabajo de moda, pregunta qué hábitos y qué liderazgo hacen que funcione en otras empresas.",
+     "crossRef": "Conecta con la estrategia de plantilla de Rumelt."
+    },
+    {
+     "title": "Rituales de mejora",
+     "simple": "Las reuniones breves y frecuentes frente a un tablero visual, enfocadas en detectar obstáculos y decidir experimentos de mejora, crean el hábito de mejorar de forma continua. Lo importante es la regularidad.",
+     "lesson": "Los rituales regulares crean el hábito de mejorar.",
+     "life": "Agrega a tu reunión diaria una pregunta fija: «¿qué nos frena y qué probamos esta semana para mejorarlo?».",
+     "crossRef": "Conecta con la gestión lean del capítulo 7."
+    },
+    {
+     "title": "Líderes que apoyan",
+     "simple": "En un sistema de alto rendimiento, los líderes dedican su tiempo a entender los problemas de los equipos y eliminarlos, en lugar de controlar y supervisar. Visitan el lugar donde ocurre el trabajo y preguntan cómo pueden ayudar.",
+     "lesson": "El líder de alto rendimiento sirve a sus equipos.",
+     "life": "Dedica tiempo cada semana a sentarte con un equipo y preguntar qué obstáculo podrías quitarles.",
+     "crossRef": "Conecta con el liderazgo transformacional del capítulo 11."
+    },
+    {
+     "title": "Alinear en todos los niveles",
+     "simple": "Una transformación necesita que los objetivos estén alineados desde la dirección hasta los equipos, para que las mejoras locales sumen hacia las metas de la organización.",
+     "lesson": "Las mejoras locales deben sumar a la meta común.",
+     "life": "Conecta las metas de mejora de tu equipo con los objetivos del área y de la empresa.",
+     "crossRef": "Conecta con las metas de An Elegant Puzzle."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Construye el sistema",
+     "text": "No copies solo las prácticas."
+    },
+    {
+     "title": "Crea rituales de mejora",
+     "text": "Obstáculos y experimentos."
+    },
+    {
+     "title": "Quita obstáculos",
+     "text": "Visita a los equipos."
+    },
+    {
+     "title": "Alinea las metas",
+     "text": "Del equipo a la empresa."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Copiar",
+     "text": "No funciona sin el sistema."
+    },
+    {
+     "title": "Rituales",
+     "text": "Crean el hábito."
+    },
+    {
+     "title": "Servicio",
+     "text": "El líder apoya."
+    },
+    {
+     "title": "Alineación",
+     "text": "Lo local suma a lo común."
+    }
+   ],
+   "keyTerms": [
+    "liderazgo-transformacional",
+    "capacidades-accelerate"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 17,
+   "title": "Apéndice: las 24 capacidades",
+   "lede": "El libro resume en un apéndice las veinticuatro capacidades que, según la investigación, mejoran el desempeño de entrega de software. Se agrupan en cinco categorías: entrega continua, arquitectura, producto y proceso, gestión lean y monitoreo, y cultura. Son una guía para elegir dónde invertir: no hay que adoptarlas todas a la vez, sino identificar las que más limitan a cada organización.",
+   "centralIdea": "Veinticuatro capacidades en cinco categorías mejoran el desempeño; conviene identificar las que más limitan a tu equipo y trabajar en ellas.",
+   "simple": [
+    "No hace falta mejorar todo a la vez. Si tu equipo despliega a mano, empieza por automatizar. Si despliega bien pero no sabe si los usuarios usan lo que construye, empieza por la retroalimentación del cliente.",
+    "Elige la capacidad que más te frena."
+   ],
+   "rules": [
+    {
+     "label": "Las cinco categorías de capacidades",
+     "text": "1) Entrega continua: control de versiones, despliegue automatizado, integración continua, desarrollo en la rama principal, pruebas automatizadas, gestión de datos de prueba, seguridad integrada, entrega continua. 2) Arquitectura: arquitectura poco acoplada y equipos que eligen sus herramientas. 3) Producto y proceso: retroalimentación del cliente, flujo visible, lotes pequeños, experimentación. 4) Gestión lean y monitoreo: aprobación de cambios ligera, monitoreo para decidir, notificaciones proactivas, límites de trabajo en curso, gestión visual. 5) Cultura: cultura generativa, aprendizaje, colaboración entre equipos, satisfacción en el trabajo, liderazgo transformacional.",
+     "note": "Son veinticuatro capacidades en total."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Entrega continua y arquitectura",
+     "simple": "Las capacidades técnicas son la base: control de versiones de todo, automatización del despliegue y las pruebas, integración continua, ramas cortas, seguridad integrada y una arquitectura que permita a los equipos desplegar de forma independiente.",
+     "lesson": "Las capacidades técnicas son la base del desempeño.",
+     "life": "Evalúa tu equipo en cada capacidad técnica y marca las que faltan. Empieza por la que más frena el flujo.",
+     "crossRef": "Conecta con los capítulos 4 y 5."
+    },
+    {
+     "title": "Producto, proceso y gestión lean",
+     "simple": "Las capacidades de producto y gestión incluyen escuchar al cliente, trabajar en lotes pequeños, experimentar, limitar el trabajo en curso, visualizar el trabajo, usar el monitoreo para decidir y aprobar cambios de forma ligera.",
+     "lesson": "La forma de gestionar el trabajo es tan importante como la técnica.",
+     "life": "Revisa si tu proceso de aprobación de cambios es ligero o si se ha convertido en un comité que frena.",
+     "crossRef": "Conecta con los capítulos 7 y 8."
+    },
+    {
+     "title": "Cultura",
+     "simple": "Las capacidades culturales incluyen una cultura generativa, apoyo al aprendizaje, colaboración entre equipos, satisfacción en el trabajo y liderazgo transformacional. Sostienen todas las demás.",
+     "lesson": "La cultura sostiene todas las demás capacidades.",
+     "life": "Además de las mejoras técnicas, invierte en que el equipo aprenda y colabore con otros.",
+     "crossRef": "Conecta con los capítulos 3 y 11."
+    },
+    {
+     "title": "Elegir dónde invertir",
+     "simple": "Las capacidades no se adoptan todas a la vez. Conviene medir el estado actual, identificar las que más limitan el desempeño y mejorar de forma continua, revisando los resultados con las cuatro métricas clave.",
+     "lesson": "Invierte primero en la capacidad que más te limita.",
+     "life": "Elige una capacidad por trimestre, mide las cuatro métricas antes y después, y decide la siguiente.",
+     "crossRef": "Conecta con el eslabón más débil de Rumelt."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Evalúa las 24 capacidades",
+     "text": "Marca las que faltan."
+    },
+    {
+     "title": "Elige la más limitante",
+     "text": "Una por trimestre."
+    },
+    {
+     "title": "Mide antes y después",
+     "text": "Con las cuatro métricas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Técnica",
+     "text": "La base."
+    },
+    {
+     "title": "Gestión",
+     "text": "Igual de importante."
+    },
+    {
+     "title": "Cultura",
+     "text": "Lo sostiene todo."
+    },
+    {
+     "title": "Foco",
+     "text": "Primero lo que más limita."
+    }
+   ],
+   "keyTerms": [
+    "capacidades-accelerate",
+    "cuatro-metricas-clave",
+    "entrega-continua"
+   ],
+   "exercises": []
+  }
+ ]
+}

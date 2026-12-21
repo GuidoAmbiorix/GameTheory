@@ -12,6 +12,12 @@
   "definition": "Proceso en el que los participantes cierran tratos cada vez más temprano para ganarle a la competencia, hasta que el mercado decide con poca información y pierde espesor."
  },
  {
+  "slug": "agotamiento",
+  "term": "Agotamiento (burnout)",
+  "english": "Burnout",
+  "definition": "Estado de cansancio físico y emocional causado por estrés laboral prolongado; sus causas son organizacionales, como la sobrecarga, la falta de control, las recompensas insuficientes, la ruptura de la comunidad, la injusticia y el conflicto de valores."
+ },
+ {
   "slug": "analisis-marginal",
   "term": "Análisis marginal",
   "english": "Marginal analysis",
@@ -22,6 +28,12 @@
   "term": "Arquetipos de Staff engineer",
   "english": "Staff engineer archetypes",
   "definition": "Cuatro patrones de rol técnico sénior: Tech Lead (guía un equipo), Arquitecto (dueño de un dominio técnico), Solucionador (resuelve problemas críticos) y Mano Derecha (extiende la atención de un ejecutivo)."
+ },
+ {
+  "slug": "arquitectura-poco-acoplada",
+  "term": "Arquitectura poco acoplada",
+  "english": "Loosely coupled architecture",
+  "definition": "Arquitectura que permite a los equipos cambiar, probar y desplegar sus sistemas de forma independiente, sin coordinar con otros equipos; es uno de los mayores predictores del desempeño de entrega."
  },
  {
   "slug": "arrepentimiento",
@@ -78,6 +90,12 @@
   "definition": "Grado en que el software y sus prácticas permiten avanzar con rapidez y seguridad; se gestiona con intervenciones escalonadas, desde arreglar puntos calientes hasta programas de calidad."
  },
  {
+  "slug": "capacidades-accelerate",
+  "term": "Capacidades de Accelerate",
+  "english": "Accelerate capabilities",
+  "definition": "Veinticuatro capacidades técnicas, de arquitectura, de producto y proceso, de gestión lean y de cultura que, según la investigación de Accelerate, mejoran el desempeño de entrega de software."
+ },
+ {
   "slug": "carga-cognitiva",
   "term": "Carga cognitiva",
   "english": "Cognitive load",
@@ -114,6 +132,12 @@
   "definition": "Situación en la que los participantes no tienen tiempo suficiente para considerar todas las opciones disponibles, por lo que deciden con información parcial."
  },
  {
+  "slug": "constructo-latente",
+  "term": "Constructo latente",
+  "english": "Latent construct",
+  "definition": "Concepto que no se puede observar directamente, como la cultura o la satisfacción, y que se mide combinando varias preguntas que capturan sus distintas facetas, verificando su validez y confiabilidad."
+ },
+ {
   "slug": "contabilidad-mental",
   "term": "Contabilidad mental",
   "english": "Mental accounting",
@@ -126,10 +150,22 @@
   "definition": "Valor de la mejor alternativa a la que se renuncia al elegir algo; es el costo real de cualquier decisión."
  },
  {
+  "slug": "cuatro-metricas-clave",
+  "term": "Cuatro métricas clave",
+  "english": "Four key metrics (DORA)",
+  "definition": "Tiempo de entrega de cambios, frecuencia de despliegue, tiempo para restaurar el servicio y tasa de fallos en cambios; miden la velocidad y la estabilidad de la entrega de software."
+ },
+ {
   "slug": "tipos-de-equipo",
   "term": "Cuatro tipos de equipo",
   "english": "Four fundamental team topologies",
   "definition": "Modelo de Team Topologies: equipos alineados al flujo (entregan valor de punta a punta), habilitadores (enseñan capacidades), de subsistema complicado (conocimiento muy especializado) y de plataforma (servicios internos de autoservicio)."
+ },
+ {
+  "slug": "desempeno-de-entrega",
+  "term": "Desempeño de entrega de software",
+  "english": "Software delivery performance",
+  "definition": "Capacidad de una organización de entregar software con rapidez y estabilidad, medida con cuatro métricas: tiempo de entrega, frecuencia de despliegue, tiempo de recuperación y tasa de fallos en cambios."
  },
  {
   "slug": "desigualdad-del-profeta",
@@ -196,6 +232,12 @@
   "term": "Enrutamiento egoísta",
   "english": "Selfish routing",
   "definition": "Modelo de red en el que cada unidad de tráfico elige la ruta de menor costo para ella; en equilibrio todas las rutas usadas tienen el mismo costo, que puede ser mayor que en el reparto óptimo."
+ },
+ {
+  "slug": "entrega-continua",
+  "term": "Entrega continua",
+  "english": "Continuous delivery",
+  "definition": "Conjunto de capacidades (control de versiones de todo, automatización de despliegues, integración continua, pruebas automatizadas, lotes pequeños) que permiten llevar cambios a producción de forma segura, rápida y sostenible."
  },
  {
   "slug": "equilibrio-correlacionado",
@@ -394,6 +436,18 @@
   "term": "Libertades positivas y negativas",
   "english": "Positive and negative freedoms",
   "definition": "Una libertad positiva es la libertad de hacer algo; una negativa es la libertad de que algo no te ocurra. Conceder una libertad positiva a unos suele quitar una negativa a otros, y equilibrarlas es tarea de la gestión."
+ },
+ {
+  "slug": "liderazgo-transformacional",
+  "term": "Liderazgo transformacional",
+  "english": "Transformational leadership",
+  "definition": "Estilo de liderazgo que motiva a superar las expectativas mediante visión, comunicación inspiradora, estímulo intelectual, liderazgo de apoyo y reconocimiento personal; habilita las prácticas que producen alto rendimiento."
+ },
+ {
+  "slug": "limite-de-trabajo-en-curso",
+  "term": "Límite de trabajo en curso",
+  "english": "Work-in-progress (WIP) limit",
+  "definition": "Restricción sobre cuántas tareas pueden estar abiertas a la vez; obliga a terminar antes de empezar, reduce el cambio de contexto y hace visibles los cuellos de botella."
  },
  {
   "slug": "wysiati",
@@ -700,6 +754,12 @@
   "term": "Teoría de las perspectivas",
   "english": "Prospect theory",
   "definition": "Modelo de decisión con riesgo de Kahneman y Tversky: los resultados se evalúan como ganancias o pérdidas respecto a un punto de referencia, con sensibilidad decreciente y con las pérdidas pesando más que las ganancias equivalentes."
+ },
+ {
+  "slug": "tipologia-de-westrum",
+  "term": "Tipología de Westrum",
+  "english": "Westrum organizational typology",
+  "definition": "Clasificación de las culturas organizacionales según cómo fluye la información: patológica (orientada al poder), burocrática (orientada a las reglas) y generativa (orientada al desempeño); la generativa predice mejor desempeño."
  },
  {
   "slug": "trabajo-de-pegamento",
