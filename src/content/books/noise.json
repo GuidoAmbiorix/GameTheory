@@ -1,0 +1,2363 @@
+{
+ "title": "Noise: A Flaw in Human Judgment",
+ "titleEs": "Ruido: un fallo en el juicio humano",
+ "author": "Daniel Kahneman, Olivier Sibony y Cass R. Sunstein",
+ "year": 2021,
+ "level": 8,
+ "order": 28,
+ "intro": "Además del sesgo, los juicios humanos tienen ruido: variabilidad no deseada entre personas que deberían coincidir, y en la misma persona según el momento. El libro explica cómo medirlo, de dónde viene y cómo reducirlo con higiene de decisiones.",
+ "whyItMatters": "Evaluaciones de desempeño, entrevistas, estimaciones y revisiones de código son juicios llenos de ruido. Para un líder, reducirlo hace las decisiones más justas y más precisas.",
+ "slug": "noise",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Introducción: dos tipos de error",
+   "lede": "Los autores presentan la distinción central del libro con la imagen de varios equipos que disparan a un blanco. Un equipo cuyos disparos caen agrupados pero lejos del centro tiene sesgo. Un equipo cuyos disparos se dispersan alrededor del centro tiene ruido. El sesgo es un error sistemático; el ruido es variabilidad no deseada. El libro sostiene que el ruido es tan dañino como el sesgo, mucho menos atendido, y que se puede medir y reducir.",
+   "centralIdea": "Hay dos tipos de error de juicio: el sesgo, que desvía todos los juicios en la misma dirección, y el ruido, que los dispersa; el ruido es igual de dañino y casi nadie lo mide.",
+   "simple": [
+    "Si tres desarrolladores estiman la misma tarea en 2, 5 y 9 días, hay ruido: deberían coincidir y no coinciden. Si los tres dicen 3 días y siempre toma 6, hay sesgo: todos se equivocan igual.",
+    "Ambos son errores, pero de naturaleza distinta."
+   ],
+   "rules": [
+    {
+     "label": "Sesgo y ruido",
+     "text": "Sesgo: desviación promedio de los juicios respecto al valor correcto. Ruido: dispersión de los juicios alrededor de su propio promedio.",
+     "note": "Se puede medir el ruido sin conocer el valor correcto: basta ver cuánto difieren los juicios."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La imagen del blanco",
+     "simple": "Si todos los disparos caen juntos pero fuera del centro, el error es sesgo: se corrige ajustando la mira. Si caen dispersos alrededor del centro, el error es ruido: no hay un ajuste único que lo arregle, hay que reducir la dispersión.",
+     "lesson": "Sesgo y ruido son errores distintos que se corrigen de forma distinta.",
+     "life": "Si las estimaciones del equipo siempre se quedan cortas, ajusta con un factor. Si varían mucho entre personas, necesitas un método común para estimar.",
+     "crossRef": "Contrasta con Thinking, Fast and Slow, centrado en el sesgo."
+    },
+    {
+     "title": "El ruido se mide sin conocer la verdad",
+     "simple": "Para medir el sesgo hay que saber cuál es la respuesta correcta. Para medir el ruido basta comparar los juicios de distintas personas sobre el mismo caso: si difieren, hay ruido, aunque no sepamos quién tiene razón.",
+     "lesson": "Puedes detectar ruido sin saber la respuesta correcta.",
+     "life": "Pide a varias personas que evalúen el mismo caso por separado. La diferencia entre sus juicios es el ruido de tu proceso.",
+     "crossRef": "Conecta con la auditoría de ruido del capítulo 2."
+    },
+    {
+     "title": "Donde hay juicio, hay ruido",
+     "simple": "El ruido aparece en todos los ámbitos donde las personas hacen juicios: medicina, justicia, seguros, contrataciones, evaluaciones de desempeño, pronósticos. Las organizaciones suelen subestimarlo porque nadie compara los juicios de distintas personas sobre el mismo caso.",
+     "lesson": "Donde hay juicio humano, hay más variabilidad de la que se cree.",
+     "life": "Las evaluaciones de desempeño, las revisiones de código y las priorizaciones de tu área tienen ruido aunque nadie lo haya medido.",
+     "crossRef": "Se desarrolla en todo el libro."
+    },
+    {
+     "title": "Por qué importa",
+     "simple": "El ruido produce injusticia, porque casos iguales reciben tratos distintos según quién los juzgue, y produce costos, porque los errores en ambas direcciones no se compensan: cada uno tiene su propio costo.",
+     "lesson": "El ruido es injusto y caro, aunque los errores se compensen en promedio.",
+     "life": "Si dos personas con el mismo desempeño reciben aumentos muy distintos según su jefe, el sistema es injusto aunque el promedio sea correcto.",
+     "crossRef": "Conecta con la dignidad del capítulo 27."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Distingue el error",
+     "text": "Pregunta si es sesgo o ruido antes de corregir."
+    },
+    {
+     "title": "Compara juicios",
+     "text": "Haz que varias personas evalúen el mismo caso."
+    },
+    {
+     "title": "Supón que hay ruido",
+     "text": "En todo proceso de juicio de tu área."
+    },
+    {
+     "title": "Mide la injusticia",
+     "text": "Casos iguales deben recibir el mismo trato."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Dos errores",
+     "text": "Sesgo desvía; ruido dispersa."
+    },
+    {
+     "title": "Medición",
+     "text": "El ruido se mide sin saber la verdad."
+    },
+    {
+     "title": "Omnipresente",
+     "text": "Donde hay juicio, hay ruido."
+    },
+    {
+     "title": "Costo",
+     "text": "El ruido es injusto y caro."
+    }
+   ],
+   "keyTerms": [
+    "ruido",
+    "sesgo-cognitivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "Crimen y castigo ruidoso",
+   "lede": "En la justicia penal, casos parecidos pueden recibir sentencias muy distintas según el juez que los toque, el día o factores irrelevantes. Cuando se estudió esta variación, se encontraron diferencias enormes entre jueces ante los mismos casos. Los intentos de reducirla con guías obligatorias lograron disminuir el ruido, aunque generaron resistencia por limitar la discreción de los jueces. El capítulo muestra que el ruido es una forma de injusticia.",
+   "centralIdea": "Cuando el resultado de un caso depende de quién lo juzga y no del caso, el sistema es injusto; reducir esa variación es una cuestión de justicia.",
+   "simple": [
+    "Si tu evaluación anual depende más del jefe que te toque que de tu trabajo, tienes una lotería, no un sistema de evaluación.",
+    "Eso mismo pasa en muchos tribunales."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La lotería del juez",
+     "simple": "Al presentar los mismos casos hipotéticos a distintos jueces, sus sentencias varían muchísimo. Para el acusado, el castigo depende en gran parte de qué juez le toque, algo que no tiene nada que ver con su caso.",
+     "lesson": "Que el resultado dependa de quién decide es una forma de injusticia.",
+     "life": "Si la aprobación de un cambio depende de qué revisor lo mira, tus desarrolladores aprenderán a elegir revisor en lugar de mejorar el código.",
+     "crossRef": "Conecta con el ruido de nivel del capítulo 6."
+    },
+    {
+     "title": "Factores irrelevantes",
+     "simple": "Además de las diferencias entre jueces, las decisiones pueden variar según factores que no deberían importar, como la hora, el clima o el estado de ánimo. Esa variación también es ruido.",
+     "lesson": "Lo irrelevante se cuela en decisiones importantes.",
+     "life": "Las decisiones tomadas tarde un viernes pueden diferir de las del lunes por la mañana. Revisa las importantes con calma.",
+     "crossRef": "Conecta con el ruido ocasional del capítulo 7."
+    },
+    {
+     "title": "Las guías reducen el ruido",
+     "simple": "Introducir guías que fijan rangos de sentencia para cada tipo de caso reduce la variación entre jueces. Cuando las guías se vuelven voluntarias, la variación vuelve a crecer.",
+     "lesson": "Reglas comunes reducen la variación entre quienes deciden.",
+     "life": "Una rúbrica común para evaluar desempeño reduce las diferencias entre jefes. Sin ella, cada uno aplica su propio criterio.",
+     "crossRef": "Conecta con reglas o estándares del capítulo 28."
+    },
+    {
+     "title": "La resistencia a perder discreción",
+     "simple": "Los profesionales suelen resistirse a las guías porque sienten que limitan su juicio y no consideran los detalles de cada caso. Esa resistencia tiene algo de razón, pero también protege un sistema ruidoso e injusto.",
+     "lesson": "La defensa de la discreción puede proteger la injusticia.",
+     "life": "Si tu equipo rechaza criterios comunes porque «cada caso es distinto», explica que el objetivo es que casos iguales reciban trato igual, no eliminar el juicio.",
+     "crossRef": "Conecta con la dignidad del capítulo 27."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Detecta la lotería",
+     "text": "Pregunta si el resultado depende de quién decide."
+    },
+    {
+     "title": "Controla lo irrelevante",
+     "text": "Decide lo importante en buenas condiciones."
+    },
+    {
+     "title": "Crea guías comunes",
+     "text": "Rúbricas para evaluaciones repetidas."
+    },
+    {
+     "title": "Explica el propósito",
+     "text": "Las guías buscan justicia, no quitar juicio."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Lotería",
+     "text": "Depender del juez es injusto."
+    },
+    {
+     "title": "Irrelevante",
+     "text": "Lo que no debería importar, importa."
+    },
+    {
+     "title": "Guías",
+     "text": "Las reglas comunes reducen el ruido."
+    },
+    {
+     "title": "Discreción",
+     "text": "Defender la discreción puede proteger el ruido."
+    }
+   ],
+   "keyTerms": [
+    "ruido",
+    "ruido-de-nivel"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Un sistema ruidoso",
+   "lede": "Los autores describen una auditoría de ruido en una compañía de seguros: varios suscriptores evaluaron los mismos casos de forma independiente. Los ejecutivos esperaban diferencias pequeñas, pero las diferencias reales fueron mucho mayores, varias veces lo que imaginaban. El capítulo explica cómo se hace una auditoría de ruido, por qué las organizaciones no notan su propio ruido y la ilusión de acuerdo que lo oculta.",
+   "centralIdea": "Las organizaciones subestiman enormemente cuánto difieren los juicios de sus profesionales, y solo una auditoría de ruido lo revela.",
+   "simple": [
+    "Si preguntas a tus líderes cuánto creen que difieren sus estimaciones de un mismo proyecto, dirán que poco. Si les das el mismo proyecto por separado, verás que difieren mucho más de lo que creían.",
+    "Esa sorpresa es el resultado típico de una auditoría de ruido."
+   ],
+   "rules": [
+    {
+     "label": "Auditoría de ruido",
+     "text": "1) Elige casos representativos del trabajo real. 2) Pide a varios profesionales que los evalúen de forma independiente. 3) Mide la dispersión de sus juicios. 4) Compárala con lo que la organización esperaba.",
+     "note": "No hace falta saber la respuesta correcta para medir el ruido."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Mucho más ruido del esperado",
+     "simple": "Cuando se mide, la diferencia entre los juicios de profesionales sobre el mismo caso suele ser varias veces mayor de lo que la organización esperaba. Los directivos suelen sorprenderse y, al principio, no creerlo.",
+     "lesson": "El ruido real casi siempre supera al imaginado.",
+     "life": "Antes de suponer que tu equipo estima de forma consistente, mídelo. Probablemente te sorprenda.",
+     "crossRef": "Conecta con la ilusión de validez."
+    },
+    {
+     "title": "Por qué no se nota",
+     "simple": "En el trabajo diario, cada caso lo juzga una sola persona, y nadie ve cómo lo habrían juzgado otras. Sin comparación, el ruido es invisible. Además, cada profesional confía en su propio criterio y supone que los demás piensan igual.",
+     "lesson": "El ruido es invisible cuando cada caso lo ve una sola persona.",
+     "life": "Si cada ticket lo prioriza una sola persona, nunca sabrás cuánto variaría con otra. Haz comparaciones periódicas.",
+     "crossRef": "Conecta con la ilusión de acuerdo."
+    },
+    {
+     "title": "La ilusión de acuerdo",
+     "simple": "Los profesionales creen que sus colegas, con la misma formación y experiencia, llegarían a juicios parecidos a los suyos. Esa creencia hace que nadie se pregunte por el ruido y que el problema persista.",
+     "lesson": "Creer que todos pensamos igual impide ver cuánto diferimos.",
+     "life": "No supongas que tus seniors comparten tu criterio de calidad. Pídeles que evalúen el mismo código y compara.",
+     "crossRef": "Conecta con el capítulo 3."
+    },
+    {
+     "title": "El costo del ruido",
+     "simple": "En un negocio, el ruido cuesta dinero en ambas direcciones: un precio demasiado alto pierde clientes y uno demasiado bajo pierde margen. Los errores no se cancelan entre sí: ambos tienen costo.",
+     "lesson": "Los errores de ruido en direcciones opuestas suman, no se restan.",
+     "life": "Subestimar algunos proyectos y sobreestimar otros no se compensa: ambos errores desorganizan el plan del equipo.",
+     "crossRef": "Conecta con la ecuación del error del capítulo 5."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Haz una auditoría",
+     "text": "Mide el ruido con casos reales y juicios independientes."
+    },
+    {
+     "title": "Compara periódicamente",
+     "text": "Que más de una persona evalúe algunos casos."
+    },
+    {
+     "title": "No supongas acuerdo",
+     "text": "Verifica que el equipo comparte criterios."
+    },
+    {
+     "title": "Cuenta ambos errores",
+     "text": "Los errores opuestos no se cancelan."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sorpresa",
+     "text": "El ruido real supera al imaginado."
+    },
+    {
+     "title": "Invisible",
+     "text": "Un solo juez por caso oculta el ruido."
+    },
+    {
+     "title": "Ilusión",
+     "text": "Creemos que todos pensamos igual."
+    },
+    {
+     "title": "Costo",
+     "text": "Los errores opuestos suman."
+    }
+   ],
+   "keyTerms": [
+    "auditoria-de-ruido",
+    "ruido"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Decisiones singulares",
+   "lede": "El ruido se estudia fácilmente en decisiones repetidas, donde se pueden comparar muchos juicios. Pero las decisiones únicas, que se toman una sola vez, también tienen ruido: si se pudiera repetir la decisión con otras personas o en otro momento, el resultado podría ser distinto. Pensar en una decisión singular como una repetida ayuda a reducir su ruido con las mismas técnicas.",
+   "centralIdea": "Una decisión única también es ruidosa, porque podría haber salido distinta con otro decisor o en otro momento; conviene tratarla como una decisión repetida.",
+   "simple": [
+    "La decisión de qué arquitectura usar en un proyecto grande se toma una sola vez. Pero si otro equipo igual de capaz la hubiera tomado, o tú mismo otra semana, quizás habría salido otra.",
+    "Esa variabilidad invisible también es ruido."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo único también varía",
+     "simple": "Una decisión singular es como una decisión repetida que solo se toma una vez. Si se imaginara repetirla con otras personas igual de competentes, aparecería la misma variabilidad que en las decisiones repetidas.",
+     "lesson": "Decidir una vez no elimina el ruido: solo lo oculta.",
+     "life": "Para una decisión técnica única e importante, pide la opinión independiente de varias personas antes de decidir. Verás la variabilidad que estaba oculta.",
+     "crossRef": "Conecta con el capítulo 2."
+    },
+    {
+     "title": "No hay retroalimentación",
+     "simple": "En las decisiones únicas casi nunca se sabe qué habría pasado con otra opción. Sin esa comparación, no se puede aprender ni detectar el ruido, y la confianza en la decisión no se corrige.",
+     "lesson": "Sin comparación, el error de una decisión única queda oculto.",
+     "life": "Documenta las alternativas que consideraste y por qué las descartaste. Más adelante podrás revisar si el razonamiento fue bueno.",
+     "crossRef": "Conecta con el registro de decisiones de Thinking in Bets."
+    },
+    {
+     "title": "Higiene para lo único",
+     "simple": "Las técnicas para reducir el ruido en decisiones repetidas, como juicios independientes, descomposición del problema y estructura, también sirven para las singulares. La clave es tratar la decisión como si fuera parte de una serie.",
+     "lesson": "Las herramientas contra el ruido sirven también para decisiones únicas.",
+     "life": "Para elegir un proveedor estratégico, usa criterios definidos de antemano y evaluaciones independientes, como harías en una contratación.",
+     "crossRef": "Conecta con la higiene de decisiones del capítulo 19."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pide opiniones independientes",
+     "text": "Antes de decisiones únicas importantes."
+    },
+    {
+     "title": "Documenta alternativas",
+     "text": "Para poder revisar después."
+    },
+    {
+     "title": "Aplica estructura",
+     "text": "Criterios definidos también para lo singular."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Único",
+     "text": "Lo singular también es ruidoso."
+    },
+    {
+     "title": "Oculto",
+     "text": "Sin comparación, el error no se ve."
+    },
+    {
+     "title": "Higiene",
+     "text": "Las mismas herramientas sirven."
+    }
+   ],
+   "keyTerms": [
+    "ruido",
+    "higiene-de-decisiones"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Cuestiones de juicio",
+   "lede": "El juicio es una forma de medición donde el instrumento es la mente humana. Se usa en preguntas donde se espera un acuerdo limitado: no tan claras como un cálculo, ni tan personales como los gustos. Los autores distinguen juicios predictivos, cuyo resultado se puede verificar, y evaluativos, que asignan valor. También distinguen evaluar un juicio por su resultado o por el proceso que lo produjo.",
+   "centralIdea": "Juzgar es medir con la mente; en los asuntos de juicio esperamos un acuerdo razonable, y la variación excesiva es un error.",
+   "simple": [
+    "Estimar cuánto tardará una tarea es un juicio: no es un cálculo exacto, pero tampoco una opinión libre como preferir un color. Esperamos que dos desarrolladores competentes den números parecidos.",
+    "Si no los dan, hay un problema."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El juicio como medición",
+     "simple": "Un juicio es una medición cuyo instrumento es la mente. Como cualquier instrumento, puede tener sesgo y ruido. Tratarlo así permite aplicar las ideas de la medición para mejorarlo.",
+     "lesson": "La mente es un instrumento de medición que se puede calibrar.",
+     "life": "Trata las estimaciones del equipo como mediciones: revisa su precisión y su consistencia como harías con un sensor.",
+     "crossRef": "Conecta con la calibración de Superforecasting."
+    },
+    {
+     "title": "Acuerdo limitado",
+     "simple": "Las cuestiones de juicio están entre los cálculos, donde todos deberían coincidir, y los gustos, donde nadie espera coincidir. En ellas se espera un desacuerdo moderado; si el desacuerdo es mucho mayor, hay ruido.",
+     "lesson": "En asuntos de juicio, el desacuerdo excesivo es error.",
+     "life": "En una revisión de diseño, algo de desacuerdo es sano; un desacuerdo enorme sobre lo mismo indica que faltan criterios comunes.",
+     "crossRef": "Conecta con la ilusión de acuerdo del capítulo 2."
+    },
+    {
+     "title": "Predictivo y evaluativo",
+     "simple": "Un juicio predictivo pronostica algo que se puede verificar, como el desempeño futuro de un candidato. Un juicio evaluativo asigna valor según criterios, como una calificación. En ambos el ruido es indeseable, aunque en el evaluativo no haya una respuesta verificable.",
+     "lesson": "Haya o no respuesta verificable, el ruido es un problema.",
+     "life": "Tanto al predecir si un candidato funcionará como al calificar el desempeño de alguien, la variación entre evaluadores es injusta.",
+     "crossRef": "Conecta con las evaluaciones de desempeño del capítulo 23."
+    },
+    {
+     "title": "Juzgar el proceso, no solo el resultado",
+     "simple": "Un juicio se puede evaluar por su resultado o por la calidad del proceso que lo produjo. Como los resultados dependen también de la suerte, conviene mejorar el proceso, que es lo que se controla.",
+     "lesson": "Mejora el proceso de juicio, no solo los resultados.",
+     "life": "En lugar de premiar a quien acertó una estimación por suerte, premia a quien sigue un buen método de estimación.",
+     "crossRef": "Conecta con Thinking in Bets."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Calibra el instrumento",
+     "text": "Revisa precisión y consistencia de los juicios."
+    },
+    {
+     "title": "Define el acuerdo esperado",
+     "text": "Detecta cuándo el desacuerdo es excesivo."
+    },
+    {
+     "title": "Atiende ambos tipos",
+     "text": "Predicciones y evaluaciones tienen ruido."
+    },
+    {
+     "title": "Premia el método",
+     "text": "Mejora el proceso, no persigas resultados."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Medición",
+     "text": "Juzgar es medir con la mente."
+    },
+    {
+     "title": "Acuerdo",
+     "text": "Mucho desacuerdo es error."
+    },
+    {
+     "title": "Tipos",
+     "text": "Predictivo y evaluativo, ambos ruidosos."
+    },
+    {
+     "title": "Proceso",
+     "text": "El proceso es lo que se controla."
+    }
+   ],
+   "keyTerms": [
+    "ruido",
+    "juicio-predictivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Medir el error",
+   "lede": "Para medir el error total de un conjunto de juicios se usa el error cuadrático medio, que eleva al cuadrado cada error, de modo que los errores grandes pesan mucho más. Con esa medida, el error total se descompone en dos partes que se suman: el sesgo al cuadrado y el ruido al cuadrado. Esta ecuación muestra que reducir el ruido mejora la precisión tanto como reducir el sesgo en la misma cantidad.",
+   "centralIdea": "El error total es la suma del sesgo al cuadrado y del ruido al cuadrado, así que reducir el ruido mejora la precisión tanto como reducir el sesgo.",
+   "simple": [
+    "Si las estimaciones del equipo están en promedio dos días por debajo de la realidad (sesgo) y además varían mucho entre personas (ruido), ambas cosas suman al error total.",
+    "Reducir cualquiera de las dos mejora el resultado."
+   ],
+   "rules": [
+    {
+     "label": "Ecuación del error",
+     "text": "Error cuadrático medio = sesgo² + ruido²",
+     "note": "El sesgo es el error promedio; el ruido es la desviación estándar de los juicios."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El error cuadrático medio",
+     "simple": "Para medir el error total se toman las diferencias entre cada juicio y el valor correcto, se elevan al cuadrado y se promedian. Elevar al cuadrado hace que los errores grandes pesen mucho más que los pequeños y que no se cancelen errores positivos y negativos.",
+     "lesson": "Los errores grandes son desproporcionadamente costosos.",
+     "life": "Una estimación que se equivoca por un mes es mucho más dañina que diez que se equivocan por un día. Concéntrate en evitar los errores grandes.",
+     "crossRef": "Conecta con la teoría de la medición."
+    },
+    {
+     "title": "Sesgo y ruido suman",
+     "simple": "El error total se descompone en sesgo al cuadrado más ruido al cuadrado. Las dos partes contribuyen por igual: reducir el ruido en cierta cantidad mejora la precisión tanto como reducir el sesgo en la misma cantidad.",
+     "lesson": "Reducir el ruido mejora la precisión igual que reducir el sesgo.",
+     "life": "Si no sabes cómo corregir el sesgo de las estimaciones, al menos reduce su dispersión con un método común. Eso ya mejora el resultado.",
+     "crossRef": "Conecta con la higiene de decisiones."
+    },
+    {
+     "title": "Reducir el ruido sin saber la verdad",
+     "simple": "Como el ruido se puede medir sin conocer el valor correcto, se puede reducir sin saber cuál es la respuesta. Basta con lograr que los juicios sean más consistentes entre sí.",
+     "lesson": "Se puede mejorar la precisión sin saber la respuesta correcta.",
+     "life": "Aunque no sepas cuánto tardará de verdad un proyecto, puedes lograr que el equipo estime de forma más consistente.",
+     "crossRef": "Conecta con el capítulo 0."
+    },
+    {
+     "title": "El sesgo de unos puede ser ruido del sistema",
+     "simple": "Si algunos evaluadores son más severos y otros más generosos, cada uno tiene un sesgo propio, pero para el sistema eso es ruido: el resultado depende de a quién te toque. Lo que es sesgo individual se vuelve ruido colectivo.",
+     "lesson": "Los sesgos individuales distintos son ruido para la organización.",
+     "life": "Si un jefe califica siempre alto y otro siempre bajo, para la empresa eso es ruido que hace injustas las comparaciones.",
+     "crossRef": "Conecta con el ruido de nivel."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Evita los errores grandes",
+     "text": "Pesan desproporcionadamente."
+    },
+    {
+     "title": "Reduce la dispersión",
+     "text": "Un método común mejora la precisión."
+    },
+    {
+     "title": "No esperes la verdad",
+     "text": "Mejora la consistencia aunque no sepas la respuesta."
+    },
+    {
+     "title": "Normaliza a los evaluadores",
+     "text": "Corrige severidad y generosidad entre jefes."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cuadrado",
+     "text": "Los errores grandes cuestan mucho más."
+    },
+    {
+     "title": "Suma",
+     "text": "Sesgo y ruido suman al error."
+    },
+    {
+     "title": "Consistencia",
+     "text": "Se mejora sin saber la verdad."
+    },
+    {
+     "title": "Sistema",
+     "text": "Sesgos distintos son ruido colectivo."
+    }
+   ],
+   "keyTerms": [
+    "ecuacion-del-error",
+    "ruido",
+    "ruido-de-nivel"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "El análisis del ruido",
+   "lede": "El ruido del sistema, la variación total entre juicios de distintas personas sobre los mismos casos, se descompone en partes. El ruido de nivel viene de que algunos jueces son en general más severos que otros. El ruido de patrón viene de que cada juez reacciona de forma particular a ciertos casos: más duro con unos, más blando con otros. El ruido de patrón suele ser mayor que el de nivel, y una parte de él es estable y otra ocasional.",
+   "centralIdea": "El ruido total se divide en ruido de nivel (unos jueces son más severos en general) y ruido de patrón (cada juez reacciona distinto a casos concretos), y el de patrón suele ser el mayor.",
+   "simple": [
+    "Un revisor de código es más exigente que otro en todo: eso es ruido de nivel. Pero además, uno es especialmente duro con el código de pruebas y blando con el de interfaz, y otro al revés: eso es ruido de patrón.",
+    "Ambos hacen que el resultado dependa de quién revise."
+   ],
+   "rules": [
+    {
+     "label": "Componentes del ruido",
+     "text": "Ruido del sistema² = ruido de nivel² + ruido de patrón². El ruido de patrón se divide a su vez en ruido de patrón estable y ruido ocasional.",
+     "note": "El ruido de patrón suele ser el componente más grande."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ruido de nivel",
+     "simple": "El ruido de nivel es la diferencia en el promedio de los juicios de cada persona: algunos son en general más severos y otros más generosos. Es el componente más fácil de ver y de corregir.",
+     "lesson": "Algunos evaluadores son siempre más duros o más blandos.",
+     "life": "Si un líder siempre califica más bajo que los demás, ajusta sus calificaciones o calibra los criterios en conjunto.",
+     "crossRef": "Conecta con el capítulo 1."
+    },
+    {
+     "title": "Ruido de patrón",
+     "simple": "El ruido de patrón es la forma particular en que cada persona reacciona a casos concretos: puede ser más dura que su promedio con cierto tipo de caso y más blanda con otro. Refleja la combinación única de experiencias, valores y gustos de cada uno.",
+     "lesson": "Cada evaluador tiene sus propias manías con ciertos casos.",
+     "life": "Un entrevistador puede ser especialmente duro con candidatos de cierto perfil sin darse cuenta. Diversifica a los entrevistadores y usa criterios comunes.",
+     "crossRef": "Conecta con el capítulo 16."
+    },
+    {
+     "title": "El patrón pesa más",
+     "simple": "Cuando se mide, el ruido de patrón suele ser mayor que el de nivel. No basta con corregir quién es más duro en general: la mayor parte del ruido viene de cómo cada uno reacciona a casos específicos.",
+     "lesson": "La mayor parte del ruido viene de reacciones particulares a cada caso.",
+     "life": "Ajustar la severidad promedio de los evaluadores ayuda, pero no elimina el ruido. Necesitas estructura en cada evaluación.",
+     "crossRef": "Conecta con la estructura del capítulo 25."
+    },
+    {
+     "title": "Estable y ocasional",
+     "simple": "Parte del ruido de patrón es estable: el mismo juez reaccionaría igual mañana. Otra parte es ocasional: depende del momento, el ánimo o lo que acaba de pasar. Ambas son fuentes de error.",
+     "lesson": "Algunas manías son permanentes; otras dependen del momento.",
+     "life": "Un revisor puede ser exigente con cierto tipo de código siempre (estable) o solo cuando está cansado (ocasional). Ambos casos requieren atención.",
+     "crossRef": "Conecta con el ruido ocasional del capítulo 7."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Calibra la severidad",
+     "text": "Detecta evaluadores sistemáticamente duros o blandos."
+    },
+    {
+     "title": "Diversifica evaluadores",
+     "text": "Reduce el efecto de las manías individuales."
+    },
+    {
+     "title": "Estructura cada evaluación",
+     "text": "La mayor parte del ruido está en los casos."
+    },
+    {
+     "title": "Considera el momento",
+     "text": "Parte del ruido depende del estado del evaluador."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Nivel",
+     "text": "Unos son más duros que otros."
+    },
+    {
+     "title": "Patrón",
+     "text": "Cada uno tiene sus manías."
+    },
+    {
+     "title": "Peso",
+     "text": "El patrón suele pesar más."
+    },
+    {
+     "title": "Momento",
+     "text": "Hay ruido estable y ocasional."
+    }
+   ],
+   "keyTerms": [
+    "ruido-de-nivel",
+    "ruido-de-patron",
+    "ruido-ocasional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Ruido ocasional",
+   "lede": "La misma persona puede juzgar el mismo caso de forma distinta en momentos distintos, sin darse cuenta. El ánimo, el cansancio, el clima, el orden de los casos o lo que acaba de ocurrir influyen en el juicio. Una forma de aprovechar este fenómeno es la «multitud interior»: promediar dos juicios de la misma persona hechos en momentos distintos mejora la precisión, porque cada juicio tiene su propio ruido ocasional.",
+   "centralIdea": "Nuestros juicios varían de un momento a otro por factores irrelevantes, y promediar juicios hechos en momentos distintos reduce ese ruido.",
+   "simple": [
+    "Si revisas una propuesta el lunes en la mañana y otra vez el viernes en la tarde, quizás le pongas notas distintas. Tú no cambiaste de opinión de forma consciente: cambió tu estado.",
+    "Esa variación es ruido ocasional."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "No somos consistentes con nosotros mismos",
+     "simple": "Cuando se presenta a profesionales el mismo caso dos veces, sin que lo noten, a menudo dan juicios distintos. Esa inconsistencia interna es una fuente de error que la mayoría ignora.",
+     "lesson": "Ni siquiera coincidimos con nosotros mismos.",
+     "life": "Si tienes que calificar varios casos parecidos, revisa al final si aplicaste el mismo criterio a todos.",
+     "crossRef": "Conecta con la inconsistencia del juicio experto de Kahneman."
+    },
+    {
+     "title": "Lo irrelevante influye",
+     "simple": "El estado de ánimo, la hora, la fatiga y lo que acaba de pasar, como el resultado del caso anterior, influyen en el juicio siguiente. Después de varios casos aprobados, por ejemplo, puede aumentar la tendencia a rechazar el siguiente.",
+     "lesson": "El orden y el momento cambian el juicio.",
+     "life": "Si revisas pull requests en serie, alterna el orden y haz pausas. Después de varios rechazos, el siguiente puede salir favorecido o perjudicado sin razón.",
+     "crossRef": "Conecta con el anclaje."
+    },
+    {
+     "title": "La multitud interior",
+     "simple": "Si una persona hace dos estimaciones independientes de lo mismo, separadas en el tiempo o pensando la segunda como si la primera estuviera mal, el promedio de ambas suele ser más preciso que cualquiera de ellas.",
+     "lesson": "Promediar tus propios juicios en momentos distintos mejora la precisión.",
+     "life": "Para una estimación importante, haz una hoy, otra mañana sin mirar la primera, y usa el promedio.",
+     "crossRef": "Conecta con la sabiduría de las multitudes."
+    },
+    {
+     "title": "El ruido ocasional es pequeño pero real",
+     "simple": "El ruido ocasional suele ser menor que el de nivel o el de patrón, pero existe en todos los juicios. Saber que existe ayuda a diseñar procesos que lo reduzcan, como revisar en buenas condiciones y no depender de un solo juicio.",
+     "lesson": "Conocer el ruido ocasional permite reducirlo con procesos.",
+     "life": "Para decisiones importantes, evita tomarlas en un solo momento: deja una noche de por medio y vuelve a revisar.",
+     "crossRef": "Conecta con la higiene de decisiones."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa tu consistencia",
+     "text": "Compara cómo juzgaste casos parecidos."
+    },
+    {
+     "title": "Cuida el orden",
+     "text": "Haz pausas y alterna al revisar en serie."
+    },
+    {
+     "title": "Estima dos veces",
+     "text": "Promedia juicios hechos en momentos distintos."
+    },
+    {
+     "title": "Duerme las decisiones",
+     "text": "No decidas lo importante en un solo momento."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Inconsistencia",
+     "text": "No coincidimos ni con nosotros mismos."
+    },
+    {
+     "title": "Momento",
+     "text": "Lo irrelevante cambia el juicio."
+    },
+    {
+     "title": "Multitud interior",
+     "text": "Promediar tus juicios ayuda."
+    },
+    {
+     "title": "Procesos",
+     "text": "Conocer el ruido permite reducirlo."
+    }
+   ],
+   "keyTerms": [
+    "ruido-ocasional",
+    "multitud-interior"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Cómo los grupos amplifican el ruido",
+   "lede": "Podría pensarse que deliberar en grupo reduce el ruido, pero a menudo lo amplifica. En los grupos, quién habla primero, quién tiene más seguridad o más estatus y las cascadas de opinión pueden empujar al grupo en direcciones arbitrarias. Grupos muy parecidos que deliberan sobre lo mismo pueden llegar a conclusiones muy distintas. Además, la deliberación tiende a polarizar al grupo hacia una posición más extrema que la de sus miembros.",
+   "centralIdea": "Deliberar en grupo puede aumentar el ruido, porque factores arbitrarios como quién habla primero y las cascadas de opinión deciden hacia dónde va el grupo.",
+   "simple": [
+    "En la reunión de diseño, el primero en opinar dice que la propuesta es mala con mucha seguridad. Los demás, que tenían dudas, lo siguen. Si el primero hubiera hablado a favor, quizás el grupo habría aprobado la propuesta.",
+    "El orden decidió, no los méritos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cascadas sociales",
+     "simple": "En un grupo, las primeras opiniones influyen en las siguientes: quienes hablan después tienden a seguir a los primeros, sobre todo si tienen dudas. Así, una opinión inicial casual puede arrastrar a todo el grupo.",
+     "lesson": "Las primeras opiniones del grupo arrastran a las demás.",
+     "life": "En las reuniones de decisión, pide que cada uno escriba su opinión antes de que nadie hable.",
+     "crossRef": "Conecta con las cascadas de información."
+    },
+    {
+     "title": "Resultados arbitrarios",
+     "simple": "Grupos parecidos que discuten el mismo tema pueden llegar a conclusiones muy distintas, según factores arbitrarios como quién habló primero o con más seguridad. El resultado del grupo es menos predecible que el promedio de sus miembros.",
+     "lesson": "La deliberación puede hacer arbitrario el resultado de un grupo.",
+     "life": "Si dos comités distintos de tu empresa decidirían diferente lo mismo, el proceso depende demasiado de la dinámica de la reunión.",
+     "crossRef": "Conecta con la popularidad en mercados culturales."
+    },
+    {
+     "title": "Polarización del grupo",
+     "simple": "Cuando un grupo delibera, tiende a terminar en una posición más extrema que la del promedio inicial de sus miembros. Si la mayoría se inclinaba levemente hacia una idea, después de discutir la apoya con más fuerza.",
+     "lesson": "Discutir en grupo empuja hacia posiciones más extremas.",
+     "life": "Si el equipo ya se inclinaba por una tecnología, la reunión probablemente reforzará esa inclinación. Asigna a alguien que defienda la alternativa.",
+     "crossRef": "Conecta con el sesgo de confirmación."
+    },
+    {
+     "title": "Agregar en lugar de deliberar",
+     "simple": "Recoger juicios independientes y promediarlos suele ser más preciso que deliberar. La deliberación puede ser útil después, para compartir información, siempre que los juicios iniciales se hayan registrado de forma independiente.",
+     "lesson": "Primero juicios independientes, después discusión.",
+     "life": "Usa estimaciones a ciegas (como planning poker) y luego discute solo las diferencias grandes.",
+     "crossRef": "Conecta con la agregación del capítulo 21."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Opiniones escritas primero",
+     "text": "Antes de que nadie hable."
+    },
+    {
+     "title": "Cuida el orden",
+     "text": "Habla al final si tienes más estatus."
+    },
+    {
+     "title": "Nombra un abogado del diablo",
+     "text": "Contra la polarización."
+    },
+    {
+     "title": "Agrega antes de discutir",
+     "text": "Promedia juicios independientes."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cascadas",
+     "text": "Los primeros arrastran a los demás."
+    },
+    {
+     "title": "Arbitrario",
+     "text": "La dinámica decide el resultado."
+    },
+    {
+     "title": "Polarización",
+     "text": "Discutir extrema las posiciones."
+    },
+    {
+     "title": "Agregación",
+     "text": "Primero independencia, después diálogo."
+    }
+   ],
+   "keyTerms": [
+    "cascada-de-informacion",
+    "polarizacion-de-grupo",
+    "ruido"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Juicios y modelos",
+   "lede": "En los juicios predictivos, los modelos simples suelen superar a los profesionales. Incluso un modelo construido a partir de los propios juicios de una persona, que captura sus criterios pero elimina su ruido, predice mejor que esa misma persona. Esto muestra que una gran parte del error del juicio humano es ruido, y que la consistencia de un modelo es su principal ventaja.",
+   "centralIdea": "Un modelo de tus propios juicios predice mejor que tú, porque conserva tus criterios y elimina tu ruido.",
+   "simple": [
+    "Si analizas cientos de tus decisiones de contratación y construyes una fórmula que imite tus criterios, esa fórmula elegirá mejor que tú. No porque sepa más, sino porque nunca está cansada ni distraída.",
+    "La consistencia vale mucho."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Los modelos ganan",
+     "simple": "En numerosas comparaciones, las predicciones de modelos estadísticos simples igualan o superan a las de profesionales experimentados. La ventaja del modelo no es su sofisticación, sino que aplica siempre el mismo criterio.",
+     "lesson": "La consistencia del modelo supera la experiencia del profesional.",
+     "life": "Para decisiones repetidas, como priorizar bugs, una regla simple aplicada siempre igual suele funcionar mejor que el juicio caso por caso.",
+     "crossRef": "Conecta con Kahneman, capítulo 21."
+    },
+    {
+     "title": "El modelo de ti mismo",
+     "simple": "Si se construye un modelo que reproduce los juicios de una persona a partir de sus decisiones pasadas, ese modelo predice mejor que la persona. El modelo captura sus criterios y elimina su ruido de patrón y ocasional.",
+     "lesson": "Quitarte el ruido te hace mejor juez que tú mismo.",
+     "life": "Escribe tus criterios de evaluación y aplícalos de forma mecánica. Probablemente juzgarás mejor que confiando en tu impresión.",
+     "crossRef": "Conecta con el capítulo 6."
+    },
+    {
+     "title": "La complejidad aparente",
+     "simple": "Los profesionales creen que sus juicios capturan interacciones sutiles entre factores que un modelo simple no puede ver. Pero esas sutilezas suelen ser en gran parte ruido: patrones que no se repiten y no predicen.",
+     "lesson": "Lo que creemos que es sutileza muchas veces es ruido.",
+     "life": "Si un evaluador dice que su juicio considera detalles que ninguna rúbrica captura, pide que los haga explícitos. Si no puede, probablemente sean ruido.",
+     "crossRef": "Conecta con la ilusión de validez."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Usa reglas simples",
+     "text": "Para decisiones repetidas."
+    },
+    {
+     "title": "Escribe tus criterios",
+     "text": "Y aplícalos siempre igual."
+    },
+    {
+     "title": "Pide sutilezas explícitas",
+     "text": "Lo que no se puede explicar puede ser ruido."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Modelos",
+     "text": "Lo consistente predice mejor."
+    },
+    {
+     "title": "Ti mismo",
+     "text": "Sin ruido juzgas mejor."
+    },
+    {
+     "title": "Sutileza",
+     "text": "Mucha sutileza es ruido."
+    }
+   ],
+   "keyTerms": [
+    "juicio-mecanico",
+    "ruido-de-patron"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Reglas sin ruido",
+   "lede": "No hace falta un modelo sofisticado para superar al juicio humano. Las reglas simples, incluso las que dan el mismo peso a unos pocos factores relevantes, suelen funcionar casi tan bien como modelos optimizados. Los algoritmos de aprendizaje automático pueden ir más allá cuando hay muchos datos, pero traen sus propios riesgos, como reproducir sesgos de los datos. Lo esencial de toda regla es que no tiene ruido.",
+   "centralIdea": "Las reglas simples, aplicadas siempre igual, eliminan el ruido y suelen predecir casi tan bien como modelos complejos.",
+   "simple": [
+    "Para decidir qué incidentes atender primero, sumar tres puntajes (usuarios afectados, gravedad, urgencia) da mejores resultados que discutir cada caso, aunque la regla sea muy simple.",
+    "Lo que importa es que se aplique siempre igual."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Pesos iguales",
+     "simple": "Un modelo que suma unos pocos factores relevantes con el mismo peso predice casi tan bien como uno con pesos optimizados, y a menudo mejor cuando hay pocos datos, porque los pesos optimizados se ajustan al ruido de la muestra.",
+     "lesson": "Elegir los factores correctos importa más que afinar sus pesos.",
+     "life": "No pierdas tiempo afinando una fórmula de priorización. Elige bien los tres o cuatro factores que importan y súmalos.",
+     "crossRef": "Conecta con Kahneman, capítulo 21."
+    },
+    {
+     "title": "Reglas frugales",
+     "simple": "Algunas reglas usan solo uno o dos factores y aun así predicen bien. Son fáciles de entender, de aplicar y de explicar, lo que facilita que se adopten.",
+     "lesson": "Una regla muy simple puede ser sorprendentemente buena.",
+     "life": "Una regla como «cualquier cambio que toque pagos requiere dos revisores» es simple, clara y reduce mucho el riesgo.",
+     "crossRef": "Conecta con las políticas de riesgo de Kahneman."
+    },
+    {
+     "title": "Algoritmos de aprendizaje automático",
+     "simple": "Con muchos datos, los algoritmos de aprendizaje automático pueden encontrar patrones que las reglas simples no ven y predecir mejor. También son consistentes, pero pueden reproducir sesgos presentes en los datos y ser difíciles de explicar.",
+     "lesson": "Los algoritmos eliminan el ruido, pero pueden heredar sesgos.",
+     "life": "Si usas un modelo para filtrar candidatos o priorizar tickets, revisa que no reproduzca sesgos históricos de tu empresa.",
+     "crossRef": "Conecta con la equidad."
+    },
+    {
+     "title": "La ventaja clave: sin ruido",
+     "simple": "Lo que tienen en común todas las reglas y algoritmos es que no tienen ruido: con la misma información dan el mismo resultado. Esa sola propiedad explica gran parte de su ventaja sobre el juicio humano.",
+     "lesson": "La consistencia es la ventaja principal de las reglas.",
+     "life": "Si no puedes automatizar una decisión, al menos haz que siga siempre los mismos pasos.",
+     "crossRef": "Conecta con el capítulo 9."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Elige bien los factores",
+     "text": "Más que afinar los pesos."
+    },
+    {
+     "title": "Prefiere reglas claras",
+     "text": "Simples de aplicar y explicar."
+    },
+    {
+     "title": "Audita los algoritmos",
+     "text": "Revisa los sesgos heredados de los datos."
+    },
+    {
+     "title": "Busca consistencia",
+     "text": "Mismos pasos para las mismas decisiones."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Pesos iguales",
+     "text": "Los factores importan más que los pesos."
+    },
+    {
+     "title": "Frugales",
+     "text": "Lo muy simple puede ser bueno."
+    },
+    {
+     "title": "Algoritmos",
+     "text": "Sin ruido, pero con posibles sesgos."
+    },
+    {
+     "title": "Consistencia",
+     "text": "La ventaja es no tener ruido."
+    }
+   ],
+   "keyTerms": [
+    "juicio-mecanico",
+    "ruido"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Ignorancia objetiva",
+   "lede": "Hay un límite a lo que cualquier juicio, humano o algorítmico, puede predecir: la ignorancia objetiva, todo lo que no se puede saber porque el futuro depende de eventos aún no ocurridos o de información inaccesible. Las personas tienden a negar esa ignorancia y a creer que sus juicios son más precisos de lo que pueden ser. Reconocerla ayuda a ajustar la confianza y a valorar las mejoras modestas de precisión.",
+   "centralIdea": "Muchos resultados son impredecibles por naturaleza, y negar esa ignorancia objetiva lleva a confiar demasiado en nuestros juicios.",
+   "simple": [
+    "Por bien que entrevistes a un candidato, no puedes saber si en dos años le tocará un jefe difícil, un problema familiar o un proyecto que lo motive. Esos factores decidirán mucho de su desempeño y nadie puede predecirlos.",
+    "Esa es la ignorancia objetiva."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo que no se puede saber",
+     "simple": "La ignorancia objetiva incluye la información que no está disponible y los eventos futuros que todavía no ocurrieron. Ningún experto ni algoritmo puede superarla, y pone un techo a la precisión posible.",
+     "lesson": "Hay un límite a lo predecible que nadie puede superar.",
+     "life": "No exijas a tu equipo estimaciones exactas a largo plazo. Hay factores que ninguna estimación puede capturar.",
+     "crossRef": "Conecta con el mundo menos predecible de Kahneman."
+    },
+    {
+     "title": "Negar la ignorancia",
+     "simple": "Los profesionales tienden a creer que sus juicios son mucho más precisos de lo que realmente son, porque ignoran la parte del resultado que depende de lo impredecible. Esta negación produce exceso de confianza.",
+     "lesson": "Subestimamos cuánto del resultado no se puede prever.",
+     "life": "Cuando estés muy seguro de cómo saldrá un proyecto, pregúntate qué parte depende de cosas que todavía no han pasado.",
+     "crossRef": "Conecta con el exceso de confianza."
+    },
+    {
+     "title": "Pequeñas mejoras valen",
+     "simple": "Como la precisión máxima posible es limitada, las mejoras modestas son valiosas. Un método que predice un poco mejor que el juicio humano puede tener un gran efecto acumulado en muchas decisiones.",
+     "lesson": "En terrenos impredecibles, mejorar un poco ya es mucho.",
+     "life": "Si un proceso estructurado de contratación mejora un poco las decisiones, en cientos de contrataciones la diferencia es enorme.",
+     "crossRef": "Conecta con el encuadre amplio."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Reconoce los límites",
+     "text": "No exijas precisión imposible."
+    },
+    {
+     "title": "Pregunta qué falta saber",
+     "text": "Identifica lo que depende del futuro."
+    },
+    {
+     "title": "Valora mejoras pequeñas",
+     "text": "Acumuladas, hacen gran diferencia."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Límite",
+     "text": "Hay un techo a lo predecible."
+    },
+    {
+     "title": "Negación",
+     "text": "Subestimamos lo impredecible."
+    },
+    {
+     "title": "Mejoras",
+     "text": "Un poco mejor ya es mucho."
+    }
+   ],
+   "keyTerms": [
+    "ignorancia-objetiva",
+    "exceso-de-confianza"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "El valle de lo normal",
+   "lede": "Cuando miramos hacia atrás, casi todo lo que pasó nos parece normal y comprensible: encontramos con facilidad una explicación causal. Ese pensamiento causal nos da la sensación de entender el mundo y de que podríamos haberlo predicho. Pero las mismas explicaciones fáciles no sirven para predecir el futuro. Los autores llaman a esto el valle de lo normal: vivimos en un mundo que se siente comprensible pero que no es predecible.",
+   "centralIdea": "Explicamos fácilmente lo que ya ocurrió, lo que nos da una falsa sensación de que podríamos predecirlo.",
+   "simple": [
+    "Después de que un desarrollador estrella renuncia, todos encuentran la razón: «estaba aburrido», «le ofrecieron más». Antes, nadie lo vio venir.",
+    "Explicar después es fácil; predecir antes, no."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Todo parece normal después",
+     "simple": "Una vez que algo ocurre, la mente construye rápidamente una historia que lo hace parecer normal y explicable. Rara vez nos sentimos realmente sorprendidos, porque encontramos una causa para casi todo.",
+     "lesson": "Lo ocurrido siempre parece explicable a posteriori.",
+     "life": "En los postmortems, desconfía de la sensación de que «era obvio». Pregunta si alguien lo predijo antes.",
+     "crossRef": "Conecta con el sesgo retrospectivo de Kahneman."
+    },
+    {
+     "title": "Pensamiento causal y estadístico",
+     "simple": "El pensamiento causal explica casos individuales con historias; el estadístico trata los casos como parte de una población. El primero es natural y satisfactorio; el segundo es más preciso para predecir, pero requiere esfuerzo.",
+     "lesson": "Las historias explican, las estadísticas predicen.",
+     "life": "Para predecir la rotación del equipo, usa datos de tasas de rotación de la industria, no solo historias de cada persona.",
+     "crossRef": "Conecta con la vista externa."
+    },
+    {
+     "title": "Comprensión sin predicción",
+     "simple": "La sensación de entender el pasado nos hace creer que podemos predecir el futuro. Pero las explicaciones que construimos después son demasiado flexibles: se ajustan a cualquier resultado y por eso no predicen nada.",
+     "lesson": "Una explicación que sirve para todo no predice nada.",
+     "life": "Si tu explicación del éxito de un proyecto también habría explicado su fracaso, no es una buena guía para el siguiente.",
+     "crossRef": "Conecta con la falacia narrativa."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Desconfía de lo obvio",
+     "text": "Pregunta si alguien lo predijo antes."
+    },
+    {
+     "title": "Usa estadísticas para predecir",
+     "text": "Las historias explican, no pronostican."
+    },
+    {
+     "title": "Prueba tus explicaciones",
+     "text": "¿Habrían predicho otro resultado?"
+    }
+   ],
+   "morals": [
+    {
+     "title": "Normal",
+     "text": "Después, todo parece explicable."
+    },
+    {
+     "title": "Causal",
+     "text": "Las historias no predicen."
+    },
+    {
+     "title": "Comprensión",
+     "text": "Entender no es predecir."
+    }
+   ],
+   "keyTerms": [
+    "falacia-narrativa",
+    "sesgo-retrospectivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "Heurísticas, sesgos y ruido",
+   "lede": "Los sesgos psicológicos producen tanto sesgo estadístico como ruido. Si todos los evaluadores comparten el mismo sesgo en la misma dirección, el resultado es sesgo estadístico. Pero si el sesgo afecta a distintas personas de forma distinta, o en distintos grados, produce ruido. La sustitución de preguntas, las conclusiones prematuras y el exceso de coherencia son mecanismos que generan ambos tipos de error.",
+   "centralIdea": "Los mismos sesgos psicológicos producen sesgo estadístico cuando afectan a todos por igual y ruido cuando afectan a cada uno de forma distinta.",
+   "simple": [
+    "Si todo el equipo se deja impresionar por los candidatos que hablan con seguridad, todos cometerán el mismo error: sesgo. Si a unos les impresiona la seguridad y a otros la formación académica, cada uno se equivocará distinto: ruido.",
+    "Los mismos atajos producen ambos errores."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Sesgo compartido y sesgo individual",
+     "simple": "Un sesgo psicológico que todos comparten en la misma medida produce sesgo estadístico. Un sesgo que varía entre personas, o que solo algunas tienen, produce ruido, porque el resultado depende de quién juzga.",
+     "lesson": "El mismo atajo mental puede producir sesgo o ruido.",
+     "life": "Si quieres reducir el ruido en evaluaciones, no basta con conocer los sesgos generales: hay que ver cómo afectan distinto a cada evaluador.",
+     "crossRef": "Conecta con el capítulo 6."
+    },
+    {
+     "title": "Sustitución y conclusiones prematuras",
+     "simple": "Responder una pregunta más fácil en lugar de la difícil, o saltar a una conclusión con poca información, son fuentes de error. Como cada persona sustituye de forma distinta y salta a conclusiones distintas, generan ruido además de sesgo.",
+     "lesson": "Cada uno simplifica a su manera, y eso dispersa los juicios.",
+     "life": "Si cada líder responde «¿este proyecto vale la pena?» con su propia pregunta fácil, las prioridades serán incoherentes. Define criterios explícitos.",
+     "crossRef": "Conecta con la sustitución de Kahneman."
+    },
+    {
+     "title": "El exceso de coherencia",
+     "simple": "Una vez que se forma una impresión, el resto de la información se interpreta para que encaje con ella. Como la primera impresión varía entre personas, esa búsqueda de coherencia amplifica las diferencias iniciales y aumenta el ruido.",
+     "lesson": "La búsqueda de coherencia amplifica las diferencias de impresión.",
+     "life": "Si un evaluador se forma una mala impresión al inicio, interpretará todo lo demás en esa clave. Retrasa la impresión global hasta el final.",
+     "crossRef": "Conecta con el efecto halo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mira sesgos individuales",
+     "text": "Cómo afecta cada sesgo a cada evaluador."
+    },
+    {
+     "title": "Define la pregunta",
+     "text": "Criterios explícitos contra la sustitución."
+    },
+    {
+     "title": "Retrasa la impresión global",
+     "text": "Evalúa por partes antes del todo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Doble error",
+     "text": "Los sesgos producen sesgo y ruido."
+    },
+    {
+     "title": "Sustitución",
+     "text": "Cada uno simplifica distinto."
+    },
+    {
+     "title": "Coherencia",
+     "text": "La primera impresión se amplifica."
+    }
+   ],
+   "keyTerms": [
+    "ruido",
+    "sustitucion-de-atributos",
+    "efecto-halo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 14,
+   "title": "La operación de emparejamiento",
+   "lede": "Muchos juicios requieren traducir una impresión a una escala: convertir la sensación de qué tan grave es un caso en una sentencia, o qué tan bueno es un candidato en una calificación. Esa operación de emparejamiento es natural pero imprecisa, y genera ruido porque cada persona traduce de forma distinta. Además, las personas distinguen bien entre pocas categorías y mal entre muchas.",
+   "centralIdea": "Traducir una impresión a un número en una escala es una operación imprecisa que cada persona hace de forma distinta, y por eso genera ruido.",
+   "simple": [
+    "Dos líderes pueden pensar que un desarrollador «trabaja bien», pero uno le pone 4 de 5 y el otro 3. Coinciden en la impresión y difieren en la traducción a número.",
+    "Esa traducción es la operación de emparejamiento."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Emparejar intensidades",
+     "simple": "Para dar un juicio en una escala, la mente empareja la intensidad de una impresión con un punto de la escala. Es una operación rápida y automática del Sistema 1, pero sin una referencia común cada persona la hace a su manera.",
+     "lesson": "Convertir impresiones en números es intuitivo pero impreciso.",
+     "life": "Si pides a tu equipo que califique la urgencia del 1 al 10, cada uno usará la escala distinto. Define qué significa cada punto.",
+     "crossRef": "Conecta con las escalas del capítulo 15."
+    },
+    {
+     "title": "Pocas categorías",
+     "simple": "Las personas pueden distinguir de forma confiable entre unas pocas categorías, alrededor de siete, pero no entre muchas. Las escalas con demasiados puntos dan una falsa precisión y aumentan el ruido.",
+     "lesson": "Más puntos en la escala no significan más precisión.",
+     "life": "Una escala de 1 a 5 con descripciones claras funciona mejor para evaluar que una de 1 a 100.",
+     "crossRef": "Conecta con el diseño de escalas de desempeño."
+    },
+    {
+     "title": "Comparar en lugar de calificar",
+     "simple": "Las personas son mejores comparando dos casos que asignando un valor absoluto a cada uno. Los juicios comparativos suelen tener menos ruido que los absolutos.",
+     "lesson": "Comparar es más confiable que calificar en absoluto.",
+     "life": "Para priorizar el backlog, compara tareas de dos en dos en lugar de asignar a cada una un puntaje absoluto.",
+     "crossRef": "Conecta con las escalas relativas del capítulo 23."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Define la escala",
+     "text": "Qué significa cada punto."
+    },
+    {
+     "title": "Usa pocas categorías",
+     "text": "Cinco a siete niveles bastan."
+    },
+    {
+     "title": "Compara de a pares",
+     "text": "Más confiable que calificar en absoluto."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Emparejamiento",
+     "text": "Traducir impresiones a números es impreciso."
+    },
+    {
+     "title": "Categorías",
+     "text": "Pocas categorías, más precisión."
+    },
+    {
+     "title": "Comparación",
+     "text": "Comparar supera a calificar."
+    }
+   ],
+   "keyTerms": [
+    "ruido",
+    "escala-relativa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 15,
+   "title": "Escalas",
+   "lede": "Gran parte del ruido viene de las escalas que usamos para expresar los juicios. Cuando la escala es ambigua, cada persona la interpreta a su manera, y dos evaluadores que coinciden en la impresión pueden dar números muy distintos. Los juicios de indignación o de castigo, por ejemplo, coinciden bastante en el orden de los casos pero varían mucho en la cantidad. Anclar la escala con casos de referencia reduce ese ruido.",
+   "centralIdea": "Las escalas ambiguas generan ruido porque cada persona las interpreta distinto; anclarlas con casos de referencia lo reduce.",
+   "simple": [
+    "Si pides a varios líderes que asignen un bono a cada miembro del equipo, quizás coincidan en quién merece más y quién menos, pero los montos variarán muchísimo. La escala de dinero no tiene un ancla común.",
+    "El orden coincide; los números no."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Escalas ambiguas",
+     "simple": "Una escala es ambigua cuando sus puntos no tienen un significado compartido. Cada persona la interpreta según su propia experiencia, lo que produce diferencias que no reflejan desacuerdos sobre el caso, sino sobre la escala.",
+     "lesson": "Mucho desacuerdo es solo desacuerdo sobre la escala.",
+     "life": "Si dos líderes discuten si un incidente es «grave» o «moderado», quizás coinciden en el fondo pero usan la escala distinto. Definan juntos los niveles.",
+     "crossRef": "Conecta con el capítulo 14."
+    },
+    {
+     "title": "Coinciden en el orden",
+     "simple": "Las personas suelen coincidir bastante en el orden relativo de los casos (cuál es peor o mejor), aunque difieran mucho en los valores absolutos que asignan. El ruido está sobre todo en la traducción a números.",
+     "lesson": "El acuerdo sobre el orden es mayor que sobre los números.",
+     "life": "Para repartir aumentos, pide primero a los líderes que ordenen a las personas. Luego convierte ese orden en montos con una regla común.",
+     "crossRef": "Conecta con las escalas relativas."
+    },
+    {
+     "title": "Anclas de referencia",
+     "simple": "Dar ejemplos concretos para los puntos de la escala, como un caso típico de cada nivel, ayuda a que todos usen la escala de la misma forma. Las anclas compartidas reducen mucho el ruido de nivel.",
+     "lesson": "Ejemplos concretos alinean el uso de la escala.",
+     "life": "En tu rúbrica de desempeño, describe cómo se ve un 3 y un 5 con ejemplos reales. Así todos califican parecido.",
+     "crossRef": "Conecta con el capítulo 23."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Define los niveles",
+     "text": "Que todos compartan el significado de la escala."
+    },
+    {
+     "title": "Ordena antes de cuantificar",
+     "text": "El orden es más confiable."
+    },
+    {
+     "title": "Usa ejemplos ancla",
+     "text": "Un caso típico por nivel."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Ambigüedad",
+     "text": "La escala ambigua genera ruido."
+    },
+    {
+     "title": "Orden",
+     "text": "Coincidimos más en el orden."
+    },
+    {
+     "title": "Anclas",
+     "text": "Los ejemplos alinean la escala."
+    }
+   ],
+   "keyTerms": [
+    "escala-relativa",
+    "ruido-de-nivel"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 16,
+   "title": "Patrones",
+   "lede": "El ruido de patrón, la forma única en que cada persona reacciona a casos concretos, es el componente más grande del ruido. Surge de la personalidad, la experiencia, los valores y las asociaciones particulares de cada uno. Es en buena parte estable: cada uno tiene su forma de ver ciertos casos. Así como cada persona es única, cada juez lo es, y esa singularidad, valiosa en otros ámbitos, es una fuente de error cuando se espera consistencia.",
+   "centralIdea": "Cada persona reacciona a los casos de una forma única y estable, y esa singularidad, valiosa en la vida, es la principal fuente de ruido en el juicio.",
+   "simple": [
+    "Un revisor que alguna vez sufrió una caída por una mala migración de base de datos revisa esos cambios con lupa. Otro, que nunca vivió eso, los deja pasar más fácil. Ambos son buenos, pero reaccionan distinto a lo mismo.",
+    "Esas reacciones únicas son el ruido de patrón."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Reacciones únicas",
+     "simple": "Cada evaluador tiene una forma particular de reaccionar a ciertos rasgos de los casos, según su historia, sus valores y sus experiencias. Esa reacción no es buena ni mala en sí, pero hace que el resultado dependa de quién juzga.",
+     "lesson": "Lo que nos hace únicos también nos hace ruidosos.",
+     "life": "Conoce las «manías» de cada revisor de tu equipo y combina revisores con distintos puntos de vista.",
+     "crossRef": "Conecta con el capítulo 6."
+    },
+    {
+     "title": "Patrones estables",
+     "simple": "Gran parte del ruido de patrón es estable: el mismo evaluador reaccionaría igual a ese tipo de caso en otro momento. No es ruido aleatorio sino una forma consistente de ver las cosas que difiere de la de otros.",
+     "lesson": "Las manías de cada uno son consistentes, por eso se pueden identificar.",
+     "life": "Si un líder siempre es más duro con cierto tipo de error, puedes detectarlo comparando sus evaluaciones con las de otros.",
+     "crossRef": "Conecta con la auditoría de ruido."
+    },
+    {
+     "title": "Diversidad que ayuda y que perjudica",
+     "simple": "La diversidad de perspectivas es valiosa cuando se buscan ideas nuevas, pero es una fuente de ruido cuando se busca un juicio consistente. Combinar juicios independientes de personas diversas aprovecha esa variedad y reduce su efecto como ruido.",
+     "lesson": "La diversidad enriquece las ideas y dispersa los juicios.",
+     "life": "Usa la diversidad del equipo para generar opciones; usa criterios comunes y promedios para decidir entre ellas.",
+     "crossRef": "Conecta con la agregación."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Conoce las manías",
+     "text": "Identifica cómo reacciona cada evaluador."
+    },
+    {
+     "title": "Compara evaluaciones",
+     "text": "Detecta patrones estables de severidad."
+    },
+    {
+     "title": "Diversidad para ideas, criterios para decidir",
+     "text": "Separa generar opciones de elegir."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Únicos",
+     "text": "Lo singular produce ruido."
+    },
+    {
+     "title": "Estables",
+     "text": "Las manías son consistentes."
+    },
+    {
+     "title": "Diversidad",
+     "text": "Enriquece ideas, dispersa juicios."
+    }
+   ],
+   "keyTerms": [
+    "ruido-de-patron",
+    "ruido"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 17,
+   "title": "Las fuentes del ruido",
+   "lede": "Este capítulo resume de dónde viene el ruido: el ruido del sistema se compone de ruido de nivel, ruido de patrón estable y ruido ocasional, y el ruido de patrón suele ser el mayor. También explica por qué el ruido es invisible: pensamos en casos individuales con historias causales, rara vez comparamos juicios, y la sensación de estar en lo cierto no depende de lo que harían otros. Por eso hay que buscar el ruido de forma deliberada.",
+   "centralIdea": "El ruido viene de diferencias de nivel, de patrón y de momento, y es invisible porque pensamos caso por caso y casi nunca comparamos nuestros juicios con los de otros.",
+   "simple": [
+    "En tu empresa, cada aumento lo decide un jefe distinto y nadie ve los demás. Cada jefe cree que fue justo. Solo si se comparan todos aparece cuánto difieren.",
+    "El ruido no se ve si no se busca."
+   ],
+   "rules": [
+    {
+     "label": "Componentes del ruido del sistema",
+     "text": "Ruido del sistema = ruido de nivel + ruido de patrón estable + ruido ocasional (en sus cuadrados).",
+     "note": "El ruido de patrón suele ser el componente mayor."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Tres fuentes",
+     "simple": "El ruido viene de tres lugares: diferencias en la severidad general de cada juez, sus reacciones particulares a casos concretos y la variación de un mismo juez en distintos momentos. Cada fuente requiere estrategias distintas para reducirla.",
+     "lesson": "Cada fuente de ruido se ataca de forma distinta.",
+     "life": "Calibra a los evaluadores (nivel), estructura los criterios (patrón) y cuida las condiciones de decisión (ocasional).",
+     "crossRef": "Resume los capítulos 6, 7 y 16."
+    },
+    {
+     "title": "Por qué el ruido es invisible",
+     "simple": "Pensamos en cada caso por separado y lo explicamos con una historia, sin imaginar cómo lo habrían juzgado otros. Rara vez hay oportunidad de comparar. Por eso el ruido, a diferencia del sesgo, casi nunca se nota.",
+     "lesson": "El ruido se oculta en el pensamiento caso por caso.",
+     "life": "Crea momentos de comparación: sesiones de calibración donde los líderes revisen juntos casos de distintos equipos.",
+     "crossRef": "Conecta con la auditoría de ruido."
+    },
+    {
+     "title": "Hay que buscarlo",
+     "simple": "Como el ruido no se ve por sí solo, la única forma de conocerlo es buscarlo deliberadamente, midiéndolo y comparando juicios. Una vez medido, la organización puede decidir si vale la pena reducirlo.",
+     "lesson": "Lo que no se mide no se ve ni se corrige.",
+     "life": "Agenda una auditoría de ruido anual en los procesos de evaluación de tu área.",
+     "crossRef": "Lleva a la parte 5 sobre cómo mejorar los juicios."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Ataca cada fuente",
+     "text": "Nivel, patrón y momento."
+    },
+    {
+     "title": "Calibra en grupo",
+     "text": "Compara juicios de distintos líderes."
+    },
+    {
+     "title": "Busca el ruido",
+     "text": "Mídelo de forma deliberada."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Fuentes",
+     "text": "Nivel, patrón y momento."
+    },
+    {
+     "title": "Invisible",
+     "text": "Caso por caso, el ruido no se ve."
+    },
+    {
+     "title": "Medición",
+     "text": "Hay que buscarlo para verlo."
+    }
+   ],
+   "keyTerms": [
+    "ruido-de-nivel",
+    "ruido-de-patron",
+    "ruido-ocasional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 18,
+   "title": "Mejores jueces para mejores juicios",
+   "lede": "No todos los jueces son igual de buenos. Algunos producen juicios más precisos y menos ruidosos, y conviene identificarlos. Las cualidades que más ayudan son la habilidad, la inteligencia general y un estilo cognitivo particular: la mentalidad abierta activa, la disposición a buscar información que contradiga las propias ideas y a cambiar de opinión. La experiencia y la seguridad, en cambio, no garantizan buenos juicios.",
+   "centralIdea": "Los mejores jueces combinan habilidad, inteligencia y una mentalidad abierta que busca activamente evidencia en contra; la experiencia y la confianza no bastan.",
+   "simple": [
+    "El mejor revisor del equipo no siempre es el de más años, sino el que pregunta «¿y si me equivoco?», busca casos que contradigan su opinión y cambia de idea cuando los datos lo justifican.",
+    "Esa actitud vale más que la seguridad."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Respeto no es precisión",
+     "simple": "Muchos expertos son respetados por su experiencia, seguridad o estatus, pero eso no garantiza que sus juicios sean precisos. En muchos campos, el respeto no se basa en resultados verificables.",
+     "lesson": "Ser respetado no es lo mismo que acertar.",
+     "life": "No elijas a quién consultar solo por sus años o su seguridad. Mira su historial de aciertos cuando sea posible.",
+     "crossRef": "Conecta con la ilusión de validez."
+    },
+    {
+     "title": "Inteligencia y habilidad",
+     "simple": "La capacidad mental general y la habilidad específica en la tarea predicen mejores juicios. Las personas más capaces tienden a cometer menos errores, aunque no estén libres de sesgos.",
+     "lesson": "La capacidad importa, pero no inmuniza contra el error.",
+     "life": "Al elegir quién evalúa decisiones técnicas críticas, busca habilidad demostrada en ese tipo de problema.",
+     "crossRef": "Conecta con la racionalidad de Kahneman."
+    },
+    {
+     "title": "Mentalidad abierta activa",
+     "simple": "El estilo cognitivo más asociado a buenos juicios es la mentalidad abierta activa: buscar información que contradiga lo que uno cree, tratar las propias opiniones como hipótesis y estar dispuesto a cambiarlas. Es más útil que la confianza.",
+     "lesson": "Buscar lo que contradice tus ideas mejora tus juicios.",
+     "life": "Valora en tu equipo a quien dice «cambié de opinión por estos datos». Esa actitud produce mejores decisiones.",
+     "crossRef": "Conecta con los superpronosticadores de Superforecasting."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mira resultados",
+     "text": "Consulta a quien acierta, no solo a quien impone respeto."
+    },
+    {
+     "title": "Busca habilidad específica",
+     "text": "Para decisiones críticas."
+    },
+    {
+     "title": "Premia cambiar de opinión",
+     "text": "Valora la mentalidad abierta."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Respeto",
+     "text": "Ser respetado no es acertar."
+    },
+    {
+     "title": "Capacidad",
+     "text": "Ayuda, pero no inmuniza."
+    },
+    {
+     "title": "Apertura",
+     "text": "Buscar lo contrario mejora el juicio."
+    }
+   ],
+   "keyTerms": [
+    "mentalidad-abierta-activa",
+    "ilusion-de-validez"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 19,
+   "title": "Corregir sesgos e higiene de decisiones",
+   "lede": "Hay dos formas de mejorar los juicios. La corrección de sesgos busca un sesgo específico, conocido, y lo corrige antes o después de la decisión. La higiene de decisiones, en cambio, aplica prácticas preventivas que reducen el error sin saber qué sesgo o qué ruido aparecerá, como el lavado de manos reduce infecciones sin saber qué germen había. Los autores proponen también un observador de decisiones que revise el proceso mientras ocurre.",
+   "centralIdea": "Además de corregir sesgos conocidos, conviene aplicar prácticas preventivas de higiene de decisiones que reducen el error aunque no se sepa de dónde vendrá.",
+   "simple": [
+    "Lavarse las manos antes de cocinar no requiere saber qué germen hay: previene muchos sin identificarlos. Las prácticas de higiene de decisiones funcionan igual con los errores de juicio.",
+    "Prevenir sin diagnosticar."
+   ],
+   "rules": [
+    {
+     "label": "Principios de la higiene de decisiones",
+     "text": "1) El objetivo es la precisión, no expresarse. 2) Piensa de forma estadística: usa la vista externa. 3) Estructura los juicios en tareas independientes. 4) Resiste las intuiciones prematuras. 5) Obtén juicios independientes de varias personas y agrégalos. 6) Prefiere juicios y escalas relativas.",
+     "note": "Se desarrollan en los capítulos 20 a 25."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Corregir sesgos antes y después",
+     "simple": "La corrección de sesgos puede hacerse antes de la decisión, cambiando el entorno o entrenando a las personas, o después, ajustando los juicios en la dirección contraria a un sesgo conocido. Funciona bien cuando se sabe qué sesgo esperar.",
+     "lesson": "Si conoces el sesgo, puedes corregirlo.",
+     "life": "Si tus estimaciones siempre se quedan cortas en un 40 %, multiplica por un factor de corrección mientras mejoras el método.",
+     "crossRef": "Conecta con el sesgo de planificación."
+    },
+    {
+     "title": "Higiene: prevenir sin saber",
+     "simple": "La higiene de decisiones aplica prácticas que reducen el error en general, sin necesidad de identificar el sesgo específico. Es útil porque el ruido no tiene una dirección conocida que se pueda corregir.",
+     "lesson": "Las buenas prácticas previenen errores que no sabes que tienes.",
+     "life": "Adopta rutinas de decisión en tu equipo: juicios por escrito antes de discutir, criterios definidos de antemano y revisión de la tasa base.",
+     "crossRef": "Conecta con las conclusiones de Kahneman."
+    },
+    {
+     "title": "El observador de decisiones",
+     "simple": "Un observador, alguien que no participa en la decisión, puede revisar el proceso mientras ocurre usando una lista de verificación de sesgos comunes. Es más fácil ver los errores en las decisiones de otros que en las propias.",
+     "lesson": "Un observador externo detecta errores que el grupo no ve.",
+     "life": "En decisiones importantes, invita a alguien de otro equipo a observar la discusión con una lista de verificación.",
+     "crossRef": "Conecta con el vocabulario de sesgos de Kahneman."
+    },
+    {
+     "title": "La higiene no da gloria",
+     "simple": "Como la higiene previene errores que nunca llegan a ocurrir, sus beneficios son invisibles y nadie recibe crédito por ellos. Por eso cuesta mantenerla, aunque sea eficaz.",
+     "lesson": "Lo que previene errores invisibles no recibe reconocimiento.",
+     "life": "Reconoce explícitamente a quien mantiene buenas prácticas de decisión, aunque no haya una crisis evitada visible.",
+     "crossRef": "Conecta con las externalidades positivas de Harford."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Corrige lo conocido",
+     "text": "Ajusta sesgos que ya identificaste."
+    },
+    {
+     "title": "Adopta rutinas de higiene",
+     "text": "Prácticas preventivas en cada decisión importante."
+    },
+    {
+     "title": "Invita a un observador",
+     "text": "Alguien externo con una lista de verificación."
+    },
+    {
+     "title": "Reconoce la prevención",
+     "text": "Premia lo que evita errores invisibles."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Corrección",
+     "text": "Lo conocido se corrige."
+    },
+    {
+     "title": "Higiene",
+     "text": "Prevenir sin diagnosticar."
+    },
+    {
+     "title": "Observador",
+     "text": "Los de afuera ven mejor."
+    },
+    {
+     "title": "Invisible",
+     "text": "Prevenir no da gloria."
+    }
+   ],
+   "keyTerms": [
+    "higiene-de-decisiones",
+    "vista-externa",
+    "ruido"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 20,
+   "title": "Secuenciar la información",
+   "lede": "Incluso en disciplinas consideradas objetivas, como la ciencia forense, los expertos pueden ser influidos por información irrelevante, como saber que el sospechoso confesó. Esa información contamina el análisis y crea cascadas de confirmación. La solución es secuenciar la información: dar a quien juzga solo lo que necesita para cada paso, en el orden adecuado, y registrar sus juicios antes de mostrarle información que podría sesgarlo.",
+   "centralIdea": "La información irrelevante sesga incluso a expertos rigurosos, por eso conviene darla en el orden correcto y solo cuando hace falta.",
+   "simple": [
+    "Si antes de revisar un pull request te dicen que el autor es el desarrollador más confiable del equipo, revisarás con menos cuidado. Si te lo dicen después de tu revisión, tu juicio queda limpio.",
+    "El orden de la información importa."
+   ],
+   "rules": [
+    {
+     "label": "Secuenciar la información",
+     "text": "1) Da a quien juzga solo la información necesaria para cada paso. 2) Pide y registra su juicio antes de mostrar información que pueda sesgarlo. 3) Si después cambia su juicio, que documente por qué.",
+     "note": "Protege la independencia del primer análisis."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Lo irrelevante contamina",
+     "simple": "Saber datos que no deberían influir, como la opinión de otros, el contexto del caso o la reputación de alguien, cambia lo que los expertos ven, incluso en análisis que se consideran objetivos.",
+     "lesson": "Ni los expertos son inmunes a información irrelevante.",
+     "life": "Al evaluar un diseño, no leas primero los comentarios de tu jefe. Forma tu opinión antes.",
+     "crossRef": "Conecta con el anclaje."
+    },
+    {
+     "title": "Cascadas de confirmación",
+     "simple": "Cuando un experto ya cree algo, interpreta la evidencia siguiente de forma que lo confirme, y otros expertos que conocen su conclusión hacen lo mismo. Así, un error inicial se propaga y se refuerza.",
+     "lesson": "Un error temprano se refuerza en cadena.",
+     "life": "Si el primer diagnóstico de un incidente apunta a una causa, los demás tenderán a confirmarla. Pide que alguien investigue sin conocer la hipótesis inicial.",
+     "crossRef": "Conecta con el sesgo de confirmación."
+    },
+    {
+     "title": "Ordenar y registrar",
+     "simple": "Dar la información paso a paso y registrar cada juicio antes de mostrar lo siguiente permite que el análisis inicial sea independiente. Si el juicio cambia luego, queda constancia de por qué.",
+     "lesson": "Registrar antes de ver más protege la independencia.",
+     "life": "En entrevistas, que cada entrevistador anote su evaluación antes de leer la de los demás.",
+     "crossRef": "Conecta con los juicios independientes."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Forma tu opinión primero",
+     "text": "Antes de leer la de otros."
+    },
+    {
+     "title": "Investiga a ciegas",
+     "text": "Que alguien analice sin la hipótesis inicial."
+    },
+    {
+     "title": "Registra antes",
+     "text": "Juicio escrito antes de más información."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Contaminación",
+     "text": "Lo irrelevante sesga a los expertos."
+    },
+    {
+     "title": "Cascadas",
+     "text": "El error temprano se propaga."
+    },
+    {
+     "title": "Orden",
+     "text": "Registrar primero protege el juicio."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-confirmacion",
+    "higiene-de-decisiones"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 21,
+   "title": "Selección y agregación en los pronósticos",
+   "lede": "En los pronósticos, el ruido se reduce de dos formas: seleccionando mejores pronosticadores y agregando juicios independientes. Los mejores pronosticadores comparten rasgos como la mentalidad abierta y la actualización frecuente. Agregar juicios independientes, promediándolos o usando técnicas estructuradas, reduce el ruido sin necesidad de saber quién tiene razón. Estas estrategias se pueden combinar.",
+   "centralIdea": "Para pronosticar mejor, elige a buenos pronosticadores y promedia juicios independientes; ambas estrategias reducen el ruido.",
+   "simple": [
+    "Si cinco desarrolladores estiman por separado una tarea y usas el promedio, el resultado suele ser mejor que la estimación de cualquiera de ellos. Y si además eliges a los que históricamente estiman mejor, mejor aún.",
+    "Elegir y promediar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Agregar juicios independientes",
+     "simple": "Promediar juicios independientes reduce el ruido, porque los errores de cada uno se compensan parcialmente. Cuantos más juicios independientes, menor el ruido. La clave es que sean independientes: si se influyen entre sí, el beneficio desaparece.",
+     "lesson": "Promediar juicios independientes reduce el ruido.",
+     "life": "Para estimar un proyecto grande, pide estimaciones por separado a varias personas y promédialas antes de discutir.",
+     "crossRef": "Conecta con la sabiduría de las multitudes."
+    },
+    {
+     "title": "Técnicas estructuradas",
+     "simple": "Métodos como el Delphi, donde los participantes estiman de forma anónima, reciben un resumen de las estimaciones de los demás y vuelven a estimar, combinan independencia con aprendizaje del grupo y evitan que dominen los más ruidosos.",
+     "lesson": "La estructura combina independencia y aprendizaje.",
+     "life": "Usa rondas anónimas de estimación con retroalimentación para decisiones importantes.",
+     "crossRef": "Conecta con el capítulo 8."
+    },
+    {
+     "title": "Seleccionar buenos pronosticadores",
+     "simple": "Algunas personas pronostican sistemáticamente mejor que otras. Se distinguen por su mentalidad abierta, por pensar en probabilidades, por actualizar con frecuencia y por descomponer los problemas. Elegirlas y formar equipos con ellas mejora mucho los pronósticos.",
+     "lesson": "Elegir a quienes pronostican mejor reduce el error.",
+     "life": "Registra las estimaciones de tu equipo y compáralas con los resultados. Descubrirás quiénes estiman mejor y podrás aprender de su método.",
+     "crossRef": "Conecta con Superforecasting."
+    },
+    {
+     "title": "Entrenar y formar equipos",
+     "simple": "El entrenamiento en razonamiento probabilístico y el trabajo en equipos bien diseñados mejoran los pronósticos, porque reducen tanto el sesgo como el ruido.",
+     "lesson": "El entrenamiento y los buenos equipos mejoran los pronósticos.",
+     "life": "Enseña a tu equipo a usar tasas base y rangos al estimar. Es una inversión pequeña con gran retorno.",
+     "crossRef": "Conecta con la vista externa."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Promedia estimaciones",
+     "text": "Juicios independientes antes de discutir."
+    },
+    {
+     "title": "Usa rondas anónimas",
+     "text": "Para decisiones importantes."
+    },
+    {
+     "title": "Mide quién estima mejor",
+     "text": "Compara estimaciones con resultados."
+    },
+    {
+     "title": "Entrena en probabilidades",
+     "text": "Tasas base y rangos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Agregación",
+     "text": "Promediar reduce el ruido."
+    },
+    {
+     "title": "Estructura",
+     "text": "Independencia más aprendizaje."
+    },
+    {
+     "title": "Selección",
+     "text": "Algunos pronostican mejor."
+    },
+    {
+     "title": "Entrenamiento",
+     "text": "Se puede aprender a pronosticar."
+    }
+   ],
+   "keyTerms": [
+    "higiene-de-decisiones",
+    "mentalidad-abierta-activa",
+    "multitud-interior"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 22,
+   "title": "Guías en la medicina",
+   "lede": "La medicina tiene mucho ruido: médicos distintos llegan a diagnósticos distintos ante el mismo caso, y el mismo médico puede variar según el momento. Una herramienta eficaz para reducirlo son las guías y las escalas estructuradas, que descomponen el juicio en criterios claros. Funcionan mejor cuando el juicio se basa en criterios observables y peor cuando el diagnóstico depende de impresiones difíciles de definir.",
+   "centralIdea": "Las guías que descomponen un juicio en criterios claros y observables reducen mucho el ruido, sobre todo cuando los criterios son fáciles de verificar.",
+   "simple": [
+    "Para decidir si un incidente es de severidad alta, una guía con criterios claros (cuántos usuarios afectados, si hay pérdida de datos, si afecta pagos) hace que todos lleguen a la misma conclusión.",
+    "Sin guía, cada uno decide por su impresión."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ruido en el diagnóstico",
+     "simple": "Médicos igual de competentes pueden dar diagnósticos distintos ante el mismo caso, y el mismo médico puede cambiar su juicio según la hora o su cansancio. El ruido existe incluso en profesiones con mucha formación.",
+     "lesson": "La formación no elimina el ruido.",
+     "life": "Tus ingenieros más preparados también difieren en sus diagnósticos de incidentes. No supongas consistencia.",
+     "crossRef": "Conecta con el capítulo 2."
+    },
+    {
+     "title": "Guías que descomponen",
+     "simple": "Una guía estructurada descompone el juicio en criterios definidos y los combina con una regla, como una escala que suma puntos por signos observables. Esto reduce las diferencias entre profesionales.",
+     "lesson": "Descomponer el juicio en criterios reduce el ruido.",
+     "life": "Crea una tabla de severidad de incidentes con criterios explícitos y úsala siempre.",
+     "crossRef": "Conecta con el protocolo de evaluaciones mediadoras."
+    },
+    {
+     "title": "Criterios observables",
+     "simple": "Las guías funcionan mejor cuando sus criterios son observables y fáciles de verificar. Cuando dependen de impresiones vagas, como juzgar el ánimo de un paciente, el ruido persiste porque cada uno interpreta el criterio de forma distinta.",
+     "lesson": "Cuanto más observable el criterio, menos ruido.",
+     "life": "En una rúbrica, prefiere criterios como «tiene pruebas automatizadas» a criterios como «código de buena calidad».",
+     "crossRef": "Conecta con las escalas."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No supongas consistencia",
+     "text": "Ni entre expertos."
+    },
+    {
+     "title": "Descompón los juicios",
+     "text": "Guías con criterios definidos."
+    },
+    {
+     "title": "Usa criterios observables",
+     "text": "Verificables, no impresiones."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Formación",
+     "text": "Saber mucho no elimina el ruido."
+    },
+    {
+     "title": "Guías",
+     "text": "Descomponer reduce la variación."
+    },
+    {
+     "title": "Observable",
+     "text": "Lo verificable reduce el ruido."
+    }
+   ],
+   "keyTerms": [
+    "higiene-de-decisiones",
+    "ruido"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 23,
+   "title": "Definir la escala en las evaluaciones de desempeño",
+   "lede": "Las evaluaciones de desempeño son de los juicios más ruidosos: gran parte de la variación en las calificaciones refleja al evaluador, no al evaluado. Los sistemas de evaluación de 360 grados, con muchos evaluadores, agregan juicios pero a menudo con escalas ambiguas. Los autores proponen definir bien la escala con descripciones concretas y usar escalas relativas o de casos ancla, que comparan a las personas con ejemplos claros.",
+   "centralIdea": "Gran parte de una evaluación de desempeño mide al evaluador y no al evaluado; definir la escala con anclas concretas y comparaciones reduce ese ruido.",
+   "simple": [
+    "Si tu calificación anual depende más de si tu jefe es estricto o generoso que de tu trabajo, la evaluación no te mide a ti.",
+    "Eso pasa en muchas empresas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La calificación mide al evaluador",
+     "simple": "En las evaluaciones de desempeño, una gran parte de la variación en las calificaciones se explica por diferencias entre evaluadores: su severidad, sus manías y su humor. La parte que refleja el desempeño real es menor de lo que se cree.",
+     "lesson": "Una calificación dice mucho de quien califica.",
+     "life": "Antes de usar las evaluaciones para decidir ascensos, calibra a los evaluadores y compara sus distribuciones.",
+     "crossRef": "Conecta con el ruido de nivel."
+    },
+    {
+     "title": "Más evaluadores, pero bien",
+     "simple": "Agregar las opiniones de varios evaluadores, como en los sistemas de 360 grados, reduce el ruido, pero solo si los juicios son independientes y la escala está bien definida. Si no, se suman ruidos.",
+     "lesson": "Más opiniones ayudan solo con escalas claras e independencia.",
+     "life": "Si usas evaluaciones de pares, define con ejemplos qué significa cada nivel y que cada uno evalúe sin ver lo que dijeron otros.",
+     "crossRef": "Conecta con la agregación."
+    },
+    {
+     "title": "Escalas con anclas",
+     "simple": "Una escala de casos ancla describe con ejemplos concretos cómo se ve cada nivel de desempeño. Así los evaluadores comparan a la persona con esos ejemplos en lugar de traducir una impresión vaga a un número.",
+     "lesson": "Describir cada nivel con ejemplos concretos alinea las evaluaciones.",
+     "life": "Escribe para tu equipo cómo se ve un ingeniero que «cumple» y uno que «supera» con ejemplos reales de comportamiento.",
+     "crossRef": "Conecta con el capítulo 15."
+    },
+    {
+     "title": "Comparar personas",
+     "simple": "Las escalas relativas, que ordenan a las personas entre sí, reducen el ruido de nivel porque eliminan la diferencia de severidad entre evaluadores. Tienen costos, como la presión por clasificar a alguien abajo, pero mejoran la consistencia.",
+     "lesson": "Ordenar reduce el ruido, aunque tiene costos.",
+     "life": "Para repartir un presupuesto de aumentos, pide a los líderes que ordenen primero y luego asigna montos según el orden.",
+     "crossRef": "Conecta con las escalas relativas."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Calibra evaluadores",
+     "text": "Compara sus distribuciones antes de decidir."
+    },
+    {
+     "title": "Define los niveles",
+     "text": "Con ejemplos concretos de comportamiento."
+    },
+    {
+     "title": "Evaluaciones independientes",
+     "text": "Sin ver la de otros."
+    },
+    {
+     "title": "Ordena antes de asignar",
+     "text": "Reduce la diferencia de severidad."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Evaluador",
+     "text": "La nota mide a quien califica."
+    },
+    {
+     "title": "Agregación",
+     "text": "Más opiniones, si son claras e independientes."
+    },
+    {
+     "title": "Anclas",
+     "text": "Los ejemplos alinean."
+    },
+    {
+     "title": "Orden",
+     "text": "Comparar reduce el ruido."
+    }
+   ],
+   "keyTerms": [
+    "escala-relativa",
+    "ruido-de-nivel",
+    "ruido-de-patron"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 24,
+   "title": "Estructura en la contratación",
+   "lede": "Las entrevistas tradicionales, informales y no estructuradas, predicen mal el desempeño futuro y están llenas de ruido: entrevistadores distintos ven al mismo candidato de forma muy distinta. La estructura mejora mucho la contratación: descomponer el puesto en competencias, evaluar cada una por separado con preguntas definidas, hacerlo de forma independiente y posponer la decisión global hasta el final.",
+   "centralIdea": "Las entrevistas sin estructura son ruidosas y predicen mal; descomponer, evaluar por separado e independientemente y decidir al final mejora mucho la contratación.",
+   "simple": [
+    "Si cada entrevistador charla libremente con el candidato y al final da su impresión, cada uno evaluó cosas distintas. Si todos evalúan las mismas cinco competencias con preguntas definidas, sus juicios se pueden comparar.",
+    "La estructura convierte impresiones en datos."
+   ],
+   "rules": [
+    {
+     "label": "Entrevista estructurada",
+     "text": "1) Descompón el puesto en competencias clave. 2) Define preguntas y criterios para cada una. 3) Cada entrevistador evalúa de forma independiente y califica cada competencia por separado. 4) Pospón la decisión global hasta tener todas las evaluaciones.",
+     "note": "La intuición puede usarse al final, no al principio."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Las entrevistas informales fallan",
+     "simple": "Las entrevistas no estructuradas predicen poco el desempeño, porque la impresión se forma en los primeros minutos y el resto de la conversación la confirma. Además, distintos entrevistadores llegan a conclusiones muy distintas sobre el mismo candidato.",
+     "lesson": "La conversación libre produce impresiones, no evaluaciones.",
+     "life": "Si tus entrevistas son conversaciones libres, estás contratando por simpatía. Estructúralas.",
+     "crossRef": "Conecta con el efecto halo."
+    },
+    {
+     "title": "Descomponer el puesto",
+     "simple": "Definir las competencias que importan para el puesto y evaluarlas por separado evita que una impresión general domine. Cada competencia recibe su propia calificación antes de formar un juicio global.",
+     "lesson": "Evaluar por partes evita que una impresión lo tiña todo.",
+     "life": "Para un puesto de desarrollador, evalúa por separado diseño, código, comunicación y colaboración, cada uno con su puntaje.",
+     "crossRef": "Conecta con el protocolo de evaluaciones mediadoras."
+    },
+    {
+     "title": "Independencia de los entrevistadores",
+     "simple": "Cada entrevistador debe registrar su evaluación antes de hablar con los demás. Si discuten primero, las opiniones de los más seguros o de mayor rango contaminan las de los otros.",
+     "lesson": "Evaluaciones escritas antes de comentar.",
+     "life": "Que cada entrevistador llene su formulario antes de la reunión de decisión.",
+     "crossRef": "Conecta con el capítulo 8."
+    },
+    {
+     "title": "Decidir al final",
+     "simple": "La decisión global debe tomarse después de tener todas las evaluaciones parciales. La intuición puede usarse en ese momento, pero informada por los datos estructurados y no en su lugar.",
+     "lesson": "La intuición al final, no al principio.",
+     "life": "En la reunión de decisión, revisa primero los puntajes por competencia y solo después la impresión general.",
+     "crossRef": "Conecta con resistir las intuiciones prematuras."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Estructura las entrevistas",
+     "text": "Preguntas y criterios definidos."
+    },
+    {
+     "title": "Evalúa por competencias",
+     "text": "Puntaje separado para cada una."
+    },
+    {
+     "title": "Formularios antes de hablar",
+     "text": "Evaluaciones independientes."
+    },
+    {
+     "title": "Decide al final",
+     "text": "Datos primero, intuición después."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Informal",
+     "text": "La charla libre produce impresiones."
+    },
+    {
+     "title": "Partes",
+     "text": "Evaluar por partes evita el halo."
+    },
+    {
+     "title": "Independencia",
+     "text": "Escribir antes de comentar."
+    },
+    {
+     "title": "Final",
+     "text": "La intuición va al final."
+    }
+   ],
+   "keyTerms": [
+    "higiene-de-decisiones",
+    "efecto-halo",
+    "juicio-mecanico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 25,
+   "title": "El protocolo de evaluaciones mediadoras",
+   "lede": "El protocolo de evaluaciones mediadoras aplica la higiene de decisiones a decisiones estratégicas, como inversiones o adquisiciones. Primero se define qué aspectos de la decisión hay que evaluar. Luego, cada aspecto se evalúa de forma independiente, idealmente por personas distintas, con escalas relativas y basándose en hechos. Solo al final el grupo combina esas evaluaciones para tomar la decisión, y la intuición entra únicamente en ese momento.",
+   "centralIdea": "Para decisiones estratégicas, evalúa por separado y de forma independiente cada aspecto relevante, y solo al final combina esas evaluaciones en una decisión.",
+   "simple": [
+    "Para decidir si adoptar una nueva plataforma, en lugar de discutir todo a la vez, se evalúan por separado el costo, el riesgo técnico, el impacto en el equipo y el soporte del proveedor. Cada evaluación se hace con hechos y sin conocer las otras. Al final, se juntan y se decide.",
+    "Así la primera impresión no domina todo."
+   ],
+   "rules": [
+    {
+     "label": "Protocolo de evaluaciones mediadoras",
+     "text": "1) Al principio, define los aspectos (evaluaciones mediadoras) que hay que analizar. 2) Evalúa cada aspecto de forma independiente, con hechos y, si es posible, con escalas relativas. 3) Que distintas personas o equipos evalúen aspectos distintos. 4) Pospón la decisión global hasta tener todas las evaluaciones. 5) En la reunión de decisión, revisa cada aspecto por separado antes de discutir el conjunto.",
+     "note": "Aplica a decisiones estratégicas únicas los mismos principios de la entrevista estructurada."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Definir los aspectos de antemano",
+     "simple": "Antes de analizar, se decide qué aspectos importan para la decisión. Esto evita que la discusión se concentre en lo que resulte llamativo y garantiza que se evalúe todo lo relevante.",
+     "lesson": "Decide qué evaluar antes de empezar a evaluar.",
+     "life": "Para elegir un proveedor, acuerda los criterios con el equipo antes de ver las propuestas.",
+     "crossRef": "Conecta con la estructura de la contratación."
+    },
+    {
+     "title": "Evaluaciones independientes y basadas en hechos",
+     "simple": "Cada aspecto se evalúa de forma separada, con hechos, sin conocer las evaluaciones de los otros aspectos. Así se evita que una impresión general contamine cada parte, como el halo en una entrevista.",
+     "lesson": "Cada parte evaluada por su cuenta, con hechos.",
+     "life": "Asigna a una persona el análisis de costos y a otra el de riesgos técnicos, sin que vean el trabajo del otro hasta el final.",
+     "crossRef": "Conecta con el efecto halo."
+    },
+    {
+     "title": "Escalas relativas",
+     "simple": "Cuando es posible, cada aspecto se califica comparándolo con casos de referencia, como decisiones anteriores o alternativas conocidas. Las comparaciones son más confiables que los juicios absolutos.",
+     "lesson": "Compara con referencias para calificar cada aspecto.",
+     "life": "Califica el riesgo de una migración comparándola con las migraciones anteriores del equipo, no con una escala abstracta.",
+     "crossRef": "Conecta con la vista externa."
+    },
+    {
+     "title": "Decidir al final",
+     "simple": "La reunión de decisión revisa cada evaluación por separado y solo después discute el conjunto. La intuición se permite al final, cuando está informada por evaluaciones independientes, no al principio, cuando dominaría todo.",
+     "lesson": "La intuición tiene su lugar: al final, informada.",
+     "life": "En las reuniones de aprobación de proyectos, recorre los aspectos uno por uno antes de preguntar «¿lo hacemos?».",
+     "crossRef": "Conecta con resistir las intuiciones prematuras."
+    }
+   ],
+   "case": {
+    "title": "Decidir si migrar a una nueva plataforma",
+    "setup": "Ejemplo ilustrativo. Un equipo debe decidir si migra su sistema a una nueva plataforma en la nube.",
+    "steps": [
+     "Definir los aspectos: costo total a tres años, riesgo técnico de la migración, impacto en la productividad del equipo, calidad del soporte del proveedor y encaje con la estrategia de la empresa.",
+     "Asignar cada aspecto a una persona distinta, que lo evalúa con hechos y lo compara con migraciones o proveedores anteriores.",
+     "Cada evaluador entrega su análisis sin conocer los demás.",
+     "En la reunión, revisar los cinco aspectos uno por uno y discutir cada uno por separado.",
+     "Solo al final, tomar la decisión global."
+    ],
+    "solution": "La decisión resulta de combinar evaluaciones independientes, no de la impresión inicial de quien habló primero o con más entusiasmo.",
+    "life": "Aplica este protocolo a la próxima decisión grande de tu área y compara cómo cambia la discusión."
+   },
+   "leaderChecks": [
+    {
+     "title": "Acuerda los criterios",
+     "text": "Antes de ver las opciones."
+    },
+    {
+     "title": "Divide el análisis",
+     "text": "Personas distintas para aspectos distintos."
+    },
+    {
+     "title": "Compara con referencias",
+     "text": "Decisiones anteriores como ancla."
+    },
+    {
+     "title": "Recorre aspecto por aspecto",
+     "text": "Antes de la pregunta global."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Definir",
+     "text": "Primero qué evaluar."
+    },
+    {
+     "title": "Independencia",
+     "text": "Cada parte por su cuenta."
+    },
+    {
+     "title": "Relativo",
+     "text": "Comparar con referencias."
+    },
+    {
+     "title": "Final",
+     "text": "La intuición al final."
+    }
+   ],
+   "keyTerms": [
+    "protocolo-de-evaluaciones-mediadoras",
+    "higiene-de-decisiones",
+    "escala-relativa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 26,
+   "title": "Los costos de reducir el ruido",
+   "lede": "Reducir el ruido no es gratis, y no siempre vale la pena. Tiene costos directos, como tiempo y dinero; puede introducir errores nuevos si las reglas son malas; y puede generar sesgos si los algoritmos reproducen discriminaciones. Los autores sostienen que estas objeciones son reales pero no justifican aceptar el ruido sin más: hay que comparar los costos de reducirlo con los costos del ruido y elegir con cuidado cómo hacerlo.",
+   "centralIdea": "Reducir el ruido tiene costos y riesgos reales, pero el ruido también es costoso; la decisión correcta es compararlos, no ignorar el ruido.",
+   "simple": [
+    "Hacer que tres personas revisen cada cambio reduce el ruido, pero cuesta tiempo. Para cambios pequeños puede no valer la pena; para cambios en pagos, sí.",
+    "Hay que pesar cuánto cuesta reducir el ruido frente a cuánto cuesta el ruido."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Costos directos",
+     "simple": "Las auditorías, las guías, los juicios múltiples y la estructura requieren tiempo y dinero. En decisiones de poco impacto, ese costo puede superar el beneficio de reducir el ruido.",
+     "lesson": "Reducir el ruido cuesta; hazlo donde valga la pena.",
+     "life": "No apliques un proceso de revisión pesado a cada cambio trivial. Reserva la estructura para decisiones de alto impacto.",
+     "crossRef": "Conecta con el costo de coordinar de Rumelt."
+    },
+    {
+     "title": "Reglas que introducen errores",
+     "simple": "Una regla mal diseñada puede eliminar el ruido pero introducir sesgo, aplicando de forma consistente un criterio equivocado. Reducir el ruido no sirve si el criterio está mal.",
+     "lesson": "Ser consistente con un criterio malo no es mejora.",
+     "life": "Antes de imponer una regla de priorización, verifica que sus criterios realmente predicen lo que importa.",
+     "crossRef": "Conecta con la ecuación del error."
+    },
+    {
+     "title": "Algoritmos y sesgo",
+     "simple": "Los algoritmos eliminan el ruido, pero pueden incorporar sesgos de los datos con los que se construyeron y aplicarlos a gran escala. La solución no es abandonar los algoritmos, sino auditarlos y diseñarlos con cuidado.",
+     "lesson": "Un algoritmo sin ruido puede ser injusto si hereda sesgos.",
+     "life": "Si usas un modelo para filtrar candidatos, audita sus resultados por grupos para detectar sesgos.",
+     "crossRef": "Conecta con el capítulo 10."
+    },
+    {
+     "title": "Comparar costos",
+     "simple": "La pregunta correcta no es si reducir el ruido tiene costos, sino si esos costos son menores que los del ruido: injusticias, malas decisiones y pérdidas. En muchos casos importantes, lo son.",
+     "lesson": "Compara el costo de reducir el ruido con el costo del ruido.",
+     "life": "Estima cuánto cuesta una mala contratación antes de decidir si vale la pena estructurar el proceso. Casi siempre vale.",
+     "crossRef": "Conecta con el capítulo 28."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Prioriza dónde reducir",
+     "text": "Estructura donde el impacto es alto."
+    },
+    {
+     "title": "Valida los criterios",
+     "text": "Que la regla mida lo correcto."
+    },
+    {
+     "title": "Audita los algoritmos",
+     "text": "Busca sesgos por grupos."
+    },
+    {
+     "title": "Compara costos",
+     "text": "Ruido frente a reducción."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Costo",
+     "text": "Reducir el ruido no es gratis."
+    },
+    {
+     "title": "Reglas",
+     "text": "Consistente con lo malo no mejora."
+    },
+    {
+     "title": "Algoritmos",
+     "text": "Sin ruido no es sin sesgo."
+    },
+    {
+     "title": "Balance",
+     "text": "Compara ambos costos."
+    }
+   ],
+   "keyTerms": [
+    "ruido",
+    "juicio-mecanico",
+    "ecuacion-del-error"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 27,
+   "title": "Dignidad",
+   "lede": "Una objeción frecuente a las reglas y algoritmos es que tratan a las personas como números y no como individuos, lo que atenta contra su dignidad. Las personas quieren ser escuchadas y que su caso sea considerado. Los autores reconocen la fuerza de esta objeción, pero señalan que un sistema ruidoso también atenta contra la dignidad, porque trata distinto a casos iguales por factores arbitrarios. Además, las reglas pueden evolucionar y dejar espacio para lo individual.",
+   "centralIdea": "El deseo de ser tratado como individuo es legítimo, pero el ruido también ofende la dignidad, porque trata de forma desigual a casos iguales.",
+   "simple": [
+    "A nadie le gusta sentir que su evaluación salió de una fórmula. Pero tampoco es digno que tu aumento dependa del humor de tu jefe ese día.",
+    "Ambas cosas importan."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ser tratado como individuo",
+     "simple": "Las personas valoran que su caso sea escuchado y considerado de forma personal. Las reglas y los algoritmos pueden sentirse impersonales y deshumanizantes, aunque sean más precisos.",
+     "lesson": "La gente quiere ser escuchada, no solo procesada.",
+     "life": "Aunque uses una rúbrica para evaluar, conversa con cada persona sobre su caso. La estructura no reemplaza la escucha.",
+     "crossRef": "Conecta con Radical Candor."
+    },
+    {
+     "title": "El ruido también ofende",
+     "simple": "Un sistema donde casos iguales reciben resultados distintos por factores arbitrarios trata a las personas de forma desigual, lo que también atenta contra su dignidad. La discreción individual puede ser una fuente de injusticia.",
+     "lesson": "La arbitrariedad es una falta de respeto.",
+     "life": "Explica a tu equipo que la estructura en las evaluaciones busca que nadie dependa de la suerte de quién lo evalúa.",
+     "crossRef": "Conecta con el capítulo 1."
+    },
+    {
+     "title": "Reglas que evolucionan",
+     "simple": "Las reglas no tienen que ser rígidas para siempre: pueden revisarse y ajustarse cuando aparecen casos que no contemplan. También pueden combinarse con espacios para el juicio individual en situaciones excepcionales.",
+     "lesson": "Una buena regla deja espacio para lo excepcional y se revisa.",
+     "life": "Incluye en tus procesos una vía documentada para casos excepcionales y revisa las reglas cada cierto tiempo.",
+     "crossRef": "Conecta con reglas o estándares del capítulo 28."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Escucha a cada persona",
+     "text": "La estructura no reemplaza la conversación."
+    },
+    {
+     "title": "Explica el propósito",
+     "text": "La estructura protege contra la arbitrariedad."
+    },
+    {
+     "title": "Deja espacio a lo excepcional",
+     "text": "Y revisa las reglas periódicamente."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Individuo",
+     "text": "La gente quiere ser escuchada."
+    },
+    {
+     "title": "Arbitrariedad",
+     "text": "El ruido también ofende."
+    },
+    {
+     "title": "Evolución",
+     "text": "Las reglas se revisan."
+    }
+   ],
+   "keyTerms": [
+    "ruido"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 28,
+   "title": "¿Reglas o estándares?",
+   "lede": "Para guiar los juicios, las organizaciones pueden usar reglas, que dicen exactamente qué hacer y reducen el ruido, o estándares, que dan criterios generales y dejan espacio al juicio. Las reglas son predecibles pero pueden ser rígidas y equivocarse en casos que no previeron; los estándares son flexibles pero ruidosos. La elección depende de los costos del ruido, de los costos de las decisiones y de la confianza en quienes juzgan.",
+   "centralIdea": "Las reglas reducen el ruido pero son rígidas; los estándares son flexibles pero ruidosos, y la elección depende de cuánto cuesta el ruido y de cuánto confiamos en quien juzga.",
+   "simple": [
+    "«No se despliega los viernes después de las 3» es una regla: clara, sin ruido, aunque a veces impida un despliegue que habría salido bien. «Despliega solo cuando sea seguro» es un estándar: flexible, pero cada uno lo interpreta distinto.",
+    "Cada opción tiene su lugar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Reglas",
+     "simple": "Una regla especifica qué hacer en cada situación. Reduce el ruido y hace las decisiones predecibles, pero puede producir resultados malos en casos que no previó, y la gente puede aprender a manipularla.",
+     "lesson": "Las reglas dan consistencia a cambio de rigidez.",
+     "life": "Usa reglas para decisiones de alto riesgo donde la consistencia importa más que la flexibilidad, como cambios en sistemas de pagos.",
+     "crossRef": "Conecta con las reglas sin ruido del capítulo 10."
+    },
+    {
+     "title": "Estándares",
+     "simple": "Un estándar da un criterio general, como «actuar con razonable cuidado», y deja que quien juzga lo aplique a cada caso. Permite adaptarse a situaciones nuevas, pero cada persona lo interpreta a su manera, lo que genera ruido.",
+     "lesson": "Los estándares dan flexibilidad a cambio de ruido.",
+     "life": "Usa estándares donde los casos son muy variados y confías en el juicio del equipo, como el diseño de nuevas funcionalidades.",
+     "crossRef": "Conecta con la dignidad del capítulo 27."
+    },
+    {
+     "title": "Cuándo usar cada uno",
+     "simple": "Las reglas convienen cuando el ruido es costoso, las situaciones son repetidas y no se confía plenamente en el juicio de quienes deciden. Los estándares convienen cuando los casos son muy diversos, los errores son baratos de corregir y se confía en el juicio de los decisores.",
+     "lesson": "Elige reglas o estándares según el costo del ruido y la confianza.",
+     "life": "Pregúntate en cada proceso: ¿qué cuesta más, un error por rigidez o un error por inconsistencia?",
+     "crossRef": "Conecta con la gestión de An Elegant Puzzle."
+    },
+    {
+     "title": "Combinaciones",
+     "simple": "Se pueden combinar reglas y estándares: reglas para lo básico y estándares para lo demás, o estándares con guías y ejemplos que reducen su ruido. Muchas soluciones efectivas están entre los dos extremos.",
+     "lesson": "Las mejores soluciones suelen combinar reglas y estándares.",
+     "life": "Define reglas mínimas obligatorias para todo despliegue y deja el resto al criterio del equipo, con ejemplos de buenas prácticas.",
+     "crossRef": "Conecta con la higiene de decisiones."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Reglas para lo crítico",
+     "text": "Donde la consistencia importa más."
+    },
+    {
+     "title": "Estándares para lo variado",
+     "text": "Donde confías en el juicio del equipo."
+    },
+    {
+     "title": "Compara costos de error",
+     "text": "Rigidez frente a inconsistencia."
+    },
+    {
+     "title": "Combina ambos",
+     "text": "Reglas mínimas más criterio guiado."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Reglas",
+     "text": "Consistencia a cambio de rigidez."
+    },
+    {
+     "title": "Estándares",
+     "text": "Flexibilidad a cambio de ruido."
+    },
+    {
+     "title": "Elección",
+     "text": "Depende del costo del ruido y la confianza."
+    },
+    {
+     "title": "Combinación",
+     "text": "Lo mejor suele estar en medio."
+    }
+   ],
+   "keyTerms": [
+    "reglas-y-estandares",
+    "ruido"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 29,
+   "title": "Conclusión: tomarse el ruido en serio",
+   "lede": "El libro cierra resumiendo sus ideas: el juicio humano tiene dos tipos de error, sesgo y ruido; el ruido está en todas partes, es mayor de lo que se cree y casi nadie lo mide. Se puede medir con auditorías y reducir con higiene de decisiones. Los autores invitan a las organizaciones a hacer auditorías de ruido, a adoptar prácticas de higiene y a decidir conscientemente dónde vale la pena reducirlo.",
+   "centralIdea": "Donde hay juicio hay ruido; hay que medirlo con auditorías y reducirlo con higiene de decisiones donde valga la pena.",
+   "simple": [
+    "Si tu equipo nunca ha medido cuánto difieren sus estimaciones, evaluaciones o priorizaciones, casi seguro hay más ruido del que imaginas. El primer paso es medirlo.",
+    "Lo que no se mide, no se corrige."
+   ],
+   "rules": [
+    {
+     "label": "Resumen de la higiene de decisiones",
+     "text": "Busca la precisión, no la expresión personal. Piensa con la vista externa. Estructura los juicios en partes independientes. Resiste las intuiciones prematuras. Obtén y agrega juicios independientes. Prefiere escalas relativas.",
+     "note": "Son prácticas preventivas que no requieren saber de antemano qué error ocurrirá."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El ruido existe donde hay juicio",
+     "simple": "En todos los ámbitos donde las personas juzgan, el ruido existe y suele ser mayor de lo esperado. Ignorarlo produce injusticias y malas decisiones.",
+     "lesson": "Supón que hay ruido hasta medir lo contrario.",
+     "life": "Considera que cada proceso de juicio de tu área tiene ruido: estimaciones, entrevistas, evaluaciones, priorizaciones.",
+     "crossRef": "Resume la parte 1."
+    },
+    {
+     "title": "Medir antes de corregir",
+     "simple": "La auditoría de ruido es el punto de partida: sin medir cuánto difieren los juicios, no se sabe si hay un problema ni de qué tamaño. Una vez medido, se puede decidir qué hacer.",
+     "lesson": "Medir el ruido es el primer paso para reducirlo.",
+     "life": "Haz una pequeña auditoría: da el mismo caso a varios evaluadores y compara.",
+     "crossRef": "Conecta con el capítulo 2."
+    },
+    {
+     "title": "Reducir donde vale la pena",
+     "simple": "No todo el ruido merece el mismo esfuerzo. Las organizaciones deben comparar el costo del ruido con el de reducirlo y concentrarse en las decisiones importantes y repetidas.",
+     "lesson": "Concentra el esfuerzo en las decisiones que más importan.",
+     "life": "Prioriza estructurar las contrataciones, las evaluaciones de desempeño y las estimaciones de proyectos grandes.",
+     "crossRef": "Conecta con el capítulo 26."
+    },
+    {
+     "title": "Una cultura que habla de ruido",
+     "simple": "Así como el vocabulario de los sesgos ayuda a detectarlos, hablar de ruido en las organizaciones ayuda a verlo y a reducirlo. El objetivo es que las decisiones sean más justas y precisas.",
+     "lesson": "Nombrar el ruido ayuda a combatirlo.",
+     "life": "Introduce en tu equipo preguntas como «¿cuánto variaría esta decisión si la tomara otra persona?».",
+     "crossRef": "Conecta con el vocabulario de Kahneman."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Supón ruido",
+     "text": "En todo proceso de juicio."
+    },
+    {
+     "title": "Mídelo",
+     "text": "Haz una auditoría pequeña."
+    },
+    {
+     "title": "Prioriza",
+     "text": "Reduce el ruido donde más importa."
+    },
+    {
+     "title": "Habla de ruido",
+     "text": "Pregunta cuánto variaría la decisión."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Omnipresente",
+     "text": "Donde hay juicio, hay ruido."
+    },
+    {
+     "title": "Medir",
+     "text": "Primero medir."
+    },
+    {
+     "title": "Priorizar",
+     "text": "Donde valga la pena."
+    },
+    {
+     "title": "Cultura",
+     "text": "Nombrar el ruido ayuda."
+    }
+   ],
+   "keyTerms": [
+    "ruido",
+    "auditoria-de-ruido",
+    "higiene-de-decisiones"
+   ],
+   "exercises": []
+  }
+ ]
+}

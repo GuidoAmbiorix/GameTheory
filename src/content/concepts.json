@@ -30,6 +30,12 @@
   "definition": "Regla en la que aumentar la oferta propia, con las demás fijas, nunca reduce lo que uno recibe."
  },
  {
+  "slug": "auditoria-de-ruido",
+  "term": "Auditoría de ruido",
+  "english": "Noise audit",
+  "definition": "Ejercicio en el que varios profesionales evalúan de forma independiente los mismos casos para medir cuánto difieren sus juicios."
+ },
+ {
   "slug": "autoseleccion",
   "term": "Autoselección",
   "english": "Self-selection",
@@ -96,6 +102,12 @@
   "definition": "Uso de la economía y la teoría de juegos para crear o corregir las reglas de un mercado de modo que funcione bien para quienes participan."
  },
  {
+  "slug": "ecuacion-del-error",
+  "term": "Ecuación del error",
+  "english": "Error equation",
+  "definition": "Descomposición del error cuadrático medio de un conjunto de juicios: error total = sesgo² + ruido². Reducir el ruido mejora la precisión tanto como reducir el sesgo."
+ },
+ {
   "slug": "efecto-de-encuadre",
   "term": "Efecto de encuadre",
   "english": "Framing effect",
@@ -130,6 +142,12 @@
   "term": "Equilibrio fuerte",
   "english": "Strong Nash equilibrium",
   "definition": "Perfil de estrategias en el que ningún grupo de jugadores puede desviarse en conjunto de forma que todos sus miembros mejoren."
+ },
+ {
+  "slug": "escala-relativa",
+  "term": "Escala relativa",
+  "english": "Relative (comparative) scale",
+  "definition": "Forma de juzgar que compara casos entre sí o con casos de referencia en lugar de asignar valores absolutos; reduce el ruido porque las personas comparan mejor de lo que califican."
  },
  {
   "slug": "espesor-del-mercado",
@@ -184,6 +202,18 @@
   "term": "Heurística del afecto",
   "english": "Affect heuristic",
   "definition": "Atajo por el que los juicios sobre riesgos y beneficios dependen de si algo nos gusta o no: lo que nos agrada parece menos riesgoso y más beneficioso."
+ },
+ {
+  "slug": "higiene-de-decisiones",
+  "term": "Higiene de decisiones",
+  "english": "Decision hygiene",
+  "definition": "Conjunto de prácticas preventivas que reducen el error del juicio sin saber de antemano qué sesgo lo causará, como juicios independientes, descomposición del problema, escalas relativas y agregación de opiniones."
+ },
+ {
+  "slug": "ignorancia-objetiva",
+  "term": "Ignorancia objetiva",
+  "english": "Objective ignorance",
+  "definition": "Parte de un resultado que nadie puede predecir porque depende de información inaccesible o de eventos futuros aún no ocurridos; pone un límite a la precisión de cualquier juicio."
  },
  {
   "slug": "ilusion-de-concentracion",
@@ -246,6 +276,12 @@
   "definition": "Predicción hecha con una regla o fórmula que combina siempre igual unos pocos factores; en entornos inciertos suele igualar o superar al juicio experto por ser consistente."
  },
  {
+  "slug": "juicio-predictivo",
+  "term": "Juicio predictivo",
+  "english": "Predictive judgment",
+  "definition": "Juicio que pronostica algo verificable en el futuro, como el desempeño de un candidato; se distingue del juicio evaluativo, que asigna valor según criterios."
+ },
+ {
   "slug": "lema-de-myerson",
   "term": "Lema de Myerson",
   "english": "Myerson's lemma",
@@ -282,6 +318,12 @@
   "definition": "Mecanismo que elige el resultado que maximiza el bienestar total informado y cobra a cada participante la pérdida que su presencia causa a los demás; hace dominante decir la verdad en cualquier entorno."
  },
  {
+  "slug": "mentalidad-abierta-activa",
+  "term": "Mentalidad abierta activa",
+  "english": "Actively open-minded thinking",
+  "definition": "Disposición a buscar información que contradiga las propias creencias, tratarlas como hipótesis y cambiarlas cuando la evidencia lo justifica; está asociada a juicios más precisos."
+ },
+ {
   "slug": "mercado-de-commodities",
   "term": "Mercado de commodities",
   "english": "Commodity market",
@@ -292,6 +334,12 @@
   "term": "Mercado de emparejamiento",
   "english": "Matching market",
   "definition": "Mercado en el que no basta con pagar el precio: cada participante elige y también tiene que ser elegido, como en el trabajo, la universidad o la pareja."
+ },
+ {
+  "slug": "multitud-interior",
+  "term": "Multitud interior",
+  "english": "Wisdom of the inner crowd",
+  "definition": "Técnica de promediar dos o más juicios independientes de una misma persona hechos en momentos distintos; el promedio suele ser más preciso que cada juicio por separado."
  },
  {
   "slug": "oferta-explosiva",
@@ -336,6 +384,12 @@
   "definition": "Poder de negociación que obtiene quien controla algo difícil de reemplazar; le permite quedarse con una parte mayor del valor creado."
  },
  {
+  "slug": "polarizacion-de-grupo",
+  "term": "Polarización de grupo",
+  "english": "Group polarization",
+  "definition": "Tendencia de un grupo que delibera a terminar en una posición más extrema que el promedio inicial de las opiniones de sus miembros."
+ },
+ {
   "slug": "ppad-completitud",
   "term": "PPAD-completitud",
   "english": "PPAD-completeness",
@@ -372,6 +426,12 @@
   "definition": "Riesgo de quien quiere objetos complementarios y los puja por separado: puede ganar solo una parte a un precio alto que, sin el resto, no le sirve."
  },
  {
+  "slug": "protocolo-de-evaluaciones-mediadoras",
+  "term": "Protocolo de evaluaciones mediadoras",
+  "english": "Mediating assessments protocol",
+  "definition": "Método para decisiones estratégicas que define de antemano los aspectos a evaluar, los evalúa por separado y de forma independiente con hechos y escalas relativas, y pospone la decisión global hasta el final."
+ },
+ {
   "slug": "punto-de-referencia",
   "term": "Punto de referencia",
   "english": "Reference point",
@@ -384,10 +444,40 @@
   "definition": "Regla de la memoria según la cual una experiencia se recuerda sobre todo por su momento más intenso y por cómo terminó, casi sin importar su duración."
  },
  {
+  "slug": "reglas-y-estandares",
+  "term": "Reglas frente a estándares",
+  "english": "Rules versus standards",
+  "definition": "Elección entre instrucciones precisas que reducen el ruido pero son rígidas (reglas) y criterios generales que dejan espacio al juicio pero producen variabilidad (estándares)."
+ },
+ {
   "slug": "renta-economica",
   "term": "Renta económica",
   "english": "Economic rent",
   "definition": "Pago que recibe el dueño de un recurso escaso por encima de lo necesario para que ese recurso esté disponible; premia la posesión, no el esfuerzo."
+ },
+ {
+  "slug": "ruido",
+  "term": "Ruido (en el juicio)",
+  "english": "Noise",
+  "definition": "Variabilidad no deseada en juicios que deberían ser idénticos; a diferencia del sesgo, que desvía todos los juicios en la misma dirección, el ruido los dispersa."
+ },
+ {
+  "slug": "ruido-de-nivel",
+  "term": "Ruido de nivel",
+  "english": "Level noise",
+  "definition": "Parte del ruido que viene de que algunos jueces son, en promedio, más severos o más generosos que otros en todos los casos."
+ },
+ {
+  "slug": "ruido-de-patron",
+  "term": "Ruido de patrón",
+  "english": "Pattern noise",
+  "definition": "Parte del ruido que viene de que cada juez reacciona de forma particular a casos concretos, siendo más severo o más generoso que su propio promedio según el caso."
+ },
+ {
+  "slug": "ruido-ocasional",
+  "term": "Ruido ocasional",
+  "english": "Occasion noise",
+  "definition": "Variabilidad en los juicios de una misma persona sobre el mismo caso en distintos momentos, por factores como el ánimo, el cansancio o lo que acaba de pasar."
  },
  {
   "slug": "senal-costosa",
