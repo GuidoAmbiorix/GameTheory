@@ -46,7 +46,7 @@ const available = (books: string[]) => progress.value.filter((p) => books.includ
       <div class="card flex flex-col gap-1">
         <span class="eyebrow">Libros disponibles</span>
         <span class="font-display text-3xl font-extrabold">{{ progress.length }}</span>
-        <span class="text-sm text-muted">de 12 en la especialización</span>
+        <span class="text-sm text-muted">en 10 niveles</span>
       </div>
       <div class="card flex flex-col gap-1">
         <span class="eyebrow">Conceptos</span>
@@ -60,12 +60,12 @@ const available = (books: string[]) => progress.value.filter((p) => books.includ
       </div>
     </section>
 
-    <section v-if="next" class="rounded-2xl bg-ink p-7 text-bg">
+    <section v-if="next" class="panel-hl p-7">
       <span class="font-mono text-[12.5px] uppercase tracking-[0.1em] opacity-70">Seguir leyendo</span>
       <h2 class="mt-2 text-2xl font-bold">{{ next.chapter.title }}</h2>
       <p class="mt-1 opacity-80">{{ next.book.title }} · Capítulo {{ next.chapter.number }}</p>
       <p class="mt-3 max-w-[66ch] text-[17px] opacity-90">{{ next.chapter.centralIdea }}</p>
-      <RouterLink :to="`/libro/${next.book.slug}/${next.chapter.number}`" class="btn mt-5 bg-bg text-ink">
+      <RouterLink :to="`/libro/${next.book.slug}/${next.chapter.number}`" class="btn-primary mt-5">
         Continuar <IconArrowRight :size="18" />
       </RouterLink>
     </section>
@@ -76,7 +76,7 @@ const available = (books: string[]) => progress.value.filter((p) => books.includ
         v-for="l in curriculum?.levels ?? []"
         :key="l.level"
         :to="`/especializacion/${l.level}`"
-        class="card flex items-center gap-5 transition hover:border-violet"
+        class="card flex items-center gap-5 transition hover:border-teal"
       >
         <span class="chip" :class="chipBg[levelColor(l.level)]">{{ l.level }}</span>
         <div class="flex min-w-0 flex-1 flex-col gap-1.5">

@@ -16,7 +16,7 @@ const open = ref(false)
     <button class="btn-ghost self-start" :aria-expanded="open" @click="open = !open">{{ open ? 'Ocultar solución' : 'Ver solución' }}</button>
     <ol v-if="open" class="flex list-none flex-col gap-2 p-0 [counter-reset:s]">
       <li v-for="(s, i) in exercise.solution" :key="i" class="grid gap-2.5 [grid-template-columns:28px_1fr]">
-        <span class="grid h-[26px] w-[26px] place-items-center rounded-full bg-ink font-mono text-xs font-bold text-bg">{{ i + 1 }}</span>
+        <span class="grid h-[26px] w-[26px] place-items-center rounded-full bg-teal font-mono text-xs font-bold text-bg">{{ i + 1 }}</span>
         <span class="whitespace-pre-line">{{ s }}</span>
       </li>
     </ol>

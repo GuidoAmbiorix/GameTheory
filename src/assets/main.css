@@ -2,58 +2,58 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Tokens RGB (canales separados para que Tailwind aplique opacidad). Claro por defecto; .dark los redefine. */
+/* Tokens RGB (canales separados para que Tailwind aplique opacidad). Estilo consola «C»: siempre oscuro. */
 :root {
-  --gt-bg: 242 244 249;
-  --gt-surface: 255 255 255;
-  --gt-ink: 27 31 59;
-  --gt-muted: 91 96 128;
-  --gt-line: 217 221 234;
-  --gt-red: 217 71 47;
-  --gt-teal: 20 128 122;
-  --gt-gold: 185 127 5;
-  --gt-violet: 90 79 207;
-  --gt-red-soft: 251 229 224;
-  --gt-teal-soft: 220 240 238;
-  --gt-gold-soft: 251 239 210;
-  --gt-violet-soft: 230 228 251;
-  color-scheme: light;
-}
-.dark {
-  --gt-bg: 18 20 42;
-  --gt-surface: 27 30 58;
-  --gt-ink: 233 234 246;
-  --gt-muted: 163 167 199;
-  --gt-line: 46 50 88;
-  --gt-red: 255 122 98;
-  --gt-teal: 79 209 199;
-  --gt-gold: 242 189 71;
-  --gt-violet: 165 156 255;
-  --gt-red-soft: 59 31 34;
-  --gt-teal-soft: 18 52 54;
-  --gt-gold-soft: 58 47 18;
-  --gt-violet-soft: 38 36 77;
+  --gt-bg: 10 15 13;
+  --gt-surface: 17 26 22;
+  --gt-ink: 231 245 233;
+  --gt-muted: 150 162 156;
+  --gt-line: 39 53 46;
+  --gt-red: 248 113 113;
+  --gt-teal: 163 230 53;
+  --gt-gold: 251 191 36;
+  --gt-violet: 167 139 250;
+  --gt-red-soft: 42 22 22;
+  --gt-teal-soft: 26 38 16;
+  --gt-gold-soft: 40 32 12;
+  --gt-violet-soft: 30 26 48;
+  /* Papel del lector */
+  --gt-paper: 246 239 226;
+  --gt-paper-ink: 43 36 28;
+  --gt-paper-muted: 120 106 88;
   color-scheme: dark;
 }
 
 @layer base {
   html { font-size: 17px; }
-  body { line-height: 1.6; }
-  h1, h2, h3, h4 { font-family: theme('fontFamily.display'); line-height: 1.15; text-wrap: balance; }
-  :focus-visible { outline: 3px solid rgb(var(--gt-violet)); outline-offset: 2px; }
+  body {
+    line-height: 1.6;
+    background-color: rgb(var(--gt-bg));
+    background-image: radial-gradient(rgba(163, 230, 53, 0.07) 1px, transparent 1px);
+    background-size: 18px 18px;
+    background-attachment: fixed;
+  }
+  h1, h2, h3, h4 { font-family: theme('fontFamily.display'); line-height: 1.15; text-wrap: balance; letter-spacing: -0.01em; }
+  :focus-visible { outline: 2px solid rgb(var(--gt-teal)); outline-offset: 2px; }
+  ::selection { background: rgb(var(--gt-teal) / 0.35); }
 }
 
 @layer components {
-  .eyebrow { @apply font-mono text-[12.5px] uppercase tracking-[0.1em] text-muted; }
-  .card { @apply rounded-2xl border border-line bg-surface p-4 sm:p-5; }
+  .eyebrow { @apply font-mono text-[12px] uppercase tracking-[0.12em] text-teal; }
+  .card { @apply rounded-[14px] border border-line bg-surface p-4 sm:p-5; }
   .lede { @apply text-[17px] sm:text-[19px] text-muted max-w-[66ch]; }
   .prose-gt p { @apply max-w-[68ch]; }
-  .btn { @apply inline-flex items-center gap-2 rounded-xl px-4 py-2 font-extrabold text-[15px] transition disabled:opacity-50 disabled:cursor-default; }
-  .btn-primary { @apply btn bg-teal text-white hover:brightness-110; }
-  .btn-red { @apply btn bg-red text-white hover:brightness-110; }
-  .btn-ghost { @apply btn border-2 border-line text-ink hover:border-violet; }
-  .chip { @apply grid h-11 w-11 flex-none place-items-center rounded-full font-display text-[16px] font-extrabold text-white; }
-  .pill { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-bold; }
+  .btn { @apply inline-flex items-center gap-2 rounded-xl px-4 py-2 font-bold text-[15px] transition disabled:opacity-50 disabled:cursor-default; }
+  .btn-primary { @apply btn bg-teal text-bg shadow-[0_0_18px_rgba(163,230,53,.25)] hover:brightness-110; }
+  .btn-red { @apply btn bg-red text-bg hover:brightness-110; }
+  .btn-ghost { @apply btn border border-line bg-surface text-ink hover:border-teal hover:text-teal; }
+  .chip { @apply grid h-11 w-11 flex-none place-items-center rounded-xl font-mono text-[15px] font-bold; }
+  .pill { @apply inline-flex items-center rounded-full px-2.5 py-0.5 font-mono text-[11px] font-bold; }
   .soft-box { @apply rounded-xl px-3.5 py-3 sm:px-4 text-[15.5px]; }
-  .field { @apply w-full rounded-xl border-2 border-line bg-bg px-3 py-2 text-ink focus:border-violet focus:outline-none; }
+  .field { @apply w-full rounded-xl border border-line bg-surface px-3 py-2 text-ink placeholder:text-muted/70 focus:border-teal focus:outline-none; }
+  .panel-hl { @apply rounded-[14px] border border-teal/40 bg-teal-soft text-ink; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }

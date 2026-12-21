@@ -16,11 +16,10 @@ onMounted(() => boot.boot())
   <LockScreen v-if="!lock.unlocked" />
   <div v-else-if="boot.status === 'loading'" class="grid min-h-screen place-items-center">
     <div class="flex flex-col items-center gap-4">
-      <span class="grid grid-cols-2 gap-1.5 animate-pulse" aria-hidden="true">
-        <i class="h-4 w-4 rounded-full bg-red"></i><i class="h-4 w-4 rounded-full bg-teal"></i>
-        <i class="h-4 w-4 rounded-full bg-gold"></i><i class="h-4 w-4 rounded-full bg-violet"></i>
+      <span class="grid grid-cols-3 gap-1.5" aria-hidden="true">
+        <i v-for="i in 9" :key="i" class="h-3 w-3 animate-pulse rounded-sm bg-teal" :style="{ animationDelay: `${(i % 3) * 150 + Math.floor((i - 1) / 3) * 150}ms` }"></i>
       </span>
-      <p class="text-muted">Cargando la biblioteca…</p>
+      <p class="font-mono text-[13px] text-teal">&gt; cargando la biblioteca…</p>
     </div>
   </div>
   <AppError

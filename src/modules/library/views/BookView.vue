@@ -25,7 +25,7 @@ const firstUnread = computed(() => chapters.value.find((c) => !done.value.has(ke
       <p class="text-lg text-muted">{{ book.titleEs }} · {{ book.author }}<template v-if="book.year"> · {{ book.year }}</template></p>
       <p v-if="book.sourceNote" class="soft-box bg-gold-soft"><b>Nota sobre la fuente:</b> {{ book.sourceNote }}</p>
       <p class="lede !text-ink">{{ book.intro }}</p>
-      <div class="rounded-2xl bg-ink p-6 text-bg">
+      <div class="panel-hl p-6">
         <span class="font-mono text-[12.5px] uppercase tracking-[0.1em] opacity-70">Por qué está en la especialización</span>
         <p class="mt-2 text-[17px]">{{ book.whyItMatters }}</p>
       </div>
@@ -44,7 +44,7 @@ const firstUnread = computed(() => chapters.value.find((c) => !done.value.has(ke
         v-for="c in chapters"
         :key="c.number"
         :to="`/libro/${slug}/${c.number}`"
-        class="card flex items-start gap-4 !p-4 transition hover:border-violet"
+        class="card flex items-start gap-4 !p-4 transition hover:border-teal"
       >
         <span class="mt-0.5" :class="done.has(key(slug, c.number)) ? 'text-teal' : 'text-line'">
           <IconCircleCheckFilled v-if="done.has(key(slug, c.number))" :size="24" />

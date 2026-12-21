@@ -41,7 +41,7 @@ const groups = computed(() => {
     <section v-for="[letter, items] in groups" :key="letter" class="flex flex-col gap-3">
       <h2 class="font-display text-xl font-bold text-violet">{{ letter }}</h2>
       <div class="grid gap-3 [grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))]">
-        <RouterLink v-for="c in items" :key="c.slug" :to="`/concepto/${c.slug}`" class="card flex flex-col gap-1.5 !p-4 transition hover:border-violet">
+        <RouterLink v-for="c in items" :key="c.slug" :to="`/concepto/${c.slug}`" class="card flex flex-col gap-1.5 !p-4 transition hover:border-teal">
           <b class="font-display text-[15px]">{{ c.term }}<span v-if="c.english" class="font-body font-normal text-muted"> ({{ c.english }})</span></b>
           <p class="text-[15px] text-muted">{{ c.definition }}</p>
           <span class="font-mono text-xs text-muted">{{ counts.get(c.slug) ?? 0 }} capítulos</span>

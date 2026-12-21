@@ -16,7 +16,7 @@ const kindClass = { book: 'bg-violet-soft text-violet', chapter: 'bg-teal-soft t
 <template>
   <div class="flex flex-col gap-8">
     <PageHeader eyebrow="Búsqueda" :title="q ? `“${q}”` : 'Buscar'" :lede="q ? `${hits.length} resultados${hits.length === 50 ? ' (los 50 más relevantes)' : ''}` : 'Escribe arriba lo que quieres encontrar.'" />
-    <RouterLink v-for="(h, i) in hits" :key="i" :to="h.route" class="card flex flex-col gap-1.5 !p-4 transition hover:border-violet">
+    <RouterLink v-for="(h, i) in hits" :key="i" :to="h.route" class="card flex flex-col gap-1.5 !p-4 transition hover:border-teal">
       <div class="flex flex-wrap items-center gap-2">
         <span class="pill" :class="kindClass[h.kind]">{{ kindLabel[h.kind] }}</span>
         <span class="font-mono text-xs text-muted">{{ h.context }}</span>

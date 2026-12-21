@@ -39,13 +39,13 @@ function bookmark() {
       <RouterLink :to="`/libro/${slug}`" class="eyebrow hover:underline">{{ book.title }} · {{ label(chapter.number) }}</RouterLink>
       <h1 class="text-[clamp(28px,5vw,48px)] font-extrabold tracking-tight">{{ chapter.title }}</h1>
       <p class="lede">{{ chapter.lede }}</p>
-      <div class="flex flex-col gap-2.5 rounded-2xl bg-ink p-7 text-bg">
+      <div class="flex flex-col gap-2.5 panel-hl p-7">
         <span class="font-mono text-[12.5px] uppercase tracking-[0.1em] opacity-70">La idea central</span>
         <p class="font-display text-[clamp(19px,2.8vw,26px)] font-bold leading-snug">{{ chapter.centralIdea }}</p>
         <small v-if="chapter.centralNote" class="text-[15px] opacity-85">{{ chapter.centralNote }}</small>
       </div>
       <div class="flex flex-wrap gap-2.5">
-        <button class="btn" :class="isRead ? 'bg-teal text-white' : 'btn-ghost'" :aria-pressed="isRead" @click="toggleRead(slug, n, !isRead)">
+        <button class="btn" :class="isRead ? 'bg-teal text-bg' : 'btn-ghost'" :aria-pressed="isRead" @click="toggleRead(slug, n, !isRead)">
           <IconCircleCheckFilled v-if="isRead" :size="18" /><IconCircle v-else :size="18" />
           {{ isRead ? 'Leído' : 'Marcar como leído' }}
         </button>
@@ -64,7 +64,7 @@ function bookmark() {
     </section>
 
     <section v-if="chapter.rules.length" class="grid gap-3" :class="chapter.rules.length > 2 ? '[grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))]' : ''">
-      <div v-for="r in chapter.rules" :key="r.label + r.text" class="flex flex-col gap-1.5 rounded-2xl border-[3px] border-ink bg-surface px-6 py-5">
+      <div v-for="r in chapter.rules" :key="r.label + r.text" class="flex flex-col gap-1.5 rounded-2xl border border-teal/40 bg-surface px-6 py-5">
         <span class="eyebrow !text-red">{{ r.label }}</span>
         <p class="font-display font-bold leading-snug" :class="chapter.rules.length > 2 ? 'text-[17px]' : 'text-[clamp(17px,2.4vw,22px)]'">{{ r.text }}</p>
         <span v-if="r.note" class="text-[14px] text-muted">{{ r.note }}</span>
@@ -86,7 +86,7 @@ function bookmark() {
         <DiagramView v-if="chapter.case.diagram" :diagram="chapter.case.diagram" />
         <ol v-if="chapter.case.steps.length" class="flex list-none flex-col gap-2 p-0">
           <li v-for="(s, i) in chapter.case.steps" :key="i" class="grid gap-2.5 [grid-template-columns:28px_1fr]">
-            <span class="grid h-[26px] w-[26px] place-items-center rounded-full bg-ink font-mono text-xs font-bold text-bg">{{ i + 1 }}</span>
+            <span class="grid h-[26px] w-[26px] place-items-center rounded-full bg-teal font-mono text-xs font-bold text-bg">{{ i + 1 }}</span>
             <span>{{ s }}</span>
           </li>
         </ol>
@@ -118,7 +118,7 @@ function bookmark() {
     <section v-if="terms.length" class="flex flex-col gap-4">
       <h2 class="text-2xl font-bold">Palabras clave</h2>
       <div class="grid gap-3 [grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))]">
-        <RouterLink v-for="t in terms" :key="t!.slug" :to="`/concepto/${t!.slug}`" class="card flex flex-col gap-1 !p-4 transition hover:border-violet">
+        <RouterLink v-for="t in terms" :key="t!.slug" :to="`/concepto/${t!.slug}`" class="card flex flex-col gap-1 !p-4 transition hover:border-teal">
           <b class="font-display text-[15px]">{{ t!.term }}<span v-if="t!.english" class="font-body font-normal text-muted"> ({{ t!.english }})</span></b>
           <p class="text-[15px] text-muted">{{ t!.definition }}</p>
         </RouterLink>

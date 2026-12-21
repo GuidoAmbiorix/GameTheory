@@ -19,7 +19,7 @@ const info = (slug: string) => progress.value.find((p) => p.book.slug === slug)
       <span class="eyebrow">Nivel {{ level.level }} de {{ curriculum?.levels.length }}</span>
       <h1 class="text-[clamp(28px,5vw,46px)] font-extrabold tracking-tight">{{ level.title }}</h1>
       <p class="lede">{{ level.subtitle }}</p>
-      <div class="rounded-2xl bg-ink p-6 text-bg">
+      <div class="panel-hl p-6">
         <p class="text-[17px] leading-relaxed">{{ level.intro }}</p>
       </div>
     </header>
@@ -40,7 +40,7 @@ const info = (slug: string) => progress.value.find((p) => p.book.slug === slug)
       </div>
     </section>
 
-    <section class="flex flex-col gap-4 rounded-2xl border-[3px] border-ink bg-surface p-6">
+    <section class="flex flex-col gap-4 rounded-2xl border border-teal/40 bg-surface p-6">
       <span class="eyebrow">Cierre del nivel</span>
       <h2 class="text-2xl font-bold">{{ level.capstone.title }}</h2>
       <p class="max-w-[68ch]">{{ level.capstone.text }}</p>

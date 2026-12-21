@@ -37,7 +37,7 @@ const outcomeClass = { win: 'bg-teal-soft', lose: 'bg-red-soft', risk: 'bg-gold-
 
     <!-- Árbol -->
     <div v-else-if="diagram.type === 'tree'" class="flex flex-col gap-2.5 text-[14.5px]">
-      <span class="self-start rounded-lg bg-ink px-3.5 py-2 font-extrabold text-bg">{{ diagram.root }}</span>
+      <span class="self-start rounded-lg bg-teal px-3.5 py-2 font-extrabold text-bg">{{ diagram.root }}</span>
       <div class="grid gap-2.5 border-l-[3px] border-line pl-3.5 [grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))]">
         <div v-for="(b, i) in diagram.branches" :key="i" class="flex flex-col gap-1.5 rounded-lg border-[1.5px] border-line bg-bg p-2.5">
           <span class="font-extrabold">{{ b.who }}</span>

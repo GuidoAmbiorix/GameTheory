@@ -88,7 +88,7 @@ async function confirmImport(mode: 'merge' | 'replace') {
       </div>
     </section>
 
-    <section class="flex flex-col gap-4 rounded-2xl border-[3px] border-ink bg-surface p-6">
+    <section class="flex flex-col gap-4 rounded-2xl border border-teal/40 bg-surface p-6">
       <h2 class="text-2xl font-bold">Respaldo</h2>
       <p class="text-muted">Tu progreso, notas y marcadores viven en la base de datos de este navegador. Si borras los datos del navegador o cambias de computadora, los pierdes. Descarga un respaldo y vuelve a cargarlo cuando lo necesites.</p>
       <div class="flex flex-wrap gap-3">

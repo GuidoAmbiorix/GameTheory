@@ -1,7 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ['./index.html', './src/**/*.{vue,ts}'],
-  darkMode: 'class',
   theme: {
     extend: {
       colors: {
@@ -14,11 +13,13 @@ export default {
         teal: { DEFAULT: 'rgb(var(--gt-teal) / <alpha-value>)', soft: 'rgb(var(--gt-teal-soft) / <alpha-value>)' },
         gold: { DEFAULT: 'rgb(var(--gt-gold) / <alpha-value>)', soft: 'rgb(var(--gt-gold-soft) / <alpha-value>)' },
         violet: { DEFAULT: 'rgb(var(--gt-violet) / <alpha-value>)', soft: 'rgb(var(--gt-violet-soft) / <alpha-value>)' },
+        paper: { DEFAULT: 'rgb(var(--gt-paper) / <alpha-value>)', ink: 'rgb(var(--gt-paper-ink) / <alpha-value>)', muted: 'rgb(var(--gt-paper-muted) / <alpha-value>)' },
       },
       fontFamily: {
-        display: ['Unbounded', 'Segoe UI', 'system-ui', 'sans-serif'],
-        body: ['"Nunito Sans"', 'Segoe UI', 'system-ui', 'sans-serif'],
-        mono: ['"IBM Plex Mono"', 'ui-monospace', 'Consolas', 'monospace'],
+        display: ['"Space Grotesk"', 'Segoe UI', 'system-ui', 'sans-serif'],
+        body: ['"Space Grotesk"', 'Segoe UI', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'Consolas', 'monospace'],
+        book: ['Literata', 'Georgia', 'serif'],
       },
     },
   },

@@ -38,7 +38,7 @@ const total = computed(() => appearances.value.reduce((a, g) => a + g.chapters.l
       <RouterLink to="/conceptos" class="eyebrow hover:underline">Conceptos</RouterLink>
       <h1 class="text-[clamp(28px,5vw,46px)] font-extrabold tracking-tight">{{ concept.term }}</h1>
       <p v-if="concept.english" class="font-mono text-muted">{{ concept.english }}</p>
-      <div class="rounded-2xl bg-ink p-6 text-bg"><p class="text-[18px]">{{ concept.definition }}</p></div>
+      <div class="panel-hl p-6"><p class="text-[18px]">{{ concept.definition }}</p></div>
     </header>
 
     <section class="flex flex-col gap-4">
@@ -52,7 +52,7 @@ const total = computed(() => appearances.value.reduce((a, g) => a + g.chapters.l
           v-for="c in g.chapters"
           :key="c.number"
           :to="`/libro/${g.book.slug}/${c.number}`"
-          class="card flex flex-col gap-1 !p-4 transition hover:border-violet"
+          class="card flex flex-col gap-1 !p-4 transition hover:border-teal"
         >
           <span class="font-mono text-xs text-muted">{{ c.number === 0 ? 'Introducción' : `Capítulo ${c.number}` }}</span>
           <span class="font-bold">{{ c.title }}</span>
