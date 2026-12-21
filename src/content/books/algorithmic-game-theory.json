@@ -1,0 +1,1826 @@
+{
+ "title": "Twenty Lectures on Algorithmic Game Theory",
+ "titleEs": "Veinte lecciones de teoría algorítmica de juegos",
+ "author": "Tim Roughgarden",
+ "year": 2016,
+ "level": 7,
+ "order": 26,
+ "sourceNote": "Resumen basado en las notas del curso CS364A de Stanford (2013), base del libro.",
+ "intro": "Roughgarden une teoría de juegos y ciencias de la computación: diseño de mecanismos y subastas, cuánto se pierde cuando cada quien actúa por su cuenta en redes y sistemas, y qué equilibrios se pueden calcular de verdad. Es el libro más técnico del nivel.",
+ "whyItMatters": "Es teoría de juegos hecha por y para ingenieros. Explica las subastas de anuncios, el enrutamiento en redes, los sistemas de reputación y por qué un sistema distribuido con agentes egoístas puede comportarse mal.",
+ "slug": "algorithmic-game-theory",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Introducción y ejemplos",
+   "lede": "La teoría algorítmica de juegos estudia sistemas donde participan muchos agentes con intereses propios, como subastas de anuncios, redes de tráfico o plataformas en internet. Combina tres preguntas: cómo diseñar reglas para que los agentes egoístas produzcan buenos resultados (diseño de mecanismos), cuánto se pierde cuando cada uno actúa por su cuenta (precio de la anarquía) y si los equilibrios se pueden calcular y alcanzar en la práctica (complejidad de equilibrios). La primera lección presenta estas tres áreas con ejemplos.",
+   "centralIdea": "Cuando un sistema tiene participantes egoístas, hay que diseñar sus reglas, medir cuánto pierde por el egoísmo y preguntar si sus equilibrios son alcanzables.",
+   "simple": [
+    "Piensa en una app de rutas: cada conductor elige el camino más rápido para él, y la suma de esas decisiones puede hacer que todos lleguen más tarde de lo que llegarían si alguien coordinara. Esa pérdida se puede medir.",
+    "La teoría algorítmica de juegos estudia esos sistemas: cómo diseñarlos y cuánto pierden por el egoísmo."
+   ],
+   "rules": [
+    {
+     "label": "Las tres áreas del curso",
+     "text": "1) Diseño de mecanismos: reglas para que el comportamiento egoísta produzca el resultado deseado. 2) Precio de la anarquía: cuánto peor es el equilibrio que el óptimo. 3) Complejidad de equilibrios: si los equilibrios se pueden calcular o aprender.",
+     "note": "Las lecciones 2 a 10 cubren la primera área; 11 a 15 la segunda; 16 a 20 la tercera."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La paradoja de Braess",
+     "simple": "Agregar una carretera rápida a una red de tráfico puede empeorar el tiempo de viaje de todos. Cada conductor usa el atajo porque le conviene, pero al usarlo todos, el atajo congestiona otros tramos y el nuevo equilibrio es peor que el anterior.",
+     "lesson": "Agregar capacidad a un sistema con agentes egoístas puede empeorar el resultado.",
+     "life": "Agregar un canal de comunicación nuevo al equipo puede empeorar la coordinación si todos lo usan para atajos y saturan a las mismas personas.",
+     "crossRef": "Se analiza a fondo en la lección 11.",
+     "diagram": {
+      "type": "table",
+      "caption": "Paradoja de Braess (versión estándar con 1 unidad de tráfico)",
+      "headers": [
+       "Red",
+       "Rutas usadas",
+       "Tiempo de cada conductor"
+      ],
+      "rows": [
+       [
+        "Sin atajo",
+        "Mitad por arriba, mitad por abajo",
+        "1,5"
+       ],
+       [
+        "Con atajo de costo 0",
+        "Todos por la ruta en zigzag",
+        "2"
+       ]
+      ],
+      "note": "Cada ruta tiene un tramo cuyo costo es igual a la fracción de tráfico (x) y otro de costo fijo 1."
+     }
+    },
+    {
+     "title": "Diseñar reglas para agentes egoístas",
+     "simple": "Un mecanismo es un conjunto de reglas, como una subasta, que decide un resultado a partir de lo que informan los participantes. Como los participantes pueden mentir si les conviene, el diseño debe lograr que les convenga decir la verdad o actuar de forma que el resultado sea bueno.",
+     "lesson": "Las reglas deben funcionar suponiendo que cada participante busca su propio beneficio.",
+     "life": "Si diseñas un sistema interno de cuotas o prioridades, supón que cada equipo pedirá lo que más le convenga y diseña para eso.",
+     "crossRef": "Conecta con el diseño de mercados de Roth."
+    },
+    {
+     "title": "Medir la pérdida por egoísmo",
+     "simple": "El precio de la anarquía compara el costo del peor equilibrio con el costo del mejor resultado posible. Si es cercano a 1, el egoísmo cuesta poco y no hace falta coordinar; si es grande, conviene intervenir.",
+     "lesson": "Saber cuánto se pierde por la falta de coordinación dice si vale la pena coordinar.",
+     "life": "Antes de imponer un proceso central, estima cuánto mejoraría el resultado. Si la pérdida es pequeña, deja que los equipos decidan solos.",
+     "crossRef": "Lecciones 11 a 15."
+    },
+    {
+     "title": "¿Se puede alcanzar el equilibrio?",
+     "simple": "Un equilibrio solo es una buena predicción si los participantes pueden llegar a él. Si calcularlo es intratable incluso para una computadora, no es razonable esperar que la gente lo encuentre, y conviene usar conceptos de equilibrio más débiles pero alcanzables.",
+     "lesson": "Un equilibrio que nadie puede calcular es una mala predicción del comportamiento.",
+     "life": "Si las reglas de tu equipo exigen que cada persona calcule una estrategia complicada, no lo hará. Diseña reglas cuyo comportamiento correcto sea fácil de encontrar.",
+     "crossRef": "Lecciones 16 a 20."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Supón egoísmo",
+     "text": "Diseña reglas que funcionen aunque cada uno busque su beneficio."
+    },
+    {
+     "title": "Cuidado al agregar capacidad",
+     "text": "Más recursos pueden empeorar un sistema mal coordinado."
+    },
+    {
+     "title": "Mide antes de coordinar",
+     "text": "Estima cuánto se gana coordinando antes de imponer un proceso."
+    },
+    {
+     "title": "Haz fácil lo correcto",
+     "text": "Que la conducta deseada sea fácil de encontrar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Braess",
+     "text": "Más capacidad puede empeorar todo."
+    },
+    {
+     "title": "Mecanismos",
+     "text": "Las reglas deben suponer egoísmo."
+    },
+    {
+     "title": "Anarquía",
+     "text": "La pérdida por egoísmo se puede medir."
+    },
+    {
+     "title": "Alcanzable",
+     "text": "Un equilibrio inalcanzable no predice nada."
+    }
+   ],
+   "keyTerms": [
+    "paradoja-de-braess",
+    "precio-de-la-anarquia",
+    "diseno-de-mecanismos",
+    "equilibrio-de-nash"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Fundamentos del diseño de mecanismos",
+   "lede": "La lección arranca con la subasta de un solo objeto. Cada participante tiene una valoración privada y quiere maximizar su utilidad: lo que vale el objeto menos lo que paga. La subasta de primer precio invita a ofrecer menos de lo que uno valora, y la estrategia óptima depende de lo que se crea de los demás. La subasta de segundo precio, en cambio, hace que ofrecer la valoración verdadera sea una estrategia dominante. De ahí salen los tres requisitos de una subasta ideal.",
+   "centralIdea": "En la subasta de segundo precio, decir la verdad es la mejor estrategia para todos, y el objeto termina en manos de quien más lo valora.",
+   "simple": [
+    "Si subastas una laptop usada entre tus compañeros y el ganador paga lo que ofreció, todos ofrecerán menos de lo que de verdad pagarían. Si el ganador paga la segunda oferta más alta, a cada uno le conviene escribir exactamente lo que vale para él.",
+    "Ese pequeño cambio de regla hace que la honestidad sea la mejor estrategia."
+   ],
+   "rules": [
+    {
+     "label": "Una subasta ideal",
+     "text": "1) Garantías fuertes de incentivos: decir la verdad es estrategia dominante y nadie pierde por participar. 2) Buen desempeño: maximiza el bienestar social (el objeto va a quien más lo valora). 3) Eficiencia computacional: se calcula rápido.",
+     "note": "La subasta de segundo precio (Vickrey) cumple las tres."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Valoraciones privadas y utilidad cuasilineal",
+     "simple": "Cada participante i tiene una valoración v_i que solo él conoce. Si gana y paga p, su utilidad es v_i − p; si pierde, su utilidad es 0. Este modelo, llamado cuasilineal, supone que el dinero se suma y resta directamente de la valoración.",
+     "lesson": "El modelo básico supone que cada uno conoce su valor y quiere ganar al menor precio posible.",
+     "life": "Cuando negocias con un proveedor, su valoración del contrato es privada. Las reglas de la negociación determinan si te la revela o te la esconde.",
+     "crossRef": "La lección 9 revisa qué pasa cuando el supuesto cuasilineal falla."
+    },
+    {
+     "title": "Subasta de primer precio",
+     "simple": "El que ofrece más gana y paga su propia oferta. A nadie le conviene ofrecer su valoración completa, porque ganaría con utilidad cero. La oferta óptima depende de lo que cada uno cree que ofrecerán los demás, lo que hace el juego difícil de razonar.",
+     "lesson": "Cuando pagas lo que ofreces, la estrategia óptima depende de adivinar a los demás.",
+     "life": "En licitaciones donde cada proveedor cobra lo que ofertó, todos inflan o ajustan según lo que creen del resto. La información que recibes está distorsionada.",
+     "crossRef": "Conecta con las subastas de Harford."
+    },
+    {
+     "title": "Subasta de segundo precio",
+     "simple": "El que ofrece más gana y paga la segunda oferta más alta. Ofrecer tu valoración verdadera es estrategia dominante: si ofreces más, te arriesgas a ganar pagando más de lo que vale; si ofreces menos, te arriesgas a perder algo que te convenía, y en ningún caso cambias lo que pagas al ganar.",
+     "lesson": "Separar lo que ofreces de lo que pagas hace que la honestidad sea óptima.",
+     "life": "Para repartir un recurso escaso del equipo, pide a cada uno cuánto lo valora y asigna con una regla tipo segundo precio, por ejemplo en puntos de un presupuesto ficticio.",
+     "crossRef": "Es la subasta de Vickrey."
+    },
+    {
+     "title": "Maximizar el bienestar social",
+     "simple": "El bienestar social es la suma de las valoraciones de quienes reciben algo. Como en la subasta de segundo precio todos dicen la verdad, el objeto va a quien más lo valora, y así se maximiza el bienestar sin que el diseñador conozca ninguna valoración.",
+     "lesson": "Un buen mecanismo logra el resultado óptimo sin que el diseñador sepa la información privada.",
+     "life": "No necesitas saber cuánto valora cada equipo un recurso si diseñas reglas que hagan que te lo digan con honestidad.",
+     "crossRef": "La lección 7 generaliza esta idea con VCG."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Separa oferta y pago",
+     "text": "Las reglas que separan lo que se dice de lo que se paga invitan a la honestidad."
+    },
+    {
+     "title": "Revisa tus licitaciones",
+     "text": "Pregunta si a los proveedores les conviene decir la verdad."
+    },
+    {
+     "title": "Busca las tres propiedades",
+     "text": "Incentivos, buen resultado y simplicidad de cálculo."
+    },
+    {
+     "title": "No adivines valores",
+     "text": "Diseña para que la gente te los revele."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Privado",
+     "text": "Cada participante conoce su propio valor."
+    },
+    {
+     "title": "Primer precio",
+     "text": "Pagar lo que ofreces invita a esconder."
+    },
+    {
+     "title": "Segundo precio",
+     "text": "Pagar la segunda oferta hace dominante la verdad."
+    },
+    {
+     "title": "Bienestar",
+     "text": "La verdad lleva el bien a quien más lo valora."
+    }
+   ],
+   "keyTerms": [
+    "subasta-vickrey",
+    "subasta-de-primer-precio",
+    "estrategia-dominante",
+    "bienestar-social"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El lema de Myerson",
+   "lede": "La lección generaliza la subasta de segundo precio a entornos de un solo parámetro, donde cada participante tiene una valoración por unidad y el mecanismo decide cuánto recibe cada uno, como en las subastas de anuncios por posición. El lema de Myerson responde dos preguntas: qué reglas de asignación se pueden convertir en mecanismos donde decir la verdad es dominante, y qué pagos hacen falta. La respuesta: la asignación debe ser monótona, y el pago queda determinado por una fórmula única.",
+   "centralIdea": "Una regla de asignación se puede implementar con incentivos a la verdad si y solo si es monótona, y en ese caso hay una única forma de cobrar que lo logra.",
+   "simple": [
+    "Si en un sistema de prioridades, ofrecer más te puede hacer bajar en la lista, nadie dirá la verdad. La regla debe ser monótona: decir que valoras más nunca te da menos.",
+    "Cumpliendo eso, existe una manera exacta de cobrar para que nadie gane mintiendo."
+   ],
+   "rules": [
+    {
+     "label": "Lema de Myerson",
+     "text": "En entornos de un solo parámetro: 1) Una regla de asignación x es implementable (existen pagos que hacen la verdad dominante) si y solo si es monótona. 2) Si es monótona, los pagos son únicos (con quien pierde pagando 0). 3) El pago se calcula a partir de los saltos de la asignación: cada participante paga el valor de cada salto de su asignación por debajo de su oferta, multiplicado por el tamaño del salto.",
+     "note": "Para un solo objeto, la fórmula da exactamente la subasta de segundo precio."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Entornos de un solo parámetro",
+     "simple": "En un entorno de un solo parámetro, cada participante i tiene una valoración v_i por unidad de algo, y el mecanismo decide una cantidad x_i que recibe y un pago p_i. La utilidad es v_i · x_i − p_i. Incluye subastas de un objeto, de k objetos iguales y de posiciones de anuncios.",
+     "lesson": "Muchos problemas reales se reducen a decidir cuánto recibe cada uno según una sola cifra privada.",
+     "life": "Asignar horas de cómputo según cuánto valora cada equipo una hora es un entorno de un solo parámetro.",
+     "crossRef": "Generaliza la lección 2."
+    },
+    {
+     "title": "Monotonía",
+     "simple": "Una regla de asignación es monótona si, al aumentar la oferta de un participante (dejando fijas las de los demás), lo que recibe nunca disminuye. Es la condición necesaria y suficiente para que existan pagos que hagan la verdad dominante.",
+     "lesson": "Si pedir más puede darte menos, ningún pago salvará los incentivos.",
+     "life": "Si al declarar un proyecto más urgente puede quedar más atrás en la cola por alguna regla rara, la gente dejará de declarar la urgencia real.",
+     "crossRef": "Conecta con la propiedad a prueba de estrategia de Roth."
+    },
+    {
+     "title": "La fórmula del pago",
+     "simple": "Con una asignación monótona, el pago que hace la verdad dominante está determinado: cada participante paga lo que le habría costado a otro alcanzar cada nivel de asignación que obtuvo. Gráficamente, es el área a la izquierda de la curva de asignación hasta su oferta.",
+     "lesson": "El precio correcto no se elige libremente: lo dicta la regla de asignación.",
+     "life": "Si quieres que un sistema de cuotas sea honesto, el costo de pedir más debe crecer exactamente con lo que se recibe de más.",
+     "crossRef": "En una subasta de un objeto la fórmula da el segundo precio."
+    },
+    {
+     "title": "Subastas de anuncios por posición",
+     "simple": "En los buscadores, varias posiciones de anuncios con distinta tasa de clics se asignan por oferta. La asignación por oferta es monótona, y el lema de Myerson da el pago que hace dominante decir la verdad; el mecanismo usado en la práctica, de segundo precio generalizado, no es exactamente ese.",
+     "lesson": "El lema permite diseñar el pago correcto incluso cuando hay muchas posiciones distintas.",
+     "life": "Si tu producto vende espacios destacados, la regla de precio que elijas decide si los anunciantes ofrecen su valor real.",
+     "crossRef": "Ejemplo central de la lección."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Verifica monotonía",
+     "text": "Que pedir más nunca dé menos en tus reglas de asignación."
+    },
+    {
+     "title": "Deriva el precio de la regla",
+     "text": "El costo de pedir debe seguir la forma de la asignación."
+    },
+    {
+     "title": "Simplifica a un parámetro",
+     "text": "Muchos problemas de asignación se reducen a una cifra por participante."
+    },
+    {
+     "title": "Desconfía de reglas ad hoc",
+     "text": "Las reglas de precio improvisadas suelen romper los incentivos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Un parámetro",
+     "text": "Una cifra privada por participante."
+    },
+    {
+     "title": "Monotonía",
+     "text": "Pedir más nunca debe dar menos."
+    },
+    {
+     "title": "Pago único",
+     "text": "La asignación dicta el precio correcto."
+    },
+    {
+     "title": "Anuncios",
+     "text": "El lema diseña subastas de posiciones."
+    }
+   ],
+   "keyTerms": [
+    "lema-de-myerson",
+    "asignacion-monotona",
+    "compatibilidad-de-incentivos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Diseño algorítmico de mecanismos",
+   "lede": "El lema de Myerson dice cómo cobrar, pero no garantiza que la asignación óptima se pueda calcular rápido. En el problema de la mochila, donde cada participante pide un espacio de cierto tamaño y la capacidad es limitada, encontrar la asignación que maximiza el bienestar es computacionalmente difícil. La lección muestra cómo combinar algoritmos de aproximación con incentivos: si el algoritmo aproximado es monótono, se puede convertir en un mecanismo con verdad dominante. También presenta el principio de revelación.",
+   "centralIdea": "Cuando el óptimo es intratable, se puede buscar un algoritmo aproximado que además sea monótono, y así lograr a la vez buen resultado, incentivos a la verdad y rapidez.",
+   "simple": [
+    "Si tienes que elegir qué proyectos caben en el presupuesto del año, encontrar la combinación perfecta puede tomar demasiado tiempo cuando hay muchos. Una regla simple, como ordenar por valor por peso, da casi lo mismo y se calcula rápido.",
+    "Si además esa regla es monótona, nadie gana inflando o desinflando su propuesta."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Subastas de mochila",
+     "simple": "Cada participante tiene un tamaño conocido (lo que ocupa) y una valoración privada, y el recurso tiene capacidad limitada. El objetivo es elegir un grupo de ganadores que quepa y maximice la suma de valoraciones. Ese problema es NP-difícil: no se conoce un algoritmo rápido que siempre encuentre el óptimo.",
+     "lesson": "Algunos problemas de asignación son demasiado difíciles para resolverlos exactamente a gran escala.",
+     "life": "Elegir qué funciones entran en un sprint con capacidad limitada es una mochila. No pierdas días buscando la combinación perfecta.",
+     "crossRef": "Conecta con la complejidad computacional de la lección 19."
+    },
+    {
+     "title": "Aproximación con un algoritmo voraz",
+     "simple": "Un algoritmo voraz ordena a los participantes por valor dividido entre tamaño y los acepta en ese orden mientras quepan; luego compara con aceptar solo al de mayor valor. Ese procedimiento garantiza al menos la mitad del bienestar óptimo y es monótono.",
+     "lesson": "Una regla simple y monótona puede garantizar una buena fracción del óptimo.",
+     "life": "Para priorizar el backlog, ordenar por valor estimado entre esfuerzo es una aproximación razonable y fácil de explicar.",
+     "crossRef": "Por ser monótono, el lema de Myerson da los pagos."
+    },
+    {
+     "title": "Algoritmos con incentivos",
+     "simple": "El diseño algorítmico de mecanismos busca algoritmos que cumplan tres cosas a la vez: verdad dominante, buena aproximación al bienestar óptimo y tiempo de cálculo polinomial. En entornos de un solo parámetro, basta con que el algoritmo aproximado sea monótono.",
+     "lesson": "Incentivos, calidad y velocidad pueden lograrse juntos si se elige bien el algoritmo.",
+     "life": "Cuando automatices una asignación interna, revisa que el algoritmo no dé incentivos a mentir, además de que sea rápido.",
+     "crossRef": "Une las lecciones 2 y 3 con la computación."
+    },
+    {
+     "title": "El principio de revelación",
+     "simple": "Cualquier resultado que se pueda lograr con un mecanismo donde los participantes juegan estrategias dominantes complicadas también se puede lograr con un mecanismo directo donde simplemente informan su valoración verdadera. Por eso basta con estudiar mecanismos directos y veraces.",
+     "lesson": "Si algo se puede lograr con estrategias dominantes, se puede lograr pidiendo la verdad directamente.",
+     "life": "En lugar de diseñar un proceso donde la gente tiene que adivinar cómo jugar, pregunta directamente lo que necesitas saber y diseña para que les convenga contestar con la verdad.",
+     "crossRef": "Conecta con la teoría formal del diseño de mecanismos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No busques lo perfecto",
+     "text": "Una aproximación rápida suele bastar en asignaciones grandes."
+    },
+    {
+     "title": "Usa reglas monótonas",
+     "text": "Que pedir más nunca dé menos también en las reglas aproximadas."
+    },
+    {
+     "title": "Revisa incentivos del algoritmo",
+     "text": "La automatización no elimina el juego estratégico."
+    },
+    {
+     "title": "Pregunta directamente",
+     "text": "Diseña procesos que pidan la verdad en lugar de exigir estrategias."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Mochila",
+     "text": "Algunos óptimos son intratables."
+    },
+    {
+     "title": "Voraz",
+     "text": "Una regla simple garantiza la mitad del óptimo."
+    },
+    {
+     "title": "Tres metas",
+     "text": "Incentivos, calidad y velocidad juntos."
+    },
+    {
+     "title": "Revelación",
+     "text": "Basta con mecanismos que piden la verdad."
+    }
+   ],
+   "keyTerms": [
+    "principio-de-revelacion",
+    "asignacion-monotona",
+    "lema-de-myerson"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Subastas que maximizan ingresos",
+   "lede": "Maximizar el bienestar es fácil con la subasta de segundo precio, pero maximizar el ingreso del vendedor es distinto: depende de lo que el vendedor cree sobre las valoraciones. En el modelo bayesiano, las valoraciones vienen de distribuciones conocidas, y el objetivo es maximizar el ingreso esperado. Myerson mostró que el ingreso esperado es igual al «bienestar virtual» esperado, y que la subasta óptima maximiza ese bienestar virtual. Con participantes simétricos, eso equivale a una subasta de segundo precio con precio de reserva.",
+   "centralIdea": "Para maximizar ingresos hay que maximizar el bienestar virtual, y en casos simétricos eso es una subasta de segundo precio con un precio de reserva bien elegido.",
+   "simple": [
+    "Si vendes un servicio a un solo cliente y no sabes cuánto lo valora, fijar un precio es una apuesta: muy alto y no compra, muy bajo y dejas dinero. Con varios clientes, la competencia ayuda, pero un precio mínimo bien puesto todavía sube el ingreso esperado.",
+    "La teoría dice exactamente dónde poner ese mínimo."
+   ],
+   "rules": [
+    {
+     "label": "Valoración virtual",
+     "text": "φ(v) = v − (1 − F(v)) / f(v), donde F es la distribución de la valoración y f su densidad. Mide cuánto ingreso aporta en promedio un participante con valoración v.",
+     "note": "Si φ es creciente (distribución regular), la subasta óptima asigna a quien tiene mayor valoración virtual positiva."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El problema del ingreso",
+     "simple": "Con un solo comprador, cualquier mecanismo veraz equivale a ofrecerle un precio fijo. El ingreso esperado es el precio por la probabilidad de que lo acepte, y no hay un precio que sea el mejor para todas las valoraciones posibles. Por eso hace falta suponer una distribución de valoraciones.",
+     "lesson": "Para maximizar ingresos hay que razonar sobre probabilidades, no sobre un caso.",
+     "life": "Para fijar el precio de un servicio interno o externo, estima la distribución de cuánto lo valoran tus clientes, no el valor de uno solo.",
+     "crossRef": "Conecta con el razonamiento probabilístico de Thinking in Bets."
+    },
+    {
+     "title": "Ingreso igual a bienestar virtual",
+     "simple": "El resultado central es que, para cualquier mecanismo veraz, el ingreso esperado es igual a la suma esperada de las valoraciones virtuales de los ganadores. Así, maximizar ingresos se convierte en maximizar bienestar, pero usando valoraciones virtuales en lugar de las reales.",
+     "lesson": "Un problema difícil se transforma en uno conocido cambiando lo que se maximiza.",
+     "life": "A veces un objetivo complicado se vuelve manejable si encuentras la métrica equivalente correcta.",
+     "crossRef": "Usa el lema de Myerson de la lección 3."
+    },
+    {
+     "title": "Precio de reserva",
+     "simple": "Con participantes cuyas valoraciones vienen de la misma distribución regular, la subasta óptima es una de segundo precio con un precio mínimo igual al valor donde la valoración virtual es cero. Para la distribución uniforme entre 0 y 1, ese precio es 0,5.",
+     "lesson": "Un precio mínimo bien elegido aumenta el ingreso esperado aunque a veces no se venda.",
+     "life": "Al negociar, fijar un mínimo por debajo del cual no aceptas puede mejorar tu resultado promedio, aunque pierdas algunos tratos.",
+     "crossRef": "Conecta con el precio de reserva y el MAAN de Getting to Yes."
+    },
+    {
+     "title": "Bienestar e ingreso no coinciden",
+     "simple": "La subasta que maximiza ingresos a veces no vende aunque alguien valore el objeto, o se lo da a quien no lo valora más. El vendedor sacrifica algo de bienestar social para cobrar más. Las metas del diseñador cambian el mecanismo óptimo.",
+     "lesson": "Maximizar lo que gana el diseñador puede costarle bienestar al sistema.",
+     "life": "Si una plataforma interna se mide por lo que cobra a otros equipos, puede dejar sin servicio a quienes más lo necesitan. Define bien el objetivo.",
+     "crossRef": "Contrasta con la lección 2."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Piensa en distribuciones",
+     "text": "Estima rangos de valoración, no un número único."
+    },
+    {
+     "title": "Pon un mínimo razonable",
+     "text": "Un precio de reserva protege tu resultado esperado."
+    },
+    {
+     "title": "Elige la meta",
+     "text": "Decide si maximizas ingreso o bienestar; el diseño cambia."
+    },
+    {
+     "title": "Busca la métrica equivalente",
+     "text": "Transforma objetivos difíciles en otros conocidos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Probabilidad",
+     "text": "El ingreso óptimo depende de distribuciones."
+    },
+    {
+     "title": "Virtual",
+     "text": "Ingreso esperado igual a bienestar virtual."
+    },
+    {
+     "title": "Reserva",
+     "text": "Un mínimo bien puesto sube el ingreso."
+    },
+    {
+     "title": "Metas",
+     "text": "Ingreso y bienestar no son lo mismo."
+    }
+   ],
+   "keyTerms": [
+    "valoracion-virtual",
+    "precio-de-reserva",
+    "subasta-vickrey"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Subastas simples casi óptimas",
+   "lede": "La subasta que maximiza ingresos puede ser complicada y depender mucho de conocer exactamente las distribuciones de valoración. En la práctica se prefieren subastas simples. Esta lección muestra que las subastas simples pueden estar muy cerca de la óptima: la desigualdad del profeta da garantías para mecanismos con un solo umbral, y el teorema de Bulow-Klemperer dice que agregar un participante más a una subasta de segundo precio sin reserva rinde al menos tanto como la subasta óptima.",
+   "centralIdea": "Las subastas simples pueden garantizar una gran fracción del ingreso óptimo, y conseguir más competencia suele valer más que afinar el diseño.",
+   "simple": [
+    "Si vas a contratar un servicio y dudas entre pasarte semanas afinando las reglas de la licitación o invitar a un proveedor más, la teoría dice que casi siempre gana invitar a uno más.",
+    "Más competencia rinde más que un diseño perfecto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Por qué preferir lo simple",
+     "simple": "La subasta óptima puede requerir precios de reserva distintos para cada participante y conocer bien sus distribuciones. En la práctica, eso es difícil de aplicar y de explicar. Los mecanismos simples son más robustos a errores en lo que se cree sobre los participantes.",
+     "lesson": "Un mecanismo simple y robusto suele ser mejor en la práctica que uno óptimo y frágil.",
+     "life": "Una regla de priorización simple que todos entienden suele funcionar mejor que una fórmula perfecta que nadie entiende ni confía.",
+     "crossRef": "Conecta con la simplicidad como condición de Roth."
+    },
+    {
+     "title": "La desigualdad del profeta",
+     "simple": "Si observas valores aleatorios uno tras otro y debes decidir en el momento si quedarte con cada uno, fijar un umbral adecuado y quedarte con el primero que lo supere te garantiza en promedio al menos la mitad de lo que obtendría alguien que conoce todos los valores de antemano.",
+     "lesson": "Un solo umbral bien elegido garantiza la mitad de lo que lograría un adivino perfecto.",
+     "life": "Al evaluar candidatos en secuencia sin poder volver atrás, fija de antemano un umbral claro y acepta al primero que lo supere.",
+     "crossRef": "Conecta con las decisiones secuenciales con información incompleta."
+    },
+    {
+     "title": "Teorema de Bulow-Klemperer",
+     "simple": "Con participantes de la misma distribución regular, una subasta de segundo precio sin precio de reserva y con un participante adicional produce al menos tanto ingreso esperado como la subasta óptima con los participantes originales.",
+     "lesson": "Un competidor más vale más que conocer perfectamente el mercado.",
+     "life": "Antes de complicar una negociación con tácticas, busca una alternativa más. Tu poder crece más con competencia que con astucia.",
+     "crossRef": "Conecta con el MAAN de Getting to Yes y el espesor de Roth."
+    },
+    {
+     "title": "Diseño robusto",
+     "simple": "Los mecanismos que funcionan bien para muchas distribuciones posibles, sin depender de conocer una exacta, son más útiles cuando el diseñador tiene información limitada. La pregunta deja de ser cuál es el óptimo y pasa a ser cuál es casi óptimo en todos los casos razonables.",
+     "lesson": "Diseña para que funcione bien en muchos escenarios, no perfecto en uno solo.",
+     "life": "Un proceso de equipo que funciona razonablemente con equipos grandes y pequeños vale más que uno perfecto solo para el caso actual.",
+     "crossRef": "Conecta con la incertidumbre de Superforecasting."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Prefiere lo robusto",
+     "text": "Elige reglas simples que funcionen en muchos escenarios."
+    },
+    {
+     "title": "Fija umbrales",
+     "text": "En decisiones secuenciales, define de antemano qué aceptarás."
+    },
+    {
+     "title": "Busca un competidor más",
+     "text": "Antes de afinar tácticas, amplía tus alternativas."
+    },
+    {
+     "title": "No dependas de supuestos exactos",
+     "text": "Diseña sin necesitar conocer todo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Simple",
+     "text": "Lo simple y robusto gana en la práctica."
+    },
+    {
+     "title": "Profeta",
+     "text": "Un umbral garantiza la mitad del óptimo."
+    },
+    {
+     "title": "Competencia",
+     "text": "Un postor más vale más que el diseño perfecto."
+    },
+    {
+     "title": "Robustez",
+     "text": "Casi óptimo en todos los casos."
+    }
+   ],
+   "keyTerms": [
+    "desigualdad-del-profeta",
+    "teorema-de-bulow-klemperer",
+    "precio-de-reserva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Diseño de mecanismos multiparamétrico y el mecanismo VCG",
+   "lede": "Cuando cada participante tiene valoraciones distintas para muchos resultados posibles, como paquetes de objetos, ya no basta con un solo número. El mecanismo de Vickrey-Clarke-Groves (VCG) generaliza la subasta de segundo precio a cualquier entorno: elige el resultado que maximiza el bienestar total y cobra a cada participante el daño que su presencia causa a los demás. Así, decir la verdad es dominante en todos los casos. La lección también explica por qué VCG casi no se usa en la práctica.",
+   "centralIdea": "VCG hace dominante la verdad en cualquier entorno cobrando a cada uno la externalidad que impone a los demás, pero su complejidad y sus debilidades lo hacen poco práctico.",
+   "simple": [
+    "Si tu presencia en una reunión hace que otro equipo pierda su turno, lo justo según VCG es que «pagues» exactamente lo que ese equipo perdió por tu culpa. Así solo pedirás el turno si de verdad te vale más que el daño que causas.",
+    "Cobrar la externalidad alinea lo que conviene a cada uno con lo que conviene a todos."
+   ],
+   "rules": [
+    {
+     "label": "Mecanismo VCG",
+     "text": "1) Asignación: elegir el resultado que maximiza la suma de las valoraciones informadas. 2) Pago de i: el bienestar que los demás habrían obtenido sin i, menos el bienestar que los demás obtienen con i presente.",
+     "note": "Cada participante paga la externalidad que su presencia impone al resto."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Entornos con muchos parámetros",
+     "simple": "En muchos problemas, cada participante valora de forma distinta cada resultado posible: por ejemplo, un paquete de dos objetos puede valer más que la suma de cada uno por separado. La información privada ya no es un número sino una lista completa de valoraciones.",
+     "lesson": "Cuando las preferencias son complejas, el diseño necesita herramientas más generales.",
+     "life": "Un equipo puede valorar mucho un servidor y una licencia juntos, y casi nada por separado. Las asignaciones por pieza ignoran esa complementariedad.",
+     "crossRef": "Lleva a las subastas combinatorias de la lección 8."
+    },
+    {
+     "title": "Pagar la externalidad",
+     "simple": "En VCG, cada participante paga cuánto empeora el bienestar de los demás por su presencia. Con ese pago, su utilidad es igual al bienestar total menos algo que no depende de su informe, así que maximizar su utilidad es lo mismo que maximizar el bienestar total. Por eso decir la verdad es dominante.",
+     "lesson": "Si cada uno paga el daño que causa, sus intereses coinciden con los del grupo.",
+     "life": "Si un equipo consume capacidad compartida, que vea en su presupuesto el impacto en los demás. Su decisión se alinea con la de la empresa.",
+     "crossRef": "Conecta con el impuesto pigouviano de Harford."
+    },
+    {
+     "title": "VCG generaliza a Vickrey",
+     "simple": "En la subasta de un solo objeto, VCG da exactamente la subasta de segundo precio: el ganador quita el objeto al segundo, cuya valoración es el daño causado, y paga eso.",
+     "lesson": "La subasta de segundo precio es un caso particular de una idea más general.",
+     "life": "Las reglas buenas suelen ser casos de un principio general. Entender el principio te permite aplicarlo en situaciones nuevas.",
+     "crossRef": "Conecta con la lección 2."
+    },
+    {
+     "title": "Por qué VCG casi no se usa",
+     "simple": "VCG requiere calcular el resultado óptimo, que puede ser intratable; puede dar ingresos muy bajos o cero; es vulnerable a que los participantes se pongan de acuerdo o se presenten con identidades falsas; y obliga a informar preferencias completas, lo que es costoso y revela demasiado.",
+     "lesson": "Un mecanismo teóricamente perfecto puede fallar por cálculo, ingresos, colusión y complejidad.",
+     "life": "Un sistema de costos internos muy preciso puede ser imposible de calcular y fácil de manipular. A veces conviene algo más simple aunque menos exacto.",
+     "crossRef": "Motiva las alternativas prácticas de la lección 8."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Haz visible el impacto",
+     "text": "Que cada equipo vea el costo que sus pedidos imponen a otros."
+    },
+    {
+     "title": "Considera los paquetes",
+     "text": "Algunos recursos valen solo juntos."
+    },
+    {
+     "title": "Desconfía de lo perfecto",
+     "text": "Revisa cálculo, ingresos y manipulación antes de adoptar un sistema elegante."
+    },
+    {
+     "title": "Generaliza principios",
+     "text": "Busca la idea general detrás de una regla que funciona."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Muchos parámetros",
+     "text": "Las preferencias complejas exigen herramientas generales."
+    },
+    {
+     "title": "Externalidad",
+     "text": "Pagar el daño alinea intereses."
+    },
+    {
+     "title": "Generalización",
+     "text": "Vickrey es un caso de VCG."
+    },
+    {
+     "title": "Práctica",
+     "text": "Lo perfecto en teoría puede fallar en la práctica."
+    }
+   ],
+   "keyTerms": [
+    "mecanismo-vcg",
+    "externalidad",
+    "subasta-vickrey",
+    "bienestar-social"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Subastas combinatorias y subastas de espectro",
+   "lede": "Las subastas de licencias de espectro inalámbrico venden muchos objetos relacionados a la vez, cuyo valor depende de qué otros se consiguen. VCG no es práctico, así que se usan diseños iterativos. La lección explica la subasta ascendente simultánea, sus fortalezas (descubrimiento de precios) y sus problemas (exposición cuando los objetos son complementarios y reducción de demanda), y cómo las ofertas por paquetes y las subastas de dos fases intentan resolverlos.",
+   "centralIdea": "Cuando los objetos se complementan o sustituyen, venderlos uno por uno expone a los participantes a riesgos; las subastas iterativas y por paquetes buscan un equilibrio práctico entre simplicidad y eficiencia.",
+   "simple": [
+    "Si necesitas alquilar dos locales contiguos para abrir un negocio y se subastan por separado, corres el riesgo de ganar uno solo, que no te sirve. Por eso ofreces con miedo, y el resultado empeora.",
+    "Ese es el problema de exposición de las subastas por piezas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Sustitutos y complementos",
+     "simple": "Dos objetos son sustitutos si con uno basta y el segundo vale poco; son complementos si juntos valen más que por separado. Con sustitutos, vender por separado funciona bastante bien; con complementos, aparecen problemas serios.",
+     "lesson": "La relación entre los objetos decide si se pueden vender por separado.",
+     "life": "Al dividir un proyecto entre equipos, separa lo que es independiente. Lo que solo vale junto debe quedar en el mismo equipo.",
+     "crossRef": "Conecta con Team Topologies y la división de dominios."
+    },
+    {
+     "title": "Subasta ascendente simultánea",
+     "simple": "Todos los objetos se subastan a la vez en rondas; en cada ronda los participantes pueden subir su oferta por cualquier objeto, y la subasta termina cuando nadie sube. Permite que los participantes aprendan los precios y ajusten sus combinaciones durante el proceso.",
+     "lesson": "Las subastas iterativas permiten descubrir precios en lugar de adivinarlos de antemano.",
+     "life": "Una ronda de priorización en varias vueltas, donde los equipos ajustan pedidos al ver los de otros, revela mejor el valor que una sola votación cerrada.",
+     "crossRef": "Conecta con las subastas de Harford."
+    },
+    {
+     "title": "El problema de exposición",
+     "simple": "Si un participante quiere un paquete de objetos complementarios y los puja por separado, puede terminar ganando solo una parte a un precio alto que no le sirve. Por miedo a eso, puja menos, y los objetos pueden terminar mal asignados.",
+     "lesson": "Vender por piezas lo que solo vale en conjunto penaliza a quien más lo valora.",
+     "life": "Si apruebas presupuestos por partes para un proyecto que solo funciona completo, el equipo puede quedarse con la mitad del dinero y nada útil.",
+     "crossRef": "Motiva las ofertas por paquetes."
+    },
+    {
+     "title": "Reducción de demanda",
+     "simple": "En subastas de varias unidades, un participante grande puede pedir menos unidades de las que quiere para que los precios no suban, y así pagar menos por las que gana. Esto reduce la eficiencia y el ingreso.",
+     "lesson": "Quien compra mucho tiene incentivos a fingir que quiere poco.",
+     "life": "Un equipo que necesita mucha capacidad puede pedir poco al principio para no alarmar y luego ampliar. Pide los planes completos desde el inicio.",
+     "crossRef": "Conecta con la manipulación de mecanismos."
+    },
+    {
+     "title": "Ofertas por paquetes",
+     "simple": "Permitir ofertas por combinaciones resuelve la exposición, pero vuelve más difícil calcular el ganador y explicar los precios. Los diseños prácticos combinan una fase de pujas por piezas para descubrir precios con una fase de paquetes para resolver complementariedades.",
+     "lesson": "Los buenos diseños prácticos combinan lo simple y lo completo en fases.",
+     "life": "Para un proceso complejo, empieza con una ronda simple para orientar y luego permite ajustes por paquetes donde haga falta.",
+     "crossRef": "Conecta con la ingeniería de mercados de Roth."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Detecta complementos",
+     "text": "Identifica recursos que solo valen juntos."
+    },
+    {
+     "title": "Itera las prioridades",
+     "text": "Usa varias rondas para descubrir el valor real."
+    },
+    {
+     "title": "Evita la exposición",
+     "text": "No apruebes por piezas lo que solo sirve completo."
+    },
+    {
+     "title": "Pide demanda completa",
+     "text": "Desincentiva pedir poco para ajustar después."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Relación",
+     "text": "Sustitutos y complementos cambian el diseño."
+    },
+    {
+     "title": "Iterar",
+     "text": "Las rondas descubren precios."
+    },
+    {
+     "title": "Exposición",
+     "text": "Ganar media combinación puede ser peor que nada."
+    },
+    {
+     "title": "Reducción",
+     "text": "El grande finge querer poco."
+    },
+    {
+     "title": "Paquetes",
+     "text": "Combinar fases equilibra simplicidad y eficiencia."
+    }
+   ],
+   "keyTerms": [
+    "subasta-combinatoria",
+    "problema-de-exposicion",
+    "mecanismo-vcg"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Más allá de la cuasilinealidad: presupuestos y mecanismos sin dinero",
+   "lede": "Los modelos anteriores suponen que los participantes pueden pagar cualquier cantidad y que el dinero se resta directamente de su valor. En la realidad hay presupuestos limitados, y a veces no se puede usar dinero. La lección muestra que con presupuestos, VCG deja de funcionar y aparecen mecanismos como la subasta de «clinching», y luego estudia un caso sin dinero: asignar casas entre personas que ya tienen una, con el algoritmo de ciclos de máximo intercambio, que es veraz y estable.",
+   "centralIdea": "Cuando hay presupuestos o no se puede usar dinero, hacen falta mecanismos distintos; los ciclos de máximo intercambio muestran que se puede lograr verdad dominante y estabilidad sin pagos.",
+   "simple": [
+    "Si cada miembro del equipo tiene un turno de guardia asignado y algunos preferirían el de otro, puedes organizar intercambios: cada uno señala el turno que más quiere, y se cierran los ciclos donde todos ganan.",
+    "Nadie paga nada, nadie gana mintiendo y nadie queda peor que al inicio."
+   ],
+   "rules": [
+    {
+     "label": "Ciclos de máximo intercambio (Top Trading Cycles)",
+     "text": "1) Cada persona apunta al dueño de su casa favorita entre las que quedan. 2) Hay al menos un ciclo; cada persona del ciclo recibe la casa a la que apunta y sale. 3) Se repite con las personas y casas restantes.",
+     "note": "Es veraz, y el resultado está en el núcleo: ningún grupo puede mejorar intercambiando solo entre sí."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Presupuestos limitados",
+     "simple": "Si un participante valora mucho algo pero no tiene dinero suficiente, su valoración y su capacidad de pago se separan. Los mecanismos basados en pagos ilimitados, como VCG, pueden pedirle más de lo que tiene y dejan de ser veraces o eficientes.",
+     "lesson": "Con presupuestos limitados, quien más valora no siempre puede ganar.",
+     "life": "Un equipo con poco presupuesto puede necesitar mucho una herramienta. Si asignas solo por quién paga más, ese equipo pierde aunque la valore más.",
+     "crossRef": "Conecta con la eficiencia y la equidad de Harford."
+    },
+    {
+     "title": "Subastas con presupuesto",
+     "simple": "Para varios objetos iguales y participantes con presupuesto conocido, existen subastas ascendentes que van asignando unidades a un participante cuando los demás, a ese precio, ya no pueden quedarse con ellas. Esto da mecanismos veraces con buenas propiedades aunque no maximicen el bienestar exacto.",
+     "lesson": "Se pueden diseñar mecanismos veraces que respeten presupuestos.",
+     "life": "Al repartir capacidad entre equipos con presupuestos distintos, una subasta ascendente con topes evita que uno se lleve todo solo porque tiene más.",
+     "crossRef": "Es la subasta de clinching."
+    },
+    {
+     "title": "Mecanismos sin dinero",
+     "simple": "En muchos contextos no se puede usar dinero, por ley o por costumbre. Sin pagos, es más difícil lograr incentivos a la verdad, pero hay problemas donde sí se puede, como el de intercambiar bienes que cada uno ya posee.",
+     "lesson": "Sin dinero, el diseño depende de la estructura del problema.",
+     "life": "Dentro de una empresa, la mayoría de las asignaciones no usan dinero. Hay que diseñar con otras herramientas, como el intercambio y las prioridades.",
+     "crossRef": "Conecta con las transacciones repugnantes de Roth."
+    },
+    {
+     "title": "Ciclos de máximo intercambio",
+     "simple": "Cuando cada persona tiene un bien y preferencias sobre los de los demás, el algoritmo de ciclos de máximo intercambio encuentra intercambios en ciclos. Decir la verdad es dominante, nadie termina peor que con su bien original y ningún grupo puede mejorar haciendo intercambios por su cuenta.",
+     "lesson": "Un intercambio sin dinero puede ser veraz, voluntario y estable al mismo tiempo.",
+     "life": "Para reorganizar escritorios, turnos o proyectos, pide a cada uno su favorito entre los existentes y cierra ciclos de intercambio.",
+     "crossRef": "Base del intercambio de riñones de la lección 10."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Considera los presupuestos",
+     "text": "No asignes solo por capacidad de pago."
+    },
+    {
+     "title": "Pon topes",
+     "text": "Evita que quien tiene más recursos se lleve todo."
+    },
+    {
+     "title": "Usa intercambios",
+     "text": "Reorganiza con ciclos voluntarios en lugar de reasignaciones forzadas."
+    },
+    {
+     "title": "Diseña sin dinero",
+     "text": "La mayoría de las asignaciones internas no usan pagos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Presupuesto",
+     "text": "Valorar no es poder pagar."
+    },
+    {
+     "title": "Clinching",
+     "text": "Se puede ser veraz respetando presupuestos."
+    },
+    {
+     "title": "Sin dinero",
+     "text": "La estructura del problema decide qué es posible."
+    },
+    {
+     "title": "Ciclos",
+     "text": "Intercambiar en ciclos es veraz y estable."
+    }
+   ],
+   "keyTerms": [
+    "ciclos-de-maximo-intercambio",
+    "a-prueba-de-estrategia",
+    "nucleo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Intercambio de riñones y emparejamiento estable",
+   "lede": "La lección aplica el diseño de mecanismos sin dinero a dos problemas reales. En el intercambio de riñones, el reto es encontrar el máximo de trasplantes entre parejas incompatibles con ciclos cortos y lograr que los hospitales compartan todos sus casos. En el emparejamiento estable de dos lados, el algoritmo de aceptación diferida de Gale y Shapley encuentra una asignación estable, favorece al lado que propone y hace que decir la verdad sea dominante para ese lado.",
+   "centralIdea": "Los algoritmos de emparejamiento permiten crear valor sin dinero, pero hay que cuidar los incentivos tanto de las personas como de las instituciones que participan.",
+   "simple": [
+    "Para asignar mentores a nuevos desarrolladores, cada uno ordena sus preferencias. Si dejas que los nuevos propongan y los mentores acepten provisionalmente, terminas con una asignación que nadie quiere romper.",
+    "Y a los nuevos les conviene decir exactamente a quién prefieren."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Intercambio de riñones como emparejamiento",
+     "simple": "Cada pareja paciente-donante incompatible es un nodo, y hay una arista si el donante de una sirve al paciente de otra. El objetivo es encontrar ciclos cortos (de dos o tres parejas) que cubran el mayor número de parejas. Con ciclos de dos, el problema es un emparejamiento máximo en un grafo, que se resuelve rápido.",
+     "lesson": "Modelar el problema como un grafo permite usar algoritmos conocidos de emparejamiento.",
+     "life": "Para organizar intercambios de personas entre equipos, dibuja quién encaja dónde como un grafo y busca el emparejamiento máximo.",
+     "crossRef": "Conecta con Roth, capítulo 3."
+    },
+    {
+     "title": "Incentivos de los hospitales",
+     "simple": "Un hospital puede preferir resolver internamente sus intercambios fáciles y enviar al sistema común solo los difíciles, lo que reduce el número total de trasplantes. El diseño busca mecanismos que garanticen a cada hospital al menos lo que lograría por su cuenta, para que comparta todo.",
+     "lesson": "En un sistema compartido, las instituciones también responden a incentivos, no solo las personas.",
+     "life": "Si los líderes solo ofrecen a la bolsa común a quienes no quieren, la bolsa fracasa. Garantiza que compartir no les quite lo que tendrían solos.",
+     "crossRef": "Conecta con la compatibilidad de incentivos."
+    },
+    {
+     "title": "Aceptación diferida",
+     "simple": "En el emparejamiento de dos lados, un lado propone en orden de preferencia y el otro retiene provisionalmente la mejor propuesta, rechazando las demás. El proceso termina en una asignación estable: no hay un par que se prefiera mutuamente sobre lo que obtuvo.",
+     "lesson": "La aceptación diferida siempre encuentra una asignación estable.",
+     "life": "Para asignar mentores, desarrolladores a proyectos o turnos, la aceptación diferida produce asignaciones que nadie querrá romper por su cuenta.",
+     "crossRef": "Conecta con Roth, capítulo 8."
+    },
+    {
+     "title": "Quién propone gana",
+     "simple": "La aceptación diferida da a cada participante del lado que propone la mejor pareja que puede tener en cualquier asignación estable, y a los del otro lado la peor. Además, para quienes proponen, decir la verdad es dominante; para el otro lado no siempre.",
+     "lesson": "El lado que propone queda favorecido y protegido contra la manipulación.",
+     "life": "Si quieres proteger a los más nuevos o vulnerables, haz que ellos propongan.",
+     "crossRef": "Conecta con la propiedad a prueba de estrategia."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Modela como grafo",
+     "text": "Representa quién encaja con quién para encontrar el máximo de coincidencias."
+    },
+    {
+     "title": "Alinea a las instituciones",
+     "text": "Que a cada equipo le convenga compartir sus casos."
+    },
+    {
+     "title": "Usa aceptación diferida",
+     "text": "Para asignaciones estables de dos lados."
+    },
+    {
+     "title": "Elige quién propone",
+     "text": "Protege al lado más vulnerable."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Grafos",
+     "text": "Modelar bien abre algoritmos conocidos."
+    },
+    {
+     "title": "Instituciones",
+     "text": "Los hospitales también juegan."
+    },
+    {
+     "title": "Estabilidad",
+     "text": "La aceptación diferida siempre es estable."
+    },
+    {
+     "title": "Proponer",
+     "text": "Quien propone gana y puede ser honesto."
+    }
+   ],
+   "keyTerms": [
+    "intercambio-de-rinones",
+    "aceptacion-diferida",
+    "emparejamiento-estable"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Enrutamiento egoísta y el precio de la anarquía",
+   "lede": "En una red donde cada unidad de tráfico elige la ruta más rápida para ella, el resultado de equilibrio puede ser peor que el óptimo. La lección formaliza el enrutamiento egoísta, presenta el ejemplo de Pigou y demuestra que, cuando el costo de cada tramo es lineal en el tráfico, el equilibrio nunca es peor que 4/3 del óptimo, sin importar lo grande o complicada que sea la red. Lo que importa no es la red sino el tipo de funciones de costo.",
+   "centralIdea": "Con costos lineales, el egoísmo en una red de tráfico cuesta como máximo un 33 % más que el óptimo, y el peor caso aparece ya en una red de dos caminos.",
+   "simple": [
+    "Hay dos caminos para llegar al trabajo: una autopista que siempre tarda una hora y una calle que tarda según cuánta gente la usa, hasta una hora si la usan todos. Todos toman la calle, porque nunca es peor que la autopista, y todos tardan una hora.",
+    "Si la mitad tomara la autopista, el promedio bajaría a 45 minutos. Esa diferencia es el precio de la anarquía."
+   ],
+   "rules": [
+    {
+     "label": "Equilibrio en enrutamiento no atómico",
+     "text": "El tráfico está en equilibrio cuando todas las rutas usadas entre un origen y un destino tienen el mismo costo, y ese costo es menor o igual que el de las rutas no usadas.",
+     "note": "Nadie puede reducir su tiempo cambiando de ruta."
+    },
+    {
+     "label": "Cota para costos lineales",
+     "text": "Si el costo de cada tramo es de la forma a·x + b con a, b ≥ 0, el costo del equilibrio es como máximo 4/3 del costo óptimo.",
+     "note": "La cota es exacta: el ejemplo de Pigou la alcanza."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El ejemplo de Pigou",
+     "simple": "Una unidad de tráfico elige entre dos tramos: uno de costo fijo 1 y otro de costo x, donde x es la fracción de tráfico que lo usa. En equilibrio, todos usan el segundo y cada uno paga 1, con costo total 1. Repartiendo mitad y mitad, el costo total es 0,5·1 + 0,5·0,5 = 0,75. El cociente es 4/3.",
+     "lesson": "Incluso en una red mínima, el egoísmo puede costar un tercio más que el óptimo.",
+     "life": "Si todos los desarrolladores eligen la misma librería porque es «gratis» de adoptar, pueden saturar al único equipo que la mantiene. Un poco de coordinación baja el costo total.",
+     "crossRef": "Conecta con las externalidades de Harford.",
+     "diagram": {
+      "type": "table",
+      "caption": "Ejemplo de Pigou con una unidad de tráfico",
+      "headers": [
+       "Reparto",
+       "Costo del tramo fijo",
+       "Costo del tramo variable",
+       "Costo total"
+      ],
+      "rows": [
+       [
+        "Equilibrio: todos por el variable",
+        "—",
+        "1",
+        "1"
+       ],
+       [
+        "Óptimo: mitad y mitad",
+        "1 (para 0,5)",
+        "0,5 (para 0,5)",
+        "0,75"
+       ]
+      ],
+      "note": "Precio de la anarquía = 1 / 0,75 = 4/3."
+     }
+    },
+    {
+     "title": "La red no importa, el costo sí",
+     "simple": "Para costos lineales, ninguna red, por grande que sea, tiene un precio de la anarquía mayor que 4/3. Para cualquier familia de funciones de costo, el peor caso ya aparece en redes de dos caminos como la de Pigou. La complejidad de la red no empeora el resultado.",
+     "lesson": "El daño del egoísmo depende de cuán rápido crecen los costos con la congestión, no del tamaño de la red.",
+     "life": "Antes de rediseñar toda la arquitectura, mira qué tan rápido se degrada cada componente bajo carga. Ahí está el riesgo real.",
+     "crossRef": "Se profundiza en la lección 12."
+    },
+    {
+     "title": "Costos muy no lineales",
+     "simple": "Si los costos crecen muy rápido con el tráfico, como x elevado a una potencia alta, el precio de la anarquía crece sin límite. Las funciones de costo empinadas modelan componentes que colapsan cerca de su capacidad.",
+     "lesson": "Cerca de la capacidad, el egoísmo puede volverse muy costoso.",
+     "life": "Un servicio que funciona bien hasta el 80 % de su capacidad y colapsa después es un costo muy no lineal. Mantén margen.",
+     "crossRef": "Motiva el resultado de capacidad extra de la lección 12."
+    },
+    {
+     "title": "Por qué estudiar el peor caso",
+     "simple": "El precio de la anarquía es una garantía de peor caso: dice que, sin importar los detalles, el equilibrio no será peor que cierto múltiplo del óptimo. Si la cota es pequeña, se puede confiar en el comportamiento descentralizado sin coordinar.",
+     "lesson": "Una buena cota de peor caso justifica dejar que el sistema se autoorganice.",
+     "life": "Si sabes que la pérdida máxima por no coordinar es pequeña, ahorra el esfuerzo de un proceso central.",
+     "crossRef": "Conecta con la lección 1."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca el ejemplo de Pigou",
+     "text": "Detecta recursos que todos usan porque individualmente no cuesta más."
+    },
+    {
+     "title": "Mide la curva de costo",
+     "text": "Revisa cómo se degrada cada componente con la carga."
+    },
+    {
+     "title": "Mantén margen",
+     "text": "Evita operar cerca de donde el costo se dispara."
+    },
+    {
+     "title": "Usa cotas",
+     "text": "Coordina solo si la pérdida máxima lo justifica."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Pigou",
+     "text": "Dos caminos bastan para perder un tercio."
+    },
+    {
+     "title": "Lineal",
+     "text": "Con costos lineales, nunca más de 4/3."
+    },
+    {
+     "title": "Curvatura",
+     "text": "Lo empinado del costo decide el daño."
+    },
+    {
+     "title": "Garantía",
+     "text": "Una cota de peor caso justifica no coordinar."
+    }
+   ],
+   "keyTerms": [
+    "enrutamiento-egoista",
+    "precio-de-la-anarquia",
+    "paradoja-de-braess",
+    "externalidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Más sobre enrutamiento egoísta",
+   "lede": "Si el precio de la anarquía puede ser grande con costos empinados, ¿qué tan grave es en la práctica? La lección muestra un resultado tranquilizador: el equilibrio con egoísmo nunca es peor que el óptimo con la mitad del tráfico, o dicho de otro modo, duplicar la capacidad compensa cualquier pérdida por falta de coordinación. Luego estudia el enrutamiento atómico, donde cada jugador controla una porción grande del tráfico, y muestra que con costos lineales el precio de la anarquía sube a 5/2.",
+   "centralIdea": "Un poco de capacidad extra compensa el costo del egoísmo: el equilibrio con el doble de capacidad es al menos tan bueno como el óptimo sin ella.",
+   "simple": [
+    "Si tu servidor se congestiona porque cada servicio manda tráfico sin coordinar, tienes dos opciones: diseñar un sistema central que reparta la carga o comprar el doble de capacidad. La teoría dice que la segunda siempre alcanza para igualar lo que lograría la primera.",
+    "A veces sobredimensionar es más barato que coordinar."
+   ],
+   "rules": [
+    {
+     "label": "Resultado de capacidad extra",
+     "text": "Para cualquier red y cualesquiera funciones de costo crecientes, el costo del equilibrio es menor o igual que el costo de un flujo óptimo que envíe el doble de tráfico.",
+     "note": "Equivale a decir que duplicar la capacidad de cada tramo compensa la pérdida por egoísmo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Sobreaprovisionar",
+     "simple": "En redes reales es común dejar capacidad sobrante. El análisis muestra que, con un margen moderado de capacidad, el precio de la anarquía es pequeño incluso con costos que se disparan cerca del límite. Cuanto más margen, menos importa la falta de coordinación.",
+     "lesson": "El margen de capacidad hace que la descentralización sea casi tan buena como la coordinación.",
+     "life": "Deja holgura en la capacidad de tu equipo. Un equipo al 100 % sufre cada desajuste; uno al 80 % absorbe la falta de coordinación.",
+     "crossRef": "Conecta con la carga cognitiva de Team Topologies."
+    },
+    {
+     "title": "Comprar capacidad frente a coordinar",
+     "simple": "Duplicar la capacidad de la red garantiza que el equilibrio sea al menos tan bueno como el óptimo original. Coordinar el tráfico de forma central es difícil y frágil; agregar capacidad es simple. La teoría da una regla para comparar ambas opciones.",
+     "lesson": "A veces es más barato y robusto agregar capacidad que coordinar a todos.",
+     "life": "Antes de crear un comité para priorizar el uso de un recurso escaso, compara con el costo de ampliar ese recurso.",
+     "crossRef": "Conecta con las decisiones de inversión de An Elegant Puzzle."
+    },
+    {
+     "title": "Enrutamiento atómico",
+     "simple": "En el modelo atómico, cada jugador controla una porción importante del tráfico y elige una sola ruta para todo. Como un jugador grande sí afecta el costo de sus propios tramos, el análisis cambia y el equilibrio puede ser peor: con costos lineales, el precio de la anarquía llega a 5/2.",
+     "lesson": "Cuando pocos jugadores grandes dominan un sistema, el egoísmo puede costar más.",
+     "life": "Si dos o tres equipos generan casi toda la carga de una plataforma compartida, sus decisiones egoístas pesan mucho. Coordina con ellos directamente.",
+     "crossRef": "Contrasta con el 4/3 del modelo no atómico."
+    },
+    {
+     "title": "Equilibrios en el modelo atómico",
+     "simple": "En el enrutamiento atómico con jugadores iguales, siempre existe un equilibrio de Nash puro, porque el juego tiene una función de potencial: cada cambio de ruta que mejora a un jugador reduce un número global. Con jugadores de distinto tamaño, puede no existir.",
+     "lesson": "La existencia de un equilibrio puede depender de que los jugadores sean similares.",
+     "life": "Cuando los equipos tienen tamaños muy distintos, los arreglos estables son más difíciles. Espera más negociación.",
+     "crossRef": "Lleva a los juegos de potencial de la lección 13."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Deja holgura",
+     "text": "Planifica la capacidad del equipo por debajo del 100 %."
+    },
+    {
+     "title": "Compara opciones",
+     "text": "Coordinar o ampliar: calcula ambas."
+    },
+    {
+     "title": "Atiende a los grandes",
+     "text": "Coordina directamente con quienes generan más carga."
+    },
+    {
+     "title": "Espera negociación",
+     "text": "Con actores de distinto tamaño, los acuerdos estables cuestan más."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Margen",
+     "text": "La capacidad extra compensa el egoísmo."
+    },
+    {
+     "title": "Duplicar",
+     "text": "El doble de capacidad iguala al óptimo."
+    },
+    {
+     "title": "Atómico",
+     "text": "Los jugadores grandes empeoran el equilibrio."
+    },
+    {
+     "title": "Potencial",
+     "text": "Jugadores iguales garantizan equilibrio puro."
+    }
+   ],
+   "keyTerms": [
+    "enrutamiento-egoista",
+    "precio-de-la-anarquia",
+    "juego-de-potencial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "Juegos de potencial y jerarquía de equilibrios",
+   "lede": "No todos los juegos tienen un equilibrio de Nash puro, y calcular equilibrios mixtos puede ser muy difícil. La lección presenta dos ideas para enfrentar ese problema. Primero, los juegos de potencial, como los juegos de congestión, siempre tienen equilibrios puros. Segundo, una jerarquía de conceptos de equilibrio cada vez más amplios y fáciles de alcanzar: Nash puro, Nash mixto, equilibrio correlacionado y equilibrio correlacionado grueso. Las garantías del precio de la anarquía conviene probarlas para los conceptos más amplios.",
+   "centralIdea": "Los juegos de potencial garantizan equilibrios puros, y una jerarquía de equilibrios más débiles permite hacer predicciones incluso cuando el equilibrio de Nash es inalcanzable.",
+   "simple": [
+    "Si varios equipos comparten servidores y cada uno se mueve al menos cargado, cada movimiento que mejora a un equipo reduce una medida global de congestión. Como esa medida no puede bajar para siempre, los movimientos terminan y el sistema se estabiliza.",
+    "Eso es un juego de potencial."
+   ],
+   "rules": [
+    {
+     "label": "Jerarquía de equilibrios",
+     "text": "Nash puro ⊂ Nash mixto ⊂ equilibrio correlacionado ⊂ equilibrio correlacionado grueso.",
+     "note": "Cuanto más amplio el concepto, más fácil es alcanzarlo con dinámicas simples, y más fuerte es una garantía que valga para él."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Juegos de congestión",
+     "simple": "En un juego de congestión, cada jugador elige un conjunto de recursos y el costo de cada recurso depende de cuántos lo usan. El enrutamiento atómico es un ejemplo. Estos juegos tienen una función de potencial, la de Rosenthal, que suma para cada recurso los costos acumulados de sus usuarios.",
+     "lesson": "Compartir recursos que se congestionan crea un juego con estructura muy útil.",
+     "life": "Servidores, revisores de código y salas de reuniones son recursos que se congestionan. Su asignación descentralizada tiende a estabilizarse.",
+     "crossRef": "Conecta con la lección 12."
+    },
+    {
+     "title": "Existencia de equilibrios puros",
+     "simple": "En un juego de potencial, cada vez que un jugador cambia de estrategia para mejorar, el potencial baja en la misma cantidad. El estado que minimiza el potencial es un equilibrio de Nash puro, porque ningún cambio puede bajarlo más.",
+     "lesson": "Si toda mejora individual mejora una medida global, existe un equilibrio estable.",
+     "life": "Si diseñas incentivos para que cada mejora individual también mejore un indicador común, el sistema se estabiliza en un buen lugar.",
+     "crossRef": "Conecta con el diseño de incentivos."
+    },
+    {
+     "title": "Equilibrio correlacionado",
+     "simple": "En un equilibrio correlacionado, un coordinador sortea un perfil de estrategias y le dice a cada jugador solo su parte. Si a nadie le conviene desobedecer la recomendación, sabiendo cómo se sortea, es un equilibrio. Un semáforo es un ejemplo: recomienda quién pasa y a nadie le conviene ignorarlo.",
+     "lesson": "Una señal común puede coordinar mejor que la elección independiente.",
+     "life": "Un calendario de guardias publicado funciona como un semáforo: cada uno sigue su parte porque le conviene si los demás siguen la suya.",
+     "crossRef": "Conecta con la coordinación de Schelling."
+    },
+    {
+     "title": "Equilibrio correlacionado grueso",
+     "simple": "El equilibrio correlacionado grueso pide menos: solo que a nadie le convenga ignorar por completo la recomendación y jugar siempre una estrategia fija. Es el concepto más amplio de la jerarquía y el que alcanzan las dinámicas sin arrepentimiento.",
+     "lesson": "Los conceptos más amplios son más fáciles de alcanzar y más realistas como predicción.",
+     "life": "No esperes que tu equipo llegue a una coordinación perfecta; basta con que a nadie le convenga salirse siempre del acuerdo.",
+     "crossRef": "Se conecta con la lección 17."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Alinea mejoras individuales y globales",
+     "text": "Que lo que mejora a uno mejore el indicador común."
+    },
+    {
+     "title": "Usa señales comunes",
+     "text": "Calendarios y turnos públicos coordinan como un semáforo."
+    },
+    {
+     "title": "No exijas lo perfecto",
+     "text": "Basta con que a nadie le convenga salirse del acuerdo."
+    },
+    {
+     "title": "Detecta congestión",
+     "text": "Identifica los recursos compartidos que se saturan."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Congestión",
+     "text": "Los recursos compartidos crean juegos de potencial."
+    },
+    {
+     "title": "Potencial",
+     "text": "Si toda mejora baja un número global, hay equilibrio."
+    },
+    {
+     "title": "Correlación",
+     "text": "Una señal común coordina mejor."
+    },
+    {
+     "title": "Jerarquía",
+     "text": "Lo amplio es más alcanzable."
+    }
+   ],
+   "keyTerms": [
+    "juego-de-potencial",
+    "equilibrio-correlacionado",
+    "equilibrio-de-nash",
+    "estrategia-mixta"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 14,
+   "title": "Cotas robustas del precio de la anarquía en juegos suaves",
+   "lede": "Probar una cota del precio de la anarquía para cada juego y cada concepto de equilibrio por separado sería agotador. La lección presenta los juegos suaves: si un juego cumple una desigualdad simple, llamada suavidad, su cota del precio de la anarquía vale automáticamente para todos los conceptos de la jerarquía, desde Nash puro hasta los resultados de las dinámicas sin arrepentimiento. Los juegos de congestión con costos lineales son suaves y su cota es 5/2.",
+   "centralIdea": "Una sola desigualdad de suavidad garantiza la misma cota del precio de la anarquía para todos los conceptos de equilibrio, incluido el aprendizaje sin arrepentimiento.",
+   "simple": [
+    "Imagina que demuestras que tu sistema de asignación nunca es peor que el doble del óptimo cuando todos están en equilibrio. Lo ideal sería que esa garantía siguiera valiendo aunque la gente no llegue nunca al equilibrio y solo vaya aprendiendo.",
+    "Los juegos suaves dan justamente esa garantía extendida."
+   ],
+   "rules": [
+    {
+     "label": "Juego (λ, μ)-suave",
+     "text": "Para cualquier par de resultados s y s*: la suma de los costos C_i(s*_i, s_−i) ≤ λ · costo(s*) + μ · costo(s), con λ > 0 y μ < 1.",
+     "note": "Si se cumple, el precio de la anarquía es como máximo λ / (1 − μ) para todos los conceptos de la jerarquía."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La idea de suavidad",
+     "simple": "La suavidad compara qué pasaría si cada jugador se desviara por separado hacia su estrategia en el resultado óptimo. Si la suma de esos costos hipotéticos está acotada por una combinación del costo óptimo y del costo actual, el equilibrio no puede alejarse mucho del óptimo.",
+     "lesson": "Una cota sobre desviaciones individuales hacia el óptimo controla la calidad de todo el equilibrio.",
+     "life": "Si cada persona, al pasar a hacer lo que haría en el plan ideal, no empeora mucho a los demás, el sistema descentralizado no puede estar muy lejos del ideal.",
+     "crossRef": "Generaliza las pruebas de las lecciones 11 y 12."
+    },
+    {
+     "title": "Una cota para toda la jerarquía",
+     "simple": "La prueba de la cota con suavidad solo usa que, en equilibrio, ningún jugador gana desviándose a su estrategia óptima. Esa propiedad la tienen también los equilibrios mixtos, correlacionados y correlacionados gruesos, así que la misma cota vale para todos.",
+     "lesson": "Una prueba basada en desviaciones simples se extiende a conceptos de equilibrio más amplios.",
+     "life": "Cuando diseñes una regla, verifica que funcione bien no solo si todos se comportan perfecto, sino también si cada uno solo evita las peores desviaciones.",
+     "crossRef": "Conecta con la jerarquía de la lección 13."
+    },
+    {
+     "title": "Garantías para el aprendizaje",
+     "simple": "Como los resultados de jugar repetidamente con algoritmos sin arrepentimiento convergen a equilibrios correlacionados gruesos, la cota del juego suave también se aplica al costo promedio de esas dinámicas. No hace falta que los jugadores lleguen a un equilibrio para tener la garantía.",
+     "lesson": "Con juegos suaves, la calidad está garantizada incluso mientras la gente aprende.",
+     "life": "Un sistema bien diseñado da buenos resultados aunque los equipos estén todavía aprendiendo a usarlo.",
+     "crossRef": "Conecta con la lección 17."
+    },
+    {
+     "title": "Juegos de congestión lineales",
+     "simple": "Los juegos de congestión con costos lineales son (5/3, 1/3)-suaves, lo que da una cota de 5/2 para el precio de la anarquía, la misma que en el enrutamiento atómico, y vale para toda la jerarquía.",
+     "lesson": "La técnica de suavidad recupera y amplía los resultados conocidos.",
+     "life": "Si tus recursos compartidos se degradan de forma lineal con el uso, el peor caso de la autoorganización es acotado y predecible.",
+     "crossRef": "Conecta con la lección 12."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Prueba desviaciones",
+     "text": "Revisa qué pasa si cada uno hace su parte del plan ideal."
+    },
+    {
+     "title": "Diseña para el aprendizaje",
+     "text": "Que el sistema funcione mientras la gente se adapta."
+    },
+    {
+     "title": "Busca garantías amplias",
+     "text": "Prefiere reglas cuya calidad no dependa del comportamiento perfecto."
+    },
+    {
+     "title": "Conoce la curva de costos",
+     "text": "Los costos lineales dan peores casos acotados."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Suavidad",
+     "text": "Una desigualdad simple acota el equilibrio."
+    },
+    {
+     "title": "Extensión",
+     "text": "La cota vale para toda la jerarquía."
+    },
+    {
+     "title": "Aprendizaje",
+     "text": "La garantía vale mientras se aprende."
+    },
+    {
+     "title": "Congestión",
+     "text": "Lineal da 5/2 en todos los casos."
+    }
+   ],
+   "keyTerms": [
+    "juego-suave",
+    "precio-de-la-anarquia",
+    "equilibrio-correlacionado"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 15,
+   "title": "Equilibrios en el mejor caso y equilibrios fuertes",
+   "lede": "El precio de la anarquía mira el peor equilibrio. A veces es más informativo mirar el mejor, porque un diseñador o una autoridad puede sugerir un equilibrio y los jugadores lo aceptarán si les conviene. El precio de la estabilidad compara el mejor equilibrio con el óptimo. En juegos de reparto de costos de una red, el precio de la anarquía puede ser enorme, pero el de la estabilidad es pequeño. La lección también presenta los equilibrios fuertes, donde ningún grupo de jugadores gana desviándose en conjunto.",
+   "centralIdea": "Cuando se puede sugerir un equilibrio, importa el mejor y no el peor; el precio de la estabilidad mide cuánto se pierde en ese caso.",
+   "simple": [
+    "Si varios equipos comparten el costo de una herramienta de forma proporcional, todos pueden quedar atrapados usando una herramienta cara solo porque nadie quiere ser el único en cambiarse. Pero si alguien propone la herramienta barata y todos la aceptan, el arreglo se sostiene.",
+    "Proponer el buen equilibrio puede valer mucho."
+   ],
+   "rules": [
+    {
+     "label": "Precio de la estabilidad",
+     "text": "Cociente entre el costo del mejor equilibrio y el costo óptimo.",
+     "note": "En juegos de reparto de costos de red con k jugadores, es como máximo el número armónico H_k = 1 + 1/2 + … + 1/k, que crece como el logaritmo de k."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Juegos de reparto de costos",
+     "simple": "Cada jugador necesita conectar un origen con un destino en una red, y el costo de cada tramo se reparte en partes iguales entre quienes lo usan. Compartir abarata, por eso los jugadores tienden a agruparse, pero pueden agruparse en una opción mala.",
+     "lesson": "Repartir costos crea incentivos a juntarse, pero no garantiza juntarse bien.",
+     "life": "Si los costos de una plataforma compartida se dividen entre los equipos que la usan, todos se quedan en ella aunque exista una mejor, porque irse solo sale caro.",
+     "crossRef": "Conecta con los efectos de red."
+    },
+    {
+     "title": "Equilibrios malos atrapan",
+     "simple": "En el peor equilibrio, todos comparten una opción cara y ninguno quiere cambiarse solo, porque cargaría con todo el costo de la alternativa. El precio de la anarquía puede ser tan grande como el número de jugadores.",
+     "lesson": "Un mal equilibrio puede persistir porque nadie quiere moverse primero.",
+     "life": "Un estándar técnico malo sobrevive porque migrar solo es caro para cada equipo. Coordina una migración conjunta.",
+     "crossRef": "Conecta con los juegos de coordinación."
+    },
+    {
+     "title": "Precio de la estabilidad",
+     "simple": "Si una autoridad puede sugerir un equilibrio, lo relevante es el mejor. En los juegos de reparto de costos, el mejor equilibrio nunca es peor que aproximadamente el logaritmo del número de jugadores veces el óptimo, mucho mejor que el peor caso.",
+     "lesson": "Sugerir el buen equilibrio reduce mucho la pérdida.",
+     "life": "Como líder, tu papel puede ser proponer el arreglo bueno al que todos estarían dispuestos a quedarse. Una sugerencia clara mueve el equilibrio.",
+     "crossRef": "Conecta con los puntos focales de Schelling."
+    },
+    {
+     "title": "Equilibrios fuertes",
+     "simple": "Un equilibrio es fuerte si ningún grupo de jugadores puede desviarse en conjunto y mejorar a todos sus miembros. Es una condición exigente, pero cuando existe, el resultado es más robusto que un equilibrio de Nash, que solo resiste desviaciones individuales.",
+     "lesson": "Un arreglo que resiste desviaciones de grupos es más estable que uno que solo resiste individuos.",
+     "life": "Un acuerdo entre equipos que ningún subgrupo quiere romper en conjunto dura más que uno que solo resiste a cada equipo por separado.",
+     "crossRef": "Conecta con el núcleo de los juegos cooperativos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Detecta equilibrios atrapados",
+     "text": "Busca prácticas que sobreviven porque nadie quiere moverse solo."
+    },
+    {
+     "title": "Coordina migraciones",
+     "text": "Mueve a todos juntos de un mal estándar."
+    },
+    {
+     "title": "Propón el buen arreglo",
+     "text": "Una sugerencia clara puede fijar el mejor equilibrio."
+    },
+    {
+     "title": "Busca acuerdos robustos",
+     "text": "Que ningún grupo quiera romperlos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Reparto",
+     "text": "Compartir costos agrupa, pero no siempre bien."
+    },
+    {
+     "title": "Trampa",
+     "text": "Nadie quiere moverse primero."
+    },
+    {
+     "title": "Estabilidad",
+     "text": "Proponer el mejor equilibrio reduce la pérdida."
+    },
+    {
+     "title": "Fuerza",
+     "text": "Resistir a grupos es más estable."
+    }
+   ],
+   "keyTerms": [
+    "precio-de-la-estabilidad",
+    "equilibrio-fuerte",
+    "precio-de-la-anarquia",
+    "juego-de-coordinacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 16,
+   "title": "Dinámica de mejor respuesta",
+   "lede": "¿Cómo llegan los jugadores a un equilibrio? La dinámica más natural es la de mejor respuesta: mientras alguien pueda mejorar cambiando de estrategia, lo hace. En los juegos de potencial esta dinámica siempre termina en un equilibrio de Nash puro, pero puede tardar muchísimo. La lección muestra condiciones en las que converge rápido a un equilibrio aproximado y en las que, aunque no converja, alcanza pronto un resultado de buena calidad.",
+   "centralIdea": "En juegos de potencial, mejorar uno a la vez siempre lleva a un equilibrio, y con ciertas condiciones lo hace rápido o al menos llega pronto a un resultado bueno.",
+   "simple": [
+    "Si cada desarrollador, por turnos, se cambia al servidor menos cargado, en algún momento nadie quiere cambiarse más. Puede tomar muchas vueltas, pero si solo se cambian cuando la mejora es apreciable, se estabiliza rápido.",
+    "Así se comporta la dinámica de mejor respuesta."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Mejorar uno a la vez",
+     "simple": "En la dinámica de mejor respuesta, en cada paso un jugador que puede mejorar cambia a su mejor estrategia dados los demás. En un juego de potencial, cada paso baja el potencial, así que el proceso no puede ciclar y termina en un equilibrio de Nash puro.",
+     "lesson": "Si toda mejora individual reduce un número global, el ajuste descentralizado termina.",
+     "life": "Si los equipos van ajustando su uso de recursos compartidos uno a uno, en un sistema bien diseñado terminarán en un arreglo estable.",
+     "crossRef": "Conecta con la lección 13."
+    },
+    {
+     "title": "Puede ser muy lento",
+     "simple": "Aunque termine, la dinámica de mejor respuesta puede requerir un número enorme de pasos, exponencial en el tamaño del juego. Que un equilibrio exista y sea alcanzable en teoría no significa que se alcance en un tiempo razonable.",
+     "lesson": "Existir y alcanzarse pronto son cosas distintas.",
+     "life": "Un proceso que «eventualmente» se estabiliza puede tardar demasiado. Mide cuánto tarda en la práctica.",
+     "crossRef": "Lleva a la complejidad de la lección 19."
+    },
+    {
+     "title": "Equilibrios aproximados",
+     "simple": "Si solo se permite cambiar cuando la mejora es al menos una fracción apreciable del costo actual, y los costos cumplen ciertas condiciones de suavidad en los juegos de congestión, la dinámica llega rápido a un equilibrio aproximado, donde nadie puede mejorar mucho.",
+     "lesson": "Ignorar mejoras pequeñas acelera mucho la estabilización.",
+     "life": "No reorganices al equipo por ganancias marginales. Cambia solo cuando la mejora sea clara, y el sistema se estabiliza antes.",
+     "crossRef": "Conecta con el costo de coordinar de Rumelt."
+    },
+    {
+     "title": "Calidad sin convergencia",
+     "simple": "En juegos suaves, incluso si la dinámica no ha convergido, después de pocos pasos el costo del sistema ya está cerca de lo garantizado por el precio de la anarquía. Lo importante para el diseñador es la calidad del resultado, no llegar exactamente al equilibrio.",
+     "lesson": "A veces importa más llegar pronto a un buen resultado que llegar al equilibrio exacto.",
+     "life": "No necesitas que el equipo encuentre la asignación perfecta; necesitas que llegue pronto a una buena.",
+     "crossRef": "Conecta con los juegos suaves de la lección 14."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diseña para estabilizar",
+     "text": "Que las mejoras individuales lleven a un arreglo estable."
+    },
+    {
+     "title": "Mide el tiempo",
+     "text": "Que algo se estabilice no basta: debe hacerlo pronto."
+    },
+    {
+     "title": "Ignora mejoras pequeñas",
+     "text": "Cambia solo cuando la ganancia sea clara."
+    },
+    {
+     "title": "Prioriza calidad",
+     "text": "Un buen resultado pronto vale más que el exacto tarde."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Mejor respuesta",
+     "text": "Mejorar uno a uno termina en equilibrio."
+    },
+    {
+     "title": "Lentitud",
+     "text": "Terminar no es terminar pronto."
+    },
+    {
+     "title": "Aproximación",
+     "text": "Ignorar lo pequeño acelera."
+    },
+    {
+     "title": "Calidad",
+     "text": "Lo bueno pronto supera a lo exacto tarde."
+    }
+   ],
+   "keyTerms": [
+    "dinamica-de-mejor-respuesta",
+    "juego-de-potencial",
+    "mejor-respuesta"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 17,
+   "title": "Dinámicas sin arrepentimiento",
+   "lede": "En lugar de suponer que los jugadores calculan un equilibrio, se puede suponer que aprenden de la experiencia. Un algoritmo sin arrepentimiento garantiza que, a largo plazo, al jugador no le habría ido mejor jugando siempre una sola acción fija. El algoritmo de pesos multiplicativos logra esa garantía incluso contra un adversario. Y cuando todos los jugadores usan algoritmos sin arrepentimiento, el promedio de sus jugadas se acerca a un equilibrio correlacionado grueso.",
+   "centralIdea": "Existen reglas de aprendizaje simples que garantizan no arrepentirse a largo plazo, y si todos las usan, el sistema se acerca a un equilibrio.",
+   "simple": [
+    "Cada día eliges entre tres rutas para ir al trabajo. Si vas dando más peso a las rutas que te han funcionado y menos a las que te han fallado, con el tiempo tu promedio será casi tan bueno como el de la mejor ruta fija, aunque no sepas de antemano cuál era.",
+    "Eso es aprender sin arrepentimiento."
+   ],
+   "rules": [
+    {
+     "label": "Pesos multiplicativos",
+     "text": "1) Empieza con peso 1 para cada acción. 2) En cada ronda, elige una acción con probabilidad proporcional a su peso. 3) Al ver los costos, multiplica el peso de cada acción por (1 − ε) elevado a su costo. 4) Repite.",
+     "note": "Con ε bien elegido, el arrepentimiento promedio tiende a cero a medida que pasan las rondas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Qué es el arrepentimiento",
+     "simple": "El arrepentimiento es la diferencia entre el costo total que tuviste y el costo que habrías tenido jugando siempre la mejor acción fija en retrospectiva. Un algoritmo es sin arrepentimiento si esa diferencia, dividida entre el número de rondas, tiende a cero.",
+     "lesson": "Aprender bien significa que, a la larga, no te habría ido mejor con una regla fija.",
+     "life": "Revisa periódicamente tus decisiones repetidas, como elegir proveedores o herramientas, y compara con la mejor opción fija. Si la diferencia no baja, estás aprendiendo mal.",
+     "crossRef": "Conecta con la calibración de Superforecasting."
+    },
+    {
+     "title": "Aleatorizar es necesario",
+     "simple": "Contra un adversario que conoce tu regla, cualquier algoritmo determinista puede ser explotado: el adversario siempre castiga la acción que vas a elegir. Por eso los algoritmos sin arrepentimiento eligen al azar, con probabilidades que dependen de la historia.",
+     "lesson": "Ser predecible permite que te exploten; un poco de azar protege.",
+     "life": "En negociaciones repetidas, si siempre reaccionas igual, la otra parte lo aprenderá. Varía tus respuestas.",
+     "crossRef": "Conecta con la ley 17 de Greene y las estrategias mixtas."
+    },
+    {
+     "title": "Pesos multiplicativos",
+     "simple": "El algoritmo de pesos multiplicativos reduce el peso de cada acción según lo mal que le fue y elige con probabilidad proporcional al peso. Así va concentrándose en las mejores acciones sin abandonar del todo las demás, y garantiza arrepentimiento bajo incluso en el peor caso.",
+     "lesson": "Premiar lo que funciona sin abandonar del todo lo demás es una forma robusta de aprender.",
+     "life": "Al evaluar enfoques técnicos, dedica más tiempo a los que funcionan pero sigue probando un poco los demás por si cambian las condiciones.",
+     "crossRef": "Conecta con exploración y explotación."
+    },
+    {
+     "title": "De aprender a equilibrar",
+     "simple": "Si todos los jugadores de un juego usan algoritmos sin arrepentimiento, la distribución promedio de lo que juegan se acerca a un equilibrio correlacionado grueso. Por eso ese concepto es una predicción razonable: se alcanza con aprendizaje simple.",
+     "lesson": "Cuando todos aprenden bien, el sistema se acerca a un equilibrio sin que nadie lo calcule.",
+     "life": "No necesitas diseñar el comportamiento exacto de cada equipo; si todos aprenden de su experiencia, el sistema se ajusta solo.",
+     "crossRef": "Con la lección 14, garantiza calidad del resultado."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide tu arrepentimiento",
+     "text": "Compara tus decisiones repetidas con la mejor regla fija."
+    },
+    {
+     "title": "No seas predecible",
+     "text": "Varía cuando alguien pueda aprovecharse de tu patrón."
+    },
+    {
+     "title": "Explora un poco",
+     "text": "Sigue probando alternativas aunque una funcione."
+    },
+    {
+     "title": "Confía en el aprendizaje",
+     "text": "Equipos que aprenden de su experiencia se ajustan solos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Arrepentimiento",
+     "text": "Aprender bien es no perder contra una regla fija."
+    },
+    {
+     "title": "Azar",
+     "text": "Lo predecible se explota."
+    },
+    {
+     "title": "Pesos",
+     "text": "Premia lo que funciona sin abandonar lo demás."
+    },
+    {
+     "title": "Equilibrio",
+     "text": "Aprender bien lleva al equilibrio."
+    }
+   ],
+   "keyTerms": [
+    "arrepentimiento",
+    "pesos-multiplicativos",
+    "equilibrio-correlacionado",
+    "estrategia-mixta"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 18,
+   "title": "Del arrepentimiento externo al de intercambio, y el teorema minimax",
+   "lede": "El arrepentimiento externo compara contra una acción fija. Una noción más exigente, el arrepentimiento de intercambio, compara contra reglas que cambian cada acción por otra. La lección muestra cómo convertir cualquier algoritmo sin arrepentimiento externo en uno sin arrepentimiento de intercambio, y que si todos usan estos algoritmos, el promedio se acerca a un equilibrio correlacionado. Como aplicación, se demuestra el teorema minimax de von Neumann usando aprendizaje sin arrepentimiento.",
+   "centralIdea": "El aprendizaje con garantías más fuertes lleva a equilibrios correlacionados, y la misma herramienta demuestra que en los juegos de suma cero da igual quién juega primero.",
+   "simple": [
+    "Si cada vez que elegiste la herramienta A te habría ido mejor con B, ese es un arrepentimiento de intercambio: una regla de «cuando elijas A, elige B» te habría mejorado. Un buen aprendiz elimina también ese tipo de error.",
+    "Corregir esos patrones lleva al equilibrio correlacionado."
+   ],
+   "rules": [
+    {
+     "label": "Teorema minimax",
+     "text": "En un juego de suma cero de dos jugadores, max sobre x de min sobre y de x·A·y = min sobre y de max sobre x de x·A·y.",
+     "note": "Da igual qué jugador anuncie primero su estrategia mixta: el valor del juego es el mismo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Arrepentimiento de intercambio",
+     "simple": "El arrepentimiento de intercambio mide cuánto habrías ganado si, cada vez que jugaste una acción a, hubieras jugado en su lugar otra acción b, eligiendo el mejor reemplazo para cada a. Es más exigente que comparar contra una sola acción fija.",
+     "lesson": "Un buen aprendiz no solo compite con la mejor regla fija, sino con cualquier forma de corregir sus elecciones.",
+     "life": "Revisa no solo si una herramienta fue mejor en general, sino si en ciertos tipos de tareas siempre conviene cambiar una por otra.",
+     "crossRef": "Refina la lección 17."
+    },
+    {
+     "title": "Reducción de caja negra",
+     "simple": "Se puede construir un algoritmo sin arrepentimiento de intercambio usando una copia de un algoritmo sin arrepentimiento externo por cada acción y combinando sus recomendaciones mediante una distribución estacionaria. No hace falta inventar un algoritmo nuevo desde cero.",
+     "lesson": "Las garantías fuertes se pueden construir componiendo herramientas más simples.",
+     "life": "Para resolver un problema nuevo, intenta componer soluciones que ya funcionan antes de inventar una completamente nueva.",
+     "crossRef": "Es un ejemplo de reducción algorítmica."
+    },
+    {
+     "title": "Convergencia al equilibrio correlacionado",
+     "simple": "Si todos los jugadores usan algoritmos sin arrepentimiento de intercambio, el promedio de sus jugadas se acerca a un equilibrio correlacionado, un concepto más fuerte que el correlacionado grueso.",
+     "lesson": "Aprender con garantías más fuertes lleva a equilibrios más precisos.",
+     "life": "Si cada equipo corrige también los patrones específicos de sus errores, la coordinación del conjunto mejora más.",
+     "crossRef": "Conecta con la jerarquía de la lección 13."
+    },
+    {
+     "title": "El teorema minimax con aprendizaje",
+     "simple": "Si dos jugadores de un juego de suma cero usan algoritmos sin arrepentimiento uno contra otro, los promedios de sus estrategias se acercan a estrategias óptimas de ambos, y de ahí sale que el máximo de los mínimos es igual al mínimo de los máximos. El aprendizaje da una prueba constructiva del teorema.",
+     "lesson": "En competencia pura, aprender bien converge a jugar de forma óptima.",
+     "life": "En una competencia directa con un rival, ajustar tus decisiones de forma sistemática según los resultados te acerca a la mejor estrategia posible contra él.",
+     "crossRef": "Conecta con el teorema minimax de la teoría formal."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca patrones de error",
+     "text": "Identifica situaciones donde siempre convenía otra opción."
+    },
+    {
+     "title": "Compón soluciones",
+     "text": "Construye sobre herramientas que ya funcionan."
+    },
+    {
+     "title": "Aprende en detalle",
+     "text": "Corrige por tipo de situación, no solo en general."
+    },
+    {
+     "title": "Ajusta contra rivales",
+     "text": "En competencia pura, el ajuste sistemático lleva a lo óptimo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Intercambio",
+     "text": "Compite con cualquier corrección de tus elecciones."
+    },
+    {
+     "title": "Composición",
+     "text": "Lo fuerte se arma con lo simple."
+    },
+    {
+     "title": "Correlación",
+     "text": "Mejor aprendizaje, mejor equilibrio."
+    },
+    {
+     "title": "Minimax",
+     "text": "En suma cero, aprender lleva a lo óptimo."
+    }
+   ],
+   "keyTerms": [
+    "arrepentimiento",
+    "equilibrio-correlacionado",
+    "teorema-minimax",
+    "suma-cero"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 19,
+   "title": "Equilibrios de Nash puros y PLS-completitud",
+   "lede": "En los juegos de congestión siempre existe un equilibrio de Nash puro, pero ¿se puede encontrar rápido? La lección muestra que no, al menos en el peor caso: calcular un equilibrio puro en juegos de congestión es PLS-completo, tan difícil como cualquier problema de búsqueda local. Eso implica que hay casos donde la dinámica de mejor respuesta tarda un tiempo exponencial, y pone en duda que el equilibrio sea siempre una buena predicción.",
+   "centralIdea": "Aunque un equilibrio puro exista, encontrarlo puede ser computacionalmente intratable, y en esos casos no es razonable esperar que los jugadores lo alcancen.",
+   "simple": [
+    "Saber que existe una forma de repartir el trabajo donde nadie quiere cambiarse no sirve de mucho si encontrarla toma años de ajustes.",
+    "La complejidad computacional dice cuándo pasa eso."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Búsqueda local",
+     "simple": "Un problema de búsqueda local pide encontrar una solución que no se pueda mejorar con un cambio pequeño. La dinámica de mejor respuesta en un juego de potencial es una búsqueda local: busca un estado donde ningún jugador mejore cambiando solo.",
+     "lesson": "Encontrar un equilibrio puro es una forma de búsqueda local.",
+     "life": "Muchos ajustes de equipo son búsqueda local: mejoras pequeñas hasta que nada pequeño mejora. Pueden quedarse en un óptimo local.",
+     "crossRef": "Conecta con la lección 16."
+    },
+    {
+     "title": "La clase PLS",
+     "simple": "PLS agrupa los problemas de búsqueda local donde siempre existe una solución y se puede verificar rápido si un estado se puede mejorar. Un problema PLS-completo es tan difícil como cualquiera de la clase; no se conoce un algoritmo rápido para ellos.",
+     "lesson": "Que una solución exista y sea fácil de verificar no la hace fácil de encontrar.",
+     "life": "Comprobar que una asignación es estable es fácil; encontrarla puede no serlo. No confundas ambas tareas al planificar.",
+     "crossRef": "Conecta con P frente a NP."
+    },
+    {
+     "title": "Juegos de congestión son PLS-completos",
+     "simple": "Calcular un equilibrio de Nash puro en un juego de congestión general es PLS-completo. Por eso existen casos donde cualquier forma de dinámica de mejor respuesta necesita un número exponencial de pasos para llegar al equilibrio.",
+     "lesson": "Incluso juegos con equilibrios garantizados pueden tener equilibrios inalcanzables en la práctica.",
+     "life": "Un sistema complejo con muchas dependencias puede no estabilizarse en tiempo razonable aunque teóricamente lo haría. Simplifica las interacciones.",
+     "crossRef": "Contrasta con la existencia de la lección 13."
+    },
+    {
+     "title": "Qué significa para la predicción",
+     "simple": "Si ni una computadora puede encontrar el equilibrio en tiempo razonable, no es creíble que los jugadores reales lo hagan. En esos casos conviene usar conceptos más amplios y alcanzables, como los equilibrios aproximados o los correlacionados gruesos.",
+     "lesson": "La intratabilidad es un argumento para usar conceptos de equilibrio más débiles como predicción.",
+     "life": "Si una regla exige que la gente encuentre la mejor respuesta en una situación muy compleja, espera comportamientos aproximados, no óptimos.",
+     "crossRef": "Conecta con la jerarquía de la lección 13."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuidado con el óptimo local",
+     "text": "Las mejoras pequeñas pueden estancarse."
+    },
+    {
+     "title": "Distingue verificar de encontrar",
+     "text": "Comprobar es fácil; buscar puede no serlo."
+    },
+    {
+     "title": "Simplifica interacciones",
+     "text": "Menos dependencias, más fácil estabilizar."
+    },
+    {
+     "title": "Espera aproximaciones",
+     "text": "En sistemas complejos, la gente se acerca al óptimo, no lo alcanza."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Local",
+     "text": "Buscar equilibrio es búsqueda local."
+    },
+    {
+     "title": "PLS",
+     "text": "Existir y verificar no es encontrar."
+    },
+    {
+     "title": "Congestión",
+     "text": "Los juegos de congestión pueden ser intratables."
+    },
+    {
+     "title": "Predicción",
+     "text": "Lo intratable pide conceptos más débiles."
+    }
+   ],
+   "keyTerms": [
+    "pls-completitud",
+    "juego-de-potencial",
+    "dinamica-de-mejor-respuesta",
+    "equilibrio-de-nash"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 20,
+   "title": "Equilibrios de Nash mixtos y PPAD-completitud",
+   "lede": "Nash demostró que todo juego finito tiene un equilibrio en estrategias mixtas, pero su prueba no dice cómo encontrarlo. La lección muestra que calcular un equilibrio de Nash mixto, incluso en juegos de dos jugadores, es PPAD-completo. PPAD es una clase de problemas donde la solución existe por un argumento de paridad, como en el lema de Sperner o el teorema del punto fijo. El resultado sugiere que el equilibrio de Nash puede no ser una predicción realista en juegos grandes, y cierra el curso con una reflexión sobre qué conceptos de equilibrio usar.",
+   "centralIdea": "Todo juego tiene un equilibrio de Nash, pero encontrarlo es probablemente intratable en general; por eso los conceptos alcanzables por aprendizaje son predicciones más creíbles.",
+   "simple": [
+    "Saber que existe un punto de equilibrio en una negociación con muchos actores no te dice cómo llegar a él. Si ni las computadoras más rápidas pueden calcularlo en tiempo razonable, nadie en la mesa lo encontrará.",
+    "En esos casos, lo que importa es el comportamiento que la gente sí puede alcanzar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Existencia sin construcción",
+     "simple": "La prueba de que todo juego finito tiene un equilibrio mixto usa un teorema de punto fijo, que garantiza que algo existe sin dar un método eficiente para encontrarlo. Existir y ser calculable son preguntas distintas.",
+     "lesson": "Una prueba de existencia no es un algoritmo.",
+     "life": "Saber que existe una buena solución para un problema de diseño no reemplaza tener un proceso para encontrarla.",
+     "crossRef": "Conecta con el teorema de Nash del nivel 2."
+    },
+    {
+     "title": "La clase PPAD",
+     "simple": "PPAD agrupa problemas donde una solución existe porque, siguiendo un camino en un grafo enorme desde un punto inicial conocido, se debe llegar a algún final. El reto es que el grafo es tan grande que recorrerlo puede tomar un tiempo exponencial. Encontrar puntos fijos de Brouwer o soluciones del lema de Sperner son problemas PPAD-completos.",
+     "lesson": "Algunas soluciones existen por un argumento de paridad, pero encontrarlas exige recorrer caminos enormes.",
+     "life": "Hay problemas donde sabes que la respuesta está al final de un camino, pero el camino es demasiado largo. Busca atajos o acepta aproximaciones.",
+     "crossRef": "Conecta con PLS de la lección 19."
+    },
+    {
+     "title": "Nash es PPAD-completo",
+     "simple": "Calcular un equilibrio de Nash mixto es PPAD-completo, incluso en juegos de dos jugadores. Si, como se cree, PPAD no tiene algoritmos eficientes, ningún proceso, ni computacional ni humano, encontrará equilibrios de Nash rápido en todos los juegos grandes.",
+     "lesson": "El equilibrio de Nash puede ser imposible de alcanzar en juegos grandes.",
+     "life": "En interacciones con muchos actores y muchas opciones, no esperes que todos lleguen al equilibrio teórico. Diseña pensando en cómo se comportarán de verdad.",
+     "crossRef": "Contrasta con los juegos de suma cero, donde el equilibrio se calcula rápido con programación lineal."
+    },
+    {
+     "title": "Qué equilibrio usar",
+     "simple": "El curso cierra con una conclusión práctica: los equilibrios correlacionados gruesos y correlacionados se alcanzan con aprendizaje simple y se calculan rápido, y las cotas del precio de la anarquía para juegos suaves valen para ellos. Por eso son conceptos útiles y creíbles para analizar sistemas reales.",
+     "lesson": "Los conceptos de equilibrio más amplios son los más útiles para predecir sistemas reales.",
+     "life": "Cuando analices cómo se comportará tu organización ante una regla nueva, piensa en lo que la gente aprenderá a hacer con la experiencia, no en un equilibrio perfecto.",
+     "crossRef": "Une las tres partes del curso."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No confundas existir con alcanzar",
+     "text": "Que exista una solución no garantiza que la encontrarán."
+    },
+    {
+     "title": "Acepta aproximaciones",
+     "text": "En sistemas grandes, apunta a resultados alcanzables."
+    },
+    {
+     "title": "Diseña para el aprendizaje real",
+     "text": "Piensa en lo que la gente aprenderá a hacer."
+    },
+    {
+     "title": "Usa conceptos amplios",
+     "text": "Predice con equilibrios alcanzables."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Existencia",
+     "text": "Probar que existe no es construir."
+    },
+    {
+     "title": "PPAD",
+     "text": "Hay soluciones al final de caminos enormes."
+    },
+    {
+     "title": "Nash",
+     "text": "El equilibrio de Nash puede ser inalcanzable."
+    },
+    {
+     "title": "Predicción",
+     "text": "Lo alcanzable predice mejor."
+    }
+   ],
+   "keyTerms": [
+    "ppad-completitud",
+    "equilibrio-de-nash",
+    "estrategia-mixta",
+    "equilibrio-correlacionado"
+   ],
+   "exercises": []
+  }
+ ]
+}

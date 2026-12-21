@@ -18,6 +18,18 @@
   "definition": "Forma de razonar que compara con la última unidad o la peor alternativa todavía en uso; el valor de lo escaso se mide por su diferencia con esa alternativa marginal."
  },
  {
+  "slug": "arrepentimiento",
+  "term": "Arrepentimiento (regret)",
+  "english": "Regret",
+  "definition": "Diferencia entre el costo total obtenido y el costo de haber jugado siempre la mejor acción fija en retrospectiva. Un algoritmo es sin arrepentimiento si esa diferencia promedio tiende a cero."
+ },
+ {
+  "slug": "asignacion-monotona",
+  "term": "Asignación monótona",
+  "english": "Monotone allocation rule",
+  "definition": "Regla en la que aumentar la oferta propia, con las demás fijas, nunca reduce lo que uno recibe."
+ },
+ {
   "slug": "autoseleccion",
   "term": "Autoselección",
   "english": "Self-selection",
@@ -28,6 +40,18 @@
   "term": "Bandido estacionario",
   "english": "Stationary bandit",
   "definition": "Idea de Mancur Olson: un gobernante que espera quedarse mucho tiempo tiene interés en que la gente produzca para seguir cobrándole, por lo que extrae menos y protege más que un bandido de paso."
+ },
+ {
+  "slug": "bienestar-social",
+  "term": "Bienestar social",
+  "english": "Social welfare",
+  "definition": "Suma de las valoraciones de los participantes por lo que reciben; un mecanismo que lo maximiza asigna cada bien a quien más lo valora."
+ },
+ {
+  "slug": "ciclos-de-maximo-intercambio",
+  "term": "Ciclos de máximo intercambio",
+  "english": "Top Trading Cycles",
+  "definition": "Algoritmo de intercambio sin dinero: cada persona apunta al dueño de su bien favorito, se ejecutan los ciclos formados y se repite. Es veraz y su resultado no puede mejorarse por ningún grupo que intercambie por su cuenta."
  },
  {
   "slug": "competencia-perfecta",
@@ -48,10 +72,40 @@
   "definition": "Valor de la mejor alternativa a la que se renuncia al elegir algo; es el costo real de cualquier decisión."
  },
  {
+  "slug": "desigualdad-del-profeta",
+  "term": "Desigualdad del profeta",
+  "english": "Prophet inequality",
+  "definition": "Resultado que garantiza que, al observar valores aleatorios en secuencia, una regla de un solo umbral obtiene en promedio al menos la mitad de lo que lograría alguien que conoce todos los valores de antemano."
+ },
+ {
+  "slug": "dinamica-de-mejor-respuesta",
+  "term": "Dinámica de mejor respuesta",
+  "english": "Best-response dynamics",
+  "definition": "Proceso en el que, mientras algún jugador pueda mejorar, uno de ellos cambia a su mejor estrategia dados los demás; en juegos de potencial siempre termina en un equilibrio de Nash puro."
+ },
+ {
   "slug": "diseno-de-mercados",
   "term": "Diseño de mercados",
   "english": "Market design",
   "definition": "Uso de la economía y la teoría de juegos para crear o corregir las reglas de un mercado de modo que funcione bien para quienes participan."
+ },
+ {
+  "slug": "enrutamiento-egoista",
+  "term": "Enrutamiento egoísta",
+  "english": "Selfish routing",
+  "definition": "Modelo de red en el que cada unidad de tráfico elige la ruta de menor costo para ella; en equilibrio todas las rutas usadas tienen el mismo costo, que puede ser mayor que en el reparto óptimo."
+ },
+ {
+  "slug": "equilibrio-correlacionado",
+  "term": "Equilibrio correlacionado",
+  "english": "Correlated equilibrium",
+  "definition": "Distribución sobre perfiles de estrategias tal que, si un coordinador sortea un perfil y recomienda a cada jugador su parte, a nadie le conviene desobedecer su recomendación. Incluye a los equilibrios de Nash."
+ },
+ {
+  "slug": "equilibrio-fuerte",
+  "term": "Equilibrio fuerte",
+  "english": "Strong Nash equilibrium",
+  "definition": "Perfil de estrategias en el que ningún grupo de jugadores puede desviarse en conjunto de forma que todos sus miembros mejoren."
  },
  {
   "slug": "espesor-del-mercado",
@@ -78,10 +132,34 @@
   "definition": "Sistema que empareja parejas paciente-donante incompatibles entre sí, en ciclos o cadenas, para que cada paciente reciba un riñón compatible sin usar dinero."
  },
  {
+  "slug": "juego-de-potencial",
+  "term": "Juego de potencial",
+  "english": "Potential game",
+  "definition": "Juego en el que existe una función global, el potencial, tal que cuando un jugador cambia de estrategia, el cambio en su costo es igual al cambio en el potencial. Siempre tiene al menos un equilibrio de Nash puro."
+ },
+ {
+  "slug": "juego-suave",
+  "term": "Juego suave",
+  "english": "Smooth game",
+  "definition": "Juego que cumple una desigualdad que acota la suma de los costos de desviarse cada uno hacia el resultado óptimo; garantiza una misma cota del precio de la anarquía para todos los conceptos de equilibrio, incluido el aprendizaje sin arrepentimiento."
+ },
+ {
+  "slug": "lema-de-myerson",
+  "term": "Lema de Myerson",
+  "english": "Myerson's lemma",
+  "definition": "Resultado que dice que, en entornos de un solo parámetro, una regla de asignación se puede implementar con verdad dominante si y solo si es monótona, y que en ese caso los pagos que lo logran son únicos."
+ },
+ {
   "slug": "mecanismo-de-primera-opcion",
   "term": "Mecanismo de primera opción",
   "english": "Immediate acceptance mechanism",
   "definition": "Sistema de asignación que da prioridad a quienes pusieron cada opción en primer lugar; castiga a quien pide lo que quiere y no lo obtiene, por lo que invita a mentir sobre las preferencias."
+ },
+ {
+  "slug": "mecanismo-vcg",
+  "term": "Mecanismo VCG",
+  "english": "Vickrey-Clarke-Groves mechanism",
+  "definition": "Mecanismo que elige el resultado que maximiza el bienestar total informado y cobra a cada participante la pérdida que su presencia causa a los demás; hace dominante decir la verdad en cualquier entorno."
  },
  {
   "slug": "mercado-de-commodities",
@@ -102,10 +180,28 @@
   "definition": "Oferta que vence en muy poco tiempo para que quien la recibe no pueda comparar con otras opciones antes de decidir."
  },
  {
+  "slug": "paradoja-de-braess",
+  "term": "Paradoja de Braess",
+  "english": "Braess's paradox",
+  "definition": "Fenómeno en el que agregar un camino rápido a una red de tráfico empeora el tiempo de viaje de todos en el equilibrio, porque los conductores egoístas lo sobreusan."
+ },
+ {
   "slug": "paseo-aleatorio",
   "term": "Paseo aleatorio",
   "english": "Random walk",
   "definition": "Patrón de los precios en un mercado eficiente: como toda la información conocida ya está en el precio, solo cambia con noticias nuevas e impredecibles, por lo que sus movimientos parecen al azar."
+ },
+ {
+  "slug": "pesos-multiplicativos",
+  "term": "Pesos multiplicativos",
+  "english": "Multiplicative weights",
+  "definition": "Algoritmo de aprendizaje que mantiene un peso por acción, lo reduce multiplicativamente según el costo observado y elige con probabilidad proporcional al peso; garantiza arrepentimiento bajo incluso contra un adversario."
+ },
+ {
+  "slug": "pls-completitud",
+  "term": "PLS-completitud",
+  "english": "PLS-completeness",
+  "definition": "Propiedad de los problemas de búsqueda local más difíciles de su clase: siempre tienen solución y se puede verificar rápido, pero no se conoce un algoritmo rápido para encontrarla. Calcular equilibrios puros en juegos de congestión es PLS-completo."
  },
  {
   "slug": "poder-de-la-escasez",
@@ -114,10 +210,34 @@
   "definition": "Poder de negociación que obtiene quien controla algo difícil de reemplazar; le permite quedarse con una parte mayor del valor creado."
  },
  {
+  "slug": "ppad-completitud",
+  "term": "PPAD-completitud",
+  "english": "PPAD-completeness",
+  "definition": "Propiedad de los problemas más difíciles de la clase PPAD, cuyas soluciones existen por un argumento de paridad en un grafo enorme. Calcular un equilibrio de Nash mixto, incluso con dos jugadores, es PPAD-completo."
+ },
+ {
   "slug": "senal-de-precios",
   "term": "Precio como señal",
   "english": "Price signal",
   "definition": "Función de los precios de resumir información dispersa sobre escasez y valor, para que cada persona ajuste sus decisiones sin conocer toda la información."
+ },
+ {
+  "slug": "precio-de-la-anarquia",
+  "term": "Precio de la anarquía",
+  "english": "Price of anarchy",
+  "definition": "Cociente entre el costo del peor equilibrio y el costo del resultado óptimo; mide cuánto se pierde cuando cada participante actúa por su cuenta."
+ },
+ {
+  "slug": "precio-de-la-estabilidad",
+  "term": "Precio de la estabilidad",
+  "english": "Price of stability",
+  "definition": "Cociente entre el costo del mejor equilibrio y el costo óptimo; mide la pérdida cuando se puede sugerir a los jugadores el equilibrio más conveniente."
+ },
+ {
+  "slug": "problema-de-exposicion",
+  "term": "Problema de exposición",
+  "english": "Exposure problem",
+  "definition": "Riesgo de quien quiere objetos complementarios y los puja por separado: puede ganar solo una parte a un precio alto que, sin el resto, no le sirve."
  },
  {
   "slug": "renta-economica",
@@ -132,16 +252,34 @@
   "definition": "Mensaje que cuesta tiempo, esfuerzo o recursos enviar; es creíble porque solo quien tiene un interés o una cualidad real está dispuesto a pagar ese costo."
  },
  {
+  "slug": "subasta-combinatoria",
+  "term": "Subasta combinatoria",
+  "english": "Combinatorial auction",
+  "definition": "Subasta de varios objetos en la que los participantes pueden valorar y ofrecer por paquetes, porque el valor de un objeto depende de qué otros consiguen."
+ },
+ {
   "slug": "subasta-por-lotes",
   "term": "Subasta por lotes",
   "english": "Frequent batch auction",
   "definition": "Mecanismo que reúne las órdenes durante un intervalo corto y las procesa todas juntas por precio, de modo que ser una fracción de segundo más rápido deja de dar ventaja."
  },
  {
+  "slug": "teorema-de-bulow-klemperer",
+  "term": "Teorema de Bulow-Klemperer",
+  "english": "Bulow-Klemperer theorem",
+  "definition": "Resultado según el cual una subasta de segundo precio sin reserva con un participante adicional rinde al menos tanto ingreso esperado como la subasta óptima con los participantes originales (en el caso simétrico y regular)."
+ },
+ {
   "slug": "transaccion-repugnante",
   "term": "Transacción repugnante",
   "english": "Repugnant transaction",
   "definition": "Intercambio que algunas personas quieren hacer pero que otras rechazan por razones morales, aunque no les afecte directamente, sobre todo cuando involucra dinero."
+ },
+ {
+  "slug": "valoracion-virtual",
+  "term": "Valoración virtual",
+  "english": "Virtual valuation",
+  "definition": "Cantidad φ(v) = v − (1 − F(v))/f(v) que mide el ingreso que aporta en promedio un participante con valoración v; maximizar el ingreso esperado equivale a maximizar la suma de valoraciones virtuales de los ganadores."
  },
  {
   "slug": "ventaja-comparativa",
