@@ -66,6 +66,12 @@
   "definition": "Suma de las valoraciones de los participantes por lo que reciben; un mecanismo que lo maximiza asigna cada bien a quien más lo valora."
  },
  {
+  "slug": "calibracion-de-desempeno",
+  "term": "Calibración de desempeño",
+  "english": "Performance calibration",
+  "definition": "Reunión en la que los gerentes revisan juntos las evaluaciones de desempeño para lograr consistencia entre equipos, comparando contra la escalera de carrera y no entre personas."
+ },
+ {
   "slug": "calidad-tecnica",
   "term": "Calidad técnica",
   "english": "Technical quality",
@@ -132,6 +138,12 @@
   "definition": "Uso de la economía y la teoría de juegos para crear o corregir las reglas de un mercado de modo que funcione bien para quienes participan."
  },
  {
+  "slug": "diseno-organizacional",
+  "term": "Diseño organizacional",
+  "english": "Organizational design",
+  "definition": "Disciplina de estructurar equipos, roles y decisiones para que las personas correctas estén en los lugares correctos, con poder para decidir y responsabilidad por los resultados."
+ },
+ {
   "slug": "documento-de-ascenso",
   "term": "Documento de ascenso",
   "english": "Promotion packet",
@@ -196,6 +208,12 @@
   "term": "Espesor del mercado",
   "english": "Market thickness",
   "definition": "Cantidad de participantes que están disponibles al mismo tiempo en un mercado. Un mercado espeso ofrece muchas opciones y facilita encontrar buenas coincidencias."
+ },
+ {
+  "slug": "estados-de-un-equipo",
+  "term": "Estados de un equipo",
+  "english": "Four states of a team",
+  "definition": "Modelo de Larson: un equipo puede estar quedándose atrás (contratar), a flote (consolidar), pagando deuda (dar tiempo) o innovando (mantener holgura); cada estado requiere una solución distinta."
  },
  {
   "slug": "estrategia-de-ingenieria",
@@ -354,6 +372,12 @@
   "definition": "Tendencia a elegir, entre varias formas de lograr un objetivo, la que exige menos esfuerzo mental."
  },
  {
+  "slug": "libertades-positivas-y-negativas",
+  "term": "Libertades positivas y negativas",
+  "english": "Positive and negative freedoms",
+  "definition": "Una libertad positiva es la libertad de hacer algo; una negativa es la libertad de que algo no te ocurra. Conceder una libertad positiva a unos suele quitar una negativa a otros, y equilibrarlas es tarea de la gestión."
+ },
+ {
   "slug": "wysiati",
   "term": "Lo que ves es todo lo que hay (WYSIATI)",
   "english": "What you see is all there is",
@@ -388,6 +412,18 @@
   "term": "Mercado de emparejamiento",
   "english": "Matching market",
   "definition": "Mercado en el que no basta con pagar el precio: cada participante elige y también tiene que ser elegido, como en el trabajo, la universidad o la pareja."
+ },
+ {
+  "slug": "metricas-de-control",
+  "term": "Métricas de control",
+  "english": "Baseline (countervailing) metrics",
+  "definition": "Métricas que acompañan a una meta de mejora para proteger lo que no debe empeorar, por ejemplo la estabilidad cuando se busca acelerar los despliegues."
+ },
+ {
+  "slug": "migracion-tecnica",
+  "term": "Migración técnica",
+  "english": "Technical migration",
+  "definition": "Proceso de mover a todos los equipos de un sistema viejo a uno nuevo; según Larson, es la única forma escalable de pagar la deuda técnica y solo aporta valor cuando se completa y se retira el sistema viejo."
  },
  {
   "slug": "multitud-interior",

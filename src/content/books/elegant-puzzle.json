@@ -1,0 +1,871 @@
+{
+ "title": "An Elegant Puzzle",
+ "titleEs": "Un rompecabezas elegante: sistemas de gestión de ingeniería",
+ "author": "Will Larson",
+ "year": 2019,
+ "level": 9,
+ "order": 31,
+ "sourceNote": "Resumen basado en notas públicas del libro y en los ensayos del autor.",
+ "intro": "Una colección de ensayos sobre cómo gestionar organizaciones de ingeniería: tamaño de equipos, deuda técnica, migraciones, planificación, métricas, contratación y desarrollo de carrera. Trata la gestión como un problema de diseño de sistemas.",
+ "whyItMatters": "Da herramientas concretas para los problemas que un líder técnico enfrenta cada semana, con la mentalidad de un ingeniero.",
+ "slug": "elegant-puzzle",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Introducción: la gestión como sistema",
+   "lede": "Larson trata la gestión de ingeniería como un rompecabezas de sistemas: poner a las personas correctas en los lugares correctos, darles poder para decidir y hacerlas responsables de sus resultados. El libro reúne herramientas concretas para los problemas que enfrenta un líder de ingeniería en organizaciones que crecen: tamaño de equipos, deuda técnica, migraciones, reorganizaciones, métricas, cultura y carreras.",
+   "centralIdea": "El diseño organizacional consiste en poner a las personas correctas en los lugares correctos, darles poder para decidir y hacerlas responsables de los resultados.",
+   "simple": [
+    "Una misma gente puede producir energía o fricción según cómo esté organizada: quién depende de quién, cuántos reportan a cada líder y qué decide cada equipo.",
+    "La gestión es diseñar ese sistema."
+   ],
+   "rules": [
+    {
+     "label": "Partes del libro",
+     "text": "1) Organizaciones. 2) Herramientas. 3) Enfoques. 4) Cultura. 5) Carreras. Más un apéndice con herramientas para organizaciones que crecen.",
+     "note": "Cada parte es una colección de ensayos prácticos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Energía o fricción",
+     "simple": "Algunas organizaciones generan energía y otras sobre todo fricción, frustración y política. El diseño organizacional intenta entender y producir lo primero, a través de cómo se forman los equipos y cómo se toman las decisiones.",
+     "lesson": "La estructura decide si la gente produce energía o fricción.",
+     "life": "Si tu área vive en reuniones de coordinación y conflictos de prioridades, el problema puede ser de diseño organizacional, no de personas.",
+     "crossRef": "Conecta con el pensamiento sistémico de Meadows."
+    },
+    {
+     "title": "Gestionar con mentalidad de ingeniero",
+     "simple": "Los problemas de gestión se pueden abordar como problemas de diseño: identificar restricciones, medir, probar soluciones y ajustar. Esta mentalidad hace la gestión más predecible y menos dependiente de la intuición.",
+     "lesson": "Los problemas de gestión se pueden diseñar y medir.",
+     "life": "Trata un problema del equipo, como la rotación o los retrasos, como un sistema: mide, forma una hipótesis, prueba un cambio y revisa.",
+     "crossRef": "Conecta con la estrategia como hipótesis de Rumelt."
+    },
+    {
+     "title": "Poder y responsabilidad",
+     "simple": "Un buen diseño da a las personas poder para decidir en su ámbito y las hace responsables de los resultados. Sin poder, la responsabilidad frustra; sin responsabilidad, el poder se desperdicia.",
+     "lesson": "Poder para decidir y responsabilidad por los resultados van juntos.",
+     "life": "Al asignar un área a un equipo, dale también la autoridad para decidir sobre ella y mide sus resultados.",
+     "crossRef": "Conecta con High Output Management."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diagnostica la fricción",
+     "text": "Busca causas en la estructura."
+    },
+    {
+     "title": "Mide y prueba",
+     "text": "Trata la gestión como diseño."
+    },
+    {
+     "title": "Une poder y responsabilidad",
+     "text": "Al asignar cada área."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Estructura",
+     "text": "Decide energía o fricción."
+    },
+    {
+     "title": "Diseño",
+     "text": "La gestión se puede diseñar."
+    },
+    {
+     "title": "Balance",
+     "text": "Poder con responsabilidad."
+    }
+   ],
+   "keyTerms": [
+    "diseno-organizacional",
+    "pensamiento-sistemico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "Organizaciones: tamaño, estados y crecimiento",
+   "lede": "El desafío fundamental del diseño organizacional es dimensionar los equipos. Larson da reglas concretas sobre cuántas personas debe apoyar cada gerente y cuándo crear equipos nuevos, describe los cuatro estados por los que pasa un equipo y qué hacer en cada uno, advierte contra la optimización global de arriba abajo, explica por qué el crecimiento rápido reduce la productividad y propone cómo gestionar el riesgo organizacional y la sucesión.",
+   "centralIdea": "Los equipos deben tener un tamaño estable y pasar por estados predecibles; cada estado tiene una solución distinta, y el crecimiento rápido exige concentrar la contratación y cuidar los equipos que ya funcionan.",
+   "simple": [
+    "Si un equipo cada semana tiene más pendientes que la anterior, está quedándose atrás y necesita más gente. Si apenas cubre lo urgente, necesita enfocarse y terminar cosas. Cada situación pide una solución distinta.",
+    "Diagnosticar el estado del equipo es el primer paso."
+   ],
+   "rules": [
+    {
+     "label": "Tamaño de los equipos",
+     "text": "Un gerente debería apoyar de seis a ocho ingenieros. Un gerente de gerentes, de cuatro a seis gerentes. Una guardia 24/7 necesita unas ocho personas. Menos de cuatro personas no funcionan como equipo. Para crear un equipo nuevo, crece uno existente hasta ocho o diez y divídelo en dos; nunca crees equipos vacíos.",
+     "note": "Con menos de cuatro reportes, el gerente actúa como líder técnico; con más de ocho o nueve, solo como entrenador y red de seguridad."
+    },
+    {
+     "label": "Cuatro estados de un equipo",
+     "text": "1) Quedándose atrás: el backlog crece cada semana → contratar. 2) A flote: hace lo crítico pero no paga deuda → consolidar y reducir trabajo en paralelo. 3) Pagando deuda: empieza a reducir deuda técnica → darle tiempo. 4) Innovando: deuda baja, moral alta, atiende necesidades nuevas → mantener holgura.",
+     "note": "Ataca una restricción y un equipo a la vez."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dimensionar los equipos",
+     "simple": "Un gerente con seis a ocho ingenieros tiene tiempo para entrenar, coordinar y avanzar la misión del equipo. Con menos, se convierte en líder técnico que programa; con más, solo apaga problemas. Los grupos de menos de cuatro personas no funcionan como equipo, sino como individuos sueltos.",
+     "lesson": "El tamaño del equipo decide qué tipo de gestión es posible.",
+     "life": "Si tienes doce reportes directos, no estás gestionando: estás sobreviviendo. Propón dividir el equipo.",
+     "crossRef": "Conecta con la carga cognitiva de Team Topologies."
+    },
+    {
+     "title": "Los cuatro estados del equipo",
+     "simple": "Un equipo puede estar quedándose atrás, a flote, pagando deuda o innovando. Cada estado necesita una solución distinta: contratar, consolidar, dar tiempo o mantener holgura. Aplicar la solución equivocada no ayuda.",
+     "lesson": "Diagnostica el estado del equipo antes de elegir la solución.",
+     "life": "Si tu equipo apenas cubre lo urgente, agregar proyectos nuevos lo hundirá. Primero reduce el trabajo en paralelo para que termine cosas.",
+     "crossRef": "Conecta con los stocks y flujos de Meadows."
+    },
+    {
+     "title": "Contratar trastorna al equipo",
+     "simple": "Agregar personas a un equipo lo desordena por un tiempo. Es mejor alternar períodos de contratación rápida con períodos de consolidación, y concentrar la contratación en un equipo a la vez.",
+     "lesson": "Contrata por oleadas y deja que el equipo se consolide.",
+     "life": "En lugar de sumar una persona a cada equipo, refuerza primero el que más lo necesita y deja que se estabilice antes de pasar al siguiente.",
+     "crossRef": "Conecta con la ley de Brooks."
+    },
+    {
+     "title": "Contra la optimización global",
+     "simple": "La productividad sostenida viene de equipos de alto rendimiento, y mover personas entre ellos tiene un costo fijo alto: sacar a alguien de un equipo que innova puede devolverlo a quedarse atrás. Es mejor mover alcance entre equipos o rotar personas por un tiempo limitado.",
+     "lesson": "Protege a los equipos que funcionan; mueve el trabajo, no las personas.",
+     "life": "Si un equipo tiene holgura, pásale una responsabilidad nueva en lugar de quitarle gente para otro equipo.",
+     "crossRef": "Conecta con Team Topologies."
+    },
+    {
+     "title": "Crecer cuesta productividad",
+     "simple": "Integrar a muchos ingenieros nuevos es difícil: hacen falta más capas de gestión, más equipos, más coordinación, mejores herramientas, y aumentan los incidentes. Si el entrenamiento es débil, los nuevos pueden superar en número a los entrenados. Además, los sistemas suelen aguantar solo un orden de magnitud de crecimiento antes de tener que rehacerse.",
+     "lesson": "El crecimiento rápido reduce la productividad si no se gestiona.",
+     "life": "Si tu equipo va a duplicarse, invierte antes en documentación, incorporación y herramientas. Si no, los nuevos frenarán a todos.",
+     "crossRef": "Conecta con la deriva de Meadows."
+    },
+    {
+     "title": "Gestionar la entropía",
+     "simple": "Para gestionar el crecimiento: concentrar las contrataciones, invertir en programas de incorporación, crear rotaciones para responder preguntas, mantener un registro de quién es dueño de qué, cultivar la documentación y diseñar software flexible. Hay que evitar a los porteros que bloquean el trabajo de otros.",
+     "lesson": "La documentación y la incorporación sostienen el crecimiento.",
+     "life": "Crea una rotación semanal para responder preguntas de otros equipos, así el resto puede concentrarse.",
+     "crossRef": "Conecta con la resiliencia de Meadows."
+    },
+    {
+     "title": "Riesgo organizacional",
+     "simple": "Así como hay deuda técnica, hay deuda organizacional: una cultura tóxica, un líder con dificultades, procesos rotos. No se puede arreglar todo: hay que elegir unas pocas áreas, avanzar en ellas y aceptar hacer mal el resto. El riesgo que no tiene solución conviene asumirlo uno mismo en lugar de delegarlo.",
+     "lesson": "Elige qué arreglar y asume tú los riesgos sin solución.",
+     "life": "Lista los problemas organizacionales de tu área, elige dos para trabajar este trimestre y acepta que el resto esperará.",
+     "crossRef": "Conecta con el enfoque de Rumelt."
+    },
+    {
+     "title": "Planificar la sucesión",
+     "simple": "Planificar la sucesión es pensar cómo funcionaría la organización sin ti. Se revisa el calendario, los procesos recurrentes, las personas que apoyas y las relaciones externas, y se identifica quién podría asumir cada parte. Luego se cierran las brechas más fáciles y una o dos de las más riesgosas.",
+     "lesson": "Prepara a la organización para funcionar sin ti.",
+     "life": "Una vez al año, lista lo que haces y quién podría hacerlo. Lo que nadie puede hacer es tu prioridad de delegación.",
+     "crossRef": "Conecta con crear espacio para otros de Staff Engineer."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa el tamaño de tus equipos",
+     "text": "Seis a ocho por gerente."
+    },
+    {
+     "title": "Diagnostica el estado",
+     "text": "Atrás, a flote, pagando deuda o innovando."
+    },
+    {
+     "title": "Contrata por oleadas",
+     "text": "Y deja consolidar."
+    },
+    {
+     "title": "Protege lo que funciona",
+     "text": "Mueve trabajo, no personas."
+    },
+    {
+     "title": "Planifica tu sucesión",
+     "text": "Una vez al año."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tamaño",
+     "text": "Decide qué gestión es posible."
+    },
+    {
+     "title": "Estados",
+     "text": "Cada estado, su solución."
+    },
+    {
+     "title": "Oleadas",
+     "text": "Contratar desordena."
+    },
+    {
+     "title": "Proteger",
+     "text": "Los buenos equipos se cuidan."
+    },
+    {
+     "title": "Sucesión",
+     "text": "Que funcione sin ti."
+    }
+   ],
+   "keyTerms": [
+    "estados-de-un-equipo",
+    "deuda-tecnica",
+    "diseno-organizacional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Herramientas I: sistemas, producto, estrategia y métricas",
+   "lede": "Las herramientas clave para liderar el cambio son el pensamiento sistémico, la gestión de producto, la estrategia y la visión, y las métricas. Larson explica cómo medir la velocidad de desarrollo, cómo elegir y validar problemas con mentalidad de producto, cómo escribir estrategias y visiones que alinean a la organización, cómo definir metas con objetivo, línea base, tendencia y plazo, y cómo usar las métricas para impulsar el cambio sin autoridad formal.",
+   "centralIdea": "Pensar en sistemas, gestionar como producto, escribir estrategia y visión, y fijar metas bien formadas son las herramientas para liderar el cambio con eficacia.",
+   "simple": [
+    "Decir «queremos desplegar más rápido» no es una meta. «Pasar de un despliegue semanal a diario en seis meses, sin subir la tasa de fallos» sí lo es: tiene objetivo, punto de partida, plazo y una métrica de control.",
+    "Las buenas herramientas convierten deseos en planes."
+   ],
+   "rules": [
+    {
+     "label": "Una meta bien formada",
+     "text": "1) Objetivo: a dónde quieres llegar. 2) Línea base: dónde estás hoy. 3) Tendencia: a qué ritmo cambia hoy. 4) Plazo: cuándo.",
+     "note": "Acompaña cada meta de inversión con métricas de control que protejan lo que no debe empeorar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pensamiento sistémico y velocidad",
+     "simple": "Los vínculos entre eventos suelen ser más sutiles de lo que parecen, por eso conviene representar los problemas difíciles como sistemas. Para la velocidad de desarrollo, cuatro métricas son útiles: tiempo de entrega, frecuencia de despliegue, tasa de fallos en cambios y tiempo de recuperación.",
+     "lesson": "Modela los problemas difíciles como sistemas y mide la velocidad con métricas claras.",
+     "life": "Dibuja el sistema que produce la lentitud de tu equipo antes de proponer soluciones.",
+     "crossRef": "Conecta con Meadows y Accelerate."
+    },
+    {
+     "title": "Producto: explorar, seleccionar, validar",
+     "simple": "La gestión de producto es un torneo de eliminación: explorar los problemas posibles (dolores y motivaciones de los usuarios, comparación con competidores, ventajas propias), seleccionar un portafolio pensando en sobrevivir y ganar, y validar la solución antes de construirla, por ejemplo escribiendo una carta al cliente o buscando usuarios de referencia.",
+     "lesson": "Elige bien el problema y valida la solución antes de construirla.",
+     "life": "Antes de construir una herramienta interna, escribe una carta a sus futuros usuarios explicando qué les resuelve. Si no te convence, no la construyas.",
+     "crossRef": "Conecta con la estrategia como hipótesis."
+    },
+    {
+     "title": "Estrategia",
+     "simple": "Una estrategia es un documento concreto que explica los compromisos y acciones para enfrentar un desafío específico: un diagnóstico del problema, políticas que guían el enfoque y acciones que resultan de aplicarlas. Como cada estrategia es específica, está bien tener varias.",
+     "lesson": "La estrategia explica cómo enfrentar un desafío concreto.",
+     "life": "Escribe una estrategia por cada desafío técnico importante, no una sola para todo.",
+     "crossRef": "Conecta con Rumelt y Staff Engineer."
+    },
+    {
+     "title": "Visión",
+     "simple": "Si la estrategia describe los compromisos difíciles de hoy, la visión describe un futuro donde esos compromisos ya no son excluyentes. Incluye una frase de visión, la propuesta de valor, las capacidades necesarias, las restricciones resueltas y las futuras, y una narrativa breve. Funciona cuando la gente la usa para tomar sus propias decisiones.",
+     "lesson": "La visión permite que otros decidan de forma coherente sin coordinarse.",
+     "life": "Escribe una visión de una página para tu plataforma y comprueba si los equipos la citan al tomar decisiones.",
+     "crossRef": "Conecta con la visión de Staff Engineer."
+    },
+    {
+     "title": "Metas de inversión y de línea base",
+     "simple": "Las metas separan el qué del cómo. Hay metas de inversión, que describen un estado futuro deseado, y metas de línea base, que describen lo que hay que preservar. Combinar ambas evita resultados no deseados, como acelerar los despliegues a costa de la estabilidad.",
+     "lesson": "Toda meta de mejora necesita métricas que protejan lo que no debe empeorar.",
+     "life": "Si fijas una meta de velocidad, fija también una de calidad que no debe bajar.",
+     "crossRef": "Conecta con perseguir la meta equivocada de Meadows."
+    },
+    {
+     "title": "Cambiar con métricas sin autoridad",
+     "simple": "Las métricas permiten liderar el cambio con poca autoridad: explorar los datos, entender las palancas, atribuir cada métrica a un equipo responsable, compararlo con equipos similares, empujar con avisos cuando cambia, acordar líneas base y, si hace falta, revisar el desempeño periódicamente.",
+     "lesson": "Los datos bien presentados cambian conductas sin órdenes.",
+     "life": "Envía a cada equipo un resumen mensual de su tiempo de despliegue comparado con equipos similares. La comparación motiva el cambio.",
+     "crossRef": "Conecta con los flujos de información de Meadows."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Modela el sistema",
+     "text": "Antes de proponer soluciones."
+    },
+    {
+     "title": "Valida antes de construir",
+     "text": "Carta al cliente y usuarios de referencia."
+    },
+    {
+     "title": "Escribe estrategias concretas",
+     "text": "Una por desafío."
+    },
+    {
+     "title": "Fija metas completas",
+     "text": "Objetivo, línea base, tendencia y plazo."
+    },
+    {
+     "title": "Usa datos para cambiar",
+     "text": "Comparación con pares."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sistemas",
+     "text": "Modela lo difícil."
+    },
+    {
+     "title": "Producto",
+     "text": "Elige y valida."
+    },
+    {
+     "title": "Estrategia",
+     "text": "Concreta y específica."
+    },
+    {
+     "title": "Visión",
+     "text": "Permite decidir solo."
+    },
+    {
+     "title": "Métricas",
+     "text": "Cambian conductas sin órdenes."
+    }
+   ],
+   "keyTerms": [
+    "estrategia-de-ingenieria",
+    "metricas-de-control",
+    "pensamiento-sistemico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Herramientas II: migraciones, reorganizaciones y alineación",
+   "lede": "Esta segunda parte de las herramientas trata de cambios organizacionales concretos. Larson sostiene que las migraciones son la única forma escalable de pagar la deuda técnica y explica cómo hacerlas bien. Da una lista de verificación para reorganizaciones, describe los mecanismos de control para alinearse con otros líderes, propone «modelar, documentar y compartir» como alternativa a imponer cambios, explica cómo diseñar grupos centralizados de decisión y da consejos sobre presentaciones, gestión del tiempo y comunidades de aprendizaje.",
+   "centralIdea": "Migraciones bien hechas, reorganizaciones justificadas, controles claros y cambios que se modelan antes de imponerse son las herramientas para transformar una organización.",
+   "simple": [
+    "Si quieres que todos los equipos adopten una herramienta nueva, puedes imponerla o puedes usarla bien en tu equipo, documentar cómo lo hiciste y compartir los resultados. Lo segundo suele lograr más adopción.",
+    "Cambiar con el ejemplo funciona."
+   ],
+   "rules": [
+    {
+     "label": "Fases de una migración",
+     "text": "1) Reducir el riesgo: documento de diseño validado con los equipos más difíciles y trabajo junto a ellos. 2) Facilitar: herramientas para migrar automáticamente el 90 % fácil y autoservicio para el resto. 3) Terminar: frenar lo nuevo en el sistema viejo, dar seguimiento, terminar tú lo que quede y celebrar al final.",
+     "note": "El reconocimiento se reserva para cuando la migración se completa."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Migraciones: la única solución escalable",
+     "simple": "Las migraciones suelen ser la única forma de avanzar de verdad sobre la deuda técnica a escala. Para hacerlas bien: reducir el riesgo probando el diseño con los equipos más difíciles, facilitar con herramientas que automaticen la mayor parte y terminar retirando el sistema viejo por completo.",
+     "lesson": "Una migración solo vale cuando se termina.",
+     "life": "Antes de anunciar una migración, construye la herramienta que migra automáticamente los casos fáciles. Reducirás mucho la resistencia.",
+     "crossRef": "Conecta con terminar las cosas de Staff Engineer."
+    },
+    {
+     "title": "Reorganizaciones",
+     "simple": "Antes de reorganizar, hay que preguntar si hay un problema estructural real, si se está reorganizando alrededor de una relación rota, si el problema ya existe o es futuro, y si las condiciones son temporales. Si se procede: proyectar el tamaño a un año, fijar proporciones de gerentes, definir equipos con misiones claras, comprometerse a avanzar y comunicar con explicación y empatía.",
+     "lesson": "Reorganiza solo por problemas estructurales reales y comunica con cuidado.",
+     "life": "Si la razón para reorganizar es un conflicto entre dos personas, resuelve el conflicto en lugar de mover equipos.",
+     "crossRef": "Conecta con Team Topologies."
+    },
+    {
+     "title": "Mecanismos de control",
+     "simple": "Para alinearse con otros líderes sin meterse en su día a día, se usan controles: métricas, visiones, estrategias, diseño organizacional, plantilla, hojas de ruta y evaluaciones de desempeño. Para cada uno se acuerda el grado de alineación: lo haré yo, quiero ver una versión previa, quiero revisar antes de publicar, solo notas, sin sorpresas, o avísame si necesitas ayuda.",
+     "lesson": "Acuerda con cada líder qué controlas y con qué nivel de detalle.",
+     "life": "Con cada líder que depende de ti, define qué decisiones quieres revisar antes y cuáles solo conocer después.",
+     "crossRef": "Conecta con High Output Management."
+    },
+    {
+     "title": "Modelar, documentar y compartir",
+     "simple": "En lugar de imponer una práctica nueva, se puede adoptar primero en el propio equipo midiendo antes y después, documentar el problema y el aprendizaje, y compartir los resultados sin presionar. Funciona bien cuando se quiere descentralizar las decisiones y el cambio puede ser gradual; la imposición sirve cuando la consistencia y la rapidez importan más.",
+     "lesson": "El ejemplo documentado convence más que la imposición.",
+     "life": "Prueba una práctica nueva en tu equipo durante un trimestre, documenta los resultados y preséntalos a otros equipos.",
+     "crossRef": "Conecta con la reforma gradual."
+    },
+    {
+     "title": "Grupos centralizados de decisión",
+     "simple": "Cuando una organización crece, aparece la inconsistencia, y se crean grupos como revisiones de arquitectura. Hay que diseñar su influencia, su interfaz, su tamaño, el tiempo que dedican sus miembros, la selección y la duración de los mandatos. Fallan cuando son dominantes, se vuelven cuellos de botella, se centran en el estatus o no hacen nada.",
+     "lesson": "Un grupo de decisión central debe diseñarse con cuidado para no volverse un obstáculo.",
+     "life": "Si creas un comité de arquitectura, define cómo se le consulta, cuánto tarda en responder y por cuánto tiempo sirven sus miembros.",
+     "crossRef": "Conecta con las libertades positivas y negativas del capítulo 5."
+    },
+    {
+     "title": "Presentar, gestionar el tiempo y aprender juntos",
+     "simple": "Para presentar a la dirección: conectar con el valor del negocio, empezar con un pedido explícito, usar datos y principios, y estar listo para desvíos. Para el tiempo: revisar el calendario cada trimestre, terminar cosas pequeñas con palanca, dejar de hacer cosas y reservar bloques de foco. Para aprender juntos: facilitar más que dar charlas, presentaciones breves y discusiones largas en grupos pequeños.",
+     "lesson": "Presentar con un pedido claro, proteger el tiempo y aprender en comunidad.",
+     "life": "Cada trimestre, clasifica tu calendario del trimestre anterior y decide qué vas a dejar de hacer.",
+     "crossRef": "Conecta con presentar a ejecutivos de Staff Engineer."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Automatiza el 90 %",
+     "text": "Antes de anunciar una migración."
+    },
+    {
+     "title": "Justifica la reorganización",
+     "text": "Problema estructural real."
+    },
+    {
+     "title": "Acuerda los controles",
+     "text": "Con cada líder."
+    },
+    {
+     "title": "Modela antes de imponer",
+     "text": "Prueba, documenta, comparte."
+    },
+    {
+     "title": "Revisa tu calendario",
+     "text": "Cada trimestre."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Migraciones",
+     "text": "Solo valen terminadas."
+    },
+    {
+     "title": "Reorganizar",
+     "text": "Por estructura, no por relaciones."
+    },
+    {
+     "title": "Controles",
+     "text": "Grado de alineación acordado."
+    },
+    {
+     "title": "Ejemplo",
+     "text": "Convence más que imponer."
+    },
+    {
+     "title": "Grupos",
+     "text": "Diseñados para no estorbar."
+    }
+   ],
+   "keyTerms": [
+    "migracion-tecnica",
+    "deuda-tecnica",
+    "diseno-organizacional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Enfoques: políticas, decir no y formas de atascarse",
+   "lede": "Esta parte reúne enfoques para el trabajo diario de un líder de ingeniería. Larson recomienda trabajar sobre las políticas y no sobre las excepciones, decir que no explicando las restricciones del equipo, tener una filosofía de gestión explícita, adaptarse a si el área está en crecimiento o no, evitar las formas comunes en que los gerentes se atascan, gestionar la relación con el propio jefe, buscar alcance en lugar de tamaño de equipo y decidir entre cerrar, resolver o delegar cada pedido.",
+   "centralIdea": "Un líder eficaz trabaja sobre las políticas en lugar de las excepciones, dice no con datos, gestiona bien hacia arriba y busca alcance en lugar de más gente a cargo.",
+   "simple": [
+    "Si cada semana alguien te pide una excepción a la regla de despliegues, y la das, la regla deja de existir. Mejor junta las excepciones, entiende qué tienen en común y cambia la regla si hace falta.",
+    "Trabaja la política, no la excepción."
+   ],
+   "rules": [
+    {
+     "label": "Cerrar, resolver o delegar",
+     "text": "Ante cada pedido que te llega: 1) Cerrarlo: tomar una decisión y comunicarla. 2) Resolverlo: diseñar una solución para no volver a atender este tipo de pedido en seis meses. 3) Delegarlo: pasarlo a quien es responsable de ese trabajo.",
+     "note": "Meterte a resolverlo todo tú mismo ya no escala."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Trabajar la política, no las excepciones",
+     "simple": "Una buena política es una pequeña estrategia: fija metas y restricciones. Aplicarla con consistencia implica aceptar ineficiencias locales. Dar excepciones socava la equidad y crea precedentes. Cuando se acumulan suficientes pedidos de excepción, hay que revisar la política, no seguir dando excepciones.",
+     "lesson": "Las excepciones destruyen la consistencia; revisa la regla cuando se acumulan.",
+     "life": "Lleva un registro de las excepciones que te piden. Cuando veas un patrón, cambia la política para todos.",
+     "crossRef": "Conecta con reglas o estándares de Noise."
+    },
+    {
+     "title": "Decir no",
+     "simple": "Decir no es explicar las restricciones del equipo a quienes están fuera de él. Se hace mostrando cómo el equipo termina el trabajo, por ejemplo con un tablero Kanban, qué limita su capacidad y con qué principios se eligen las prioridades. Si aun así no convence, hay un problema de relación que atender.",
+     "lesson": "Un no bien explicado muestra las restricciones, no la voluntad.",
+     "life": "Cuando otro equipo te pida algo urgente, muéstrale tu tablero de trabajo y tus criterios de prioridad, y pregúntale qué quitaría para hacer espacio.",
+     "crossRef": "Conecta con Getting to Yes."
+    },
+    {
+     "title": "Una filosofía de gestión",
+     "simple": "Una filosofía simple puede incluir: tratar a los demás como quieres que te traten, dar a cada persona un área de responsabilidad, recompensar el trabajo terminado de calidad y liderar con el ejemplo. Casi todo problema interno viene de una relación que falta o está mal. Hacer lo correcto para la empresa, luego para el equipo y luego para uno mismo, en ese orden.",
+     "lesson": "Casi todo problema interno es una relación rota o ausente.",
+     "life": "Cuando dos equipos chocan, antes de cambiar procesos pregunta si sus líderes tienen una buena relación.",
+     "crossRef": "Conecta con Supercommunicators."
+    },
+    {
+     "title": "En crecimiento y fuera de él",
+     "simple": "En las áreas de crecimiento rápido, lo que más se necesita es ejecución: ayudar a reducir y ejecutar el exceso de ideas, no agregar más. Fuera de ellas, se trabaja sobre problemas con soluciones conocidas. Quien cambia de un tipo de área al otro debe tratarlo como un rol nuevo.",
+     "lesson": "En crecimiento, ejecuta; en estabilidad, optimiza.",
+     "life": "Si tu producto está creciendo rápido, no propongas diez ideas nuevas al equipo; ayúdalo a terminar las tres más importantes.",
+     "crossRef": "Conecta con Team Topologies."
+    },
+    {
+     "title": "Formas de atascarse",
+     "simple": "Los gerentes nuevos se atascan gestionando solo hacia abajo o solo hacia arriba, optimizando localmente, descuidando la contratación o las relaciones. Los experimentados, repitiendo lo de su empresa anterior, contratando de más o delegando sin seguimiento. Todos, confundiendo tamaño de equipo o título con impacto, autoridad con verdad, o viendo solo los problemas.",
+     "lesson": "Conocer las trampas comunes ayuda a evitarlas.",
+     "life": "Revisa la lista y marca honestamente en cuáles estás cayendo hoy.",
+     "crossRef": "Conecta con las trampas de Meadows."
+    },
+    {
+     "title": "Gestionar con tu jefe",
+     "simple": "Tu jefe debe saber qué problemas estás resolviendo y cómo, que estás avanzando, qué prefieres hacer, qué tan ocupado estás, tus metas profesionales y cómo crees que te miden. Y tú debes conocer sus prioridades, su nivel de estrés, cómo puedes ayudar y qué le piden a él.",
+     "lesson": "La relación con tu jefe es una alianza que se mantiene informada en ambos sentidos.",
+     "life": "Mantén un documento con tus problemas, avances y metas, y actualízalo antes de cada uno a uno con tu jefe.",
+     "crossRef": "Conecta con mantenerse alineado de Staff Engineer."
+    },
+    {
+     "title": "Buscar alcance, no tamaño",
+     "simple": "El crecimiento profesional no debería medirse por cuántas personas tienes a cargo, sino por el alcance: hacerse responsable del éxito de partes cada vez más importantes y complejas de la organización. Siempre se puede ganar alcance con proyectos complejos, aunque no haya puestos de director disponibles.",
+     "lesson": "El crecimiento es alcance, no número de reportes.",
+     "life": "En lugar de pedir más gente, busca un problema de la organización que nadie esté atendiendo y hazte responsable de él.",
+     "crossRef": "Conecta con trabajar en lo que importa de Staff Engineer."
+    },
+    {
+     "title": "Fijar la dirección propia",
+     "simple": "Al subir de nivel, la retroalimentación escasea y nadie te dice qué hacer: hay que fijar la propia dirección y la de la organización. Se empieza recogiendo ideas de todas partes sin juzgar, se construye una estrategia, se identifican los puntos clave, se decide cada uno, se documenta y se destila en algo fácil de entender.",
+     "lesson": "A más nivel, más hay que fijar uno mismo la dirección.",
+     "life": "Si sientes que nadie te da dirección, es una señal de que ahora te toca a ti darla. Escribe tu estrategia.",
+     "crossRef": "Conecta con la visión."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Registra las excepciones",
+     "text": "Y revisa la política cuando haya patrón."
+    },
+    {
+     "title": "Di no con datos",
+     "text": "Tablero y criterios de prioridad."
+    },
+    {
+     "title": "Revisa tus trampas",
+     "text": "Marca en cuáles caes."
+    },
+    {
+     "title": "Informa a tu jefe",
+     "text": "Documento actualizado."
+    },
+    {
+     "title": "Cierra, resuelve o delega",
+     "text": "Cada pedido."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Política",
+     "text": "Las excepciones la destruyen."
+    },
+    {
+     "title": "No",
+     "text": "Explica restricciones."
+    },
+    {
+     "title": "Relaciones",
+     "text": "Detrás de casi todo problema."
+    },
+    {
+     "title": "Alcance",
+     "text": "No número de reportes."
+    },
+    {
+     "title": "Dirección",
+     "text": "A más nivel, la fijas tú."
+    }
+   ],
+   "keyTerms": [
+    "diseno-organizacional",
+    "deuda-tecnica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Cultura: oportunidad, pertenencia y libertades",
+   "lede": "Una organización inclusiva da a todos acceso a oportunidades y a pertenencia. Larson explica cómo crear y medir la oportunidad con procesos estructurados, cómo fomentar la pertenencia, cómo elegir líderes de proyecto de forma justa, por qué los líderes deben tratar a sus pares como su primer equipo, cómo evaluar candidatos internos para puestos senior, cómo equilibrar libertades positivas y negativas, y por qué hay que acabar con la cultura de los héroes.",
+   "centralIdea": "Una buena cultura reparte oportunidades con procesos justos y transparentes, crea pertenencia, equilibra libertades y no depende de héroes.",
+   "simple": [
+    "Si los proyectos importantes siempre se los dan a los mismos dos ingenieros, los demás nunca tienen oportunidad de crecer. Publicar el proyecto, dejar que cualquiera aplique y elegir con criterios claros reparte la oportunidad.",
+    "La estructura hace justa la oportunidad."
+   ],
+   "rules": [
+    {
+     "label": "Elegir líderes de proyecto",
+     "text": "1) Definir alcance, metas, tiempo, requisitos y criterios. 2) Anunciar y permitir aplicar en privado, al menos tres días. 3) Animar a candidatos que no se postularían solos. 4) Elegir según los criterios. 5) Asignar un patrocinador. 6) Dar retroalimentación a los no elegidos. 7) Anunciar el inicio. 8) Registrarlo públicamente.",
+     "note": "Que los postulantes no vean quién más aplicó."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Oportunidad con estructura",
+     "simple": "La forma más efectiva de repartir oportunidades es aplicar procesos estructurados: rúbricas para toda decisión sobre personas, selección abierta de líderes de proyecto, presupuestos explícitos para formación y programas educativos. La oportunidad se puede medir con la retención, la frecuencia con que se elige a cada persona, la distribución de niveles y el tiempo en cada nivel.",
+     "lesson": "Los procesos estructurados reparten la oportunidad con justicia.",
+     "life": "Revisa quién lideró los proyectos importantes del último año. Si siempre son los mismos, abre un proceso de selección.",
+     "crossRef": "Conecta con Noise y la estructura."
+    },
+    {
+     "title": "Pertenencia",
+     "simple": "La pertenencia se construye con eventos recurrentes en horario laboral, grupos de afinidad, encuentros fuera de la oficina, conversaciones entre personas de distintos equipos y almuerzos de equipo. También se mide con la retención, las referencias y la participación.",
+     "lesson": "La pertenencia se cultiva con espacios recurrentes de encuentro.",
+     "life": "Organiza un café aleatorio quincenal entre personas de distintos equipos.",
+     "crossRef": "Conecta con Supercommunicators."
+    },
+    {
+     "title": "Los pares como primer equipo",
+     "simple": "Los líderes que se apoyan entre sí y están dispuestos a decepcionar un poco a su propio equipo para ayudar a sus pares han hecho de sus pares su primer equipo. Esto requiere conocer el trabajo de los otros, conocerse como personas, evitar la cultura de suma cero y hablarlo explícitamente. La colaboración no es una estrategia dominante: depende de que los demás también cooperen.",
+     "lesson": "Los líderes que se apoyan entre sí construyen una organización más fuerte.",
+     "life": "Comparte semanalmente tus avances con los otros líderes de tu nivel y pregunta en qué puedes ayudarles.",
+     "crossRef": "Conecta con la cooperación de Axelrod y Lencioni."
+    },
+    {
+     "title": "Puestos senior desde adentro",
+     "simple": "Para un puesto senior, conviene considerar a los candidatos internos y evaluarlos en colaboración, ejecución, visión, estrategia, comunicación y gestión de interesados. Las herramientas: retroalimentación de pares y equipo, un plan de noventa días, un documento de visión y estrategia, y presentaciones a pares y a un ejecutivo.",
+     "lesson": "Evalúa a los candidatos internos con un proceso estructurado y transparente.",
+     "life": "Si se abre un puesto de líder, pide a los candidatos internos un plan de noventa días y una visión del área.",
+     "crossRef": "Conecta con la estructura en la contratación de Noise."
+    },
+    {
+     "title": "Libertades positivas y negativas",
+     "simple": "Una libertad positiva es la libertad de hacer algo, como elegir el lenguaje de programación. Una negativa es la libertad de que no te pase algo, como no tener que mantener un lenguaje más. Cada libertad positiva que se concede quita una negativa a otros. Equilibrarlas es una tarea central de la gestión.",
+     "lesson": "Toda libertad para unos es una carga para otros; hay que equilibrarlas.",
+     "life": "Si permites que cada equipo elija su propia base de datos, el equipo de operaciones pierde la libertad de no tener que mantener diez distintas.",
+     "crossRef": "Conecta con las externalidades de Harford."
+    },
+    {
+     "title": "Acabar con los héroes",
+     "simple": "El lema «trabajar más duro» solo produce programadores héroes que dificultan la participación de los demás y terminan quemados. Hay que cambiar el entorno que los produce: reconocer el problema de fondo, redirigir y, si no hay poder para cambiarlo, dejar que lo roto se vea en lugar de sostenerlo con esfuerzo heroico.",
+     "lesson": "Los héroes esconden problemas que hay que resolver.",
+     "life": "Si un proyecto solo avanza porque alguien trabaja de noche, el problema es el proyecto. Redefine el alcance en lugar de aplaudir el sacrificio.",
+     "crossRef": "Conecta con el traspaso de la carga de Meadows."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Abre la selección",
+     "text": "Proyectos importantes con proceso transparente."
+    },
+    {
+     "title": "Crea espacios de encuentro",
+     "text": "Para la pertenencia."
+    },
+    {
+     "title": "Apoya a tus pares",
+     "text": "Tu primer equipo."
+    },
+    {
+     "title": "Equilibra libertades",
+     "text": "Lo que das a unos lo pagan otros."
+    },
+    {
+     "title": "No premies el heroísmo",
+     "text": "Arregla el entorno."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Oportunidad",
+     "text": "La estructura la reparte."
+    },
+    {
+     "title": "Pertenencia",
+     "text": "Se cultiva."
+    },
+    {
+     "title": "Pares",
+     "text": "El primer equipo."
+    },
+    {
+     "title": "Libertades",
+     "text": "Se equilibran."
+    },
+    {
+     "title": "Héroes",
+     "text": "Esconden problemas."
+    }
+   ],
+   "keyTerms": [
+    "libertades-positivas-y-negativas",
+    "diseno-organizacional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Carreras: contratación, desempeño y niveles",
+   "lede": "La última parte trata de las carreras: cómo crecer, cómo contratar y cómo evaluar. Larson aconseja elegir roles antes que empresas de moda, describe un proceso de entrevistas humano, explica cómo buscar candidatos fuera de la red personal y cómo medir el embudo de contratación. Luego explica los sistemas de gestión del desempeño (escaleras de carrera, evaluaciones y calibraciones), los fenómenos de los niveles de carrera, cuándo crear roles especializados y cómo diseñar un proceso de entrevistas.",
+   "centralIdea": "Las carreras y la contratación se gestionan mejor como sistemas: procesos humanos y medidos, escaleras de carrera claras y calibraciones consistentes.",
+   "simple": [
+    "Si en la calibración de desempeño cada gerente presenta a su gente con entusiasmo, gana el que mejor vende. Si todos leen las evaluaciones escritas y comparan contra la escalera de carrera, gana el que mejor trabajó.",
+    "Un buen sistema reduce la injusticia."
+   ],
+   "rules": [
+    {
+     "label": "Reglas para calibraciones",
+     "text": "1) Buscar juntos la consistencia. 2) Leer, no presentar: todos leen la evaluación del gerente. 3) Comparar contra la escalera, no contra otras personas. 4) Estudiar la distribución, no imponerla.",
+     "note": "La retroalimentación por bajo desempeño debe darse de inmediato, no esperar al ciclo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Roles antes que cohetes",
+     "simple": "El crecimiento rápido de una empresa predice poco el crecimiento personal: lo que más importa es el equipo y el rol concreto. Conviene quedarse al menos dos años en cada lugar y anotar las transiciones de la carrera, qué valores cambiaron y qué habilidades se usaron. El crecimiento viene del cambio, y el cambio se puede buscar.",
+     "lesson": "El rol y el equipo importan más que la fama de la empresa.",
+     "life": "Al evaluar una oferta, pregunta más por el equipo y el problema que vas a resolver que por el crecimiento de la empresa.",
+     "crossRef": "Conecta con encontrar la empresa adecuada de Staff Engineer."
+    },
+    {
+     "title": "Entrevistas humanas",
+     "simple": "Un buen proceso de entrevistas es simple: ser amable, que todos los entrevistadores acuerden los requisitos del rol, entender qué señal busca cada entrevista, llegar preparado, mostrar interés por el candidato, crear ciclos de retroalimentación para los entrevistadores y medir el embudo como cualquier conversión.",
+     "lesson": "Una entrevista humana y preparada da mejor señal.",
+     "life": "Asegúrate de que cada entrevistador sepa qué habilidad evalúa y que el candidato tenga tiempo para hacer preguntas.",
+     "crossRef": "Conecta con la estructura en la contratación de Noise."
+    },
+    {
+     "title": "Buscar fuera de la red",
+     "simple": "Las referencias son eficientes, pero la red personal es pequeña y homogénea. Buscar candidatos que no conoces, escribiéndoles directamente con un mensaje breve, amplía y diversifica el embudo. Los candidatos valoran que el futuro jefe los contacte. Conviene dedicarle poco tiempo pero de forma constante.",
+     "lesson": "Buscar más allá de la red propia amplía y diversifica.",
+     "life": "Dedica una hora a la semana a contactar candidatos que no conoces para tu equipo.",
+     "crossRef": "Conecta con el espesor del mercado de Roth."
+    },
+    {
+     "title": "El embudo de contratación",
+     "simple": "El embudo incluye identificar de dónde vienen los candidatos, motivarlos, evaluarlos y cerrar la oferta. Se mide la conversión de cada etapa y se compara con referencias. Conviene extenderlo más allá de la contratación: tiempo de incorporación, impacto, ascensos y retención.",
+     "lesson": "Mide la contratación como un embudo, incluso después de contratar.",
+     "life": "Mide cuánto tardan tus nuevos ingresos en ser productivos y si se quedan. Eso evalúa tu proceso de contratación.",
+     "crossRef": "Conecta con la medición de Accelerate."
+    },
+    {
+     "title": "Sistemas de desempeño",
+     "simple": "La base es la escalera de carrera: describe las conductas y responsabilidades esperadas en cada nivel, con límites claros entre niveles. Las evaluaciones combinan autoevaluación, opiniones de pares, evaluación hacia arriba y la del gerente, y se ajustan en calibraciones para lograr consistencia.",
+     "lesson": "Escaleras claras y calibraciones consistentes hacen justo el desempeño.",
+     "life": "Si tu empresa no tiene escalera de carrera para tu rol, propón una con niveles claramente diferenciados.",
+     "crossRef": "Conecta con las evaluaciones de desempeño de Noise."
+    },
+    {
+     "title": "Fenómenos de los niveles",
+     "simple": "Con el tiempo, las empresas agregan niveles, y las expectativas de cada nivel bajan; de vez en cuando, un grupo cruza junto un límite de nivel. Las calibraciones sin buenos procesos pueden degenerar en intercambio de favores. Para avanzar, conviene acordar con el jefe metas lo bastante ambiciosas para que él pueda defenderlas en la calibración.",
+     "lesson": "Los niveles se inflan con el tiempo; acuerda metas defendibles.",
+     "life": "Pide a tu jefe que te diga qué metas concretas harían defendible tu ascenso en la próxima calibración.",
+     "crossRef": "Conecta con el documento de ascenso de Staff Engineer."
+    },
+    {
+     "title": "Crear roles especializados",
+     "simple": "Crear un rol nuevo, como SRE o gestor técnico de programas, trae eficiencia y reconocimiento, pero también riesgos: verlo como inferior, usarlo para descargar tareas, no saber evaluarlo. Hace falta un patrocinador ejecutivo, una misión propia, una escalera de carrera y calibraciones dedicadas. Conviene crearlo solo si pronto tendrá al menos unas veinte personas.",
+     "lesson": "Un rol nuevo necesita misión propia, escalera y patrocinio.",
+     "life": "Si propones un rol de plataforma en tu empresa, define su misión como algo valioso en sí, no como «quitarles trabajo a los desarrolladores».",
+     "crossRef": "Conecta con Team Topologies."
+    },
+    {
+     "title": "Diseñar un proceso de entrevistas",
+     "simple": "Para diseñar el proceso: medir primero el embudo, entender cómo funciona el actual, identificar y ordenar las habilidades esenciales, diseñar una prueba y una rúbrica para cada una, agruparlas en entrevistas y revisar con frecuencia. Evitar diseñar por comité y no contratar por potencial, que es una gran fuente de sesgo.",
+     "lesson": "Una prueba y una rúbrica por habilidad hacen el proceso confiable.",
+     "life": "Para cada habilidad que evalúas, escribe qué respuesta merece cada puntaje.",
+     "crossRef": "Conecta con la entrevista estructurada de Kahneman."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Elige por rol y equipo",
+     "text": "Más que por la fama de la empresa."
+    },
+    {
+     "title": "Prepara a los entrevistadores",
+     "text": "Qué señal busca cada uno."
+    },
+    {
+     "title": "Busca fuera de tu red",
+     "text": "Una hora por semana."
+    },
+    {
+     "title": "Mide el embudo completo",
+     "text": "Hasta la retención."
+    },
+    {
+     "title": "Calibra leyendo",
+     "text": "Contra la escalera, no contra otros."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Rol",
+     "text": "Importa más que la empresa."
+    },
+    {
+     "title": "Entrevistas",
+     "text": "Humanas y preparadas."
+    },
+    {
+     "title": "Red",
+     "text": "Buscar afuera diversifica."
+    },
+    {
+     "title": "Desempeño",
+     "text": "Escaleras y calibraciones."
+    },
+    {
+     "title": "Rúbricas",
+     "text": "Una por habilidad."
+    }
+   ],
+   "keyTerms": [
+    "escalera-de-carrera",
+    "calibracion-de-desempeno"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Apéndice: herramientas para una organización que crece",
+   "lede": "El libro cierra con herramientas para cada etapa de la gestión. Una tensión constante es mantenerse lo bastante lejos de los detalles para que la gente innove y lo bastante cerca para que el trabajo siga alineado. En la gestión directa, el sprint, el backlog y la hoja de ruta son las herramientas clave. En la gestión intermedia, la reunión semanal con gerentes, los documentos de visión y los uno a uno saltando un nivel. Al gestionar una organización, las métricas direccionales y los resúmenes periódicos de cada equipo.",
+   "centralIdea": "Cada nivel de gestión necesita herramientas distintas para estar lo bastante lejos de los detalles y lo bastante cerca para mantener la alineación.",
+   "simple": [
+    "Con un equipo pequeño, el sprint y el backlog te dicen todo. Con varios gerentes a cargo, necesitas una reunión semanal y documentos de visión. Con una organización grande, necesitas un tablero de métricas.",
+    "Las herramientas cambian con la escala."
+   ],
+   "rules": [
+    {
+     "label": "Señales de que un sprint funciona",
+     "text": "El equipo sabe en qué trabajar, por qué es valioso, cuándo está terminado y cómo decidir lo siguiente. Los interesados saben en qué trabaja el equipo, qué hará después y cómo influir en sus planes.",
+     "note": "Si alguna falla, el proceso necesita ajuste."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Gestión directa",
+     "simple": "Con un equipo de tres o más ingenieros conviene un proceso de sprints. El backlog es la interfaz para negociar cambios de prioridad con los interesados, y la hoja de ruta describe los planes de tres a doce meses.",
+     "lesson": "Sprint, backlog y hoja de ruta organizan a un equipo.",
+     "life": "Usa el backlog como herramienta de negociación: cuando alguien pida algo nuevo, muéstrale qué saldría para que entre.",
+     "crossRef": "Conecta con decir no del capítulo 4."
+    },
+    {
+     "title": "Gestión intermedia",
+     "simple": "Al gestionar de dos a cinco gerentes, hay que alejarse de la ejecución diaria para dejarles espacio. Las herramientas son la reunión semanal con gerentes, documentos de visión cuando aparece desalineación y reuniones uno a uno saltando un nivel para tener canales directos de retroalimentación.",
+     "lesson": "Al gestionar gerentes, deja espacio y abre canales directos.",
+     "life": "Haz reuniones uno a uno con las personas de los equipos de tus gerentes una vez al trimestre.",
+     "crossRef": "Conecta con High Output Management."
+    },
+    {
+     "title": "Gestionar una organización",
+     "simple": "Al gestionar gerentes de gerentes, cada equipo debe tener métricas direccionales claras en un tablero fácil de encontrar. Las reuniones pueden empezar revisando esas métricas para decidir dónde profundizar, y los resúmenes periódicos de cada equipo mantienen la visibilidad sin micromanejo.",
+     "lesson": "A gran escala, métricas visibles y resúmenes periódicos.",
+     "life": "Pide a cada equipo un resumen breve cada dos semanas: qué hizo y qué hará. Te da visibilidad sin interrumpirlos.",
+     "crossRef": "Conecta con los indicadores de Grove."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa tu sprint",
+     "text": "Con las siete señales."
+    },
+    {
+     "title": "Abre canales directos",
+     "text": "Uno a uno saltando un nivel."
+    },
+    {
+     "title": "Publica métricas",
+     "text": "Tablero visible por equipo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Escala",
+     "text": "Cada nivel, sus herramientas."
+    },
+    {
+     "title": "Distancia",
+     "text": "Lejos para innovar, cerca para alinear."
+    },
+    {
+     "title": "Visibilidad",
+     "text": "Métricas y resúmenes."
+    }
+   ],
+   "keyTerms": [
+    "diseno-organizacional",
+    "reuniones-uno-a-uno"
+   ],
+   "exercises": []
+  }
+ ]
+}
