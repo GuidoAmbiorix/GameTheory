@@ -78,6 +78,12 @@
   "definition": "Grado en que el software y sus prácticas permiten avanzar con rapidez y seguridad; se gestiona con intervenciones escalonadas, desde arreglar puntos calientes hasta programas de calidad."
  },
  {
+  "slug": "carga-cognitiva",
+  "term": "Carga cognitiva",
+  "english": "Cognitive load",
+  "definition": "Cantidad de esfuerzo mental que un equipo puede manejar. Se divide en intrínseca (complejidad de la tarea), extrínseca (esfuerzo por el entorno) y pertinente (aprender lo que agrega valor); las responsabilidades de un equipo deben caber en ella."
+ },
+ {
   "slug": "ciclo-de-balance",
   "term": "Ciclo de balance",
   "english": "Balancing feedback loop",
@@ -118,6 +124,12 @@
   "term": "Costo de oportunidad",
   "english": "Opportunity cost",
   "definition": "Valor de la mejor alternativa a la que se renuncia al elegir algo; es el costo real de cualquier decisión."
+ },
+ {
+  "slug": "tipos-de-equipo",
+  "term": "Cuatro tipos de equipo",
+  "english": "Four fundamental team topologies",
+  "definition": "Modelo de Team Topologies: equipos alineados al flujo (entregan valor de punta a punta), habilitadores (enseñan capacidades), de subsistema complicado (conocimiento muy especializado) y de plataforma (servicios internos de autoservicio)."
  },
  {
   "slug": "desigualdad-del-profeta",
@@ -196,6 +208,12 @@
   "term": "Equilibrio fuerte",
   "english": "Strong Nash equilibrium",
   "definition": "Perfil de estrategias en el que ningún grupo de jugadores puede desviarse en conjunto de forma que todos sus miembros mejoren."
+ },
+ {
+  "slug": "equipo-de-plataforma",
+  "term": "Equipo de plataforma",
+  "english": "Platform team",
+  "definition": "Equipo que ofrece servicios internos de autoservicio, como despliegue o monitoreo, tratados como un producto, para reducir la carga cognitiva de los equipos que entregan valor a los usuarios."
  },
  {
   "slug": "escala-relativa",
@@ -426,6 +444,12 @@
   "definition": "Proceso de mover a todos los equipos de un sistema viejo a uno nuevo; según Larson, es la única forma escalable de pagar la deuda técnica y solo aporta valor cuando se completa y se retira el sistema viejo."
  },
  {
+  "slug": "modos-de-interaccion",
+  "term": "Modos de interacción entre equipos",
+  "english": "Team interaction modes",
+  "definition": "Tres formas en que los equipos trabajan juntos: colaboración (trabajo cercano y temporal para descubrir algo), X como servicio (consumir lo que otro ofrece con poca coordinación) y facilitación (ayudar a otro equipo a aprender)."
+ },
+ {
   "slug": "multitud-interior",
   "term": "Multitud interior",
   "english": "Wisdom of the inner crowd",
@@ -472,6 +496,12 @@
   "term": "Pesos multiplicativos",
   "english": "Multiplicative weights",
   "definition": "Algoritmo de aprendizaje que mantiene un peso por acción, lo reduce multiplicativamente según el costo observado y elige con probabilidad proporcional al peso; garantiza arrepentimiento bajo incluso contra un adversario."
+ },
+ {
+  "slug": "planos-de-fractura",
+  "term": "Planos de fractura",
+  "english": "Fracture planes",
+  "definition": "Líneas naturales por donde dividir un sistema de software para que cada parte la maneje un equipo, como el dominio de negocio, el cumplimiento regulatorio, la cadencia de cambio o el perfil de riesgo."
  },
  {
   "slug": "pls-completitud",
@@ -634,6 +664,12 @@
   "term": "Sesgo optimista",
   "english": "Optimistic bias",
   "definition": "Tendencia a creer que los propios planes y capacidades son mejores que el promedio y a subestimar la probabilidad de fracaso; impulsa la innovación pero distorsiona la evaluación de riesgos."
+ },
+ {
+  "slug": "sistema-sociotecnico",
+  "term": "Sistema sociotécnico",
+  "english": "Sociotechnical system",
+  "definition": "Sistema en el que las personas y la tecnología se influyen mutuamente, de modo que la estructura de los equipos y la arquitectura del software deben diseñarse juntas."
  },
  {
   "slug": "stock-y-flujo",

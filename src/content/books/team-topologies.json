@@ -1,0 +1,788 @@
+{
+ "title": "Team Topologies",
+ "titleEs": "Topologías de equipos",
+ "author": "Matthew Skelton y Manuel Pais",
+ "year": 2019,
+ "level": 9,
+ "order": 32,
+ "intro": "Propone diseñar la organización para el flujo rápido de cambios: cuatro tipos de equipo, tres modos de interacción, la carga cognitiva como límite y la ley de Conway como herramienta para alinear equipos y arquitectura.",
+ "whyItMatters": "La estructura de los equipos decide la arquitectura del software y la velocidad de entrega. Para un líder técnico, es el vocabulario para rediseñar equipos con criterio.",
+ "slug": "team-topologies",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "El problema de los organigramas",
+   "lede": "Los organigramas muestran líneas de reporte, pero no cómo fluye realmente el trabajo. Las organizaciones funcionan con tres estructuras a la vez: la formal del organigrama, la informal de las relaciones de influencia y la estructura de valor, cómo se crea y entrega el valor. Los autores proponen pensar la organización como un sistema sociotécnico que debe diseñarse para el flujo rápido de cambios, con equipos estables y de larga duración como unidad fundamental.",
+   "centralIdea": "El organigrama no refleja cómo se crea valor; hay que diseñar la organización para el flujo rápido de cambios, con equipos estables como unidad básica.",
+   "simple": [
+    "Según el organigrama, el equipo de pagos reporta al director de producto. Pero en la práctica, cada cambio de pagos necesita aprobación de seguridad, ayuda de infraestructura y coordinación con soporte. El organigrama no muestra nada de eso.",
+    "El trabajo real fluye por otro camino."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres estructuras",
+     "simple": "Toda organización tiene una estructura formal (el organigrama), una informal (quién influye en quién) y una estructura de valor (cómo se hace el trabajo y se entrega valor). Mirar solo el organigrama lleva a malas decisiones de diseño.",
+     "lesson": "El organigrama es solo una de tres estructuras.",
+     "life": "Dibuja cómo fluye realmente un cambio desde la idea hasta producción en tu empresa. Compáralo con el organigrama.",
+     "crossRef": "Conecta con el pensamiento sistémico de Meadows."
+    },
+    {
+     "title": "Sistemas sociotécnicos",
+     "simple": "Una organización de software es un sistema sociotécnico: la tecnología y las personas se influyen mutuamente. No se puede diseñar la arquitectura sin considerar los equipos, ni los equipos sin considerar la arquitectura.",
+     "lesson": "Personas y tecnología se diseñan juntas.",
+     "life": "Al proponer un cambio de arquitectura, piensa también qué equipos lo mantendrán y cómo se comunicarán.",
+     "crossRef": "Conecta con la ley de Conway del capítulo 2."
+    },
+    {
+     "title": "Diseñar para el flujo",
+     "simple": "El objetivo del diseño organizacional moderno es permitir un flujo rápido y seguro de cambios hacia los usuarios. Cada dependencia, aprobación o espera entre equipos frena ese flujo.",
+     "lesson": "El buen diseño minimiza lo que frena el flujo de cambios.",
+     "life": "Cuenta cuántos equipos tienen que intervenir para que un cambio típico llegue a producción. Cada uno es un posible freno.",
+     "crossRef": "Conecta con el tiempo de entrega de Accelerate."
+    },
+    {
+     "title": "El equipo como unidad",
+     "simple": "La unidad fundamental de entrega no es la persona sino el equipo estable y de larga duración. Los equipos que trabajan juntos por tiempo desarrollan confianza y conocimiento compartido, y rinden más que grupos armados para cada proyecto.",
+     "lesson": "Los equipos estables rinden más que los grupos temporales.",
+     "life": "En lugar de armar un equipo nuevo para cada proyecto, asigna los proyectos a equipos estables.",
+     "crossRef": "Conecta con An Elegant Puzzle."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Dibuja el flujo real",
+     "text": "Compáralo con el organigrama."
+    },
+    {
+     "title": "Diseña personas y tecnología juntas",
+     "text": "Sistema sociotécnico."
+    },
+    {
+     "title": "Cuenta las dependencias",
+     "text": "Cada una frena el flujo."
+    },
+    {
+     "title": "Mantén equipos estables",
+     "text": "Lleva el trabajo a los equipos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Estructuras",
+     "text": "El organigrama no es todo."
+    },
+    {
+     "title": "Sociotécnico",
+     "text": "Personas y tecnología juntas."
+    },
+    {
+     "title": "Flujo",
+     "text": "Diseña para el cambio rápido."
+    },
+    {
+     "title": "Equipos",
+     "text": "La unidad es el equipo estable."
+    }
+   ],
+   "keyTerms": [
+    "sistema-sociotecnico",
+    "diseno-organizacional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "La ley de Conway y por qué importa",
+   "lede": "La ley de Conway dice que las organizaciones diseñan sistemas que reflejan sus estructuras de comunicación. Si dos equipos casi no hablan, los componentes que construyen estarán poco integrados; si todos hablan con todos, la arquitectura tenderá a ser un bloque acoplado. Los autores proponen usar la ley a propósito, con la «maniobra inversa de Conway»: diseñar primero la arquitectura deseada y luego organizar los equipos para que la produzcan.",
+   "centralIdea": "La arquitectura del software refleja la estructura de comunicación de la organización, así que para obtener la arquitectura deseada hay que diseñar los equipos que la producirán.",
+   "simple": [
+    "Si tienes un equipo de frontend, uno de backend y uno de base de datos, cada funcionalidad nueva exige coordinar a los tres, y tu sistema terminará dividido en esas tres capas. Si organizas equipos por funcionalidad completa, el sistema tenderá a dividirse por funcionalidades.",
+    "Los equipos dibujan la arquitectura."
+   ],
+   "rules": [
+    {
+     "label": "Ley de Conway",
+     "text": "Las organizaciones que diseñan sistemas producen diseños que copian sus estructuras de comunicación.",
+     "note": "La maniobra inversa: organiza los equipos según la arquitectura que quieres obtener."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La arquitectura copia la comunicación",
+     "simple": "Los sistemas tienden a tener los mismos límites que los equipos que los construyen, porque los equipos diseñan las interfaces que les resultan fáciles de coordinar. Las fronteras entre equipos se convierten en fronteras entre componentes.",
+     "lesson": "Las fronteras de los equipos se vuelven fronteras del software.",
+     "life": "Si quieres separar un servicio en dos, primero asegúrate de que lo mantendrán dos equipos distintos o dos subequipos claros.",
+     "crossRef": "Conecta con el sistema sociotécnico del capítulo 1."
+    },
+    {
+     "title": "La maniobra inversa de Conway",
+     "simple": "En lugar de dejar que la estructura de los equipos determine la arquitectura por accidente, se puede diseñar primero la arquitectura deseada y organizar los equipos para que la produzcan. Así la ley de Conway trabaja a favor.",
+     "lesson": "Diseña los equipos para obtener la arquitectura que quieres.",
+     "life": "Antes de una reorganización, define qué arquitectura quieres en dos años y organiza los equipos en esa forma.",
+     "crossRef": "Conecta con las reorganizaciones de An Elegant Puzzle."
+    },
+    {
+     "title": "Limitar la comunicación innecesaria",
+     "simple": "Más comunicación entre todos no siempre es mejor: si todos hablan con todos, el sistema tiende a acoplarse. Conviene diseñar qué equipos necesitan comunicarse intensamente y cuáles pueden trabajar con interfaces claras y poca coordinación.",
+     "lesson": "La comunicación también se diseña; demasiada acopla.",
+     "life": "Si un equipo pasa la mitad de su tiempo coordinando con otros, el diseño de equipos o de interfaces necesita revisión.",
+     "crossRef": "Conecta con los modos de interacción del capítulo 7."
+    },
+    {
+     "title": "Las herramientas también comunican",
+     "simple": "Las herramientas compartidas, como repositorios, canales de chat o tableros, influyen en quién se comunica con quién. Compartir herramientas entre equipos que no deberían acoplarse puede generar dependencias no deseadas.",
+     "lesson": "Las herramientas moldean la comunicación y, con ella, la arquitectura.",
+     "life": "Revisa qué canales y repositorios comparten tus equipos. Pueden estar creando acoplamientos que no quieres.",
+     "crossRef": "Conecta con la ley de Conway."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Compara equipos y arquitectura",
+     "text": "¿Coinciden las fronteras?"
+    },
+    {
+     "title": "Diseña al revés",
+     "text": "Primero la arquitectura, luego los equipos."
+    },
+    {
+     "title": "Limita la coordinación",
+     "text": "Interfaces claras entre equipos."
+    },
+    {
+     "title": "Revisa las herramientas",
+     "text": "También crean acoplamientos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Conway",
+     "text": "La arquitectura copia la comunicación."
+    },
+    {
+     "title": "Inversa",
+     "text": "Diseña equipos para la arquitectura deseada."
+    },
+    {
+     "title": "Comunicación",
+     "text": "Demasiada acopla."
+    },
+    {
+     "title": "Herramientas",
+     "text": "También comunican."
+    }
+   ],
+   "keyTerms": [
+    "ley-de-conway",
+    "sistema-sociotecnico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Pensar primero en el equipo",
+   "lede": "El equipo pequeño, estable y de larga duración es la unidad fundamental de entrega. Los autores recomiendan equipos de entre cinco y nueve personas, que trabajen juntos mucho tiempo y que sean dueños del software que construyen. El límite clave es la carga cognitiva: la cantidad de esfuerzo mental que un equipo puede manejar. Si un equipo es responsable de demasiadas cosas, no puede hacerlas bien. Por eso el tamaño y el alcance de cada equipo deben ajustarse a su capacidad cognitiva.",
+   "centralIdea": "Los equipos deben ser pequeños, estables y dueños de su software, y su responsabilidad debe limitarse a la carga cognitiva que pueden manejar.",
+   "simple": [
+    "Si un equipo de seis personas mantiene doce servicios distintos, cada uno con su tecnología, nadie entiende bien ninguno y todo cambio es lento y arriesgado. El problema no es la gente: es demasiada carga para un equipo.",
+    "La carga cognitiva es el límite."
+   ],
+   "rules": [
+    {
+     "label": "Tipos de carga cognitiva",
+     "text": "Intrínseca: la complejidad propia de la tarea. Extrínseca: el esfuerzo por el entorno, como herramientas o procesos complicados. Germana (pertinente): el esfuerzo de aprender lo que agrega valor al dominio.",
+     "note": "Hay que reducir la extrínseca para dejar espacio a la germana."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Equipos pequeños y estables",
+     "simple": "Los equipos funcionan mejor con entre cinco y nueve personas, por los límites de cuántas relaciones de confianza puede sostener cada persona. Además, los equipos necesitan tiempo para cohesionarse, así que conviene mantenerlos estables y llevarles el trabajo en lugar de rearmarlos.",
+     "lesson": "Equipos pequeños y duraderos construyen confianza y rendimiento.",
+     "life": "Evita mover personas entre equipos cada trimestre. Mantén los equipos estables y cambia lo que trabajan.",
+     "crossRef": "Conecta con el tamaño de equipos de An Elegant Puzzle."
+    },
+    {
+     "title": "El equipo es dueño del software",
+     "simple": "Cada parte del software debe tener un equipo dueño, responsable de su evolución y su operación. Cuando nadie es dueño, o varios lo son a medias, el software se degrada y los cambios se vuelven lentos.",
+     "lesson": "Cada componente necesita un dueño claro.",
+     "life": "Haz un inventario de los servicios de tu área y asigna un equipo dueño a cada uno. Lo que no tenga dueño es un riesgo.",
+     "crossRef": "Conecta con la tragedia de los comunes."
+    },
+    {
+     "title": "Carga cognitiva",
+     "simple": "La carga cognitiva es la cantidad de esfuerzo mental que un equipo puede manejar. Si un equipo tiene demasiados dominios, tecnologías o responsabilidades, se sobrecarga, trabaja más lento y comete más errores. Hay que asignar responsabilidades que encajen en esa capacidad.",
+     "lesson": "Un equipo solo puede hacer bien lo que cabe en su carga cognitiva.",
+     "life": "Pregunta a tu equipo qué tan bien entiende los sistemas que mantiene. Si la respuesta es «más o menos» para la mayoría, están sobrecargados.",
+     "crossRef": "Conecta con la atención limitada de Kahneman."
+    },
+    {
+     "title": "Reducir la carga extrínseca",
+     "simple": "Parte de la carga viene del entorno: herramientas difíciles, procesos complicados, infraestructura que hay que entender. Reducir esa carga extrínseca, por ejemplo con plataformas internas, deja más capacidad para lo que realmente importa: el dominio del negocio.",
+     "lesson": "Quitar carga del entorno libera capacidad para el valor.",
+     "life": "Si tus desarrolladores pasan horas configurando infraestructura, una plataforma interna puede devolverles ese tiempo.",
+     "crossRef": "Conecta con los equipos de plataforma del capítulo 5."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mantén equipos estables",
+     "text": "Lleva el trabajo a los equipos."
+    },
+    {
+     "title": "Asigna dueños",
+     "text": "Cada componente con un equipo responsable."
+    },
+    {
+     "title": "Mide la carga cognitiva",
+     "text": "Pregunta qué tan bien entienden sus sistemas."
+    },
+    {
+     "title": "Reduce la carga del entorno",
+     "text": "Plataformas y herramientas simples."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Pequeños",
+     "text": "Cinco a nueve personas."
+    },
+    {
+     "title": "Dueños",
+     "text": "Todo componente tiene dueño."
+    },
+    {
+     "title": "Carga",
+     "text": "El límite de un equipo."
+    },
+    {
+     "title": "Entorno",
+     "text": "Quita lo que no agrega valor."
+    }
+   ],
+   "keyTerms": [
+    "carga-cognitiva",
+    "sistema-sociotecnico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Topologías de equipo estáticas",
+   "lede": "Antes de presentar su modelo, los autores revisan patrones de organización de equipos comunes y sus problemas: equipos por capas técnicas, equipos aislados de desarrollo y operaciones, equipos de DevOps separados que se vuelven otro silo, y otros. Muestran que la topología adecuada depende de la madurez técnica y cultural de la organización y de su tamaño, y que hay que evitar los antipatrones de diseñar equipos por accidente o rearmarlos constantemente.",
+   "centralIdea": "No hay una topología universal; hay que elegir la forma de los equipos según la madurez y el contexto, evitando diseñarlos por accidente o rearmarlos sin cesar.",
+   "simple": [
+    "Crear un «equipo de DevOps» separado para que los desarrolladores no tengan que preocuparse de producción suele terminar en otro silo: un nuevo equipo al que hay que pedirle todo.",
+    "Cambiar el nombre no cambia la forma de trabajar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Antipatrón: equipos por accidente",
+     "simple": "Muchas organizaciones forman sus equipos sin un diseño consciente, según la historia, la contratación o la política. El resultado son equipos con responsabilidades mezcladas y dependencias que nadie eligió.",
+     "lesson": "Los equipos deben diseñarse, no acumularse por accidente.",
+     "life": "Revisa por qué cada equipo de tu área tiene las responsabilidades que tiene. Si la respuesta es «así se dio», es hora de diseñarlo.",
+     "crossRef": "Conecta con An Elegant Puzzle."
+    },
+    {
+     "title": "Antipatrón: rearmar constantemente",
+     "simple": "Reorganizar los equipos con frecuencia, por ejemplo armando equipos nuevos para cada proyecto, destruye la confianza y el conocimiento acumulados. Los equipos nunca llegan a rendir bien.",
+     "lesson": "Rearmar equipos sin cesar impide que rindan.",
+     "life": "Antes de una nueva reorganización, pregunta cuánto tiempo hace que fue la última y si los equipos ya se estabilizaron.",
+     "crossRef": "Conecta con los equipos estables del capítulo 3."
+    },
+    {
+     "title": "Silos de capas y de operaciones",
+     "simple": "Separar equipos por capa técnica (interfaz, servicios, base de datos) o separar desarrollo de operaciones crea dependencias en cada cambio y aleja a los desarrolladores de las consecuencias de lo que construyen. Crear un equipo de DevOps separado a menudo solo agrega otro silo.",
+     "lesson": "Los silos técnicos multiplican las dependencias.",
+     "life": "Si cada funcionalidad necesita tres equipos para salir, considera organizar equipos que la construyan de punta a punta.",
+     "crossRef": "Conecta con los equipos alineados al flujo del capítulo 5."
+    },
+    {
+     "title": "La topología depende del contexto",
+     "simple": "La forma adecuada de los equipos depende de la madurez técnica (automatización, despliegue continuo), la madurez cultural y el tamaño de la organización. Lo que funciona en una startup no funciona igual en una empresa grande.",
+     "lesson": "Elige la topología según tu madurez y tamaño.",
+     "life": "No copies la estructura de equipos de una gran empresa tecnológica si tu organización no tiene su nivel de automatización.",
+     "crossRef": "Conecta con la adaptación de Staff Engineer."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diseña a propósito",
+     "text": "No por accidente."
+    },
+    {
+     "title": "Evita reorganizar seguido",
+     "text": "Deja estabilizar."
+    },
+    {
+     "title": "Detecta silos",
+     "text": "Cuántos equipos necesita un cambio."
+    },
+    {
+     "title": "Adapta al contexto",
+     "text": "Madurez y tamaño."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Accidente",
+     "text": "Diseña los equipos."
+    },
+    {
+     "title": "Estabilidad",
+     "text": "Rearmar impide rendir."
+    },
+    {
+     "title": "Silos",
+     "text": "Multiplican dependencias."
+    },
+    {
+     "title": "Contexto",
+     "text": "No hay forma universal."
+    }
+   ],
+   "keyTerms": [
+    "sistema-sociotecnico",
+    "ley-de-conway"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Los cuatro tipos fundamentales de equipo",
+   "lede": "El corazón del libro es una propuesta simple: casi todos los equipos de una organización de software deberían ser de uno de cuatro tipos. Los equipos alineados al flujo entregan valor directamente a los usuarios. Los equipos habilitadores ayudan a otros a adquirir capacidades. Los equipos de subsistema complicado manejan partes que requieren conocimiento muy especializado. Los equipos de plataforma ofrecen servicios internos que reducen la carga de los demás. Tener tipos claros reduce la ambigüedad y facilita el flujo.",
+   "centralIdea": "Casi todos los equipos deberían ser de uno de cuatro tipos (alineados al flujo, habilitadores, de subsistema complicado y de plataforma), y la mayoría deberían estar alineados al flujo.",
+   "simple": [
+    "El equipo que construye la app de clientes está alineado al flujo. El que ofrece la infraestructura para desplegar es de plataforma. El que ayuda temporalmente a otros a adoptar pruebas automatizadas es habilitador. El que mantiene el motor de cálculo de riesgo, que requiere matemáticos, es de subsistema complicado.",
+    "Cada tipo tiene un propósito distinto."
+   ],
+   "rules": [
+    {
+     "label": "Los cuatro tipos de equipo",
+     "text": "1) Alineado al flujo: entrega de punta a punta un flujo de valor para los usuarios. 2) Habilitador: ayuda a otros equipos a adquirir capacidades que les faltan. 3) Subsistema complicado: maneja una parte que exige conocimiento muy especializado. 4) Plataforma: ofrece servicios internos de autoservicio que reducen la carga de los equipos alineados al flujo.",
+     "note": "La mayoría de los equipos deberían ser alineados al flujo; los otros tres existen para apoyarlos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Equipos alineados al flujo",
+     "simple": "Un equipo alineado al flujo trabaja sobre un flujo continuo de valor, como un producto, un tipo de usuario o un recorrido del cliente, y tiene las capacidades para entregar de punta a punta sin depender de otros. Son la mayoría de los equipos y la razón de ser de los demás.",
+     "lesson": "La mayoría de los equipos deben poder entregar valor por sí solos.",
+     "life": "Organiza tus equipos principales alrededor de productos o recorridos del cliente, con todas las capacidades necesarias para entregar.",
+     "crossRef": "Conecta con el flujo de Accelerate."
+    },
+    {
+     "title": "Equipos habilitadores",
+     "simple": "Un equipo habilitador está formado por especialistas que ayudan a los equipos alineados al flujo a adquirir una capacidad nueva, como prácticas de pruebas o de seguridad. Su trabajo es temporal con cada equipo: enseñan y se retiran, sin quedarse con el trabajo.",
+     "lesson": "Los habilitadores enseñan y se van; no hacen el trabajo por otros.",
+     "life": "Si quieres que todos los equipos adopten observabilidad, crea un pequeño equipo que acompañe a cada uno unas semanas y luego pase al siguiente.",
+     "crossRef": "Conecta con el traspaso de la carga de Meadows."
+    },
+    {
+     "title": "Equipos de subsistema complicado",
+     "simple": "Un equipo de subsistema complicado se encarga de una parte del sistema que requiere conocimiento muy especializado, como un motor de video o un modelo matemático. Existe para quitar esa carga cognitiva a los equipos alineados al flujo. Solo se justifica cuando la especialización es real.",
+     "lesson": "Lo muy especializado se separa para no sobrecargar a los demás.",
+     "life": "Si un componente requiere expertos que no tiene sentido repartir entre equipos, concéntralo en un equipo especializado.",
+     "crossRef": "Conecta con la carga cognitiva del capítulo 3."
+    },
+    {
+     "title": "Equipos de plataforma",
+     "simple": "Un equipo de plataforma ofrece servicios internos, como despliegue, monitoreo o bases de datos, que los equipos alineados al flujo usan por autoservicio. La plataforma debe tratarse como un producto: con usuarios internos, buena experiencia y foco en reducir su carga.",
+     "lesson": "La plataforma es un producto interno para reducir la carga de los demás.",
+     "life": "Si tu equipo de infraestructura recibe cientos de tickets, conviértelo en plataforma de autoservicio y mide la satisfacción de sus usuarios internos.",
+     "crossRef": "Conecta con la plataforma mínima viable del capítulo 6."
+    },
+    {
+     "title": "Menos ambigüedad",
+     "simple": "Tener solo cuatro tipos de equipo claros reduce la ambigüedad sobre qué hace cada equipo y cómo se relaciona con los demás. Equipos con misiones confusas generan dependencias y conflictos.",
+     "lesson": "Tipos claros de equipo reducen la confusión.",
+     "life": "Clasifica los equipos de tu área en los cuatro tipos. Los que no encajan probablemente tienen una misión confusa.",
+     "crossRef": "Conecta con las misiones claras de An Elegant Puzzle."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Clasifica tus equipos",
+     "text": "En los cuatro tipos."
+    },
+    {
+     "title": "Prioriza el flujo",
+     "text": "La mayoría deben entregar de punta a punta."
+    },
+    {
+     "title": "Usa habilitadores temporales",
+     "text": "Enseñan y se retiran."
+    },
+    {
+     "title": "Trata la plataforma como producto",
+     "text": "Con usuarios internos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Flujo",
+     "text": "La mayoría entrega valor solo."
+    },
+    {
+     "title": "Habilitadores",
+     "text": "Enseñan y se van."
+    },
+    {
+     "title": "Complicado",
+     "text": "Lo especializado se separa."
+    },
+    {
+     "title": "Plataforma",
+     "text": "Producto interno."
+    },
+    {
+     "title": "Claridad",
+     "text": "Cuatro tipos, menos confusión."
+    }
+   ],
+   "keyTerms": [
+    "tipos-de-equipo",
+    "carga-cognitiva",
+    "equipo-de-plataforma"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Fronteras pensadas para los equipos",
+   "lede": "Para que los equipos trabajen con autonomía, el software debe dividirse en partes que un equipo pueda manejar. Los autores proponen buscar «planos de fractura»: líneas naturales por donde dividir un sistema monolítico, como dominios de negocio, requisitos regulatorios, cadencias de cambio, ubicación de los equipos o perfiles de riesgo. También proponen la plataforma mínima viable: la plataforma más delgada que acelera a los equipos, sin construir más de lo necesario.",
+   "centralIdea": "El software debe dividirse por planos de fractura naturales que permitan a cada equipo trabajar con autonomía, y la plataforma debe ser la mínima que los acelere.",
+   "simple": [
+    "Si los cambios en el módulo de facturación tienen requisitos regulatorios estrictos y los del catálogo cambian a diario, separarlos permite que cada uno avance a su ritmo sin frenar al otro.",
+    "Hay líneas naturales por donde cortar."
+   ],
+   "rules": [
+    {
+     "label": "Planos de fractura comunes",
+     "text": "Dominio de negocio, cumplimiento regulatorio, cadencia de cambio, ubicación de los equipos, perfil de riesgo, aislamiento de rendimiento, tecnología y perfiles de usuario.",
+     "note": "El dominio de negocio suele ser el plano más importante."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Monolitos de varios tipos",
+     "simple": "Además del monolito de código, hay monolitos de despliegue (todo se despliega junto), de base de datos (todos comparten una), de versiones y de estándares. Cada uno obliga a coordinar a muchos equipos y frena el flujo.",
+     "lesson": "Hay muchos tipos de monolito, y todos obligan a coordinar.",
+     "life": "Revisa si tus servicios «separados» comparten una base de datos o se despliegan juntos. Siguen siendo un monolito.",
+     "crossRef": "Conecta con la ley de Conway."
+    },
+    {
+     "title": "Planos de fractura",
+     "simple": "Un plano de fractura es una línea natural por donde dividir un sistema. El más importante suele ser el dominio de negocio, pero también sirven el cumplimiento regulatorio, la frecuencia de cambio, la ubicación de los equipos o el nivel de riesgo.",
+     "lesson": "Divide el sistema por sus líneas naturales.",
+     "life": "Al planear dividir un monolito, empieza por la parte que cambia con más frecuencia o la que tiene requisitos regulatorios distintos.",
+     "crossRef": "Conecta con el diseño guiado por el dominio."
+    },
+    {
+     "title": "Fronteras a la medida del equipo",
+     "simple": "Cada parte del sistema debería ser lo bastante pequeña para que un equipo la entienda y la maneje dentro de su carga cognitiva. Si una parte es demasiado grande para un equipo, hay que dividirla.",
+     "lesson": "Cada parte debe caber en la carga cognitiva de un equipo.",
+     "life": "Si un servicio necesita dos equipos para mantenerlo, probablemente es demasiado grande y debe dividirse.",
+     "crossRef": "Conecta con la carga cognitiva."
+    },
+    {
+     "title": "La plataforma mínima viable",
+     "simple": "La plataforma no debe ser más grande de lo necesario. La plataforma mínima viable es la más delgada que acelera a los equipos: a veces basta con documentación y unas pocas herramientas o servicios externos bien elegidos.",
+     "lesson": "La mejor plataforma es la más delgada que acelera a los equipos.",
+     "life": "Antes de construir una plataforma interna, pregunta si una guía documentada y un servicio en la nube no resolverían el problema.",
+     "crossRef": "Conecta con el equipo de plataforma del capítulo 5."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Detecta monolitos ocultos",
+     "text": "Base de datos y despliegue compartidos."
+    },
+    {
+     "title": "Busca planos de fractura",
+     "text": "Dominio, regulación, cadencia, riesgo."
+    },
+    {
+     "title": "Ajusta al equipo",
+     "text": "Cada parte cabe en un equipo."
+    },
+    {
+     "title": "Empieza delgado",
+     "text": "Plataforma mínima viable."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Monolitos",
+     "text": "Hay de muchos tipos."
+    },
+    {
+     "title": "Fractura",
+     "text": "Corta por líneas naturales."
+    },
+    {
+     "title": "Medida",
+     "text": "Cada parte para un equipo."
+    },
+    {
+     "title": "Mínima",
+     "text": "Plataforma delgada."
+    }
+   ],
+   "keyTerms": [
+    "planos-de-fractura",
+    "carga-cognitiva",
+    "equipo-de-plataforma"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Modos de interacción entre equipos",
+   "lede": "Además de definir tipos de equipo, hay que definir cómo interactúan. Los autores proponen tres modos: colaboración, donde dos equipos trabajan juntos de cerca por un tiempo para descubrir algo nuevo; X como servicio, donde un equipo consume lo que otro ofrece con poca coordinación; y facilitación, donde un equipo ayuda a otro a aprender. Cada modo tiene ventajas y costos, y los equipos deben elegirlos de forma explícita y temporal.",
+   "centralIdea": "Los equipos interactúan de tres formas (colaboración, X como servicio y facilitación), y elegir la forma correcta de manera explícita reduce la fricción y acelera el aprendizaje.",
+   "simple": [
+    "Cuando dos equipos están inventando algo nuevo juntos, conviene colaborar de cerca. Cuando la solución ya está clara, conviene que uno ofrezca un servicio y el otro lo use sin reuniones constantes.",
+    "La forma de trabajar juntos debe cambiar con el momento."
+   ],
+   "rules": [
+    {
+     "label": "Tres modos de interacción",
+     "text": "1) Colaboración: trabajar juntos de cerca durante un período para descubrir algo nuevo. 2) X como servicio: un equipo consume algo que otro ofrece, con mínima coordinación. 3) Facilitación: un equipo ayuda a otro a aprender o a eliminar obstáculos.",
+     "note": "Los equipos habilitadores facilitan; los de plataforma ofrecen servicios."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Colaboración",
+     "simple": "En la colaboración, dos equipos trabajan juntos de forma intensa para descubrir algo nuevo, por ejemplo una tecnología o una interfaz. Acelera el aprendizaje y la innovación, pero cuesta: aumenta la carga cognitiva y difumina las responsabilidades. Por eso debe ser temporal.",
+     "lesson": "Colaborar acelera el descubrimiento, pero debe tener un final.",
+     "life": "Si dos equipos están diseñando juntos una nueva API, define cuánto durará la colaboración y quién será el dueño al final.",
+     "crossRef": "Conecta con la carga cognitiva."
+    },
+    {
+     "title": "X como servicio",
+     "simple": "En el modo de servicio, un equipo ofrece algo bien definido, como una plataforma o una API, y otro lo consume con poca coordinación. Reduce la carga del consumidor y permite avanzar rápido, pero requiere que el servicio esté maduro y bien diseñado.",
+     "lesson": "Consumir como servicio reduce la coordinación cuando lo ofrecido es estable.",
+     "life": "Cuando una capacidad interna esté estable, ofrécela como servicio con documentación y autoservicio, en lugar de atender pedidos uno a uno.",
+     "crossRef": "Conecta con el equipo de plataforma."
+    },
+    {
+     "title": "Facilitación",
+     "simple": "En la facilitación, un equipo ayuda a otro a mejorar sus capacidades o eliminar obstáculos, sin hacer el trabajo por él. Es el modo típico de los equipos habilitadores.",
+     "lesson": "Facilitar es ayudar a otro a crecer, no hacer su trabajo.",
+     "life": "Cuando ayudes a otro equipo, pregúntate si les estás enseñando o haciendo el trabajo. Lo primero escala; lo segundo crea dependencia.",
+     "crossRef": "Conecta con el patrocinio y la mentoría."
+    },
+    {
+     "title": "Elegir y cambiar el modo",
+     "simple": "Los modos de interacción deben elegirse de forma explícita y revisarse con el tiempo: lo que empieza como colaboración puede pasar a servicio cuando la solución madura. Interacciones ambiguas generan fricción y expectativas incumplidas.",
+     "lesson": "Haz explícito cómo interactúan los equipos y cámbialo cuando haga falta.",
+     "life": "Acuerda con cada equipo con el que trabajas en qué modo están y cuándo revisarán ese acuerdo.",
+     "crossRef": "Conecta con el capítulo 8."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pon fecha a la colaboración",
+     "text": "Y define el dueño final."
+    },
+    {
+     "title": "Ofrece servicios maduros",
+     "text": "Con autoservicio."
+    },
+    {
+     "title": "Facilita, no hagas",
+     "text": "Enseña en lugar de resolver."
+    },
+    {
+     "title": "Explicita el modo",
+     "text": "Y revísalo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Colaboración",
+     "text": "Temporal y para descubrir."
+    },
+    {
+     "title": "Servicio",
+     "text": "Poca coordinación."
+    },
+    {
+     "title": "Facilitación",
+     "text": "Ayudar a crecer."
+    },
+    {
+     "title": "Explícito",
+     "text": "Acordar el modo."
+    }
+   ],
+   "keyTerms": [
+    "modos-de-interaccion",
+    "tipos-de-equipo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Evolucionar los equipos con percepción organizacional",
+   "lede": "Las estructuras de equipo no son fijas: deben evolucionar a medida que cambian la tecnología, el producto y la madurez de la organización. Los autores proponen usar las interacciones entre equipos como sensores: cuando la colaboración se prolonga demasiado, cuando un equipo depende demasiado de otro o cuando aparecen cuellos de botella, son señales de que hay que ajustar las fronteras o los modos de interacción. También destacan el valor de los equipos de operaciones como fuente de información sobre el sistema real.",
+   "centralIdea": "Las estructuras de equipo deben evolucionar, y las fricciones entre equipos son señales que indican cuándo y cómo ajustarlas.",
+   "simple": [
+    "Si dos equipos llevan seis meses en «colaboración» y cada uno culpa al otro de los retrasos, la frontera entre ellos está mal puesta. La fricción es información.",
+    "Escuchar esas señales permite rediseñar a tiempo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Las estructuras deben evolucionar",
+     "simple": "Una estructura de equipos que funciona hoy puede dejar de funcionar cuando cambian el producto, la tecnología o la escala. Hay que revisarla de forma periódica y adaptarla, en lugar de suponer que es permanente.",
+     "lesson": "Ninguna estructura de equipos es definitiva.",
+     "life": "Agenda una revisión semestral de las fronteras y responsabilidades de los equipos de tu área.",
+     "crossRef": "Conecta con el diseño de mercados como proceso continuo de Roth."
+    },
+    {
+     "title": "Señales de que algo debe cambiar",
+     "simple": "Algunas señales indican que hay que ajustar: una colaboración que no termina, un equipo que no puede entregar sin otro, cuellos de botella persistentes, equipos sobrecargados o conflictos repetidos sobre responsabilidades.",
+     "lesson": "La fricción entre equipos indica un diseño que hay que ajustar.",
+     "life": "Lleva un registro de los conflictos y bloqueos entre equipos. Los patrones te dirán dónde está mal la frontera.",
+     "crossRef": "Conecta con los modos de interacción."
+    },
+    {
+     "title": "Percepción organizacional",
+     "simple": "Una organización madura usa sus interacciones como sensores para detectar problemas y oportunidades. Los equipos que operan los sistemas en producción tienen información valiosa sobre cómo funciona realmente el software y deben retroalimentar a los equipos que lo construyen.",
+     "lesson": "Lo que ocurre en producción debe informar el diseño.",
+     "life": "Haz que los equipos que construyen el software reciban directamente las alertas y los reportes de soporte de sus servicios.",
+     "crossRef": "Conecta con los flujos de información de Meadows."
+    },
+    {
+     "title": "Cambiar el modo de interacción",
+     "simple": "A medida que una solución madura, la interacción debe evolucionar: de colaboración a servicio, o de facilitación a independencia. Cambiar a tiempo evita que los equipos queden atrapados en una forma de trabajar que ya no sirve.",
+     "lesson": "Las interacciones deben madurar junto con la solución.",
+     "life": "Cuando una plataforma interna se estabilice, pasa de colaborar con cada equipo a ofrecerla como servicio.",
+     "crossRef": "Conecta con el capítulo 7."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa las fronteras",
+     "text": "Cada semestre."
+    },
+    {
+     "title": "Registra la fricción",
+     "text": "Conflictos y bloqueos entre equipos."
+    },
+    {
+     "title": "Conecta producción y desarrollo",
+     "text": "Alertas y soporte a quien construye."
+    },
+    {
+     "title": "Evoluciona la interacción",
+     "text": "De colaboración a servicio."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Evolución",
+     "text": "Nada es definitivo."
+    },
+    {
+     "title": "Señales",
+     "text": "La fricción informa."
+    },
+    {
+     "title": "Percepción",
+     "text": "Producción informa el diseño."
+    },
+    {
+     "title": "Madurez",
+     "text": "La interacción cambia."
+    }
+   ],
+   "keyTerms": [
+    "modos-de-interaccion",
+    "tipos-de-equipo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Conclusión: el modelo operativo digital de próxima generación",
+   "lede": "Los autores resumen su propuesta: combinar los cuatro tipos de equipo y los tres modos de interacción, diseñar los equipos según la ley de Conway y la carga cognitiva, y hacer evolucionar la estructura con las señales de la organización. Advierten que las topologías de equipo no bastan por sí solas: requieren cultura sana, buenas prácticas técnicas y liderazgo que apoye la autonomía. Proponen empezar por identificar los flujos de valor, la carga de los equipos y las dependencias.",
+   "centralIdea": "Diseñar equipos por tipo, interacción, carga cognitiva y ley de Conway, y evolucionarlos con las señales de la organización, permite un flujo rápido y sostenible.",
+   "simple": [
+    "Para empezar, no hace falta reorganizar todo: basta con mapear qué equipos hay, qué tipo de equipo es cada uno, cuánta carga tienen y de quién dependen. Ese mapa ya muestra dónde actuar.",
+    "Primero ver, después cambiar."
+   ],
+   "rules": [
+    {
+     "label": "Por dónde empezar",
+     "text": "1) Identificar los flujos de valor de la organización. 2) Evaluar la carga cognitiva de cada equipo. 3) Mapear dependencias e interacciones. 4) Definir el tipo de cada equipo y sus modos de interacción. 5) Revisar y evolucionar con regularidad.",
+     "note": "Las topologías necesitan cultura sana y buenas prácticas técnicas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Combinar tipos e interacciones",
+     "simple": "El modelo combina los cuatro tipos de equipo con los tres modos de interacción para crear una organización donde cada equipo tiene un propósito claro y sabe cómo relacionarse con los demás.",
+     "lesson": "Tipos claros e interacciones claras hacen una organización fluida.",
+     "life": "Dibuja el mapa de tu área con el tipo de cada equipo y las flechas de interacción entre ellos.",
+     "crossRef": "Resume los capítulos 5 y 7."
+    },
+    {
+     "title": "No basta con la estructura",
+     "simple": "Las topologías de equipo necesitan un entorno que las sostenga: confianza, seguridad para experimentar, buenas prácticas de ingeniería como integración y entrega continuas, y líderes que den autonomía. Sin eso, cambiar la estructura no cambia los resultados.",
+     "lesson": "La estructura necesita cultura y prácticas para funcionar.",
+     "life": "Si reorganizas los equipos pero mantienes los procesos de aprobación lentos, el flujo no mejorará.",
+     "crossRef": "Conecta con las capacidades culturales de Accelerate."
+    },
+    {
+     "title": "Empezar por el mapa",
+     "simple": "El primer paso es entender la situación actual: identificar los flujos de valor, la carga cognitiva de cada equipo y las dependencias. Con ese mapa se pueden elegir los cambios con más impacto y hacerlos de forma gradual.",
+     "lesson": "Entiende el estado actual antes de rediseñar.",
+     "life": "Haz una encuesta breve a tus equipos sobre su carga cognitiva y sus dependencias principales. Úsala como punto de partida.",
+     "crossRef": "Conecta con observar antes de intervenir de Meadows."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Dibuja el mapa",
+     "text": "Tipos y relaciones de tus equipos."
+    },
+    {
+     "title": "Cuida la cultura",
+     "text": "La estructura sola no basta."
+    },
+    {
+     "title": "Encuesta la carga",
+     "text": "Antes de rediseñar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Modelo",
+     "text": "Tipos más interacciones."
+    },
+    {
+     "title": "Cultura",
+     "text": "Sostiene la estructura."
+    },
+    {
+     "title": "Mapa",
+     "text": "Primero entender."
+    }
+   ],
+   "keyTerms": [
+    "tipos-de-equipo",
+    "modos-de-interaccion",
+    "ley-de-conway",
+    "carga-cognitiva"
+   ],
+   "exercises": []
+  }
+ ]
+}
