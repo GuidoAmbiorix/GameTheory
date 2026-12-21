@@ -8,7 +8,7 @@
  "whyItMatters": "Muestra cómo surgen las normas y las coaliciones sin que nadie las diseñe, algo que todo líder ve en sus equipos y organizaciones.",
  "level": 3,
  "order": 11,
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 0,
@@ -35,31 +35,27 @@
    "ideas": [
     {
      "title": "Agentes que se adaptan, no que optimizan",
-     "story": "Axelrod observa que la teoría de juegos domina las ciencias sociales no porque sus supuestos sean realistas, sino porque la racionalidad permite deducir resultados. La alternativa es suponer que los agentes se adaptan: aprenden de la experiencia o los más exitosos se reproducen más. Con muchos agentes y efectos no lineales, las consecuencias de la adaptación casi nunca se pueden deducir; hay que simularlas.",
-     "simple": "La gente real no calcula todo; prueba, aprende y copia lo que funciona. Para ver qué sale de eso, hay que simularlo.",
+     "simple": "Axelrod observa que la teoría de juegos domina las ciencias sociales no porque sus supuestos sean realistas, sino porque la racionalidad permite deducir resultados. La alternativa es suponer que los agentes se adaptan: aprenden de la experiencia o los más exitosos se reproducen más. Con muchos agentes y efectos no lineales, las consecuencias de la adaptación casi nunca se pueden deducir; hay que simularlas. En resumen: La gente real no calcula todo; prueba, aprende y copia lo que funciona. Para ver qué sale de eso, hay que simularlo.",
      "lesson": "Cuando los actores aprenden en lugar de calcular, la simulación es la herramienta adecuada.",
      "life": "En tu equipo, las personas no optimizan cada decisión: copian lo que ven funcionar. Cambia lo que ven funcionar y cambiará la cultura.",
      "crossRef": "Behavioral Game Theory: el comportamiento real frente al racional."
     },
     {
      "title": "El dilema del prisionero en el divorcio",
-     "story": "Axelrod cuenta que una mujer le dijo que su libro anterior le había mostrado que había sido «una ingenua» en su matrimonio, siempre cediendo. Él le preguntó si el libro le ayudó a salvar el matrimonio. Ella respondió que no quería salvarlo, pero que le ayudó mucho en el acuerdo de divorcio: empezó a jugar ojo por ojo y, cuando su esposo aprendió que no podía presionarla, consiguió un acuerdo mucho mejor. El modelo sirve igual para peces que buscan alimento y para personas que se divorcian, porque captura una tensión fundamental: la ventaja de ser egoísta a corto plazo contra la necesidad de obtener la cooperación del otro a largo plazo.",
-     "simple": "Un modelo muy simple sirve en muchos lugares porque captura lo esencial: ganar hoy contra cooperar mañana.",
+     "simple": "Axelrod cuenta que una mujer le dijo que su libro anterior le había mostrado que había sido «una ingenua» en su matrimonio, siempre cediendo. Él le preguntó si el libro le ayudó a salvar el matrimonio. Ella respondió que no quería salvarlo, pero que le ayudó mucho en el acuerdo de divorcio: empezó a jugar ojo por ojo y, cuando su esposo aprendió que no podía presionarla, consiguió un acuerdo mucho mejor. El modelo sirve igual para peces que buscan alimento y para personas que se divorcian, porque captura una tensión fundamental: la ventaja de ser egoísta a corto plazo contra la necesidad de obtener la cooperación del otro a largo plazo. En resumen: Un modelo muy simple sirve en muchos lugares porque captura lo esencial: ganar hoy contra cooperar mañana.",
      "lesson": "Un buen modelo simple ilumina muchas situaciones distintas.",
      "life": "Si siempre cedes con un compañero que se aprovecha, deja claro que responderás. La reciprocidad cambia su comportamiento.",
      "crossRef": "Evolution of Cooperation: ojo por ojo."
     },
     {
      "title": "Los temas del libro",
-     "story": "Axelrod presenta el recorrido: estrategias que evolucionan sin intervención humana (cap. 1), el ruido y los malentendidos (cap. 2), las normas en grupos (cap. 3), cómo los países eligen bando en una guerra (cap. 4), cómo las empresas forman alianzas para fijar estándares (cap. 5), cómo surgen nuevos actores políticos a partir de otros más pequeños (cap. 6) y cómo se difunde la cultura (cap. 7). Todos son ejemplos de colaboración al servicio de la competencia.",
-     "simple": "El libro va de dos personas que cooperan a sociedades enteras que se forman.",
+     "simple": "Axelrod presenta el recorrido: estrategias que evolucionan sin intervención humana (cap. 1), el ruido y los malentendidos (cap. 2), las normas en grupos (cap. 3), cómo los países eligen bando en una guerra (cap. 4), cómo las empresas forman alianzas para fijar estándares (cap. 5), cómo surgen nuevos actores políticos a partir de otros más pequeños (cap. 6) y cómo se difunde la cultura (cap. 7). Todos son ejemplos de colaboración al servicio de la competencia. En resumen: El libro va de dos personas que cooperan a sociedades enteras que se forman.",
      "lesson": "La cooperación aparece en muchos niveles: parejas, grupos, alianzas, naciones y culturas.",
      "life": "Los problemas de cooperación de tu equipo se repiten a escala de departamento y de empresa. Las mismas herramientas sirven en cada nivel."
     },
     {
      "title": "Juzgar un modelo por lo que enseña",
-     "story": "Axelrod insiste en que los modelos basados en agentes no buscan representar con exactitud un caso concreto, sino entender procesos fundamentales que aparecen en muchos casos. Añadir detalles realistas suele ser contraproducente, porque esconde la causa de lo que ocurre. Algunos teóricos dicen que lo emergente debe sorprender, pero Axelrod pregunta: ¿sorprender a quién?",
-     "simple": "Un mapa con todos los detalles es inútil; uno simple te dice por dónde ir.",
+     "simple": "Axelrod insiste en que los modelos basados en agentes no buscan representar con exactitud un caso concreto, sino entender procesos fundamentales que aparecen en muchos casos. Añadir detalles realistas suele ser contraproducente, porque esconde la causa de lo que ocurre. Algunos teóricos dicen que lo emergente debe sorprender, pero Axelrod pregunta: ¿sorprender a quién? En resumen: Un mapa con todos los detalles es inútil; uno simple te dice por dónde ir.",
      "lesson": "La simplicidad es una virtud cuando el objetivo es entender.",
      "life": "Al explicar un problema a la dirección, quita detalles hasta que quede solo lo que explica el resultado.",
      "crossRef": "Good Strategy Bad Strategy, cap. 5: simplificar el diagnóstico."
@@ -126,47 +122,41 @@
    "ideas": [
     {
      "title": "Un martillo y un clavo",
-     "story": "Axelrod empieza así el capítulo: tenía un clavo (un problema) y un martillo (una herramienta). El problema era saber si el éxito de ojo por ojo dependía de las creencias de los participantes humanos sobre los demás. La herramienta era el algoritmo genético de su colega John Holland, del grupo BACH de Michigan. Permitía generar estrategias nuevas sin intervención humana, a partir de mutación, cruce y selección.",
-     "simple": "Quería saber si la cooperación surge sola, sin gente que la diseñe a propósito.",
+     "simple": "Axelrod empieza así el capítulo: tenía un clavo (un problema) y un martillo (una herramienta). El problema era saber si el éxito de ojo por ojo dependía de las creencias de los participantes humanos sobre los demás. La herramienta era el algoritmo genético de su colega John Holland, del grupo BACH de Michigan. Permitía generar estrategias nuevas sin intervención humana, a partir de mutación, cruce y selección. En resumen: Quería saber si la cooperación surge sola, sin gente que la diseñe a propósito.",
      "lesson": "Probar si un resultado depende de los supuestos humanos exige un método que no los incluya.",
      "life": "Si una práctica del equipo solo funciona porque ciertas personas la sostienen, no es robusta. Prueba si sobrevive cuando ellas no están."
     },
     {
      "title": "Estrategias como cromosomas",
-     "story": "Cada estrategia mira los tres últimos turnos. Como cada turno tiene cuatro resultados posibles (ambos cooperan, ambos traicionan o uno de cada uno), hay 64 historias posibles; el cromosoma tiene un gen por historia que dice si cooperar o traicionar, más seis genes que fijan cómo empezar. El entorno son ocho estrategias representativas del segundo torneo de Axelrod. Cada individuo juega contra las ocho y su puntaje determina cuántos hijos tiene.",
-     "simple": "Cada estrategia es una lista de instrucciones: «si pasó esto en las tres últimas rondas, haz esto».",
+     "simple": "Cada estrategia mira los tres últimos turnos. Como cada turno tiene cuatro resultados posibles (ambos cooperan, ambos traicionan o uno de cada uno), hay 64 historias posibles; el cromosoma tiene un gen por historia que dice si cooperar o traicionar, más seis genes que fijan cómo empezar. El entorno son ocho estrategias representativas del segundo torneo de Axelrod. Cada individuo juega contra las ocho y su puntaje determina cuántos hijos tiene. En resumen: Cada estrategia es una lista de instrucciones: «si pasó esto en las tres últimas rondas, haz esto».",
      "lesson": "Representar estrategias de forma simple permite que la evolución las explore.",
      "life": "Escribe tus reglas de reacción ante situaciones del equipo como una tabla simple. Así puedes ver cuáles funcionan y ajustarlas.",
      "crossRef": "Evolution of Cooperation, cap. 2: los torneos."
     },
     {
      "title": "La evolución redescubre ojo por ojo",
-     "story": "Desde poblaciones totalmente aleatorias, el algoritmo genético desarrolló en pocas generaciones estrategias que se parecen mucho a ojo por ojo: cooperan si el otro coopera y castigan la traición. En algunos casos, las estrategias evolucionadas incluso superaron a ojo por ojo en ese entorno, porque aprendían a explotar a las estrategias débiles del entorno y a cooperar con las recíprocas. Esto no es generalizable: esas estrategias estaban ajustadas a un entorno fijo.",
-     "simple": "Sin que nadie lo programe, la simulación termina premiando la regla de «coopero si cooperas, te castigo si me traicionas».",
+     "simple": "Desde poblaciones totalmente aleatorias, el algoritmo genético desarrolló en pocas generaciones estrategias que se parecen mucho a ojo por ojo: cooperan si el otro coopera y castigan la traición. En algunos casos, las estrategias evolucionadas incluso superaron a ojo por ojo en ese entorno, porque aprendían a explotar a las estrategias débiles del entorno y a cooperar con las recíprocas. Esto no es generalizable: esas estrategias estaban ajustadas a un entorno fijo. En resumen: Sin que nadie lo programe, la simulación termina premiando la regla de «coopero si cooperas, te castigo si me traicionas».",
      "lesson": "La reciprocidad es una solución que la adaptación encuentra sola; ganarle requiere especializarse en un entorno concreto.",
      "life": "Las prácticas recíprocas surgen solas en equipos estables. Las estrategias ultraespecializadas funcionan solo mientras el entorno no cambie.",
      "crossRef": "Superforecasting: lo que funciona en un entorno puede fallar en otro."
     },
     {
      "title": "Con dos padres se aprende más rápido",
-     "story": "Axelrod comparó la reproducción sexual (los hijos combinan genes de dos padres) con la asexual (los hijos copian a un solo padre con mutaciones). La sexual produjo estrategias de alto puntaje más rápido: combinar partes buenas de dos estrategias exitosas explora mejor que copiar una sola. En biología, la reproducción sexual tiene costos; en la computación, casi ninguno.",
-     "simple": "Mezclar ideas buenas de dos fuentes encuentra soluciones más rápido que mejorar una sola.",
+     "simple": "Axelrod comparó la reproducción sexual (los hijos combinan genes de dos padres) con la asexual (los hijos copian a un solo padre con mutaciones). La sexual produjo estrategias de alto puntaje más rápido: combinar partes buenas de dos estrategias exitosas explora mejor que copiar una sola. En biología, la reproducción sexual tiene costos; en la computación, casi ninguno. En resumen: Mezclar ideas buenas de dos fuentes encuentra soluciones más rápido que mejorar una sola.",
      "lesson": "La recombinación de soluciones exitosas acelera la adaptación.",
      "life": "Fomenta que los equipos combinen prácticas que funcionan en otros equipos. Copiar una sola fuente limita la mejora.",
      "crossRef": "Supercommunicators: diversidad de perspectivas."
     },
     {
      "title": "El camino depende de los primeros pasos",
-     "story": "Algunos genes casi nunca se usan, porque las historias que activan rara vez ocurren. Si toda la población desciende de pocos individuos, esos genes quedan fijados por casualidad. Repitiendo la simulación, Axelrod vio que poblaciones distintas fijaban genes distintos: los compromisos tempranos condicionan la evolución posterior. Parte de lo que evoluciona es arbitrario, pero lo que no es arbitrario es mantenerlo constante, porque otras partes se adaptan a eso.",
-     "simple": "Lo que se decide al principio por casualidad puede quedarse para siempre, y el resto se acomoda a eso.",
+     "simple": "Algunos genes casi nunca se usan, porque las historias que activan rara vez ocurren. Si toda la población desciende de pocos individuos, esos genes quedan fijados por casualidad. Repitiendo la simulación, Axelrod vio que poblaciones distintas fijaban genes distintos: los compromisos tempranos condicionan la evolución posterior. Parte de lo que evoluciona es arbitrario, pero lo que no es arbitrario es mantenerlo constante, porque otras partes se adaptan a eso. En resumen: Lo que se decide al principio por casualidad puede quedarse para siempre, y el resto se acomoda a eso.",
      "lesson": "La evolución no es puramente óptima: depende de la historia.",
      "life": "Las convenciones que tu equipo adopta al inicio (nombres, herramientas, formatos) quedan fijadas. Elige con cuidado al principio.",
      "crossRef": "Strategy of Conflict: puntos focales y convenciones."
     },
     {
      "title": "Cuando el entorno es la propia población",
-     "story": "Axelrod también hizo que cada estrategia jugara contra las demás de la población, no contra un entorno fijo. Al principio, las estrategias traicioneras proliferaron porque explotaban a las ingenuas, y la cooperación cayó. Pero cuando quedaron pocas víctimas, las estrategias recíprocas, que cooperan entre sí, empezaron a ganar, y la cooperación volvió y se estabilizó.",
-     "simple": "Al principio ganan los aprovechados, pero cuando se acaban los ingenuos, ganan los que cooperan entre ellos.",
+     "simple": "Axelrod también hizo que cada estrategia jugara contra las demás de la población, no contra un entorno fijo. Al principio, las estrategias traicioneras proliferaron porque explotaban a las ingenuas, y la cooperación cayó. Pero cuando quedaron pocas víctimas, las estrategias recíprocas, que cooperan entre sí, empezaron a ganar, y la cooperación volvió y se estabilizó. En resumen: Al principio ganan los aprovechados, pero cuando se acaban los ingenuos, ganan los que cooperan entre ellos.",
      "lesson": "La cooperación recíproca puede emerger incluso tras una fase inicial dominada por la traición.",
      "life": "En un equipo nuevo, quizá al principio ganen los que se aprovechan. Proteger a los cooperadores para que se encuentren entre ellos acelera el cambio.",
      "crossRef": "Evolution of Cooperation, cap. 3: grupos de cooperadores que invaden."
@@ -246,24 +236,21 @@
    "ideas": [
     {
      "title": "Los dos gigantes dormidos",
-     "story": "Axelrod recuerda un cuento infantil: un niño encuentra a dos gigantes dormidos y golpea a uno en la cabeza. El gigante cree que lo golpeó el otro, empiezan a pelear y el niño pasa sin problema. La historia ilustra su preocupación desde la crisis de los misiles de 1962: los errores de percepción o de ejecución pueden desatar conflictos graves entre quienes no querían pelear.",
-     "simple": "Dos que no quieren pelear pueden terminar peleando por un malentendido.",
+     "simple": "Axelrod recuerda un cuento infantil: un niño encuentra a dos gigantes dormidos y golpea a uno en la cabeza. El gigante cree que lo golpeó el otro, empiezan a pelear y el niño pasa sin problema. La historia ilustra su preocupación desde la crisis de los misiles de 1962: los errores de percepción o de ejecución pueden desatar conflictos graves entre quienes no querían pelear. En resumen: Dos que no quieren pelear pueden terminar peleando por un malentendido.",
      "lesson": "Los errores de percepción son una causa importante de conflicto.",
      "life": "Antes de reaccionar a algo que parece un ataque de otra área, verifica qué pasó. Muchos conflictos empiezan por malentendidos.",
      "crossRef": "Supercommunicators: interpretar bien lo que el otro quiso decir."
     },
     {
      "title": "Ojo por ojo con ruido: ecos de represalia",
-     "story": "Ojo por ojo funciona muy bien sin errores. Con ruido, un solo error provoca un eco: A traiciona por error, B responde traicionando, A responde a eso, y así alternan represalias indefinidamente. Si hay otro error, pueden caer en traición mutua permanente. Entre dos jugadores de ojo por ojo, la cooperación se pierde rápidamente aunque ninguno quiera traicionar.",
-     "simple": "Si siempre devuelves el golpe, un solo error puede iniciar una pelea sin fin.",
+     "simple": "Ojo por ojo funciona muy bien sin errores. Con ruido, un solo error provoca un eco: A traiciona por error, B responde traicionando, A responde a eso, y así alternan represalias indefinidamente. Si hay otro error, pueden caer en traición mutua permanente. Entre dos jugadores de ojo por ojo, la cooperación se pierde rápidamente aunque ninguno quiera traicionar. En resumen: Si siempre devuelves el golpe, un solo error puede iniciar una pelea sin fin.",
      "lesson": "La reciprocidad estricta es frágil cuando hay errores.",
      "life": "Si tu regla con otros equipos es «si fallan, fallamos», un error accidental puede arruinar la relación. Agrega mecanismos para recuperar la cooperación.",
      "crossRef": "Evolution of Cooperation, cap. 2: los ecos de ojo por ojo."
     },
     {
      "title": "Generosidad y contrición",
-     "story": "La literatura proponía dos arreglos. La generosidad: a veces cooperar aunque el otro haya traicionado, para romper el eco. La contrición: si mi error provocó su represalia, no la devuelvo. Axelrod y Wu probaron ambas en un entorno ruidoso con muchas estrategias. Las versiones generosa y contrita de ojo por ojo funcionaron muy bien; la contrita fue especialmente robusta, porque solo perdona cuando sabe que el error fue suyo y por eso no es explotable.",
-     "simple": "Perdona de vez en cuando, y si el error fue tuyo, acepta el reclamo sin contraatacar.",
+     "simple": "La literatura proponía dos arreglos. La generosidad: a veces cooperar aunque el otro haya traicionado, para romper el eco. La contrición: si mi error provocó su represalia, no la devuelvo. Axelrod y Wu probaron ambas en un entorno ruidoso con muchas estrategias. Las versiones generosa y contrita de ojo por ojo funcionaron muy bien; la contrita fue especialmente robusta, porque solo perdona cuando sabe que el error fue suyo y por eso no es explotable. En resumen: Perdona de vez en cuando, y si el error fue tuyo, acepta el reclamo sin contraatacar.",
      "lesson": "Generosidad y contrición mantienen la cooperación con ruido sin volverse ingenuas.",
      "life": "Si te equivocaste con otro equipo y te reclaman con dureza, no te defiendas atacando: reconoce el error y vuelve a cooperar.",
      "crossRef": "Never Split the Difference: reconocer y desactivar.",
@@ -301,16 +288,14 @@
     },
     {
      "title": "Pavlov: aprender de la recompensa y el castigo",
-     "story": "Pavlov, o «gana-quédate, pierde-cambia», sigue haciendo lo mismo si le fue bien y cambia si le fue mal. Entre dos Pavlov, un error se corrige en dos turnos. Había sido propuesta como mejor que ojo por ojo con ruido. Pero en el entorno variado de Axelrod y Wu, las versiones generosa y contrita de ojo por ojo le ganaron, porque Pavlov se deja explotar: contra un traidor permanente, alterna entre cooperar y traicionar.",
-     "simple": "Cambiar solo cuando te va mal funciona entre iguales, pero un aprovechado te sigue sacando ventaja.",
+     "simple": "Pavlov, o «gana-quédate, pierde-cambia», sigue haciendo lo mismo si le fue bien y cambia si le fue mal. Entre dos Pavlov, un error se corrige en dos turnos. Había sido propuesta como mejor que ojo por ojo con ruido. Pero en el entorno variado de Axelrod y Wu, las versiones generosa y contrita de ojo por ojo le ganaron, porque Pavlov se deja explotar: contra un traidor permanente, alterna entre cooperar y traicionar. En resumen: Cambiar solo cuando te va mal funciona entre iguales, pero un aprovechado te sigue sacando ventaja.",
      "lesson": "Una estrategia que funciona entre iguales puede fallar contra explotadores.",
      "life": "Las reglas de ajuste del equipo deben funcionar también con colaboradores que se aprovechan, no solo con los cooperadores.",
      "crossRef": "Behavioral Game Theory: aprendizaje por refuerzo."
     },
     {
      "title": "La generosidad tiene un punto óptimo",
-     "story": "Axelrod señala que la generosidad conviene cuando el ruido es bajo, de alrededor de 1% o menos. Demasiada generosidad invita a la explotación; muy poca no rompe los ecos. Las estrategias que combinaban explotación con perdón excesivo funcionaron peor que las que combinaban reciprocidad con generosidad o contrición. La conclusión práctica: ojo por ojo generoso probablemente sea eficaz.",
-     "simple": "Perdona lo suficiente para salir de los malentendidos, pero no tanto que te tomen por ingenuo.",
+     "simple": "Axelrod señala que la generosidad conviene cuando el ruido es bajo, de alrededor de 1% o menos. Demasiada generosidad invita a la explotación; muy poca no rompe los ecos. Las estrategias que combinaban explotación con perdón excesivo funcionaron peor que las que combinaban reciprocidad con generosidad o contrición. La conclusión práctica: ojo por ojo generoso probablemente sea eficaz. En resumen: Perdona lo suficiente para salir de los malentendidos, pero no tanto que te tomen por ingenuo.",
      "lesson": "La cantidad correcta de perdón depende de cuánto ruido hay.",
      "life": "Con un equipo nuevo o a distancia (más ruido), sé algo más generoso. Con quien ya demostró aprovecharse, menos."
     }
@@ -385,32 +370,28 @@
    "ideas": [
     {
      "title": "El soldado sajón que pidió disculpas",
-     "story": "Axelrod parte de una anécdota de las trincheras de la Primera Guerra Mundial. Un oficial británico tomaba té con su compañía cuando una salva alemana cayó cerca. Los británicos se prepararon para responder, pero un valiente sajón se asomó al parapeto y gritó que lo sentían mucho, que esperaban que nadie estuviera herido, que no era culpa de ellos sino de la maldita artillería prusiana. El sistema de «vivir y dejar vivir» había desarrollado un componente ético: había una norma, y su violación exigía una disculpa.",
-     "simple": "Hasta en la guerra se formaron reglas informales, y quien las rompía sentía que debía pedir perdón.",
+     "simple": "Axelrod parte de una anécdota de las trincheras de la Primera Guerra Mundial. Un oficial británico tomaba té con su compañía cuando una salva alemana cayó cerca. Los británicos se prepararon para responder, pero un valiente sajón se asomó al parapeto y gritó que lo sentían mucho, que esperaban que nadie estuviera herido, que no era culpa de ellos sino de la maldita artillería prusiana. El sistema de «vivir y dejar vivir» había desarrollado un componente ético: había una norma, y su violación exigía una disculpa. En resumen: Hasta en la guerra se formaron reglas informales, y quien las rompía sentía que debía pedir perdón.",
      "lesson": "La cooperación repetida puede convertirse en norma con contenido moral.",
      "life": "Las normas informales de tu equipo («no se cambian prioridades sin avisar») tienen peso moral. Romperlas exige disculpa, aunque no estén escritas.",
      "crossRef": "Evolution of Cooperation, cap. 4: vivir y dejar vivir en las trincheras."
     },
     {
      "title": "El juego de normas",
-     "story": "Cada agente tiene la oportunidad de romper una norma, lo que le da un beneficio y causa un pequeño daño a todos los demás. Cada uno tiene una probabilidad de ser visto. Quien ve una infracción puede castigarla, lo que cuesta al castigador y duele mucho al castigado. La audacia y la venganza de cada agente evolucionan según su éxito. Resultado: al principio, la venganza reduce la audacia; pero como castigar cuesta, la venganza disminuye, y luego la audacia vuelve a crecer. La norma colapsa.",
-     "simple": "Si castigar cuesta y nadie te obliga a hacerlo, con el tiempo nadie castiga y todos rompen la regla.",
+     "simple": "Cada agente tiene la oportunidad de romper una norma, lo que le da un beneficio y causa un pequeño daño a todos los demás. Cada uno tiene una probabilidad de ser visto. Quien ve una infracción puede castigarla, lo que cuesta al castigador y duele mucho al castigado. La audacia y la venganza de cada agente evolucionan según su éxito. Resultado: al principio, la venganza reduce la audacia; pero como castigar cuesta, la venganza disminuye, y luego la audacia vuelve a crecer. La norma colapsa. En resumen: Si castigar cuesta y nadie te obliga a hacerlo, con el tiempo nadie castiga y todos rompen la regla.",
      "lesson": "Las normas sostenidas solo por castigo voluntario son inestables, porque castigar es un bien público.",
      "life": "Si dar retroalimentación negativa al equipo te cuesta y nadie te exige darla, terminarás evitándola, y la calidad caerá.",
      "crossRef": "Logic of Collective Action: el castigo como bien colectivo."
     },
     {
      "title": "Las metanormas",
-     "story": "Axelrod añade una regla: quien ve que alguien no castigó una infracción puede castigarlo. Ahora no castigar tiene un costo. Con metanormas, la venganza se mantiene alta, la audacia baja y la norma se sostiene en la simulación. Axelrod da ejemplos históricos: en algunos lugares, quien no participaba en ciertos castigos colectivos era tratado como cómplice; en el Senado de Estados Unidos, quien no rechazaba a los que violaban normas de cortesía era mal visto. Advierte que la evidencia sobre las metanormas sigue siendo especulativa.",
-     "simple": "Si también se reprocha a quien no reprocha, todos tienen motivo para hacer cumplir la regla.",
+     "simple": "Axelrod añade una regla: quien ve que alguien no castigó una infracción puede castigarlo. Ahora no castigar tiene un costo. Con metanormas, la venganza se mantiene alta, la audacia baja y la norma se sostiene en la simulación. Axelrod da ejemplos históricos: en algunos lugares, quien no participaba en ciertos castigos colectivos era tratado como cómplice; en el Senado de Estados Unidos, quien no rechazaba a los que violaban normas de cortesía era mal visto. Advierte que la evidencia sobre las metanormas sigue siendo especulativa. En resumen: Si también se reprocha a quien no reprocha, todos tienen motivo para hacer cumplir la regla.",
      "lesson": "Castigar la falta de castigo estabiliza las normas.",
      "life": "Como líder, reconoce a quienes señalan problemas y pide cuentas a quienes los ven y callan. Así la norma se sostiene sin que todo dependa de ti.",
      "crossRef": "Five Dysfunctions: evitar la rendición de cuentas entre pares."
     },
     {
      "title": "Otros mecanismos que sostienen normas",
-     "story": "Axelrod revisa ocho mecanismos además de las metanormas. Dominancia: los poderosos imponen normas que les convienen. Interiorización: la gente siente culpa al romperlas. Disuasión: la amenaza de castigo creíble. Prueba social: hacer lo que hacen los demás. Pertenencia a grupos: los grupos castigan a sus miembros. Ley: el Estado formaliza la norma. Reputación: romper la norma daña cómo te ven. Y la propia metanorma. Muchas normas se sostienen por varios mecanismos a la vez.",
-     "simple": "Las reglas se mantienen por culpa, por miedo, por imitación, por pertenencia, por ley o por reputación.",
+     "simple": "Axelrod revisa ocho mecanismos además de las metanormas. Dominancia: los poderosos imponen normas que les convienen. Interiorización: la gente siente culpa al romperlas. Disuasión: la amenaza de castigo creíble. Prueba social: hacer lo que hacen los demás. Pertenencia a grupos: los grupos castigan a sus miembros. Ley: el Estado formaliza la norma. Reputación: romper la norma daña cómo te ven. Y la propia metanorma. Muchas normas se sostienen por varios mecanismos a la vez. En resumen: Las reglas se mantienen por culpa, por miedo, por imitación, por pertenencia, por ley o por reputación.",
      "lesson": "Una norma robusta se apoya en varios mecanismos a la vez.",
      "life": "Para que una práctica del equipo se mantenga, combina varios apoyos: explícala (interiorización), modélala tú (prueba social), inclúyela en las revisiones (reputación) y en el proceso (ley).",
      "crossRef": "Influence, cap. 4: prueba social.",
@@ -463,8 +444,7 @@
     },
     {
      "title": "Normas, duelos y linchamientos",
-     "story": "Axelrod analiza normas que surgieron y desaparecieron: el duelo entre caballeros, que se sostuvo por reputación y metanormas (quien no retaba era despreciado) hasta que perdió apoyo; la práctica de linchar en el sur de Estados Unidos, sostenida por normas de grupo hasta que la presión externa y la ley la rompieron. Las normas no siempre son buenas; el mismo mecanismo que sostiene la cooperación puede sostener prácticas dañinas.",
-     "simple": "Los mecanismos que sostienen las buenas costumbres también pueden sostener las malas.",
+     "simple": "Axelrod analiza normas que surgieron y desaparecieron: el duelo entre caballeros, que se sostuvo por reputación y metanormas (quien no retaba era despreciado) hasta que perdió apoyo; la práctica de linchar en el sur de Estados Unidos, sostenida por normas de grupo hasta que la presión externa y la ley la rompieron. Las normas no siempre son buenas; el mismo mecanismo que sostiene la cooperación puede sostener prácticas dañinas. En resumen: Los mecanismos que sostienen las buenas costumbres también pueden sostener las malas.",
      "lesson": "Las normas son herramientas neutrales: pueden sostener cooperación o injusticia.",
      "life": "Revisa las normas informales de tu equipo: algunas pueden sostener malas prácticas (no cuestionar al jefe, quedarse hasta tarde por apariencia)."
     }
@@ -544,16 +524,14 @@
    "ideas": [
     {
      "title": "La política minimiza la rareza de los compañeros",
-     "story": "Axelrod recuerda su tesis doctoral sobre coaliciones en democracias parlamentarias: los partidos de ideologías distintas a veces deben gobernar juntos, pero buscan los socios que causen la menor tensión. «La política minimiza la rareza de los compañeros de cama». Esta idea contradecía la teoría dominante, que predecía coaliciones mínimas ganadoras sin importar la ideología. Las coaliciones conectadas (de partidos contiguos en la ideología) predecían mejor la realidad.",
-     "simple": "La gente se alía con quienes menos le incomoda estar, no solo con quien le da la mayoría.",
+     "simple": "Axelrod recuerda su tesis doctoral sobre coaliciones en democracias parlamentarias: los partidos de ideologías distintas a veces deben gobernar juntos, pero buscan los socios que causen la menor tensión. «La política minimiza la rareza de los compañeros de cama». Esta idea contradecía la teoría dominante, que predecía coaliciones mínimas ganadoras sin importar la ideología. Las coaliciones conectadas (de partidos contiguos en la ideología) predecían mejor la realidad. En resumen: La gente se alía con quienes menos le incomoda estar, no solo con quien le da la mayoría.",
      "lesson": "Las afinidades entre actores explican las alianzas mejor que el puro cálculo de poder.",
      "life": "Para formar un equipo de trabajo entre áreas, no basta con tener los votos: busca la combinación que genere menos fricción.",
      "crossRef": "Dictator's Handbook: coaliciones ganadoras."
     },
     {
      "title": "El paisaje de la agregación",
-     "story": "La teoría imagina todas las configuraciones posibles de alianzas como un paisaje con valles y colinas. La altura es la frustración total del sistema. Desde cualquier punto de partida, los actores se mueven hacia abajo, cada uno cambiando de bando cuando eso reduce su frustración, hasta llegar a un valle. Puede haber varios valles: dónde termina el sistema depende de dónde empieza. Con dos bandos, el número de configuraciones es finito y se pueden calcular todos los mínimos.",
-     "simple": "Los actores se van acomodando hasta llegar a una posición donde nadie quiere cambiarse de bando.",
+     "simple": "La teoría imagina todas las configuraciones posibles de alianzas como un paisaje con valles y colinas. La altura es la frustración total del sistema. Desde cualquier punto de partida, los actores se mueven hacia abajo, cada uno cambiando de bando cuando eso reduce su frustración, hasta llegar a un valle. Puede haber varios valles: dónde termina el sistema depende de dónde empieza. Con dos bandos, el número de configuraciones es finito y se pueden calcular todos los mínimos. En resumen: Los actores se van acomodando hasta llegar a una posición donde nadie quiere cambiarse de bando.",
      "lesson": "Las alianzas estables son mínimos de tensión; puede haber más de una.",
      "life": "Cuando un conflicto en la empresa se polariza, pregunta cuáles son los «valles» posibles. Si hay más de uno, el punto de partida (quién se mueve primero) importa.",
      "diagram": {
@@ -583,24 +561,21 @@
     },
     {
      "title": "Predecir la Segunda Guerra Mundial con datos de 1936",
-     "story": "Axelrod y Bennett midieron las propensiones entre diecisiete países europeos usando cinco factores: religión, conflictos territoriales, etnia, tipo de gobierno e historia de guerras. Ponderaron por tamaño (poder) de cada país. El análisis dio dos configuraciones estables. La principal coincide con las alianzas reales de la guerra, con solo dos errores: Polonia y Portugal. Además, cuanto más cerca del inicio de la guerra se tomaban los datos, mejor era la predicción.",
-     "simple": "Con datos de afinidades entre países, la teoría predijo los bandos de la guerra con solo dos errores en diecisiete países.",
+     "simple": "Axelrod y Bennett midieron las propensiones entre diecisiete países europeos usando cinco factores: religión, conflictos territoriales, etnia, tipo de gobierno e historia de guerras. Ponderaron por tamaño (poder) de cada país. El análisis dio dos configuraciones estables. La principal coincide con las alianzas reales de la guerra, con solo dos errores: Polonia y Portugal. Además, cuanto más cerca del inicio de la guerra se tomaban los datos, mejor era la predicción. En resumen: Con datos de afinidades entre países, la teoría predijo los bandos de la guerra con solo dos errores en diecisiete países.",
      "lesson": "Las propensiones entre pares, ponderadas por poder, predicen bien las alianzas reales.",
      "life": "Si mapeas las afinidades y tensiones entre las personas clave de un proyecto, puedes anticipar cómo se agruparán ante una decisión polémica.",
      "crossRef": "Superforecasting: modelos simples que predicen bien."
     },
     {
      "title": "Los errores también enseñan",
-     "story": "Los dos errores tienen explicación. Polonia estaba entre Alemania y la Unión Soviética, ambos con propensiones negativas hacia ella; su posición no era cómoda en ningún bando. Portugal tenía afinidad católica con el bando del Eje, pero su vieja alianza con el Reino Unido pesó más en la realidad. Los factores que el modelo no incluye (como los tratados históricos) explican los fallos.",
-     "simple": "Cuando el modelo falla, el fallo señala algo importante que dejaste fuera.",
+     "simple": "Los dos errores tienen explicación. Polonia estaba entre Alemania y la Unión Soviética, ambos con propensiones negativas hacia ella; su posición no era cómoda en ningún bando. Portugal tenía afinidad católica con el bando del Eje, pero su vieja alianza con el Reino Unido pesó más en la realidad. Los factores que el modelo no incluye (como los tratados históricos) explican los fallos. En resumen: Cuando el modelo falla, el fallo señala algo importante que dejaste fuera.",
      "lesson": "Los errores de un modelo simple señalan factores omitidos.",
      "life": "Cuando una predicción sobre tu equipo falla, pregunta qué factor no consideraste. Ahí suele estar la lección más valiosa.",
      "crossRef": "Thinking in Bets: aprender de los resultados."
     },
     {
      "title": "Una teoría general de alineamientos",
-     "story": "Axelrod señala que la teoría puede aplicarse a muchas situaciones: coaliciones parlamentarias, alianzas empresariales, bandos en un conflicto social, incluso la formación de grupos en una organización. Lo que se necesita es medir propensiones entre pares y el tamaño de cada actor. El capítulo siguiente la aplica a las empresas que formaban alianzas para fijar estándares de Unix.",
-     "simple": "Sirve para cualquier situación donde muchos deben elegir de qué lado estar.",
+     "simple": "Axelrod señala que la teoría puede aplicarse a muchas situaciones: coaliciones parlamentarias, alianzas empresariales, bandos en un conflicto social, incluso la formación de grupos en una organización. Lo que se necesita es medir propensiones entre pares y el tamaño de cada actor. El capítulo siguiente la aplica a las empresas que formaban alianzas para fijar estándares de Unix. En resumen: Sirve para cualquier situación donde muchos deben elegir de qué lado estar.",
      "lesson": "La misma lógica de minimizar la frustración explica alianzas en política, negocios y organizaciones.",
      "life": "Usa un mapa de afinidades antes de proponer una coalición interna para un cambio importante.",
      "crossRef": "Power (Pfeffer): construir coaliciones."
@@ -680,23 +655,20 @@
    "ideas": [
     {
      "title": "La guerra de Unix de 1988",
-     "story": "AT&T, dueña de Unix System V, se asoció con Sun Microsystems para desarrollar una versión unificada. Los competidores temieron que AT&T y Sun controlaran el estándar y, en mayo de 1988, formaron la Open Software Foundation para desarrollar un Unix que no dependiera de la tecnología de AT&T. AT&T respondió formando Unix International. Durante cinco años, ambas alianzas compitieron por la adopción de los compradores, hasta que Unix International se disolvió en 1993. No hubo superposición entre los nueve miembros plenos de una y los diez de la otra.",
-     "simple": "Cuando dos empresas grandes se juntaron para controlar el estándar, las demás se unieron contra ellas.",
+     "simple": "AT&T, dueña de Unix System V, se asoció con Sun Microsystems para desarrollar una versión unificada. Los competidores temieron que AT&T y Sun controlaran el estándar y, en mayo de 1988, formaron la Open Software Foundation para desarrollar un Unix que no dependiera de la tecnología de AT&T. AT&T respondió formando Unix International. Durante cinco años, ambas alianzas compitieron por la adopción de los compradores, hasta que Unix International se disolvió en 1993. No hubo superposición entre los nueve miembros plenos de una y los diez de la otra. En resumen: Cuando dos empresas grandes se juntaron para controlar el estándar, las demás se unieron contra ellas.",
      "lesson": "Una alianza para fijar un estándar provoca alianzas rivales cuando los demás temen quedar en desventaja.",
      "life": "Si dos equipos fuertes imponen una herramienta común, los demás pueden formar un bloque con otra herramienta. Incluye a los afectados desde el inicio."
     },
     {
      "title": "Tamaño contra rivalidad",
-     "story": "El modelo supone que cada empresa calcula su utilidad para cada alianza sumando el tamaño de los aliados y restando el tamaño de los rivales, con más peso para los rivales cercanos. Los autores clasificaron a las nueve empresas: cuatro especialistas en estaciones de trabajo y cinco generalistas. Su supuesto contradice la idea de que los rivales cercanos coluden para monopolizar: esperan que eso ocurra solo cuando hay pocas empresas capaces y poca incertidumbre sobre el estándar.",
-     "simple": "Quieres estar con muchos, pero no con tu competidor directo.",
+     "simple": "El modelo supone que cada empresa calcula su utilidad para cada alianza sumando el tamaño de los aliados y restando el tamaño de los rivales, con más peso para los rivales cercanos. Los autores clasificaron a las nueve empresas: cuatro especialistas en estaciones de trabajo y cinco generalistas. Su supuesto contradice la idea de que los rivales cercanos coluden para monopolizar: esperan que eso ocurra solo cuando hay pocas empresas capaces y poca incertidumbre sobre el estándar. En resumen: Quieres estar con muchos, pero no con tu competidor directo.",
      "lesson": "Las alianzas reflejan la tensión entre efectos de red y competencia directa.",
      "life": "Al proponer una plataforma común en la empresa, los equipos que compiten por el mismo presupuesto pueden preferir plataformas distintas. Considera esa rivalidad.",
      "crossRef": "Art of Strategy, cap. 13: coordinación y estándares."
     },
     {
      "title": "Ocho de nueve",
-     "story": "El análisis dio dos configuraciones de equilibrio. La primera asignó correctamente a ocho de las nueve empresas; solo IBM quedó en el bando equivocado, y era una parte pequeña del mercado de estaciones de trabajo. Ponderado por tamaño, el modelo acertó el 97% del mercado. La probabilidad de acertar tanto por azar era de alrededor de 2%. La misma teoría que predijo la Segunda Guerra Mundial predijo una alianza comercial.",
-     "simple": "Con solo dos supuestos simples, el modelo acertó casi todas las alianzas reales.",
+     "simple": "El análisis dio dos configuraciones de equilibrio. La primera asignó correctamente a ocho de las nueve empresas; solo IBM quedó en el bando equivocado, y era una parte pequeña del mercado de estaciones de trabajo. Ponderado por tamaño, el modelo acertó el 97% del mercado. La probabilidad de acertar tanto por azar era de alrededor de 2%. La misma teoría que predijo la Segunda Guerra Mundial predijo una alianza comercial. En resumen: Con solo dos supuestos simples, el modelo acertó casi todas las alianzas reales.",
      "lesson": "Modelos simples de minimización de tensión predicen alianzas en contextos muy distintos.",
      "life": "Antes de una decisión que divida a la organización, estima quién preferirá cada opción según tamaño de beneficio y rivalidad. Te ayudará a prever los bloques.",
      "diagram": {
@@ -732,8 +704,7 @@
     },
     {
      "title": "Colaborar para competir",
-     "story": "Las alianzas de estándares son un ejemplo de la idea central del libro: colaboración al servicio de la competencia. Las empresas cooperan dentro de su alianza para que su estándar gane, mientras compiten contra la otra alianza y, dentro de la suya, siguen compitiendo en productos. Axelrod subraya que la teoría del paisaje no requiere suponer que los actores calculan todo: basta con que cada uno se mueva hacia el bando que le resulta menos incómodo.",
-     "simple": "Las empresas se juntan para ganarle a otro grupo, y aun así siguen compitiendo entre ellas.",
+     "simple": "Las alianzas de estándares son un ejemplo de la idea central del libro: colaboración al servicio de la competencia. Las empresas cooperan dentro de su alianza para que su estándar gane, mientras compiten contra la otra alianza y, dentro de la suya, siguen compitiendo en productos. Axelrod subraya que la teoría del paisaje no requiere suponer que los actores calculan todo: basta con que cada uno se mueva hacia el bando que le resulta menos incómodo. En resumen: Las empresas se juntan para ganarle a otro grupo, y aun así siguen compitiendo entre ellas.",
      "lesson": "La cooperación y la competencia conviven en distintos niveles.",
      "life": "Tu equipo puede cooperar con otro para lograr un objetivo común de la empresa y, a la vez, competir por recursos. Haz explícitos ambos niveles.",
      "crossRef": "Games of Strategy: cooperación y competencia."
@@ -808,32 +779,28 @@
    "ideas": [
     {
      "title": "Paga o atente a las consecuencias",
-     "story": "En el modelo, un actor activo elige a quién exigir tributo, prefiriendo objetivos vulnerables: los que pagarían en lugar de pelear. El objetivo compara el costo de pagar (250 de riqueza o lo que tenga) con el costo de pelear, que depende de la riqueza del atacante. Si la pelea es más costosa, paga. Las peleas destruyen riqueza en ambos lados en proporción a la riqueza del otro. Así, la amenaza crea transferencias de riqueza sin necesidad de violencia, siempre que sea creíble.",
-     "simple": "El fuerte le pide al débil que pague; el débil paga si pelear le saldría más caro.",
+     "simple": "En el modelo, un actor activo elige a quién exigir tributo, prefiriendo objetivos vulnerables: los que pagarían en lugar de pelear. El objetivo compara el costo de pagar (250 de riqueza o lo que tenga) con el costo de pelear, que depende de la riqueza del atacante. Si la pelea es más costosa, paga. Las peleas destruyen riqueza en ambos lados en proporción a la riqueza del otro. Así, la amenaza crea transferencias de riqueza sin necesidad de violencia, siempre que sea creíble. En resumen: El fuerte le pide al débil que pague; el débil paga si pelear le saldría más caro.",
      "lesson": "Las amenazas creíbles transfieren recursos sin conflicto abierto.",
      "life": "Dentro de una organización, las áreas con más poder obtienen recursos de las demás sin pelear, solo porque resistirse costaría más.",
      "crossRef": "48 Laws of Power y Dictator's Handbook: poder y tributo."
     },
     {
      "title": "Los compromisos crean grupos",
-     "story": "La clave del modelo son los compromisos. Cuando A paga a B, ambos aumentan su compromiso mutuo: el que paga queda bajo la protección del que cobra. Cuando pelean del mismo lado, también. Cuando dos actores pelean, sus vecinos se unen al bando con el que tienen más compromiso, aportando recursos en proporción a ese compromiso. Con el tiempo, se forman grupos de actores muy comprometidos entre sí, sin compromisos con los de otros grupos.",
-     "simple": "Quienes pagan y cobran, y quienes pelean juntos, terminan siendo un mismo bloque.",
+     "simple": "La clave del modelo son los compromisos. Cuando A paga a B, ambos aumentan su compromiso mutuo: el que paga queda bajo la protección del que cobra. Cuando pelean del mismo lado, también. Cuando dos actores pelean, sus vecinos se unen al bando con el que tienen más compromiso, aportando recursos en proporción a ese compromiso. Con el tiempo, se forman grupos de actores muy comprometidos entre sí, sin compromisos con los de otros grupos. En resumen: Quienes pagan y cobran, y quienes pelean juntos, terminan siendo un mismo bloque.",
      "lesson": "La historia compartida de pagos y luchas genera compromisos que forman grupos.",
      "life": "Los equipos que pasan crisis juntos o que dependen uno del otro desarrollan lealtad. Puedes usar proyectos compartidos para unir áreas separadas.",
      "crossRef": "Five Dysfunctions: la confianza construida en la experiencia compartida."
     },
     {
      "title": "Los grupos se comportan como Estados",
-     "story": "Axelrod comprueba que los grupos emergentes cumplen criterios de un actor político independiente: actúan en conjunto frente a otros, los miembros pagan tributo al actor dominante y luchan juntos contra los de fuera, y hay una jerarquía en la que el actor más rico domina. En una población, a los veinticinco años de cierto momento ya había dos grupos claramente separados, sin compromisos entre ellos. Es un ejemplo de cómo emerge un actor de nivel superior.",
-     "simple": "Sin que nadie lo diseñe, aparecen bloques con jefe, miembros y enemigos, como pequeños países.",
+     "simple": "Axelrod comprueba que los grupos emergentes cumplen criterios de un actor político independiente: actúan en conjunto frente a otros, los miembros pagan tributo al actor dominante y luchan juntos contra los de fuera, y hay una jerarquía en la que el actor más rico domina. En una población, a los veinticinco años de cierto momento ya había dos grupos claramente separados, sin compromisos entre ellos. Es un ejemplo de cómo emerge un actor de nivel superior. En resumen: Sin que nadie lo diseñe, aparecen bloques con jefe, miembros y enemigos, como pequeños países.",
      "lesson": "Las estructuras políticas pueden emerger de interacciones locales sin diseño central.",
      "life": "Las estructuras informales de tu empresa (quién responde a quién realmente) pueden diferir del organigrama. Obsérvalas para entender cómo se decide.",
      "crossRef": "Power (Pfeffer): poder informal."
     },
     {
      "title": "Guerras civiles y sobreextensión imperial",
-     "story": "Las simulaciones muestran fenómenos históricos. Puede haber guerras civiles: un actor activo encuentra un objetivo rentable dentro de su propio grupo, y el objetivo prefiere pelear a pagar. También hay «sobreextensión imperial»: cerca del final de una corrida de 1.000 años, los tres actores más ricos cayeron de golpe, sobre todo el mayor, porque sus compromisos lo arrastraron a peleas costosas en defensa de otros. Hasta el actor más fuerte puede caer por sus obligaciones.",
-     "simple": "Los grupos también se pelean por dentro, y el más grande puede hundirse por defender a demasiados.",
+     "simple": "Las simulaciones muestran fenómenos históricos. Puede haber guerras civiles: un actor activo encuentra un objetivo rentable dentro de su propio grupo, y el objetivo prefiere pelear a pagar. También hay «sobreextensión imperial»: cerca del final de una corrida de 1.000 años, los tres actores más ricos cayeron de golpe, sobre todo el mayor, porque sus compromisos lo arrastraron a peleas costosas en defensa de otros. Hasta el actor más fuerte puede caer por sus obligaciones. En resumen: Los grupos también se pelean por dentro, y el más grande puede hundirse por defender a demasiados.",
      "lesson": "Los compromisos que dan fuerza también crean vulnerabilidades: guerras internas y sobreextensión.",
      "life": "Si tu equipo se compromete a apoyar a demasiadas áreas, puede quedar agotado. Elige los compromisos que puedes sostener.",
      "crossRef": "Good Strategy Bad Strategy: concentrar en lugar de dispersar.",
@@ -871,8 +838,7 @@
     },
     {
      "title": "De lo simple a lo emergente",
-     "story": "Axelrod destaca que el modelo es deliberadamente simple: diez actores, un recurso y reglas mínimas. Aun así, produce dinámicas ricas que recuerdan a la historia real, como la relación entre los estados y el gobierno federal en Estados Unidos, que fue cambiando durante dos siglos. No pretende predecir casos concretos, sino mostrar cómo un mecanismo de amenazas y compromisos puede crear nuevos niveles de organización.",
-     "simple": "Reglas muy simples pueden producir historias muy complejas.",
+     "simple": "Axelrod destaca que el modelo es deliberadamente simple: diez actores, un recurso y reglas mínimas. Aun así, produce dinámicas ricas que recuerdan a la historia real, como la relación entre los estados y el gobierno federal en Estados Unidos, que fue cambiando durante dos siglos. No pretende predecir casos concretos, sino mostrar cómo un mecanismo de amenazas y compromisos puede crear nuevos niveles de organización. En resumen: Reglas muy simples pueden producir historias muy complejas.",
      "lesson": "La emergencia de organizaciones puede estudiarse con modelos simples de interacciones locales.",
      "life": "Cambiar pequeñas reglas de interacción en tu equipo (quién ayuda a quién, cómo se reconoce) puede cambiar la estructura que emerge."
     }
@@ -946,24 +912,21 @@
    "ideas": [
     {
      "title": "Por qué no nos volvemos todos iguales",
-     "story": "Axelrod parte de una pregunta: si las personas se influyen y tienden a parecerse, ¿por qué persisten las diferencias? Los modelos anteriores trataban cada rasgo cultural por separado. Su modelo toma en cuenta la interacción entre rasgos: la probabilidad de que un rasgo pase de una persona a otra depende de cuántos otros rasgos ya comparten. Es una idea de la antropología moderna: una cultura es un sistema de rasgos interconectados.",
-     "simple": "Es más fácil que copies algo de alguien que ya se parece a ti.",
+     "simple": "Axelrod parte de una pregunta: si las personas se influyen y tienden a parecerse, ¿por qué persisten las diferencias? Los modelos anteriores trataban cada rasgo cultural por separado. Su modelo toma en cuenta la interacción entre rasgos: la probabilidad de que un rasgo pase de una persona a otra depende de cuántos otros rasgos ya comparten. Es una idea de la antropología moderna: una cultura es un sistema de rasgos interconectados. En resumen: Es más fácil que copies algo de alguien que ya se parece a ti.",
      "lesson": "La influencia depende de la similitud previa; eso cambia la dinámica cultural.",
      "life": "Para que un equipo adopte una nueva práctica, preséntala a través de alguien que ya comparte mucho con ellos.",
      "crossRef": "Influence, cap. 5: simpatía y parecido; Supercommunicators."
     },
     {
      "title": "Convergencia local, diversidad global",
-     "story": "En las simulaciones, al principio la cuadrícula es un mosaico aleatorio. Con el tiempo, vecinos parecidos se vuelven idénticos y forman regiones culturales cada vez más grandes. Pero cuando dos regiones vecinas no comparten ningún rasgo, ya no pueden interactuar y la frontera queda fija. El proceso termina con varias regiones estables, cada una homogénea por dentro y totalmente distinta de sus vecinas. En un ejemplo, sobrevivieron exactamente tres regiones, dos de ellas pequeñas.",
-     "simple": "Los parecidos se vuelven iguales y los distintos dejan de hablarse. Al final quedan islas culturales.",
+     "simple": "En las simulaciones, al principio la cuadrícula es un mosaico aleatorio. Con el tiempo, vecinos parecidos se vuelven idénticos y forman regiones culturales cada vez más grandes. Pero cuando dos regiones vecinas no comparten ningún rasgo, ya no pueden interactuar y la frontera queda fija. El proceso termina con varias regiones estables, cada una homogénea por dentro y totalmente distinta de sus vecinas. En un ejemplo, sobrevivieron exactamente tres regiones, dos de ellas pequeñas. En resumen: Los parecidos se vuelven iguales y los distintos dejan de hablarse. Al final quedan islas culturales.",
      "lesson": "El mismo mecanismo que unifica localmente separa globalmente.",
      "life": "Si los equipos solo hablan con quienes se parecen, la empresa terminará en silos que ya no se entienden. Crea puentes con rasgos compartidos (herramientas, rituales comunes).",
      "crossRef": "Five Dysfunctions: los silos y las metas comunes."
     },
     {
      "title": "Lo que aumenta o reduce la diversidad",
-     "story": "Axelrod varió los parámetros. Con más rasgos culturales, hay menos regiones finales: es más probable que dos vecinos compartan algo y sigan interactuando. Con más opciones por rasgo, hay más regiones: es más fácil que no compartan nada. Con un alcance de interacción mayor (vecinos más lejanos), hay menos regiones. Y lo más sorprendente: los territorios grandes terminan con menos regiones que los medianos, porque el proceso dura más y las regiones grandes absorben a las pequeñas.",
-     "simple": "Más temas en común unen; más formas de ser distintos separan; hablar con más gente une.",
+     "simple": "Axelrod varió los parámetros. Con más rasgos culturales, hay menos regiones finales: es más probable que dos vecinos compartan algo y sigan interactuando. Con más opciones por rasgo, hay más regiones: es más fácil que no compartan nada. Con un alcance de interacción mayor (vecinos más lejanos), hay menos regiones. Y lo más sorprendente: los territorios grandes terminan con menos regiones que los medianos, porque el proceso dura más y las regiones grandes absorben a las pequeñas. En resumen: Más temas en común unen; más formas de ser distintos separan; hablar con más gente une.",
      "lesson": "La diversidad final depende de cuántas dimensiones se comparten y de cuán lejos llega la interacción.",
      "life": "Para unir equipos, aumenta las dimensiones compartidas (objetivos, valores, herramientas) y amplía con quién interactúa cada uno.",
      "diagram": {
@@ -1000,16 +963,14 @@
     },
     {
      "title": "Implicaciones para la cooperación",
-     "story": "Axelrod relaciona el modelo con la formación de comunidades y naciones: la cultura compartida es base de la cooperación, y los grupos que no comparten nada no pueden influirse ni cooperar fácilmente. También discute cambios aleatorios en los rasgos (mutaciones), que pueden reabrir la interacción entre regiones. La globalización, al ampliar el alcance de la interacción, tiende a reducir la diversidad cultural.",
-     "simple": "Compartir algo es la puerta para cooperar. Sin nada en común, no hay diálogo.",
+     "simple": "Axelrod relaciona el modelo con la formación de comunidades y naciones: la cultura compartida es base de la cooperación, y los grupos que no comparten nada no pueden influirse ni cooperar fácilmente. También discute cambios aleatorios en los rasgos (mutaciones), que pueden reabrir la interacción entre regiones. La globalización, al ampliar el alcance de la interacción, tiende a reducir la diversidad cultural. En resumen: Compartir algo es la puerta para cooperar. Sin nada en común, no hay diálogo.",
      "lesson": "La cultura compartida habilita la influencia y la cooperación; su ausencia la bloquea.",
      "life": "Antes de negociar con un área muy distinta, busca un rasgo en común (un objetivo, una experiencia) que abra la puerta a la influencia.",
      "crossRef": "Getting to Yes: intereses compartidos."
     },
     {
      "title": "El apéndice: alinear modelos y hacer los propios",
-     "story": "El libro cierra con dos apéndices. El primero presenta el «alineamiento» de modelos: comprobar si dos sistemas de simulación producen los mismos resultados, usando el modelo de cultura de este capítulo con Axtell, Epstein y Cohen. El segundo da recursos para quien quiera hacer sus propios modelos de agentes: consejos de programación, ejercicios y lecturas. Axelrod insiste en que la simulación es una herramienta al alcance de cualquier investigador social.",
-     "simple": "Verifica que tu simulación dé lo mismo que otra, y anímate a hacer las tuyas.",
+     "simple": "El libro cierra con dos apéndices. El primero presenta el «alineamiento» de modelos: comprobar si dos sistemas de simulación producen los mismos resultados, usando el modelo de cultura de este capítulo con Axtell, Epstein y Cohen. El segundo da recursos para quien quiera hacer sus propios modelos de agentes: consejos de programación, ejercicios y lecturas. Axelrod insiste en que la simulación es una herramienta al alcance de cualquier investigador social. En resumen: Verifica que tu simulación dé lo mismo que otra, y anímate a hacer las tuyas.",
      "lesson": "La replicación es tan importante en la simulación como en los experimentos.",
      "life": "Si construyes un modelo para decidir (por ejemplo, de capacidad del equipo), pide a otro que lo replique con su propio método antes de confiar en él."
     }

@@ -8,7 +8,7 @@
  "whyItMatters": "La teoría supone jugadores racionales y egoístas; los experimentos muestran otra cosa. Este libro conecta la teoría formal con la conducta observada en el laboratorio.",
  "level": 3,
  "order": 13,
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -35,16 +35,14 @@
    "ideas": [
     {
      "title": "La sorpresa de los bienes públicos",
-     "story": "Cientos de experimentos muestran que la mayoría aporta parte de su dotación al fondo común, aunque al hacerlo recupera menos de lo que da. Las aportaciones empiezan alrededor de la mitad y bajan con las rondas, pero incluso al final cerca del 30% de las contribuciones son intermedias. La lectura dominante en economía conductual fue que hay un sesgo de la población hacia la prosocialidad. Ledyard advirtió que el entorno de bienes públicos es muy sensible y que parece haber tres tipos de jugadores: los que juegan como predice Nash, los sociales y los que hacen cosas inexplicables.",
-     "simple": "La gente aporta más de lo que la teoría egoísta predice. Pero eso no prueba que sea generosa.",
+     "simple": "Cientos de experimentos muestran que la mayoría aporta parte de su dotación al fondo común, aunque al hacerlo recupera menos de lo que da. Las aportaciones empiezan alrededor de la mitad y bajan con las rondas, pero incluso al final cerca del 30% de las contribuciones son intermedias. La lectura dominante en economía conductual fue que hay un sesgo de la población hacia la prosocialidad. Ledyard advirtió que el entorno de bienes públicos es muy sensible y que parece haber tres tipos de jugadores: los que juegan como predice Nash, los sociales y los que hacen cosas inexplicables. En resumen: La gente aporta más de lo que la teoría egoísta predice. Pero eso no prueba que sea generosa.",
      "lesson": "Una desviación de la teoría admite varias explicaciones; hay que diseñar pruebas para distinguirlas.",
      "life": "Si tu equipo colabora más de lo esperado, no supongas una sola causa. Puede ser cultura, falta de información o miedo. Pregunta antes de diseñar incentivos.",
      "crossRef": "Logic of Collective Action: el aprovechado; Complexity of Cooperation."
     },
     {
      "title": "Cambiar el juego para leer las preferencias",
-     "story": "El diseño clave: las mismas personas juegan dos versiones. En la estándar, el retorno por aporte es menor que 1 y lo egoísta es no aportar. En la variación, el retorno es mayor que 1 y lo egoísta es aportar todo. Si alguien es prosocial, aportará en ambas; si es antisocial (quiere que a los demás les vaya peor que a él), aportará menos de todo en la variación. Comparar ambas conductas en la misma persona permite separar el egoísmo, la prosocialidad y la antisocialidad.",
-     "simple": "Si en un juego dar es lo que te conviene y aun así no das, no eres egoísta: es que te molesta que el otro gane.",
+     "simple": "El diseño clave: las mismas personas juegan dos versiones. En la estándar, el retorno por aporte es menor que 1 y lo egoísta es no aportar. En la variación, el retorno es mayor que 1 y lo egoísta es aportar todo. Si alguien es prosocial, aportará en ambas; si es antisocial (quiere que a los demás les vaya peor que a él), aportará menos de todo en la variación. Comparar ambas conductas en la misma persona permite separar el egoísmo, la prosocialidad y la antisocialidad. En resumen: Si en un juego dar es lo que te conviene y aun así no das, no eres egoísta: es que te molesta que el otro gane.",
      "lesson": "Variar los incentivos dentro de la misma persona revela preferencias que un solo juego esconde.",
      "life": "Para entender por qué alguien actúa de cierta forma, observa cómo actúa cuando cambian sus incentivos. Una sola situación no basta.",
      "diagram": {
@@ -81,24 +79,21 @@
     },
     {
      "title": "Tantos antisociales como prosociales",
-     "story": "Con las comparaciones dentro de cada sujeto, la distribución de preferencias sociales resulta relativamente simétrica: hay casi tantos antisociales como prosociales. Además, hay mucha inconsistencia: jugadores que parecen prosociales en el juego estándar actúan antisocialmente en la variación. En cambio, la mayoría de quienes juegan por interés material lo hacen de forma consistente y ajustan su conducta según el juego. Combinando ambos, cerca de la mitad es consistente con el homo economicus, un tercio con preferencias sociales y alrededor de 15% es inexplicable.",
-     "simple": "No somos todos buenos ni todos egoístas: hay de todo, y algunos ni siquiera son coherentes.",
+     "simple": "Con las comparaciones dentro de cada sujeto, la distribución de preferencias sociales resulta relativamente simétrica: hay casi tantos antisociales como prosociales. Además, hay mucha inconsistencia: jugadores que parecen prosociales en el juego estándar actúan antisocialmente en la variación. En cambio, la mayoría de quienes juegan por interés material lo hacen de forma consistente y ajustan su conducta según el juego. Combinando ambos, cerca de la mitad es consistente con el homo economicus, un tercio con preferencias sociales y alrededor de 15% es inexplicable. En resumen: No somos todos buenos ni todos egoístas: hay de todo, y algunos ni siquiera son coherentes.",
      "lesson": "La población es heterogénea; los modelos de un solo tipo de jugador fallan.",
      "life": "En tu equipo hay personas que responden a incentivos, otras que se guían por valores y otras impredecibles. Un solo sistema de incentivos no funciona igual para todos.",
      "crossRef": "Superforecasting: distintos tipos de pensadores."
     },
     {
      "title": "Aprendizaje y motivación social conviven",
-     "story": "Si la prosocialidad incondicional fuera la explicación, la gente aportaría en ambos juegos por igual. No es así. Parte de lo que parecía prosocialidad es confusión o aprendizaje: los jugadores no entienden del todo el juego y van ajustando. Nax concluye que el aprendizaje y las motivaciones sociales coexisten incluso en juegos muy simples, y que la tesis estudiará ambos: cómo predecir las consecuencias de modelos de aprendizaje y qué modelos de conducta describen mejor las desviaciones de la teoría.",
-     "simple": "Parte de la «generosidad» es gente que todavía no entiende el juego y está aprendiendo.",
+     "simple": "Si la prosocialidad incondicional fuera la explicación, la gente aportaría en ambos juegos por igual. No es así. Parte de lo que parecía prosocialidad es confusión o aprendizaje: los jugadores no entienden del todo el juego y van ajustando. Nax concluye que el aprendizaje y las motivaciones sociales coexisten incluso en juegos muy simples, y que la tesis estudiará ambos: cómo predecir las consecuencias de modelos de aprendizaje y qué modelos de conducta describen mejor las desviaciones de la teoría. En resumen: Parte de la «generosidad» es gente que todavía no entiende el juego y está aprendiendo.",
      "lesson": "Las desviaciones de la teoría mezclan preferencias sociales y aprendizaje imperfecto.",
      "life": "Antes de atribuir una conducta a la actitud de alguien, verifica que entienda las reglas. Mucho «mal comportamiento» es falta de información.",
      "crossRef": "Thinking in Bets: separar la calidad de la decisión de la información disponible."
     },
     {
      "title": "Un mapa de la tesis",
-     "story": "La tesis tiene dos objetivos. Uno es predecir las consecuencias de modelos de juego con aprendizaje: aprendizaje direccional en bienes públicos (cap. 2), dinámica de mercados de emparejamiento (cap. 4), cooperación en varias esferas (cap. 5) y mecanismos meritocráticos (cap. 7). El otro es mejorar los fundamentos: qué modelo de conducta describe mejor las desviaciones (caps. 1, 3, 6 y 7). Juntos buscan integrar la teoría formal con la conducta observada.",
-     "simple": "Una parte del libro predice qué pasa cuando la gente aprende; la otra averigua cómo es realmente la gente.",
+     "simple": "La tesis tiene dos objetivos. Uno es predecir las consecuencias de modelos de juego con aprendizaje: aprendizaje direccional en bienes públicos (cap. 2), dinámica de mercados de emparejamiento (cap. 4), cooperación en varias esferas (cap. 5) y mecanismos meritocráticos (cap. 7). El otro es mejorar los fundamentos: qué modelo de conducta describe mejor las desviaciones (caps. 1, 3, 6 y 7). Juntos buscan integrar la teoría formal con la conducta observada. En resumen: Una parte del libro predice qué pasa cuando la gente aprende; la otra averigua cómo es realmente la gente.",
      "lesson": "La teoría de juegos conductual relaja dos supuestos: el egoísmo puro y la racionalidad perfecta.",
      "life": "Al diseñar procesos para el equipo, considera que las personas aprenden poco a poco y que no todas son egoístas ni todas altruistas."
     }
@@ -173,24 +168,21 @@
    "ideas": [
     {
      "title": "Superprocooperadores sin altruismo",
-     "story": "La cooperación en grupos grandes se considera uno de los pilares del éxito evolutivo humano. La teoría de juegos evolutiva propone varios mecanismos para explicarla (parentesco, reciprocidad, reputación, selección de grupo). Muchos economistas conductuales la atribuyen a preferencias sociales. Nax propone algo más simple: el aprendizaje por refuerzo individual, sin necesidad de que nadie se preocupe por los demás.",
-     "simple": "Quizá no hace falta suponer que la gente es buena para explicar que coopere.",
+     "simple": "La cooperación en grupos grandes se considera uno de los pilares del éxito evolutivo humano. La teoría de juegos evolutiva propone varios mecanismos para explicarla (parentesco, reciprocidad, reputación, selección de grupo). Muchos economistas conductuales la atribuyen a preferencias sociales. Nax propone algo más simple: el aprendizaje por refuerzo individual, sin necesidad de que nadie se preocupe por los demás. En resumen: Quizá no hace falta suponer que la gente es buena para explicar que coopere.",
      "lesson": "El aprendizaje simple puede explicar fenómenos que se atribuyen a la bondad.",
      "life": "Si quieres más colaboración, no dependas solo de los valores. Haz que colaborar mejore visiblemente los resultados de cada uno.",
      "crossRef": "Complexity of Cooperation, cap. 1: estrategias que evolucionan."
     },
     {
      "title": "Jugadores que no saben nada",
-     "story": "En el modelo, los jugadores no conocen el juego, ni cuántos son, ni lo que hacen los demás, ni cómo se calculan los pagos. Solo ven su propio pago después de cada ronda. Su conducta está desacoplada de cualquier información estratégica (en el sentido de Foster y Young). Este aprendizaje direccional coincide con lo observado en experimentos recientes de bienes públicos: la gente ajusta su aporte según cómo le fue la ronda anterior.",
-     "simple": "Cada uno solo mira su propio resultado y ajusta según eso.",
+     "simple": "En el modelo, los jugadores no conocen el juego, ni cuántos son, ni lo que hacen los demás, ni cómo se calculan los pagos. Solo ven su propio pago después de cada ronda. Su conducta está desacoplada de cualquier información estratégica (en el sentido de Foster y Young). Este aprendizaje direccional coincide con lo observado en experimentos recientes de bienes públicos: la gente ajusta su aporte según cómo le fue la ronda anterior. En resumen: Cada uno solo mira su propio resultado y ajusta según eso.",
      "lesson": "Modelos con información mínima describen bien conductas reales en entornos complejos.",
      "life": "Muchas personas en tu organización solo ven su propio resultado, no el sistema. Diseña la retroalimentación pensando en eso.",
      "crossRef": "Superforecasting: retroalimentación clara para aprender."
     },
     {
      "title": "Equilibrios k-fuertes",
-     "story": "Nax introduce una familia de equilibrios. En un equilibrio de Nash, ningún jugador gana desviándose solo. En el equilibrio fuerte de Aumann, ninguna coalición, de cualquier tamaño, puede desviarse de modo que todos sus miembros ganen. El equilibrio k-fuerte está entre ambos: ningún grupo de hasta k jugadores puede hacerlo. Muestran que, junto con los parámetros del aprendizaje, la fuerza máxima k de los equilibrios determina la distribución de largo plazo de la conducta.",
-     "simple": "Un acuerdo es más estable si ningún grupo pequeño puede romperlo para beneficio de todos sus miembros.",
+     "simple": "Nax introduce una familia de equilibrios. En un equilibrio de Nash, ningún jugador gana desviándose solo. En el equilibrio fuerte de Aumann, ninguna coalición, de cualquier tamaño, puede desviarse de modo que todos sus miembros ganen. El equilibrio k-fuerte está entre ambos: ningún grupo de hasta k jugadores puede hacerlo. Muestran que, junto con los parámetros del aprendizaje, la fuerza máxima k de los equilibrios determina la distribución de largo plazo de la conducta. En resumen: Un acuerdo es más estable si ningún grupo pequeño puede romperlo para beneficio de todos sus miembros.",
      "lesson": "La resistencia de un equilibrio a desviaciones de grupo predice a dónde lleva el aprendizaje.",
      "life": "Un acuerdo de equipo es frágil si dos o tres personas pueden romperlo y ganar todas. Revisa si existen esas «coaliciones de salida».",
      "crossRef": "Bonanno y Osborne: equilibrio de Nash.",
@@ -219,8 +211,7 @@
     },
     {
      "title": "La cooperación sobrevive en condiciones adversas",
-     "story": "El resultado principal: la provisión de bienes públicos puede asegurarse incluso en condiciones adversas, siempre que los jugadores respondan lo suficiente a los cambios de su propio pago y ajusten sus acciones. Niveles sustanciales de contribución pueden explicarse sin altruismo ni preferencias sociales, solo con un aprendizaje direccional descoordinado, que incluye errores. Es «des-aprendizaje» útil: los errores en la dirección cooperativa se refuerzan cuando a todos les va mejor.",
-     "simple": "Si cuando todos aportan un poco más a cada uno le va mejor, el aprendizaje a ciegas empuja hacia aportar más.",
+     "simple": "El resultado principal: la provisión de bienes públicos puede asegurarse incluso en condiciones adversas, siempre que los jugadores respondan lo suficiente a los cambios de su propio pago y ajusten sus acciones. Niveles sustanciales de contribución pueden explicarse sin altruismo ni preferencias sociales, solo con un aprendizaje direccional descoordinado, que incluye errores. Es «des-aprendizaje» útil: los errores en la dirección cooperativa se refuerzan cuando a todos les va mejor. En resumen: Si cuando todos aportan un poco más a cada uno le va mejor, el aprendizaje a ciegas empuja hacia aportar más.",
      "lesson": "La capacidad de respuesta al propio pago puede sostener bienes públicos.",
      "life": "Haz que el beneficio de la colaboración se note rápido en el resultado de cada persona. Así el aprendizaje natural empujará en la dirección correcta."
     }
@@ -290,16 +281,14 @@
    "ideas": [
     {
      "title": "El argumento del altruismo humano único",
-     "story": "Los resultados de juegos económicos se han usado para argumentar que los humanos son altruistas de una forma que no tiene casi ningún otro organismo. En los juegos de bienes públicos, la mayoría aporta parcialmente y luego reduce su aporte. La interpretación habitual es que hay «cooperadores condicionales» que aportan si los demás aportan, y que la caída se debe a su frustración con los aprovechados. La explicación alternativa es que la gente se equivoca al principio y aprende.",
-     "simple": "Se decía que la gente aporta por bondad y deja de hacerlo porque se decepciona. Quizá solo aprendió que no le conviene.",
+     "simple": "Los resultados de juegos económicos se han usado para argumentar que los humanos son altruistas de una forma que no tiene casi ningún otro organismo. En los juegos de bienes públicos, la mayoría aporta parcialmente y luego reduce su aporte. La interpretación habitual es que hay «cooperadores condicionales» que aportan si los demás aportan, y que la caída se debe a su frustración con los aprovechados. La explicación alternativa es que la gente se equivoca al principio y aprende. En resumen: Se decía que la gente aporta por bondad y deja de hacerlo porque se decepciona. Quizá solo aprendió que no le conviene.",
      "lesson": "Una misma conducta puede tener explicaciones opuestas; hay que diseñar pruebas que las distingan.",
      "life": "Si la participación en una iniciativa cae con el tiempo, pregunta si es decepción o si la gente descubrió que no le conviene.",
      "crossRef": "Thinking in Bets: no sacar conclusiones de los resultados sin examinar las causas."
     },
     {
      "title": "La caja negra",
-     "story": "En el tratamiento más extremo no hay marco social: los participantes ponen monedas en una «caja negra» que convierte las monedas que entran en monedas que salen. En realidad juegan un bien público con otros. Si la gente aportara por altruismo, en la caja negra no aportaría, porque no sabe que hay otros. Pero las contribuciones en la caja negra siguen un patrón parecido al del juego estándar: empiezan y caen. Eso sugiere que buena parte del aporte inicial es exploración, no generosidad.",
-     "simple": "Si la gente pone dinero en una máquina sin saber que hay otras personas, no lo hace por ellas.",
+     "simple": "En el tratamiento más extremo no hay marco social: los participantes ponen monedas en una «caja negra» que convierte las monedas que entran en monedas que salen. En realidad juegan un bien público con otros. Si la gente aportara por altruismo, en la caja negra no aportaría, porque no sabe que hay otros. Pero las contribuciones en la caja negra siguen un patrón parecido al del juego estándar: empiezan y caen. Eso sugiere que buena parte del aporte inicial es exploración, no generosidad. En resumen: Si la gente pone dinero en una máquina sin saber que hay otras personas, no lo hace por ellas.",
      "lesson": "Quitar el marco social revela cuánto de la conducta es exploración y aprendizaje.",
      "life": "Cuando lances una herramienta nueva, la gente la probará al principio por curiosidad. No confundas ese uso inicial con adopción real.",
      "diagram": {
@@ -331,16 +320,14 @@
     },
     {
      "title": "La cooperación condicional se esfuma con información",
-     "story": "Los cooperadores condicionales aportan más cuando ven que los demás aportan más. Pero en el tratamiento mejorado, donde se muestran claramente las consecuencias (lo que gana cada uno), esa cooperación condicional desaparece. Nax interpreta que muchos «cooperadores condicionales» en realidad imitaban a los demás porque no entendían el juego; cuando lo entienden, actúan según su interés.",
-     "simple": "Muchos copiaban a los demás porque no entendían; cuando entendieron, dejaron de aportar.",
+     "simple": "Los cooperadores condicionales aportan más cuando ven que los demás aportan más. Pero en el tratamiento mejorado, donde se muestran claramente las consecuencias (lo que gana cada uno), esa cooperación condicional desaparece. Nax interpreta que muchos «cooperadores condicionales» en realidad imitaban a los demás porque no entendían el juego; cuando lo entienden, actúan según su interés. En resumen: Muchos copiaban a los demás porque no entendían; cuando entendieron, dejaron de aportar.",
      "lesson": "Imitar a otros puede ser una estrategia de aprendizaje, no una preferencia social.",
      "life": "Si tu equipo copia lo que hacen otros equipos, quizá no entiende bien los incentivos. Explicar con claridad puede cambiar mucho la conducta, para bien o para mal.",
      "crossRef": "Influence, cap. 4: prueba social bajo incertidumbre."
     },
     {
      "title": "Más antisociales que prosociales",
-     "story": "Al comparar conducta entre tratamientos, las preferencias sociales que se detectan son más antisociales que prosociales: hay gente dispuesta a reducir su propio pago para que a los demás les vaya peor relativo a ellos. Junto con el capítulo 1, el resultado sugiere que los juegos de bienes públicos no son una medida limpia del altruismo humano, y que la economía conductual debe dar más peso al aprendizaje.",
-     "simple": "Cuando hay preferencias por los demás, más a menudo son por ganarles que por ayudarles.",
+     "simple": "Al comparar conducta entre tratamientos, las preferencias sociales que se detectan son más antisociales que prosociales: hay gente dispuesta a reducir su propio pago para que a los demás les vaya peor relativo a ellos. Junto con el capítulo 1, el resultado sugiere que los juegos de bienes públicos no son una medida limpia del altruismo humano, y que la economía conductual debe dar más peso al aprendizaje. En resumen: Cuando hay preferencias por los demás, más a menudo son por ganarles que por ayudarles.",
      "lesson": "Las preferencias relativas (no quedarse atrás) pueden pesar más que el altruismo.",
      "life": "En evaluaciones con rankings, algunas personas preferirán que otros bajen antes que subir ellas. Diseña incentivos que no premien solo la posición relativa.",
      "crossRef": "Gibbons, cap. 4: torneos de incentivos."
@@ -415,24 +402,21 @@
    "ideas": [
     {
      "title": "Mercados sin subastador",
-     "story": "En los modelos clásicos, un subastador central o un algoritmo ajusta precios hasta que el mercado se equilibra. Pero en muchos mercados reales, como los mercados en línea, el empleo o las citas, no hay autoridad central: los agentes se encuentran al azar, negocian, se emparejan y se separan muchas veces. Incluso tras muchos encuentros siguen sabiendo poco de las preferencias de los demás, y deben experimentar mucho antes de que el mercado se estabilice.",
-     "simple": "En la vida real no hay alguien que ponga los precios justos: la gente prueba hasta que se acomoda.",
+     "simple": "En los modelos clásicos, un subastador central o un algoritmo ajusta precios hasta que el mercado se equilibra. Pero en muchos mercados reales, como los mercados en línea, el empleo o las citas, no hay autoridad central: los agentes se encuentran al azar, negocian, se emparejan y se separan muchas veces. Incluso tras muchos encuentros siguen sabiendo poco de las preferencias de los demás, y deben experimentar mucho antes de que el mercado se estabilice. En resumen: En la vida real no hay alguien que ponga los precios justos: la gente prueba hasta que se acomoda.",
      "lesson": "Los mercados descentralizados deben estudiarse como procesos de aprendizaje, no solo como equilibrios.",
      "life": "La asignación informal de tareas en un equipo funciona como un mercado sin subastador: la gente prueba y se acomoda. Observa si llega a algo estable.",
      "crossRef": "Gibbons, cap. 7: la doble subasta."
     },
     {
      "title": "El núcleo: acuerdos que nadie quiere romper",
-     "story": "En un juego de asignación, cada pareja posible genera un valor. Un reparto está en el núcleo si ninguna pareja (que no esté junta) podría separarse de sus parejas actuales y repartirse su valor de forma que ambos ganen más. Shapley y Shubik demostraron en 1972 que el núcleo de estos juegos nunca está vacío. Dentro del núcleo puede haber muchos repartos, más o menos equitativos.",
-     "simple": "Un acuerdo es estable si a ninguna pareja le conviene irse junta a otra parte.",
+     "simple": "En un juego de asignación, cada pareja posible genera un valor. Un reparto está en el núcleo si ninguna pareja (que no esté junta) podría separarse de sus parejas actuales y repartirse su valor de forma que ambos ganen más. Shapley y Shubik demostraron en 1972 que el núcleo de estos juegos nunca está vacío. Dentro del núcleo puede haber muchos repartos, más o menos equitativos. En resumen: Un acuerdo es estable si a ninguna pareja le conviene irse junta a otra parte.",
      "lesson": "El núcleo define la estabilidad en mercados de emparejamiento; dentro de él hay margen para repartir.",
      "life": "Un reparto de responsabilidades es estable si ningún par de personas preferiría reorganizarse por su cuenta. Si lo prefieren, se irán o lo harán informalmente.",
      "crossRef": "Bonanno y Osborne: el núcleo en juegos cooperativos."
     },
     {
      "title": "La equidad por estabilidad",
-     "story": "El resultado más llamativo es que el proceso no solo llega al núcleo, sino que selecciona sus repartos más equitativos: el núcleo mínimo. Nadie en el modelo tiene preferencia por la justicia. La razón es que los repartos desiguales son más fáciles de romper con pequeñas perturbaciones: quien recibe poco tiene más incentivo y más ocasiones para probar otras parejas. Los repartos equitativos resisten mejor, así que el mercado pasa más tiempo en ellos.",
-     "simple": "Los acuerdos injustos se rompen más fácil; por eso, a la larga, sobreviven los más parejos.",
+     "simple": "El resultado más llamativo es que el proceso no solo llega al núcleo, sino que selecciona sus repartos más equitativos: el núcleo mínimo. Nadie en el modelo tiene preferencia por la justicia. La razón es que los repartos desiguales son más fáciles de romper con pequeñas perturbaciones: quien recibe poco tiene más incentivo y más ocasiones para probar otras parejas. Los repartos equitativos resisten mejor, así que el mercado pasa más tiempo en ellos. En resumen: Los acuerdos injustos se rompen más fácil; por eso, a la larga, sobreviven los más parejos.",
      "lesson": "La equidad puede emerger como propiedad de estabilidad, sin que nadie la busque.",
      "life": "Si distribuyes carga o reconocimiento de forma muy desigual, el arreglo será inestable: los que reciben menos buscarán salida. Los repartos equilibrados duran más.",
      "crossRef": "Five Dysfunctions y Manager's Path: equidad y retención.",
@@ -465,8 +449,7 @@
     },
     {
      "title": "Aprender sin saber nada del juego",
-     "story": "Los agentes del modelo no conocen las estrategias ni los pagos de los demás, ni la estructura del juego, y tampoco hay una autoridad central que lo sepa. Aun así, con reglas simples de aspiración, el mercado llega a acuerdos estables y equitativos. Es un ejemplo de aprendizaje completamente desacoplado, la misma familia de modelos del capítulo 2, y de cómo los resultados de equilibrio pueden alcanzarse sin jugadores omniscientes.",
-     "simple": "No hace falta que nadie entienda el sistema para que el sistema funcione bien.",
+     "simple": "Los agentes del modelo no conocen las estrategias ni los pagos de los demás, ni la estructura del juego, y tampoco hay una autoridad central que lo sepa. Aun así, con reglas simples de aspiración, el mercado llega a acuerdos estables y equitativos. Es un ejemplo de aprendizaje completamente desacoplado, la misma familia de modelos del capítulo 2, y de cómo los resultados de equilibrio pueden alcanzarse sin jugadores omniscientes. En resumen: No hace falta que nadie entienda el sistema para que el sistema funcione bien.",
      "lesson": "Reglas de aprendizaje simples y locales pueden llevar a resultados globales buenos.",
      "life": "No necesitas controlar cada asignación. Reglas locales claras (pide más si te sobra trabajo aceptado, ajusta si no) pueden autoorganizar al equipo."
     }
@@ -540,24 +523,21 @@
    "ideas": [
     {
      "title": "Más allá de una coalición por persona",
-     "story": "Von Neumann y Morgenstern asignaban a cada coalición un valor único. Lucas y Thrall permitieron que ese valor dependiera de cómo se organizaba el resto de la sociedad (externalidades). Pero ambos suponían coaliciones mutuamente excluyentes. Maskin señaló que, en la realidad, un jugador puede pertenecer a varias coaliciones que interactúan, como un país en la ONU y en la Unión Europea. Nax construye un modelo con esa pertenencia múltiple.",
-     "simple": "En la vida real, cada uno está en varios grupos a la vez, y eso cambia todo.",
+     "simple": "Von Neumann y Morgenstern asignaban a cada coalición un valor único. Lucas y Thrall permitieron que ese valor dependiera de cómo se organizaba el resto de la sociedad (externalidades). Pero ambos suponían coaliciones mutuamente excluyentes. Maskin señaló que, en la realidad, un jugador puede pertenecer a varias coaliciones que interactúan, como un país en la ONU y en la Unión Europea. Nax construye un modelo con esa pertenencia múltiple. En resumen: En la vida real, cada uno está en varios grupos a la vez, y eso cambia todo.",
      "lesson": "Los modelos de coaliciones deben permitir pertenencias múltiples para describir la realidad.",
      "life": "Cada miembro de tu equipo pertenece también a otros grupos (gremios, comunidades, otros proyectos). Sus compromisos allí influyen en lo que hace contigo.",
      "crossRef": "Complexity of Cooperation, caps. 4 y 5: alianzas."
     },
     {
      "title": "Externalidades cruzadas",
-     "story": "El nuevo elemento del modelo es la externalidad cruzada: formar una coalición en una esfera cambia el valor de las coaliciones en otra. Dos países que se alían en comercio pueden tener más (o menos) incentivos para aliarse en defensa. Dependiendo de la estructura total de efectos, dentro de cada esfera y entre esferas, las distintas capas pueden equilibrarse o desequilibrarse unas a otras.",
-     "simple": "Lo que acuerdas en un tema cambia lo que te conviene acordar en otro.",
+     "simple": "El nuevo elemento del modelo es la externalidad cruzada: formar una coalición en una esfera cambia el valor de las coaliciones en otra. Dos países que se alían en comercio pueden tener más (o menos) incentivos para aliarse en defensa. Dependiendo de la estructura total de efectos, dentro de cada esfera y entre esferas, las distintas capas pueden equilibrarse o desequilibrarse unas a otras. En resumen: Lo que acuerdas en un tema cambia lo que te conviene acordar en otro.",
      "lesson": "Las esferas de cooperación no son independientes; sus efectos se cruzan.",
      "life": "Un acuerdo con otra área sobre recursos puede mejorar o empeorar la relación en temas técnicos. Considera los efectos cruzados antes de negociar.",
      "crossRef": "Getting to Yes: vincular temas para crear valor."
     },
     {
      "title": "El error de analizar cada esfera por separado",
-     "story": "Nax muestra que un enfoque compartimentado, que estudia cada esfera aislada, puede equivocarse sobre la estabilidad. Coaliciones que parecen estables en una esfera pueden desestabilizarse en el juego completo, y coaliciones que parecen inestables pueden estabilizarse gracias a lo que pasa en otras esferas. La vinculación de temas en acuerdos multilaterales, estudiada en relaciones internacionales, es un ejemplo.",
-     "simple": "Un acuerdo que parece firme puede caer por lo que pasa en otro tema, y uno que parece imposible puede funcionar si se combina con otro.",
+     "simple": "Nax muestra que un enfoque compartimentado, que estudia cada esfera aislada, puede equivocarse sobre la estabilidad. Coaliciones que parecen estables en una esfera pueden desestabilizarse en el juego completo, y coaliciones que parecen inestables pueden estabilizarse gracias a lo que pasa en otras esferas. La vinculación de temas en acuerdos multilaterales, estudiada en relaciones internacionales, es un ejemplo. En resumen: Un acuerdo que parece firme puede caer por lo que pasa en otro tema, y uno que parece imposible puede funcionar si se combina con otro.",
      "lesson": "La estabilidad de los acuerdos debe evaluarse considerando todas las esferas.",
      "life": "Si un acuerdo con otro equipo no sale, quizá funcione combinado con otro tema en el que ellos ganen. Y uno que funciona puede romperse por un conflicto en otro frente.",
      "diagram": {
@@ -584,8 +564,7 @@
     },
     {
      "title": "Más oportunidades para acuerdos cruzados",
-     "story": "Siguiendo a Bloch y de Clippel, que estudiaron cuándo combinar juegos facilita que el núcleo no esté vacío, Nax muestra que los distintos tipos de externalidades cruzadas crean nuevas oportunidades para acuerdos que cruzan esferas. Es decir, la complejidad no solo crea problemas: también abre formas nuevas de cooperar que no existen cuando cada tema se negocia por separado.",
-     "simple": "Tener varios temas sobre la mesa permite intercambios que no serían posibles con uno solo.",
+     "simple": "Siguiendo a Bloch y de Clippel, que estudiaron cuándo combinar juegos facilita que el núcleo no esté vacío, Nax muestra que los distintos tipos de externalidades cruzadas crean nuevas oportunidades para acuerdos que cruzan esferas. Es decir, la complejidad no solo crea problemas: también abre formas nuevas de cooperar que no existen cuando cada tema se negocia por separado. En resumen: Tener varios temas sobre la mesa permite intercambios que no serían posibles con uno solo.",
      "lesson": "La pertenencia múltiple crea oportunidades de cooperación además de complicaciones.",
      "life": "Cuando negocies con otra área, pon varios temas sobre la mesa. Lo que a ellos les importa poco puede importarte mucho a ti, y viceversa.",
      "crossRef": "Getting to Yes, cap. 4: inventar opciones de beneficio mutuo."
@@ -656,23 +635,20 @@
    "ideas": [
     {
      "title": "La gran moderación que no era",
-     "story": "La crisis financiera de 2008 terminó con una euforia generalizada en las expectativas de los inversores. Algunos habían advertido de la insostenibilidad, señalando la expansión descontrolada de activos financieros y deuda y la racionalidad limitada. Pero la creencia dominante era la «gran moderación» y la idea de que los derivados financieros estabilizaban el sistema al dispersar el riesgo. En retrospectiva, fue un error grave ignorar el acoplamiento sistémico y el riesgo de cascadas.",
-     "simple": "Casi todos creían que el sistema era más estable que nunca justo antes de que se cayera.",
+     "simple": "La crisis financiera de 2008 terminó con una euforia generalizada en las expectativas de los inversores. Algunos habían advertido de la insostenibilidad, señalando la expansión descontrolada de activos financieros y deuda y la racionalidad limitada. Pero la creencia dominante era la «gran moderación» y la idea de que los derivados financieros estabilizaban el sistema al dispersar el riesgo. En retrospectiva, fue un error grave ignorar el acoplamiento sistémico y el riesgo de cascadas. En resumen: Casi todos creían que el sistema era más estable que nunca justo antes de que se cayera.",
      "lesson": "La creencia en la estabilidad puede ocultar la acumulación de riesgos sistémicos.",
      "life": "Cuando todo en tu proyecto parece ir perfectamente y nadie ve riesgos, es momento de buscarlos activamente.",
      "crossRef": "Superforecasting y Thinking in Bets: humildad ante la incertidumbre."
     },
     {
      "title": "Leer las expectativas en las opciones",
-     "story": "Los precios de las opciones sobre el S&P 500 contienen información sobre lo que los inversores esperan: a partir de ellos se pueden construir distribuciones de probabilidad de los rendimientos neutrales al riesgo. Los autores lo hacen para 2003-2013. En el periodo previo a la crisis, tanto los rendimientos realizados como, sobre todo, los implícitos en las opciones aumentan, y lo hacen cada vez más rápido. Eso corresponde a expectativas de crecimiento superexponencial del precio, que identifican como burbuja.",
-     "simple": "Los precios de los seguros financieros revelan qué espera la gente, y antes de 2008 esperaba ganancias cada vez más rápidas.",
+     "simple": "Los precios de las opciones sobre el S&P 500 contienen información sobre lo que los inversores esperan: a partir de ellos se pueden construir distribuciones de probabilidad de los rendimientos neutrales al riesgo. Los autores lo hacen para 2003-2013. En el periodo previo a la crisis, tanto los rendimientos realizados como, sobre todo, los implícitos en las opciones aumentan, y lo hacen cada vez más rápido. Eso corresponde a expectativas de crecimiento superexponencial del precio, que identifican como burbuja. En resumen: Los precios de los seguros financieros revelan qué espera la gente, y antes de 2008 esperaba ganancias cada vez más rápidas.",
      "lesson": "Las expectativas del mercado pueden medirse y revelar burbujas en tiempo real.",
      "life": "Mide las expectativas del equipo sobre un proyecto (por ejemplo, con estimaciones de probabilidad). Si crecen sin evidencia nueva, puede haber euforia."
     },
     {
      "title": "Las expectativas mueven las tasas, y después al revés",
-     "story": "Las pruebas de causalidad de Granger muestran un cambio de régimen. Antes de la crisis, los cambios en los rendimientos implícitos en las opciones anticipaban los cambios en los rendimientos de las letras del Tesoro con pocos días de rezago: las expectativas del mercado arrastraban la política. Después de la crisis, la relación se invierte: las tasas del Tesoro anticipan las expectativas, con rezagos de 50 a 200 días. Los autores lo interpretan como la transición de un régimen anormal previo a la crisis a una «nueva normalidad».",
-     "simple": "Antes de la crisis, el entusiasmo del mercado empujaba las tasas; después, las tasas volvieron a guiar al mercado.",
+     "simple": "Las pruebas de causalidad de Granger muestran un cambio de régimen. Antes de la crisis, los cambios en los rendimientos implícitos en las opciones anticipaban los cambios en los rendimientos de las letras del Tesoro con pocos días de rezago: las expectativas del mercado arrastraban la política. Después de la crisis, la relación se invierte: las tasas del Tesoro anticipan las expectativas, con rezagos de 50 a 200 días. Los autores lo interpretan como la transición de un régimen anormal previo a la crisis a una «nueva normalidad». En resumen: Antes de la crisis, el entusiasmo del mercado empujaba las tasas; después, las tasas volvieron a guiar al mercado.",
      "lesson": "Las relaciones entre expectativas y política cambian según el régimen; lo que funcionaba antes puede invertirse.",
      "life": "Cuando las expectativas de los clientes o de la dirección empiezan a dictar las decisiones técnicas, en lugar de al revés, revisa si estás en una burbuja.",
      "diagram": {
@@ -699,8 +675,7 @@
     },
     {
      "title": "Más aversión al riesgo tras la crisis",
-     "story": "Antes de la crisis, la diferencia entre los rendimientos realizados y los implícitos se mantenía más o menos constante. Después, divergen. Los autores lo interpretan como un aumento de la aversión al riesgo del inversor representativo: tras el golpe, el mercado exige más compensación por el mismo riesgo. Es otro ejemplo, dice Nax en la conclusión, de que conductas de seguir la tendencia persisten incluso en mercados donde se suele suponer racionalidad extrema.",
-     "simple": "Después de quemarse, los inversores se vuelven más cautelosos y piden más para arriesgar.",
+     "simple": "Antes de la crisis, la diferencia entre los rendimientos realizados y los implícitos se mantenía más o menos constante. Después, divergen. Los autores lo interpretan como un aumento de la aversión al riesgo del inversor representativo: tras el golpe, el mercado exige más compensación por el mismo riesgo. Es otro ejemplo, dice Nax en la conclusión, de que conductas de seguir la tendencia persisten incluso en mercados donde se suele suponer racionalidad extrema. En resumen: Después de quemarse, los inversores se vuelven más cautelosos y piden más para arriesgar.",
      "lesson": "Las preferencias por el riesgo cambian con la experiencia; no son constantes.",
      "life": "Después de un fracaso grande, tu equipo será más conservador. Tenlo en cuenta al proponer proyectos arriesgados y da tiempo para recuperar la confianza.",
      "crossRef": "Thinking in Bets: el efecto de los resultados recientes en las decisiones."
@@ -780,16 +755,14 @@
    "ideas": [
     {
      "title": "Eficiencia contra igualdad",
-     "story": "Muchas instituciones enfrentan el conflicto entre eficiencia e igualdad. El modelo de emparejamiento meritocrático lo captura de forma simple. Sin meritocracia (orden al azar), la teoría predice máxima ineficiencia pero perfecta igualdad: nadie aporta y todos ganan lo mismo. Con más meritocracia, quienes aportan quedan juntos y se benefician mutuamente, lo que mejora la eficiencia, pero quienes no aportan quedan entre ellos con pagos bajos, y la desigualdad crece.",
-     "simple": "La teoría decía: si premias el esfuerzo, el grupo produce más, pero unos ganan mucho más que otros.",
+     "simple": "Muchas instituciones enfrentan el conflicto entre eficiencia e igualdad. El modelo de emparejamiento meritocrático lo captura de forma simple. Sin meritocracia (orden al azar), la teoría predice máxima ineficiencia pero perfecta igualdad: nadie aporta y todos ganan lo mismo. Con más meritocracia, quienes aportan quedan juntos y se benefician mutuamente, lo que mejora la eficiencia, pero quienes no aportan quedan entre ellos con pagos bajos, y la desigualdad crece. En resumen: La teoría decía: si premias el esfuerzo, el grupo produce más, pero unos ganan mucho más que otros.",
      "lesson": "Los mecanismos de asignación crean disyuntivas entre eficiencia e igualdad.",
      "life": "Al decidir cómo formar equipos o asignar proyectos, piensa en el efecto sobre la productividad y sobre la desigualdad entre las personas.",
      "crossRef": "Logic of Collective Action: incentivos selectivos."
     },
     {
      "title": "Umbrales de meritocracia",
-     "story": "La parte teórica estudia la estabilidad de los equilibrios según β. Para niveles bajos de meritocracia, el único equilibrio es el ineficiente: nadie aporta. Sobre un primer umbral aparecen equilibrios más eficientes, pero solo el ineficiente es estable. Sobre un segundo umbral, los equilibrios casi eficientes se vuelven estables. El bienestar suele ser máximo en el segundo umbral; la ausencia de meritocracia solo es mejor con aversión extrema a la desigualdad, retornos bajos o poblaciones pequeñas.",
-     "simple": "Un poco de meritocracia no basta: hace falta pasar cierto nivel para que la cooperación se sostenga.",
+     "simple": "La parte teórica estudia la estabilidad de los equilibrios según β. Para niveles bajos de meritocracia, el único equilibrio es el ineficiente: nadie aporta. Sobre un primer umbral aparecen equilibrios más eficientes, pero solo el ineficiente es estable. Sobre un segundo umbral, los equilibrios casi eficientes se vuelven estables. El bienestar suele ser máximo en el segundo umbral; la ausencia de meritocracia solo es mejor con aversión extrema a la desigualdad, retornos bajos o poblaciones pequeñas. En resumen: Un poco de meritocracia no basta: hace falta pasar cierto nivel para que la cooperación se sostenga.",
      "lesson": "Los mecanismos meritocráticos tienen efectos no lineales: hay umbrales críticos.",
      "life": "Si reconoces el esfuerzo de forma muy imprecisa, no cambiará la conducta. Debe ser lo bastante preciso para que valga la pena esforzarse.",
      "crossRef": "Gibbons, cap. 4: torneos y ruido en la medición.",
@@ -822,15 +795,13 @@
     },
     {
      "title": "El hallazgo sorprendente",
-     "story": "En el experimento, la conducta agregada se pareció mucho a lo que predice la teoría en los regímenes de meritocracia alta: la cooperación aumentó. Pero, en contra de la teoría, la igualdad no empeoró: también mejoró. La meritocracia disolvió la disyuntiva entre eficiencia e igualdad. Los humanos fueron capaces de aprovechar la meritocracia del mecanismo para coordinarse en equilibrios con mejores pagos.",
-     "simple": "Agrupar por esfuerzo hizo que se cooperara más y que las ganancias fueran más parejas.",
+     "simple": "En el experimento, la conducta agregada se pareció mucho a lo que predice la teoría en los regímenes de meritocracia alta: la cooperación aumentó. Pero, en contra de la teoría, la igualdad no empeoró: también mejoró. La meritocracia disolvió la disyuntiva entre eficiencia e igualdad. Los humanos fueron capaces de aprovechar la meritocracia del mecanismo para coordinarse en equilibrios con mejores pagos. En resumen: Agrupar por esfuerzo hizo que se cooperara más y que las ganancias fueran más parejas.",
      "lesson": "Los mecanismos bien diseñados pueden mejorar la eficiencia y la equidad a la vez.",
      "life": "Formar equipos donde el esfuerzo se reconozca y agrupe puede mejorar tanto los resultados como el clima, si la gente percibe el sistema como justo."
     },
     {
      "title": "La justicia meritocrática explica la diferencia",
-     "story": "Al examinar los ajustes individuales, los autores encuentran la explicación. Una masa supercrítica de personas se preocupa por la «justicia meritocrática»: cuando ven desigualdades que no corresponden al esfuerzo, ajustan su conducta. Esas reacciones hacen que los regímenes más eficientes sean también más equitativos. Las preferencias por la justicia, no el egoísmo puro, explican por qué el resultado se desvía de la teoría.",
-     "simple": "A muchas personas les importa que quien se esfuerza gane más, y reaccionan cuando no es así.",
+     "simple": "Al examinar los ajustes individuales, los autores encuentran la explicación. Una masa supercrítica de personas se preocupa por la «justicia meritocrática»: cuando ven desigualdades que no corresponden al esfuerzo, ajustan su conducta. Esas reacciones hacen que los regímenes más eficientes sean también más equitativos. Las preferencias por la justicia, no el egoísmo puro, explican por qué el resultado se desvía de la teoría. En resumen: A muchas personas les importa que quien se esfuerza gane más, y reaccionan cuando no es así.",
      "lesson": "Las preferencias por la justicia pueden corregir los efectos negativos predichos por la teoría egoísta.",
      "life": "Las personas aceptan diferencias de recompensa si corresponden al esfuerzo. Lo que no toleran es la desigualdad injusta. Haz visible la relación entre esfuerzo y recompensa.",
      "crossRef": "Five Dysfunctions: rendición de cuentas; Manager's Path: equidad en las evaluaciones."
@@ -910,24 +881,21 @@
    "ideas": [
     {
      "title": "¿Por qué «juego»?",
-     "story": "Nax sugiere que quizá mejores nombres serían «teoría de la estrategia» o «teoría de la interacción», porque la palabra juego se asocia con videojuegos o juegos de mesa, en contraste con la seriedad de los temas estudiados: conflictos políticos, bienes públicos, mercados de trasplante de órganos. Pero la palabra también es útil: captura lo que Huizinga llamó homo ludens, el ser humano que, incluso en situaciones serias, experimenta, apuesta y razona de formas difíciles de descifrar.",
-     "simple": "Lo llamamos juego, pero son decisiones serias. Y aun así, las personas las enfrentan probando y apostando.",
+     "simple": "Nax sugiere que quizá mejores nombres serían «teoría de la estrategia» o «teoría de la interacción», porque la palabra juego se asocia con videojuegos o juegos de mesa, en contraste con la seriedad de los temas estudiados: conflictos políticos, bienes públicos, mercados de trasplante de órganos. Pero la palabra también es útil: captura lo que Huizinga llamó homo ludens, el ser humano que, incluso en situaciones serias, experimenta, apuesta y razona de formas difíciles de descifrar. En resumen: Lo llamamos juego, pero son decisiones serias. Y aun así, las personas las enfrentan probando y apostando.",
      "lesson": "El comportamiento estratégico humano combina seriedad con experimentación.",
      "life": "Incluso en decisiones serias, tu equipo experimentará y apostará. Crea espacios seguros para esa experimentación.",
      "crossRef": "Thinking in Bets: decidir es apostar."
     },
     {
      "title": "Los dos supuestos que fallan",
-     "story": "Los conceptos de solución estándar suelen fallar al predecir la conducta humana porque sobrestiman el egoísmo o la racionalidad estratégica de los jugadores. La teoría de juegos conductual relaja ambos supuestos: permite que las personas tengan preferencias sociales y normas, y que aprendan y se equivoquen mientras juegan. Fuera de la economía, no suponer infalibilidad sería sentido común; la economía empieza a reconocerlo.",
-     "simple": "La teoría clásica supone gente más egoísta y más lista de lo que es.",
+     "simple": "Los conceptos de solución estándar suelen fallar al predecir la conducta humana porque sobrestiman el egoísmo o la racionalidad estratégica de los jugadores. La teoría de juegos conductual relaja ambos supuestos: permite que las personas tengan preferencias sociales y normas, y que aprendan y se equivoquen mientras juegan. Fuera de la economía, no suponer infalibilidad sería sentido común; la economía empieza a reconocerlo. En resumen: La teoría clásica supone gente más egoísta y más lista de lo que es.",
      "lesson": "Los modelos útiles de conducta estratégica incluyen preferencias sociales y aprendizaje imperfecto.",
      "life": "Al prever cómo reaccionará otra área a tu propuesta, no supongas que calculará todo ni que solo le importa su interés. Considera normas, errores y aprendizaje.",
      "crossRef": "Gibbons y Osborne: la teoría formal que este libro complementa."
     },
     {
      "title": "Heterogeneidad que depende del contexto",
-     "story": "La contribución más importante de la tesis, según Nax, es avanzar hacia un modelo integrado de heterogeneidad de agentes dependiente del contexto. En todos los experimentos se encontró heterogeneidad consistente, no solo en la magnitud de los componentes de conducta sino en la naturaleza de las motivaciones. Y qué tipo de aprendizaje describe mejor a la gente depende del contexto informativo del juego. Las conductas de seguir la tendencia persisten incluso en los mercados financieros, con consecuencias graves.",
-     "simple": "No todos somos iguales, y la misma persona actúa distinto según la información que tiene.",
+     "simple": "La contribución más importante de la tesis, según Nax, es avanzar hacia un modelo integrado de heterogeneidad de agentes dependiente del contexto. En todos los experimentos se encontró heterogeneidad consistente, no solo en la magnitud de los componentes de conducta sino en la naturaleza de las motivaciones. Y qué tipo de aprendizaje describe mejor a la gente depende del contexto informativo del juego. Las conductas de seguir la tendencia persisten incluso en los mercados financieros, con consecuencias graves. En resumen: No todos somos iguales, y la misma persona actúa distinto según la información que tiene.",
      "lesson": "Para predecir conducta hay que considerar tanto los tipos de personas como el contexto de información.",
      "life": "Cambiar qué información ve tu equipo (tableros, reportes, retroalimentación) puede cambiar su conducta tanto como cambiar sus incentivos.",
      "diagram": {
@@ -979,8 +947,7 @@
     },
     {
      "title": "Instituciones para personas reales",
-     "story": "Nax reconoce que la tesis no resuelve definitivamente el estudio de la interacción humana. Su contribución es proponer métodos para integrar teorías. Para el futuro, quiere estudiar cómo las estructuras de juego y los contextos de información influyen en el tipo de razonamiento que usan las personas, y cómo las instituciones y mecanismos influyen en la conducta, con aplicaciones reales y experimentos de laboratorio. El objetivo final es diseñar mejores instituciones y mecanismos.",
-     "simple": "El fin es usar lo que sabemos de cómo actúa la gente real para diseñar mejores reglas.",
+     "simple": "Nax reconoce que la tesis no resuelve definitivamente el estudio de la interacción humana. Su contribución es proponer métodos para integrar teorías. Para el futuro, quiere estudiar cómo las estructuras de juego y los contextos de información influyen en el tipo de razonamiento que usan las personas, y cómo las instituciones y mecanismos influyen en la conducta, con aplicaciones reales y experimentos de laboratorio. El objetivo final es diseñar mejores instituciones y mecanismos. En resumen: El fin es usar lo que sabemos de cómo actúa la gente real para diseñar mejores reglas.",
      "lesson": "El diseño de instituciones debe basarse en la conducta observada, no solo en la teórica.",
      "life": "Cuando diseñes procesos para tu equipo, pruébalos en pequeño y observa cómo responde la gente real antes de extenderlos.",
      "crossRef": "Gibbons, cap. 7: principio de revelación y diseño de mecanismos."
