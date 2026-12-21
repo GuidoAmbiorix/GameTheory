@@ -1,5 +1,83 @@
 [
  {
+  "slug": "a-prueba-de-estrategia",
+  "term": "A prueba de estrategia",
+  "english": "Strategy-proof",
+  "definition": "Propiedad de un mecanismo en el que decir la verdad sobre las propias preferencias es la mejor estrategia para cada participante, sin importar lo que hagan los demás."
+ },
+ {
+  "slug": "desenredo-del-mercado",
+  "term": "Adelantamiento del mercado",
+  "english": "Market unraveling",
+  "definition": "Proceso en el que los participantes cierran tratos cada vez más temprano para ganarle a la competencia, hasta que el mercado decide con poca información y pierde espesor."
+ },
+ {
+  "slug": "congestion-del-mercado",
+  "term": "Congestión del mercado",
+  "english": "Market congestion",
+  "definition": "Situación en la que los participantes no tienen tiempo suficiente para considerar todas las opciones disponibles, por lo que deciden con información parcial."
+ },
+ {
+  "slug": "diseno-de-mercados",
+  "term": "Diseño de mercados",
+  "english": "Market design",
+  "definition": "Uso de la economía y la teoría de juegos para crear o corregir las reglas de un mercado de modo que funcione bien para quienes participan."
+ },
+ {
+  "slug": "espesor-del-mercado",
+  "term": "Espesor del mercado",
+  "english": "Market thickness",
+  "definition": "Cantidad de participantes que están disponibles al mismo tiempo en un mercado. Un mercado espeso ofrece muchas opciones y facilita encontrar buenas coincidencias."
+ },
+ {
+  "slug": "intercambio-de-rinones",
+  "term": "Intercambio de riñones",
+  "english": "Kidney exchange",
+  "definition": "Sistema que empareja parejas paciente-donante incompatibles entre sí, en ciclos o cadenas, para que cada paciente reciba un riñón compatible sin usar dinero."
+ },
+ {
+  "slug": "mecanismo-de-primera-opcion",
+  "term": "Mecanismo de primera opción",
+  "english": "Immediate acceptance mechanism",
+  "definition": "Sistema de asignación que da prioridad a quienes pusieron cada opción en primer lugar; castiga a quien pide lo que quiere y no lo obtiene, por lo que invita a mentir sobre las preferencias."
+ },
+ {
+  "slug": "mercado-de-commodities",
+  "term": "Mercado de commodities",
+  "english": "Commodity market",
+  "definition": "Mercado de productos estandarizados donde no importa quién vende ni quién compra; el precio decide quién se queda con qué."
+ },
+ {
+  "slug": "mercado-de-emparejamiento",
+  "term": "Mercado de emparejamiento",
+  "english": "Matching market",
+  "definition": "Mercado en el que no basta con pagar el precio: cada participante elige y también tiene que ser elegido, como en el trabajo, la universidad o la pareja."
+ },
+ {
+  "slug": "oferta-explosiva",
+  "term": "Oferta explosiva",
+  "english": "Exploding offer",
+  "definition": "Oferta que vence en muy poco tiempo para que quien la recibe no pueda comparar con otras opciones antes de decidir."
+ },
+ {
+  "slug": "senal-costosa",
+  "term": "Señal costosa",
+  "english": "Costly signal",
+  "definition": "Mensaje que cuesta tiempo, esfuerzo o recursos enviar; es creíble porque solo quien tiene un interés o una cualidad real está dispuesto a pagar ese costo."
+ },
+ {
+  "slug": "subasta-por-lotes",
+  "term": "Subasta por lotes",
+  "english": "Frequent batch auction",
+  "definition": "Mecanismo que reúne las órdenes durante un intervalo corto y las procesa todas juntas por precio, de modo que ser una fracción de segundo más rápido deja de dar ventaja."
+ },
+ {
+  "slug": "transaccion-repugnante",
+  "term": "Transacción repugnante",
+  "english": "Repugnant transaction",
+  "definition": "Intercambio que algunas personas quieren hacer pero que otras rechazan por razones morales, aunque no les afecte directamente, sobre todo cuando involucra dinero."
+ },
+ {
   "slug": "eso-es",
   "term": "«Eso es»",
   "english": "That's right",

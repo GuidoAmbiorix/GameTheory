@@ -1,0 +1,1213 @@
+{
+ "title": "Who Gets What — and Why",
+ "titleEs": "Quién obtiene qué y por qué",
+ "author": "Alvin E. Roth",
+ "year": 2015,
+ "level": 7,
+ "order": 24,
+ "intro": "Un premio Nobel de Economía explica los mercados de emparejamiento: aquellos donde no basta con pagar el precio, porque también tienes que elegir y ser elegido, como el trabajo, la escuela, la pareja o un riñón. Muestra por qué estos mercados fallan y cómo se rediseñan para que funcionen.",
+ "whyItMatters": "Es teoría de juegos aplicada a diseñar reglas reales. Para un líder técnico, enseña a pensar cualquier proceso de asignación (proyectos, guardias, contrataciones) como un mercado que puede diseñarse bien o mal.",
+ "slug": "who-gets-what",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Introducción: los mercados están en todas partes",
+   "lede": "Un mercado no es solo un lugar donde se compra y se vende: es cualquier mecanismo que decide quién obtiene qué. Muchos de los mercados más importantes de la vida no funcionan con precios sino con elecciones mutuas: el trabajo, la universidad, la escuela de los hijos, un trasplante. El capítulo presenta la idea central del libro: estos mercados se pueden diseñar, y cuando están mal diseñados fallan de formas predecibles. La economía, dice Roth, puede ser una ingeniería de mercados.",
+   "centralIdea": "Los mercados son mecanismos de asignación que la gente diseña, y un buen diseño hace que funcionen para quienes participan en ellos.",
+   "centralNote": "El diseño de mercados es teoría de juegos aplicada: se cambian las reglas para que a cada participante le convenga actuar de la forma que hace funcionar el conjunto.",
+   "simple": [
+    "Piensa en cómo se reparten los mejores turnos en un call center o las guardias de fin de semana en un equipo de desarrollo. No hay precio, pero hay reglas, y esas reglas deciden quién se queda con qué. Si las reglas son malas, la gente se adelanta, negocia por debajo o se sale del sistema.",
+    "Roth propone mirar esas reglas como un ingeniero mira un puente: algo que se puede diseñar, probar y corregir."
+   ],
+   "rules": [
+    {
+     "label": "Tres condiciones de un mercado que funciona",
+     "text": "1) Espesor: reunir a suficientes participantes al mismo tiempo. 2) Superar la congestión: dar tiempo y medios para considerar las opciones. 3) Seguridad y simplicidad: que participar y decir la verdad sobre lo que uno quiere sea seguro.",
+     "note": "El resto del libro desarrolla cada condición."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Los mercados son reglas, no solo precios",
+     "simple": "Un mercado es un conjunto de reglas que junta a quienes ofrecen con quienes demandan y decide quién se queda con qué. Esas reglas pueden ser escritas o costumbres, pero siempre existen, y por eso se pueden mejorar.",
+     "lesson": "Cada vez que algo escaso se reparte, hay un mercado, aunque nadie lo llame así.",
+     "life": "Mira cómo se asignan en tu empresa los proyectos interesantes o las vacaciones en diciembre: es un mercado con reglas que alguien puede rediseñar.",
+     "crossRef": "Conecta con el diseño de mecanismos del nivel 2: el diseñador elige las reglas del juego para lograr un resultado."
+    },
+    {
+     "title": "Mercados de commodities y mercados de emparejamiento",
+     "simple": "En un mercado de commodities no importa quién te vende: el producto es igual y el precio decide todo. En un mercado de emparejamiento importa con quién terminas, y no basta con querer: también tienes que ser elegido. El trabajo, la universidad o la pareja son mercados de emparejamiento.",
+     "lesson": "Cuando importa con quién terminas, el precio no basta para despejar el mercado.",
+     "life": "Contratar a un desarrollador es emparejamiento: tú lo eliges y él te elige. Subir el sueldo no garantiza que acepte si el equipo o el proyecto no le convencen.",
+     "crossRef": "Conecta con el emparejamiento estable de la teoría formal: asignaciones donde ningún par prefiere irse junto."
+    },
+    {
+     "title": "Los mercados fallan de formas predecibles",
+     "simple": "Cuando un mercado está mal diseñado, aparecen síntomas repetidos: los participantes se adelantan cada vez más, las ofertas se vuelven apuradas, la gente miente sobre lo que quiere o evita participar. Estos síntomas no son mala fe aislada: son la respuesta racional a malas reglas.",
+     "lesson": "Si muchos hacen lo mismo de forma rara, busca la regla que los empuja.",
+     "life": "Si todos en tu equipo piden vacaciones con un año de anticipación, el sistema de asignación premia adelantarse. No regañes a la gente: cambia la regla.",
+     "crossRef": "Es la misma lógica de The Dictator's Handbook: la conducta sale de las reglas, no del carácter."
+    },
+    {
+     "title": "El diseño de mercados como ingeniería",
+     "simple": "La teoría económica da los principios, pero el diseño real exige detalle: probar, observar cómo responde la gente y ajustar. El diseñador trabaja como un ingeniero que conoce la física pero también construye y corrige el puente.",
+     "lesson": "Un buen principio no basta: el diseño se juega en los detalles y en cómo la gente realmente se comporta.",
+     "life": "Cuando cambies un proceso del equipo, pruébalo en pequeño, mira qué hace la gente con él y ajústalo antes de imponerlo a todos.",
+     "crossRef": "Conecta con la estrategia como hipótesis de Rumelt: se prueba, se observa y se corrige."
+    },
+    {
+     "title": "Los mercados necesitan reglas para ser libres",
+     "simple": "Un mercado libre no es un mercado sin reglas. Las reglas bien diseñadas son las que permiten que la gente participe con confianza, encuentre lo que busca y no tenga que hacer trampas para competir.",
+     "lesson": "La libertad de elegir depende de reglas que hagan seguro elegir.",
+     "life": "Un proceso de ascensos con criterios claros da más libertad que uno sin reglas, donde gana quien más presiona al jefe.",
+     "crossRef": "Anticipa el capítulo final sobre mercados libres y diseño de mercados."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Identifica tus mercados",
+     "text": "Lista qué recursos escasos se reparten en tu área y con qué reglas."
+    },
+    {
+     "title": "Busca síntomas",
+     "text": "Adelantos, presiones, mentiras o gente que evita participar indican una mala regla."
+    },
+    {
+     "title": "Diseña como ingeniero",
+     "text": "Prueba cambios en pequeño, observa y ajusta."
+    },
+    {
+     "title": "Piensa en ambos lados",
+     "text": "En emparejamiento, quien elige también debe ser elegido."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Mercados",
+     "text": "Donde algo escaso se reparte, hay un mercado."
+    },
+    {
+     "title": "Emparejamiento",
+     "text": "No basta querer: también hay que ser elegido."
+    },
+    {
+     "title": "Síntomas",
+     "text": "Las conductas raras repetidas revelan reglas malas."
+    },
+    {
+     "title": "Diseño",
+     "text": "Las reglas de un mercado se pueden diseñar y corregir."
+    },
+    {
+     "title": "Libertad",
+     "text": "Un mercado libre necesita buenas reglas."
+    }
+   ],
+   "keyTerms": [
+    "mercado-de-emparejamiento",
+    "mercado-de-commodities",
+    "diseno-de-mercados",
+    "diseno-de-mecanismos",
+    "emparejamiento-estable"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Mercados de cada día",
+   "lede": "Los mercados que funcionan bien parecen naturales, pero detrás hay reglas que se fueron construyendo. Los mercados de bienes estandarizados, como los granos o los pasajes, funcionan porque alguien creó estándares, contratos y lugares de encuentro que los hacen confiables. Los mercados de emparejamiento, en cambio, enfrentan problemas propios porque cada participante es distinto. Este capítulo explica qué hace que un mercado cotidiano funcione y por qué el emparejamiento es otro tipo de problema.",
+   "centralIdea": "Hasta los mercados más simples dependen de reglas y estándares que los hacen confiables; en los mercados de emparejamiento, además, cada transacción es única.",
+   "simple": [
+    "En el mercado de la Duarte, los aguacates se venden casi solos: todos son parecidos, ves el precio y compras. Pero conseguir un buen técnico de confianza para la casa es otra historia: cada uno es distinto, tú lo eliges y él decide si acepta el trabajo.",
+    "El primer caso es un mercado de bienes estandarizados; el segundo, uno de emparejamiento."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Los estándares crean mercados",
+     "simple": "Un producto se vuelve fácil de comerciar cuando se estandariza: se definen grados de calidad y se garantiza que una unidad vale lo mismo que otra. Así el comprador no necesita inspeccionar cada pieza y puede comprar a distancia o a futuro.",
+     "lesson": "La estandarización convierte algo complicado de evaluar en algo que se puede comprar y vender con confianza.",
+     "life": "Los contratos de servicios en la nube son estandarizados: sabes qué compras sin negociar cada detalle. Las consultorías no lo son, por eso cuesta tanto compararlas.",
+     "crossRef": "Conecta con la información asimétrica: el estándar reduce lo que el vendedor sabe y el comprador no."
+    },
+    {
+     "title": "Confianza e infraestructura",
+     "simple": "Para que extraños comercien hacen falta mecanismos que generen confianza: reputación visible, intermediarios que garantizan el pago, formas de resolver disputas. Sin ellos, el mercado se queda pequeño y entre conocidos.",
+     "lesson": "Los mercados grandes necesitan infraestructura de confianza, no solo compradores y vendedores.",
+     "life": "Las calificaciones en plataformas de freelancers son infraestructura de confianza: permiten contratar a alguien que nunca has visto.",
+     "crossRef": "Conecta con la reputación como activo en juegos repetidos (Axelrod)."
+    },
+    {
+     "title": "Lo que el precio resuelve y lo que no",
+     "simple": "En un mercado de bienes estandarizados, el precio sube o baja hasta que la cantidad ofrecida coincide con la demandada. En un mercado de emparejamiento eso no basta: aunque ofrezcas más dinero, la otra parte puede preferir a otro por razones que el precio no captura.",
+     "lesson": "El precio despeja los mercados de cosas iguales; los de personas y lugares distintos necesitan otros mecanismos.",
+     "life": "Una oferta de trabajo alta no compensa un mal jefe o un proyecto aburrido para muchos candidatos. Compite también en lo que el dinero no mide.",
+     "crossRef": "Anticipa el algoritmo de aceptación diferida, que asigna sin usar precios."
+    },
+    {
+     "title": "Los mercados evolucionan con la tecnología",
+     "simple": "Las nuevas tecnologías crean mercados que antes no podían existir, porque bajan el costo de encontrar a la otra parte y de confiar en ella. Pero también crean problemas nuevos, como exceso de opciones o velocidad excesiva.",
+     "lesson": "Cada tecnología que conecta a la gente rediseña mercados, para bien y para mal.",
+     "life": "Las plataformas de empleo multiplicaron las aplicaciones que recibe cada puesto. Ahora el problema de tu equipo de reclutamiento ya no es encontrar candidatos sino procesarlos.",
+     "crossRef": "Conecta con el capítulo sobre congestión."
+    },
+    {
+     "title": "El emparejamiento como problema propio",
+     "simple": "En el emparejamiento, cada participante tiene preferencias sobre los del otro lado y es evaluado por ellos. El reto del mercado es lograr asignaciones donde ningún par prefiera irse junto fuera del sistema.",
+     "lesson": "Un buen mercado de emparejamiento produce asignaciones estables, que nadie quiere romper.",
+     "life": "Si al asignar desarrolladores a proyectos dos personas preferirían intercambiar y el líder también, la asignación no es estable y la gente buscará arreglos por fuera.",
+     "crossRef": "Es el concepto de emparejamiento estable de Gale y Shapley."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Estandariza lo repetido",
+     "text": "Define formatos claros para pedidos, tickets y entregas: bajan la fricción."
+    },
+    {
+     "title": "Construye confianza visible",
+     "text": "Haz visibles los compromisos cumplidos de cada equipo."
+    },
+    {
+     "title": "No todo se arregla con dinero",
+     "text": "En contrataciones y asignaciones, compite también en proyecto, equipo y aprendizaje."
+    },
+    {
+     "title": "Busca la estabilidad",
+     "text": "Revisa si las asignaciones de tu área invitan a arreglos por fuera."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Estándares",
+     "text": "Lo estandarizado se comercia con confianza."
+    },
+    {
+     "title": "Confianza",
+     "text": "Los mercados grandes necesitan infraestructura de confianza."
+    },
+    {
+     "title": "Precio",
+     "text": "El precio no despeja los mercados de emparejamiento."
+    },
+    {
+     "title": "Tecnología",
+     "text": "Cada tecnología rediseña mercados."
+    },
+    {
+     "title": "Estabilidad",
+     "text": "Una buena asignación es la que nadie quiere romper."
+    }
+   ],
+   "keyTerms": [
+    "mercado-de-commodities",
+    "mercado-de-emparejamiento",
+    "emparejamiento-estable",
+    "informacion-asimetrica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Intercambiar riñones",
+   "lede": "Comprar y vender órganos está prohibido en casi todo el mundo, así que el trasplante de riñón de donante vivo es un mercado sin precios. Muchos pacientes tienen un donante dispuesto que no es compatible con ellos. El intercambio de riñones resuelve ese problema emparejando parejas incompatibles entre sí, en ciclos y cadenas. Este capítulo explica cómo se diseñó ese mercado y qué problemas de incentivos, logística y espesor hubo que resolver.",
+   "centralIdea": "Un mercado sin dinero puede crear mucho valor si se diseña bien: emparejar parejas incompatibles entre sí permite trasplantes que de otro modo no ocurrirían.",
+   "simple": [
+    "Imagina que tu hermano necesita un riñón y tú quieres donarle, pero tu sangre no es compatible. En otra ciudad pasa lo mismo con otra familia, pero tu riñón sí le sirve a su paciente y el suyo al tuyo. Si alguien los conecta, se salvan dos vidas.",
+    "El intercambio de riñones es eso: un sistema que encuentra esas coincidencias entre muchas parejas a la vez."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Parejas incompatibles",
+     "simple": "Muchos pacientes tienen un familiar o amigo dispuesto a donar, pero por tipo de sangre o anticuerpos no pueden recibir su órgano. Esa pareja incompatible, sola, no logra nada. Junto a otras parejas incompatibles, puede encontrar un intercambio que funcione.",
+     "lesson": "Recursos que parecen inútiles por sí solos pueden volverse valiosos cuando se combinan con los de otros.",
+     "life": "Un desarrollador sin proyecto adecuado en tu equipo puede ser justo lo que otro equipo necesita, y viceversa. Un intercambio entre áreas libera ese valor.",
+     "crossRef": "Es un mercado de emparejamiento sin dinero."
+    },
+    {
+     "title": "Ciclos y cadenas",
+     "simple": "El intercambio más simple es un ciclo de dos parejas. Ciclos más largos encuentran más coincidencias, pero requieren operar a todos al mismo tiempo para que nadie se arrepienta. Las cadenas empiezan con un donante altruista sin paciente propio, y cada pareja recibe y luego dona, lo que permite escalonar las operaciones.",
+     "lesson": "La forma del intercambio (ciclo o cadena) decide cuántas coincidencias se encuentran y qué riesgo de incumplimiento hay.",
+     "life": "Al reorganizar personas entre equipos, un cambio simultáneo evita que alguien quede sin lugar; un cambio escalonado es más flexible pero necesita compromisos firmes.",
+     "crossRef": "Conecta con los problemas de compromiso de Schelling: el riesgo de que alguien reciba y no done."
+    },
+    {
+     "title": "Espesor: juntar a muchos",
+     "simple": "Cuantas más parejas participan en el mismo sistema, más probable es encontrar coincidencias. Por eso conviene que los hospitales pongan a sus pacientes en una base común en lugar de resolver solo los casos internos fáciles.",
+     "lesson": "Un mercado de emparejamiento funciona mejor cuanto más espeso es.",
+     "life": "Si cada equipo de tu empresa resuelve sus vacantes internamente, nadie encuentra la mejor coincidencia. Una bolsa común de movilidad interna crea espesor.",
+     "crossRef": "Es la primera condición de un buen mercado: el espesor."
+    },
+    {
+     "title": "Incentivos de los participantes",
+     "simple": "Si un hospital puede resolver internamente sus casos fáciles y enviar al sistema común solo los difíciles, el sistema común se empobrece. El diseño debe lograr que a cada hospital le convenga compartir todos sus casos.",
+     "lesson": "Un mercado común solo funciona si a cada participante le conviene aportar lo que tiene, no solo lo que le sobra.",
+     "life": "Si los líderes solo ofrecen a la movilidad interna a las personas que no quieren, nadie confiará en ella. Diseña incentivos para que compartan también a los buenos.",
+     "crossRef": "Conecta con la compatibilidad de incentivos del diseño de mecanismos."
+    },
+    {
+     "title": "Diseñar con las restricciones reales",
+     "simple": "Un diseño teórico perfecto sirve de poco si choca con la logística real: quirófanos, transporte de órganos, pruebas médicas, plazos. El diseño de mercados avanza adaptando el algoritmo a esas restricciones y corrigiendo lo que falla en la práctica.",
+     "lesson": "El mejor mecanismo es el que funciona con las restricciones reales, no el más elegante en papel.",
+     "life": "Un nuevo proceso de despliegue puede ser perfecto en el diagrama y fallar por un detalle operativo. Involucra a quienes lo ejecutan antes de lanzarlo.",
+     "crossRef": "Conecta con el diseño de mercados como ingeniería del capítulo 1."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca intercambios",
+     "text": "Revisa si personas o recursos mal ubicados podrían intercambiarse entre equipos."
+    },
+    {
+     "title": "Crea espesor",
+     "text": "Junta en un solo lugar las oportunidades internas para que haya más coincidencias."
+    },
+    {
+     "title": "Alinea incentivos",
+     "text": "Haz que a cada líder le convenga compartir sus mejores recursos, no solo los que le sobran."
+    },
+    {
+     "title": "Prueba la logística",
+     "text": "Valida el diseño con quienes lo van a ejecutar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sin dinero",
+     "text": "Un mercado sin precios también puede crear mucho valor."
+    },
+    {
+     "title": "Combinar",
+     "text": "Lo inútil por sí solo puede servir combinado."
+    },
+    {
+     "title": "Espesor",
+     "text": "Más participantes, más coincidencias."
+    },
+    {
+     "title": "Incentivos",
+     "text": "Cada participante debe querer aportar todo lo que tiene."
+    },
+    {
+     "title": "Realidad",
+     "text": "El diseño debe funcionar con las restricciones reales."
+    }
+   ],
+   "keyTerms": [
+    "intercambio-de-rinones",
+    "espesor-del-mercado",
+    "mercado-de-emparejamiento",
+    "compatibilidad-de-incentivos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Demasiado pronto: adelantarse al mercado",
+   "lede": "Cuando los buenos candidatos escasean, cada empleador tiene la tentación de hacer su oferta un poco antes que los demás. Los demás responden adelantándose también, y el mercado termina cerrando tratos cada vez más temprano, cuando todavía se sabe poco sobre los candidatos y los candidatos saben poco sobre lo que quieren. Este capítulo explica esa carrera, por qué es difícil de detener y qué la detiene.",
+   "centralIdea": "Cuando a cada participante le conviene adelantarse un poco, el mercado entero se desplaza hacia decisiones tempranas y mal informadas, y el mercado pierde espesor.",
+   "simple": [
+    "Si cada colegio privado de Santo Domingo abre su admisión un mes antes que el otro para asegurar a los mejores estudiantes, al final las familias tendrán que decidir casi con un año de anticipación, sin saber cómo les fue a sus hijos ese año.",
+    "Nadie quiere ese resultado, pero a cada colegio le conviene adelantarse un poco."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La carrera por adelantarse",
+     "simple": "Si un participante ofrece antes que los demás, se queda con buenos candidatos que todavía no tienen otras opciones. Los demás pierden y responden adelantándose aún más. Cada paso es racional, pero el resultado colectivo es un mercado que se mueve cada vez más temprano.",
+     "lesson": "Lo que es racional para cada uno puede ser malo para todos: adelantarse es un dilema colectivo.",
+     "life": "Si cada equipo de tu empresa reclama a los pasantes con meses de anticipación, terminarán eligiendo antes de conocerlos. Coordina una fecha común.",
+     "crossRef": "Es un dilema del prisionero con muchos jugadores."
+    },
+    {
+     "title": "Decidir con poca información",
+     "simple": "Cuanto más temprano se cierra un trato, menos información tienen ambas partes: el empleador no ha visto el desempeño final del candidato y el candidato no sabe qué otras opciones tendrá ni qué le gusta. Los emparejamientos resultantes son peores.",
+     "lesson": "Adelantar las decisiones las hace peores porque se toman antes de tener la información relevante.",
+     "life": "Comprometer la arquitectura de un proyecto el primer día, antes de entender los requisitos, es adelantarse al mercado. Decide en el último momento responsable.",
+     "crossRef": "Conecta con Thinking in Bets: decidir con información incompleta tiene costo."
+    },
+    {
+     "title": "Un mercado disperso pierde espesor",
+     "simple": "Cuando cada participante cierra tratos en un momento distinto, ya no hay un momento en que todas las opciones estén disponibles a la vez. El candidato no puede comparar ofertas y el empleador no puede comparar candidatos.",
+     "lesson": "Adelantarse destruye el espesor del mercado porque dispersa las decisiones en el tiempo.",
+     "life": "Si las ofertas de movilidad interna salen cada una por su lado, nadie puede comparar. Publícalas juntas en una ventana común.",
+     "crossRef": "Conecta con el espesor del mercado del capítulo 3."
+    },
+    {
+     "title": "Por qué las prohibiciones fallan",
+     "simple": "Fijar una fecha mínima para hacer ofertas suele fracasar si a cada participante le conviene romperla y no hay forma de castigarlo. Algunos hacen ofertas informales, otros presionan para una respuesta inmediata. La regla existe en papel pero no se cumple.",
+     "lesson": "Una regla que a cada uno le conviene romper solo funciona si se hace cumplir o si deja de convenir romperla.",
+     "life": "Decir «nadie contrata pasantes antes de marzo» no sirve si un equipo gana mucho saltándose la regla. Hace falta un mecanismo que haga inútil adelantarse.",
+     "crossRef": "Conecta con los acuerdos que no se sostienen sin vigilancia (Olson y Axelrod)."
+    },
+    {
+     "title": "Lo que detiene la carrera",
+     "simple": "La carrera se detiene cuando esperar se vuelve seguro: un mecanismo centralizado que reúne a todos en una misma fecha y produce asignaciones estables quita la ventaja de adelantarse, porque los mejores candidatos estarán disponibles en esa fecha.",
+     "lesson": "Para frenar la carrera por adelantarse, hay que hacer que esperar sea la mejor estrategia.",
+     "life": "Un proceso de asignación anual donde todos los equipos y personas expresan preferencias a la vez elimina los arreglos de pasillo.",
+     "crossRef": "Anticipa la aceptación diferida del capítulo 8."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Detecta la carrera",
+     "text": "Si las decisiones se toman cada vez antes, hay una carrera por adelantarse."
+    },
+    {
+     "title": "Fija ventanas comunes",
+     "text": "Concentra decisiones de asignación en un mismo momento."
+    },
+    {
+     "title": "Haz seguro esperar",
+     "text": "Diseña el proceso para que adelantarse no dé ventaja."
+    },
+    {
+     "title": "Decide con información",
+     "text": "Pospón compromisos hasta tener datos suficientes."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Carrera",
+     "text": "Adelantarse es racional para uno y malo para todos."
+    },
+    {
+     "title": "Información",
+     "text": "Decidir temprano es decidir a ciegas."
+    },
+    {
+     "title": "Espesor",
+     "text": "Las decisiones dispersas vacían el mercado."
+    },
+    {
+     "title": "Reglas",
+     "text": "Prohibir no basta si conviene romper la regla."
+    },
+    {
+     "title": "Solución",
+     "text": "Haz que esperar sea la mejor estrategia."
+    }
+   ],
+   "keyTerms": [
+    "desenredo-del-mercado",
+    "espesor-del-mercado",
+    "dilema-del-prisionero"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Demasiado rápido: el costo de la velocidad",
+   "lede": "Además de adelantarse en el calendario, los participantes pueden presionar con la velocidad: ofertas que vencen en horas para que el otro no pueda comparar. Y en los mercados financieros electrónicos, la velocidad se vuelve una carrera armamentista donde se gana por microsegundos. Este capítulo explica por qué la velocidad excesiva daña a los mercados y cómo pequeños cambios de diseño, como dar tiempo o agrupar las transacciones, la neutralizan.",
+   "centralIdea": "Cuando la ventaja está en ser más rápido que los demás, los participantes gastan recursos en velocidad en lugar de en valor, y el mercado pierde la oportunidad de comparar.",
+   "simple": [
+    "Un dealer de carros te dice: «esta oferta es solo hasta las cinco de la tarde». No es casualidad: quiere que no tengas tiempo de ir al dealer de al lado a comparar.",
+    "La prisa favorece a quien la impone, no al mercado."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ofertas que explotan",
+     "simple": "Una oferta explosiva vence muy rápido, antes de que el otro pueda recibir y comparar otras opciones. Quien la hace se asegura un sí de alguien que tal vez preferiría otra cosa. El resultado son emparejamientos peores y desconfianza.",
+     "lesson": "Una oferta con plazo muy corto es una forma de quitarle al otro la posibilidad de comparar.",
+     "life": "Si un reclutador te pide responder en 24 horas, pide más tiempo con calma. Y como líder, no uses plazos explosivos con candidatos: atraes a quienes no tenían alternativas.",
+     "crossRef": "Conecta con el control de las opciones de la ley 31 de Greene."
+    },
+    {
+     "title": "Dar tiempo para decidir",
+     "simple": "Una regla simple contra las ofertas explosivas es garantizar al receptor el derecho a aceptar o cambiar su decisión hasta una fecha común. Así, esperar deja de ser arriesgado y presionar deja de dar ventaja.",
+     "lesson": "Dar a todos el mismo plazo para decidir quita la ventaja de presionar.",
+     "life": "En una convocatoria interna, fija una fecha común para que todos respondan. Nadie debe perder su lugar por pedir unos días.",
+     "crossRef": "Es una forma de hacer el mercado más seguro (capítulo 7)."
+    },
+    {
+     "title": "La carrera por microsegundos",
+     "simple": "En mercados electrónicos que funcionan de forma continua, quien recibe la información y actúa primero, aunque sea por una fracción de segundo, puede ganar a costa de los demás. Eso desata una carrera de inversión en velocidad que no mejora la calidad del mercado.",
+     "lesson": "Si la regla premia la velocidad, la gente invertirá en velocidad aunque no cree valor.",
+     "life": "Si en tu equipo se premia al primero que responde en el chat de incidentes, la gente competirá por responder primero, no por responder bien.",
+     "crossRef": "Es un juego de suma cero con costos: una carrera armamentista."
+    },
+    {
+     "title": "Agrupar en lotes",
+     "simple": "Una alternativa al mercado continuo es reunir las órdenes durante un intervalo muy corto y procesarlas todas juntas, por precio y no por orden de llegada. Así, ser una fracción de segundo más rápido deja de importar.",
+     "lesson": "Cambiar el tiempo del mercado, de continuo a por lotes, puede eliminar una carrera inútil.",
+     "life": "En lugar de atender pedidos de otros equipos en orden de llegada, agrúpalos y priorízalos cada semana por valor. Desaparece la ventaja de quien escribe primero.",
+     "crossRef": "Conecta con el diseño de mecanismos: la misma gente actúa distinto con otra regla de tiempo."
+    },
+    {
+     "title": "La velocidad no es neutral",
+     "simple": "La velocidad de un mercado es una decisión de diseño. Más rápido no siempre es mejor: un mercado necesita ser lo bastante rápido para no congestionarse, pero lo bastante lento para que la gente pueda considerar sus opciones.",
+     "lesson": "La velocidad correcta depende del mercado: ni tan lenta que congestione ni tan rápida que impida comparar.",
+     "life": "Un ciclo de aprobación de cambios debe ser rápido para no frenar, pero con tiempo suficiente para revisar. Ajusta el ritmo, no lo maximices.",
+     "crossRef": "Anticipa el capítulo de congestión."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No uses plazos explosivos",
+     "text": "Da tiempo razonable a candidatos y equipos para decidir."
+    },
+    {
+     "title": "Fija fechas comunes",
+     "text": "Que todos respondan en el mismo momento."
+    },
+    {
+     "title": "No premies la prisa",
+     "text": "Revisa si tus reglas premian llegar primero en lugar de hacerlo bien."
+    },
+    {
+     "title": "Usa lotes",
+     "text": "Agrupa pedidos y prioriza por valor, no por orden de llegada."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Presión",
+     "text": "La oferta explosiva quita la opción de comparar."
+    },
+    {
+     "title": "Tiempo",
+     "text": "Un plazo común neutraliza la prisa."
+    },
+    {
+     "title": "Carrera",
+     "text": "Premiar la velocidad gasta recursos sin crear valor."
+    },
+    {
+     "title": "Lotes",
+     "text": "Agrupar elimina la ventaja de llegar primero."
+    },
+    {
+     "title": "Ritmo",
+     "text": "La velocidad de un mercado es una decisión de diseño."
+    }
+   ],
+   "keyTerms": [
+    "oferta-explosiva",
+    "subasta-por-lotes",
+    "espesor-del-mercado"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Congestión: por qué los mercados espesos deben funcionar rápido",
+   "lede": "Un mercado espeso tiene muchas opciones, pero considerar cada una toma tiempo. Si hay demasiadas ofertas, aplicaciones o mensajes para procesarlos, el mercado se congestiona: la gente no alcanza a evaluar sus opciones y termina decidiendo con lo poco que pudo mirar. Este capítulo explica la congestión, por qué aparece justo cuando un mercado tiene éxito y cómo se alivia con mecanismos centralizados y señales.",
+   "centralIdea": "El espesor trae su propio problema: con demasiadas opciones y poco tiempo para evaluarlas, el mercado se congestiona y las decisiones empeoran.",
+   "simple": [
+    "Un restaurante nuevo en la Zona Colonial se pone de moda y empieza a recibir cien reservas por WhatsApp cada noche. No da abasto para responder, se le pierden mensajes y termina sentando a quien insistió más, no a quien llegó primero.",
+    "El éxito trajo espesor, y el espesor trajo congestión."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Qué es la congestión",
+     "simple": "Un mercado está congestionado cuando los participantes no tienen tiempo suficiente para considerar todas las opciones disponibles. Hacer ofertas, esperar respuestas y evaluar candidatos toma tiempo, y si hay muchos, el proceso no alcanza.",
+     "lesson": "Tener muchas opciones no sirve si no hay tiempo para considerarlas.",
+     "life": "Si tu equipo recibe trescientas aplicaciones para una vacante y solo revisa veinte, el mercado está congestionado: el mejor candidato puede estar entre las que nadie leyó.",
+     "crossRef": "Es la segunda condición de un buen mercado."
+    },
+    {
+     "title": "Las ofertas en secuencia no escalan",
+     "simple": "Cuando las ofertas se hacen una por una y cada una espera respuesta, el proceso es lento. Si el primer candidato rechaza tarde, el empleador ya perdió a sus siguientes opciones, que aceptaron otras ofertas. Al final, muchos quedan con emparejamientos peores de los que podrían tener.",
+     "lesson": "Un mercado que procesa ofertas una por una se atasca cuando hay muchas.",
+     "life": "Si ofreces un puesto a un candidato y esperas su respuesta antes de hablar con el siguiente, puedes perder a todos. Gestiona varios procesos en paralelo con plazos claros.",
+     "crossRef": "Conecta con las ofertas explosivas: son una reacción a la congestión."
+    },
+    {
+     "title": "Centralizar para descongestionar",
+     "simple": "Un mecanismo centralizado reúne las preferencias de todos y calcula la asignación de una sola vez. Lo que a mano tomaría semanas de ofertas y respuestas, el algoritmo lo resuelve en segundos, sin que nadie pierda oportunidades por falta de tiempo.",
+     "lesson": "Un algoritmo que procesa todas las preferencias a la vez elimina la congestión.",
+     "life": "Para asignar personas a proyectos, recoge las preferencias de todos y asigna de una vez, en lugar de negociar caso por caso durante semanas.",
+     "crossRef": "Anticipa la aceptación diferida."
+    },
+    {
+     "title": "Aplicar a todo agrava la congestión",
+     "simple": "Cuando aplicar es barato, como con un clic, la gente aplica a muchísimas opciones, incluidas las que no le interesan de verdad. Eso inunda a los receptores, que ya no pueden distinguir el interés real del interés de paso.",
+     "lesson": "Si postularse es casi gratis, las postulaciones dejan de informar sobre el interés real.",
+     "life": "Si cualquiera puede pedir un cambio de prioridad al equipo de plataforma con un formulario, recibirán tantos que no sabrán cuáles importan. Pide justificar el impacto.",
+     "crossRef": "Anticipa el capítulo sobre señales."
+    },
+    {
+     "title": "El éxito trae congestión",
+     "simple": "Un mercado que funciona bien atrae a más participantes, y más participantes traen más congestión. Por eso el diseño de un mercado no termina: cada mejora cambia el comportamiento de la gente y crea nuevos problemas que hay que resolver.",
+     "lesson": "Diseñar mercados es un proceso continuo, porque cada solución crea las condiciones del próximo problema.",
+     "life": "Si tu canal de soporte interno funciona bien, todos lo usarán y se saturará. Planea desde antes cómo escalarlo.",
+     "crossRef": "Conecta con el pensamiento sistémico de Meadows: las soluciones cambian el sistema."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide la congestión",
+     "text": "Compara cuántas opciones recibes con cuántas puedes evaluar de verdad."
+    },
+    {
+     "title": "Procesa en paralelo",
+     "text": "Lleva varios procesos a la vez con plazos claros."
+    },
+    {
+     "title": "Centraliza",
+     "text": "Asigna de una sola vez con las preferencias de todos."
+    },
+    {
+     "title": "Encarece un poco el pedido",
+     "text": "Pide una justificación breve para que las solicitudes informen interés real."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tiempo",
+     "text": "Sin tiempo para evaluar, las opciones no sirven."
+    },
+    {
+     "title": "Secuencia",
+     "text": "Las ofertas una por una no escalan."
+    },
+    {
+     "title": "Algoritmo",
+     "text": "Centralizar elimina la congestión."
+    },
+    {
+     "title": "Costo",
+     "text": "Postular gratis destruye la información."
+    },
+    {
+     "title": "Éxito",
+     "text": "Un buen mercado se congestiona por su propio éxito."
+    }
+   ],
+   "keyTerms": [
+    "congestion-del-mercado",
+    "espesor-del-mercado",
+    "mercado-de-emparejamiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Demasiado arriesgado: confianza, seguridad y simplicidad",
+   "lede": "Un mercado puede ser espeso y no estar congestionado, y aun así fallar si participar es arriesgado. Si decir la verdad sobre lo que quieres te perjudica, la gente esconde sus preferencias, juega estratégicamente y el mercado toma malas decisiones porque trabaja con información falsa. Este capítulo explica la tercera condición de un buen mercado: que participar y ser honesto sea seguro y simple.",
+   "centralIdea": "Un mercado funciona cuando a cada participante le conviene decir la verdad sobre lo que quiere; si mentir conviene, el mercado decide con datos falsos.",
+   "simple": [
+    "Si en una rifa de turnos para vacaciones el sistema castiga a quien pide su primera opción y no la obtiene, nadie pedirá lo que de verdad quiere: todos pedirán lo que creen que pueden conseguir.",
+    "Un buen sistema hace que pedir lo que quieres sea siempre lo más seguro."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La seguridad de decir la verdad",
+     "simple": "Un mecanismo es seguro, o a prueba de estrategia, cuando a cada participante le conviene informar sus verdaderas preferencias, sin importar lo que hagan los demás. Así nadie necesita adivinar ni calcular cómo engañar al sistema.",
+     "lesson": "El mejor mecanismo hace que la honestidad sea la estrategia dominante.",
+     "life": "Al pedir preferencias de proyectos a tu equipo, explica y garantiza que pedir su primera opción nunca les hará perder lo que habrían obtenido.",
+     "crossRef": "Conecta con la estrategia dominante y la compatibilidad de incentivos."
+    },
+    {
+     "title": "Cuando mentir conviene",
+     "simple": "Si el mecanismo premia a quien oculta sus preferencias, por ejemplo dando prioridad a quien pone una opción en primer lugar, los participantes listan primero lo que creen alcanzable en lugar de lo que quieren. El sistema asigna con información falsa y los resultados empeoran.",
+     "lesson": "Un mecanismo manipulable obliga a la gente a jugar en lugar de decir lo que quiere.",
+     "life": "Si la prioridad de los pedidos depende de cuánto exagera cada equipo la urgencia, todos exagerarán y perderás la señal real.",
+     "crossRef": "Anticipa los problemas del sistema escolar del capítulo 9."
+    },
+    {
+     "title": "Simplicidad",
+     "simple": "Un mecanismo complicado favorece a quien entiende sus trucos y perjudica a quien no. Las reglas simples y fáciles de entender protegen a los participantes menos sofisticados y aumentan la participación.",
+     "lesson": "La complejidad del mecanismo es una ventaja para los expertos y una trampa para los demás.",
+     "life": "Si el proceso de ascensos solo lo entienden los veteranos, favorece a quienes conocen sus trucos. Simplifícalo y explícalo a todos.",
+     "crossRef": "Conecta con la información asimétrica."
+    },
+    {
+     "title": "Confianza y privacidad",
+     "simple": "Los participantes deben confiar en que la información que comparten no se usará en su contra. Si revelar lo que quieres permite que otros se aprovechen, nadie lo revelará y el mercado no tendrá la información que necesita.",
+     "lesson": "Un mercado necesita proteger la información que pide a los participantes.",
+     "life": "Si una persona dice en confianza que quiere cambiar de equipo y eso se usa para bajarle la evaluación, nadie volverá a decirlo. Protege esa información.",
+     "crossRef": "Conecta con la seguridad psicológica de los equipos."
+    },
+    {
+     "title": "Participar debe valer la pena",
+     "simple": "Si a un participante le va mejor arreglando sus tratos por fuera, abandonará el mercado central y este se debilitará. El diseño debe lograr que quedarse adentro sea al menos tan bueno como cualquier arreglo externo.",
+     "lesson": "Un mercado sobrevive si a nadie le conviene salirse para negociar por su cuenta.",
+     "life": "Si los mejores desarrolladores consiguen sus cambios de equipo hablando directamente con los líderes, el proceso formal muere. Hazlo mejor que el atajo.",
+     "crossRef": "Conecta con el emparejamiento estable: nadie prefiere irse junto por fuera."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Haz segura la honestidad",
+     "text": "Garantiza que decir lo que uno quiere nunca perjudica."
+    },
+    {
+     "title": "Simplifica",
+     "text": "Que cualquiera entienda cómo funciona el proceso."
+    },
+    {
+     "title": "Protege lo que te dicen",
+     "text": "La información compartida no se usa en contra de quien la da."
+    },
+    {
+     "title": "Compite con los atajos",
+     "text": "El proceso formal debe ser mejor que el arreglo de pasillo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Verdad",
+     "text": "El buen mecanismo hace dominante la honestidad."
+    },
+    {
+     "title": "Manipulación",
+     "text": "Si mentir conviene, el sistema decide con datos falsos."
+    },
+    {
+     "title": "Simplicidad",
+     "text": "Lo complicado favorece a los expertos."
+    },
+    {
+     "title": "Confianza",
+     "text": "Sin privacidad, nadie revela lo que quiere."
+    },
+    {
+     "title": "Participación",
+     "text": "Quedarse adentro debe convenir más que salirse."
+    }
+   ],
+   "keyTerms": [
+    "a-prueba-de-estrategia",
+    "compatibilidad-de-incentivos",
+    "estrategia-dominante",
+    "emparejamiento-estable"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Emparejamientos médicos: la aceptación diferida",
+   "lede": "El mercado de residencias médicas es el ejemplo clásico de un mercado que se adelantó, se congestionó y se volvió arriesgado, y que se arregló con un mecanismo centralizado. El corazón de ese mecanismo es el algoritmo de aceptación diferida: los de un lado proponen, los del otro retienen la mejor propuesta recibida sin comprometerse, y el proceso se repite hasta que nadie más propone. Este capítulo explica cómo funciona, por qué produce asignaciones estables y qué ajustes exige la realidad, como las parejas que buscan trabajo juntas.",
+   "centralIdea": "La aceptación diferida produce asignaciones estables y hace seguro decir la verdad para quienes proponen, por eso puede reemplazar un mercado caótico.",
+   "centralNote": "La clave está en que nadie acepta de forma definitiva hasta el final: cada aceptación es provisional.",
+   "simple": [
+    "Imagina repartir pasantes entre los equipos de una empresa. Cada pasante pide su equipo favorito. Cada equipo se queda provisionalmente con los mejores que le pidieron y rechaza al resto. Los rechazados piden su siguiente opción, y así hasta que nadie quede rechazado con opciones pendientes.",
+    "Al final nadie quiere romper su asignación para irse con otro que también lo prefiera."
+   ],
+   "rules": [
+    {
+     "label": "Aceptación diferida, paso a paso",
+     "text": "1) Cada participante del lado que propone pide su opción favorita. 2) Cada receptor retiene provisionalmente las mejores propuestas que caben y rechaza las demás. 3) Los rechazados proponen a su siguiente opción. 4) Se repite hasta que nadie sea rechazado o se agoten las opciones. 5) Las retenciones provisionales se vuelven definitivas.",
+     "note": "Es el algoritmo de Gale y Shapley."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Retener sin comprometerse",
+     "simple": "En la aceptación diferida, el receptor no acepta de inmediato: guarda la mejor propuesta que ha recibido hasta ahora y puede cambiarla si llega una mejor. Eso evita que alguien se comprometa con una opción buena cuando una mejor estaba por llegar.",
+     "lesson": "Posponer la aceptación definitiva permite comparar todas las opciones antes de decidir.",
+     "life": "Al seleccionar proveedores, mantén la mejor propuesta como provisional hasta cerrar la ronda en lugar de firmar con la primera aceptable.",
+     "crossRef": "Contrasta con las ofertas explosivas, que obligan a aceptar sin comparar.",
+     "diagram": {
+      "type": "table",
+      "caption": "Ejemplo ilustrativo: dos rondas de aceptación diferida (cada equipo tiene un cupo)",
+      "headers": [
+       "Ronda",
+       "Propuestas",
+       "Retenidas",
+       "Rechazadas"
+      ],
+      "rows": [
+       [
+        "1",
+        "Ana → Datos; Beto → Datos; Carla → Web",
+        "Datos: Ana; Web: Carla",
+        "Beto"
+       ],
+       [
+        "2",
+        "Beto → Web (su segunda opción)",
+        "Datos: Ana; Web: Beto",
+        "Carla"
+       ],
+       [
+        "3",
+        "Carla → Móvil (su segunda opción)",
+        "Datos: Ana; Web: Beto; Móvil: Carla",
+        "Nadie"
+       ]
+      ],
+      "note": "Web prefiere a Beto sobre Carla, por eso cambia su retención en la ronda 2."
+     }
+    },
+    {
+     "title": "Estabilidad",
+     "simple": "Una asignación es estable si no existe un par que se prefiera mutuamente por encima de lo que le tocó. La aceptación diferida siempre produce una asignación estable, y por eso los participantes no tienen motivo para buscar arreglos por fuera.",
+     "lesson": "Una asignación estable se sostiene sola porque nadie gana rompiéndola.",
+     "life": "Si después de asignar proyectos un desarrollador y un líder se prefieren mutuamente sobre lo que les tocó, el arreglo durará poco. Busca asignaciones estables.",
+     "crossRef": "Es el emparejamiento estable de la teoría formal."
+    },
+    {
+     "title": "Quién propone importa",
+     "simple": "El algoritmo da la mejor asignación estable posible al lado que propone. Además, para quienes proponen es seguro decir la verdad: mentir sobre sus preferencias nunca les mejora el resultado. Por eso suele elegirse como lado que propone al que tiene menos poder o más necesidad de protección.",
+     "lesson": "El diseño decide qué lado sale favorecido y para quién es seguro ser honesto.",
+     "life": "Si quieres proteger a los desarrolladores al asignar proyectos, haz que ellos propongan. Su mejor estrategia será pedir lo que de verdad quieren.",
+     "crossRef": "Conecta con la propiedad a prueba de estrategia del capítulo 7."
+    },
+    {
+     "title": "Parejas y otras complicaciones",
+     "simple": "La realidad trae complicaciones que el algoritmo básico no contempla: parejas que necesitan trabajar en la misma ciudad, puestos que dependen de otros, preferencias combinadas. El diseño práctico adapta el algoritmo a esas restricciones, aunque la teoría ya no garantice todo en cada caso.",
+     "lesson": "Un buen algoritmo se adapta a las necesidades reales de los participantes, aunque pierda algo de elegancia.",
+     "life": "Si dos personas de tu equipo necesitan trabajar en el mismo turno por razones familiares, inclúyelo en el proceso en vez de ignorarlo y forzar arreglos por fuera.",
+     "crossRef": "Conecta con el diseño como ingeniería del capítulo 1."
+    },
+    {
+     "title": "Por qué la gente vuelve al mercado",
+     "simple": "Un mercado centralizado solo funciona si la gente decide participar. Cuando el mecanismo produce asignaciones estables y es seguro, los participantes dejan de adelantarse y de presionar, porque esperar al proceso central les da al menos lo mismo que un arreglo por su cuenta.",
+     "lesson": "La estabilidad y la seguridad son lo que convence a la gente de participar en lugar de saltarse el sistema.",
+     "life": "Si quieres que los equipos dejen de reclutar por su cuenta, el proceso central debe darles resultados tan buenos o mejores que el atajo.",
+     "crossRef": "Resuelve el problema de adelantarse del capítulo 4."
+    }
+   ],
+   "case": {
+    "title": "Asignar pasantes a equipos",
+    "setup": "Ejemplo ilustrativo. Tres pasantes (Ana, Beto, Carla) y tres equipos (Datos, Web, Móvil), cada uno con un cupo. Preferencias de los pasantes: Ana: Datos, Web, Móvil. Beto: Datos, Web, Móvil. Carla: Web, Móvil, Datos. Preferencias de los equipos: Datos: Ana, Beto, Carla. Web: Beto, Carla, Ana. Móvil: Carla, Ana, Beto.",
+    "steps": [
+     "Ronda 1: Ana y Beto proponen a Datos; Carla a Web. Datos retiene a Ana (la prefiere) y rechaza a Beto. Web retiene a Carla.",
+     "Ronda 2: Beto propone a Web. Web prefiere a Beto sobre Carla: retiene a Beto y rechaza a Carla.",
+     "Ronda 3: Carla propone a Móvil, que la retiene. Nadie queda rechazado.",
+     "Resultado: Ana en Datos, Beto en Web, Carla en Móvil."
+    ],
+    "solution": "La asignación es estable: Carla preferiría Web, pero Web prefiere a Beto, que ya está ahí. Ningún pasante y ningún equipo se prefieren mutuamente por encima de lo que les tocó.",
+    "life": "Puedes aplicar este procedimiento con una hoja de cálculo para asignar proyectos, guardias o mentorías."
+   },
+   "leaderChecks": [
+    {
+     "title": "Pospón compromisos",
+     "text": "Retén la mejor opción como provisional hasta cerrar la ronda."
+    },
+    {
+     "title": "Busca estabilidad",
+     "text": "Revisa que nadie se prefiera mutuamente fuera de su asignación."
+    },
+    {
+     "title": "Elige quién propone",
+     "text": "Haz proponer al lado que quieres proteger."
+    },
+    {
+     "title": "Incluye restricciones reales",
+     "text": "Considera parejas, turnos y dependencias en el proceso."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Diferir",
+     "text": "Aceptar provisionalmente permite comparar."
+    },
+    {
+     "title": "Estable",
+     "text": "La asignación estable se sostiene sola."
+    },
+    {
+     "title": "Lado",
+     "text": "Quien propone sale favorecido y puede ser honesto."
+    },
+    {
+     "title": "Realidad",
+     "text": "El algoritmo se adapta a necesidades reales."
+    },
+    {
+     "title": "Participar",
+     "text": "Seguridad y estabilidad atraen a la gente al mercado."
+    }
+   ],
+   "keyTerms": [
+    "aceptacion-diferida",
+    "emparejamiento-estable",
+    "a-prueba-de-estrategia",
+    "mercado-de-emparejamiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Elegir escuela: nivelar el terreno de juego",
+   "lede": "En muchas ciudades, las familias eligen escuela pública mediante un sistema de asignación. Cuando ese sistema premia a quien pone una escuela en primer lugar, las familias informadas juegan estratégicamente y las menos informadas pierden. Este capítulo explica por qué los sistemas manipulables castigan a los más vulnerables, cómo se reemplazaron por la aceptación diferida y qué problemas aparecen con los empates y las prioridades.",
+   "centralIdea": "Un sistema de asignación que se puede manipular favorece a los que saben manipularlo; uno a prueba de estrategia nivela el terreno para todos.",
+   "simple": [
+    "Si para conseguir cupo en el liceo bueno del sector tienes que saber qué truco usar al llenar el formulario, las familias con contactos y tiempo lo conseguirán y las demás no.",
+    "Un buen sistema permite a cualquier familia pedir lo que de verdad quiere sin riesgo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El mecanismo de primera opción",
+     "simple": "Algunos sistemas asignan primero a quienes pusieron cada escuela como primera opción. Si no consigues tu primera opción, al pasar a tu segunda ya está llena con quienes la pusieron primero. Poner primero una escuela popular puede dejarte sin ninguna buena.",
+     "lesson": "Un mecanismo que premia la primera opción obliga a la gente a no pedir lo que quiere.",
+     "life": "Si al asignar turnos de vacaciones das prioridad absoluta a la primera opción, quien pide diciembre y no lo obtiene se queda con lo peor. La gente aprenderá a no pedir lo que quiere.",
+     "crossRef": "Es lo contrario de un mecanismo a prueba de estrategia."
+    },
+    {
+     "title": "Los ingenuos pierden",
+     "simple": "En un sistema manipulable, las familias que entienden el truco eligen estratégicamente y las que dicen honestamente lo que quieren salen perjudicadas. El sistema castiga la honestidad y premia la información privilegiada.",
+     "lesson": "Un sistema manipulable transfiere ventajas de los honestos a los estratégicos.",
+     "life": "Si en tu empresa solo los que saben negociar con recursos humanos consiguen buenos aumentos, el sistema castiga a quienes confían en el proceso.",
+     "crossRef": "Conecta con la información asimétrica y la equidad."
+    },
+    {
+     "title": "Cambiar a aceptación diferida",
+     "simple": "Reemplazar el mecanismo de primera opción por la aceptación diferida con los estudiantes proponiendo hace que a cada familia le convenga listar sus preferencias reales. Ya no hace falta adivinar ni conocer trucos.",
+     "lesson": "Un mecanismo a prueba de estrategia protege a quienes no saben o no pueden jugar.",
+     "life": "Cuando diseñes un proceso interno, pregunta: ¿alguien gana mintiendo sobre lo que quiere? Si la respuesta es sí, rediseña.",
+     "crossRef": "Aplica el algoritmo del capítulo 8."
+    },
+    {
+     "title": "Desempatar es una decisión de diseño",
+     "simple": "Muchas familias tienen la misma prioridad para una escuela, y hay que desempatar con un sorteo. Usar un solo sorteo para todas las escuelas o uno distinto para cada una cambia los resultados: el desempate no es un detalle técnico sino una decisión con consecuencias.",
+     "lesson": "Hasta las reglas de desempate afectan quién obtiene qué.",
+     "life": "Si dos personas tienen igual derecho a un turno, decide de antemano cómo desempatar y publícalo, en lugar de improvisar cada vez.",
+     "crossRef": "Conecta con el ruido: decisiones arbitrarias en casos iguales."
+    },
+    {
+     "title": "Prioridades y valores",
+     "simple": "Un sistema de asignación también expresa valores: dar prioridad a hermanos, a quienes viven cerca o a ciertos grupos. El diseñador debe hacer esas prioridades explícitas y transparentes, porque el algoritmo las aplicará de forma estricta.",
+     "lesson": "Las prioridades del sistema son decisiones de valores que deben ser explícitas.",
+     "life": "Si al asignar proyectos das prioridad a la antigüedad o al desarrollo de los más nuevos, dilo claramente. El sistema aplicará lo que decidas.",
+     "crossRef": "Conecta con las reglas frente a estándares de Noise."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta si mentir conviene",
+     "text": "Revisa si alguien gana ocultando lo que quiere."
+    },
+    {
+     "title": "Protege a los honestos",
+     "text": "Que confiar en el proceso nunca perjudique."
+    },
+    {
+     "title": "Define desempates",
+     "text": "Decide y publica cómo se resuelven los empates."
+    },
+    {
+     "title": "Explicita prioridades",
+     "text": "Haz visibles los valores que aplica el sistema."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Primera opción",
+     "text": "Premiar la primera opción castiga la honestidad."
+    },
+    {
+     "title": "Equidad",
+     "text": "Lo manipulable favorece a los informados."
+    },
+    {
+     "title": "Seguridad",
+     "text": "Lo seguro nivela el terreno para todos."
+    },
+    {
+     "title": "Desempate",
+     "text": "Hasta el desempate decide quién gana."
+    },
+    {
+     "title": "Valores",
+     "text": "Las prioridades son decisiones de valores."
+    }
+   ],
+   "keyTerms": [
+    "mecanismo-de-primera-opcion",
+    "aceptacion-diferida",
+    "a-prueba-de-estrategia",
+    "informacion-asimetrica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Señales: mostrar interés de verdad",
+   "lede": "Cuando postularse es fácil, los receptores reciben tantas solicitudes que no saben cuáles reflejan interés real. Las señales resuelven ese problema: son mensajes que cuestan algo o que son escasos, y por eso comunican lo que una solicitud barata no puede. Este capítulo explica por qué las señales costosas o limitadas funcionan, cómo se diseñan en un mercado y por qué una señal que todos pueden enviar sin costo pierde su valor.",
+   "centralIdea": "Una señal informa solo si cuesta algo o es escasa; si todos pueden enviarla gratis, deja de distinguir a quien de verdad está interesado.",
+   "simple": [
+    "Si tu primo te escribe «me interesa el puesto» por WhatsApp, no te dice mucho: se lo escribe a todo el mundo. Si viaja desde Santiago para hablar contigo en persona, eso sí te dice algo.",
+    "Lo que cuesta enviar comunica más que lo que es gratis."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El problema de las solicitudes baratas",
+     "simple": "Cuando aplicar cuesta casi nada, cada persona aplica a muchas opciones y el receptor no puede distinguir el interés real del interés de paso. Puede terminar ignorando a candidatos que lo querían de verdad porque supone que no aceptarían.",
+     "lesson": "La abundancia de solicitudes baratas destruye la información sobre el interés real.",
+     "life": "Si tu equipo recibe pedidos de todos los equipos marcados como «urgente», la palabra ya no informa nada.",
+     "crossRef": "Conecta con la congestión del capítulo 6."
+    },
+    {
+     "title": "Señales escasas",
+     "simple": "Una forma de crear señales es limitarlas: permitir que cada candidato marque solo unas pocas opciones como preferidas. Como no puede marcarlas todas, el receptor sabe que esa marca indica interés genuino.",
+     "lesson": "Una señal limitada es creíble porque usarla en un lugar impide usarla en otro.",
+     "life": "Da a cada equipo un número fijo de «prioridad máxima» por trimestre. Cuando la usen, sabrás que de verdad importa.",
+     "crossRef": "Conecta con las señales costosas de la teoría de juegos de información."
+    },
+    {
+     "title": "Señales costosas",
+     "simple": "Otra forma de crear señales es que tengan un costo: tiempo, esfuerzo o algo que se arriesga. Solo quien tiene un interés alto está dispuesto a pagar ese costo, por eso la señal separa a los interesados de los demás.",
+     "lesson": "El costo hace creíble la señal porque solo lo paga quien de verdad la valora.",
+     "life": "Pedir a un candidato un pequeño ejercicio relacionado con tu producto filtra a quienes solo aplicaron por aplicar. No lo hagas excesivo: el costo debe ser proporcional.",
+     "crossRef": "Es la señalización de Spence: el costo diferencial separa tipos."
+    },
+    {
+     "title": "Diseñar el canal de señales",
+     "simple": "El diseñador del mercado puede crear un canal oficial de señales, con reglas sobre cuántas se envían y cuándo. Así la información fluye de forma ordenada y nadie necesita inventar señales improvisadas, a veces costosas para todos.",
+     "lesson": "Un canal de señales bien diseñado ahorra costos y mejora los emparejamientos.",
+     "life": "En lugar de que cada desarrollador pida por pasillo el proyecto que quiere, crea un formulario donde cada uno marque sus dos favoritos.",
+     "crossRef": "Conecta con el diseño de mecanismos."
+    },
+    {
+     "title": "Las señales también tienen límites",
+     "simple": "Una señal funciona mientras sea más cara o escasa para quien no tiene interés real. Si se vuelve fácil de falsificar o todos la usan por costumbre, pierde su valor y hay que diseñar otra.",
+     "lesson": "Las señales se desgastan cuando dejan de diferenciar.",
+     "life": "Si todos los currículums dicen «apasionado por la tecnología», la frase ya no dice nada. Busca señales que no se puedan copiar fácilmente.",
+     "crossRef": "Conecta con la inflación de señales en Influence."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Raciona la urgencia",
+     "text": "Limita cuántos pedidos puede marcar cada equipo como prioritarios."
+    },
+    {
+     "title": "Usa costos proporcionales",
+     "text": "Un pequeño esfuerzo filtra el interés real sin espantar a los buenos."
+    },
+    {
+     "title": "Crea un canal oficial",
+     "text": "Que las preferencias se expresen de forma ordenada."
+    },
+    {
+     "title": "Renueva las señales",
+     "text": "Cambia las que ya no diferencian."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Abundancia",
+     "text": "Lo gratis no informa."
+    },
+    {
+     "title": "Escasez",
+     "text": "Una señal limitada es creíble."
+    },
+    {
+     "title": "Costo",
+     "text": "Solo paga el costo quien valora la señal."
+    },
+    {
+     "title": "Canal",
+     "text": "Diseñar el canal ordena la información."
+    },
+    {
+     "title": "Desgaste",
+     "text": "Las señales mueren cuando todos las usan."
+    }
+   ],
+   "keyTerms": [
+    "senal",
+    "senal-costosa",
+    "congestion-del-mercado"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Repugnantes, prohibidos… y diseñados",
+   "lede": "Algunas transacciones están prohibidas no porque dañen a terceros, sino porque mucha gente siente que no deberían hacerse por dinero: vender órganos, ciertos pagos, ciertos intercambios. Roth llama a esto repugnancia. Este capítulo explica por qué la repugnancia es una restricción real del diseño de mercados, cómo cambia con el tiempo y cómo se pueden diseñar mercados que creen valor respetando lo que la sociedad no acepta.",
+   "centralIdea": "La repugnancia hacia ciertas transacciones es una restricción real que el diseño de mercados debe respetar y trabajar, no ignorar.",
+   "simple": [
+    "A muchos les parecería mal que alguien venda su lugar en la fila del hospital al mejor postor, aunque ambos salgan ganando. No es un cálculo económico: es un sentimiento de que ciertas cosas no se venden.",
+    "Un buen diseño toma en serio ese sentimiento."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Qué es una transacción repugnante",
+     "simple": "Una transacción es repugnante cuando algunas personas quieren hacerla y otras creen que no se debería permitir, aunque no les afecte directamente. La objeción suele centrarse en usar dinero para algo que se considera fuera del comercio.",
+     "lesson": "Lo que una sociedad acepta comerciar no lo decide solo la eficiencia, también la moral compartida.",
+     "life": "Pagar bonos por referir candidatos suele aceptarse; pagar a alguien por votar a favor de tu propuesta en el comité no. Ten en cuenta ambas reacciones al diseñar incentivos.",
+     "crossRef": "Conecta con los límites éticos de 48 Laws of Power."
+    },
+    {
+     "title": "El dinero cambia la naturaleza del trato",
+     "simple": "Agregar dinero a algunas relaciones puede cambiar cómo se perciben: un favor se vuelve un servicio y la motivación interna se reemplaza por la externa. Por eso a veces un mercado sin precios es más aceptable y funciona mejor.",
+     "lesson": "El dinero no es neutral: puede desplazar la motivación y el significado de una acción.",
+     "life": "Si empiezas a pagar por cada revisión de código, puede que la gente deje de revisar por compromiso con la calidad y solo lo haga por el pago.",
+     "crossRef": "Conecta con la motivación en los libros de liderazgo."
+    },
+    {
+     "title": "La repugnancia cambia con el tiempo",
+     "simple": "Transacciones que antes eran inaceptables se volvieron normales, y otras que eran normales hoy se rechazan. La repugnancia depende de la época y del lugar, por eso las leyes y costumbres sobre qué se puede comerciar también cambian.",
+     "lesson": "Lo que hoy se considera inaceptable puede aceptarse mañana, y al revés.",
+     "life": "Prácticas como el trabajo remoto o pagar por certificaciones fueron vistas con desconfianza y hoy son normales. Lee el cambio de normas antes de proponer algo.",
+     "crossRef": "Conecta con la gestión del cambio de la ley 45 de Greene."
+    },
+    {
+     "title": "Diseñar dentro de la restricción",
+     "simple": "Cuando una transacción es repugnante, el diseñador puede buscar formas de crear el mismo valor sin el elemento que genera rechazo, por ejemplo intercambios sin dinero o compensaciones que no parezcan pagos.",
+     "lesson": "Respetar la repugnancia no significa renunciar al valor: significa buscar otro diseño.",
+     "life": "Si pagar horas extra por guardias genera rechazo, puedes compensarlas con días libres o elección prioritaria de turnos.",
+     "crossRef": "El intercambio de riñones del capítulo 3 es el ejemplo central."
+    },
+    {
+     "title": "Prohibir no elimina el mercado",
+     "simple": "Cuando una transacción deseada se prohíbe, a menudo no desaparece: se va a la informalidad, sin reglas ni protecciones. A veces un mercado legal y bien diseñado protege más a los participantes que una prohibición que se incumple.",
+     "lesson": "Una prohibición sin alternativa empuja las transacciones a mercados sin protección.",
+     "life": "Si prohíbes que la gente cambie de equipo sin ofrecer un proceso, los cambios ocurrirán igual, por pasillo y sin reglas.",
+     "crossRef": "Conecta con la ley de la reforma gradual."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Anticipa la reacción moral",
+     "text": "Pregunta si un incentivo nuevo parecerá inaceptable a tu equipo."
+    },
+    {
+     "title": "Cuida la motivación",
+     "text": "No reemplaces compromiso interno con pagos que lo desplacen."
+    },
+    {
+     "title": "Busca diseños alternativos",
+     "text": "Crea el valor sin lo que genera rechazo."
+    },
+    {
+     "title": "Ofrece cauces legales",
+     "text": "No prohíbas sin dar una alternativa con reglas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Repugnancia",
+     "text": "Hay cosas que la gente no acepta comerciar."
+    },
+    {
+     "title": "Dinero",
+     "text": "Pagar cambia el significado de un acto."
+    },
+    {
+     "title": "Cambio",
+     "text": "Lo inaceptable cambia con el tiempo."
+    },
+    {
+     "title": "Diseño",
+     "text": "Respetar la restricción no impide crear valor."
+    },
+    {
+     "title": "Prohibición",
+     "text": "Prohibir sin alternativa crea mercados sin reglas."
+    }
+   ],
+   "keyTerms": [
+    "transaccion-repugnante",
+    "intercambio-de-rinones",
+    "incentivos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Mercados libres y diseño de mercados",
+   "lede": "El libro cierra uniendo dos ideas que parecen opuestas: el mercado libre y el mercado diseñado. Roth sostiene que los mercados libres funcionan precisamente porque tienen buenas reglas, y que esas reglas se pueden mejorar. Resume las condiciones de un buen mercado, explica que el diseño es un proceso continuo y muestra que cualquiera que organiza un mercado, aunque sea pequeño, es un diseñador.",
+   "centralIdea": "Los mercados libres no son mercados sin reglas: son mercados con reglas que permiten que la gente participe, compare y diga la verdad con seguridad.",
+   "simple": [
+    "Un colmado, un grupo de compraventa en Facebook o una feria de empleo son mercados. Todos funcionan mejor cuando hay reglas claras sobre cómo se hacen las ofertas, cuándo se cierra el trato y qué pasa si alguien no cumple.",
+    "El que pone esas reglas, aunque no lo sepa, está diseñando un mercado."
+   ],
+   "rules": [
+    {
+     "label": "Lo que necesita un mercado para funcionar",
+     "text": "Espesor (muchos participantes a la vez), descongestión (tiempo y medios para evaluar las opciones) y seguridad (que participar y decir la verdad no perjudique).",
+     "note": "Si falla una, el mercado se adelanta, se atasca o se llena de juego estratégico."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Libre no significa sin reglas",
+     "simple": "Los mercados que llamamos libres dependen de reglas sobre propiedad, contratos, información y formas de negociar. Sin esas reglas, los participantes no podrían confiar unos en otros ni comparar opciones.",
+     "lesson": "Las buenas reglas hacen posible la libertad de elegir.",
+     "life": "Un proceso de contratación con criterios y plazos claros da más libertad a candidatos y equipos que uno informal donde gana el que más presiona.",
+     "crossRef": "Retoma el capítulo 1."
+    },
+    {
+     "title": "Diagnosticar antes de diseñar",
+     "simple": "Para arreglar un mercado primero hay que entender cuál condición falla: falta de espesor, congestión o falta de seguridad. Cada falla tiene síntomas y soluciones distintas.",
+     "lesson": "Un buen diseño empieza por un buen diagnóstico de qué está fallando.",
+     "life": "Si un proceso de asignación funciona mal, pregúntate: ¿faltan participantes, falta tiempo o la gente no se atreve a decir lo que quiere?",
+     "crossRef": "Conecta con el diagnóstico del núcleo estratégico de Rumelt."
+    },
+    {
+     "title": "El diseño nunca termina",
+     "simple": "Cada mejora cambia el comportamiento de los participantes y puede crear nuevos problemas. Por eso el diseño de un mercado se revisa y ajusta de forma continua, observando cómo responde la gente.",
+     "lesson": "El diseño de mercados es un proceso, no un evento.",
+     "life": "Revisa cada trimestre los procesos de asignación de tu área: lo que funcionó con diez personas puede fallar con cincuenta.",
+     "crossRef": "Conecta con el pensamiento sistémico de Meadows."
+    },
+    {
+     "title": "Todos somos diseñadores de mercados",
+     "simple": "Cualquiera que organiza cómo se reparte algo escaso, aunque sea en un equipo pequeño, está diseñando un mercado. Entender los principios del diseño ayuda a tomar mejores decisiones en esos espacios cotidianos.",
+     "lesson": "El diseño de mercados no es solo para economistas: es una herramienta de cualquier organizador.",
+     "life": "Como líder técnico, diseñas mercados al decidir cómo se asignan tickets, revisiones, guardias y oportunidades de crecimiento.",
+     "crossRef": "Lleva al proyecto integrador del nivel 7."
+    },
+    {
+     "title": "La teoría al servicio de la práctica",
+     "simple": "La teoría de juegos da las herramientas para entender cómo responderán los participantes a cada regla. La práctica del diseño las combina con observación, experimentos y atención a los detalles para construir mercados que funcionen.",
+     "lesson": "La teoría guía el diseño, pero la observación lo corrige.",
+     "life": "Antes de cambiar una regla del equipo, piensa cómo responderá cada persona y luego verifica si respondió así.",
+     "crossRef": "Une el libro con la teoría formal del nivel 2."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa las tres condiciones",
+     "text": "Espesor, descongestión y seguridad en cada proceso de asignación."
+    },
+    {
+     "title": "Diagnostica primero",
+     "text": "Identifica qué condición falla antes de cambiar la regla."
+    },
+    {
+     "title": "Itera",
+     "text": "Revisa periódicamente cómo responde la gente a tus reglas."
+    },
+    {
+     "title": "Asume el rol de diseñador",
+     "text": "Reconoce que tus reglas son mercados que tú diseñas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Libertad",
+     "text": "Los mercados libres necesitan reglas."
+    },
+    {
+     "title": "Diagnóstico",
+     "text": "Primero entiende qué falla."
+    },
+    {
+     "title": "Proceso",
+     "text": "El diseño de mercados nunca termina."
+    },
+    {
+     "title": "Rol",
+     "text": "Quien reparte algo escaso diseña un mercado."
+    },
+    {
+     "title": "Teoría y práctica",
+     "text": "La teoría guía; la observación corrige."
+    }
+   ],
+   "keyTerms": [
+    "diseno-de-mercados",
+    "espesor-del-mercado",
+    "congestion-del-mercado",
+    "a-prueba-de-estrategia"
+   ],
+   "exercises": []
+  }
+ ]
+}
