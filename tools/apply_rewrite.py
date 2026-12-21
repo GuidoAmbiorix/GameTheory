@@ -5,7 +5,7 @@ Uso: python tools/apply_rewrite.py <slug> <patch.json | carpeta con chNN.json>
 El parche tiene la forma:
   {"ch01": {"lede": "...", "ideas": [{"t": "título nuevo", "s": "explicación", "v": "en tu vida"}, ...]}}
 - La clave chNN es el número del capítulo.
-- "lede" es opcional; "t", "l" y "v" son opcionales en cada idea; "s" es obligatorio.
+- "lede" y todos los campos de cada idea ("t", "s", "l", "v") son opcionales; {} conserva la idea y solo le quita la historia.
 - La lista de ideas debe tener el mismo largo y orden que las del capítulo.
 Edita src/content/books/<slug>.json (sube la versión) y, si existen, los work/<slug>/chNN.json.
 Todas las ideas del libro pierden el campo "story".
@@ -29,7 +29,8 @@ def rewrite(ch, key):
         ch["lede"] = p["lede"]
     for idea, new in zip(ch["ideas"], p["ideas"]):
         idea.pop("story", None)
-        idea["simple"] = new["s"]
+        if new.get("s"):
+            idea["simple"] = new["s"]
         if new.get("t"):
             idea["title"] = new["t"]
         if new.get("l"):
