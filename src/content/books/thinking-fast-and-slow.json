@@ -1,0 +1,3338 @@
+{
+ "title": "Thinking, Fast and Slow",
+ "titleEs": "Pensar rápido, pensar despacio",
+ "author": "Daniel Kahneman",
+ "year": 2011,
+ "level": 8,
+ "order": 27,
+ "intro": "Kahneman resume décadas de investigación sobre cómo pensamos: un sistema rápido e intuitivo y otro lento y deliberado. Explica los atajos mentales y sesgos que producen errores predecibles, la teoría de las perspectivas sobre cómo valoramos pérdidas y ganancias, y la diferencia entre el yo que vive y el yo que recuerda.",
+ "whyItMatters": "La teoría de juegos clásica supone jugadores racionales; este libro muestra cómo nos desviamos de esa racionalidad. Para un líder, es el manual para detectar sesgos propios y del equipo en estimaciones, decisiones y evaluaciones.",
+ "slug": "thinking-fast-and-slow",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Introducción: un vocabulario para los errores del juicio",
+   "lede": "Kahneman se propone mejorar la capacidad de detectar y entender los errores de juicio y de decisión, en otros y en uno mismo, dando un vocabulario preciso para hablar de ellos. El libro se basa en décadas de investigación sobre heurísticas y sesgos, y en la idea de que la mente tiene dos modos de pensar: uno rápido e intuitivo y otro lento y deliberado. Presenta la estructura del libro en cinco partes.",
+   "centralIdea": "Nombrar con precisión los errores sistemáticos del juicio es el primer paso para detectarlos y corregirlos, sobre todo en las decisiones de otros y en las de los equipos.",
+   "simple": [
+    "Es más fácil ver los errores del vecino que los propios. Si tienes palabras para describirlos («eso es anclaje», «ahí hay exceso de confianza»), puedes señalarlos en una reunión y, con el tiempo, verlos también en ti.",
+    "El libro quiere dar ese vocabulario."
+   ],
+   "rules": [
+    {
+     "label": "Las cinco partes del libro",
+     "text": "1) Dos sistemas. 2) Heurísticas y sesgos. 3) Exceso de confianza. 4) Elecciones (teoría de las perspectivas). 5) Los dos yoes.",
+     "note": "Cada parte se apoya en la anterior."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Errores sistemáticos, no aleatorios",
+     "simple": "Los errores de juicio no son simple ruido: son sesgos, errores que se repiten en la misma dirección en situaciones predecibles. Por eso se pueden estudiar, anticipar y, a veces, prevenir.",
+     "lesson": "Lo que se equivoca de forma predecible se puede corregir.",
+     "life": "Si tus estimaciones de tiempo siempre se quedan cortas, no es mala suerte: es un sesgo que puedes corregir con datos de proyectos anteriores.",
+     "crossRef": "Contrasta con el ruido, el tema de Noise."
+    },
+    {
+     "title": "Heurísticas: atajos útiles y peligrosos",
+     "simple": "Una heurística es un atajo mental que da respuestas rápidas a preguntas difíciles, a menudo reemplazando la pregunta difícil por una más fácil. Suelen funcionar, pero producen errores sistemáticos en ciertas condiciones.",
+     "lesson": "Los atajos mentales son eficientes, pero sus errores son predecibles.",
+     "life": "Juzgar a un candidato por lo seguro que habla es un atajo: a veces acierta, pero confunde seguridad con competencia.",
+     "crossRef": "Conecta con los atajos de Influence."
+    },
+    {
+     "title": "La intuición experta tiene límites",
+     "simple": "La intuición de un experto puede ser muy precisa cuando ha practicado mucho en un entorno regular con retroalimentación rápida. Fuera de esas condiciones, la sensación de certeza no garantiza que el juicio sea correcto.",
+     "lesson": "La confianza en una intuición no dice nada sobre su validez si el entorno no permite aprender.",
+     "life": "Tu intuición sobre bugs en un sistema que conoces bien es valiosa; tu intuición sobre el mercado o sobre cuánto tardará un proyecto nuevo, mucho menos.",
+     "crossRef": "Se desarrolla en el capítulo 22."
+    },
+    {
+     "title": "Para qué sirve el vocabulario",
+     "simple": "Tener nombres para los sesgos permite hablar de ellos en las conversaciones del día a día, como chismes informados en la oficina. Las organizaciones pueden mejorar su forma de decidir más fácilmente que los individuos, porque pueden crear procesos que detecten errores.",
+     "lesson": "Las organizaciones corrigen sesgos mejor que las personas solas.",
+     "life": "Introduce en tu equipo términos como «premortem» o «tasa base» para que corregir sesgos sea parte normal de las reuniones.",
+     "crossRef": "Conecta con la higiene de decisiones de Noise."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Nombra los sesgos",
+     "text": "Usa vocabulario preciso en las discusiones de equipo."
+    },
+    {
+     "title": "Busca patrones de error",
+     "text": "Revisa si tus errores van siempre en la misma dirección."
+    },
+    {
+     "title": "Evalúa la intuición",
+     "text": "Pregunta si el entorno permite que esa intuición sea confiable."
+    },
+    {
+     "title": "Crea procesos",
+     "text": "Las organizaciones corrigen mejor que las personas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sesgos",
+     "text": "Los errores del juicio son predecibles."
+    },
+    {
+     "title": "Atajos",
+     "text": "Las heurísticas funcionan hasta que no."
+    },
+    {
+     "title": "Intuición",
+     "text": "La certeza no garantiza acierto."
+    },
+    {
+     "title": "Vocabulario",
+     "text": "Nombrar ayuda a corregir."
+    }
+   ],
+   "keyTerms": [
+    "heuristica",
+    "sesgo-cognitivo",
+    "sistema-1-y-sistema-2"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "Los personajes de la historia: Sistema 1 y Sistema 2",
+   "lede": "Kahneman describe la mente con dos personajes. El Sistema 1 opera de forma automática y rápida, sin esfuerzo y sin sensación de control voluntario. El Sistema 2 dirige la atención a las actividades mentales que la requieren, como los cálculos complejos, y se asocia con la experiencia de elegir y concentrarse. El Sistema 1 propone impresiones e intuiciones; el Sistema 2 las acepta, las corrige o las rechaza, aunque casi siempre las acepta.",
+   "centralIdea": "La mayor parte de lo que pensamos y hacemos viene del Sistema 1, rápido y automático; el Sistema 2, lento y esforzado, interviene poco y suele aprobar lo que el Sistema 1 propone.",
+   "simple": [
+    "Cuando ves la cara enojada de tu jefe, sabes al instante que algo pasa: eso es el Sistema 1. Cuando calculas 17 × 24, tienes que detenerte y concentrarte: eso es el Sistema 2.",
+    "Vivimos casi todo el día con el Sistema 1 al mando."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Sistema 1: rápido y automático",
+     "simple": "El Sistema 1 detecta que un objeto está más lejos que otro, completa frases conocidas, reconoce emociones en una cara y conduce por una calle vacía. Funciona sin esfuerzo y no se puede apagar: si ves una palabra en tu idioma, la lees aunque no quieras.",
+     "lesson": "Muchas de nuestras impresiones aparecen solas, sin que decidamos tenerlas.",
+     "life": "Tu primera impresión de una propuesta técnica aparece antes de analizarla. Sé consciente de que ya está influyendo en tu juicio.",
+     "crossRef": "Conecta con los atajos automáticos de Influence."
+    },
+    {
+     "title": "Sistema 2: lento y esforzado",
+     "simple": "El Sistema 2 se encarga de tareas que requieren atención: buscar a alguien en una multitud, comparar dos opciones complejas, llenar un formulario de impuestos, mantener un ritmo de caminata inusual. Si la atención se distrae, el desempeño cae.",
+     "lesson": "Pensar con cuidado consume atención, un recurso limitado.",
+     "life": "No revises código crítico mientras estás en una llamada. El Sistema 2 no puede atender dos tareas difíciles a la vez.",
+     "crossRef": "Se desarrolla en el capítulo 2."
+    },
+    {
+     "title": "Ilusiones que persisten",
+     "simple": "Aunque el Sistema 2 sepa que una impresión es falsa, como en las ilusiones ópticas, el Sistema 1 sigue produciéndola. No podemos dejar de ver la ilusión; solo podemos aprender a desconfiar de ella en situaciones conocidas.",
+     "lesson": "Saber que algo es una ilusión no hace que desaparezca; solo permite corregirla.",
+     "life": "Aunque sepas que el último incidente no hace más probable el siguiente, lo sentirás así. Decide con datos, no con la sensación.",
+     "crossRef": "Conecta con la disponibilidad del capítulo 12."
+    },
+    {
+     "title": "Una división del trabajo eficiente",
+     "simple": "La mayor parte del tiempo, la división del trabajo entre los dos sistemas funciona bien: el Sistema 1 es muy bueno en situaciones familiares y el Sistema 2 interviene cuando detecta algo extraño. El problema es que el Sistema 1 tiene sesgos sistemáticos y el Sistema 2 no siempre se activa cuando debería.",
+     "lesson": "La intuición funciona bien en lo familiar; el riesgo está en no notar cuándo la situación no lo es.",
+     "life": "En tareas rutinarias, confía en la experiencia del equipo. En decisiones nuevas y caras, obliga a que intervenga el análisis.",
+     "crossRef": "Conecta con la intuición experta del capítulo 22."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Detecta tu primera impresión",
+     "text": "Anota qué sentiste antes de analizar."
+    },
+    {
+     "title": "Protege la atención",
+     "text": "No mezcles tareas que exigen concentración."
+    },
+    {
+     "title": "Desconfía de lo vivido",
+     "text": "La sensación no cambia aunque sepas que engaña."
+    },
+    {
+     "title": "Activa el análisis en lo nuevo",
+     "text": "Las decisiones nuevas y caras requieren el Sistema 2."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sistema 1",
+     "text": "Rápido, automático y siempre encendido."
+    },
+    {
+     "title": "Sistema 2",
+     "text": "Lento, esforzado y limitado."
+    },
+    {
+     "title": "Ilusiones",
+     "text": "Saber no borra la ilusión."
+    },
+    {
+     "title": "División",
+     "text": "La intuición sirve en lo familiar."
+    }
+   ],
+   "keyTerms": [
+    "sistema-1-y-sistema-2",
+    "heuristica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Atención y esfuerzo",
+   "lede": "El Sistema 2 tiene una capacidad limitada de atención, y el esfuerzo mental se puede medir: las pupilas se dilatan cuando una tarea exige concentración. Cuando la tarea es demasiado exigente, el Sistema 2 se satura y deja de notar cosas evidentes. La ley del menor esfuerzo dice que, ante varias formas de lograr algo, tendemos a la que exige menos trabajo mental.",
+   "centralIdea": "La atención es un presupuesto limitado; las tareas difíciles lo consumen y nos dejan ciegos a todo lo demás.",
+   "simple": [
+    "Si estás manejando por una calle tranquila puedes conversar, pero cuando tienes que rebasar una guagua en la autopista dejas de hablar sin darte cuenta. Tu atención se fue entera a la tarea difícil.",
+    "La mente gasta atención como un presupuesto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El esfuerzo mental se puede medir",
+     "simple": "Cuando una tarea exige concentración, como retener una serie de números y sumarles uno a cada uno, las pupilas se dilatan y otras señales físicas cambian. El esfuerzo mental es real y tiene un costo.",
+     "lesson": "Pensar con cuidado cuesta energía de verdad.",
+     "life": "Una tarde de reuniones difíciles agota tanto como un trabajo físico. Programa las decisiones importantes cuando tengas energía.",
+     "crossRef": "Conecta con el agotamiento del capítulo 3."
+    },
+    {
+     "title": "Ceguera por saturación",
+     "simple": "Cuando la atención está completamente ocupada en una tarea exigente, podemos dejar de ver cosas muy evidentes que pasan delante de nosotros. No es que no miremos: es que no queda atención para procesarlas.",
+     "lesson": "Concentrarse mucho en algo nos ciega a lo inesperado.",
+     "life": "Durante un incidente, el equipo enfocado en el error puede no ver una segunda falla. Asigna a alguien que mire el panorama general.",
+     "crossRef": "Conecta con la ceguera por inatención."
+    },
+    {
+     "title": "La ley del menor esfuerzo",
+     "simple": "Cuando hay varias formas de lograr un objetivo, la gente termina eligiendo la que requiere menos esfuerzo mental. La pereza mental no es un defecto moral: es una tendencia natural a ahorrar un recurso escaso.",
+     "lesson": "Por defecto, elegimos el camino que menos nos hace pensar.",
+     "life": "Si el proceso correcto en tu equipo es más difícil que el atajo, la gente usará el atajo. Haz que lo correcto sea lo fácil.",
+     "crossRef": "Conecta con el diseño de incentivos del nivel 7."
+    },
+    {
+     "title": "Cambiar de tarea cuesta",
+     "simple": "Mantener varias tareas en la mente y pasar de una a otra exige esfuerzo del Sistema 2, sobre todo cuando hay presión de tiempo. Hacer las cosas en secuencia suele ser más fácil y eficiente que alternar rápidamente.",
+     "lesson": "Alternar entre tareas tiene un costo mental oculto.",
+     "life": "Bloques de trabajo sin interrupciones rinden más que alternar entre código, chat y reuniones.",
+     "crossRef": "Conecta con la carga cognitiva de Team Topologies."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuida la energía",
+     "text": "Decide lo importante cuando el equipo está descansado."
+    },
+    {
+     "title": "Asigna un vigía",
+     "text": "En crisis, alguien debe mirar fuera del foco."
+    },
+    {
+     "title": "Haz fácil lo correcto",
+     "text": "El proceso bueno debe ser el de menor esfuerzo."
+    },
+    {
+     "title": "Protege bloques de foco",
+     "text": "Reduce interrupciones y cambios de tarea."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Esfuerzo",
+     "text": "Pensar cuesta energía real."
+    },
+    {
+     "title": "Ceguera",
+     "text": "Concentrarse ciega a lo inesperado."
+    },
+    {
+     "title": "Menor esfuerzo",
+     "text": "Elegimos lo que menos nos hace pensar."
+    },
+    {
+     "title": "Alternar",
+     "text": "Cambiar de tarea tiene costo."
+    }
+   ],
+   "keyTerms": [
+    "sistema-1-y-sistema-2",
+    "ley-del-menor-esfuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El controlador perezoso",
+   "lede": "El Sistema 2 tiene la tarea de controlar los impulsos y verificar las respuestas del Sistema 1, pero es perezoso: muchas veces acepta la primera respuesta intuitiva sin revisarla. El autocontrol y el pensamiento deliberado comparten un mismo recurso limitado, que se agota con el uso. Las personas que verifican más sus intuiciones cometen menos errores, y esa disposición a pensar es distinta de la inteligencia.",
+   "centralIdea": "El Sistema 2 podría corregir los errores del Sistema 1, pero a menudo no lo hace porque verificar cuesta, y ese recurso se agota con el autocontrol y la fatiga.",
+   "simple": [
+    "Un bate y una pelota cuestan 110 pesos en total, y el bate cuesta 100 más que la pelota. ¿Cuánto cuesta la pelota? Casi todos responden 10 al instante, y está mal: la pelota cuesta 5. El Sistema 2 pudo revisarlo, pero no se molestó.",
+    "Así de perezoso es el controlador."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Aceptar sin verificar",
+     "simple": "Ante problemas con una respuesta intuitiva tentadora pero equivocada, muchas personas inteligentes la dan sin revisar. No es falta de capacidad: es que el Sistema 2 no se activa para comprobar algo que parece obvio.",
+     "lesson": "Una respuesta que parece obvia no se revisa, aunque esté mal.",
+     "life": "En revisiones de código, los errores que pasan son los que «obviamente» estaban bien. Revisa con más cuidado lo que parece trivial.",
+     "crossRef": "Conecta con el exceso de confianza de la parte 3."
+    },
+    {
+     "title": "El autocontrol se agota",
+     "simple": "Resistir tentaciones, controlar emociones y pensar con cuidado consumen un mismo recurso. Después de un esfuerzo de autocontrol, la gente tiende a rendirse antes en tareas difíciles y a decidir de forma más impulsiva.",
+     "lesson": "El autocontrol de hoy reduce la capacidad de pensar con cuidado justo después.",
+     "life": "Después de una reunión tensa donde contuviste tu enojo, no tomes decisiones importantes. Espera a recuperarte.",
+     "crossRef": "Conecta con la ley 39 de Greene sobre las emociones."
+    },
+    {
+     "title": "Cansancio y decisiones por defecto",
+     "simple": "Cuando las personas están cansadas o tienen hambre, tienden a elegir la opción por defecto o la más segura, porque exige menos esfuerzo. Decisiones importantes pueden depender de la hora del día en que se toman.",
+     "lesson": "El cansancio empuja hacia la opción por defecto.",
+     "life": "Las aprobaciones al final del día tienden a ser «no» o «lo de siempre». Pon las decisiones importantes temprano.",
+     "crossRef": "Conecta con el ruido ocasional de Noise."
+    },
+    {
+     "title": "Racionalidad no es inteligencia",
+     "simple": "La disposición a revisar las propias intuiciones, a desconfiar de lo obvio, es distinta de la inteligencia medida en pruebas. Personas muy inteligentes pueden ser perezosas para verificar, y eso las hace vulnerables a errores evitables.",
+     "lesson": "Ser inteligente no garantiza pensar con cuidado.",
+     "life": "No supongas que el ingeniero más brillante del equipo revisará sus supuestos. Crea procesos de revisión que no dependan de la disposición individual.",
+     "crossRef": "Conecta con los procesos de revisión de Accelerate."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa lo obvio",
+     "text": "Los errores se esconden en lo que parece evidente."
+    },
+    {
+     "title": "No decidas agotado",
+     "text": "Pospón decisiones importantes tras un esfuerzo emocional."
+    },
+    {
+     "title": "Decide temprano",
+     "text": "Programa lo crítico cuando hay energía."
+    },
+    {
+     "title": "Crea procesos de verificación",
+     "text": "No dependas de que cada uno se revise solo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Pereza",
+     "text": "El Sistema 2 acepta sin revisar."
+    },
+    {
+     "title": "Agotamiento",
+     "text": "El autocontrol consume la misma energía que pensar."
+    },
+    {
+     "title": "Por defecto",
+     "text": "El cansancio elige lo de siempre."
+    },
+    {
+     "title": "Racionalidad",
+     "text": "Inteligente no es lo mismo que cuidadoso."
+    }
+   ],
+   "keyTerms": [
+    "sistema-1-y-sistema-2",
+    "ley-del-menor-esfuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "La máquina asociativa",
+   "lede": "El Sistema 1 funciona como una red de asociaciones: una idea activa muchas otras relacionadas, de forma automática y casi siempre inconsciente. Esto produce el efecto de priming: estar expuesto a una palabra, una imagen o una idea influye en lo que pensamos y hacemos después, sin que nos demos cuenta. Las ideas también influyen en el cuerpo, y el cuerpo en las ideas.",
+   "centralIdea": "Cada idea activa una red de asociaciones que influye en nuestras percepciones y acciones sin que lo notemos.",
+   "simple": [
+    "Si alguien acaba de hablarte de un robo en el parqueo, el hombre que camina cerca de tu carro te parece sospechoso. Nada cambió en él: cambió lo que tu mente tenía activado.",
+    "Eso es el priming de la máquina asociativa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ideas que activan ideas",
+     "simple": "Cuando una idea se activa, también se activan otras asociadas: palabras relacionadas, emociones, recuerdos y hasta movimientos. Esa activación ocurre en paralelo y en un instante, y prepara a la mente para interpretar lo que viene.",
+     "lesson": "Lo que acabas de pensar condiciona cómo interpretas lo siguiente.",
+     "life": "Si una reunión empieza hablando de un fracaso, las propuestas siguientes se juzgarán con más dureza. Cuida el orden de la agenda.",
+     "crossRef": "Conecta con el encuadre del capítulo 34."
+    },
+    {
+     "title": "El efecto de priming",
+     "simple": "La exposición a un estímulo influye en el comportamiento posterior sin que la persona lo note. Las palabras relacionadas con una idea hacen que la reconozcamos más rápido, y ciertas señales del entorno pueden influir en cómo actuamos.",
+     "lesson": "El entorno nos influye aunque no lo notemos.",
+     "life": "Un tablero visible con incidentes abiertos mantiene al equipo pensando en calidad. El entorno de trabajo también comunica prioridades.",
+     "crossRef": "Conecta con los atajos de Influence."
+    },
+    {
+     "title": "Cuerpo e ideas",
+     "simple": "Las asociaciones van en ambos sentidos: las ideas influyen en los gestos y los gestos en las ideas. Sonreír, asentir o fruncir el ceño puede cambiar levemente cómo evaluamos lo que escuchamos.",
+     "lesson": "El estado del cuerpo influye en el juicio.",
+     "life": "Las conversaciones difíciles salen mejor en un ambiente tranquilo que de pie y apurados en un pasillo.",
+     "crossRef": "Conecta con Crucial Conversations."
+    },
+    {
+     "title": "No somos conscientes de la influencia",
+     "simple": "Las personas suelen negar que pequeñas señales del entorno influyan en sus decisiones, porque la influencia ocurre en el Sistema 1 y el Sistema 2 no tiene acceso a ella. Nos sentimos autores de nuestras decisiones aunque parte de ellas venga del contexto.",
+     "lesson": "Que no sientas una influencia no significa que no exista.",
+     "life": "Antes de una evaluación de desempeño, revisa qué información viste justo antes. Puede estar sesgando tu juicio.",
+     "crossRef": "Conecta con el ruido de patrón de Noise."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Ordena la agenda",
+     "text": "Lo primero que se discute condiciona lo demás."
+    },
+    {
+     "title": "Diseña el entorno",
+     "text": "Lo visible comunica prioridades."
+    },
+    {
+     "title": "Elige el lugar",
+     "text": "Las conversaciones difíciles necesitan calma."
+    },
+    {
+     "title": "Revisa influencias previas",
+     "text": "Pregunta qué viste antes de juzgar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Asociación",
+     "text": "Una idea activa muchas otras."
+    },
+    {
+     "title": "Priming",
+     "text": "El entorno influye sin que lo notes."
+    },
+    {
+     "title": "Cuerpo",
+     "text": "Los gestos cambian el juicio."
+    },
+    {
+     "title": "Invisible",
+     "text": "No sentir la influencia no la elimina."
+    }
+   ],
+   "keyTerms": [
+    "priming",
+    "sistema-1-y-sistema-2"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Facilidad cognitiva",
+   "lede": "El Sistema 1 evalúa constantemente si las cosas van bien o si hace falta más esfuerzo. Cuando algo se procesa con facilidad, porque es familiar, claro o repetido, nos sentimos cómodos, confiados y lo creemos más verdadero. Cuando cuesta procesarlo, nos volvemos más cautelosos y analíticos. Esta sensación de facilidad influye en lo que creemos, en lo que nos gusta y en cómo razonamos.",
+   "centralIdea": "Lo que se procesa con facilidad nos parece más verdadero, más agradable y más seguro, aunque la facilidad no tenga nada que ver con la verdad.",
+   "simple": [
+    "Si escuchas muchas veces en la oficina que «ese framework es lento», terminas creyéndolo aunque nadie haya medido nada. La repetición lo volvió familiar, y lo familiar se siente cierto.",
+    "Eso es la facilidad cognitiva en acción."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La ilusión de verdad",
+     "simple": "Una afirmación repetida varias veces se siente más verdadera, porque la familiaridad produce facilidad de procesamiento y el Sistema 1 confunde esa facilidad con verdad. Lo mismo pasa con textos claros, bien impresos o fáciles de pronunciar.",
+     "lesson": "La repetición y la claridad aumentan la credibilidad, sea cierto o no.",
+     "life": "Si quieres que una propuesta se entienda y se crea, escríbela claro y repite el mensaje clave. Y desconfía de lo que crees solo porque lo oíste muchas veces.",
+     "crossRef": "Conecta con la persuasión de Influence."
+    },
+    {
+     "title": "Escribir para ser creído",
+     "simple": "Un mensaje con letra legible, lenguaje simple y fácil de recordar se percibe como más inteligente y creíble que uno complicado. Usar palabras rebuscadas para parecer inteligente suele producir el efecto contrario.",
+     "lesson": "La claridad persuade más que la complejidad.",
+     "life": "En documentos de diseño, usa frases cortas y términos simples. Un documento claro gana más apoyo que uno lleno de jerga.",
+     "crossRef": "Conecta con la escritura de estrategia de Staff Engineer."
+    },
+    {
+     "title": "Dificultad que activa el análisis",
+     "simple": "Cuando algo es difícil de leer o procesar, el Sistema 2 se activa y la gente razona con más cuidado, cometiendo menos errores en problemas con trampa. La incomodidad cognitiva tiene un beneficio: nos hace más vigilantes.",
+     "lesson": "Un poco de dificultad puede mejorar el razonamiento.",
+     "life": "Para revisar una decisión importante, cambia el formato o léela en voz alta. La pequeña incomodidad te hace notar errores.",
+     "crossRef": "Conecta con el controlador perezoso del capítulo 3."
+    },
+    {
+     "title": "Buen humor y mal humor",
+     "simple": "El buen humor aumenta la facilidad cognitiva y la confianza en la intuición, pero también hace a la gente más crédula. El mal humor o la preocupación reducen la creatividad pero aumentan la vigilancia y el análisis.",
+     "lesson": "El estado de ánimo cambia cuánto confiamos en la intuición.",
+     "life": "Las lluvias de ideas funcionan mejor con buen ánimo; las revisiones de riesgos, con una actitud más crítica. Elige el ambiente según la tarea.",
+     "crossRef": "Conecta con la seguridad psicológica de los equipos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Escribe claro",
+     "text": "La claridad aumenta la credibilidad de tus propuestas."
+    },
+    {
+     "title": "Desconfía de lo repetido",
+     "text": "Pide datos para las «verdades» de pasillo."
+    },
+    {
+     "title": "Añade fricción al revisar",
+     "text": "Cambia el formato para detectar errores."
+    },
+    {
+     "title": "Elige el ánimo",
+     "text": "Creatividad con buen humor; revisión con mirada crítica."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Familiaridad",
+     "text": "Lo repetido se siente verdadero."
+    },
+    {
+     "title": "Claridad",
+     "text": "Lo claro persuade más."
+    },
+    {
+     "title": "Dificultad",
+     "text": "Un poco de esfuerzo mejora el juicio."
+    },
+    {
+     "title": "Ánimo",
+     "text": "El humor cambia la confianza en la intuición."
+    }
+   ],
+   "keyTerms": [
+    "facilidad-cognitiva",
+    "efecto-de-mera-exposicion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Normas, sorpresas y causas",
+   "lede": "El Sistema 1 mantiene un modelo de lo que es normal en nuestro mundo y detecta al instante lo que se sale de él. Ante lo sorprendente, busca de inmediato una causa, y tiende a ver causas e intenciones incluso donde solo hay azar. Esta tendencia a pensar en términos causales es útil, pero nos hace malos para razonar con estadísticas.",
+   "centralIdea": "La mente construye automáticamente historias causales para explicar lo que pasa, incluso cuando la explicación correcta es el azar.",
+   "simple": [
+    "Si el servidor se cae dos martes seguidos, el equipo empieza a sospechar de «algo de los martes». Tal vez solo fue casualidad, pero la mente prefiere una causa a aceptar el azar.",
+    "El Sistema 1 es una máquina de buscar causas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo normal y lo sorprendente",
+     "simple": "El Sistema 1 aprende rápido qué es normal y qué no. Un evento raro que se repite una vez ya se siente menos sorprendente la segunda. Esta capacidad de ajustar las expectativas nos permite detectar al instante lo anómalo.",
+     "lesson": "Las expectativas de lo normal se forman rápido y con pocos datos.",
+     "life": "Después de un incidente, el equipo puede empezar a ver ese tipo de falla como normal. Evita que lo anómalo se vuelva aceptable.",
+     "crossRef": "Conecta con la normalización de la desviación."
+    },
+    {
+     "title": "Ver causas en todo",
+     "simple": "Ante cualquier suceso, la mente busca automáticamente una causa, y la encuentra con facilidad. Tendemos a ver intenciones y agentes incluso en movimientos aleatorios de figuras geométricas.",
+     "lesson": "La mente inventa causas aunque no existan.",
+     "life": "Antes de concluir qué causó una caída en una métrica, pregunta si podría ser variación normal.",
+     "crossRef": "Conecta con la regresión a la media del capítulo 17."
+    },
+    {
+     "title": "Pensamiento causal frente a estadístico",
+     "simple": "El razonamiento estadístico exige pensar en muchos casos y en probabilidades, algo que el Sistema 1 no hace bien. Por eso preferimos una historia causal sobre un caso concreto antes que una conclusión basada en datos agregados.",
+     "lesson": "Las historias convencen más que las estadísticas, aunque las estadísticas sean más fiables.",
+     "life": "En una retrospectiva, una anécdota vívida puede pesar más que los datos de todo el trimestre. Pon los datos primero.",
+     "crossRef": "Conecta con la tasa base del capítulo 16."
+    },
+    {
+     "title": "Coherencia antes que verdad",
+     "simple": "Una explicación causal coherente nos satisface aunque sea falsa. La sensación de entender viene de la coherencia de la historia, no de su exactitud.",
+     "lesson": "Una buena historia se siente verdadera aunque no lo sea.",
+     "life": "Un análisis postmortem con una narrativa limpia puede ocultar causas múltiples y desordenadas. Desconfía de las explicaciones demasiado perfectas.",
+     "crossRef": "Conecta con la ilusión de comprensión del capítulo 19."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No normalices lo anómalo",
+     "text": "Que una falla repetida no se vuelva aceptable."
+    },
+    {
+     "title": "Considera el azar",
+     "text": "Pregunta si una variación puede ser casual."
+    },
+    {
+     "title": "Datos antes que anécdotas",
+     "text": "Presenta la evidencia agregada primero."
+    },
+    {
+     "title": "Desconfía de lo perfecto",
+     "text": "Las historias limpias esconden complejidad."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Normas",
+     "text": "Lo normal se aprende rápido."
+    },
+    {
+     "title": "Causas",
+     "text": "La mente inventa causas."
+    },
+    {
+     "title": "Estadística",
+     "text": "Las historias vencen a los datos."
+    },
+    {
+     "title": "Coherencia",
+     "text": "Lo coherente se siente cierto."
+    }
+   ],
+   "keyTerms": [
+    "sistema-1-y-sistema-2",
+    "regresion-a-la-media"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Una máquina de sacar conclusiones",
+   "lede": "El Sistema 1 salta a conclusiones con muy poca información y no se da cuenta de lo que le falta. Kahneman resume esta tendencia con la frase «lo que ves es todo lo que hay» (WYSIATI): la mente construye la mejor historia posible con lo que tiene y no considera la información ausente. De ahí salen el sesgo de confirmación, el efecto halo y el exceso de confianza.",
+   "centralIdea": "La mente construye historias coherentes con la información disponible y no considera lo que no sabe: lo que ves es todo lo que hay.",
+   "simple": [
+    "Si un candidato llega puntual, bien vestido y habla con seguridad, ya te parece buen programador, aunque no hayas visto una línea de su código. Tu mente completó la historia con lo que tenía.",
+    "Lo que no viste no entró en el juicio."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo que ves es todo lo que hay",
+     "simple": "El Sistema 1 trabaja con la información que tiene a mano y no se pregunta qué falta. La confianza en una conclusión depende de lo coherente que sea la historia, no de cuánta información hay detrás. Con poca información, la historia suele ser más coherente porque hay menos piezas que no encajan.",
+     "lesson": "La confianza depende de la coherencia de la historia, no de la cantidad de evidencia.",
+     "life": "Antes de decidir, pregunta explícitamente: ¿qué información no tenemos? ¿Qué cambiaría la conclusión?",
+     "crossRef": "Conecta con el exceso de confianza de la parte 3."
+    },
+    {
+     "title": "Sesgo de confirmación",
+     "simple": "Cuando consideramos una idea, el Sistema 1 busca automáticamente evidencia que la apoye. Preguntar «¿es Juan amigable?» hace recordar sus gestos amables más que los otros. Por eso tendemos a confirmar lo que ya creemos.",
+     "lesson": "La mente busca evidencia a favor de lo que está evaluando.",
+     "life": "Al evaluar una tecnología que te gusta, busca a propósito razones en contra. Pide a alguien que haga de abogado del diablo.",
+     "crossRef": "Conecta con Superforecasting."
+    },
+    {
+     "title": "Efecto halo",
+     "simple": "La primera impresión positiva o negativa de alguien se extiende a todo lo demás: si nos cae bien, le atribuimos otras cualidades buenas que no hemos observado. El orden en que recibimos la información pesa mucho.",
+     "lesson": "La primera impresión colorea la evaluación de todo lo demás.",
+     "life": "En evaluaciones de desempeño, califica cada dimensión por separado y en distinto orden para cada persona, para no dejar que una impresión arrastre a las otras.",
+     "crossRef": "Conecta con la higiene de decisiones de Noise."
+    },
+    {
+     "title": "Evaluar de forma independiente",
+     "simple": "Para reducir el halo en grupos, conviene que cada persona forme y anote su opinión antes de discutir. Si se discute primero, las opiniones de quienes hablan primero o con más seguridad contaminan las de los demás.",
+     "lesson": "Juicios independientes primero, discusión después.",
+     "life": "En una revisión de diseño, pide que cada uno escriba su evaluación antes de abrir la discusión.",
+     "crossRef": "Conecta con la ley 4 de Greene y con Noise."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta qué falta",
+     "text": "Explicita la información ausente antes de decidir."
+    },
+    {
+     "title": "Busca evidencia en contra",
+     "text": "Asigna un abogado del diablo."
+    },
+    {
+     "title": "Evalúa por dimensiones",
+     "text": "Separa las cualidades para evitar el halo."
+    },
+    {
+     "title": "Opinión escrita primero",
+     "text": "Juicios independientes antes de discutir."
+    }
+   ],
+   "morals": [
+    {
+     "title": "WYSIATI",
+     "text": "Lo que ves es todo lo que hay."
+    },
+    {
+     "title": "Confirmación",
+     "text": "Buscamos lo que nos da la razón."
+    },
+    {
+     "title": "Halo",
+     "text": "La primera impresión lo tiñe todo."
+    },
+    {
+     "title": "Independencia",
+     "text": "Opinar antes de escuchar a otros."
+    }
+   ],
+   "keyTerms": [
+    "wysiati",
+    "sesgo-de-confirmacion",
+    "efecto-halo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Cómo se producen los juicios",
+   "lede": "El Sistema 1 hace evaluaciones básicas de forma continua: si algo es amenaza u oportunidad, si alguien es confiable, si algo es normal. También compara intensidades entre dimensiones distintas y calcula más de lo que se le pide, como un «escopetazo mental». Estas capacidades permiten juicios rápidos, pero también explican por qué respondemos preguntas que nadie hizo.",
+   "centralIdea": "El Sistema 1 evalúa todo de forma constante y automática, y esas evaluaciones básicas alimentan juicios que creemos deliberados.",
+   "simple": [
+    "Cuando conoces a alguien, en segundos ya decidiste si parece confiable y si parece fuerte o débil. No lo pediste; tu mente lo hizo sola.",
+    "Esos juicios básicos influyen en todo lo que decides después sobre esa persona."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Evaluaciones básicas",
+     "simple": "El Sistema 1 evalúa sin parar el entorno: amenazas, normalidad, emociones de las caras. Con una mirada a un rostro juzgamos confiabilidad y dominio. Estos juicios son rápidos, pero pueden influir en decisiones que deberían basarse en otra información.",
+     "lesson": "Juicios rápidos sobre apariencias se cuelan en decisiones que deberían ser racionales.",
+     "life": "En entrevistas, la impresión de confianza que da el candidato en los primeros segundos puede pesar más que sus respuestas. Usa preguntas estructuradas.",
+     "crossRef": "Conecta con el halo del capítulo 7."
+    },
+    {
+     "title": "Promedios sí, sumas no",
+     "simple": "El Sistema 1 maneja bien los promedios y los prototipos, pero mal las sumas y las cantidades totales. Por eso a veces valoramos más un conjunto pequeño de buena calidad que uno grande que incluye lo mismo más algo peor.",
+     "lesson": "La mente juzga por el promedio y olvida el total.",
+     "life": "Una propuesta con pocas funciones excelentes puede parecer mejor que otra que las incluye todas más otras regulares, aunque la segunda dé más.",
+     "crossRef": "Conecta con «menos es más» del capítulo 15."
+    },
+    {
+     "title": "Comparar intensidades",
+     "simple": "El Sistema 1 puede traducir la intensidad de una dimensión a otra: qué tan alto tendría que ser alguien para igualar lo inteligente que es otro. Esta capacidad permite responder preguntas difíciles con la intensidad de una impresión, aunque la conversión no tenga base lógica.",
+     "lesson": "La mente traduce impresiones entre escalas que no son comparables.",
+     "life": "Cuando alguien pide un aumento tan grande como su entusiasmo por el proyecto, está traduciendo una intensidad a otra. Pide criterios concretos.",
+     "crossRef": "Conecta con las predicciones intuitivas del capítulo 18."
+    },
+    {
+     "title": "El escopetazo mental",
+     "simple": "Cuando el Sistema 2 pide una evaluación específica, el Sistema 1 calcula además muchas otras que no se pidieron. Esas evaluaciones extra pueden interferir con la respuesta, como cuando juzgar si dos palabras riman se ve afectado por cómo se escriben.",
+     "lesson": "La mente responde más de lo que se le pregunta, y lo extra contamina la respuesta.",
+     "life": "Al evaluar una propuesta técnica, tu impresión de quien la presenta se cuela aunque no te lo pidan. Evalúa la propuesta sin el nombre si puedes.",
+     "crossRef": "Conecta con la sustitución del capítulo 9."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Estructura las entrevistas",
+     "text": "Reduce el peso de la primera impresión."
+    },
+    {
+     "title": "Mira el total",
+     "text": "No juzgues solo por el promedio de calidad."
+    },
+    {
+     "title": "Pide criterios",
+     "text": "No traduzcas entusiasmo en cifras."
+    },
+    {
+     "title": "Evalúa a ciegas",
+     "text": "Quita el nombre del autor cuando sea posible."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Evaluación",
+     "text": "La mente juzga todo, siempre."
+    },
+    {
+     "title": "Promedio",
+     "text": "El Sistema 1 olvida las sumas."
+    },
+    {
+     "title": "Intensidad",
+     "text": "Traducir impresiones entre escalas engaña."
+    },
+    {
+     "title": "Escopetazo",
+     "text": "Lo no pedido contamina lo pedido."
+    }
+   ],
+   "keyTerms": [
+    "sistema-1-y-sistema-2",
+    "efecto-halo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Responder a una pregunta más fácil",
+   "lede": "Cuando enfrentamos una pregunta difícil, el Sistema 1 suele reemplazarla, sin que lo notemos, por una pregunta más fácil relacionada, y responde esa. A esto se le llama sustitución. La heurística del afecto es un caso importante: decidimos qué pensar sobre algo según si nos gusta o no. Este capítulo cierra la primera parte con un resumen de las características del Sistema 1.",
+   "centralIdea": "Ante una pregunta difícil, respondemos sin darnos cuenta una pregunta más fácil, y creemos haber respondido la original.",
+   "simple": [
+    "Te preguntan si un proyecto tendrá éxito dentro de dos años. Es muy difícil de saber. Sin darte cuenta, respondes otra pregunta: «¿me entusiasma este proyecto?». Si te entusiasma, dices que sí tendrá éxito.",
+    "Esa sustitución pasa todo el tiempo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La sustitución",
+     "simple": "Si una pregunta objetivo es difícil, el Sistema 1 busca una pregunta heurística más fácil que esté relacionada y responde esa. Luego traduce la respuesta a la escala de la pregunta original. La persona no nota el cambio de pregunta.",
+     "lesson": "Muchas respuestas confiadas responden en realidad una pregunta distinta.",
+     "life": "Cuando estimes la probabilidad de éxito de un proyecto, pregúntate si estás respondiendo «¿cuánto me gusta?» en lugar de «¿qué datos hay?».",
+     "crossRef": "Es la sustitución de atributos."
+    },
+    {
+     "title": "La heurística del afecto",
+     "simple": "Cuando algo nos gusta, tendemos a creer que sus beneficios son altos y sus riesgos bajos; cuando nos disgusta, lo contrario. Las emociones deciden el juicio y luego el razonamiento lo justifica.",
+     "lesson": "Lo que nos gusta nos parece menos riesgoso y más beneficioso.",
+     "life": "Si te encanta una tecnología, probablemente subestimas sus riesgos. Pide a alguien neutral que evalúe los costos.",
+     "crossRef": "Conecta con la disponibilidad y el riesgo del capítulo 13."
+    },
+    {
+     "title": "Estados de ánimo que responden preguntas",
+     "simple": "Preguntas sobre la satisfacción con la vida se responden muchas veces con el estado de ánimo del momento. Lo que tenemos presente en ese instante decide la respuesta a una pregunta que debería considerar mucho más.",
+     "lesson": "El ánimo del momento contesta preguntas sobre el panorama general.",
+     "life": "Una encuesta de clima laboral hecha justo después de un incidente medirá el incidente, no el clima. Elige bien el momento.",
+     "crossRef": "Conecta con los dos yoes de la parte 5."
+    },
+    {
+     "title": "Resumen del Sistema 1",
+     "simple": "El Sistema 1 genera impresiones, opera con facilidad, salta a conclusiones con poca información, busca causas, ignora la ambigüedad, confirma lo que cree, juzga por promedios y sustituye preguntas difíciles. Conocer estas características permite anticipar sus errores.",
+     "lesson": "Conocer cómo funciona el pensamiento rápido permite anticipar sus fallas.",
+     "life": "Usa esta lista como chequeo antes de decisiones importantes: ¿estamos saltando a conclusiones?, ¿estamos sustituyendo la pregunta?",
+     "crossRef": "Abre la parte 2 sobre heurísticas y sesgos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Reformula la pregunta",
+     "text": "Escribe la pregunta real y verifica que respondes esa."
+    },
+    {
+     "title": "Separa gusto y riesgo",
+     "text": "Que alguien neutral evalúe los costos."
+    },
+    {
+     "title": "Elige el momento",
+     "text": "No midas el clima justo después de una crisis."
+    },
+    {
+     "title": "Usa la lista",
+     "text": "Revisa las características del Sistema 1 antes de decidir."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sustitución",
+     "text": "Respondemos otra pregunta más fácil."
+    },
+    {
+     "title": "Afecto",
+     "text": "Lo que nos gusta nos parece seguro."
+    },
+    {
+     "title": "Ánimo",
+     "text": "El momento responde por el todo."
+    },
+    {
+     "title": "Conocimiento",
+     "text": "Conocer el Sistema 1 anticipa sus errores."
+    }
+   ],
+   "keyTerms": [
+    "sustitucion-de-atributos",
+    "heuristica-del-afecto",
+    "heuristica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "La ley de los pequeños números",
+   "lede": "Las muestras pequeñas producen resultados extremos con más frecuencia que las grandes, simplemente por azar. Sin embargo, la intuición trata los resultados de muestras pequeñas como si fueran tan confiables como los de las grandes, y busca causas para patrones que son puro ruido. Kahneman llama a esto creer en la ley de los pequeños números, y muestra que incluso los investigadores caen en ella.",
+   "centralIdea": "Las muestras pequeñas son poco confiables y producen extremos por azar, pero la intuición las trata como si dijeran la verdad.",
+   "simple": [
+    "Si un desarrollador nuevo cerró cinco tickets sin errores, parece excelente; si uno veterano tuvo un mal sprint, parece que bajó su nivel. Con tan pocos datos, ambos resultados pueden ser casualidad.",
+    "Las muestras pequeñas engañan."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo pequeño es extremo",
+     "simple": "En grupos pequeños, los resultados muy altos y muy bajos son más frecuentes que en grupos grandes, solo por azar. Si comparas, por ejemplo, tasas de algo entre lugares con pocos habitantes, los extremos de ambos lados estarán en los lugares pequeños.",
+     "lesson": "Los extremos aparecen más en las muestras pequeñas, sin ninguna causa especial.",
+     "life": "Si el equipo más pequeño tiene la mejor y la peor tasa de errores según el trimestre, probablemente es variación por tamaño, no una diferencia real.",
+     "crossRef": "Conecta con la regresión a la media."
+    },
+    {
+     "title": "Buscar causas en el ruido",
+     "simple": "Cuando vemos un resultado extremo, el Sistema 1 busca enseguida una explicación causal, aunque el resultado se deba al tamaño de la muestra. Así inventamos explicaciones para patrones que no existen.",
+     "lesson": "Muchas explicaciones que damos son historias sobre ruido.",
+     "life": "Antes de crear una política por un resultado raro de un equipo pequeño, espera más datos.",
+     "crossRef": "Conecta con el capítulo 6."
+    },
+    {
+     "title": "Confiar demasiado en pocos datos",
+     "simple": "Incluso personas con formación estadística eligen muestras demasiado pequeñas y confían demasiado en lo que encuentran. Tendemos a creer que una muestra pequeña representa bien a la población.",
+     "lesson": "La intuición sobreestima lo que dicen las muestras pequeñas.",
+     "life": "Una prueba A/B con pocos usuarios puede mostrar una diferencia grande que desaparece con más datos. Calcula el tamaño de muestra antes.",
+     "crossRef": "Conecta con Accelerate y la medición."
+    },
+    {
+     "title": "Rachas y azar",
+     "simple": "Vemos patrones en secuencias aleatorias: rachas de éxitos o fracasos que nos parecen demasiado largas para ser casualidad. Pero las secuencias realmente aleatorias contienen rachas con frecuencia.",
+     "lesson": "Las rachas son normales en el azar; no siempre significan algo.",
+     "life": "Tres despliegues fallidos seguidos pueden ser casualidad. Investiga, pero no concluyas que el proceso se rompió sin más datos.",
+     "crossRef": "Conecta con la ilusión de la mano caliente."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta el tamaño",
+     "text": "Antes de interpretar un resultado, revisa cuántos datos hay."
+    },
+    {
+     "title": "No legisles por un caso",
+     "text": "Espera más datos antes de cambiar políticas."
+    },
+    {
+     "title": "Calcula muestras",
+     "text": "Define cuántos datos necesitas antes de medir."
+    },
+    {
+     "title": "Acepta las rachas",
+     "text": "No toda secuencia tiene una causa."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Extremos",
+     "text": "Lo pequeño produce extremos."
+    },
+    {
+     "title": "Ruido",
+     "text": "Inventamos causas para el azar."
+    },
+    {
+     "title": "Confianza",
+     "text": "Pocos datos merecen poca confianza."
+    },
+    {
+     "title": "Rachas",
+     "text": "El azar también hace rachas."
+    }
+   ],
+   "keyTerms": [
+    "ley-de-los-pequenos-numeros",
+    "regresion-a-la-media"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Anclas",
+   "lede": "Cuando estimamos una cantidad después de considerar un número cualquiera, nuestra estimación queda cerca de ese número, aunque sea claramente irrelevante. Es el efecto de anclaje, uno de los más robustos de la psicología. Tiene dos mecanismos: un ajuste insuficiente del Sistema 2 desde el ancla, y un efecto de priming del Sistema 1 que hace más accesible la información compatible con el ancla.",
+   "centralIdea": "Un número presente antes de estimar arrastra la estimación hacia él, incluso si es arbitrario, y ajustamos demasiado poco para alejarnos.",
+   "simple": [
+    "Si el vendedor del dealer te dice que el carro «vale un millón doscientos», aunque sepas que exagera, tu contraoferta será más alta que si te hubiera dicho «novecientos mil». El primer número te ancló.",
+    "Por eso quien pone el primer número tiene ventaja."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El efecto de anclaje",
+     "simple": "Considerar un valor antes de estimar una cantidad desconocida hace que la estimación se acerque a ese valor. Funciona incluso con números elegidos al azar que todos saben irrelevantes.",
+     "lesson": "Cualquier número presente al estimar influye en la estimación.",
+     "life": "Si el cliente pregunta «¿esto tomará unas dos semanas?», tu estimación quedará cerca de dos semanas. Estima antes de escuchar su número.",
+     "crossRef": "Conecta con la negociación de Getting to Yes."
+    },
+    {
+     "title": "Ajuste insuficiente",
+     "simple": "Cuando partimos de un ancla y la ajustamos, solemos detenernos demasiado pronto, en cuanto dejamos de estar seguros de que hay que seguir. Por eso las estimaciones quedan sesgadas hacia el punto de partida. Cuando el Sistema 2 está cansado, el ajuste es todavía menor.",
+     "lesson": "Nos alejamos del ancla, pero no lo suficiente.",
+     "life": "Si ajustas la estimación del sprint anterior en lugar de estimar desde cero, probablemente arrastras su sesgo.",
+     "crossRef": "Conecta con el controlador perezoso del capítulo 3."
+    },
+    {
+     "title": "Anclaje como sugestión",
+     "simple": "El ancla también actúa por priming: activa información compatible con ella. Si piensas en un número alto, recuerdas con más facilidad razones por las que la cantidad podría ser alta. Así el ancla cambia lo que viene a la mente.",
+     "lesson": "El ancla cambia qué argumentos recordamos.",
+     "life": "Si una reunión empieza con un presupuesto grande, todos encontrarán razones para gastarlo. Presenta primero las necesidades, después los números.",
+     "crossRef": "Conecta con el priming del capítulo 4."
+    },
+    {
+     "title": "Defenderse de las anclas",
+     "simple": "Para resistir un ancla, conviene pensar activamente en argumentos en contra del número, buscar referencias independientes y, en negociaciones, no responder a una oferta extrema con una contraoferta sino rechazarla y reiniciar la discusión.",
+     "lesson": "Busca razones en contra del ancla y referencias propias.",
+     "life": "Cuando un proveedor abre con un precio absurdo, no regatees desde ahí: di que no es una base de discusión y presenta tu propia referencia de mercado.",
+     "crossRef": "Conecta con Never Split the Difference."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Estima primero",
+     "text": "Forma tu número antes de escuchar el del otro."
+    },
+    {
+     "title": "Estima desde cero",
+     "text": "No ajustes la estimación anterior."
+    },
+    {
+     "title": "Necesidades antes que cifras",
+     "text": "Ordena las discusiones para no anclar."
+    },
+    {
+     "title": "Rechaza anclas extremas",
+     "text": "No contraofertes desde un número absurdo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Ancla",
+     "text": "Todo número presente influye."
+    },
+    {
+     "title": "Ajuste",
+     "text": "Nos quedamos cerca del inicio."
+    },
+    {
+     "title": "Sugestión",
+     "text": "El ancla cambia lo que recordamos."
+    },
+    {
+     "title": "Defensa",
+     "text": "Argumentos en contra y referencias propias."
+    }
+   ],
+   "keyTerms": [
+    "anclaje",
+    "priming"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "La ciencia de la disponibilidad",
+   "lede": "Juzgamos la frecuencia o probabilidad de algo según la facilidad con que nos vienen ejemplos a la mente. Esta es la heurística de disponibilidad. Funciona a veces, pero la facilidad de recordar depende de lo reciente, lo vívido y lo personal, no solo de la frecuencia real. Curiosamente, lo que importa es la facilidad con que llegan los ejemplos, no cuántos se recuerdan.",
+   "centralIdea": "Estimamos qué tan frecuente es algo por lo fácil que es recordar ejemplos, y esa facilidad depende de cosas distintas a la frecuencia real.",
+   "simple": [
+    "Si la semana pasada se cayó el sistema de pagos, sientes que se cae «a cada rato», aunque en todo el año haya pasado dos veces. Lo reciente y vívido se recuerda con facilidad, y la facilidad se siente como frecuencia.",
+    "Esa es la heurística de disponibilidad."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Frecuencia por facilidad de recuerdo",
+     "simple": "Cuando nos preguntan qué tan común es algo, buscamos ejemplos en la memoria, y si vienen fácil, concluimos que es común. La disponibilidad sustituye a la pregunta difícil sobre frecuencia real.",
+     "lesson": "Lo fácil de recordar parece frecuente.",
+     "life": "Antes de priorizar problemas por lo que «siempre pasa», revisa los registros. La memoria sobrerrepresenta lo reciente.",
+     "crossRef": "Es un caso de sustitución del capítulo 9."
+    },
+    {
+     "title": "Qué hace algo disponible",
+     "simple": "Los eventos recientes, dramáticos, personales o muy cubiertos por los medios son más fáciles de recordar. Por eso sobreestimamos su frecuencia y subestimamos la de eventos comunes pero poco llamativos.",
+     "lesson": "Lo dramático y lo reciente distorsionan nuestra idea de lo frecuente.",
+     "life": "Un incidente espectacular puede llevar al equipo a sobreinvertir en ese riesgo y descuidar problemas silenciosos más frecuentes.",
+     "crossRef": "Conecta con el capítulo 13."
+    },
+    {
+     "title": "La contribución propia",
+     "simple": "En un trabajo conjunto, cada persona recuerda mejor sus propios aportes que los de los demás. Por eso, si sumas lo que cada uno cree haber aportado, el total pasa del cien por ciento.",
+     "lesson": "Todos sobreestimamos nuestra parte en un trabajo compartido.",
+     "life": "Si sientes que haces más que tu parte en el equipo, recuerda que los demás probablemente sienten lo mismo. Reconoce los aportes ajenos.",
+     "crossRef": "Conecta con el reparto de crédito."
+    },
+    {
+     "title": "Facilidad, no cantidad",
+     "simple": "Cuando se pide recordar muchos ejemplos de algo, la dificultad de encontrar los últimos hace que la persona concluya que no es tan común. Lo que pesa es la sensación de facilidad o dificultad, no el número de ejemplos.",
+     "lesson": "La sensación de facilidad pesa más que el número de ejemplos.",
+     "life": "Si pides a alguien que liste diez debilidades de su propuesta y le cuesta, concluirá que es sólida. Interpreta con cuidado estos ejercicios.",
+     "crossRef": "Conecta con la facilidad cognitiva del capítulo 5."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Consulta registros",
+     "text": "Prioriza con datos, no con lo que se recuerda."
+    },
+    {
+     "title": "No sobrerreacciones",
+     "text": "Un incidente dramático no siempre es el riesgo mayor."
+    },
+    {
+     "title": "Reconoce aportes",
+     "text": "Todos sobreestiman su parte."
+    },
+    {
+     "title": "Cuidado con las listas",
+     "text": "La dificultad de listar no prueba ausencia."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Disponibilidad",
+     "text": "Lo fácil de recordar parece frecuente."
+    },
+    {
+     "title": "Drama",
+     "text": "Lo vívido distorsiona."
+    },
+    {
+     "title": "Contribución",
+     "text": "Sobrevaloramos lo propio."
+    },
+    {
+     "title": "Facilidad",
+     "text": "Pesa la sensación, no la cantidad."
+    }
+   ],
+   "keyTerms": [
+    "heuristica-de-disponibilidad",
+    "sustitucion-de-atributos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "Disponibilidad, emoción y riesgo",
+   "lede": "La percepción pública de los riesgos está muy influida por la disponibilidad y la emoción: los riesgos dramáticos y muy comentados se sobreestiman, y los comunes y aburridos se subestiman. Un evento menor puede convertirse en una cascada de disponibilidad, donde la atención de los medios y la preocupación del público se alimentan mutuamente hasta presionar políticas desproporcionadas. Kahneman discute cómo equilibrar la opinión de los expertos con las emociones del público.",
+   "centralIdea": "Los riesgos que generan emoción y cobertura se perciben como mayores, y la atención colectiva puede inflarlos en cascada hasta distorsionar las decisiones.",
+   "simple": [
+    "Después de que un compañero perdió su laptop con datos del cliente, toda la empresa habla de seguridad física durante semanas, aunque el riesgo más grande sean las contraseñas débiles. El caso vívido dominó la conversación.",
+    "La emoción decide qué riesgos parecen grandes."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Riesgos sobreestimados y subestimados",
+     "simple": "Las causas de daño espectaculares y muy cubiertas se perciben como mucho más frecuentes de lo que son, mientras que las causas comunes y silenciosas se subestiman. La percepción del riesgo sigue a la disponibilidad, no a las estadísticas.",
+     "lesson": "Nuestra lista de riesgos refleja lo comentado, no lo probable.",
+     "life": "Prioriza los riesgos de tu sistema con datos de incidentes reales, no con lo que más se comenta en el chat.",
+     "crossRef": "Conecta con el capítulo 12."
+    },
+    {
+     "title": "La emoción guía el juicio de riesgo",
+     "simple": "Cuando algo nos provoca miedo o rechazo, juzgamos que sus riesgos son altos y sus beneficios bajos. La heurística del afecto hace que el juicio de riesgo y el de beneficio se muevan juntos, aunque en la realidad no estén relacionados.",
+     "lesson": "Lo que tememos nos parece a la vez peligroso e inútil.",
+     "life": "Si el equipo le tiene miedo a una migración, tenderá a ver solo sus riesgos y ningún beneficio. Separa la evaluación de cada lado.",
+     "crossRef": "Conecta con el capítulo 9."
+    },
+    {
+     "title": "Cascadas de disponibilidad",
+     "simple": "Un evento menor recibe atención, la atención genera preocupación, la preocupación genera más cobertura y más presión, hasta que el tema parece una crisis y se toman medidas desproporcionadas. Algunos actores alimentan la cascada a propósito.",
+     "lesson": "La atención colectiva puede inflar un problema pequeño hasta volverlo crisis.",
+     "life": "Si un tema se vuelve el centro de todas las reuniones sin que los datos hayan cambiado, puede ser una cascada. Pide la evidencia antes de reaccionar.",
+     "crossRef": "Conecta con las cascadas de información."
+    },
+    {
+     "title": "Expertos y público",
+     "simple": "Los expertos tienden a medir el riesgo con números, como vidas perdidas, mientras el público distingue entre tipos de riesgo y considera si es voluntario, justo o controlable. Ambas perspectivas tienen algo de razón, y las políticas deben considerar las dos.",
+     "lesson": "Los números no capturan todo lo que a la gente le importa del riesgo.",
+     "life": "Al explicar un riesgo técnico a la dirección, da los números, pero también reconoce sus preocupaciones sobre control y reputación.",
+     "crossRef": "Conecta con Crucial Conversations."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Prioriza con datos",
+     "text": "Ordena riesgos por evidencia, no por conversación."
+    },
+    {
+     "title": "Separa riesgo y beneficio",
+     "text": "Evalúa cada lado por separado."
+    },
+    {
+     "title": "Detecta cascadas",
+     "text": "Pregunta si los datos cambiaron o solo la atención."
+    },
+    {
+     "title": "Respeta ambas miradas",
+     "text": "Combina números y preocupaciones legítimas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Percepción",
+     "text": "El riesgo percibido sigue a la atención."
+    },
+    {
+     "title": "Emoción",
+     "text": "Lo temido parece peligroso e inútil."
+    },
+    {
+     "title": "Cascada",
+     "text": "La atención infla los problemas."
+    },
+    {
+     "title": "Perspectivas",
+     "text": "Expertos y público ven cosas distintas."
+    }
+   ],
+   "keyTerms": [
+    "heuristica-de-disponibilidad",
+    "heuristica-del-afecto",
+    "cascada-de-informacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 14,
+   "title": "Representatividad: juzgar por parecido",
+   "lede": "Cuando estimamos la probabilidad de que alguien pertenezca a una categoría, solemos juzgar por cuánto se parece a nuestro estereotipo de esa categoría, e ignoramos la tasa base, es decir, cuántos miembros tiene cada categoría. Esta es la heurística de representatividad. El capítulo explica sus dos pecados, ignorar las tasas base y no considerar la calidad de la evidencia, y cómo disciplinar la intuición con razonamiento bayesiano.",
+   "centralIdea": "Juzgamos la probabilidad por el parecido con un estereotipo e ignoramos cuán común es cada categoría; corregir eso exige anclarse en la tasa base y ajustar con prudencia.",
+   "simple": [
+    "Te describen a alguien callado, ordenado y que ama los detalles, y te preguntan si es más probable que sea bibliotecario o vendedor. Dices bibliotecario porque se parece. Pero hay muchísimos más vendedores que bibliotecarios, así que lo más probable es que sea vendedor.",
+    "El parecido nos hace olvidar cuántos hay de cada uno."
+   ],
+   "rules": [
+    {
+     "label": "Cómo disciplinar la intuición",
+     "text": "1) Empieza por la tasa base: qué tan común es cada categoría. 2) Pregunta qué tan confiable es la evidencia específica. 3) Ajusta desde la tasa base en proporción a esa confiabilidad.",
+     "note": "Es la lógica bayesiana en versión práctica."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Juzgar por parecido",
+     "simple": "La heurística de representatividad responde a «¿qué tan probable es que X pertenezca a la categoría A?» con «¿qué tanto se parece X a mi imagen típica de A?». La pregunta de parecido es más fácil y la mente la sustituye.",
+     "lesson": "Parecerse a un estereotipo no hace probable pertenecer a una categoría.",
+     "life": "Un candidato que «parece» arquitecto de software por cómo habla no necesariamente lo es. Evalúa con evidencia, no con el parecido.",
+     "crossRef": "Es otro caso de sustitución."
+    },
+    {
+     "title": "Ignorar la tasa base",
+     "simple": "La tasa base es la proporción de casos de cada categoría en la población. Cuando tenemos una descripción específica, solemos ignorarla por completo, aunque debería ser el punto de partida de cualquier estimación.",
+     "lesson": "Empieza siempre por cuán común es algo, antes de mirar los detalles.",
+     "life": "Antes de estimar si un proyecto terminará a tiempo, pregunta qué porcentaje de proyectos parecidos terminan a tiempo.",
+     "crossRef": "Conecta con la vista externa del capítulo 23 y con Superforecasting."
+    },
+    {
+     "title": "La calidad de la evidencia",
+     "simple": "Una descripción vívida puede ser poco confiable, pero la tratamos como si fuera definitiva. Cuanto menos confiable sea la evidencia específica, más cerca de la tasa base debe quedarse la estimación.",
+     "lesson": "Evidencia débil debe mover poco la estimación.",
+     "life": "Una referencia entusiasta de un amigo sobre un candidato es evidencia débil. No dejes que pese más que el proceso de evaluación.",
+     "crossRef": "Conecta con la actualización bayesiana."
+    },
+    {
+     "title": "Pensar como bayesiano",
+     "simple": "El razonamiento correcto combina la tasa base con la evidencia según su confiabilidad. No hace falta calcular fórmulas exactas: basta con anclarse en la tasa base y moverse con moderación según la calidad de la información nueva.",
+     "lesson": "Tasa base primero, ajuste moderado después.",
+     "life": "Cuando un indicador sugiere un problema, combina lo que dice con la frecuencia normal de falsos positivos de ese indicador.",
+     "crossRef": "Conecta con Superforecasting."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta la tasa base",
+     "text": "¿Qué tan común es esto en general?"
+    },
+    {
+     "title": "Evalúa la evidencia",
+     "text": "¿Qué tan confiable es el dato específico?"
+    },
+    {
+     "title": "Ajusta con moderación",
+     "text": "Muévete desde la tasa base según la evidencia."
+    },
+    {
+     "title": "Desconfía del estereotipo",
+     "text": "El parecido no es probabilidad."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Parecido",
+     "text": "Parecerse no es pertenecer."
+    },
+    {
+     "title": "Tasa base",
+     "text": "Empieza por lo común."
+    },
+    {
+     "title": "Evidencia",
+     "text": "Lo débil mueve poco."
+    },
+    {
+     "title": "Bayes",
+     "text": "Base primero, ajuste después."
+    }
+   ],
+   "keyTerms": [
+    "heuristica-de-representatividad",
+    "tasa-base"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 15,
+   "title": "Menos es más: la falacia de la conjunción",
+   "lede": "La probabilidad de que ocurran dos cosas juntas nunca puede ser mayor que la de que ocurra una sola. Sin embargo, cuando la combinación forma una historia más coherente o representativa, la juzgamos más probable. Es la falacia de la conjunción. Agregar detalles hace una historia más convincente y, a la vez, menos probable.",
+   "centralIdea": "Cada detalle que se agrega a una historia la hace más convincente pero menos probable, y la intuición confunde convincente con probable.",
+   "simple": [
+    "«El proyecto se atrasará» es más probable que «el proyecto se atrasará porque el proveedor de la API cambiará sus condiciones». La segunda suena más concreta y creíble, pero exige que pasen dos cosas a la vez.",
+    "Más detalles, menos probabilidad."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La falacia de la conjunción",
+     "simple": "Juzgar que A y B juntos es más probable que A solo viola una regla básica de la probabilidad. Ocurre cuando la conjunción encaja mejor con una historia o un estereotipo, porque el Sistema 1 juzga por plausibilidad y no por probabilidad.",
+     "lesson": "Una combinación de eventos nunca es más probable que uno solo de ellos.",
+     "life": "Cuando un escenario de riesgo es muy detallado y vívido, recuerda que cada detalle lo hace menos probable, aunque lo haga más creíble.",
+     "crossRef": "Conecta con la representatividad del capítulo 14."
+    },
+    {
+     "title": "Plausibilidad frente a probabilidad",
+     "simple": "Una historia plausible tiene detalles que encajan; una probable tiene alta frecuencia. Los detalles aumentan la coherencia y la persuasión, pero cada uno agrega una condición que debe cumplirse.",
+     "lesson": "Lo plausible convence; lo probable ocurre.",
+     "life": "Un plan de proyecto con muchos pasos específicos parece sólido, pero cada paso es una condición que puede fallar. Multiplica las probabilidades de éxito de cada uno.",
+     "crossRef": "Conecta con la falacia de la planificación del capítulo 23."
+    },
+    {
+     "title": "Menos puede valer más",
+     "simple": "En evaluaciones aisladas, un conjunto pequeño de buena calidad puede valorarse más que uno más grande que lo incluye y agrega algunos elementos peores, porque el Sistema 1 juzga por el promedio. Cuando se comparan lado a lado, el error desaparece.",
+     "lesson": "Juzgamos por el promedio cuando evaluamos por separado.",
+     "life": "Al presentar una propuesta, quitar funciones mediocres puede hacer que parezca mejor. Pero al decidir, compara opciones lado a lado.",
+     "crossRef": "Conecta con el capítulo 8."
+    },
+    {
+     "title": "Cuando el Sistema 2 corrige",
+     "simple": "El error se reduce cuando la pregunta se plantea en frecuencias («de cada 100 personas, ¿cuántas…?») o cuando las opciones se comparan directamente. Estos formatos activan el razonamiento lógico del Sistema 2.",
+     "lesson": "Pensar en frecuencias y comparar directamente reduce el error.",
+     "life": "Al estimar riesgos, pregunta «de cada diez proyectos así, ¿en cuántos pasa esto?» en lugar de «¿qué tan probable es?».",
+     "crossRef": "Conecta con Superforecasting."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Desconfía de lo detallado",
+     "text": "Cada detalle agrega una condición."
+    },
+    {
+     "title": "Multiplica probabilidades",
+     "text": "Un plan largo tiene muchas formas de fallar."
+    },
+    {
+     "title": "Compara lado a lado",
+     "text": "Evita evaluar opciones por separado."
+    },
+    {
+     "title": "Usa frecuencias",
+     "text": "Pregunta en de cada diez casos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Conjunción",
+     "text": "Dos juntas nunca son más probables que una."
+    },
+    {
+     "title": "Plausible",
+     "text": "Lo convincente no es lo probable."
+    },
+    {
+     "title": "Promedio",
+     "text": "Menos puede parecer más."
+    },
+    {
+     "title": "Frecuencias",
+     "text": "Pensar en casos corrige el error."
+    }
+   ],
+   "keyTerms": [
+    "falacia-de-la-conjuncion",
+    "heuristica-de-representatividad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 16,
+   "title": "Las causas vencen a las estadísticas",
+   "lede": "Hay dos tipos de tasas base. Las estadísticas, que describen a una población, tienden a ignorarse. Las causales, que sugieren una razón por la que un caso individual sería distinto, se usan con facilidad porque encajan en una historia. Además, enseñar psicología con estadísticas sorprendentes cambia poco lo que la gente cree sobre sí misma; los casos individuales sorprendentes enseñan más.",
+   "centralIdea": "Usamos la información cuando sugiere una causa y la ignoramos cuando solo es estadística; por eso aprendemos más de casos concretos que de números generales.",
+   "simple": [
+    "Si te dicen «el 85 % de los proyectos de migración se atrasan», lo olvidas enseguida. Si te dicen «este equipo de migraciones siempre subestima la limpieza de datos», lo recuerdas, porque tiene una causa.",
+    "La mente se queda con las causas, no con los porcentajes."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tasas base estadísticas y causales",
+     "simple": "Una tasa base estadística dice cuántos casos hay de cada tipo, sin explicar por qué. Una causal da una razón que afecta al caso particular. La gente ignora la primera y usa la segunda, aunque ambas sean igual de informativas.",
+     "lesson": "Una estadística se usa cuando se convierte en una causa.",
+     "life": "Si quieres que el equipo tome en cuenta la tasa de errores de cierto tipo de cambio, explica por qué ese tipo de cambio falla, no solo el porcentaje.",
+     "crossRef": "Conecta con el pensamiento causal del capítulo 6."
+    },
+    {
+     "title": "Los estereotipos como tasas base causales",
+     "simple": "Los estereotipos funcionan como tasas base causales: dan razones para esperar algo de un grupo. Pueden mejorar la precisión de los juicios, pero también llevan a decisiones injustas sobre individuos. Hay razones sociales para no usarlos aunque tengan algo de información.",
+     "lesson": "Algunos atajos pueden ser informativos y aun así injustos de aplicar.",
+     "life": "En contrataciones, evita usar características de grupo como señal sobre una persona. Evalúa a cada candidato por su evidencia individual.",
+     "crossRef": "Conecta con la equidad en la evaluación de Noise."
+    },
+    {
+     "title": "Los casos enseñan más que los números",
+     "simple": "Mostrar a la gente estadísticas sorprendentes sobre el comportamiento humano cambia poco lo que creen sobre sí mismos: piensan que ellos son la excepción. En cambio, ver casos individuales sorprendentes les lleva a revisar sus expectativas.",
+     "lesson": "Un caso concreto cambia creencias que los porcentajes no mueven.",
+     "life": "Para convencer al equipo de mejorar las pruebas, muestra un caso real de un error que llegó a producción, no solo la estadística de cobertura.",
+     "crossRef": "Conecta con la persuasión con historias de Supercommunicators."
+    },
+    {
+     "title": "Todos creemos ser la excepción",
+     "simple": "Cuando conocemos una estadística sobre cómo se comporta la mayoría, tendemos a pensar que no aplica a nosotros. Esta creencia impide aprender de los datos generales.",
+     "lesson": "La estadística también habla de ti, aunque no lo sientas.",
+     "life": "Si la mayoría de los líderes nuevos sobreestima su capacidad de seguir programando, probablemente tú también. Planifica en consecuencia.",
+     "crossRef": "Conecta con la vista interna del capítulo 23."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Explica las causas",
+     "text": "Convierte estadísticas en razones comprensibles."
+    },
+    {
+     "title": "Evalúa individuos",
+     "text": "No apliques estereotipos a personas."
+    },
+    {
+     "title": "Usa casos reales",
+     "text": "Un ejemplo concreto mueve más que un porcentaje."
+    },
+    {
+     "title": "Aplícate la estadística",
+     "text": "No asumas que eres la excepción."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Causas",
+     "text": "Usamos lo que explica, ignoramos lo que cuenta."
+    },
+    {
+     "title": "Estereotipos",
+     "text": "Informativo no es justo."
+    },
+    {
+     "title": "Casos",
+     "text": "Lo concreto enseña más."
+    },
+    {
+     "title": "Excepción",
+     "text": "La estadística también te incluye."
+    }
+   ],
+   "keyTerms": [
+    "tasa-base",
+    "heuristica-de-representatividad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 17,
+   "title": "Regresión a la media",
+   "lede": "Cuando un resultado depende en parte de la suerte, a un resultado extremo le sigue, en promedio, uno más cercano a la media. Es la regresión a la media, un fenómeno estadístico sin causa especial. Pero la mente busca causas, y atribuye la regresión a castigos, premios o cambios que no tuvieron efecto. Entender la regresión cambia la forma de evaluar el desempeño y las intervenciones.",
+   "centralIdea": "Los resultados extremos tienden a ser seguidos por resultados más normales por puro azar, y atribuirle una causa a ese regreso lleva a conclusiones equivocadas.",
+   "simple": [
+    "Si regañas a un desarrollador después de su peor sprint, lo más probable es que el siguiente sea mejor, con o sin regaño. Si lo felicitas tras su mejor sprint, lo más probable es que el siguiente sea peor. No fue tu reacción: fue la regresión a la media.",
+    "Por eso parece que regañar funciona y felicitar no."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Talento más suerte",
+     "simple": "Cuando el desempeño depende de habilidad y suerte, un resultado excepcional suele combinar habilidad con buena suerte. La próxima vez, la suerte probablemente será normal y el resultado bajará, aunque la habilidad no haya cambiado.",
+     "lesson": "Éxito excepcional = habilidad + suerte; la suerte no se repite.",
+     "life": "No ascienda a alguien solo por un trimestre extraordinario. Mira su desempeño a lo largo del tiempo.",
+     "crossRef": "Conecta con Thinking in Bets."
+    },
+    {
+     "title": "La ilusión del castigo eficaz",
+     "simple": "Como tras un mal resultado suele venir uno mejor y tras uno bueno uno peor, parece que castigar funciona y premiar no. En realidad, la regresión ocurre sin importar lo que hagamos, y la conclusión sobre los premios y castigos es falsa.",
+     "lesson": "La regresión hace que el castigo parezca eficaz y el elogio inútil.",
+     "life": "Si crees que ser duro con el equipo mejora los resultados, revisa si no es regresión a la media. El reconocimiento funciona mejor de lo que parece.",
+     "crossRef": "Conecta con Radical Candor."
+    },
+    {
+     "title": "Inventar causas para la regresión",
+     "simple": "Cuando vemos regresión, buscamos una explicación causal: el éxito se le subió a la cabeza, la presión lo afectó, la nueva política funcionó. La mayoría de esas historias son innecesarias: el regreso a la media es esperable.",
+     "lesson": "No toda mejora o empeoramiento necesita una explicación.",
+     "life": "Si una métrica mejora después de un cambio que hiciste justo tras su peor mes, puede ser regresión. Compara con un grupo sin el cambio.",
+     "crossRef": "Conecta con el capítulo 6."
+    },
+    {
+     "title": "Correlación imperfecta",
+     "simple": "La regresión aparece siempre que dos medidas no están perfectamente correlacionadas. Cuanto más débil la correlación, más fuerte la regresión. Si el desempeño de un año predice poco el del siguiente, los extremos regresarán mucho.",
+     "lesson": "Cuanto menos predice una medida a otra, más regresan los extremos.",
+     "life": "Si las entrevistas predicen poco el desempeño, espera que los candidatos que brillaron en la entrevista sean más normales en el trabajo.",
+     "crossRef": "Conecta con el capítulo 18."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mira tendencias",
+     "text": "Evalúa desempeño en varios períodos, no en uno."
+    },
+    {
+     "title": "No sobrevalores el castigo",
+     "text": "El regreso tras un mal resultado no prueba que regañar sirva."
+    },
+    {
+     "title": "Usa grupos de comparación",
+     "text": "Verifica si una mejora es efecto del cambio o regresión."
+    },
+    {
+     "title": "Modera tus predicciones",
+     "text": "Los extremos tienden a volver a lo normal."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Suerte",
+     "text": "Lo excepcional incluye suerte."
+    },
+    {
+     "title": "Castigo",
+     "text": "La regresión engaña sobre premios y castigos."
+    },
+    {
+     "title": "Causas",
+     "text": "No todo cambio tiene una causa."
+    },
+    {
+     "title": "Correlación",
+     "text": "Menos correlación, más regresión."
+    }
+   ],
+   "keyTerms": [
+    "regresion-a-la-media"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 18,
+   "title": "Domar las predicciones intuitivas",
+   "lede": "Las predicciones intuitivas suelen ser demasiado extremas: tomamos la impresión que nos da la evidencia y la traducimos directamente a una predicción, sin tener en cuenta que la evidencia predice de forma imperfecta. Kahneman propone un procedimiento simple para corregirlas: partir del promedio, estimar la predicción intuitiva y moverse desde el promedio hacia ella solo en proporción a la correlación entre evidencia y resultado.",
+   "centralIdea": "Las predicciones intuitivas son demasiado extremas; hay que moderarlas acercándolas al promedio según qué tan bien predice la evidencia.",
+   "simple": [
+    "Un estudiante de primer año de universidad leía con soltura a los cuatro años. Tu intuición predice que sacará notas altísimas. Pero leer temprano predice muy poco las notas universitarias, así que la predicción sensata es apenas un poco por encima del promedio.",
+    "La intuición traduce impresiones a predicciones sin descontar la incertidumbre."
+   ],
+   "rules": [
+    {
+     "label": "Cómo corregir una predicción intuitiva",
+     "text": "1) Empieza por el promedio (la tasa base). 2) Haz tu predicción intuitiva según la evidencia. 3) Estima la correlación entre la evidencia y el resultado. 4) Muévete desde el promedio hacia la intuición solo esa proporción.",
+     "note": "Si la correlación es 0,3, recorre solo el 30 % de la distancia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Predicciones que igualan la impresión",
+     "simple": "El Sistema 1 hace predicciones que igualan la intensidad de la impresión: si la evidencia parece excelente, predice un resultado excelente. Ignora que la evidencia solo predice parcialmente el resultado.",
+     "lesson": "Una impresión fuerte no justifica una predicción igual de fuerte.",
+     "life": "Un candidato brillante en la entrevista no será necesariamente brillante en el trabajo. Modera tus expectativas según lo que predicen las entrevistas.",
+     "crossRef": "Conecta con la comparación de intensidades del capítulo 8."
+    },
+    {
+     "title": "Regresar al promedio a propósito",
+     "simple": "Una predicción correcta combina el promedio con la evidencia: cuanto más débil la relación entre evidencia y resultado, más cerca del promedio debe quedar. El procedimiento hace explícito lo que la intuición ignora.",
+     "lesson": "Las predicciones deben regresar hacia el promedio tanto como lo haga la realidad.",
+     "life": "Al estimar cuánto rendirá un nuevo integrante, empieza por el desempeño típico de quienes se incorporan y ajusta con moderación según su historial.",
+     "crossRef": "Conecta con el capítulo 17."
+    },
+    {
+     "title": "Cuándo no moderar",
+     "simple": "Moderar las predicciones reduce los errores promedio, pero también reduce la probabilidad de detectar casos realmente excepcionales. En algunas situaciones, como buscar un talento raro o una inversión de alto potencial, se puede aceptar más error a cambio de no perder lo extraordinario.",
+     "lesson": "Moderar reduce errores, pero puede hacer perder lo excepcional.",
+     "life": "Para contratar un rol estándar, modera. Para apostar por un proyecto innovador con gran potencial, acepta conscientemente el riesgo de equivocarte.",
+     "crossRef": "Conecta con las apuestas de Thinking in Bets."
+    },
+    {
+     "title": "Predicciones con disciplina",
+     "simple": "Corregir las predicciones requiere esfuerzo del Sistema 2 y pensar en la calidad de la evidencia. La recompensa es tomar decisiones con menos sorpresas y repartir mejor los recursos.",
+     "lesson": "La disciplina en la predicción reduce sorpresas.",
+     "life": "Pide en las estimaciones del equipo un rango y una justificación de qué tan confiable es la evidencia.",
+     "crossRef": "Conecta con Superforecasting."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Empieza por el promedio",
+     "text": "Usa la tasa base como punto de partida."
+    },
+    {
+     "title": "Estima la correlación",
+     "text": "Pregunta qué tan bien predice la evidencia."
+    },
+    {
+     "title": "Decide cuándo arriesgar",
+     "text": "Modera en lo rutinario; arriesga a conciencia en lo excepcional."
+    },
+    {
+     "title": "Pide rangos",
+     "text": "Las predicciones deben venir con incertidumbre."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Extremas",
+     "text": "La intuición predice demasiado extremo."
+    },
+    {
+     "title": "Promedio",
+     "text": "Acércate al promedio según la evidencia."
+    },
+    {
+     "title": "Excepciones",
+     "text": "Moderar puede perder lo extraordinario."
+    },
+    {
+     "title": "Disciplina",
+     "text": "Corregir cuesta, pero reduce sorpresas."
+    }
+   ],
+   "keyTerms": [
+    "regresion-a-la-media",
+    "tasa-base"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 19,
+   "title": "La ilusión de comprensión",
+   "lede": "Construimos historias sobre el pasado que lo hacen parecer comprensible y predecible. Esas narrativas exageran el papel del talento y las decisiones, y minimizan la suerte. El sesgo retrospectivo nos hace creer que sabíamos lo que iba a pasar, y el sesgo de resultado nos hace juzgar las decisiones por cómo salieron. Así se exagera también el efecto de los líderes y de las prácticas de gestión.",
+   "centralIdea": "Las historias que contamos sobre el pasado nos hacen creer que lo entendemos y que podemos predecir el futuro, cuando en buena parte fue suerte.",
+   "simple": [
+    "Después de que una startup triunfa, todos explican por qué era obvio que lo lograría. Si hubiera fracasado, todos explicarían por qué era obvio que fracasaría. La historia se escribe después, a la medida del resultado.",
+    "Eso es la ilusión de comprensión."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La falacia narrativa",
+     "simple": "Las historias que explican el pasado son simples, concretas y le dan más peso al talento, la estupidez y las intenciones que a la suerte. Se centran en pocos eventos llamativos e ignoran los muchos que pudieron cambiar el resultado.",
+     "lesson": "Las historias sobre el éxito exageran el control y olvidan la suerte.",
+     "life": "Al estudiar casos de éxito de otras empresas, pregúntate cuántas hicieron lo mismo y fracasaron.",
+     "crossRef": "Conecta con el sesgo de supervivencia."
+    },
+    {
+     "title": "Sesgo retrospectivo",
+     "simple": "Después de conocer un resultado, revisamos lo que creíamos antes y sentimos que lo sabíamos. Eso nos impide aprender de las sorpresas, porque dejan de parecer sorpresas.",
+     "lesson": "Saber el resultado cambia lo que recordamos haber creído.",
+     "life": "Escribe tus predicciones antes de un proyecto. Después podrás comparar con honestidad qué sabías y qué no.",
+     "crossRef": "Conecta con el registro de decisiones de Thinking in Bets."
+    },
+    {
+     "title": "Sesgo de resultado",
+     "simple": "Juzgamos la calidad de una decisión por su resultado y no por si fue razonable con la información disponible. Si sale mal, culpamos a quien decidió aunque la decisión haya sido buena; si sale bien, premiamos decisiones arriesgadas que tuvieron suerte.",
+     "lesson": "Un mal resultado no prueba una mala decisión.",
+     "life": "En los postmortems, evalúa si la decisión fue razonable con lo que se sabía entonces, no solo si salió mal.",
+     "crossRef": "Es el tema central de Thinking in Bets."
+    },
+    {
+     "title": "Exagerar el efecto de los líderes",
+     "simple": "Las historias de empresas atribuyen el éxito y el fracaso a las cualidades de sus líderes y a sus prácticas. La relación real entre calidad del liderazgo y resultado existe, pero es mucho más débil de lo que las narrativas sugieren.",
+     "lesson": "El liderazgo influye, pero menos de lo que cuentan las historias.",
+     "life": "No te atribuyas todo el mérito de un buen trimestre ni toda la culpa de uno malo. Analiza qué parte fue contexto.",
+     "crossRef": "Conecta con la regresión del capítulo 17."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca a los que fallaron",
+     "text": "Mira también los casos que hicieron lo mismo y no triunfaron."
+    },
+    {
+     "title": "Registra predicciones",
+     "text": "Anota lo que crees antes de saber el resultado."
+    },
+    {
+     "title": "Juzga la decisión",
+     "text": "Evalúa el proceso, no solo el resultado."
+    },
+    {
+     "title": "Pondera el contexto",
+     "text": "No te atribuyas todo el éxito ni el fracaso."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Narrativa",
+     "text": "Las historias olvidan la suerte."
+    },
+    {
+     "title": "Retrospectiva",
+     "text": "Después todo parece obvio."
+    },
+    {
+     "title": "Resultado",
+     "text": "Mal resultado no es mala decisión."
+    },
+    {
+     "title": "Líderes",
+     "text": "El liderazgo pesa menos de lo que se cuenta."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-retrospectivo",
+    "sesgo-de-resultado",
+    "falacia-narrativa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 20,
+   "title": "La ilusión de validez",
+   "lede": "La confianza que sentimos en nuestros juicios depende de la coherencia de la historia que construimos, no de la calidad de la evidencia. Por eso podemos estar muy seguros de predicciones que, medidas con datos, no son mejores que el azar. Kahneman llama a esto la ilusión de validez, y muestra que es especialmente fuerte en campos donde la habilidad de predecir no existe, como elegir acciones bursátiles o pronosticar a largo plazo.",
+   "centralIdea": "Sentirse seguro de un juicio no indica que sea correcto; la confianza viene de la coherencia de la historia, no de la validez de la predicción.",
+   "simple": [
+    "Un evaluador de candidatos puede estar convencido de que sabe quién será buen líder después de verlo en un ejercicio de grupo. Si luego se compara con el desempeño real y sus predicciones resultan casi al azar, seguirá sintiendo la misma confianza con el siguiente grupo.",
+    "La sensación de saber no se corrige sola."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Confianza sin validez",
+     "simple": "Podemos sentirnos muy seguros de un juicio aunque los datos muestren que esa clase de juicios no predice nada. Saber que nuestras predicciones fallan no reduce la confianza que sentimos en la siguiente.",
+     "lesson": "La certeza subjetiva y la exactitud son cosas distintas.",
+     "life": "Si tu intuición sobre qué candidatos funcionarán no se ha verificado con datos, no confíes en ella solo porque se siente fuerte.",
+     "crossRef": "Conecta con WYSIATI del capítulo 7."
+    },
+    {
+     "title": "La ilusión de habilidad",
+     "simple": "En algunas profesiones, los resultados de un año casi no predicen los del siguiente, lo que indica que dominan la suerte. Aun así, quienes trabajan en ellas creen tener habilidad, porque realizan tareas complejas y reciben recompensas por ellas.",
+     "lesson": "Hacer un trabajo complejo no garantiza que tenga habilidad predictiva.",
+     "life": "Mide si las predicciones de tu equipo (estimaciones, priorizaciones) aciertan más que una regla simple. Si no, no les atribuyas habilidad.",
+     "crossRef": "Conecta con Superforecasting."
+    },
+    {
+     "title": "Por qué persiste la ilusión",
+     "simple": "La ilusión de validez se sostiene por la cultura profesional, las recompensas y la dificultad de ver el propio historial completo. Las personas recuerdan sus aciertos y reinterpretan sus errores.",
+     "lesson": "Las instituciones y los incentivos sostienen ilusiones de habilidad.",
+     "life": "Si tu empresa premia la seguridad al opinar, premia la ilusión. Premia también reconocer la incertidumbre.",
+     "crossRef": "Conecta con el capítulo 24."
+    },
+    {
+     "title": "El mundo es menos predecible",
+     "simple": "Muchos fenómenos son intrínsecamente difíciles de predecir a largo plazo. Los expertos no lo hacen mucho mejor que reglas simples, y a menudo peor, porque se dejan llevar por historias.",
+     "lesson": "En entornos impredecibles, la experiencia no garantiza mejores predicciones.",
+     "life": "No pidas al equipo predicciones a dos años con precisión. Planea por etapas cortas y revisa.",
+     "crossRef": "Conecta con los objetivos próximos de Rumelt."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Verifica tu intuición",
+     "text": "Compara tus juicios pasados con los resultados."
+    },
+    {
+     "title": "Mide la habilidad",
+     "text": "Pregunta si las predicciones superan una regla simple."
+    },
+    {
+     "title": "Premia la honestidad",
+     "text": "Reconoce a quien admite incertidumbre."
+    },
+    {
+     "title": "Planea corto",
+     "text": "En entornos impredecibles, ciclos cortos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Validez",
+     "text": "La certeza no es exactitud."
+    },
+    {
+     "title": "Habilidad",
+     "text": "Lo complejo no prueba habilidad."
+    },
+    {
+     "title": "Persistencia",
+     "text": "Los incentivos sostienen la ilusión."
+    },
+    {
+     "title": "Predicción",
+     "text": "Lo impredecible no se vuelve predecible con experiencia."
+    }
+   ],
+   "keyTerms": [
+    "ilusion-de-validez",
+    "exceso-de-confianza",
+    "wysiati"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 21,
+   "title": "Intuiciones contra fórmulas",
+   "lede": "En muchos campos, reglas estadísticas simples predicen mejor que el juicio de los expertos. Los expertos intentan ser ingeniosos, consideran combinaciones complejas y son inconsistentes: con la misma información, juzgan distinto en distintos momentos. Incluso fórmulas que dan el mismo peso a unos pocos factores relevantes suelen superar al juicio clínico. La intuición puede ser útil, pero conviene disciplinarla con evaluaciones estructuradas.",
+   "centralIdea": "Las reglas simples y consistentes suelen predecir mejor que el juicio experto, porque los humanos son inconsistentes y sobreestiman su capacidad de combinar información.",
+   "simple": [
+    "Para elegir a qué proveedor contratar, una lista con cinco criterios puntuados del 1 al 5 y sumados suele dar mejores resultados que la impresión general del gerente, aunque el gerente tenga años de experiencia.",
+    "La regla no se cansa ni se deja impresionar."
+   ],
+   "rules": [
+    {
+     "label": "Entrevista estructurada",
+     "text": "1) Elige unas seis cualidades relevantes para el puesto, independientes entre sí. 2) Haz preguntas sobre cada una y puntúalas de 1 a 5 antes de pasar a la siguiente. 3) Contrata al de mayor puntuación total, aunque tu impresión general prefiera a otro.",
+     "note": "Al final se puede usar la intuición, pero solo después de puntuar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Las fórmulas ganan",
+     "simple": "Cuando se compara el juicio de expertos con reglas estadísticas basadas en unos pocos datos, las reglas igualan o superan a los expertos en la mayoría de los casos, sobre todo en entornos con mucha incertidumbre.",
+     "lesson": "En entornos inciertos, una regla simple suele predecir mejor que un experto.",
+     "life": "Para priorizar incidentes, una regla de severidad por impacto y urgencia funciona mejor que decidir caso por caso según la impresión.",
+     "crossRef": "Conecta con Noise."
+    },
+    {
+     "title": "La inconsistencia humana",
+     "simple": "Los expertos que evalúan la misma información en dos momentos distintos a menudo dan respuestas diferentes. Esa inconsistencia destruye la validez predictiva. Las fórmulas, en cambio, siempre dan la misma respuesta con la misma información.",
+     "lesson": "La inconsistencia es un gran enemigo del buen juicio.",
+     "life": "Si dos personas del equipo estiman distinto la misma tarea, o la misma persona distinto según el día, el problema no es de talento sino de ruido.",
+     "crossRef": "Es el ruido ocasional de Noise."
+    },
+    {
+     "title": "Pesos iguales funcionan",
+     "simple": "No hace falta una fórmula sofisticada: sumar unos pocos factores relevantes con el mismo peso suele predecir casi tan bien como una regresión optimizada, y mejor que el juicio experto. Lo importante es elegir los factores correctos y aplicarlos siempre igual.",
+     "lesson": "La consistencia importa más que la sofisticación.",
+     "life": "Un checklist de revisión de código con cinco criterios iguales es mejor que un criterio implícito que cada revisor aplica a su manera.",
+     "crossRef": "Conecta con las reglas simples de Noise."
+    },
+    {
+     "title": "Resistencia a los algoritmos",
+     "simple": "Mucha gente rechaza las fórmulas porque parecen frías o artificiales, y prefiere el juicio humano aunque sea menos preciso. Los errores de un algoritmo se perciben como más graves que los de un humano.",
+     "lesson": "Rechazamos las reglas aunque funcionen mejor.",
+     "life": "Al introducir un criterio estructurado de evaluación, explica que no reemplaza el juicio sino que lo disciplina. Así reduces la resistencia.",
+     "crossRef": "Conecta con la gestión del cambio."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Usa entrevistas estructuradas",
+     "text": "Puntúa cualidades por separado antes de decidir."
+    },
+    {
+     "title": "Crea reglas simples",
+     "text": "Unos pocos criterios aplicados siempre igual."
+    },
+    {
+     "title": "Reduce la inconsistencia",
+     "text": "Que el mismo caso reciba siempre el mismo juicio."
+    },
+    {
+     "title": "Explica las reglas",
+     "text": "Presenta las fórmulas como apoyo al juicio."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Fórmulas",
+     "text": "Las reglas simples ganan a los expertos."
+    },
+    {
+     "title": "Inconsistencia",
+     "text": "Juzgar distinto lo mismo destruye la validez."
+    },
+    {
+     "title": "Pesos iguales",
+     "text": "Consistencia antes que sofisticación."
+    },
+    {
+     "title": "Resistencia",
+     "text": "Rechazamos lo que funciona mejor."
+    }
+   ],
+   "keyTerms": [
+    "juicio-mecanico",
+    "ilusion-de-validez"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 22,
+   "title": "La intuición experta: ¿cuándo podemos confiar en ella?",
+   "lede": "Hay expertos cuya intuición es impresionantemente precisa, como bomberos o ajedrecistas, y otros cuya intuición no vale más que el azar. Kahneman, junto con un investigador que defiende la intuición experta, llega a una conclusión común: la intuición es confiable cuando el entorno es lo bastante regular para ser predecible y la persona ha tenido muchas oportunidades de practicar con retroalimentación rápida. La intuición es reconocimiento, nada más y nada menos.",
+   "centralIdea": "La intuición experta es confiable solo en entornos regulares donde el experto ha practicado mucho con retroalimentación rápida; fuera de ahí, la confianza no indica nada.",
+   "simple": [
+    "Un desarrollador con diez años en el mismo sistema siente al instante dónde está un bug, y suele acertar: ha visto miles de casos y recibe respuesta inmediata. El mismo desarrollador opinando sobre si el mercado comprará un producto nuevo no tiene esa ventaja.",
+    "La intuición sirve donde hubo práctica con retroalimentación."
+   ],
+   "rules": [
+    {
+     "label": "Cuándo confiar en una intuición",
+     "text": "1) El entorno tiene regularidades que lo hacen predecible. 2) La persona ha practicado mucho en ese entorno. 3) Ha recibido retroalimentación rápida y clara sobre sus aciertos y errores.",
+     "note": "Si falta alguna, la confianza subjetiva no es una buena guía."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La intuición como reconocimiento",
+     "simple": "La intuición experta funciona como reconocer una cara: la situación ofrece una pista, la pista activa en la memoria un patrón aprendido, y el patrón trae la respuesta. No hay magia, solo memoria construida con práctica.",
+     "lesson": "La intuición es reconocimiento de patrones aprendidos.",
+     "life": "Si un senior dice «esto huele mal» en un diseño, pregúntale qué patrón está reconociendo. Así conviertes intuición en conocimiento compartido.",
+     "crossRef": "Conecta con el aprendizaje de Staff Engineer."
+    },
+    {
+     "title": "Entornos regulares",
+     "simple": "La intuición se puede aprender solo en entornos con regularidades estables. En entornos muy inciertos, como los mercados o las predicciones políticas a largo plazo, no hay patrones que aprender, y la intuición experta no supera al azar.",
+     "lesson": "Sin regularidades no hay intuición válida que aprender.",
+     "life": "Confía en tu intuición sobre el rendimiento de tu sistema; desconfía de ella sobre lo que hará la competencia el próximo año.",
+     "crossRef": "Conecta con la ilusión de validez del capítulo 20."
+    },
+    {
+     "title": "Retroalimentación rápida",
+     "simple": "Para aprender, hace falta saber pronto si se acertó. Cuando la retroalimentación tarda años o es ambigua, la práctica no produce intuición confiable, aunque sí produce confianza.",
+     "lesson": "Sin retroalimentación rápida, la experiencia genera confianza pero no precisión.",
+     "life": "Acorta los ciclos de retroalimentación del equipo: despliegues frecuentes y métricas visibles permiten aprender de verdad.",
+     "crossRef": "Conecta con Accelerate."
+    },
+    {
+     "title": "La confianza no es una señal",
+     "simple": "La seguridad con que alguien expresa una intuición no indica si es válida. Lo que indica validez es si se dan las condiciones de aprendizaje: entorno regular y práctica con retroalimentación.",
+     "lesson": "Evalúa las condiciones de aprendizaje, no la seguridad del experto.",
+     "life": "Ante una opinión muy segura, pregunta: ¿esta persona ha tenido muchas oportunidades de comprobar este tipo de juicio?",
+     "crossRef": "Conecta con Superforecasting."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta por el patrón",
+     "text": "Convierte la intuición en criterio explícito."
+    },
+    {
+     "title": "Evalúa el entorno",
+     "text": "Confía en la intuición solo donde hay regularidades."
+    },
+    {
+     "title": "Acorta la retroalimentación",
+     "text": "Ciclos cortos permiten aprender."
+    },
+    {
+     "title": "No te dejes llevar por la seguridad",
+     "text": "Revisa las condiciones de aprendizaje."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Reconocimiento",
+     "text": "La intuición es memoria de patrones."
+    },
+    {
+     "title": "Regularidad",
+     "text": "Sin patrones no hay intuición válida."
+    },
+    {
+     "title": "Retroalimentación",
+     "text": "Sin respuesta rápida no se aprende."
+    },
+    {
+     "title": "Confianza",
+     "text": "La seguridad no prueba validez."
+    }
+   ],
+   "keyTerms": [
+    "intuicion-experta",
+    "exceso-de-confianza"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 23,
+   "title": "La vista externa",
+   "lede": "Al planificar un proyecto, tendemos a usar la vista interna: imaginamos los pasos de nuestro caso concreto y estimamos a partir de ahí. Ese enfoque produce la falacia de la planificación, pronósticos irrealmente optimistas sobre tiempo y costo. La vista externa corrige el error: identifica una clase de proyectos parecidos, consulta sus resultados reales y usa esa distribución como punto de partida antes de ajustar por las particularidades del caso.",
+   "centralIdea": "Para pronosticar un proyecto, empieza por cómo les fue a proyectos parecidos y luego ajusta; la vista interna sola produce planes optimistas.",
+   "simple": [
+    "Tu equipo estima que la migración tomará tres meses porque los pasos se ven claros. Pero si preguntas cuánto tardaron las últimas cinco migraciones parecidas en la empresa, la respuesta es entre siete y doce meses.",
+    "Esa pregunta es la vista externa."
+   ],
+   "rules": [
+    {
+     "label": "Pronóstico por clase de referencia",
+     "text": "1) Identifica una clase de referencia de proyectos parecidos. 2) Obtén las estadísticas de esa clase (tiempos, costos, tasa de fracaso). 3) Úsalas como punto de partida. 4) Ajusta según la información específica de tu caso, con moderación.",
+     "note": "Es la tasa base aplicada a la planificación."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La vista interna",
+     "simple": "La vista interna mira el caso concreto: los pasos que imaginamos, nuestros recursos y nuestro plan. Ignora todo lo que puede salir mal y que no imaginamos, porque esos problemas desconocidos no están en la historia.",
+     "lesson": "Imaginar los pasos de un plan deja fuera lo que no sabemos que pasará.",
+     "life": "Una estimación hecha sumando tareas conocidas siempre se queda corta. Lo que falta son los imprevistos, que siempre llegan.",
+     "crossRef": "Conecta con WYSIATI del capítulo 7."
+    },
+    {
+     "title": "La falacia de la planificación",
+     "simple": "Los planes tienden a parecerse al mejor escenario: subestiman tiempo y costo y sobreestiman beneficios. Ocurre aunque la persona sepa que la mayoría de proyectos similares se atrasaron.",
+     "lesson": "Los planes describen el mejor caso, no el probable.",
+     "life": "Cuando presentes un plazo, incluye el rango basado en proyectos pasados, no solo la suma de las tareas.",
+     "crossRef": "Conecta con las estimaciones de An Elegant Puzzle."
+    },
+    {
+     "title": "La vista externa",
+     "simple": "La vista externa trata el proyecto como un caso de una clase más amplia y pregunta cómo les fue a otros de esa clase. Las estadísticas de la clase incluyen los imprevistos que nadie podía imaginar, y por eso corrigen el optimismo.",
+     "lesson": "Las estadísticas de casos parecidos incluyen los problemas que no puedes prever.",
+     "life": "Lleva un registro de cuánto tardan realmente los proyectos del equipo. Es tu clase de referencia para futuros planes.",
+     "crossRef": "Conecta con la tasa base del capítulo 14."
+    },
+    {
+     "title": "Perseverar en el error",
+     "simple": "Cuando un proyecto ya va mal, el compromiso con lo invertido y la vista interna llevan a seguir adelante en lugar de reevaluar. La vista externa ayuda a preguntar si, empezando hoy desde cero, se volvería a elegir este camino.",
+     "lesson": "Lo invertido no justifica seguir; pregunta si empezarías hoy.",
+     "life": "En la revisión trimestral, pregunta de cada proyecto: si no lo hubiéramos empezado, ¿lo empezaríamos hoy con lo que sabemos?",
+     "crossRef": "Conecta con el costo hundido del capítulo 32."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca la clase de referencia",
+     "text": "¿Cuánto tardaron proyectos parecidos?"
+    },
+    {
+     "title": "Registra resultados reales",
+     "text": "Construye tu propia base de datos de proyectos."
+    },
+    {
+     "title": "Presenta rangos",
+     "text": "No solo el plan optimista."
+    },
+    {
+     "title": "Reevalúa desde cero",
+     "text": "Pregunta si empezarías hoy."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Interna",
+     "text": "La vista interna olvida lo imprevisto."
+    },
+    {
+     "title": "Planificación",
+     "text": "Los planes describen el mejor caso."
+    },
+    {
+     "title": "Externa",
+     "text": "Los casos parecidos incluyen los imprevistos."
+    },
+    {
+     "title": "Perseverar",
+     "text": "Lo invertido no justifica seguir."
+    }
+   ],
+   "keyTerms": [
+    "vista-externa",
+    "falacia-de-la-planificacion",
+    "tasa-base"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 24,
+   "title": "El motor del capitalismo: optimismo",
+   "lede": "El sesgo optimista es quizás el más importante de los sesgos cognitivos. Los optimistas son más felices, más persistentes y asumen más riesgos, y por eso impulsan la economía: crean empresas, inventan y lideran. Pero también subestiman las probabilidades de fracaso, ignoran a los competidores y sobreestiman su control. El premortem es una técnica simple para contrarrestar el optimismo excesivo de los grupos.",
+   "centralIdea": "El optimismo impulsa la innovación y el emprendimiento, pero lleva a ignorar riesgos y competidores; el premortem ayuda a ver lo que el entusiasmo oculta.",
+   "simple": [
+    "Casi todos los que abren un negocio creen que el suyo tendrá éxito, aunque sepan que la mayoría de negocios nuevos cierran en pocos años. Sin ese optimismo, nadie abriría nada; con demasiado, se pierde el ahorro de toda la vida.",
+    "El optimismo es motor y riesgo a la vez."
+   ],
+   "rules": [
+    {
+     "label": "Premortem",
+     "text": "Antes de comprometerse con una decisión, el grupo imagina: «Estamos un año en el futuro. Implementamos el plan y fue un desastre. Escriban en cinco o diez minutos una breve historia de cómo ocurrió el desastre».",
+     "note": "Legitima las dudas y hace visibles amenazas que el entusiasmo del grupo ocultaba."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El sesgo optimista",
+     "simple": "La mayoría de las personas se ve a sí misma por encima del promedio y cree que sus planes tienen más probabilidad de éxito que los de otros. Ese optimismo da energía y persistencia, pero distorsiona las estimaciones de riesgo.",
+     "lesson": "El optimismo motiva, pero distorsiona los riesgos.",
+     "life": "Aprovecha el optimismo del equipo para empezar, pero exige un análisis de riesgos antes de comprometer recursos grandes.",
+     "crossRef": "Conecta con la falacia de la planificación del capítulo 23."
+    },
+    {
+     "title": "Ignorar a la competencia",
+     "simple": "Los emprendedores y equipos tienden a enfocarse en su propio plan y capacidades, sin considerar que los competidores están haciendo lo mismo. Así entran a mercados donde muchos otros también esperan ganar.",
+     "lesson": "Pensar solo en lo propio hace olvidar que otros juegan lo mismo.",
+     "life": "Antes de lanzar una funcionalidad, pregunta qué harán los competidores y cuántos están construyendo lo mismo.",
+     "crossRef": "Conecta con la teoría de juegos: anticipar al otro jugador."
+    },
+    {
+     "title": "Exceso de confianza en la incertidumbre",
+     "simple": "Cuando se pide a expertos rangos de confianza para sus pronósticos, los rangos son demasiado estrechos: la realidad cae fuera mucho más seguido de lo esperado. Además, las organizaciones premian a quien proyecta seguridad, lo que refuerza el problema.",
+     "lesson": "Nuestros rangos de incertidumbre son demasiado estrechos.",
+     "life": "Cuando estimes con un rango, amplíalo. Y no castigues a quien presenta rangos amplios por parecer inseguro.",
+     "crossRef": "Conecta con Superforecasting."
+    },
+    {
+     "title": "El premortem",
+     "simple": "Imaginar que el plan ya fracasó y explicar por qué permite expresar dudas que el entusiasmo del grupo suprime. Cambia la pregunta de «¿saldrá bien?» a «¿cómo salió mal?», lo que activa la búsqueda de amenazas.",
+     "lesson": "Suponer el fracaso hace visibles los riesgos ocultos.",
+     "life": "Antes de aprobar un proyecto importante, dedica quince minutos a un premortem con el equipo.",
+     "crossRef": "Conecta con Thinking in Bets."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Aprovecha y controla el optimismo",
+     "text": "Úsalo para empezar, no para estimar."
+    },
+    {
+     "title": "Mira a la competencia",
+     "text": "Pregunta quién más está jugando lo mismo."
+    },
+    {
+     "title": "Amplía los rangos",
+     "text": "La realidad cae fuera más de lo que crees."
+    },
+    {
+     "title": "Haz premortems",
+     "text": "Antes de comprometer recursos grandes."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Optimismo",
+     "text": "Motor y riesgo a la vez."
+    },
+    {
+     "title": "Competencia",
+     "text": "Otros también creen que ganarán."
+    },
+    {
+     "title": "Rangos",
+     "text": "La incertidumbre es mayor de lo que creemos."
+    },
+    {
+     "title": "Premortem",
+     "text": "Imaginar el fracaso revela riesgos."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-optimista",
+    "premortem",
+    "exceso-de-confianza"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 25,
+   "title": "Los errores de Bernoulli",
+   "lede": "La teoría económica clásica supone que las personas evalúan las opciones según la utilidad de su riqueza final. Bernoulli propuso que la utilidad del dinero crece cada vez menos a medida que se tiene más, lo que explica la aversión al riesgo. Pero su teoría ignora algo fundamental: las personas no evalúan estados de riqueza, sino cambios respecto a un punto de referencia. Dos personas con la misma riqueza pueden sentirse muy distinto según de dónde vengan.",
+   "centralIdea": "Las personas valoran las ganancias y pérdidas respecto a un punto de referencia, no los niveles finales de riqueza, como suponía la teoría clásica.",
+   "simple": [
+    "Dos compañeros ganan hoy el mismo salario. A uno le acaban de subir el sueldo y está feliz; al otro se lo bajaron y está molesto. Según la teoría clásica deberían sentirse igual, porque tienen lo mismo. Pero no es así.",
+    "Lo que importa es el cambio desde el punto de referencia."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La utilidad decreciente de la riqueza",
+     "simple": "Bernoulli observó que cien pesos valen mucho para quien tiene poco y casi nada para quien tiene mucho. Por eso la utilidad del dinero crece cada vez menos, y eso explica por qué la gente prefiere una ganancia segura a una apuesta con el mismo valor esperado.",
+     "lesson": "Cada peso adicional vale menos que el anterior.",
+     "life": "Un aumento del mismo monto motiva más a quien gana menos. Ten en cuenta el nivel de cada persona al diseñar incentivos.",
+     "crossRef": "Conecta con la utilidad esperada de la teoría formal."
+    },
+    {
+     "title": "El punto de referencia",
+     "simple": "La teoría de Bernoulli no puede explicar por qué dos personas con la misma riqueza se sienten distinto. La diferencia está en el punto de referencia: lo que tenían antes o lo que esperaban tener. La felicidad depende del cambio, no del nivel.",
+     "lesson": "Valoramos los cambios, no los niveles.",
+     "life": "Un aumento menor al esperado puede desmotivar aunque sea un aumento. Gestiona las expectativas, no solo los montos.",
+     "crossRef": "Conecta con la teoría de las perspectivas del capítulo 26."
+    },
+    {
+     "title": "Ceguera inducida por la teoría",
+     "simple": "Una teoría aceptada puede durar siglos aunque tenga fallas evidentes, porque quienes la usan no buscan contraejemplos. Cuando una teoría es útil, se tiende a explicar las excepciones en lugar de cuestionarla.",
+     "lesson": "Una teoría aceptada nos hace ciegos a sus errores.",
+     "life": "Si tu equipo sigue una práctica porque «siempre se ha hecho así», busca activamente los casos donde falla.",
+     "crossRef": "Conecta con la ciencia de la estrategia de Rumelt."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Considera el nivel",
+     "text": "Los incentivos pesan distinto según lo que cada uno ya tiene."
+    },
+    {
+     "title": "Gestiona expectativas",
+     "text": "Lo que se espera define cómo se siente un cambio."
+    },
+    {
+     "title": "Cuestiona prácticas aceptadas",
+     "text": "Busca casos donde la regla falla."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Decreciente",
+     "text": "Cada peso vale menos que el anterior."
+    },
+    {
+     "title": "Referencia",
+     "text": "Valoramos cambios, no niveles."
+    },
+    {
+     "title": "Teorías",
+     "text": "Lo aceptado nos ciega."
+    }
+   ],
+   "keyTerms": [
+    "utilidad-esperada",
+    "punto-de-referencia",
+    "aversion-al-riesgo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 26,
+   "title": "La teoría de las perspectivas",
+   "lede": "La teoría de las perspectivas, desarrollada por Kahneman y Tversky, describe cómo las personas toman decisiones con riesgo. Tiene tres principios: los resultados se evalúan respecto a un punto de referencia; la sensibilidad a los cambios disminuye cuanto más lejos del punto de referencia; y las pérdidas pesan más que las ganancias equivalentes, aproximadamente el doble. De ahí sale que somos aversos al riesgo con las ganancias y buscadores de riesgo con las pérdidas.",
+   "centralIdea": "Evaluamos los resultados como ganancias o pérdidas respecto a un punto de referencia, y las pérdidas nos duelen bastante más de lo que nos alegran las ganancias equivalentes.",
+   "simple": [
+    "Si te ofrecen lanzar una moneda donde pierdes 1.000 pesos con cara y ganas 1.500 con cruz, la mayoría no acepta, aunque en promedio se gane. Perder mil duele más de lo que alegra ganar mil quinientos.",
+    "Eso es la aversión a la pérdida."
+   ],
+   "rules": [
+    {
+     "label": "Tres principios de la teoría de las perspectivas",
+     "text": "1) Punto de referencia: se evalúan ganancias y pérdidas, no estados finales. 2) Sensibilidad decreciente: la diferencia entre 100 y 200 se siente más que entre 1.100 y 1.200. 3) Aversión a la pérdida: las pérdidas pesan más que las ganancias equivalentes.",
+     "note": "La función de valor es cóncava para ganancias, convexa para pérdidas y más empinada en las pérdidas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ganancias y pérdidas",
+     "simple": "Una misma situación puede vivirse como ganancia o como pérdida según el punto de referencia. Y la forma de reaccionar cambia: con ganancias preferimos la seguridad, con pérdidas preferimos arriesgar para evitarlas.",
+     "lesson": "Somos prudentes al ganar y arriesgados al perder.",
+     "life": "Un proyecto atrasado tienta a apostar a soluciones arriesgadas para recuperar el tiempo perdido. Reconoce esa tendencia antes de decidir.",
+     "crossRef": "Conecta con el patrón de cuatro casillas del capítulo 29."
+    },
+    {
+     "title": "Aversión a la pérdida",
+     "simple": "Las pérdidas pesan aproximadamente el doble que las ganancias del mismo tamaño. Por eso rechazamos apuestas favorables cuando incluyen la posibilidad de perder, y defendemos lo que tenemos más de lo que lucharíamos por conseguir algo nuevo.",
+     "lesson": "Perder duele más de lo que alegra ganar lo mismo.",
+     "life": "Al proponer un cambio, la gente sentirá más lo que pierde que lo que gana. Muestra claramente cómo se compensan las pérdidas.",
+     "crossRef": "Conecta con la gestión del cambio y la ley 45 de Greene."
+    },
+    {
+     "title": "Sensibilidad decreciente",
+     "simple": "La diferencia entre ganar 100 y 200 se siente más que la diferencia entre 1.100 y 1.200. Lo mismo con las pérdidas: la primera pérdida duele mucho y las siguientes, cada vez menos.",
+     "lesson": "Los cambios pesan menos cuanto más lejos estamos del punto de partida.",
+     "life": "Un primer retraso de una semana preocupa mucho; el quinto, menos, aunque cueste lo mismo. No dejes que la costumbre reduzca la urgencia.",
+     "crossRef": "Conecta con la normalización del capítulo 6."
+    },
+    {
+     "title": "Puntos ciegos de la teoría",
+     "simple": "La teoría de las perspectivas no explica bien la decepción y el arrepentimiento, que dependen de lo que pudo haber pasado y no solo del punto de referencia. Aun así, describe mejor las decisiones reales que la teoría de la utilidad esperada.",
+     "lesson": "Ningún modelo captura todo, pero algunos describen mejor la realidad.",
+     "life": "Usa la teoría para anticipar reacciones, pero considera también el arrepentimiento y las expectativas de cada persona.",
+     "crossRef": "Conecta con la utilidad esperada."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Detecta el modo pérdida",
+     "text": "Un equipo atrasado tiende a arriesgar de más."
+    },
+    {
+     "title": "Compensa las pérdidas",
+     "text": "Explica qué se gana a cambio de lo que se deja."
+    },
+    {
+     "title": "Mantén la urgencia",
+     "text": "No normalices los retrasos repetidos."
+    },
+    {
+     "title": "Considera el arrepentimiento",
+     "text": "Las expectativas también pesan."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Referencia",
+     "text": "Ganancia o pérdida según el punto de partida."
+    },
+    {
+     "title": "Pérdida",
+     "text": "Perder pesa el doble."
+    },
+    {
+     "title": "Decreciente",
+     "text": "Lo lejano pesa menos."
+    },
+    {
+     "title": "Modelos",
+     "text": "Mejor descripción, no descripción perfecta."
+    }
+   ],
+   "keyTerms": [
+    "teoria-de-las-perspectivas",
+    "aversion-a-la-perdida",
+    "punto-de-referencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 27,
+   "title": "El efecto dotación",
+   "lede": "Una vez que algo es nuestro, lo valoramos más que antes de tenerlo: pedimos más por venderlo de lo que pagaríamos por comprarlo. Es el efecto dotación, consecuencia directa de la aversión a la pérdida: renunciar a algo propio se siente como una pérdida. El efecto aparece con los bienes que se tienen para usar, no con los que se tienen para intercambiar, como el dinero o la mercancía de un comerciante.",
+   "centralIdea": "Lo que poseemos nos parece más valioso solo por ser nuestro, porque desprendernos de ello se siente como una pérdida.",
+   "simple": [
+    "Si compraste una boleta para el juego de los Leones por 2.000 pesos y alguien te ofrece 5.000, quizás no la vendas, aunque nunca habrías pagado 5.000 por ella. Ya es tuya, y soltarla se siente como perder.",
+    "Eso es el efecto dotación."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Pedir más de lo que pagarías",
+     "simple": "Cuando las personas reciben un objeto, piden por venderlo bastante más de lo que otros, sin el objeto, están dispuestos a pagar. La diferencia no se explica por el valor del objeto, sino por la propiedad.",
+     "lesson": "La propiedad aumenta el valor que le damos a algo.",
+     "life": "El equipo dueño de un sistema lo valorará más que cualquiera de afuera. Considera ese sesgo cuando discutas retirarlo.",
+     "crossRef": "Conecta con la aversión a la pérdida del capítulo 26."
+    },
+    {
+     "title": "Bienes para usar y bienes para intercambiar",
+     "simple": "El efecto aparece con lo que tenemos para disfrutar o usar, no con lo que tenemos para intercambiar. Un comerciante no siente pérdida al vender su mercancía, porque para él es un medio, no un fin.",
+     "lesson": "Lo que vemos como medio no nos duele soltarlo.",
+     "life": "Si presentas una herramienta como un medio intercambiable y no como «nuestra», al equipo le costará menos reemplazarla.",
+     "crossRef": "Conecta con el encuadre del capítulo 34."
+    },
+    {
+     "title": "Status quo y negociación",
+     "simple": "El efecto dotación favorece el status quo: cambiar implica perder algo que ya se tiene. En las negociaciones, cada parte siente sus concesiones como pérdidas y las del otro como ganancias, lo que hace más difícil llegar a acuerdos.",
+     "lesson": "Las concesiones propias duelen más que las ajenas alegran.",
+     "life": "En una negociación entre equipos, reconoce explícitamente lo que cada uno cede. Así es más fácil que acepten.",
+     "crossRef": "Conecta con Getting to Yes."
+    },
+    {
+     "title": "Pensar como comerciante",
+     "simple": "Las personas con experiencia en comerciar muestran menos efecto dotación, porque aprenden a ver los objetos por su valor de intercambio. Pensar como comerciante reduce el apego y mejora las decisiones de cambio.",
+     "lesson": "La experiencia de intercambiar reduce el apego irracional.",
+     "life": "Al decidir si conservar un sistema propio o adoptar uno externo, pregunta: si no lo tuviéramos, ¿lo construiríamos o lo compraríamos?",
+     "crossRef": "Conecta con la vista externa del capítulo 23."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Reconoce el apego",
+     "text": "Los dueños valoran de más lo suyo."
+    },
+    {
+     "title": "Presenta como medio",
+     "text": "Habla de herramientas, no de «nuestro sistema»."
+    },
+    {
+     "title": "Nombra las concesiones",
+     "text": "Reconoce lo que cada parte cede."
+    },
+    {
+     "title": "Pregunta si lo adoptarías hoy",
+     "text": "Evalúa como si no lo tuvieras."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Dotación",
+     "text": "Lo propio parece más valioso."
+    },
+    {
+     "title": "Uso",
+     "text": "Solo duele soltar lo que usamos."
+    },
+    {
+     "title": "Status quo",
+     "text": "Cambiar se siente como perder."
+    },
+    {
+     "title": "Comerciante",
+     "text": "Intercambiar reduce el apego."
+    }
+   ],
+   "keyTerms": [
+    "efecto-dotacion",
+    "aversion-a-la-perdida",
+    "sesgo-del-statu-quo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 28,
+   "title": "Los malos eventos",
+   "lede": "El cerebro reacciona más rápido y con más fuerza a las amenazas que a las oportunidades. Lo malo pesa más que lo bueno en casi todo: en las relaciones, en la percepción del riesgo y en las negociaciones. Las metas funcionan como puntos de referencia, y no alcanzarlas se vive como pérdida. La aversión a la pérdida también moldea lo que consideramos justo: la gente acepta que una empresa no comparta ganancias, pero rechaza que imponga pérdidas.",
+   "centralIdea": "Lo negativo pesa más que lo positivo, las metas actúan como puntos de referencia y la aversión a la pérdida define lo que consideramos justo.",
+   "simple": [
+    "Un comentario negativo en una revisión de código pesa más que cinco positivos. Y en una relación de trabajo, un desplante deja más huella que muchos favores.",
+    "Lo malo es más fuerte que lo bueno."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo malo es más fuerte",
+     "simple": "Las amenazas se detectan más rápido que las oportunidades, y las experiencias negativas dejan más huella que las positivas. En las relaciones, hace falta mucho más de lo bueno para compensar un poco de lo malo.",
+     "lesson": "Un evento negativo pesa más que varios positivos.",
+     "life": "Cuida especialmente cómo das retroalimentación negativa. Una crítica mal dada puede borrar meses de reconocimiento.",
+     "crossRef": "Conecta con Radical Candor."
+    },
+    {
+     "title": "Las metas como punto de referencia",
+     "simple": "Una meta establece un punto de referencia: quedarse corto se vive como pérdida y superarla, como ganancia. Por eso las personas se esfuerzan mucho para alcanzar la meta y aflojan una vez que la alcanzan.",
+     "lesson": "Las metas cambian lo que se siente como ganar o perder.",
+     "life": "Si fijas una meta de entregas por sprint, el equipo se esforzará hasta alcanzarla y luego bajará el ritmo. Diseña metas pensando en ese efecto.",
+     "crossRef": "Conecta con los objetivos próximos de Rumelt."
+    },
+    {
+     "title": "Defender el status quo",
+     "simple": "En las negociaciones y reformas, quienes pueden perder luchan más que quienes pueden ganar. Por eso las reformas que quitan algo a un grupo encuentran una resistencia mucho mayor que el apoyo de los beneficiados.",
+     "lesson": "Quien puede perder pelea más que quien puede ganar.",
+     "life": "Al reorganizar equipos, anticipa la resistencia de quienes pierden algo, aunque el cambio beneficie a más personas.",
+     "crossRef": "Conecta con los grupos de presión de Harford."
+    },
+    {
+     "title": "Lo que se considera justo",
+     "simple": "La gente considera justo que una empresa mantenga sus precios o salarios de referencia, y considera injusto que use una situación de ventaja para imponer pérdidas. Subir precios para aprovechar una emergencia se ve como abuso, aunque sea económicamente racional.",
+     "lesson": "Imponer pérdidas se percibe como injusto aunque sea racional.",
+     "life": "Recortar beneficios al equipo porque «el mercado lo permite» daña la confianza más de lo que ahorra.",
+     "crossRef": "Conecta con la aversión a la desigualdad de la teoría conductual."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuida lo negativo",
+     "text": "Una crítica mal dada pesa más que muchos elogios."
+    },
+    {
+     "title": "Diseña metas con cuidado",
+     "text": "Anticipa el esfuerzo antes y la relajación después."
+    },
+    {
+     "title": "Anticipa la resistencia",
+     "text": "Los que pierden pelean más."
+    },
+    {
+     "title": "Evita imponer pérdidas",
+     "text": "Lo racional puede percibirse como abuso."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Negatividad",
+     "text": "Lo malo pesa más."
+    },
+    {
+     "title": "Metas",
+     "text": "La meta define ganar y perder."
+    },
+    {
+     "title": "Status quo",
+     "text": "Perder motiva más que ganar."
+    },
+    {
+     "title": "Justicia",
+     "text": "Imponer pérdidas parece injusto."
+    }
+   ],
+   "keyTerms": [
+    "aversion-a-la-perdida",
+    "punto-de-referencia",
+    "sesgo-del-statu-quo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 29,
+   "title": "El patrón de cuatro casillas",
+   "lede": "Las personas no ponderan las probabilidades de forma lineal. Damos demasiado peso a los eventos poco probables (efecto de posibilidad) y demasiado poco a los casi seguros (efecto de certeza). Combinado con la diferencia entre ganancias y pérdidas, esto produce un patrón de cuatro casillas que explica por qué compramos loterías y seguros, por qué aceptamos acuerdos desfavorables y por qué apostamos todo cuando estamos perdiendo.",
+   "centralIdea": "Sobrevaloramos lo improbable y subvaloramos lo casi seguro, y eso, combinado con ganancias y pérdidas, produce cuatro patrones de actitud ante el riesgo.",
+   "simple": [
+    "Compras un número de lotería aunque la probabilidad de ganar sea casi cero, porque esa pequeña posibilidad te ilusiona. Y pagas un seguro caro contra un desastre improbable porque esa pequeña posibilidad te asusta.",
+    "Lo improbable pesa más de lo que debería."
+   ],
+   "rules": [
+    {
+     "label": "El patrón de cuatro casillas",
+     "text": "Alta probabilidad de ganancia: aversión al riesgo (aceptar un acuerdo seguro menor). Alta probabilidad de pérdida: búsqueda de riesgo (apostar para evitar la pérdida segura). Baja probabilidad de ganancia: búsqueda de riesgo (loterías). Baja probabilidad de pérdida: aversión al riesgo (seguros).",
+     "note": "Las dos casillas de búsqueda de riesgo son las más costosas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ponderar las probabilidades",
+     "simple": "Pasar de 0 % a 5 % de probabilidad se siente enorme (aparece una posibilidad), y pasar de 95 % a 100 % también (aparece la certeza). En cambio, pasar de 60 % a 65 % casi no se siente. Las decisiones siguen estos pesos, no las probabilidades reales.",
+     "lesson": "Los extremos de la probabilidad pesan mucho más que el medio.",
+     "life": "Un 5 % de riesgo de fallo en producción puede generar más ansiedad de la que justifica, o un 95 % de éxito puede parecer insuficiente. Calcula el valor esperado.",
+     "crossRef": "Conecta con la utilidad esperada."
+    },
+    {
+     "title": "Apostar para no perder",
+     "simple": "Cuando enfrentamos una pérdida casi segura, preferimos arriesgarnos a una pérdida mayor con tal de tener una posibilidad de evitarla. Esto lleva a rechazar acuerdos razonables y a seguir proyectos perdidos esperando un milagro.",
+     "lesson": "Ante una pérdida casi segura, arriesgamos de más para evitarla.",
+     "life": "Si un proyecto está casi seguro de fracasar, la tentación es apostarlo todo a un rescate. Evalúa si cortar a tiempo no es mejor.",
+     "crossRef": "Conecta con el costo hundido del capítulo 32."
+    },
+    {
+     "title": "Aceptar menos con tal de asegurar",
+     "simple": "Cuando tenemos una alta probabilidad de ganar mucho, aceptamos un acuerdo seguro menor para no arriesgar la ganancia. Quien negocia con nosotros puede aprovechar esa tendencia ofreciéndonos un arreglo por debajo del valor esperado.",
+     "lesson": "Con ganancias probables, pagamos por la certeza.",
+     "life": "Si tu propuesta tiene muchas probabilidades de aprobarse, no aceptes recortes grandes solo para asegurarla.",
+     "crossRef": "Conecta con las negociaciones de Getting to Yes."
+    },
+    {
+     "title": "Loterías y seguros",
+     "simple": "Las personas compran loterías porque sobrevaloran la pequeña posibilidad de ganar y compran seguros caros porque sobrevaloran la pequeña posibilidad de perder. Ambas decisiones pagan de más por la emoción de la posibilidad.",
+     "lesson": "Pagamos de más por esperanzas y temores improbables.",
+     "life": "Al evaluar planes de contingencia costosos para riesgos muy raros, compara el costo con la probabilidad real, no con el miedo.",
+     "crossRef": "Conecta con el capítulo 30."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Calcula el valor esperado",
+     "text": "No decidas por la emoción de los extremos."
+    },
+    {
+     "title": "Corta a tiempo",
+     "text": "No apuestes todo para evitar una pérdida segura."
+    },
+    {
+     "title": "No pagues de más por certeza",
+     "text": "Evalúa el valor real de asegurar."
+    },
+    {
+     "title": "Proporciona las contingencias",
+     "text": "Gasta según la probabilidad, no según el miedo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Extremos",
+     "text": "Lo improbable y lo seguro pesan de más."
+    },
+    {
+     "title": "Pérdida segura",
+     "text": "Arriesgamos para no perder."
+    },
+    {
+     "title": "Ganancia probable",
+     "text": "Pagamos por la certeza."
+    },
+    {
+     "title": "Emoción",
+     "text": "Pagamos por esperanzas y miedos."
+    }
+   ],
+   "keyTerms": [
+    "patron-de-cuatro-casillas",
+    "teoria-de-las-perspectivas",
+    "aversion-a-la-perdida"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 30,
+   "title": "Los eventos raros",
+   "lede": "Ante eventos raros, las personas reaccionan de forma extrema: los sobrestiman y les dan demasiado peso en sus decisiones, o los ignoran por completo. Lo que decide cuál de las dos reacciones ocurre es si el evento es vívido y fácil de imaginar. Las descripciones concretas, los números en frecuencias y la atención focalizada aumentan el peso de lo raro. La experiencia personal, en cambio, suele llevar a subestimarlo.",
+   "centralIdea": "Los eventos raros se sobrestiman cuando son vívidos y se ignoran cuando no lo son; la forma en que se describen decide cuánto pesan.",
+   "simple": [
+    "«Una de cada mil transacciones falla» suena poco. «Cada día, cien clientes ven su pago rechazado» suena grave. Es el mismo dato, pero la segunda forma crea imágenes concretas.",
+    "Lo vívido hace pesar lo raro."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Sobrestimar y sobreponderar",
+     "simple": "Cuando un evento raro recibe atención, tendemos a creerlo más probable de lo que es y a darle más peso del que merece en las decisiones. El miedo o la ilusión que provoca hace que la probabilidad pequeña se sienta grande.",
+     "lesson": "La atención infla la probabilidad percibida de lo raro.",
+     "life": "Un fallo raro pero espectacular puede llevar a invertir de más en prevenirlo. Compara con los fallos comunes que causan más daño.",
+     "crossRef": "Conecta con la disponibilidad del capítulo 12."
+    },
+    {
+     "title": "Lo vívido pesa más",
+     "simple": "Las descripciones concretas y fáciles de imaginar aumentan el peso de los eventos raros. Por eso una frecuencia como «diez de cada mil» pesa más que «1 %», aunque sea lo mismo: invita a imaginar a esas diez personas.",
+     "lesson": "Cómo se describe un riesgo cambia cuánto lo tememos.",
+     "life": "Si quieres que la dirección tome en serio un riesgo técnico, descríbelo con casos concretos y frecuencias. Si quieres evitar el pánico, usa porcentajes y contexto.",
+     "crossRef": "Conecta con el encuadre del capítulo 34."
+    },
+    {
+     "title": "Decisiones por descripción y por experiencia",
+     "simple": "Cuando conocemos un riesgo por una descripción, tendemos a sobrevalorarlo. Cuando lo conocemos por experiencia propia, y nunca nos ha pasado, tendemos a ignorarlo. Quien nunca ha sufrido un desastre subestima su probabilidad.",
+     "lesson": "La experiencia sin incidentes nos hace ignorar riesgos reales.",
+     "life": "Si nunca han perdido datos, el equipo subestimará la importancia de los respaldos. Haz pruebas de recuperación periódicas.",
+     "crossRef": "Conecta con la normalización de la desviación."
+    },
+    {
+     "title": "Atención focalizada",
+     "simple": "Cuando nos enfocamos en un resultado específico, lo vemos más probable de lo que es. Pensar en una alternativa concreta la hace más disponible y más pesada en la decisión.",
+     "lesson": "Lo que miramos con atención parece más probable.",
+     "life": "Si una reunión gira entera alrededor de un escenario catastrófico, el grupo lo sobrestimará. Asegúrate de que también se discutan los escenarios comunes.",
+     "crossRef": "Conecta con WYSIATI."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Compara riesgos",
+     "text": "Pon los raros junto a los comunes."
+    },
+    {
+     "title": "Elige el formato",
+     "text": "Frecuencias concretas para alertar, porcentajes con contexto para calmar."
+    },
+    {
+     "title": "Prueba lo que nunca pasó",
+     "text": "Ensaya recuperaciones aunque no haya habido desastres."
+    },
+    {
+     "title": "Equilibra la discusión",
+     "text": "No dejes que un escenario monopolice la atención."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Atención",
+     "text": "Lo raro atendido parece probable."
+    },
+    {
+     "title": "Vividez",
+     "text": "Lo imaginable pesa más."
+    },
+    {
+     "title": "Experiencia",
+     "text": "Lo que nunca pasó se ignora."
+    },
+    {
+     "title": "Foco",
+     "text": "Lo mirado parece más probable."
+    }
+   ],
+   "keyTerms": [
+    "heuristica-de-disponibilidad",
+    "patron-de-cuatro-casillas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 31,
+   "title": "Políticas de riesgo",
+   "lede": "Tomamos decisiones de riesgo una por una, de forma aislada, y eso nos hace rechazar apuestas favorables que, consideradas en conjunto, serían claramente ventajosas. Kahneman propone pasar de un encuadre estrecho a uno amplio: pensar en cada decisión como parte de un conjunto y adoptar políticas de riesgo, reglas que se aplican siempre que surge un tipo de decisión.",
+   "centralIdea": "Evaluar cada riesgo por separado nos hace demasiado cautelosos; pensar en el conjunto de decisiones y seguir políticas de riesgo da mejores resultados a largo plazo.",
+   "simple": [
+    "Si cada vez que surge una oportunidad pequeña con más probabilidad de ganar que de perder la rechazas por miedo a perder, al final del año habrás dejado pasar muchas ganancias. Mirando el año completo, aceptarlas todas era la mejor opción.",
+    "Pensar en el conjunto cambia la decisión."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Encuadre estrecho",
+     "simple": "Considerar cada decisión de riesgo por separado hace que la aversión a la pérdida domine, y rechazamos apuestas favorables. Sumadas, esas pequeñas decisiones cautelosas producen un resultado claramente peor que aceptarlas.",
+     "lesson": "Mirar las decisiones una a una nos hace demasiado cautelosos.",
+     "life": "Si cada experimento técnico debe justificar por sí solo su riesgo, el equipo experimentará poco. Evalúa el portafolio de experimentos completo.",
+     "crossRef": "Conecta con la aversión a la pérdida."
+    },
+    {
+     "title": "Encuadre amplio",
+     "simple": "Pensar en una decisión como parte de una serie de decisiones similares reduce el peso emocional de cada pérdida individual. Con muchas apuestas favorables, las pérdidas se compensan con las ganancias y el resultado total es positivo.",
+     "lesson": "Agrupar las decisiones reduce el miedo y mejora el resultado.",
+     "life": "Piensa en tus decisiones de contratación del año como un conjunto. Algunas saldrán mal, pero una buena regla aplicada a todas gana.",
+     "crossRef": "Conecta con el pensamiento de portafolio."
+    },
+    {
+     "title": "Políticas de riesgo",
+     "simple": "Una política de riesgo es una regla que se aplica cada vez que surge un tipo de decisión, como contratar siempre el deducible más alto en los seguros o no revisar las inversiones a diario. Las políticas evitan que cada caso se decida bajo la emoción del momento.",
+     "lesson": "Las reglas fijas protegen de la emoción de cada caso.",
+     "life": "Define políticas para decisiones repetidas: «aceptamos refactorizaciones menores a un día sin aprobación», «no hacemos despliegues los viernes después de las 3».",
+     "crossRef": "Conecta con las reglas de Noise."
+    },
+    {
+     "title": "Pensar como trader",
+     "simple": "Un comerciante experimentado acepta perder en algunas operaciones porque sabe que lo que importa es el resultado total. Adoptar esa mentalidad ayuda a separar la emoción de cada pérdida de la calidad de la estrategia.",
+     "lesson": "Una pérdida individual no invalida una buena estrategia.",
+     "life": "Si una decisión bien razonada sale mal, no cambies toda la estrategia del equipo por un caso.",
+     "crossRef": "Conecta con Thinking in Bets."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Evalúa portafolios",
+     "text": "Juzga los experimentos en conjunto."
+    },
+    {
+     "title": "Agrupa decisiones",
+     "text": "Piensa en series, no en casos sueltos."
+    },
+    {
+     "title": "Escribe políticas",
+     "text": "Reglas fijas para decisiones repetidas."
+    },
+    {
+     "title": "Separa caso y estrategia",
+     "text": "Una pérdida no invalida la regla."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Estrecho",
+     "text": "Una a una, somos demasiado cautos."
+    },
+    {
+     "title": "Amplio",
+     "text": "En conjunto, las apuestas favorables ganan."
+    },
+    {
+     "title": "Políticas",
+     "text": "Reglas fijas contra la emoción."
+    },
+    {
+     "title": "Trader",
+     "text": "Perder algunas es parte de ganar."
+    }
+   ],
+   "keyTerms": [
+    "encuadre-amplio",
+    "aversion-a-la-perdida"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 32,
+   "title": "Llevar la cuenta",
+   "lede": "No solo llevamos cuentas de dinero: llevamos cuentas mentales de éxitos, fracasos y decisiones. La contabilidad mental separa el dinero y las decisiones en cuentas distintas que tratamos de forma diferente. Esto explica el efecto de disposición (vender lo que gana y quedarse con lo que pierde), la falacia del costo hundido y el arrepentimiento, que es mayor cuando el mal resultado viene de una acción que cuando viene de no hacer nada.",
+   "centralIdea": "Llevamos cuentas mentales separadas que nos hacen evitar cerrar una cuenta en pérdida y seguir invirtiendo en lo que ya está perdido.",
+   "simple": [
+    "Si ya pagaste el curso completo y a la mitad te das cuenta de que no te sirve, sientes que tienes que terminarlo «para no perder lo pagado». Pero el dinero ya se fue; seguir solo te hace perder también el tiempo.",
+    "Eso es la falacia del costo hundido."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Contabilidad mental",
+     "simple": "Organizamos el dinero y los resultados en cuentas mentales separadas: el dinero de la quincena, el del bono, el del ahorro. Cada cuenta se trata con reglas distintas, aunque el dinero sea intercambiable.",
+     "lesson": "Tratamos distinto el mismo dinero según la cuenta mental donde lo pusimos.",
+     "life": "Si el presupuesto de un proyecto «ya está asignado», el equipo puede gastarlo aunque no haga falta. Revisa el valor de cada gasto, no la cuenta de origen.",
+     "crossRef": "Conecta con el encuadre del capítulo 34."
+    },
+    {
+     "title": "Efecto de disposición",
+     "simple": "Las personas tienden a vender las inversiones que han ganado valor y conservar las que lo han perdido, porque vender una perdedora obliga a cerrar la cuenta en pérdida. Es lo contrario de lo que suele convenir.",
+     "lesson": "Evitamos cerrar cuentas en pérdida aunque convenga.",
+     "life": "Cerrar un proyecto que no funciona se siente como reconocer una pérdida. Por eso los proyectos fallidos duran demasiado.",
+     "crossRef": "Conecta con la aversión a la pérdida."
+    },
+    {
+     "title": "La falacia del costo hundido",
+     "simple": "Los recursos ya gastados no se pueden recuperar y no deberían influir en las decisiones futuras. Sin embargo, seguimos invirtiendo en un proyecto fallido para no sentir que lo gastado fue en vano.",
+     "lesson": "Lo ya gastado no debe decidir lo que se gasta después.",
+     "life": "Al decidir si continuar un proyecto, pregunta solo por el valor futuro de seguir, no por lo que ya se invirtió.",
+     "crossRef": "Conecta con la vista externa del capítulo 23."
+    },
+    {
+     "title": "Arrepentimiento y responsabilidad",
+     "simple": "Nos arrepentimos más de los malos resultados que vienen de una acción que de los que vienen de no hacer nada, y más de desviarnos de lo habitual que de seguirlo. Ese miedo al arrepentimiento empuja a decisiones convencionales y a evitar riesgos razonables.",
+     "lesson": "El miedo al arrepentimiento favorece no actuar y lo convencional.",
+     "life": "Si el equipo siempre elige la opción conocida, puede ser miedo al arrepentimiento. Revisa si la opción nueva es realmente más riesgosa.",
+     "crossRef": "Conecta con el sesgo del status quo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Evalúa el valor, no la cuenta",
+     "text": "Cada gasto por lo que aporta."
+    },
+    {
+     "title": "Cierra lo que no funciona",
+     "text": "No esperes a recuperar lo perdido."
+    },
+    {
+     "title": "Ignora lo hundido",
+     "text": "Decide por el valor futuro."
+    },
+    {
+     "title": "Supera el miedo a actuar",
+     "text": "Lo convencional no siempre es lo menos riesgoso."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cuentas",
+     "text": "El mismo dinero se trata distinto."
+    },
+    {
+     "title": "Disposición",
+     "text": "Evitamos cerrar en pérdida."
+    },
+    {
+     "title": "Hundido",
+     "text": "Lo gastado no decide lo siguiente."
+    },
+    {
+     "title": "Arrepentimiento",
+     "text": "Actuar duele más que no hacer."
+    }
+   ],
+   "keyTerms": [
+    "contabilidad-mental",
+    "costo-hundido",
+    "sesgo-del-statu-quo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 33,
+   "title": "Inversiones de preferencia",
+   "lede": "Las preferencias de las personas pueden invertirse según cómo se presenten las opciones: evaluadas por separado, elegimos una; comparadas lado a lado, elegimos la otra. Esto ocurre porque en la evaluación aislada predominan las emociones y las características llamativas, mientras que en la comparación conjunta se activan criterios más racionales. Las instituciones, como los tribunales, que evalúan casos uno por uno, producen así decisiones incoherentes.",
+   "centralIdea": "Nuestras preferencias cambian según evaluemos las opciones por separado o juntas, y la comparación conjunta suele ser más coherente.",
+   "simple": [
+    "Si ves un televisor con un pequeño rayón en la tienda, te parece un mal producto. Si lo ves al lado de otro más pequeño sin rayones, te das cuenta de que el primero es mejor y más barato.",
+    "Comparar cambia lo que preferimos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Evaluación aislada y conjunta",
+     "simple": "Cuando evaluamos una opción sola, nos guiamos por lo que es fácil de evaluar o emocionalmente llamativo. Cuando la comparamos con otra, aparecen dimensiones que antes no notábamos. Por eso las preferencias pueden invertirse entre los dos modos.",
+     "lesson": "Lo que preferimos solo puede no ser lo que preferimos al comparar.",
+     "life": "Al evaluar candidatos o propuestas, compáralos lado a lado en los mismos criterios, en lugar de juzgar cada uno por separado.",
+     "crossRef": "Conecta con el capítulo 15."
+    },
+    {
+     "title": "Las categorías engañan",
+     "simple": "Cada caso se evalúa dentro de su propia categoría mental, con su propia escala. Dos casos de categorías distintas pueden recibir juicios incoherentes porque nunca se comparan entre sí.",
+     "lesson": "Juzgar dentro de categorías separadas produce incoherencia.",
+     "life": "Si cada equipo fija sus prioridades con su propia escala, las prioridades de la empresa serán incoherentes. Usa una escala común.",
+     "crossRef": "Conecta con el ruido de nivel de Noise."
+    },
+    {
+     "title": "Incoherencia institucional",
+     "simple": "Las instituciones que evalúan los casos uno a uno, como los sistemas de multas o indemnizaciones, producen decisiones incoherentes entre casos distintos. Comparar casos de forma explícita ayuda a corregirlo.",
+     "lesson": "Decidir caso por caso crea injusticias entre casos.",
+     "life": "Revisa juntas todas las decisiones de aumento salarial del equipo antes de comunicarlas. Así detectas incoherencias.",
+     "crossRef": "Conecta con Noise."
+    },
+    {
+     "title": "Ampliar el marco",
+     "simple": "La comparación conjunta, que equivale a ampliar el marco de la decisión, suele producir juicios más razonados. Pero no siempre: a veces la comparación resalta diferencias irrelevantes. Lo importante es elegir conscientemente el modo de evaluación.",
+     "lesson": "Elige conscientemente si evalúas por separado o juntos.",
+     "life": "Para decisiones importantes, siempre arma una tabla comparativa con las alternativas, pero pregunta si las diferencias que destaca importan de verdad.",
+     "crossRef": "Conecta con el encuadre amplio del capítulo 31."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Compara lado a lado",
+     "text": "Evalúa las alternativas juntas."
+    },
+    {
+     "title": "Usa escalas comunes",
+     "text": "Una escala para todos los equipos."
+    },
+    {
+     "title": "Revisa en conjunto",
+     "text": "Antes de comunicar, mira todas las decisiones juntas."
+    },
+    {
+     "title": "Elige el modo",
+     "text": "Decide conscientemente cómo evaluar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Inversión",
+     "text": "Solo y juntos se prefiere distinto."
+    },
+    {
+     "title": "Categorías",
+     "text": "Escalas separadas producen incoherencia."
+    },
+    {
+     "title": "Instituciones",
+     "text": "Caso por caso crea injusticias."
+    },
+    {
+     "title": "Marco",
+     "text": "Comparar suele ser más coherente."
+    }
+   ],
+   "keyTerms": [
+    "inversion-de-preferencias",
+    "encuadre-amplio"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 34,
+   "title": "Marcos y realidad",
+   "lede": "Dos descripciones lógicamente equivalentes de la misma situación pueden provocar decisiones distintas: «90 % de supervivencia» suena mejor que «10 % de mortalidad». Es el efecto de encuadre. Las personas no deciden sobre la realidad, sino sobre la forma en que se les presenta. Algunos marcos son mejores que otros porque ayudan a ver lo importante, y elegir el marco por defecto de una decisión tiene un enorme poder.",
+   "centralIdea": "La forma en que se presenta una decisión cambia lo que la gente elige, aunque las opciones sean las mismas, y quien elige el marco influye en el resultado.",
+   "simple": [
+    "Decir «el 95 % de los despliegues salen bien» o «uno de cada veinte despliegues falla» describe lo mismo. Pero la primera frase tranquiliza y la segunda preocupa.",
+    "El marco cambia la decisión."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El efecto de encuadre",
+     "simple": "Presentar los mismos resultados como ganancias o como pérdidas cambia las preferencias. Con un marco de ganancias, la gente prefiere la opción segura; con un marco de pérdidas, prefiere arriesgarse.",
+     "lesson": "La misma información presentada distinto produce decisiones distintas.",
+     "life": "Al presentar opciones técnicas a la dirección, sé consciente de si las planteas como ganancias o pérdidas, y prueba ambos marcos para ver si tu preferencia cambia.",
+     "crossRef": "Conecta con la teoría de las perspectivas."
+    },
+    {
+     "title": "Las emociones siguen al marco",
+     "simple": "El marco activa emociones distintas en el Sistema 1: la palabra «pérdida» produce rechazo y la palabra «ganancia», atracción. La decisión que creemos razonada responde en realidad a esas emociones.",
+     "lesson": "Las palabras del marco activan emociones que deciden por nosotros.",
+     "life": "Si quieres una evaluación neutral de un riesgo, descríbelo de las dos formas y discute si la decisión cambia.",
+     "crossRef": "Conecta con la heurística del afecto."
+    },
+    {
+     "title": "Marcos mejores y peores",
+     "simple": "No todos los marcos son iguales. Algunos ayudan a ver lo que importa, como medir el consumo de combustible en galones por milla en lugar de millas por galón, que hace evidente dónde se ahorra más. Elegir el marco correcto mejora las decisiones.",
+     "lesson": "Un buen marco hace visible lo importante.",
+     "life": "Mide el costo de la deuda técnica en horas perdidas por semana, no en número de tickets. Ese marco muestra mejor el impacto.",
+     "crossRef": "Conecta con las métricas de Accelerate."
+    },
+    {
+     "title": "El poder de lo predeterminado",
+     "simple": "La opción por defecto, la que ocurre si nadie hace nada, tiene un enorme efecto en las decisiones: la mayoría la acepta. Quien diseña el formulario o el proceso elige un marco que muchos seguirán sin pensarlo.",
+     "lesson": "Quien fija la opción por defecto decide por muchos.",
+     "life": "Si quieres que el equipo escriba pruebas, haz que la plantilla de nuevo servicio ya las incluya. La opción por defecto hará el resto.",
+     "crossRef": "Conecta con el diseño de reglas del nivel 7."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Prueba dos marcos",
+     "text": "Presenta las opciones como ganancia y como pérdida."
+    },
+    {
+     "title": "Nombra las emociones",
+     "text": "Detecta si una palabra está decidiendo por ti."
+    },
+    {
+     "title": "Elige buenas métricas",
+     "text": "Un marco que muestre el impacto real."
+    },
+    {
+     "title": "Diseña los predeterminados",
+     "text": "Haz que lo correcto sea la opción por defecto."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Encuadre",
+     "text": "La misma información, distintas decisiones."
+    },
+    {
+     "title": "Emoción",
+     "text": "Las palabras activan emociones."
+    },
+    {
+     "title": "Mejores marcos",
+     "text": "Algunos marcos muestran lo importante."
+    },
+    {
+     "title": "Por defecto",
+     "text": "Lo predeterminado decide por muchos."
+    }
+   ],
+   "keyTerms": [
+    "efecto-de-encuadre",
+    "teoria-de-las-perspectivas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 35,
+   "title": "Los dos yoes",
+   "lede": "Hay dos formas de medir el bienestar: la utilidad experimentada, lo que sentimos momento a momento, y la utilidad recordada, cómo evaluamos una experiencia después. Las dos no coinciden. La memoria sigue dos reglas: la regla del pico y el final, que juzga una experiencia por su momento más intenso y por cómo terminó, y el olvido de la duración. Por eso el yo que recuerda toma decisiones que no favorecen al yo que vive.",
+   "centralIdea": "Recordamos las experiencias por su pico y su final, no por su duración total, y decidimos según ese recuerdo y no según lo que realmente vivimos.",
+   "simple": [
+    "Un proyecto de seis meses que fue bien pero terminó con una semana caótica se recuerda como un mal proyecto. Uno difícil que terminó con una entrega exitosa se recuerda como bueno.",
+    "El final pesa más que todo lo demás."
+   ],
+   "rules": [
+    {
+     "label": "Cómo funciona la memoria de una experiencia",
+     "text": "1) Regla del pico y el final: el recuerdo es aproximadamente el promedio del peor (o mejor) momento y del final. 2) Olvido de la duración: cuánto duró casi no influye en el recuerdo.",
+     "note": "Por eso alargar una experiencia con un final menos malo puede mejorar su recuerdo aunque aumente el sufrimiento total."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El yo que vive y el yo que recuerda",
+     "simple": "El yo que vive experimenta cada momento; el yo que recuerda arma una historia después y es quien responde «¿cómo te fue?». Las decisiones futuras las toma el yo que recuerda, basándose en esa historia.",
+     "lesson": "Decidimos según cómo recordamos, no según cómo vivimos.",
+     "life": "Cuando preguntes al equipo cómo fue un trimestre, recuerda que te responden con la historia, no con la experiencia diaria.",
+     "crossRef": "Conecta con las retrospectivas."
+    },
+    {
+     "title": "La regla del pico y el final",
+     "simple": "El recuerdo de una experiencia depende sobre todo de su momento más intenso y de cómo terminó. El resto de la experiencia pesa poco en el recuerdo final.",
+     "lesson": "Los picos y los finales definen el recuerdo.",
+     "life": "Termina bien las reuniones difíciles y cierra los proyectos con una celebración. El final define cómo se recordará todo.",
+     "crossRef": "Conecta con Supercommunicators."
+    },
+    {
+     "title": "El olvido de la duración",
+     "simple": "Cuánto duró una experiencia casi no afecta a cómo se recuerda. Una experiencia dolorosa más larga puede recordarse mejor que una más corta si termina de forma menos dolorosa.",
+     "lesson": "La duración casi no cuenta en la memoria.",
+     "life": "Un proyecto largo y agotador puede recordarse como bueno si terminó bien. No confundas ese recuerdo con un ritmo de trabajo sostenible.",
+     "crossRef": "Conecta con el capítulo 37."
+    },
+    {
+     "title": "El conflicto entre los dos yoes",
+     "simple": "Como el yo que recuerda decide, podemos elegir repetir experiencias que en el momento fueron peores, solo porque su recuerdo es mejor. Hay un conflicto real entre maximizar lo vivido y maximizar lo recordado.",
+     "lesson": "Lo que recordamos como mejor no siempre fue mejor de vivir.",
+     "life": "Al decidir cómo organizar el trabajo, considera también el bienestar diario del equipo, no solo cómo se recordarán los hitos.",
+     "crossRef": "Conecta con el bienestar experimentado del capítulo 37."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuida los finales",
+     "text": "Cierra proyectos y reuniones con un buen final."
+    },
+    {
+     "title": "Gestiona los picos",
+     "text": "Evita momentos extremos negativos."
+    },
+    {
+     "title": "Mira el día a día",
+     "text": "Mide también la experiencia cotidiana, no solo el recuerdo."
+    },
+    {
+     "title": "Separa recuerdo y experiencia",
+     "text": "Lo que se recuerda bien no siempre fue sostenible."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Dos yoes",
+     "text": "Vivimos de una forma y recordamos de otra."
+    },
+    {
+     "title": "Pico y final",
+     "text": "Lo intenso y lo último definen el recuerdo."
+    },
+    {
+     "title": "Duración",
+     "text": "Cuánto duró casi no importa en la memoria."
+    },
+    {
+     "title": "Conflicto",
+     "text": "Recordar mejor no es vivir mejor."
+    }
+   ],
+   "keyTerms": [
+    "regla-del-pico-y-el-final",
+    "yo-que-experimenta-y-yo-que-recuerda"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 36,
+   "title": "La vida como una historia",
+   "lede": "Pensamos en la vida como una historia y nos importa que tenga un buen final. Por eso un final malo puede arruinar el recuerdo de una vida feliz, y la duración de los buenos momentos pesa poco. Esta perspectiva narrativa explica por qué tomamos vacaciones para recordarlas más que para disfrutarlas, y por qué el yo que recuerda domina nuestras decisiones sobre el futuro.",
+   "centralIdea": "Evaluamos nuestras vidas y experiencias como historias, donde el final y los momentos significativos importan más que la duración de la felicidad.",
+   "simple": [
+    "Si un líder tuvo diez años excelentes en una empresa pero se fue en medio de un conflicto, la gente lo recuerda por el conflicto. La historia se juzga por su final.",
+    "Así evaluamos también nuestras propias carreras."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Las historias se juzgan por el final",
+     "simple": "Al evaluar una vida o una experiencia larga, el final pesa de forma desproporcionada. Unos años felices extra al final de una vida feliz casi no cambian la evaluación, pero un final triste sí la cambia mucho.",
+     "lesson": "El final de una historia define su valor en la memoria.",
+     "life": "Cuida cómo terminas cada etapa: un traspaso ordenado al cambiar de equipo pesa más que los años de buen trabajo en el recuerdo de los demás.",
+     "crossRef": "Conecta con la regla del pico y el final."
+    },
+    {
+     "title": "Vacaciones para recordar",
+     "simple": "Muchas decisiones, como elegir un viaje, se toman pensando en los recuerdos que dejarán, no en cuánto se disfrutará cada día. Si se supiera que se borrarían los recuerdos, muchas personas elegirían de otra forma.",
+     "lesson": "Muchas decisiones buscan recuerdos, no experiencias.",
+     "life": "Las celebraciones de hitos del equipo valen por lo que se recuerda. Úsalas para crear historias compartidas.",
+     "crossRef": "Conecta con la cultura de equipo."
+    },
+    {
+     "title": "El yo que recuerda manda",
+     "simple": "Aunque el yo que vive es quien experimenta la vida, el yo que recuerda es quien decide y quien cuenta la historia. Esta asimetría hace que optimicemos para el recuerdo, a veces a costa de la experiencia.",
+     "lesson": "Decidimos para el recuerdo, aunque vivamos el momento.",
+     "life": "Un proyecto heroico con horas extras se recuerda con orgullo, pero se vivió con agotamiento. No conviertas el heroísmo en norma.",
+     "crossRef": "Conecta con el capítulo 35."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cierra bien las etapas",
+     "text": "Los traspasos y despedidas definen el recuerdo."
+    },
+    {
+     "title": "Crea hitos",
+     "text": "Celebra para construir historias compartidas."
+    },
+    {
+     "title": "No glorifiques el heroísmo",
+     "text": "Lo que se recuerda bien pudo vivirse mal."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Final",
+     "text": "La historia se juzga por su final."
+    },
+    {
+     "title": "Recuerdos",
+     "text": "Decidimos para recordar."
+    },
+    {
+     "title": "Asimetría",
+     "text": "El que recuerda decide."
+    }
+   ],
+   "keyTerms": [
+    "regla-del-pico-y-el-final",
+    "yo-que-experimenta-y-yo-que-recuerda"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 37,
+   "title": "Bienestar experimentado",
+   "lede": "Para medir cómo vive realmente la gente, Kahneman y sus colegas desarrollaron métodos que reconstruyen el día en episodios y registran qué se sentía en cada uno. Con ellos se puede calcular qué proporción del tiempo pasa una persona en un estado desagradable. Los resultados muestran que la forma de usar el tiempo influye mucho en el bienestar, que el dinero mejora la satisfacción con la vida pero, pasado cierto nivel, poco la experiencia diaria, y que cambiar cómo usamos el tiempo es una de las pocas formas de mejorar lo vivido.",
+   "centralIdea": "El bienestar diario depende sobre todo de cómo usamos el tiempo y con quién, y se puede mejorar cambiando esas actividades.",
+   "simple": [
+    "Si mides cómo se siente tu equipo hora por hora, verás que los peores momentos suelen ser los traslados, las reuniones sin propósito y las interrupciones constantes. Cambiar eso mejora más el día que un aumento.",
+    "El bienestar se juega en el uso del tiempo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Medir la experiencia",
+     "simple": "El método de reconstrucción del día divide la jornada en episodios y pide a la persona que recuerde qué hacía, con quién y qué sentía en cada uno. Así se mide el bienestar experimentado, no solo el recordado.",
+     "lesson": "Lo que se vive se puede medir episodio por episodio.",
+     "life": "Pide al equipo que registre una semana sus actividades y su energía. Descubrirás qué partes del día desgastan más.",
+     "crossRef": "Conecta con High Output Management y los indicadores."
+    },
+    {
+     "title": "El índice de malestar",
+     "simple": "Una medida útil es la proporción del tiempo que una persona pasa en un estado predominantemente desagradable. Esa proporción varía mucho según las actividades y las personas, y se puede reducir cambiando cómo se usa el tiempo.",
+     "lesson": "Reducir el tiempo desagradable mejora el bienestar real.",
+     "life": "Elimina las reuniones que nadie disfruta ni necesita. Reducir el tiempo desagradable del equipo es una mejora real de bienestar.",
+     "crossRef": "Conecta con las reuniones de High Output Management."
+    },
+    {
+     "title": "Dinero y bienestar",
+     "simple": "Tener más ingresos aumenta la satisfacción con la vida, pero, por encima de cierto nivel, apenas mejora el bienestar experimentado día a día. La pobreza, en cambio, empeora claramente la experiencia diaria.",
+     "lesson": "Pasado cierto nivel, más dinero mejora poco el día a día.",
+     "life": "Los aumentos importan, pero para el bienestar cotidiano del equipo también pesan el tipo de trabajo, la autonomía y las relaciones.",
+     "crossRef": "Conecta con la motivación en Radical Candor."
+    },
+    {
+     "title": "Cambiar el uso del tiempo",
+     "simple": "Una de las pocas formas confiables de mejorar el bienestar experimentado es pasar más tiempo en actividades agradables y con personas apreciadas, y menos en actividades desagradables como los traslados largos.",
+     "lesson": "Elegir cómo se usa el tiempo mejora la vida diaria.",
+     "life": "Políticas como reducir traslados con trabajo remoto parcial o proteger bloques sin interrupciones mejoran directamente el día de tu equipo.",
+     "crossRef": "Conecta con la carga cognitiva de Team Topologies."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide la jornada",
+     "text": "Registra actividades y energía del equipo."
+    },
+    {
+     "title": "Reduce lo desagradable",
+     "text": "Elimina reuniones y tareas que nadie necesita."
+    },
+    {
+     "title": "Mira más allá del dinero",
+     "text": "Autonomía y relaciones pesan en el día a día."
+    },
+    {
+     "title": "Diseña el tiempo",
+     "text": "Protege bloques y reduce traslados."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Medir",
+     "text": "Lo vivido se puede medir."
+    },
+    {
+     "title": "Malestar",
+     "text": "Reducir lo desagradable mejora la vida."
+    },
+    {
+     "title": "Dinero",
+     "text": "Más dinero mejora poco el día."
+    },
+    {
+     "title": "Tiempo",
+     "text": "El uso del tiempo es la palanca."
+    }
+   ],
+   "keyTerms": [
+    "yo-que-experimenta-y-yo-que-recuerda"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 38,
+   "title": "Pensar sobre la vida",
+   "lede": "Cuando evaluamos nuestra vida, caemos en la ilusión de concentración: nada en la vida es tan importante como parece mientras se piensa en ello. Al pensar en un aspecto, como el clima, el salario o un auto nuevo, exageramos su efecto en la felicidad. Además, nos adaptamos a la mayoría de los cambios, y lo que al principio parecía decisivo deja de captar nuestra atención. Las metas que nos fijamos influyen mucho en la satisfacción que sentimos después.",
+   "centralIdea": "Nada en la vida es tan importante como parece mientras pensamos en ello, porque nos adaptamos y dejamos de prestarle atención.",
+   "simple": [
+    "Cuando estás negociando un cambio de trabajo, la diferencia de salario parece lo único que importa. Seis meses después, te acostumbraste al nuevo salario y lo que pesa en tu día es el jefe, el equipo y el tipo de trabajo.",
+    "Eso es la ilusión de concentración."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La ilusión de concentración",
+     "simple": "Cuando pensamos en un aspecto de la vida, le damos un peso desproporcionado en nuestra felicidad. Pero en el día a día, ese aspecto ocupa poca atención, porque hay muchas otras cosas que vivimos.",
+     "lesson": "Lo que pensamos en el momento parece más importante de lo que es.",
+     "life": "Al decidir una oferta de trabajo, no te concentres solo en el salario. Imagina un día normal ahí: quién te rodea, qué harás y cuánto viajarás.",
+     "crossRef": "Conecta con WYSIATI."
+    },
+    {
+     "title": "Adaptación",
+     "simple": "Nos adaptamos a la mayoría de los cambios, buenos y malos. Una nueva situación capta nuestra atención al principio, pero con el tiempo deja de hacerlo y su efecto en el bienestar disminuye.",
+     "lesson": "Nos acostumbramos a casi todo, y lo nuevo deja de pesar.",
+     "life": "La motivación de un ascenso o una herramienta nueva se desvanece. Planifica el desarrollo del equipo como algo continuo, no como eventos aislados.",
+     "crossRef": "Conecta con la sensibilidad decreciente."
+    },
+    {
+     "title": "Lo que capta la atención",
+     "simple": "Las actividades que siguen exigiendo atención con el tiempo, como relacionarse con otros o aprender algo nuevo, siguen afectando el bienestar. Las que dejan de captarla, como un objeto comprado, pierden su efecto.",
+     "lesson": "Lo que sigue pidiendo atención sigue importando.",
+     "life": "Invertir en relaciones del equipo y en aprendizaje continuo sostiene el bienestar más que las mejoras materiales puntuales.",
+     "crossRef": "Conecta con Radical Candor."
+    },
+    {
+     "title": "Las metas y la satisfacción",
+     "simple": "Las metas que nos fijamos influyen en cuánto nos satisface después la vida que tenemos. Quienes se fijaron metas muy altas en algo pueden sentirse insatisfechos aunque les vaya bien, por la distancia con lo que querían.",
+     "lesson": "Las metas definen lo que luego vivimos como éxito o fracaso.",
+     "life": "Al fijar metas de carrera con tu equipo, que sean ambiciosas pero alcanzables. Metas imposibles generan insatisfacción incluso con buen desempeño.",
+     "crossRef": "Conecta con las metas como punto de referencia del capítulo 28."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Imagina el día normal",
+     "text": "Decide pensando en la rutina, no en el aspecto llamativo."
+    },
+    {
+     "title": "Desarrolla continuamente",
+     "text": "La motivación de los eventos se desvanece."
+    },
+    {
+     "title": "Invierte en lo que dura",
+     "text": "Relaciones y aprendizaje sostienen el bienestar."
+    },
+    {
+     "title": "Calibra las metas",
+     "text": "Ambiciosas pero alcanzables."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Concentración",
+     "text": "Nada es tan importante como cuando piensas en ello."
+    },
+    {
+     "title": "Adaptación",
+     "text": "Nos acostumbramos a casi todo."
+    },
+    {
+     "title": "Atención",
+     "text": "Importa lo que sigue pidiendo atención."
+    },
+    {
+     "title": "Metas",
+     "text": "Las metas definen la satisfacción."
+    }
+   ],
+   "keyTerms": [
+    "ilusion-de-concentracion",
+    "punto-de-referencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 39,
+   "title": "Conclusiones",
+   "lede": "Kahneman cierra uniendo los tres pares de conceptos del libro: los dos yoes, los dos tipos de agente (los Econs racionales de la teoría económica y los Humanos reales) y los dos sistemas. Defiende un paternalismo libertario que ayude a las personas a decidir mejor sin quitarles la libertad, y concluye que la mejor defensa contra los errores del Sistema 1 es reconocer las situaciones donde son probables y apoyarse en las organizaciones, que pueden crear procedimientos para detectarlos.",
+   "centralIdea": "Los humanos no somos los agentes racionales de la teoría clásica; podemos decidir mejor reconociendo cuándo nos equivocamos y construyendo organizaciones y reglas que lo corrijan.",
+   "simple": [
+    "Una persona sola difícilmente se da cuenta de sus propios sesgos en el momento. Un equipo con buenas costumbres, como hacer premortems, usar datos de proyectos pasados y pedir opiniones independientes, sí puede detectarlos.",
+    "Las organizaciones corrigen mejor que los individuos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Econs y Humanos",
+     "simple": "La teoría económica clásica supone agentes perfectamente racionales y coherentes. Las personas reales son razonables, pero no racionales en ese sentido: sus preferencias dependen del marco, del punto de referencia y de los recuerdos.",
+     "lesson": "Las personas reales no se comportan como los agentes racionales de la teoría.",
+     "life": "Al diseñar incentivos o procesos, supón que la gente responderá como Humanos, con sesgos y emociones, no como calculadoras perfectas.",
+     "crossRef": "Conecta con la teoría de juegos conductual del nivel 3."
+    },
+    {
+     "title": "Paternalismo libertario",
+     "simple": "Como las personas cometen errores predecibles, las instituciones pueden ayudarlas con empujones: opciones por defecto bien elegidas, información clara y presentada en buenos marcos, sin quitarles la libertad de elegir otra cosa.",
+     "lesson": "Se puede ayudar a decidir mejor sin quitar libertad.",
+     "life": "Configura las herramientas del equipo con buenas opciones por defecto (pruebas, monitoreo, revisiones), dejando la libertad de cambiarlas con razones.",
+     "crossRef": "Conecta con el poder de lo predeterminado del capítulo 34."
+    },
+    {
+     "title": "Reconocer las señales",
+     "simple": "No podemos apagar el Sistema 1, pero sí podemos aprender a reconocer las situaciones donde es probable equivocarse: cuando hay mucho en juego, cuando estamos muy seguros con poca información o cuando una historia es demasiado coherente. En esas situaciones, conviene frenar y pedir ayuda al Sistema 2.",
+     "lesson": "La defensa contra los sesgos es reconocer cuándo frenar.",
+     "life": "Define en tu equipo las situaciones que exigen frenar: decisiones irreversibles, estimaciones grandes, contrataciones.",
+     "crossRef": "Conecta con las decisiones reversibles e irreversibles."
+    },
+    {
+     "title": "Las organizaciones corrigen mejor",
+     "simple": "Las organizaciones piensan más despacio que los individuos y pueden imponer procedimientos: listas de verificación, premortems, clases de referencia, revisiones independientes. Una cultura que usa el vocabulario de los sesgos facilita detectarlos en las decisiones de todos.",
+     "lesson": "Los buenos procesos organizacionales compensan los sesgos individuales.",
+     "life": "Construye en tu equipo rituales de decisión: premortem antes de proyectos grandes, vista externa para estimaciones y opiniones escritas antes de debatir.",
+     "crossRef": "Lleva a Noise y su higiene de decisiones."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diseña para Humanos",
+     "text": "Supón sesgos al crear incentivos."
+    },
+    {
+     "title": "Elige buenos predeterminados",
+     "text": "Empuja sin quitar libertad."
+    },
+    {
+     "title": "Define cuándo frenar",
+     "text": "Situaciones que exigen análisis lento."
+    },
+    {
+     "title": "Crea rituales de decisión",
+     "text": "Premortem, vista externa y opiniones independientes."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Humanos",
+     "text": "No somos agentes perfectamente racionales."
+    },
+    {
+     "title": "Empujones",
+     "text": "Ayudar sin obligar."
+    },
+    {
+     "title": "Señales",
+     "text": "Aprende cuándo frenar."
+    },
+    {
+     "title": "Organizaciones",
+     "text": "Los procesos corrigen lo que el individuo no ve."
+    }
+   ],
+   "keyTerms": [
+    "sistema-1-y-sistema-2",
+    "efecto-de-encuadre",
+    "premortem",
+    "vista-externa"
+   ],
+   "exercises": []
+  }
+ ]
+}

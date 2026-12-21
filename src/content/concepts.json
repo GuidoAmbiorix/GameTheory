@@ -66,6 +66,12 @@
   "definition": "Situación en la que los participantes no tienen tiempo suficiente para considerar todas las opciones disponibles, por lo que deciden con información parcial."
  },
  {
+  "slug": "contabilidad-mental",
+  "term": "Contabilidad mental",
+  "english": "Mental accounting",
+  "definition": "Tendencia a organizar el dinero y los resultados en cuentas mentales separadas que se tratan con reglas distintas, aunque el dinero sea intercambiable."
+ },
+ {
   "slug": "costo-de-oportunidad",
   "term": "Costo de oportunidad",
   "english": "Opportunity cost",
@@ -88,6 +94,24 @@
   "term": "Diseño de mercados",
   "english": "Market design",
   "definition": "Uso de la economía y la teoría de juegos para crear o corregir las reglas de un mercado de modo que funcione bien para quienes participan."
+ },
+ {
+  "slug": "efecto-de-encuadre",
+  "term": "Efecto de encuadre",
+  "english": "Framing effect",
+  "definition": "Fenómeno por el que descripciones lógicamente equivalentes de una misma situación, por ejemplo como ganancias o como pérdidas, producen decisiones distintas."
+ },
+ {
+  "slug": "efecto-dotacion",
+  "term": "Efecto dotación",
+  "english": "Endowment effect",
+  "definition": "Tendencia a valorar más algo por el hecho de poseerlo, pidiendo más por venderlo de lo que se pagaría por comprarlo; es una consecuencia de la aversión a la pérdida."
+ },
+ {
+  "slug": "encuadre-amplio",
+  "term": "Encuadre amplio",
+  "english": "Broad framing",
+  "definition": "Forma de decidir que considera cada decisión de riesgo como parte de un conjunto de decisiones similares, lo que reduce el peso de la aversión a la pérdida y mejora el resultado total."
  },
  {
   "slug": "enrutamiento-egoista",
@@ -114,6 +138,66 @@
   "definition": "Cantidad de participantes que están disponibles al mismo tiempo en un mercado. Un mercado espeso ofrece muchas opciones y facilita encontrar buenas coincidencias."
  },
  {
+  "slug": "exceso-de-confianza",
+  "term": "Exceso de confianza",
+  "english": "Overconfidence",
+  "definition": "Tendencia a creer que nuestros juicios y predicciones son más precisos de lo que son y a subestimar la incertidumbre."
+ },
+ {
+  "slug": "facilidad-cognitiva",
+  "term": "Facilidad cognitiva",
+  "english": "Cognitive ease",
+  "definition": "Sensación de que algo se procesa sin esfuerzo, por ser familiar, claro o repetido; hace que lo percibamos como más verdadero y agradable y reduce la vigilancia del Sistema 2."
+ },
+ {
+  "slug": "falacia-de-la-conjuncion",
+  "term": "Falacia de la conjunción",
+  "english": "Conjunction fallacy",
+  "definition": "Error de juzgar que la combinación de dos eventos es más probable que uno solo de ellos, porque la combinación forma una historia más coherente o representativa."
+ },
+ {
+  "slug": "falacia-de-la-planificacion",
+  "term": "Falacia de la planificación",
+  "english": "Planning fallacy",
+  "definition": "Tendencia a hacer planes y pronósticos cercanos al mejor escenario, subestimando tiempo y costo y sobreestimando beneficios, aunque se sepa que proyectos similares se atrasaron."
+ },
+ {
+  "slug": "falacia-narrativa",
+  "term": "Falacia narrativa",
+  "english": "Narrative fallacy",
+  "definition": "Tendencia a construir historias simples y coherentes sobre el pasado que exageran el papel del talento y las intenciones y minimizan la suerte, creando una ilusión de comprensión."
+ },
+ {
+  "slug": "heuristica-de-disponibilidad",
+  "term": "Heurística de disponibilidad",
+  "english": "Availability heuristic",
+  "definition": "Atajo que estima la frecuencia o probabilidad de algo según la facilidad con que vienen ejemplos a la mente; sobreestima lo reciente, lo vívido y lo personal."
+ },
+ {
+  "slug": "heuristica-de-representatividad",
+  "term": "Heurística de representatividad",
+  "english": "Representativeness heuristic",
+  "definition": "Atajo que juzga la probabilidad de que algo pertenezca a una categoría por su parecido con el estereotipo de esa categoría, ignorando las tasas base y la calidad de la evidencia."
+ },
+ {
+  "slug": "heuristica-del-afecto",
+  "term": "Heurística del afecto",
+  "english": "Affect heuristic",
+  "definition": "Atajo por el que los juicios sobre riesgos y beneficios dependen de si algo nos gusta o no: lo que nos agrada parece menos riesgoso y más beneficioso."
+ },
+ {
+  "slug": "ilusion-de-concentracion",
+  "term": "Ilusión de concentración",
+  "english": "Focusing illusion",
+  "definition": "Tendencia a exagerar la importancia de un aspecto de la vida mientras se piensa en él; en el día a día ocupa poca atención y su efecto en el bienestar es menor."
+ },
+ {
+  "slug": "ilusion-de-validez",
+  "term": "Ilusión de validez",
+  "english": "Illusion of validity",
+  "definition": "Confianza alta en juicios o predicciones que, medidos con datos, no son mejores que el azar; la confianza nace de la coherencia de la historia, no de la calidad de la evidencia."
+ },
+ {
   "slug": "impuesto-pigouviano",
   "term": "Impuesto pigouviano",
   "english": "Pigouvian tax",
@@ -132,6 +216,18 @@
   "definition": "Sistema que empareja parejas paciente-donante incompatibles entre sí, en ciclos o cadenas, para que cada paciente reciba un riñón compatible sin usar dinero."
  },
  {
+  "slug": "intuicion-experta",
+  "term": "Intuición experta",
+  "english": "Expert intuition",
+  "definition": "Reconocimiento rápido de patrones aprendidos con la práctica; es confiable solo en entornos regulares donde el experto practicó mucho con retroalimentación rápida y clara."
+ },
+ {
+  "slug": "inversion-de-preferencias",
+  "term": "Inversión de preferencias",
+  "english": "Preference reversal",
+  "definition": "Fenómeno por el que una persona prefiere una opción al evaluarla sola y la otra al compararlas lado a lado, porque cada modo de evaluación resalta aspectos distintos."
+ },
+ {
   "slug": "juego-de-potencial",
   "term": "Juego de potencial",
   "english": "Potential game",
@@ -144,10 +240,34 @@
   "definition": "Juego que cumple una desigualdad que acota la suma de los costos de desviarse cada uno hacia el resultado óptimo; garantiza una misma cota del precio de la anarquía para todos los conceptos de equilibrio, incluido el aprendizaje sin arrepentimiento."
  },
  {
+  "slug": "juicio-mecanico",
+  "term": "Juicio mecánico",
+  "english": "Mechanical (algorithmic) prediction",
+  "definition": "Predicción hecha con una regla o fórmula que combina siempre igual unos pocos factores; en entornos inciertos suele igualar o superar al juicio experto por ser consistente."
+ },
+ {
   "slug": "lema-de-myerson",
   "term": "Lema de Myerson",
   "english": "Myerson's lemma",
   "definition": "Resultado que dice que, en entornos de un solo parámetro, una regla de asignación se puede implementar con verdad dominante si y solo si es monótona, y que en ese caso los pagos que lo logran son únicos."
+ },
+ {
+  "slug": "ley-de-los-pequenos-numeros",
+  "term": "Ley de los pequeños números",
+  "english": "Law of small numbers",
+  "definition": "Creencia errónea de que las muestras pequeñas representan bien a la población; ignora que producen resultados extremos por azar con más frecuencia que las grandes."
+ },
+ {
+  "slug": "ley-del-menor-esfuerzo",
+  "term": "Ley del menor esfuerzo",
+  "english": "Law of least effort",
+  "definition": "Tendencia a elegir, entre varias formas de lograr un objetivo, la que exige menos esfuerzo mental."
+ },
+ {
+  "slug": "wysiati",
+  "term": "Lo que ves es todo lo que hay (WYSIATI)",
+  "english": "What you see is all there is",
+  "definition": "Tendencia del Sistema 1 a construir la historia más coherente con la información disponible sin considerar la que falta; la confianza depende de la coherencia, no de la cantidad de evidencia."
  },
  {
   "slug": "mecanismo-de-primera-opcion",
@@ -192,6 +312,12 @@
   "definition": "Patrón de los precios en un mercado eficiente: como toda la información conocida ya está en el precio, solo cambia con noticias nuevas e impredecibles, por lo que sus movimientos parecen al azar."
  },
  {
+  "slug": "patron-de-cuatro-casillas",
+  "term": "Patrón de cuatro casillas",
+  "english": "Fourfold pattern",
+  "definition": "Resumen de las actitudes ante el riesgo: aversión con ganancias probables y pérdidas improbables, búsqueda de riesgo con pérdidas probables y ganancias improbables, por la ponderación no lineal de las probabilidades."
+ },
+ {
   "slug": "pesos-multiplicativos",
   "term": "Pesos multiplicativos",
   "english": "Multiplicative weights",
@@ -234,10 +360,28 @@
   "definition": "Cociente entre el costo del mejor equilibrio y el costo óptimo; mide la pérdida cuando se puede sugerir a los jugadores el equilibrio más conveniente."
  },
  {
+  "slug": "priming",
+  "term": "Priming (preactivación)",
+  "english": "Priming",
+  "definition": "Efecto por el que la exposición a una palabra, imagen o idea activa asociaciones que influyen en percepciones y acciones posteriores sin que la persona lo note."
+ },
+ {
   "slug": "problema-de-exposicion",
   "term": "Problema de exposición",
   "english": "Exposure problem",
   "definition": "Riesgo de quien quiere objetos complementarios y los puja por separado: puede ganar solo una parte a un precio alto que, sin el resto, no le sirve."
+ },
+ {
+  "slug": "punto-de-referencia",
+  "term": "Punto de referencia",
+  "english": "Reference point",
+  "definition": "Nivel (lo que se tenía o se esperaba) respecto al cual las personas evalúan los resultados como ganancias o pérdidas; la satisfacción depende del cambio respecto a él, no del nivel final."
+ },
+ {
+  "slug": "regla-del-pico-y-el-final",
+  "term": "Regla del pico y el final",
+  "english": "Peak-end rule",
+  "definition": "Regla de la memoria según la cual una experiencia se recuerda sobre todo por su momento más intenso y por cómo terminó, casi sin importar su duración."
  },
  {
   "slug": "renta-economica",
@@ -250,6 +394,24 @@
   "term": "Señal costosa",
   "english": "Costly signal",
   "definition": "Mensaje que cuesta tiempo, esfuerzo o recursos enviar; es creíble porque solo quien tiene un interés o una cualidad real está dispuesto a pagar ese costo."
+ },
+ {
+  "slug": "sesgo-de-confirmacion",
+  "term": "Sesgo de confirmación",
+  "english": "Confirmation bias",
+  "definition": "Tendencia a buscar, recordar e interpretar la información de forma que confirme lo que ya se cree o se está evaluando."
+ },
+ {
+  "slug": "sesgo-de-resultado",
+  "term": "Sesgo de resultado",
+  "english": "Outcome bias",
+  "definition": "Tendencia a juzgar la calidad de una decisión por su resultado y no por si era razonable con la información disponible al tomarla."
+ },
+ {
+  "slug": "sesgo-optimista",
+  "term": "Sesgo optimista",
+  "english": "Optimistic bias",
+  "definition": "Tendencia a creer que los propios planes y capacidades son mejores que el promedio y a subestimar la probabilidad de fracaso; impulsa la innovación pero distorsiona la evaluación de riesgos."
  },
  {
   "slug": "subasta-combinatoria",
@@ -270,6 +432,12 @@
   "definition": "Resultado según el cual una subasta de segundo precio sin reserva con un participante adicional rinde al menos tanto ingreso esperado como la subasta óptima con los participantes originales (en el caso simétrico y regular)."
  },
  {
+  "slug": "teoria-de-las-perspectivas",
+  "term": "Teoría de las perspectivas",
+  "english": "Prospect theory",
+  "definition": "Modelo de decisión con riesgo de Kahneman y Tversky: los resultados se evalúan como ganancias o pérdidas respecto a un punto de referencia, con sensibilidad decreciente y con las pérdidas pesando más que las ganancias equivalentes."
+ },
+ {
   "slug": "transaccion-repugnante",
   "term": "Transacción repugnante",
   "english": "Repugnant transaction",
@@ -286,6 +454,18 @@
   "term": "Ventaja comparativa",
   "english": "Comparative advantage",
   "definition": "Capacidad de producir algo con menor costo de oportunidad que otro. Dos partes ganan al comerciar si cada una se especializa en lo que hace con menor costo de oportunidad, aunque una sea mejor en todo."
+ },
+ {
+  "slug": "vista-externa",
+  "term": "Vista externa",
+  "english": "Outside view",
+  "definition": "Forma de pronosticar que trata el caso como parte de una clase de casos parecidos y parte de sus resultados reales antes de ajustar por las particularidades."
+ },
+ {
+  "slug": "yo-que-experimenta-y-yo-que-recuerda",
+  "term": "Yo que experimenta y yo que recuerda",
+  "english": "Experiencing self and remembering self",
+  "definition": "Distinción entre la parte de nosotros que vive cada momento y la que construye la historia después y toma las decisiones; sus evaluaciones no coinciden."
  },
  {
   "slug": "eso-es",
