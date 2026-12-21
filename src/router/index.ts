@@ -6,6 +6,7 @@ import { conceptsRoutes } from '@/modules/concepts/routes'
 import { exercisesRoutes } from '@/modules/exercises/routes'
 import { notesRoutes } from '@/modules/notes/routes'
 import { searchRoutes } from '@/modules/search/routes'
+import { rpgRoutes } from '@/modules/rpg/routes'
 
 const router = createRouter({
   // Hash: la app funciona sin configurar el servidor para rutas profundas.
@@ -14,7 +15,7 @@ const router = createRouter({
     {
       path: '/',
       component: DefaultLayout,
-      children: [...curriculumRoutes, ...libraryRoutes, ...conceptsRoutes, ...exercisesRoutes, ...notesRoutes, ...searchRoutes],
+      children: [...curriculumRoutes, ...libraryRoutes, ...conceptsRoutes, ...exercisesRoutes, ...notesRoutes, ...searchRoutes, ...rpgRoutes],
     },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],

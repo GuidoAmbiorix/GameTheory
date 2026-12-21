@@ -7,6 +7,8 @@ import {
 } from '@tabler/icons-vue'
 import { useLayoutStore } from '@/stores/layout'
 import { useLockStore } from '@/stores/lock'
+import PlayerChip from '@/modules/rpg/components/PlayerChip.vue'
+import RpgToasts from '@/modules/rpg/components/RpgToasts.vue'
 
 const layout = useLayoutStore()
 const lock = useLockStore()
@@ -47,6 +49,7 @@ watch(() => route.fullPath, () => (layout.sidebarOpen = false))
       <div class="flex items-center gap-2 font-mono text-[11px] text-teal">
         <span class="h-2 w-2 rounded-full bg-teal shadow-[0_0_10px_rgb(var(--gt-teal))]"></span> JUGADOR 1 · CONECTADO
       </div>
+      <PlayerChip />
       <nav class="flex flex-col gap-0.5" aria-label="Principal">
         <RouterLink
           v-for="item in nav"
@@ -71,11 +74,14 @@ watch(() => route.fullPath, () => (layout.sidebarOpen = false))
           <IconSearch :size="17" class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted" />
           <input id="global-search" v-model="q" type="search" class="field py-1.5 pl-9 font-mono text-[14px]" placeholder="> buscar conceptos, ideas…" aria-label="Buscar" />
         </form>
+        <PlayerChip compact class="ml-auto lg:hidden" />
       </header>
       <main class="mx-auto w-full px-4 pt-6 sm:px-5 sm:pt-8" :class="[reading ? 'max-w-[1280px]' : 'max-w-[1040px]', reading ? 'pb-6 pt-3 sm:pt-4' : 'pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-16']">
         <RouterView />
       </main>
     </div>
+
+    <RpgToasts />
 
     <!-- Pestañas inferiores (móvil y tablet) -->
     <nav v-show="!reading" class="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden" aria-label="Principal">
