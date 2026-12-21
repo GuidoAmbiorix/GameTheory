@@ -1,0 +1,791 @@
+{
+ "title": "Thinking in Systems",
+ "titleEs": "Pensar en sistemas",
+ "author": "Donella H. Meadows",
+ "year": 2008,
+ "level": 8,
+ "order": 29,
+ "intro": "Meadows explica los sistemas con stocks, flujos y ciclos de retroalimentación: por qué se comportan como se comportan, las trampas en que caen una y otra vez y los puntos de palanca donde intervenir. Es una introducción clara al pensamiento sistémico.",
+ "whyItMatters": "Los equipos, las organizaciones y el software son sistemas. Para un líder técnico, enseña a ver ciclos como el de la deuda técnica y a intervenir donde de verdad cambia el comportamiento.",
+ "slug": "thinking-in-systems",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Introducción: la lente de los sistemas",
+   "lede": "Meadows propone mirar el mundo como un conjunto de sistemas: elementos interconectados, organizados para lograr algo, cuyo comportamiento surge de su propia estructura. Muchos problemas persistentes, como el hambre, la pobreza o la degradación ambiental, no se resuelven porque se atacan los síntomas sin ver la estructura que los produce. Pensar en sistemas permite entender por qué las cosas se comportan como se comportan y dónde intervenir.",
+   "centralIdea": "El comportamiento de un sistema surge de su propia estructura; para cambiar el comportamiento hay que entender y cambiar la estructura, no solo reaccionar a los eventos.",
+   "simple": [
+    "Un resorte que sueltas rebota por cómo está hecho, no porque lo soltaste. De la misma forma, un equipo que siempre entrega tarde no lo hace por un mal sprint aislado, sino por cómo está organizado el trabajo.",
+    "El comportamiento viene de la estructura."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El comportamiento viene de adentro",
+     "simple": "Un sistema produce su propio patrón de comportamiento a lo largo del tiempo. Las fuerzas externas pueden activarlo, pero la forma en que responde depende de su estructura interna. Por eso los mismos problemas reaparecen aunque cambien las personas.",
+     "lesson": "Los problemas recurrentes vienen de la estructura, no de las personas.",
+     "life": "Si cada líder nuevo de un equipo termina con los mismos problemas, el problema está en la estructura del trabajo, no en los líderes.",
+     "crossRef": "Conecta con The Dictator's Handbook: la conducta sale de las reglas."
+    },
+    {
+     "title": "Eventos, patrones y estructura",
+     "simple": "Podemos mirar un problema en tres niveles: los eventos (lo que pasó hoy), los patrones de comportamiento a lo largo del tiempo y la estructura que los produce. La mayoría de las respuestas se quedan en los eventos, pero solo cambiando la estructura se cambia el comportamiento.",
+     "lesson": "Reaccionar a los eventos no cambia los patrones.",
+     "life": "En lugar de reaccionar a cada incidente, mira el patrón de incidentes de los últimos meses y pregunta qué estructura lo produce.",
+     "crossRef": "Conecta con los postmortems y el análisis de causa raíz."
+    },
+    {
+     "title": "Ver el sistema completo",
+     "simple": "Los problemas complejos suelen tener causas que se refuerzan entre sí y efectos que aparecen lejos en el tiempo o en otra parte del sistema. Mirar solo una parte lleva a soluciones que mueven el problema de lugar o lo empeoran.",
+     "lesson": "Las soluciones parciales pueden empeorar el problema total.",
+     "life": "Acelerar al equipo de desarrollo sin mirar a QA y operaciones solo crea una cola más grande después.",
+     "crossRef": "Conecta con los eslabones de Rumelt."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca la estructura",
+     "text": "Pregunta qué produce el problema recurrente."
+    },
+    {
+     "title": "Mira patrones",
+     "text": "Analiza meses, no días."
+    },
+    {
+     "title": "Mira el todo",
+     "text": "Revisa efectos en otras partes del sistema."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Estructura",
+     "text": "El comportamiento viene de adentro."
+    },
+    {
+     "title": "Niveles",
+     "text": "Eventos, patrones y estructura."
+    },
+    {
+     "title": "Todo",
+     "text": "Lo parcial puede empeorar el total."
+    }
+   ],
+   "keyTerms": [
+    "pensamiento-sistemico",
+    "estructura-del-sistema"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "Lo básico: stocks, flujos y retroalimentación",
+   "lede": "Un sistema está formado por elementos, interconexiones y un propósito, y este último es el que más determina su comportamiento. La base del análisis son los stocks, las cantidades acumuladas, y los flujos que los aumentan o disminuyen. Los stocks cambian lentamente y amortiguan los cambios. Los ciclos de retroalimentación conectan el nivel de un stock con sus flujos: los de balance buscan un objetivo y estabilizan; los de refuerzo amplifican y hacen crecer o colapsar.",
+   "centralIdea": "Los sistemas se entienden a través de stocks que se acumulan, flujos que los cambian y ciclos de retroalimentación que estabilizan o amplifican.",
+   "simple": [
+    "El backlog de tu equipo es un stock. Las tareas nuevas que llegan son un flujo de entrada y las que se completan, uno de salida. Si entran más de las que salen, el backlog crece, aunque el equipo trabaje mucho.",
+    "Stocks, flujos y retroalimentación explican casi todo."
+   ],
+   "rules": [
+    {
+     "label": "Partes de un sistema",
+     "text": "Elementos (las partes visibles), interconexiones (las relaciones y flujos de información) y propósito o función (lo que el sistema efectivamente hace).",
+     "note": "Cambiar el propósito cambia el sistema más que cambiar los elementos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Elementos, interconexiones y propósito",
+     "simple": "Los elementos son lo más fácil de ver, pero cambiarlos suele alterar poco el sistema. Las interconexiones importan más, y el propósito es lo que más define al sistema. El propósito se deduce de lo que el sistema hace, no de lo que dice que hace.",
+     "lesson": "El propósito real de un sistema se ve en su comportamiento.",
+     "life": "Si un proceso dice buscar calidad pero premia la velocidad, su propósito real es la velocidad. Mira lo que se premia.",
+     "crossRef": "Conecta con los incentivos del nivel 7."
+    },
+    {
+     "title": "Stocks y flujos",
+     "simple": "Un stock es una cantidad acumulada: agua en una bañera, dinero en una cuenta, conocimiento en un equipo. Cambia solo a través de sus flujos de entrada y salida. Si la entrada supera la salida, el stock sube; si no, baja.",
+     "lesson": "Un stock solo cambia por lo que entra y lo que sale.",
+     "life": "Para reducir la deuda técnica, no basta con pagar: hay que reducir también lo que entra cada sprint.",
+     "crossRef": "Conecta con An Elegant Puzzle y la deuda técnica."
+    },
+    {
+     "title": "Los stocks cambian despacio",
+     "simple": "Los stocks cambian lentamente, incluso cuando los flujos cambian de golpe. Esto amortigua los cambios y da tiempo, pero también hace que las mejoras tarden en notarse y que los problemas acumulados tarden en resolverse.",
+     "lesson": "Lo acumulado tarda en cambiar.",
+     "life": "La cultura y el conocimiento de un equipo son stocks: tardan en construirse y en degradarse. No esperes cambios inmediatos.",
+     "crossRef": "Conecta con los retrasos del capítulo 2."
+    },
+    {
+     "title": "Ciclos de balance",
+     "simple": "Un ciclo de retroalimentación de balance compara el nivel de un stock con un objetivo y ajusta los flujos para acercarse a él, como un termostato. Estabiliza el sistema y se resiste al cambio.",
+     "lesson": "Los ciclos de balance mantienen al sistema cerca de su objetivo.",
+     "life": "Un límite de trabajo en curso funciona como un ciclo de balance: cuando hay demasiadas tareas abiertas, frena la entrada de nuevas.",
+     "crossRef": "Conecta con Kanban y el flujo."
+    },
+    {
+     "title": "Ciclos de refuerzo",
+     "simple": "Un ciclo de refuerzo amplifica lo que ocurre: más produce más, o menos produce menos. Genera crecimiento exponencial o colapso, como el interés compuesto o una espiral de desmotivación.",
+     "lesson": "Los ciclos de refuerzo producen crecimiento o colapso acelerado.",
+     "life": "Un buen equipo atrae buenos ingenieros, que lo hacen mejor y atraen más: ciclo de refuerzo. También funciona al revés cuando la gente buena se va.",
+     "crossRef": "Conecta con el éxito para los exitosos del capítulo 5."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mira lo que se premia",
+     "text": "Revela el propósito real del sistema."
+    },
+    {
+     "title": "Controla las entradas",
+     "text": "No solo aumentes las salidas."
+    },
+    {
+     "title": "Ten paciencia con los stocks",
+     "text": "Lo acumulado cambia despacio."
+    },
+    {
+     "title": "Identifica los ciclos",
+     "text": "Cuáles estabilizan y cuáles amplifican."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Propósito",
+     "text": "El sistema es lo que hace."
+    },
+    {
+     "title": "Stocks",
+     "text": "Cambian por lo que entra y sale."
+    },
+    {
+     "title": "Lentitud",
+     "text": "Lo acumulado tarda en cambiar."
+    },
+    {
+     "title": "Balance",
+     "text": "Busca un objetivo."
+    },
+    {
+     "title": "Refuerzo",
+     "text": "Amplifica para bien o para mal."
+    }
+   ],
+   "keyTerms": [
+    "stock-y-flujo",
+    "ciclo-de-balance",
+    "ciclo-de-refuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Una visita al zoológico de los sistemas",
+   "lede": "Meadows presenta una colección de estructuras de sistemas comunes y su comportamiento típico, como animales de un zoológico. Un stock con dos ciclos de balance que compiten, un stock con un ciclo de refuerzo y otro de balance, un sistema con retrasos que oscila, y sistemas con dos stocks donde un recurso renovable o no renovable limita el crecimiento. Conocer estas estructuras ayuda a reconocerlas en la vida real.",
+   "centralIdea": "Unas pocas estructuras de sistemas aparecen una y otra vez y producen comportamientos típicos: estabilidad, crecimiento, oscilación, crecimiento seguido de colapso.",
+   "simple": [
+    "Una tienda que repone inventario según las ventas de la semana pasada termina con exceso o falta de mercancía de forma repetida. No es mala gestión: es lo que hace un sistema con retrasos.",
+    "Reconocer la estructura permite anticipar el comportamiento."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dos ciclos de balance que compiten",
+     "simple": "Un termostato calienta la habitación mientras el calor se escapa por las ventanas. Como siempre hay pérdida, la temperatura se estabiliza un poco por debajo del objetivo. Cuando dos ciclos de balance compiten, el resultado depende de su fuerza relativa.",
+     "lesson": "Con una fuga constante, el sistema se queda por debajo de su objetivo.",
+     "life": "Si el equipo resuelve bugs pero entran nuevos constantemente, el número de bugs abiertos nunca llega a cero. Ataca la fuga, no solo la reparación.",
+     "crossRef": "Conecta con el capítulo 1."
+    },
+    {
+     "title": "Crecimiento con límite",
+     "simple": "Una población con un ciclo de refuerzo (nacimientos) y uno de balance (muertes) crece, se estabiliza o decrece según cuál domine. Si las condiciones cambian, puede cambiar el ciclo dominante y el comportamiento del sistema.",
+     "lesson": "El comportamiento depende de qué ciclo domina en cada momento.",
+     "life": "Un producto crece mientras domina el boca a boca, pero cuando el mercado se satura, dominan los límites y el crecimiento se frena.",
+     "crossRef": "Conecta con los límites al crecimiento."
+    },
+    {
+     "title": "Retrasos que causan oscilación",
+     "simple": "Cuando hay retrasos entre percibir un cambio, decidir y actuar, el sistema tiende a corregir de más y oscilar. Reaccionar más rápido a veces empeora la oscilación; reaccionar más despacio, con calma, puede estabilizarla.",
+     "lesson": "Los retrasos más las reacciones rápidas producen oscilaciones.",
+     "life": "Si contratas en pánico cuando hay mucha carga y despides cuando baja, el equipo oscilará. Planifica la capacidad con calma y con datos de tendencia.",
+     "crossRef": "Conecta con la capacidad de An Elegant Puzzle."
+    },
+    {
+     "title": "Recurso no renovable",
+     "simple": "Una economía que extrae un recurso no renovable crece usando las ganancias para extraer más, hasta que el recurso se vuelve escaso y caro de obtener, y la economía colapsa. Cuanto más rápido crece, más rápido llega al colapso.",
+     "lesson": "Crecer sobre un recurso que se agota acelera el colapso.",
+     "life": "Un equipo que crece apoyándose en la energía de unos pocos héroes agota ese recurso. Cuando se queman, el equipo colapsa.",
+     "crossRef": "Conecta con la sostenibilidad de los equipos."
+    },
+    {
+     "title": "Recurso renovable",
+     "simple": "Un sistema que explota un recurso renovable, como una pesquería, puede encontrar un equilibrio sostenible, oscilar o colapsar, según qué tan rápido se explota comparado con la capacidad de regeneración del recurso.",
+     "lesson": "Lo renovable se sostiene solo si se usa al ritmo de su regeneración.",
+     "life": "La motivación y la salud de un equipo se regeneran, pero si las explotas más rápido de lo que se recuperan, se agotan.",
+     "crossRef": "Conecta con el bienestar de Kahneman."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Ataca las fugas",
+     "text": "No solo repares; reduce lo que entra."
+    },
+    {
+     "title": "Mira el ciclo dominante",
+     "text": "Detecta cuándo cambia."
+    },
+    {
+     "title": "No reacciones en pánico",
+     "text": "Los retrasos castigan la prisa."
+    },
+    {
+     "title": "Respeta la regeneración",
+     "text": "No explotes al equipo más rápido de lo que se recupera."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Fuga",
+     "text": "Una fuga impide llegar al objetivo."
+    },
+    {
+     "title": "Dominio",
+     "text": "El ciclo dominante decide."
+    },
+    {
+     "title": "Retrasos",
+     "text": "Producen oscilaciones."
+    },
+    {
+     "title": "Agotamiento",
+     "text": "Crecer sobre lo finito acelera el colapso."
+    },
+    {
+     "title": "Regeneración",
+     "text": "Usa al ritmo de recuperación."
+    }
+   ],
+   "keyTerms": [
+    "ciclo-de-balance",
+    "ciclo-de-refuerzo",
+    "retraso-del-sistema"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Por qué los sistemas funcionan tan bien",
+   "lede": "Los sistemas que funcionan bien tienen tres propiedades: resiliencia, la capacidad de recuperarse de perturbaciones; autoorganización, la capacidad de hacer su propia estructura más compleja; y jerarquía, la organización en subsistemas que sirven a sistemas mayores. Estas propiedades suelen sacrificarse en nombre de la eficiencia o la productividad de corto plazo, lo que hace a los sistemas frágiles.",
+   "centralIdea": "Los sistemas funcionan bien gracias a la resiliencia, la autoorganización y la jerarquía, propiedades que a menudo se sacrifican por eficiencia de corto plazo.",
+   "simple": [
+    "Un equipo donde todos saben un poco de todo y se cubren entre sí aguanta que alguien se enferme. Uno optimizado al máximo, donde cada persona hace solo una cosa, es más eficiente en un día normal pero colapsa con una sola ausencia.",
+    "La eficiencia máxima puede costar resiliencia."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Resiliencia",
+     "simple": "La resiliencia es la capacidad de un sistema de recuperarse de perturbaciones. Viene de tener varios ciclos de balance que actúan de formas distintas. No es lo mismo que la estabilidad: un sistema puede ser estable y frágil a la vez.",
+     "lesson": "Un sistema resiliente se recupera; uno solo estable puede romperse.",
+     "life": "Rotar conocimiento entre los miembros del equipo da resiliencia. Concentrarlo en una persona es estable hasta que esa persona se va.",
+     "crossRef": "Conecta con el factor bus."
+    },
+    {
+     "title": "La eficiencia contra la resiliencia",
+     "simple": "Optimizar un sistema para la eficiencia o la productividad de corto plazo suele eliminar redundancias y holguras que daban resiliencia. El sistema rinde más en condiciones normales, pero se vuelve frágil ante lo inesperado.",
+     "lesson": "Quitar holgura aumenta la eficiencia y reduce la resiliencia.",
+     "life": "Un equipo planificado al 100 % de su capacidad no tiene margen para incidentes. Deja holgura a propósito.",
+     "crossRef": "Conecta con la capacidad extra de Roughgarden."
+    },
+    {
+     "title": "Autoorganización",
+     "simple": "Los sistemas pueden aprender, diversificarse y hacer su estructura más compleja por sí mismos. Esta capacidad produce innovación y adaptación, pero a menudo se reprime porque genera desorden e incertidumbre que incomodan a quienes buscan control.",
+     "lesson": "La autoorganización da adaptación a cambio de algo de desorden.",
+     "life": "Deja que los equipos experimenten y se organicen dentro de límites claros. El control excesivo mata la capacidad de adaptarse.",
+     "crossRef": "Conecta con Team Topologies."
+    },
+    {
+     "title": "Jerarquía",
+     "simple": "Los sistemas complejos se organizan en subsistemas dentro de sistemas mayores. La jerarquía reduce la información que cada parte necesita manejar. Funciona bien cuando sirve a los subsistemas y al sistema completo; falla cuando un subsistema persigue sus metas a costa del todo, o cuando el nivel superior controla demasiado.",
+     "lesson": "La jerarquía existe para servir a las partes y al todo, no para controlar.",
+     "life": "Un área que optimiza sus propias métricas a costa de la empresa es una falla de jerarquía. Alinea las metas de cada equipo con las del conjunto.",
+     "crossRef": "Conecta con las metas de Accelerate y Team Topologies."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Construye resiliencia",
+     "text": "Reparte conocimiento y crea redundancias."
+    },
+    {
+     "title": "Deja holgura",
+     "text": "No planifiques al 100 %."
+    },
+    {
+     "title": "Permite autoorganización",
+     "text": "Límites claros, libertad adentro."
+    },
+    {
+     "title": "Alinea metas",
+     "text": "Que cada equipo sirva al todo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Resiliencia",
+     "text": "Recuperarse vale más que ser estable."
+    },
+    {
+     "title": "Eficiencia",
+     "text": "Sin holgura no hay resiliencia."
+    },
+    {
+     "title": "Autoorganización",
+     "text": "Adaptación a cambio de desorden."
+    },
+    {
+     "title": "Jerarquía",
+     "text": "Para servir, no para controlar."
+    }
+   ],
+   "keyTerms": [
+    "resiliencia",
+    "autoorganizacion",
+    "pensamiento-sistemico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Por qué los sistemas nos sorprenden",
+   "lede": "Nuestros modelos mentales de los sistemas siempre son simplificaciones, y los sistemas nos sorprenden de formas recurrentes. Meadows explica las causas: nos fijamos en eventos y no en el comportamiento; suponemos relaciones lineales donde no las hay; trazamos límites artificiales; olvidamos que hay múltiples límites; ignoramos los retrasos; y cada actor decide con racionalidad limitada, con la información que tiene a mano, lo que produce resultados que nadie desea.",
+   "centralIdea": "Los sistemas nos sorprenden porque los pensamos como eventos lineales, con límites fijos y sin retrasos, cuando en realidad son no lineales, interconectados y llenos de retrasos.",
+   "simple": [
+    "Cuando agregas un servidor y el sistema mejora mucho, esperas que otro servidor mejore igual. Pero llega un punto en que el cuello de botella es la base de datos y agregar servidores ya no sirve. La relación no era lineal.",
+    "Los sistemas no se comportan como esperamos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Eventos frente a comportamiento",
+     "simple": "Tendemos a explicar el mundo por eventos aislados, pero el comportamiento de un sistema se ve en patrones a lo largo del tiempo, y estos patrones vienen de la estructura. Explicar por eventos no permite predecir ni cambiar el sistema.",
+     "lesson": "Los eventos distraen del comportamiento que importa.",
+     "life": "En lugar de analizar cada caída del sistema como un evento aislado, grafica las caídas del último año y busca el patrón.",
+     "crossRef": "Conecta con la introducción."
+    },
+    {
+     "title": "Relaciones no lineales",
+     "simple": "En los sistemas reales, la relación entre causa y efecto rara vez es proporcional. Un poco más de algo puede producir mucho efecto, o casi ninguno, según el punto en que esté el sistema. Las no linealidades cambian qué ciclo domina.",
+     "lesson": "Más de lo mismo no siempre produce más del mismo efecto.",
+     "life": "Agregar una persona a un equipo pequeño ayuda mucho; agregarla a uno grande puede empeorar la coordinación. La relación no es lineal.",
+     "crossRef": "Conecta con la ley de Brooks."
+    },
+    {
+     "title": "Límites que no existen",
+     "simple": "Para pensar un sistema, dibujamos un límite que separa lo que está adentro de lo que está afuera. Pero esos límites son artificiales: el sistema real está conectado con todo. Elegir mal el límite deja fuera causas o efectos importantes.",
+     "lesson": "Los límites del sistema los ponemos nosotros, y pueden estar mal.",
+     "life": "Si analizas la productividad de tu equipo sin incluir a los equipos de los que depende, estás dejando afuera la causa del problema.",
+     "crossRef": "Conecta con Team Topologies."
+    },
+    {
+     "title": "Racionalidad limitada",
+     "simple": "Cada actor de un sistema toma decisiones razonables con la información que tiene a su alcance, que es limitada y local. Pero la suma de esas decisiones razonables puede producir un resultado que nadie quiere. Cambiar a las personas no ayuda; hay que cambiar la información y los incentivos.",
+     "lesson": "Decisiones razonables locales pueden producir malos resultados globales.",
+     "life": "Si cada equipo optimiza su backlog con su información local, la empresa puede quedar mal priorizada. Comparte información sobre el todo.",
+     "crossRef": "Conecta con la tragedia de los comunes y el nivel 3."
+    },
+    {
+     "title": "Retrasos ignorados",
+     "simple": "Los retrasos están en todas partes y casi siempre los subestimamos. Hacen que las acciones tengan efectos tardíos que se confunden con otras causas y llevan a sobrecorregir.",
+     "lesson": "Subestimar los retrasos lleva a sobrecorregir.",
+     "life": "Un cambio de proceso puede tardar meses en mostrar efectos. No lo abandones ni lo dupliques porque no ves resultados en dos semanas.",
+     "crossRef": "Conecta con el capítulo 2."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Grafica en el tiempo",
+     "text": "Busca patrones, no eventos."
+    },
+    {
+     "title": "Desconfía de lo lineal",
+     "text": "Más de lo mismo puede no servir."
+    },
+    {
+     "title": "Revisa los límites",
+     "text": "Incluye a los equipos de los que dependes."
+    },
+    {
+     "title": "Comparte información global",
+     "text": "Contra la racionalidad local."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Eventos",
+     "text": "Distraen del comportamiento."
+    },
+    {
+     "title": "No lineal",
+     "text": "Más no siempre es más."
+    },
+    {
+     "title": "Límites",
+     "text": "Los pone el observador."
+    },
+    {
+     "title": "Racionalidad",
+     "text": "Lo razonable local puede ser malo global."
+    },
+    {
+     "title": "Retrasos",
+     "text": "Siempre los subestimamos."
+    }
+   ],
+   "keyTerms": [
+    "racionalidad-limitada",
+    "retraso-del-sistema",
+    "pensamiento-sistemico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Trampas de los sistemas… y oportunidades",
+   "lede": "Algunas estructuras de sistemas producen comportamientos problemáticos tan comunes que Meadows las llama arquetipos o trampas. Las describe una por una, con la salida de cada una: resistencia a las políticas, tragedia de los comunes, deriva hacia el bajo desempeño, escalada, éxito para los exitosos, traspaso de la carga al interventor, eludir las reglas y perseguir la meta equivocada. Reconocer la trampa es el primer paso para salir de ella.",
+   "centralIdea": "Ciertas estructuras producen problemas recurrentes y predecibles; cada trampa tiene una salida que consiste en cambiar la estructura que la produce.",
+   "simple": [
+    "Si tu equipo baja un poco el estándar de calidad cada vez que hay presión, y luego toma esa calidad más baja como la nueva normalidad, en un año estará muy por debajo de donde empezó sin que nadie lo decidiera.",
+    "Esa es la trampa de la deriva hacia el bajo desempeño."
+   ],
+   "rules": [
+    {
+     "label": "Las ocho trampas",
+     "text": "1) Resistencia a las políticas. 2) Tragedia de los comunes. 3) Deriva hacia el bajo desempeño. 4) Escalada. 5) Éxito para los exitosos. 6) Traspaso de la carga al interventor (adicción). 7) Eludir las reglas. 8) Perseguir la meta equivocada.",
+     "note": "Cada una tiene una salida estructural."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Resistencia a las políticas",
+     "simple": "Cuando varios actores tiran del sistema hacia metas distintas, cualquier política que favorezca a uno provoca que los otros tiren más fuerte, y el sistema no se mueve. La salida es dejar de tirar, reunir a los actores y buscar una meta común que todos compartan.",
+     "lesson": "Si todos tiran en direcciones distintas, empujar más no sirve.",
+     "life": "Si producto, ventas e ingeniería empujan prioridades opuestas, imponer las de uno hará que los otros se resistan más. Busquen una meta compartida.",
+     "crossRef": "Conecta con Getting to Yes y los intereses."
+    },
+    {
+     "title": "Tragedia de los comunes",
+     "simple": "Cuando un recurso compartido se agota por el uso de todos y nadie paga el costo de agotarlo, cada uno lo usa de más y el recurso colapsa. La salida es educar, privatizar el recurso o regularlo con retroalimentación directa a quienes lo usan.",
+     "lesson": "Lo compartido sin reglas se agota.",
+     "life": "Un entorno de pruebas compartido que todos usan sin límites termina inutilizable. Asigna cuotas o costos visibles.",
+     "crossRef": "Conecta con Olson y la tragedia de los comunes."
+    },
+    {
+     "title": "Deriva hacia el bajo desempeño",
+     "simple": "Si el objetivo de un sistema se fija según su desempeño reciente, y se percibe el desempeño de forma pesimista, el objetivo baja un poco cada vez y el desempeño con él. La salida es mantener estándares absolutos o fijarlos según el mejor desempeño, no el peor.",
+     "lesson": "Fijar metas según el desempeño reciente lleva a una caída lenta.",
+     "life": "Si aceptas cada sprint un poco más de deuda técnica como normal, la calidad decae sin que nadie lo decida. Fija estándares absolutos.",
+     "crossRef": "Conecta con la normalización de la desviación."
+    },
+    {
+     "title": "Escalada",
+     "simple": "Cuando dos actores buscan superarse mutuamente, cada uno responde al otro con más de lo mismo, y la competencia crece sin fin: guerras de precios, carreras armamentistas, peleas que suben de tono. La salida es negarse a competir o negociar un sistema con ciclos de balance que controlen la escalada.",
+     "lesson": "Responder al rival con más de lo mismo crea una espiral.",
+     "life": "Si dos equipos compiten por mostrar más funcionalidades que el otro, ambos sacrifican calidad. Cambia el juego, no subas la apuesta.",
+     "crossRef": "Conecta con el juego de la gallina y Schelling."
+    },
+    {
+     "title": "Éxito para los exitosos",
+     "simple": "Si el ganador de una competencia recibe recursos que le ayudan a ganar la siguiente, se forma un ciclo de refuerzo que concentra cada vez más en pocos. La salida es diversificar, limitar lo que puede acumular el ganador o nivelar el campo.",
+     "lesson": "Ganar da recursos para seguir ganando.",
+     "life": "Si los proyectos exitosos reciben siempre más gente y presupuesto, los nuevos nunca tendrán oportunidad. Reserva recursos para apuestas nuevas.",
+     "crossRef": "Conecta con el ciclo de refuerzo."
+    },
+    {
+     "title": "Traspaso de la carga (adicción)",
+     "simple": "Cuando una solución rápida alivia un síntoma pero no resuelve el problema, el sistema se acostumbra a la solución y pierde su capacidad de resolverlo por sí mismo. Se necesita cada vez más de la solución. La salida es fortalecer la capacidad propia del sistema antes de depender del interventor.",
+     "lesson": "Las soluciones rápidas pueden debilitar la capacidad de resolver.",
+     "life": "Si un senior siempre resuelve los problemas difíciles, el equipo nunca aprende y depende cada vez más de él. Enséñales a resolver.",
+     "crossRef": "Conecta con la delegación de High Output Management."
+    },
+    {
+     "title": "Eludir las reglas",
+     "simple": "Cuando las reglas se cumplen en la forma pero se evaden en el fondo, el sistema se distorsiona. La salida es diseñar o rediseñar las reglas para que liberen la creatividad hacia el propósito de la regla, no hacia su evasión.",
+     "lesson": "Una regla mal diseñada invita a cumplirla en la forma y no en el fondo.",
+     "life": "Si exiges cobertura de pruebas del 80 %, el equipo escribirá pruebas inútiles para llegar al número. Revisa el propósito de la métrica.",
+     "crossRef": "Conecta con la ley de Goodhart."
+    },
+    {
+     "title": "Perseguir la meta equivocada",
+     "simple": "Un sistema hace lo que su meta le pide, aunque esa meta no refleje lo que realmente se quiere. Si la meta está mal definida, el sistema la cumplirá con precisión y producirá el resultado equivocado. La salida es definir metas e indicadores que reflejen el bienestar real del sistema.",
+     "lesson": "El sistema cumple la meta que le das, aunque sea la equivocada.",
+     "life": "Si mides al equipo por tickets cerrados, cerrarán tickets, no resolverán problemas. Mide lo que de verdad importa.",
+     "crossRef": "Conecta con las métricas de Accelerate."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca metas comunes",
+     "text": "Contra la resistencia a las políticas."
+    },
+    {
+     "title": "Regula lo compartido",
+     "text": "Cuotas o costos visibles."
+    },
+    {
+     "title": "Fija estándares absolutos",
+     "text": "Contra la deriva."
+    },
+    {
+     "title": "Fortalece la capacidad propia",
+     "text": "Contra la dependencia del héroe."
+    },
+    {
+     "title": "Revisa tus métricas",
+     "text": "Que midan lo que importa."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Resistencia",
+     "text": "Empujar más no mueve al sistema."
+    },
+    {
+     "title": "Comunes",
+     "text": "Lo compartido sin reglas se agota."
+    },
+    {
+     "title": "Deriva",
+     "text": "Las metas relativas caen lento."
+    },
+    {
+     "title": "Escalada",
+     "text": "Más de lo mismo crea espirales."
+    },
+    {
+     "title": "Adicción",
+     "text": "Las soluciones rápidas debilitan."
+    },
+    {
+     "title": "Meta",
+     "text": "El sistema cumple la meta que le das."
+    }
+   ],
+   "keyTerms": [
+    "trampas-de-los-sistemas",
+    "tragedia-de-los-comunes",
+    "ciclo-de-refuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Puntos de palanca: dónde intervenir en un sistema",
+   "lede": "Un punto de palanca es un lugar del sistema donde un cambio pequeño puede producir un gran cambio en el comportamiento. Meadows propone una lista de doce puntos de palanca, ordenados de menor a mayor efectividad. Los más usados, como cambiar números y parámetros, son los menos efectivos. Los más poderosos, como cambiar las metas del sistema o el paradigma del que surge, son los más difíciles y los que más resistencia generan.",
+   "centralIdea": "Los cambios más fáciles, como ajustar números, suelen ser los de menor efecto; los más poderosos cambian las reglas, las metas y la forma de pensar que sostienen el sistema.",
+   "simple": [
+    "Subir el presupuesto de un equipo (un número) rara vez cambia cómo trabaja. Cambiar quién tiene acceso a la información, o la meta por la que se le evalúa, puede cambiarlo todo.",
+    "No todos los cambios tienen la misma palanca."
+   ],
+   "rules": [
+    {
+     "label": "Puntos de palanca, de menor a mayor efecto",
+     "text": "12) Números y parámetros. 11) Tamaño de los amortiguadores (stocks). 10) Estructura de stocks y flujos. 9) Retrasos. 8) Ciclos de balance. 7) Ciclos de refuerzo. 6) Flujos de información. 5) Reglas del sistema. 4) Poder de autoorganización. 3) Metas del sistema. 2) Paradigma del que surge el sistema. 1) Trascender los paradigmas.",
+     "note": "Cuanto más alto en la lista, más efecto y más resistencia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Números y parámetros",
+     "simple": "Ajustar números, como presupuestos, tasas o cuotas, es lo que más se hace y lo que menos cambia el comportamiento del sistema, salvo que el número active un umbral. La estructura sigue igual y produce los mismos patrones.",
+     "lesson": "Ajustar números rara vez cambia el sistema.",
+     "life": "Cambiar la meta de velocidad del sprint de 30 a 35 puntos no cambia cómo trabaja el equipo. Busca palancas más profundas.",
+     "crossRef": "Conecta con la deriva hacia el bajo desempeño."
+    },
+    {
+     "title": "Amortiguadores, estructura y retrasos",
+     "simple": "El tamaño de los stocks que amortiguan, la forma física de los flujos y la duración de los retrasos influyen mucho, pero suelen ser difíciles o caros de cambiar. Acortar un retraso puede estabilizar un sistema que oscila.",
+     "lesson": "Acortar retrasos y crear amortiguadores estabiliza.",
+     "life": "Acortar el tiempo entre escribir código y ver su efecto en producción reduce oscilaciones y errores.",
+     "crossRef": "Conecta con Accelerate y el tiempo de entrega."
+    },
+    {
+     "title": "Ciclos de retroalimentación",
+     "simple": "Fortalecer los ciclos de balance que mantienen al sistema sano, o debilitar los ciclos de refuerzo que lo llevan al exceso, tiene más efecto que cambiar números. Requiere entender qué ciclos existen y cuáles dominan.",
+     "lesson": "Fortalecer o debilitar ciclos cambia la dinámica.",
+     "life": "Un sistema de alertas que avisa pronto cuando sube la tasa de errores es un ciclo de balance que protege la calidad.",
+     "crossRef": "Conecta con el capítulo 1."
+    },
+    {
+     "title": "Flujos de información",
+     "simple": "Cambiar quién tiene acceso a qué información puede transformar un sistema sin cambiar nada más. Muchos problemas persisten porque quienes deciden no reciben la información sobre las consecuencias de sus decisiones.",
+     "lesson": "Dar información a quien decide es una palanca muy poderosa.",
+     "life": "Si los equipos que despliegan ven directamente las alertas y los costos de sus cambios, mejorarán sin que nadie se lo pida.",
+     "crossRef": "Conecta con DevOps y «you build it, you run it»."
+    },
+    {
+     "title": "Reglas y autoorganización",
+     "simple": "Las reglas definen el alcance del sistema, sus incentivos y castigos. Cambiar las reglas, y sobre todo quién las escribe, tiene un efecto enorme. Aún más poderoso es permitir que el sistema cambie su propia estructura, aprenda y evolucione.",
+     "lesson": "Quien escribe las reglas tiene el poder sobre el sistema.",
+     "life": "Permitir que los equipos definan sus propios procesos dentro de límites claros les da capacidad de mejorar por sí mismos.",
+     "crossRef": "Conecta con el diseño de reglas del nivel 7."
+    },
+    {
+     "title": "Metas y paradigmas",
+     "simple": "La meta del sistema determina todo lo demás: cambiarla redirige toda su energía. Más profundo aún es el paradigma, el conjunto de creencias compartidas del que surge el sistema. Cambiar un paradigma es difícil, pero cuando ocurre, transforma todo. Y lo más poderoso es mantenerse flexible y no aferrarse a ningún paradigma.",
+     "lesson": "Cambiar la meta o la forma de pensar transforma el sistema entero.",
+     "life": "Pasar de «entregar funcionalidades» a «resolver problemas del cliente» como meta cambia todas las decisiones del equipo.",
+     "crossRef": "Conecta con el núcleo de la estrategia de Rumelt."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No te quedes en los números",
+     "text": "Busca palancas más profundas."
+    },
+    {
+     "title": "Acorta retrasos",
+     "text": "Retroalimentación más rápida estabiliza."
+    },
+    {
+     "title": "Abre la información",
+     "text": "Que quien decide vea las consecuencias."
+    },
+    {
+     "title": "Revisa la meta",
+     "text": "Es la palanca que lo redirige todo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Números",
+     "text": "Lo fácil cambia poco."
+    },
+    {
+     "title": "Retrasos",
+     "text": "Acortar estabiliza."
+    },
+    {
+     "title": "Información",
+     "text": "Dar información transforma."
+    },
+    {
+     "title": "Reglas",
+     "text": "Quien escribe las reglas manda."
+    },
+    {
+     "title": "Metas",
+     "text": "La meta redirige todo."
+    }
+   ],
+   "keyTerms": [
+    "puntos-de-palanca",
+    "ciclo-de-balance",
+    "retraso-del-sistema"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Vivir en un mundo de sistemas",
+   "lede": "Los sistemas no se pueden controlar del todo, pero sí se puede aprender a convivir con ellos: diseñarlos, rediseñarlos y escuchar lo que nos dicen. Meadows ofrece una lista de prácticas para «bailar con los sistemas»: observar antes de intervenir, hacer visibles los modelos mentales, respetar y compartir la información, usar el lenguaje con cuidado, prestar atención a lo importante aunque no se pueda medir, pensar en el largo plazo, ampliar los límites del pensamiento y mantener la humildad para seguir aprendiendo.",
+   "centralIdea": "No podemos controlar los sistemas, pero sí aprender a bailar con ellos: observar, escuchar, compartir información y ajustar con humildad.",
+   "simple": [
+    "Antes de reorganizar un equipo, observa durante unas semanas cómo trabaja de verdad: quién habla con quién, dónde se atasca el trabajo, qué funciona bien. Intervenir sin observar suele romper lo que sí funcionaba.",
+    "Primero escuchar al sistema, después cambiarlo."
+   ],
+   "rules": [
+    {
+     "label": "Algunas prácticas para bailar con los sistemas",
+     "text": "Observa el ritmo del sistema antes de intervenir. Expón tus modelos mentales. Respeta y difunde la información. Usa el lenguaje con cuidado. Presta atención a lo importante, no solo a lo medible. Diseña sistemas con retroalimentación. Busca el bien del conjunto. Escucha la sabiduría del sistema. Asigna responsabilidad dentro del sistema. Mantén la humildad y sigue aprendiendo. Celebra la complejidad. Amplía tu horizonte de tiempo y tus límites de pensamiento.",
+     "note": "No son reglas sino hábitos de pensamiento."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Observar antes de intervenir",
+     "simple": "Antes de cambiar un sistema, hay que observar cómo se comporta a lo largo del tiempo, con datos y no solo con teorías. Muchas intervenciones fallan porque se basan en suposiciones sobre el sistema y no en su comportamiento real.",
+     "lesson": "Conoce el comportamiento real antes de intervenir.",
+     "life": "Antes de cambiar un proceso, mide durante unas semanas cómo funciona hoy: tiempos, cuellos de botella y retrabajos.",
+     "crossRef": "Conecta con el diagnóstico de Rumelt."
+    },
+    {
+     "title": "Hacer visibles los modelos mentales",
+     "simple": "Todos tenemos modelos mentales de cómo funciona el sistema. Exponerlos, dibujarlos y discutirlos permite detectar errores y compartir entendimiento. Un modelo escondido no se puede corregir.",
+     "lesson": "Un modelo visible se puede corregir; uno escondido no.",
+     "life": "Dibuja con tu equipo un diagrama de cómo fluye el trabajo. Descubrirán que cada uno tenía una idea distinta.",
+     "crossRef": "Conecta con la escritura de Staff Engineer."
+    },
+    {
+     "title": "Respetar la información",
+     "simple": "Los sistemas funcionan mal cuando la información se retrasa, se distorsiona o no llega a quien decide. Hacer que la información fluya de forma oportuna, precisa y completa es una de las formas más efectivas de mejorar un sistema.",
+     "lesson": "La información que fluye bien mejora el sistema.",
+     "life": "Haz que las métricas de calidad y desempeño sean visibles para todo el equipo, no solo para el líder.",
+     "crossRef": "Conecta con los flujos de información del capítulo 6."
+    },
+    {
+     "title": "Lo importante, no solo lo medible",
+     "simple": "Nuestra atención se va a lo que se puede medir y descuidamos lo que importa pero es difícil de cuantificar, como la calidad, la confianza o la satisfacción. Si solo se mide lo cuantificable, el sistema optimizará solo eso.",
+     "lesson": "Lo que no se mide también importa.",
+     "life": "Además de las métricas de entrega, atiende la confianza del equipo, la calidad del código y el aprendizaje, aunque no tengas un número para ellos.",
+     "crossRef": "Conecta con perseguir la meta equivocada."
+    },
+    {
+     "title": "Humildad y aprendizaje",
+     "simple": "Nadie entiende completamente un sistema complejo. La actitud correcta es la de aprender: probar, observar, admitir los errores y ajustar. La humildad permite corregir el rumbo antes de que los errores se acumulen.",
+     "lesson": "Ante los sistemas complejos, la humildad es una herramienta.",
+     "life": "Presenta los cambios de proceso como experimentos que se revisarán, no como verdades definitivas.",
+     "crossRef": "Conecta con la estrategia como hipótesis de Rumelt."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Observa primero",
+     "text": "Mide antes de cambiar."
+    },
+    {
+     "title": "Dibuja el sistema",
+     "text": "Haz visibles los modelos mentales."
+    },
+    {
+     "title": "Abre la información",
+     "text": "Métricas visibles para todos."
+    },
+    {
+     "title": "Cuida lo no medible",
+     "text": "Confianza, calidad y aprendizaje."
+    },
+    {
+     "title": "Experimenta con humildad",
+     "text": "Revisa y ajusta los cambios."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Observar",
+     "text": "Primero escuchar al sistema."
+    },
+    {
+     "title": "Modelos",
+     "text": "Lo visible se puede corregir."
+    },
+    {
+     "title": "Información",
+     "text": "Que fluya bien."
+    },
+    {
+     "title": "Importante",
+     "text": "No solo lo medible."
+    },
+    {
+     "title": "Humildad",
+     "text": "Aprender, ajustar, seguir."
+    }
+   ],
+   "keyTerms": [
+    "pensamiento-sistemico",
+    "puntos-de-palanca"
+   ],
+   "exercises": []
+  }
+ ]
+}

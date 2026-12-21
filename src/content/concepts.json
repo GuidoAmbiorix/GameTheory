@@ -36,6 +36,12 @@
   "definition": "Ejercicio en el que varios profesionales evalúan de forma independiente los mismos casos para medir cuánto difieren sus juicios."
  },
  {
+  "slug": "autoorganizacion",
+  "term": "Autoorganización",
+  "english": "Self-organization",
+  "definition": "Capacidad de un sistema de aprender, diversificarse y hacer su propia estructura más compleja sin un diseño externo."
+ },
+ {
   "slug": "autoseleccion",
   "term": "Autoselección",
   "english": "Self-selection",
@@ -52,6 +58,18 @@
   "term": "Bienestar social",
   "english": "Social welfare",
   "definition": "Suma de las valoraciones de los participantes por lo que reciben; un mecanismo que lo maximiza asigna cada bien a quien más lo valora."
+ },
+ {
+  "slug": "ciclo-de-balance",
+  "term": "Ciclo de balance",
+  "english": "Balancing feedback loop",
+  "definition": "Ciclo de retroalimentación que compara un stock con un objetivo y ajusta los flujos para acercarse a él; estabiliza el sistema, como un termostato."
+ },
+ {
+  "slug": "ciclo-de-refuerzo",
+  "term": "Ciclo de refuerzo",
+  "english": "Reinforcing feedback loop",
+  "definition": "Ciclo de retroalimentación que amplifica el cambio: más produce más o menos produce menos, generando crecimiento exponencial o colapso."
  },
  {
   "slug": "ciclos-de-maximo-intercambio",
@@ -154,6 +172,12 @@
   "term": "Espesor del mercado",
   "english": "Market thickness",
   "definition": "Cantidad de participantes que están disponibles al mismo tiempo en un mercado. Un mercado espeso ofrece muchas opciones y facilita encontrar buenas coincidencias."
+ },
+ {
+  "slug": "estructura-del-sistema",
+  "term": "Estructura del sistema",
+  "english": "System structure",
+  "definition": "Conjunto de elementos, interconexiones y propósito de un sistema; determina el patrón de comportamiento que el sistema produce a lo largo del tiempo."
  },
  {
   "slug": "exceso-de-confianza",
@@ -366,6 +390,12 @@
   "definition": "Resumen de las actitudes ante el riesgo: aversión con ganancias probables y pérdidas improbables, búsqueda de riesgo con pérdidas probables y ganancias improbables, por la ponderación no lineal de las probabilidades."
  },
  {
+  "slug": "pensamiento-sistemico",
+  "term": "Pensamiento sistémico",
+  "english": "Systems thinking",
+  "definition": "Forma de analizar los problemas como sistemas de elementos interconectados, cuyo comportamiento surge de su estructura de stocks, flujos y ciclos de retroalimentación."
+ },
+ {
   "slug": "pesos-multiplicativos",
   "term": "Pesos multiplicativos",
   "english": "Multiplicative weights",
@@ -438,6 +468,18 @@
   "definition": "Nivel (lo que se tenía o se esperaba) respecto al cual las personas evalúan los resultados como ganancias o pérdidas; la satisfacción depende del cambio respecto a él, no del nivel final."
  },
  {
+  "slug": "puntos-de-palanca",
+  "term": "Puntos de palanca",
+  "english": "Leverage points",
+  "definition": "Lugares de un sistema donde un cambio pequeño produce un gran cambio de comportamiento; van de los menos efectivos (números y parámetros) a los más poderosos (metas y paradigmas)."
+ },
+ {
+  "slug": "racionalidad-limitada",
+  "term": "Racionalidad limitada",
+  "english": "Bounded rationality",
+  "definition": "Idea de que cada actor decide de forma razonable con la información limitada y local que tiene, y que la suma de esas decisiones puede producir resultados que nadie desea."
+ },
+ {
   "slug": "regla-del-pico-y-el-final",
   "term": "Regla del pico y el final",
   "english": "Peak-end rule",
@@ -454,6 +496,18 @@
   "term": "Renta económica",
   "english": "Economic rent",
   "definition": "Pago que recibe el dueño de un recurso escaso por encima de lo necesario para que ese recurso esté disponible; premia la posesión, no el esfuerzo."
+ },
+ {
+  "slug": "resiliencia",
+  "term": "Resiliencia",
+  "english": "Resilience",
+  "definition": "Capacidad de un sistema de recuperarse de perturbaciones, gracias a múltiples ciclos de balance que actúan de formas distintas; se pierde cuando se eliminan holguras y redundancias por eficiencia."
+ },
+ {
+  "slug": "retraso-del-sistema",
+  "term": "Retraso del sistema",
+  "english": "Delay",
+  "definition": "Tiempo que pasa entre un cambio y su percepción, la decisión de respuesta o el efecto de la acción; los retrasos en ciclos de balance producen oscilaciones."
  },
  {
   "slug": "ruido",
@@ -504,6 +558,12 @@
   "definition": "Tendencia a creer que los propios planes y capacidades son mejores que el promedio y a subestimar la probabilidad de fracaso; impulsa la innovación pero distorsiona la evaluación de riesgos."
  },
  {
+  "slug": "stock-y-flujo",
+  "term": "Stock y flujo",
+  "english": "Stock and flow",
+  "definition": "Un stock es una cantidad acumulada en un sistema (agua, dinero, conocimiento); los flujos son las entradas y salidas que lo aumentan o disminuyen. Un stock solo cambia a través de sus flujos."
+ },
+ {
   "slug": "subasta-combinatoria",
   "term": "Subasta combinatoria",
   "english": "Combinatorial auction",
@@ -526,6 +586,12 @@
   "term": "Teoría de las perspectivas",
   "english": "Prospect theory",
   "definition": "Modelo de decisión con riesgo de Kahneman y Tversky: los resultados se evalúan como ganancias o pérdidas respecto a un punto de referencia, con sensibilidad decreciente y con las pérdidas pesando más que las ganancias equivalentes."
+ },
+ {
+  "slug": "trampas-de-los-sistemas",
+  "term": "Trampas de los sistemas",
+  "english": "System traps (archetypes)",
+  "definition": "Estructuras comunes que producen comportamientos problemáticos predecibles, como la resistencia a las políticas, la tragedia de los comunes, la deriva hacia el bajo desempeño, la escalada, el éxito para los exitosos, el traspaso de la carga, eludir las reglas y perseguir la meta equivocada."
  },
  {
   "slug": "transaccion-repugnante",
