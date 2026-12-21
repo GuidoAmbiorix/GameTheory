@@ -5,7 +5,7 @@ Uso: python tools/apply_rewrite.py <slug> <patch.json | carpeta con chNN.json>
 El parche tiene la forma:
   {"ch01": {"lede": "...", "ideas": [{"t": "título nuevo", "s": "explicación", "v": "en tu vida"}, ...]}}
 - La clave chNN es el número del capítulo.
-- "lede" es opcional; "t" y "v" son opcionales en cada idea; "s" es obligatorio.
+- "lede" es opcional; "t", "l" y "v" son opcionales en cada idea; "s" es obligatorio.
 - La lista de ideas debe tener el mismo largo y orden que las del capítulo.
 Edita src/content/books/<slug>.json (sube la versión) y, si existen, los work/<slug>/chNN.json.
 Todas las ideas del libro pierden el campo "story".
@@ -32,12 +32,16 @@ def rewrite(ch, key):
         idea["simple"] = new["s"]
         if new.get("t"):
             idea["title"] = new["t"]
+        if new.get("l"):
+            idea["lesson"] = new["l"]
         if new.get("v"):
             idea["life"] = new["v"]
 
 
 book_path = f"src/content/books/{slug}.json"
-raw = io.open(book_path, encoding="utf-8").read()
+raw = io.open(book_path, encoding="utf-8", newline="").read()
+CRLF = chr(13) + chr(10)
+EOL = CRLF if CRLF in raw else NL
 book = json.loads(raw)
 keys = [f"ch{c['number']:02d}" for c in book["chapters"]]
 missing = [k for k in keys if k not in patch]
@@ -51,6 +55,7 @@ for ch, key in zip(book["chapters"], keys):
         rewrite(wch, key)
         io.open(w, "w", encoding="utf-8", newline="").write(json.dumps(wch, ensure_ascii=False, indent=1) + NL)
 book["version"] += 1
-indent = 2 if raw.startswith("{" + NL + "  ") else 1
-io.open(book_path, "w", encoding="utf-8", newline="").write(json.dumps(book, ensure_ascii=False, indent=indent) + NL)
+indent = 2 if raw.startswith("{" + EOL + "  ") else 1
+out = json.dumps(book, ensure_ascii=False, indent=indent) + NL
+io.open(book_path, "w", encoding="utf-8", newline="").write(out.replace(NL, EOL))
 print(f"{slug}: {len(keys)} capítulos reescritos · versión {book['version']}")
