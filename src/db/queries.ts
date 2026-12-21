@@ -1,4 +1,4 @@
-import { db, type BookRow, type ChapterRow, type NoteRow } from './database'
+import { db, type BookRow, type ChapterRow, type MissionRow, type NoteRow, type ReadingPosRow } from './database'
 import type { Curriculum } from '@/content/schema'
 
 export const key = (bookSlug: string, chapter: number) => `${bookSlug}#${chapter}`
@@ -80,4 +80,31 @@ export async function toggleBookmark(route: string, label: string) {
   const existing = await db.bookmarks.where('route').equals(route).first()
   if (existing?.id) await db.bookmarks.delete(existing.id)
   else await db.bookmarks.add({ route, label, createdAt: new Date().toISOString() })
+}
+
+export async function getReadingPos(bookSlug: string, chapter: number): Promise<ReadingPosRow | undefined> {
+  return db.readingPos.get([bookSlug, chapter])
+}
+
+/** Guarda la posición (`ratio`) y lo visto (`seen`); `maxRatio` solo crece, así volver atrás no resta lo leído. */
+export async function saveReadingPos(bookSlug: string, chapter: number, ratio: number, seen: number, pagesEq: number) {
+  await db.transaction('rw', db.readingPos, async () => {
+    const prev = await db.readingPos.get([bookSlug, chapter])
+    const maxRatio = Math.max(prev?.maxRatio ?? 0, seen)
+    if (prev && prev.ratio === ratio && prev.maxRatio === maxRatio && prev.pagesEq === pagesEq) return
+    await db.readingPos.put({ bookSlug, chapter, ratio, maxRatio, pagesEq, updatedAt: new Date().toISOString() })
+  })
+}
+
+export const missionId = (bookSlug: string, chapter: number, idea: number) => `${bookSlug}#${chapter}#${idea}`
+
+export async function missionsOf(bookSlug: string, chapter: number): Promise<Set<number>> {
+  const rows = await db.missions.where('bookSlug').equals(bookSlug).toArray()
+  return new Set(rows.filter((m) => m.chapter === chapter).map((m) => m.idea))
+}
+
+export async function toggleMission(m: Omit<MissionRow, 'id' | 'doneAt'>, done: boolean) {
+  const id = missionId(m.bookSlug, m.chapter, m.idea)
+  if (done) await db.missions.put({ ...m, id, doneAt: new Date().toISOString() })
+  else await db.missions.delete(id)
 }

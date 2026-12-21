@@ -37,6 +37,29 @@ export interface BookmarkRow {
   route: string
   createdAt: string
 }
+/** Dónde quedó la lectura de un capítulo. `ratio` sobrevive a cambios de tamaño de página; `pagesEq` son páginas estándar (≈1500 caracteres) para la experiencia. */
+export interface ReadingPosRow {
+  bookSlug: string
+  chapter: number
+  ratio: number
+  maxRatio: number
+  pagesEq: number
+  updatedAt: string
+}
+/** Misión «En tu vida» aplicada. id = `${bookSlug}#${chapter}#${idea}`. */
+export interface MissionRow {
+  id: string
+  bookSlug: string
+  chapter: number
+  idea: number
+  level: number
+  doneAt: string
+}
+export interface ProfileRow {
+  key: string
+  value: unknown
+  updatedAt: string
+}
 export interface MetaRow {
   key: string
   value: unknown
@@ -44,7 +67,7 @@ export interface MetaRow {
 
 /** Tablas de contenido: se reconstruyen al sembrar. Las de usuario (progress, notes, bookmarks) nunca se tocan al sembrar. */
 export const CONTENT_TABLES = ['books', 'chapters', 'concepts', 'conceptLinks', 'exercises', 'meta'] as const
-export const USER_TABLES = ['progress', 'notes', 'bookmarks'] as const
+export const USER_TABLES = ['progress', 'notes', 'bookmarks', 'readingPos', 'missions', 'profile'] as const
 
 export class GTDatabase extends Dexie {
   books!: Table<BookRow, string>
@@ -56,6 +79,9 @@ export class GTDatabase extends Dexie {
   notes!: Table<NoteRow, number>
   bookmarks!: Table<BookmarkRow, number>
   meta!: Table<MetaRow, string>
+  readingPos!: Table<ReadingPosRow, [string, number]>
+  missions!: Table<MissionRow, string>
+  profile!: Table<ProfileRow, string>
 
   constructor(name = 'game-theory') {
     super(name)
@@ -69,6 +95,11 @@ export class GTDatabase extends Dexie {
       notes: '++id,bookSlug,conceptSlug,[bookSlug+chapter]',
       bookmarks: '++id,route',
       meta: 'key',
+    })
+    this.version(2).stores({
+      readingPos: '[bookSlug+chapter],bookSlug',
+      missions: 'id,bookSlug,level',
+      profile: 'key',
     })
   }
 }

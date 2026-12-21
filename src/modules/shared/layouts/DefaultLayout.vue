@@ -72,13 +72,13 @@ watch(() => route.fullPath, () => (layout.sidebarOpen = false))
           <input id="global-search" v-model="q" type="search" class="field py-1.5 pl-9 font-mono text-[14px]" placeholder="> buscar conceptos, ideas…" aria-label="Buscar" />
         </form>
       </header>
-      <main class="mx-auto w-full px-4 pt-6 sm:px-5 sm:pt-8" :class="[reading ? 'max-w-[1280px]' : 'max-w-[1040px]', 'pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-16']">
+      <main class="mx-auto w-full px-4 pt-6 sm:px-5 sm:pt-8" :class="[reading ? 'max-w-[1280px]' : 'max-w-[1040px]', reading ? 'pb-6 pt-3 sm:pt-4' : 'pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-16']">
         <RouterView />
       </main>
     </div>
 
     <!-- Pestañas inferiores (móvil y tablet) -->
-    <nav class="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden" aria-label="Principal">
+    <nav v-show="!reading" class="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden" aria-label="Principal">
       <RouterLink
         v-for="item in tabs"
         :key="item.to"

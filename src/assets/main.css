@@ -54,6 +54,25 @@
   .panel-hl { @apply rounded-[14px] border border-teal/40 bg-teal-soft text-ink; }
 }
 
+/* Dentro del papel, los tokens pasan a tinta sobre crema: los componentes compartidos (diagramas) se adaptan solos. */
+.paper {
+  --gt-bg: 236 226 206;
+  --gt-surface: 246 239 226;
+  --gt-ink: 43 36 28;
+  --gt-muted: 112 98 80;
+  --gt-line: 214 199 172;
+  --gt-teal: 72 110 20;
+  --gt-teal-soft: 226 232 196;
+  --gt-red: 168 50 38;
+  --gt-red-soft: 243 218 206;
+  --gt-gold: 146 98 8;
+  --gt-gold-soft: 244 226 186;
+  --gt-violet: 88 70 170;
+  --gt-violet-soft: 228 222 240;
+  color: rgb(var(--gt-ink));
+  color-scheme: light;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
