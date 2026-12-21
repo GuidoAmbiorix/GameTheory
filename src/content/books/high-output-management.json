@@ -1,0 +1,1294 @@
+{
+ "title": "High Output Management",
+ "titleEs": "Gestión de alto rendimiento",
+ "author": "Andrew S. Grove",
+ "year": 1983,
+ "level": 10,
+ "order": 34,
+ "intro": "El exdirector de Intel trata la gestión como un proceso de producción: el resultado de un gerente es el resultado de su equipo y de los equipos que influye. Explica indicadores, apalancamiento, reuniones, decisiones, planificación, organización y evaluación del desempeño.",
+ "whyItMatters": "Es el manual clásico de la gestión para ingenieros. Para un líder técnico, enseña a elegir dónde poner su tiempo para que rinda más.",
+ "slug": "high-output-management",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Los fundamentos de la producción",
+   "lede": "Grove propone entender la gestión con los principios de la producción. Toda producción, sea de bienes, servicios o conocimiento, consiste en convertir insumos en resultados con un proceso, y sus reglas son las mismas. La clave es identificar el paso limitante, el que fija la capacidad de todo el proceso, y construir el proceso alrededor de él. También introduce las ideas de detectar los problemas en la etapa de menor valor y de equilibrar el costo del inventario con el riesgo de quedarse sin él.",
+   "centralIdea": "La gestión se entiende con los principios de la producción: identificar el paso limitante, detectar los problemas en la etapa de menor valor y equilibrar inventario y riesgo.",
+   "simple": [
+    "Para servir un desayuno con huevo, pan y café, el paso que más tarda, cocinar el huevo, decide cuándo empiezas todo lo demás. Si empiezas el café antes, se enfría.",
+    "El paso más lento organiza todo el proceso."
+   ],
+   "rules": [
+    {
+     "label": "Principios básicos de la producción",
+     "text": "1) Construir el proceso alrededor del paso limitante. 2) Detectar y corregir los problemas en la etapa de menor valor. 3) Equilibrar el costo de mantener inventario con el riesgo de no tenerlo.",
+     "note": "Se aplican igual a fábricas, oficinas y equipos de software."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El paso limitante",
+     "simple": "En todo proceso hay un paso que fija la capacidad del conjunto, el más lento o el más difícil. Hay que organizar todo lo demás alrededor de él: acelerar otros pasos no mejora el resultado si el limitante sigue igual.",
+     "lesson": "Mejora el paso limitante; mejorar otros no sirve.",
+     "life": "Si los cambios de tu equipo esperan días en revisión de código, acelerar el desarrollo solo alarga la cola. Ataca la revisión.",
+     "crossRef": "Conecta con el eslabón más débil de Rumelt."
+    },
+    {
+     "title": "Detectar los problemas temprano",
+     "simple": "Un problema es más barato de corregir en la etapa donde lo que se produce vale menos. Un defecto encontrado en la materia prima cuesta poco; el mismo defecto encontrado en el producto terminado o por el cliente cuesta muchísimo.",
+     "lesson": "Corrige los problemas en la etapa de menor valor.",
+     "life": "Un error detectado en la revisión del diseño cuesta minutos; el mismo error detectado en producción cuesta días. Revisa temprano.",
+     "crossRef": "Conecta con la seguridad integrada de Accelerate."
+    },
+    {
+     "title": "Inventario y riesgo",
+     "simple": "Mantener inventario, sea de productos, capacidad o personas, cuesta, pero no tenerlo arriesga no poder responder a la demanda. El buen gestor equilibra ambos costos según qué tan predecible es la demanda.",
+     "lesson": "Equilibra el costo de tener reservas con el riesgo de no tenerlas.",
+     "life": "Tener capacidad libre en el equipo cuesta, pero sin ella cualquier imprevisto rompe el plan. Decide cuánta holgura necesitas.",
+     "crossRef": "Conecta con la resiliencia de Meadows."
+    },
+    {
+     "title": "Todo es producción",
+     "simple": "Los principios de la producción se aplican también al trabajo de conocimiento: un equipo de software convierte requisitos en funcionalidades, un área de soporte convierte tickets en soluciones. Pensar así ayuda a gestionar cualquier trabajo con más claridad.",
+     "lesson": "Todo trabajo puede verse como un proceso de producción.",
+     "life": "Dibuja el proceso de tu equipo como una línea de producción: entradas, pasos, salidas y dónde se acumula el trabajo.",
+     "crossRef": "Conecta con el flujo de Accelerate."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Encuentra el paso limitante",
+     "text": "Y organiza todo alrededor."
+    },
+    {
+     "title": "Revisa temprano",
+     "text": "Donde corregir es barato."
+    },
+    {
+     "title": "Decide la holgura",
+     "text": "Equilibra reservas y riesgo."
+    },
+    {
+     "title": "Dibuja el proceso",
+     "text": "Como línea de producción."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Limitante",
+     "text": "Fija la capacidad de todo."
+    },
+    {
+     "title": "Temprano",
+     "text": "Más barato corregir."
+    },
+    {
+     "title": "Inventario",
+     "text": "Equilibrar costo y riesgo."
+    },
+    {
+     "title": "Producción",
+     "text": "Todo trabajo es un proceso."
+    }
+   ],
+   "keyTerms": [
+    "paso-limitante",
+    "apalancamiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Gestionar la fábrica: indicadores y control",
+   "lede": "Para gestionar un proceso hacen falta indicadores que muestren cómo va. Grove recomienda indicadores que anticipen los problemas, no solo que los registren cuando ya pasaron, y que se combinen en pares para evitar efectos indeseados: medir la cantidad junto con la calidad. También explica la importancia de las pruebas en los puntos adecuados del proceso, de mejorar la productividad con el apalancamiento de las actividades y de buscar las causas de los problemas en el proceso, no en las personas.",
+   "centralIdea": "Los buenos indicadores anticipan los problemas y van en pares que equilibran cantidad y calidad; la productividad mejora trabajando más inteligentemente sobre el proceso.",
+   "simple": [
+    "Si solo mides cuántos tickets cierra tu equipo, cerrarán tickets rápido aunque los problemas vuelvan. Si mides también cuántos se reabren, el equipo cuidará la calidad.",
+    "Un indicador solo invita a hacer trampa; dos se equilibran."
+   ],
+   "rules": [
+    {
+     "label": "Indicadores en pares",
+     "text": "Cada indicador de cantidad debe ir acompañado de uno de calidad que mida el efecto contrario, por ejemplo tickets cerrados y tickets reabiertos, velocidad de entrega y tasa de fallos.",
+     "note": "Evita optimizar un número a costa de otro."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Indicadores que anticipan",
+     "simple": "Los indicadores más útiles son los que avisan de un problema antes de que ocurra, como la tendencia de un inventario o el número de pedidos que entran. Así se puede actuar a tiempo, en lugar de solo registrar el problema después.",
+     "lesson": "Mide lo que avisa antes, no solo lo que registra después.",
+     "life": "Además de contar incidentes, mide señales previas como el aumento de errores o la latencia, que anticipan las caídas.",
+     "crossRef": "Conecta con los flujos de información de Meadows."
+    },
+    {
+     "title": "Pares de indicadores",
+     "simple": "Un indicador aislado lleva a optimizarlo a costa de otras cosas. Combinarlo con su contraparte, por ejemplo cantidad con calidad, evita ese efecto y da una visión equilibrada del desempeño.",
+     "lesson": "Empareja cada indicador con su contrapeso.",
+     "life": "Si mides la velocidad de despliegue, mide también la tasa de fallos. Así nadie gana acelerando a costa de la estabilidad.",
+     "crossRef": "Conecta con las métricas de control de An Elegant Puzzle."
+    },
+    {
+     "title": "Probar en los puntos adecuados",
+     "simple": "Las inspecciones deben ubicarse donde más ayudan: antes del paso limitante, antes de agregar mucho valor y donde los problemas son más probables. Inspeccionar todo es caro; inspeccionar en los puntos correctos es eficiente.",
+     "lesson": "Inspecciona donde más valor aporta detectar problemas.",
+     "life": "Pon las pruebas automáticas más rigurosas antes de los pasos caros, como el despliegue a producción.",
+     "crossRef": "Conecta con el capítulo 1."
+    },
+    {
+     "title": "Productividad por el proceso",
+     "simple": "La productividad no mejora solo trabajando más rápido, sino cambiando la naturaleza del trabajo: eliminando pasos innecesarios, simplificando el proceso y eligiendo actividades de mayor impacto.",
+     "lesson": "Trabajar más inteligentemente supera a trabajar más duro.",
+     "life": "Antes de pedir al equipo que trabaje más horas, busca qué pasos del proceso se pueden eliminar o automatizar.",
+     "crossRef": "Conecta con matar a los héroes de An Elegant Puzzle."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca indicadores anticipados",
+     "text": "Que avisen antes."
+    },
+    {
+     "title": "Empareja indicadores",
+     "text": "Cantidad con calidad."
+    },
+    {
+     "title": "Ubica bien las pruebas",
+     "text": "Antes de los pasos caros."
+    },
+    {
+     "title": "Mejora el proceso",
+     "text": "No pidas solo más esfuerzo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Anticipar",
+     "text": "Medir lo que avisa."
+    },
+    {
+     "title": "Pares",
+     "text": "Un indicador necesita contrapeso."
+    },
+    {
+     "title": "Pruebas",
+     "text": "Donde más ayudan."
+    },
+    {
+     "title": "Proceso",
+     "text": "Más inteligente, no más duro."
+    }
+   ],
+   "keyTerms": [
+    "indicadores-en-pares",
+    "metricas-de-control"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El apalancamiento del gerente",
+   "lede": "La idea central del libro es que el resultado de un gerente es el resultado de su organización y de las organizaciones vecinas que influye. Por eso, el gerente debe dedicar su tiempo a las actividades de mayor apalancamiento: las que multiplican el resultado de muchas personas. Grove describe esas actividades (reunir información, tomar decisiones, empujar a otros, dar el ejemplo), explica cómo aumentar el apalancamiento y propone las reuniones uno a uno como una de las herramientas de más palanca.",
+   "centralIdea": "El resultado de un gerente es el resultado de su equipo y de los equipos que influye, por eso debe dedicar su tiempo a las actividades de mayor apalancamiento.",
+   "simple": [
+    "Una hora que dedicas a resolver un bug suma una hora de trabajo. Una hora que dedicas a explicar al equipo cómo evitar ese tipo de bug puede ahorrar decenas de horas a muchas personas.",
+    "El gerente debe buscar la palanca."
+   ],
+   "rules": [
+    {
+     "label": "Ecuación del resultado del gerente",
+     "text": "Resultado del gerente = resultado de su organización + resultado de las organizaciones vecinas bajo su influencia.",
+     "note": "El trabajo propio del gerente solo cuenta en la medida en que mejora ese resultado."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El resultado es del equipo",
+     "simple": "Un gerente no se mide por lo que hace él mismo, sino por lo que logra su equipo y los equipos que influye. Sus actividades valen en la medida en que aumentan ese resultado.",
+     "lesson": "Tu resultado como líder es el resultado de tu equipo.",
+     "life": "Al final de la semana, no preguntes qué hiciste tú, sino qué logró tu equipo gracias a lo que hiciste.",
+     "crossRef": "Conecta con Staff Engineer: hacer crecer a otros."
+    },
+    {
+     "title": "Actividades de alto apalancamiento",
+     "simple": "Una actividad tiene alto apalancamiento cuando afecta a muchas personas, cuando tiene un efecto duradero o cuando aporta una habilidad o información única en un momento clave. Por ejemplo, entrenar a un equipo, decidir una política o revisar un plan antes de ejecutarlo.",
+     "lesson": "Prioriza lo que multiplica el trabajo de muchos o dura mucho tiempo.",
+     "life": "Escribir una guía que todo el equipo usará tiene más palanca que responder la misma pregunta diez veces.",
+     "crossRef": "Conecta con los puntos de palanca de Meadows."
+    },
+    {
+     "title": "Apalancamiento negativo",
+     "simple": "Algunas acciones del gerente tienen apalancamiento negativo: reducen el resultado de muchas personas, como llegar a una reunión sin preparar, retrasar una decisión que bloquea a otros o intervenir en detalles que el equipo maneja bien.",
+     "lesson": "Algunas acciones del líder reducen el resultado de todos.",
+     "life": "Si tu equipo espera tu aprobación para avanzar, cada día que tardas es apalancamiento negativo. Decide rápido o delega.",
+     "crossRef": "Conecta con el cuello de botella de Staff Engineer."
+    },
+    {
+     "title": "Delegar con seguimiento",
+     "simple": "Delegar es una forma de apalancamiento, pero delegar no es desentenderse: el gerente sigue siendo responsable del resultado. Por eso debe hacer seguimiento, con una intensidad que depende de la experiencia de quien recibe la tarea.",
+     "lesson": "Delegar sin seguimiento es abandonar.",
+     "life": "Cuando delegues un proyecto, acuerda puntos de revisión. Con alguien nuevo, más seguidos; con alguien experto, menos.",
+     "crossRef": "Conecta con la madurez para la tarea del capítulo 11."
+    },
+    {
+     "title": "Reuniones uno a uno",
+     "simple": "La reunión uno a uno entre el gerente y cada persona de su equipo es una herramienta de gran apalancamiento: permite enseñar, recibir información y detectar problemas temprano. La agenda debe ser de la persona, no del gerente.",
+     "lesson": "El uno a uno es tiempo de la otra persona, con mucha palanca.",
+     "life": "Pide a cada persona que traiga los temas a su uno a uno. Tú escucha y pregunta más de lo que hablas.",
+     "crossRef": "Conecta con Radical Candor."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide por el equipo",
+     "text": "Qué logró tu equipo esta semana."
+    },
+    {
+     "title": "Busca la palanca",
+     "text": "Lo que afecta a muchos o dura."
+    },
+    {
+     "title": "Evita frenar a otros",
+     "text": "Decide rápido o delega."
+    },
+    {
+     "title": "Delega con seguimiento",
+     "text": "Según la experiencia."
+    },
+    {
+     "title": "Cuida los uno a uno",
+     "text": "La agenda es de la otra persona."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Equipo",
+     "text": "Tu resultado es el suyo."
+    },
+    {
+     "title": "Palanca",
+     "text": "Multiplica el trabajo de muchos."
+    },
+    {
+     "title": "Negativo",
+     "text": "Algunas acciones restan."
+    },
+    {
+     "title": "Delegar",
+     "text": "Con seguimiento."
+    },
+    {
+     "title": "Uno a uno",
+     "text": "Herramienta de gran palanca."
+    }
+   ],
+   "keyTerms": [
+    "apalancamiento-gerencial",
+    "reuniones-uno-a-uno",
+    "delegacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Las reuniones, el medio del trabajo gerencial",
+   "lede": "Las reuniones tienen mala fama, pero para un gerente son el medio principal de su trabajo: ahí se comparte información y se toman decisiones. Grove distingue dos tipos: las reuniones orientadas a procesos, que ocurren de forma regular para compartir información (uno a uno, reuniones de equipo, revisiones operativas), y las orientadas a misiones, que se convocan para resolver un problema específico. Cada tipo tiene reglas distintas para ser útil.",
+   "centralIdea": "Las reuniones son el medio del trabajo gerencial; las regulares sirven para compartir información y las puntuales para decidir, y cada tipo necesita su propia disciplina.",
+   "simple": [
+    "Una reunión semanal del equipo para revisar el avance es una reunión de proceso. Una reunión convocada para decidir qué hacer con una caída del sistema es una reunión de misión.",
+    "Cada tipo de reunión tiene su propósito."
+   ],
+   "rules": [
+    {
+     "label": "Dos tipos de reunión",
+     "text": "Orientadas a procesos: regulares, para compartir información y conocimiento (uno a uno, reuniones de equipo, revisiones operativas). Orientadas a misiones: puntuales, para resolver un problema o tomar una decisión concreta.",
+     "note": "Las de misión necesitan un objetivo claro y quien la convoca es responsable de su resultado."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Reuniones uno a uno",
+     "simple": "El uno a uno es la reunión de proceso más importante: permite que el gerente y la persona compartan información, detecten problemas y aprendan. Debe ser regular, su frecuencia depende de la experiencia de la persona y su agenda debe venir de ella.",
+     "lesson": "El uno a uno regular detecta problemas antes de que crezcan.",
+     "life": "Pide a cada persona que lleve una lista de temas a su uno a uno y anota los acuerdos.",
+     "crossRef": "Conecta con el capítulo 3."
+    },
+    {
+     "title": "Reuniones de equipo",
+     "simple": "Las reuniones regulares del gerente con todo su equipo permiten compartir información y discutir temas que afectan a varios. El gerente debe moderar y dejar que el equipo hable, no convertirla en un informe unidireccional.",
+     "lesson": "En la reunión de equipo, el gerente modera, no monologa.",
+     "life": "En tu reunión semanal, reserva la mayor parte del tiempo para que el equipo discuta problemas comunes.",
+     "crossRef": "Conecta con Five Dysfunctions."
+    },
+    {
+     "title": "Reuniones de misión",
+     "simple": "Una reunión convocada para decidir algo debe tener un objetivo claro, solo las personas necesarias y alguien responsable de que se llegue a una decisión. Al final, hay que dejar por escrito qué se decidió, quién hace qué y para cuándo.",
+     "lesson": "Una reunión para decidir debe terminar con decisión, responsables y fechas.",
+     "life": "Antes de convocar una reunión, escribe en una línea qué decisión debe salir de ella. Si no puedes, quizás no necesitas la reunión.",
+     "crossRef": "Conecta con el capítulo 5."
+    },
+    {
+     "title": "Menos reuniones, mejores reuniones",
+     "simple": "Demasiadas reuniones indican a menudo un problema de organización: responsabilidades confusas o falta de procesos. El objetivo no es eliminar las reuniones, sino que cada una tenga un propósito claro y se haga bien.",
+     "lesson": "El exceso de reuniones es síntoma de mala organización.",
+     "life": "Si tu calendario está lleno de reuniones de coordinación, revisa si las responsabilidades del equipo están claras.",
+     "crossRef": "Conecta con la carga cognitiva de Team Topologies."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Uno a uno regulares",
+     "text": "Agenda de la otra persona."
+    },
+    {
+     "title": "Modera, no monologues",
+     "text": "En la reunión de equipo."
+    },
+    {
+     "title": "Define la decisión",
+     "text": "Antes de convocar."
+    },
+    {
+     "title": "Deja todo por escrito",
+     "text": "Qué, quién y cuándo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Medio",
+     "text": "Las reuniones son el trabajo del gerente."
+    },
+    {
+     "title": "Proceso",
+     "text": "Para compartir información."
+    },
+    {
+     "title": "Misión",
+     "text": "Para decidir."
+    },
+    {
+     "title": "Síntoma",
+     "text": "Muchas reuniones, mala organización."
+    }
+   ],
+   "keyTerms": [
+    "reuniones-uno-a-uno",
+    "apalancamiento-gerencial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Decisiones, decisiones",
+   "lede": "En las organizaciones de conocimiento, quien tiene la información técnica no siempre es quien tiene la autoridad formal. Grove propone un modelo de decisión en tres etapas: discusión libre, donde todos expresan su opinión; decisión clara, tomada por quien corresponde; y apoyo total de todos, incluso de quienes no estaban de acuerdo. También propone seis preguntas para preparar cualquier decisión y advierte contra el consenso falso y la presión de grupo.",
+   "centralIdea": "Las buenas decisiones siguen tres etapas: discusión libre, decisión clara y apoyo total de todos, aunque no estén de acuerdo.",
+   "simple": [
+    "En una reunión de arquitectura, todos dan su opinión con franqueza. Luego el líder técnico decide. Después, incluso quien prefería otra opción trabaja para que la decisión funcione.",
+    "Discutir, decidir, apoyar."
+   ],
+   "rules": [
+    {
+     "label": "Modelo de decisión en tres etapas",
+     "text": "1) Discusión libre: todos expresan su opinión y se exploran las alternativas. 2) Decisión clara: quien corresponde decide y la comunica. 3) Apoyo total: todos apoyan la decisión, incluso quienes no estaban de acuerdo.",
+     "note": "Si no se llega a consenso, el responsable decide; no hay que esperar acuerdo unánime."
+    },
+    {
+     "label": "Seis preguntas antes de decidir",
+     "text": "¿Qué decisión hay que tomar? ¿Para cuándo? ¿Quién decide? ¿A quién hay que consultar antes? ¿Quién aprueba o veta? ¿A quién hay que informar?",
+     "note": "Responderlas evita confusiones y retrasos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Conocimiento y autoridad",
+     "simple": "En las empresas de tecnología, las personas con más conocimiento técnico suelen estar más abajo en la jerarquía, y las de más autoridad, más arriba. Las buenas decisiones combinan ambos: el conocimiento de los expertos y la perspectiva de quienes tienen la responsabilidad.",
+     "lesson": "Las buenas decisiones combinan conocimiento técnico y autoridad.",
+     "life": "Antes de decidir algo técnico, consulta a quienes conocen el detalle, aunque sean los más nuevos del equipo.",
+     "crossRef": "Conecta con estar en la sala de Staff Engineer."
+    },
+    {
+     "title": "Discusión libre",
+     "simple": "En la primera etapa, todos deben poder expresar su opinión sin miedo, y los de más rango deberían hablar al final para no condicionar a los demás. Una discusión abierta saca a la luz la información y las alternativas.",
+     "lesson": "La discusión abierta saca a la luz la información.",
+     "life": "En las discusiones de equipo, habla al final para que los demás opinen con libertad.",
+     "crossRef": "Conecta con la independencia de Noise."
+    },
+    {
+     "title": "Decisión clara y apoyo total",
+     "simple": "Después de la discusión, alguien debe decidir de forma clara y comunicarlo. Luego, todos deben apoyar la decisión, incluso quienes no estaban de acuerdo. Apoyar no significa estar de acuerdo, significa comprometerse a hacer que funcione.",
+     "lesson": "Apoyar una decisión no exige estar de acuerdo con ella.",
+     "life": "Cuando no estés de acuerdo con una decisión, dilo en la discusión. Una vez tomada, trabaja para que funcione.",
+     "crossRef": "Conecta con el compromiso de Five Dysfunctions."
+    },
+    {
+     "title": "Contra la presión de grupo",
+     "simple": "En los grupos, las personas a menudo esperan a ver qué opinan los demás o el jefe antes de dar la suya, lo que produce consensos falsos. Hay que crear un entorno donde se exprese el desacuerdo con libertad.",
+     "lesson": "El consenso fácil puede esconder desacuerdos.",
+     "life": "Si todos en la reunión están de acuerdo muy rápido, pregunta explícitamente quién ve un riesgo o tiene otra opinión.",
+     "crossRef": "Conecta con las cascadas de Noise."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Consulta a los expertos",
+     "text": "Aunque estén más abajo."
+    },
+    {
+     "title": "Habla al final",
+     "text": "En las discusiones."
+    },
+    {
+     "title": "Decide con claridad",
+     "text": "Y comunícalo."
+    },
+    {
+     "title": "Pide disenso",
+     "text": "Si el acuerdo es muy rápido."
+    },
+    {
+     "title": "Usa las seis preguntas",
+     "text": "Antes de decidir."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Conocimiento",
+     "text": "Combínalo con autoridad."
+    },
+    {
+     "title": "Discusión",
+     "text": "Abierta y sin miedo."
+    },
+    {
+     "title": "Apoyo",
+     "text": "Comprometerse sin estar de acuerdo."
+    },
+    {
+     "title": "Presión",
+     "text": "El consenso fácil engaña."
+    }
+   ],
+   "keyTerms": [
+    "modelo-de-decision-en-tres-etapas",
+    "higiene-de-decisiones"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Planificar: las acciones de hoy para el resultado de mañana",
+   "lede": "Planificar no es predecir el futuro, sino decidir qué hacer hoy para lograr el resultado que se quiere mañana. Grove propone un proceso: estimar la demanda futura, evaluar lo que se puede producir con lo actual, y cerrar la brecha con acciones concretas. También presenta la gestión por objetivos (el origen de los OKR): pocos objetivos que dicen a dónde ir y resultados clave medibles que dicen si se está llegando.",
+   "centralIdea": "Planificar es decidir qué hacer hoy para cerrar la brecha entre lo que se necesitará y lo que se puede producir; los objetivos y resultados clave dan foco y medición.",
+   "simple": [
+    "Si sabes que en seis meses tu equipo tendrá el doble de usuarios, planificar es decidir qué hacer esta semana para estar listo: contratar, automatizar o rediseñar. El plan es lo que haces hoy, no lo que imaginas del futuro.",
+    "El plan se mide por las acciones de hoy."
+   ],
+   "rules": [
+    {
+     "label": "Proceso de planificación",
+     "text": "1) Estimar la demanda o necesidad futura. 2) Evaluar qué se puede lograr con la situación actual. 3) Identificar la brecha. 4) Decidir las acciones de hoy para cerrarla.",
+     "note": "El resultado de la planificación son decisiones de hoy."
+    },
+    {
+     "label": "Objetivos y resultados clave",
+     "text": "Objetivos: pocos, que dicen a dónde quieres llegar. Resultados clave: medibles y verificables, que dicen si te estás acercando.",
+     "note": "Pocos objetivos dan foco; demasiados lo destruyen."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Planificar es actuar hoy",
+     "simple": "El valor de la planificación está en las decisiones que produce para el presente. Un plan que no cambia lo que se hace hoy no sirve. La pregunta clave es qué hay que hacer ahora para resolver el problema de mañana.",
+     "lesson": "Un plan vale por las acciones que provoca hoy.",
+     "life": "Al terminar la planificación trimestral, verifica que cada objetivo tenga acciones concretas para esta semana.",
+     "crossRef": "Conecta con los objetivos próximos de Rumelt."
+    },
+    {
+     "title": "Cerrar la brecha",
+     "simple": "Planificar consiste en comparar lo que se necesitará con lo que se puede producir con la situación actual, y decidir cómo cerrar la diferencia. Sin esa comparación explícita, el plan es una lista de deseos.",
+     "lesson": "El plan nace de la brecha entre lo necesario y lo posible.",
+     "life": "Calcula cuánta capacidad necesitará tu equipo el próximo semestre y cuánta tiene. La diferencia define tu plan de contratación o automatización.",
+     "crossRef": "Conecta con el diagnóstico de Rumelt."
+    },
+    {
+     "title": "Objetivos y resultados clave",
+     "simple": "La gestión por objetivos combina unos pocos objetivos, que dan dirección, con resultados clave medibles, que permiten saber si se avanza. Bien usada, da foco y alinea a la organización. Con demasiados objetivos, se pierde el foco.",
+     "lesson": "Pocos objetivos con resultados medibles dan foco.",
+     "life": "Define no más de tres objetivos para tu equipo este trimestre, cada uno con dos o tres resultados medibles.",
+     "crossRef": "Conecta con las metas de An Elegant Puzzle."
+    },
+    {
+     "title": "El foco requiere decir no",
+     "simple": "Fijar objetivos implica decir no a otras cosas. Una lista de objetivos que incluye todo no da dirección. El valor de la gestión por objetivos está en lo que deja fuera.",
+     "lesson": "Elegir objetivos es elegir qué no hacer.",
+     "life": "Junto a tus objetivos, escribe qué no harás este trimestre. Comunícalo para evitar pedidos fuera de foco.",
+     "crossRef": "Conecta con la estrategia de Rumelt."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Traduce el plan a acciones",
+     "text": "Para esta semana."
+    },
+    {
+     "title": "Calcula la brecha",
+     "text": "Lo necesario frente a lo posible."
+    },
+    {
+     "title": "Pocos objetivos",
+     "text": "Máximo tres, con resultados medibles."
+    },
+    {
+     "title": "Escribe lo que no harás",
+     "text": "Y comunícalo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Hoy",
+     "text": "El plan son acciones presentes."
+    },
+    {
+     "title": "Brecha",
+     "text": "Define el plan."
+    },
+    {
+     "title": "OKR",
+     "text": "Foco medible."
+    },
+    {
+     "title": "No",
+     "text": "Elegir es renunciar."
+    }
+   ],
+   "keyTerms": [
+    "objetivos-y-resultados-clave",
+    "objetivo-proximo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "La inevitabilidad de las organizaciones híbridas",
+   "lede": "Toda organización grande debe elegir entre agrupar a las personas por función, como todos los ingenieros juntos, o por misión, como todos los que trabajan en un producto. Cada opción tiene ventajas: la organización por función aprovecha la especialización y las economías de escala; la organización por misión responde mejor a las necesidades de cada producto. Grove sostiene que la mayoría de las organizaciones terminan siendo híbridas, combinando ambas, y que eso es inevitable.",
+   "centralIdea": "Las organizaciones combinan inevitablemente grupos por función y grupos por misión, porque cada forma resuelve problemas distintos.",
+   "simple": [
+    "Si todos los equipos de producto tienen su propio especialista en bases de datos, responden rápido, pero cada uno reinventa soluciones. Si hay un solo equipo central de bases de datos, se aprovecha la experiencia, pero todos esperan su turno.",
+    "Hay que combinar ambas formas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Organizar por función",
+     "simple": "Agrupar a las personas por su especialidad aprovecha las economías de escala, permite compartir conocimiento y mantener estándares técnicos. Su desventaja es que puede alejar a los especialistas de las necesidades de cada producto y crear colas de espera.",
+     "lesson": "Agrupar por función aprovecha la especialización.",
+     "life": "Un equipo central de seguridad puede mantener estándares altos, pero si todos los equipos esperan su revisión, se vuelve un cuello de botella.",
+     "crossRef": "Conecta con los equipos de subsistema complicado de Team Topologies."
+    },
+    {
+     "title": "Organizar por misión",
+     "simple": "Agrupar a las personas alrededor de un producto o un cliente hace que respondan rápido a sus necesidades y tengan un objetivo común claro. Su desventaja es que se duplican recursos y se pierde la especialización compartida.",
+     "lesson": "Agrupar por misión acelera la respuesta a cada necesidad.",
+     "life": "Un equipo dedicado a un producto con todas las capacidades responde rápido, pero puede reinventar soluciones que otros equipos ya tienen.",
+     "crossRef": "Conecta con los equipos alineados al flujo de Team Topologies."
+    },
+    {
+     "title": "La organización híbrida",
+     "simple": "Como ninguna de las dos formas resuelve todo, las organizaciones grandes combinan ambas: algunos recursos están en equipos de misión y otros en grupos funcionales que los apoyan. La pregunta no es cuál elegir, sino qué poner en cada lado.",
+     "lesson": "La pregunta es qué agrupar por función y qué por misión.",
+     "life": "Decide qué capacidades deben estar dentro de cada equipo de producto y cuáles conviene centralizar como servicio compartido.",
+     "crossRef": "Conecta con los equipos de plataforma."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Identifica lo funcional",
+     "text": "Lo que conviene centralizar."
+    },
+    {
+     "title": "Identifica lo de misión",
+     "text": "Lo que debe estar en cada equipo."
+    },
+    {
+     "title": "Evita cuellos de botella",
+     "text": "En los grupos centrales."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Función",
+     "text": "Especialización y escala."
+    },
+    {
+     "title": "Misión",
+     "text": "Respuesta rápida."
+    },
+    {
+     "title": "Híbrido",
+     "text": "Inevitable."
+    }
+   ],
+   "keyTerms": [
+    "organizacion-hibrida",
+    "tipos-de-equipo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Doble dependencia",
+   "lede": "En una organización híbrida, muchas personas responden a dos jefes: uno por su función y otro por su misión. Esta doble dependencia es incómoda pero inevitable. Grove explica cómo hacerla funcionar: separar claramente qué decide cada jefe, usar órganos de pares, como comités de personas del mismo nivel, para tomar decisiones que afectan a varios grupos, y aceptar que la ambigüedad requiere una cultura de confianza.",
+   "centralIdea": "La doble dependencia es inevitable en organizaciones híbridas y funciona cuando se aclara qué decide cada jefe y existe una cultura de confianza.",
+   "simple": [
+    "Un ingeniero en el equipo de un producto puede depender del líder del producto para las prioridades y del jefe de ingeniería para su desarrollo técnico y su carrera. Funciona si ambos tienen claro qué decide cada uno.",
+    "Dos jefes, responsabilidades claras."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dos jefes",
+     "simple": "En una organización híbrida, una persona puede responder al jefe de su misión en cuanto a qué trabajo hacer y al jefe de su función en cuanto a cómo hacerlo y a su desarrollo profesional. Esta doble línea es incómoda, pero refleja que ambas dimensiones importan.",
+     "lesson": "La doble dependencia refleja que función y misión importan.",
+     "life": "Si tienes personas con dos jefes, acuerda con el otro jefe qué decide cada uno sobre su trabajo y su carrera.",
+     "crossRef": "Conecta con el capítulo 7."
+    },
+    {
+     "title": "Órganos de pares",
+     "simple": "Para decisiones que afectan a varios grupos, Grove recomienda órganos formados por personas del mismo nivel de distintas áreas, que deciden juntos en lugar de escalar cada tema. Así se aprovecha el conocimiento de cada área sin saturar a los superiores.",
+     "lesson": "Los grupos de pares deciden lo que cruza áreas.",
+     "life": "Crea un grupo de líderes técnicos de distintos equipos para decidir los estándares comunes, en lugar de que cada decisión suba a la dirección.",
+     "crossRef": "Conecta con los grupos de decisión de An Elegant Puzzle."
+    },
+    {
+     "title": "La confianza como base",
+     "simple": "La doble dependencia y los órganos de pares solo funcionan si hay una cultura de confianza y valores compartidos, porque siempre habrá ambigüedad sobre quién decide qué. Sin confianza, la ambigüedad se convierte en conflicto.",
+     "lesson": "Las estructuras ambiguas necesitan confianza.",
+     "life": "Invierte en la relación con los líderes con quienes compartes responsabilidad. La confianza resuelve lo que el organigrama no aclara.",
+     "crossRef": "Conecta con Five Dysfunctions."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Acuerda responsabilidades",
+     "text": "Con el otro jefe."
+    },
+    {
+     "title": "Crea órganos de pares",
+     "text": "Para decisiones transversales."
+    },
+    {
+     "title": "Construye confianza",
+     "text": "Con quienes compartes responsabilidad."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Doble",
+     "text": "Función y misión importan."
+    },
+    {
+     "title": "Pares",
+     "text": "Deciden lo transversal."
+    },
+    {
+     "title": "Confianza",
+     "text": "Sostiene la ambigüedad."
+    }
+   ],
+   "keyTerms": [
+    "organizacion-hibrida",
+    "diseno-organizacional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Modos de control",
+   "lede": "Grove describe tres formas de lograr que las personas hagan lo que la organización necesita: los incentivos del mercado, donde cada uno actúa por su propio interés; los procedimientos y reglas formales; y los valores culturales compartidos. Cada modo funciona mejor en ciertas condiciones, según qué tan incierta sea la situación y qué tan alineados estén los intereses. Un buen gerente elige el modo adecuado para cada caso.",
+   "centralIdea": "Las conductas se coordinan por incentivos de mercado, por reglas o por valores compartidos, y el modo adecuado depende de la incertidumbre y de la alineación de intereses.",
+   "simple": [
+    "Para que la gente llegue a tiempo, puedes pagar un bono (mercado), poner una regla con sanciones (procedimiento) o crear un equipo donde todos sienten que llegar tarde es fallarles a los demás (cultura).",
+    "Hay tres formas de coordinar conductas."
+   ],
+   "rules": [
+    {
+     "label": "Tres modos de control",
+     "text": "1) Fuerzas del mercado: incentivos de precio, cuando los intereses son claros y la situación es simple. 2) Procedimientos y reglas: cuando la tarea es repetible y se puede especificar. 3) Valores culturales: cuando la situación es compleja e incierta y hace falta confiar en que las personas actuarán por el bien común.",
+     "note": "Cuanto más compleja e incierta la situación, más importa la cultura."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Incentivos de mercado",
+     "simple": "Cuando los intereses de cada persona están claros y la transacción es simple, los incentivos de precio coordinan bien: cada uno actúa por su interés y el resultado es eficiente. Funcionan mal cuando la situación es compleja o los intereses individuales chocan con los del grupo.",
+     "lesson": "Los incentivos funcionan en situaciones simples con intereses claros.",
+     "life": "Un bono por cerrar tickets funciona si los tickets son simples y comparables; en problemas complejos incentiva atajos.",
+     "crossRef": "Conecta con los incentivos del nivel 7."
+    },
+    {
+     "title": "Reglas y procedimientos",
+     "simple": "Cuando la tarea es repetible y se puede especificar, las reglas coordinan con eficiencia y consistencia. Funcionan mal cuando la situación cambia mucho o las reglas no pueden anticipar todos los casos.",
+     "lesson": "Las reglas funcionan en tareas repetibles y especificables.",
+     "life": "Un procedimiento para desplegar funciona bien porque el despliegue es repetible; para diseñar una arquitectura nueva, una regla rígida estorba.",
+     "crossRef": "Conecta con reglas o estándares de Noise."
+    },
+    {
+     "title": "Valores culturales",
+     "simple": "Cuando la situación es compleja, incierta y los intereses individuales podrían chocar con los del grupo, la mejor coordinación viene de valores compartidos: confiar en que las personas actuarán por el bien común. Construir esa cultura es una tarea central del gerente.",
+     "lesson": "En lo complejo e incierto, coordinan los valores compartidos.",
+     "life": "En un equipo que enfrenta problemas nuevos cada semana, invierte en valores claros (calidad, colaboración, honestidad) más que en reglas detalladas.",
+     "crossRef": "Conecta con la cultura generativa de Accelerate."
+    },
+    {
+     "title": "Elegir el modo",
+     "simple": "El buen gerente elige el modo de control según la situación: incentivos para lo simple, reglas para lo repetible y cultura para lo complejo. Usar el modo equivocado produce resultados malos o costosos.",
+     "lesson": "Elige el modo de control según la situación.",
+     "life": "Revisa cómo coordinas cada actividad de tu equipo y pregunta si el modo encaja con su complejidad.",
+     "crossRef": "Conecta con el diseño de mecanismos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Usa incentivos en lo simple",
+     "text": "Con intereses claros."
+    },
+    {
+     "title": "Usa reglas en lo repetible",
+     "text": "Tareas especificables."
+    },
+    {
+     "title": "Invierte en cultura",
+     "text": "Para lo complejo."
+    },
+    {
+     "title": "Revisa el encaje",
+     "text": "Modo y situación."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Mercado",
+     "text": "Para lo simple."
+    },
+    {
+     "title": "Reglas",
+     "text": "Para lo repetible."
+    },
+    {
+     "title": "Cultura",
+     "text": "Para lo complejo."
+    },
+    {
+     "title": "Elegir",
+     "text": "Según la situación."
+    }
+   ],
+   "keyTerms": [
+    "modos-de-control",
+    "incentivos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "La analogía deportiva",
+   "lede": "Grove compara el trabajo del gerente con el de un entrenador deportivo. Cuando alguien no rinde, hay solo dos razones: no puede o no quiere. La primera se resuelve con entrenamiento; la segunda, con motivación. El gerente debe crear un entorno donde las personas den lo mejor de sí, y la mejor motivación viene de la autorrealización: el deseo de mejorar y alcanzar el máximo potencial, como un atleta que compite consigo mismo.",
+   "centralIdea": "Cuando alguien no rinde es porque no puede o no quiere; el gerente responde con entrenamiento o motivación, y la mejor motivación es el deseo de superarse.",
+   "simple": [
+    "Si un desarrollador no entrega buen código, pregúntate si le falta saber cómo (entrénalo) o si no le importa (motívalo). Las soluciones son distintas.",
+    "Primero diagnostica, después actúa."
+   ],
+   "rules": [
+    {
+     "label": "Dos razones del bajo rendimiento",
+     "text": "1) No puede: le falta capacidad o conocimiento → entrenar. 2) No quiere: le falta motivación → motivar.",
+     "note": "Hay que diagnosticar antes de elegir la respuesta."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "No puede o no quiere",
+     "simple": "El bajo rendimiento tiene solo dos causas: la persona no sabe hacer el trabajo o no está motivada para hacerlo. Confundir una con otra lleva a respuestas inútiles, como presionar a quien en realidad necesita aprender.",
+     "lesson": "Diagnostica si es falta de capacidad o de motivación.",
+     "life": "Antes de una conversación sobre bajo rendimiento, pregúntate: ¿sabe cómo hacerlo? Si no, el problema es de entrenamiento.",
+     "crossRef": "Conecta con el capítulo 15."
+    },
+    {
+     "title": "La jerarquía de necesidades",
+     "simple": "Las personas se motivan por distintas necesidades: seguridad, pertenencia, estima, competencia y autorrealización. Las necesidades satisfechas ya no motivan; las que faltan sí. Por eso lo que motiva a una persona depende de su situación.",
+     "lesson": "Lo que motiva depende de lo que falta.",
+     "life": "A alguien preocupado por su estabilidad laboral no lo motivará un reto técnico; primero hay que atender su seguridad.",
+     "crossRef": "Conecta con la motivación de Radical Candor."
+    },
+    {
+     "title": "Motivación por autorrealización",
+     "simple": "La motivación más poderosa y duradera es la autorrealización: el deseo de mejorar y alcanzar el máximo potencial. Como un atleta que busca superar su propia marca, la persona compite consigo misma y no se agota.",
+     "lesson": "La motivación más fuerte es querer superarse.",
+     "life": "Ayuda a cada persona a fijar metas de crecimiento propias y mide su avance respecto a sí misma, no solo respecto a otros.",
+     "crossRef": "Conecta con la mentalidad de crecimiento."
+    },
+    {
+     "title": "El gerente como entrenador",
+     "simple": "Como un entrenador deportivo, el gerente no juega el partido: prepara al equipo, lo desafía, lo corrige y lo motiva. Un buen entrenador es exigente, pero porque cree en el potencial de su gente.",
+     "lesson": "El gerente prepara y desafía; el equipo juega.",
+     "life": "En lugar de resolver los problemas difíciles tú, acompaña a alguien del equipo a resolverlos y dale retroalimentación.",
+     "crossRef": "Conecta con el apalancamiento del capítulo 3."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diagnostica el bajo rendimiento",
+     "text": "¿No puede o no quiere?"
+    },
+    {
+     "title": "Identifica la necesidad",
+     "text": "Qué le falta a cada persona."
+    },
+    {
+     "title": "Fija metas de crecimiento",
+     "text": "Contra sí mismos."
+    },
+    {
+     "title": "Actúa como entrenador",
+     "text": "Prepara, no juegues."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Diagnóstico",
+     "text": "Capacidad o motivación."
+    },
+    {
+     "title": "Necesidades",
+     "text": "Motiva lo que falta."
+    },
+    {
+     "title": "Superación",
+     "text": "La motivación más fuerte."
+    },
+    {
+     "title": "Entrenador",
+     "text": "El equipo juega."
+    }
+   ],
+   "keyTerms": [
+    "autorrealizacion",
+    "apalancamiento-gerencial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Madurez para la tarea",
+   "lede": "No hay un estilo de gestión mejor para todos. Grove propone ajustar el estilo a la madurez para la tarea de cada persona: su experiencia y disposición para una tarea específica. Con baja madurez, el gerente debe ser estructurado y dar instrucciones claras; con madurez media, debe centrarse en la comunicación y el apoyo; con alta madurez, debe delegar y limitarse a fijar objetivos y hacer seguimiento.",
+   "centralIdea": "El estilo de gestión debe ajustarse a la madurez de cada persona para cada tarea: más estructura con poca experiencia, más apoyo con experiencia media y más delegación con mucha.",
+   "simple": [
+    "A un desarrollador nuevo que hace su primer despliegue le das instrucciones paso a paso. A uno con años de experiencia le dices qué hay que lograr y lo dejas hacer.",
+    "El estilo depende de la persona y de la tarea."
+   ],
+   "rules": [
+    {
+     "label": "Estilo según madurez para la tarea",
+     "text": "Baja madurez: estilo estructurado, decir qué, cuándo y cómo hacer. Madurez media: estilo centrado en la persona, comunicación de ida y vuelta, apoyo y razonamiento compartido. Alta madurez: estilo mínimo, acordar objetivos y hacer seguimiento.",
+     "note": "La madurez es por tarea, no por persona en general."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Madurez para la tarea",
+     "simple": "La madurez para la tarea combina la experiencia, la capacidad y la disposición de una persona para una tarea concreta. Una misma persona puede tener alta madurez en una tarea y baja en otra, por ejemplo programar frente a negociar con clientes.",
+     "lesson": "La madurez es por tarea, no general.",
+     "life": "Tu mejor programador puede necesitar mucha guía la primera vez que lidere una reunión con un cliente.",
+     "crossRef": "Conecta con la delegación con seguimiento del capítulo 3."
+    },
+    {
+     "title": "Estructura para los nuevos",
+     "simple": "Cuando alguien tiene poca experiencia en una tarea, necesita instrucciones claras sobre qué hacer, cómo y cuándo. Darle demasiada libertad lo deja perdido y aumenta los errores.",
+     "lesson": "Con poca experiencia, más estructura.",
+     "life": "Para alguien nuevo, prepara una lista de pasos y revisa su trabajo con frecuencia al principio.",
+     "crossRef": "Conecta con la incorporación de An Elegant Puzzle."
+    },
+    {
+     "title": "Apoyo en la etapa media",
+     "simple": "Cuando alguien ya tiene algo de experiencia, conviene pasar de dar instrucciones a conversar: explicar el razonamiento, escuchar sus ideas y apoyar sus decisiones. Así desarrolla su criterio.",
+     "lesson": "Con experiencia media, conversa y apoya.",
+     "life": "Con un desarrollador intermedio, en lugar de decirle cómo resolver un problema, pregúntale cómo lo resolvería y discute su enfoque.",
+     "crossRef": "Conecta con el coaching."
+    },
+    {
+     "title": "Delegación para los expertos",
+     "simple": "Con alta madurez, el gerente acuerda objetivos y hace seguimiento, pero deja la forma de lograrlos a la persona. Intervenir demasiado con alguien experto lo desmotiva y desperdicia su capacidad.",
+     "lesson": "Con los expertos, acuerda el qué y deja el cómo.",
+     "life": "Con tus seniors, acuerda resultados y fechas, y revisa en puntos acordados en lugar de supervisar el día a día.",
+     "crossRef": "Conecta con la autonomía de Accelerate."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Evalúa la madurez por tarea",
+     "text": "No en general."
+    },
+    {
+     "title": "Da estructura a los nuevos",
+     "text": "Pasos claros y revisión."
+    },
+    {
+     "title": "Conversa en la etapa media",
+     "text": "Desarrolla su criterio."
+    },
+    {
+     "title": "Delega con los expertos",
+     "text": "Acuerda el qué."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tarea",
+     "text": "La madurez es por tarea."
+    },
+    {
+     "title": "Estructura",
+     "text": "Para quien empieza."
+    },
+    {
+     "title": "Apoyo",
+     "text": "Para quien avanza."
+    },
+    {
+     "title": "Delegación",
+     "text": "Para quien domina."
+    }
+   ],
+   "keyTerms": [
+    "madurez-para-la-tarea",
+    "delegacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Evaluación del desempeño: el gerente como juez",
+   "lede": "La evaluación del desempeño es una de las responsabilidades más importantes y difíciles del gerente. Su propósito principal es mejorar el desempeño futuro de la persona. Grove explica cómo evaluar: separar los resultados de la actividad, considerar los resultados a largo plazo, y preparar y entregar la evaluación con cuidado, adaptando el enfoque según la persona acepte o no los problemas señalados.",
+   "centralIdea": "La evaluación del desempeño existe para mejorar el desempeño futuro, y requiere evaluar resultados, preparar bien el mensaje y adaptarlo a cómo lo recibe la persona.",
+   "simple": [
+    "Una evaluación que solo dice «buen año» no ayuda a nadie. Una que dice «tus entregas fueron excelentes, pero tus documentos de diseño no son claros, y esto es lo que esperamos el próximo año» sí cambia el futuro.",
+    "La evaluación mira hacia adelante."
+   ],
+   "rules": [
+    {
+     "label": "Entregar una evaluación difícil",
+     "text": "1) Nivel uno: la persona niega el problema → presentar hechos hasta que lo reconozca. 2) Nivel dos: lo reconoce pero no asume responsabilidad → mostrar su parte. 3) Nivel tres: asume responsabilidad → acordar un plan de mejora.",
+     "note": "El objetivo es llegar al compromiso con un plan."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El propósito es mejorar",
+     "simple": "La evaluación del desempeño no es un juicio sobre el pasado sino una herramienta para mejorar el desempeño futuro. Debe identificar qué se necesita para mejorar y comprometer a la persona con un plan.",
+     "lesson": "La evaluación existe para mejorar el futuro.",
+     "life": "Termina cada evaluación con dos o tres acciones concretas que la persona hará el próximo período.",
+     "crossRef": "Conecta con Radical Candor."
+    },
+    {
+     "title": "Resultados, no actividad",
+     "simple": "Hay que evaluar los resultados que la persona logró, no solo la actividad o el esfuerzo. También hay que considerar los resultados a largo plazo, como el desarrollo del equipo, no solo los inmediatos.",
+     "lesson": "Evalúa resultados, incluidos los de largo plazo.",
+     "life": "Al evaluar a un líder técnico, considera no solo lo que entregó, sino cuánto creció su equipo.",
+     "crossRef": "Conecta con el apalancamiento del capítulo 3."
+    },
+    {
+     "title": "Preparar el mensaje",
+     "simple": "Una buena evaluación se prepara con tiempo: reunir hechos, elegir los pocos mensajes clave y pensar cómo los recibirá la persona. Intentar decir todo diluye lo importante.",
+     "lesson": "Pocos mensajes claros pesan más que muchos.",
+     "life": "Antes de una evaluación, escribe los tres mensajes más importantes y los hechos que los respaldan.",
+     "crossRef": "Conecta con Crucial Conversations."
+    },
+    {
+     "title": "Evaluar a los mejores",
+     "simple": "Los gerentes suelen dedicar más atención a quienes rinden poco, pero las personas de alto rendimiento también necesitan retroalimentación para seguir creciendo. Invertir en los mejores suele dar más resultado.",
+     "lesson": "Los mejores también necesitan guía para crecer.",
+     "life": "No te limites a decirle «sigue así» a tu mejor ingeniero. Ayúdale a identificar su siguiente paso de crecimiento.",
+     "crossRef": "Conecta con el capítulo 14."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Termina con acciones",
+     "text": "Dos o tres para el próximo período."
+    },
+    {
+     "title": "Evalúa resultados",
+     "text": "Incluido el crecimiento del equipo."
+    },
+    {
+     "title": "Prepara tres mensajes",
+     "text": "Con hechos."
+    },
+    {
+     "title": "Invierte en los mejores",
+     "text": "También necesitan guía."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Futuro",
+     "text": "Evaluar para mejorar."
+    },
+    {
+     "title": "Resultados",
+     "text": "No solo actividad."
+    },
+    {
+     "title": "Mensaje",
+     "text": "Pocos y claros."
+    },
+    {
+     "title": "Mejores",
+     "text": "También crecen."
+    }
+   ],
+   "keyTerms": [
+    "retroalimentacion",
+    "calibracion-de-desempeno"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "Dos tareas difíciles: entrevistar y retener",
+   "lede": "Grove aborda dos tareas que los gerentes hacen mal con frecuencia. La primera es entrevistar: el objetivo es evaluar la capacidad del candidato, y para eso hay que dejar que el candidato hable de lo que ha hecho, preguntar por detalles concretos y controlar la entrevista. La segunda es retener a un empleado valioso que anuncia que se va: hay que reaccionar de inmediato, escuchar sus razones y mostrar con acciones que la organización lo valora.",
+   "centralIdea": "Entrevistar bien exige que el candidato hable de lo concreto, y retener a alguien que se va exige reaccionar rápido y con hechos.",
+   "simple": [
+    "En una entrevista, si hablas tú más que el candidato, no aprendes nada de él. Y si tu mejor ingeniero te dice que se va, posponer la conversación hasta la semana siguiente casi garantiza que se irá.",
+    "Escuchar y reaccionar a tiempo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Que el candidato hable",
+     "simple": "En una entrevista, el candidato debe hablar la mayor parte del tiempo. El entrevistador guía con preguntas, pide detalles de lo que el candidato hizo realmente y controla que la conversación se centre en lo que se necesita evaluar.",
+     "lesson": "En la entrevista, el candidato debe hablar más que tú.",
+     "life": "Pide al candidato que describa en detalle un proyecto difícil que lideró: qué hizo él, qué decidió y qué resultó.",
+     "crossRef": "Conecta con la entrevista estructurada de Noise."
+    },
+    {
+     "title": "Preguntas por lo concreto",
+     "simple": "Las preguntas más útiles piden ejemplos concretos de situaciones pasadas, no opiniones sobre situaciones hipotéticas. Lo que una persona hizo dice más de lo que hará que lo que dice que haría.",
+     "lesson": "Lo que alguien hizo predice mejor que lo que dice que haría.",
+     "life": "En lugar de preguntar «¿cómo manejarías un conflicto?», pregunta «cuéntame de un conflicto que manejaste».",
+     "crossRef": "Conecta con las historias de impacto de Staff Engineer."
+    },
+    {
+     "title": "Reaccionar ante una renuncia",
+     "simple": "Cuando un empleado valioso anuncia que se va, el gerente debe dejar todo y conversar con él de inmediato. Posponer la conversación comunica que no es importante. Hay que escuchar sus razones sin discutir.",
+     "lesson": "Ante una renuncia valiosa, reacciona de inmediato.",
+     "life": "Si alguien clave te dice que se va, cancela tu siguiente reunión y escucha sus razones en ese momento.",
+     "crossRef": "Conecta con la retención de An Elegant Puzzle."
+    },
+    {
+     "title": "Mostrar el valor con hechos",
+     "simple": "Para retener a alguien, no bastan las palabras: hay que mostrar con acciones concretas que la organización lo valora, por ejemplo cambiando su rol, resolviendo lo que lo hizo querer irse o involucrando a la dirección.",
+     "lesson": "Se retiene con hechos, no con palabras.",
+     "life": "Si alguien se va por falta de crecimiento, ofrécele un cambio concreto de responsabilidades, no solo una promesa.",
+     "crossRef": "Conecta con la autorrealización del capítulo 10."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Deja hablar al candidato",
+     "text": "Tú guías con preguntas."
+    },
+    {
+     "title": "Pide ejemplos concretos",
+     "text": "Situaciones reales."
+    },
+    {
+     "title": "Reacciona ya",
+     "text": "Ante una renuncia valiosa."
+    },
+    {
+     "title": "Retén con hechos",
+     "text": "Cambios concretos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Escuchar",
+     "text": "El candidato habla."
+    },
+    {
+     "title": "Concreto",
+     "text": "El pasado predice."
+    },
+    {
+     "title": "Urgencia",
+     "text": "Reaccionar de inmediato."
+    },
+    {
+     "title": "Hechos",
+     "text": "Retener con acciones."
+    }
+   ],
+   "keyTerms": [
+    "retroalimentacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 14,
+   "title": "La compensación como retroalimentación",
+   "lede": "La compensación no es solo un pago: es una forma de retroalimentación que comunica qué valora la organización. Grove recomienda vincular una parte de la compensación al desempeño, distinguir claramente entre quienes rinden más y menos, y evitar el «principio de Peter», que asciende a las personas hasta que llegan a un puesto donde ya no rinden. Los ascensos y aumentos deben reflejar el desempeño real.",
+   "centralIdea": "La compensación es retroalimentación: debe reflejar el desempeño real y distinguir a quienes rinden más, y los ascensos no deben llevar a nadie a un puesto donde deje de rendir.",
+   "simple": [
+    "Si todos reciben el mismo aumento sin importar su desempeño, el mensaje es que el esfuerzo no importa. Si el aumento refleja los resultados, el equipo entiende qué se valora.",
+    "Lo que pagas comunica lo que valoras."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La compensación comunica",
+     "simple": "Cómo se reparte la compensación comunica a todos qué valora la organización. Un sistema que paga igual a todos, o que premia la antigüedad sobre el desempeño, envía un mensaje que desmotiva a los mejores.",
+     "lesson": "Lo que pagas dice lo que valoras.",
+     "life": "Revisa si los aumentos de tu equipo reflejan el desempeño o solo la antigüedad.",
+     "crossRef": "Conecta con los incentivos del nivel 7."
+    },
+    {
+     "title": "Vincular al desempeño",
+     "simple": "Una parte de la compensación debe depender del desempeño, de modo que quienes rinden más reciban más. Esto requiere evaluaciones confiables, porque pagar según evaluaciones ruidosas es injusto.",
+     "lesson": "Paga según el desempeño, con evaluaciones confiables.",
+     "life": "Antes de vincular bonos al desempeño, asegúrate de que las evaluaciones estén calibradas entre líderes.",
+     "crossRef": "Conecta con las evaluaciones de desempeño de Noise."
+    },
+    {
+     "title": "El principio de Peter",
+     "simple": "El principio de Peter dice que, si se asciende a las personas cada vez que rinden bien, terminan en un puesto donde ya no rinden. Para evitarlo, los ascensos deben basarse en la capacidad para el nuevo rol, y conviene que existan formas de crecer sin cambiar de rol.",
+     "lesson": "Ascender por el buen desempeño en el rol actual puede llevar al fracaso en el siguiente.",
+     "life": "No asciendas al mejor programador a gerente solo porque programa bien. Evalúa si tiene capacidad para gestionar, o ofrécele crecer en el camino técnico.",
+     "crossRef": "Conecta con Staff Engineer."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa el mensaje de los aumentos",
+     "text": "¿Desempeño o antigüedad?"
+    },
+    {
+     "title": "Calibra antes de pagar",
+     "text": "Evaluaciones confiables."
+    },
+    {
+     "title": "Evita el principio de Peter",
+     "text": "Asciende por capacidad para el nuevo rol."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Mensaje",
+     "text": "Pagar comunica."
+    },
+    {
+     "title": "Desempeño",
+     "text": "Vincular con confiabilidad."
+    },
+    {
+     "title": "Peter",
+     "text": "Cuidado al ascender."
+    }
+   ],
+   "keyTerms": [
+    "principio-de-peter",
+    "incentivos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 15,
+   "title": "Por qué entrenar es trabajo del jefe",
+   "lede": "Grove sostiene que el entrenamiento es una de las actividades de mayor apalancamiento de un gerente y que debe hacerlo el propio gerente, no delegarlo a otros. Un gerente que dedica algunas horas a preparar y dar un curso puede mejorar el desempeño de muchas personas durante años. El entrenamiento debe ser continuo, relacionado con las prácticas reales de la organización y dado por quienes conocen el trabajo.",
+   "centralIdea": "Entrenar es una de las actividades de mayor apalancamiento del gerente, y debe hacerlo él mismo, de forma continua y conectada con el trabajo real.",
+   "simple": [
+    "Si dedicas diez horas a preparar y dar un taller sobre buenas prácticas de código a tu equipo de ocho personas, y eso mejora su trabajo un poco durante el año, el retorno de esas diez horas es enorme.",
+    "Entrenar multiplica tu tiempo."
+   ],
+   "rules": [
+    {
+     "label": "Dos razones para que el gerente entrene",
+     "text": "1) Tiene mucho apalancamiento: pocas horas de preparación mejoran el trabajo de muchas personas por mucho tiempo. 2) Nadie conoce mejor que el gerente lo que su equipo necesita aprender.",
+     "note": "El entrenamiento debe ser continuo, no un evento aislado."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Entrenar tiene mucha palanca",
+     "simple": "Unas pocas horas de preparación y enseñanza pueden mejorar el desempeño de muchas personas durante mucho tiempo. Pocas actividades de un gerente tienen un retorno tan alto.",
+     "lesson": "Entrenar es una de las actividades de mayor retorno.",
+     "life": "Dedica algunas horas al trimestre a preparar y dar una sesión de formación a tu equipo sobre algo que domines.",
+     "crossRef": "Conecta con el apalancamiento del capítulo 3."
+    },
+    {
+     "title": "El jefe debe entrenar",
+     "simple": "El entrenamiento no debe delegarse por completo a especialistas externos. El gerente conoce lo que su equipo necesita, sirve de modelo y, al enseñar, comunica que el aprendizaje es importante.",
+     "lesson": "El gerente es quien mejor sabe qué debe aprender su equipo.",
+     "life": "En lugar de enviar a tu equipo solo a cursos externos, enséñales tú las prácticas específicas de tu organización.",
+     "crossRef": "Conecta con las comunidades de aprendizaje de An Elegant Puzzle."
+    },
+    {
+     "title": "Conectar con el trabajo real",
+     "simple": "El entrenamiento eficaz enseña las prácticas reales de la organización, no teorías genéricas. Debe responder a lo que las personas necesitan hacer en su trabajo.",
+     "lesson": "Enseña lo que el equipo usa de verdad.",
+     "life": "Basa tus sesiones de formación en problemas reales que el equipo ha enfrentado, como incidentes o revisiones difíciles.",
+     "crossRef": "Conecta con la madurez para la tarea."
+    },
+    {
+     "title": "Formación continua",
+     "simple": "El entrenamiento no es un evento único al entrar a la empresa, sino un proceso continuo. Las habilidades necesarias cambian, y el equipo debe seguir aprendiendo.",
+     "lesson": "El aprendizaje es continuo, no un evento.",
+     "life": "Crea un espacio fijo de aprendizaje en el calendario del equipo, como una sesión mensual de formación interna.",
+     "crossRef": "Conecta con el liderazgo de Accelerate."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Entrena cada trimestre",
+     "text": "Prepara una sesión."
+    },
+    {
+     "title": "Enseña tú",
+     "text": "Las prácticas de tu organización."
+    },
+    {
+     "title": "Usa casos reales",
+     "text": "Problemas que vivió el equipo."
+    },
+    {
+     "title": "Hazlo continuo",
+     "text": "Espacio fijo de aprendizaje."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Palanca",
+     "text": "Pocas horas, mucho impacto."
+    },
+    {
+     "title": "Jefe",
+     "text": "Quien mejor sabe qué enseñar."
+    },
+    {
+     "title": "Real",
+     "text": "Lo que se usa de verdad."
+    },
+    {
+     "title": "Continuo",
+     "text": "Nunca termina."
+    }
+   ],
+   "keyTerms": [
+    "apalancamiento-gerencial",
+    "madurez-para-la-tarea"
+   ],
+   "exercises": []
+  }
+ ]
+}

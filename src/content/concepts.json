@@ -24,6 +24,12 @@
   "definition": "Forma de razonar que compara con la última unidad o la peor alternativa todavía en uso; el valor de lo escaso se mide por su diferencia con esa alternativa marginal."
  },
  {
+  "slug": "apalancamiento-gerencial",
+  "term": "Apalancamiento gerencial",
+  "english": "Managerial leverage",
+  "definition": "Grado en que una actividad del gerente aumenta el resultado de su organización; es alto cuando afecta a muchas personas, tiene efecto duradero o aporta algo único en un momento clave."
+ },
+ {
   "slug": "arquetipos-staff",
   "term": "Arquetipos de Staff engineer",
   "english": "Staff engineer archetypes",
@@ -58,6 +64,12 @@
   "term": "Autoorganización",
   "english": "Self-organization",
   "definition": "Capacidad de un sistema de aprender, diversificarse y hacer su propia estructura más compleja sin un diseño externo."
+ },
+ {
+  "slug": "autorrealizacion",
+  "term": "Autorrealización",
+  "english": "Self-actualization",
+  "definition": "Motivación de mejorar y alcanzar el máximo potencial propio; según Grove, es la fuente de motivación más poderosa y duradera, porque la persona compite consigo misma."
  },
  {
   "slug": "autoseleccion",
@@ -366,6 +378,12 @@
   "definition": "Cobro igual al daño que una actividad causa a terceros, para que quien decide considere el costo completo y reduzca la actividad hasta el nivel conveniente para todos."
  },
  {
+  "slug": "indicadores-en-pares",
+  "term": "Indicadores en pares",
+  "english": "Paired indicators",
+  "definition": "Práctica de acompañar cada indicador con otro que mida su efecto contrario, como cantidad y calidad, para evitar que se optimice uno a costa del otro."
+ },
+ {
   "slug": "instituciones",
   "term": "Instituciones",
   "english": "Institutions",
@@ -456,6 +474,12 @@
   "definition": "Tendencia del Sistema 1 a construir la historia más coherente con la información disponible sin considerar la que falta; la confianza depende de la coherencia, no de la cantidad de evidencia."
  },
  {
+  "slug": "madurez-para-la-tarea",
+  "term": "Madurez para la tarea",
+  "english": "Task-relevant maturity",
+  "definition": "Combinación de experiencia, capacidad y disposición de una persona para una tarea concreta; según Grove, determina el estilo de gestión adecuado: estructurado, de apoyo o de delegación."
+ },
+ {
   "slug": "mecanismo-de-primera-opcion",
   "term": "Mecanismo de primera opción",
   "english": "Immediate acceptance mechanism",
@@ -498,6 +522,18 @@
   "definition": "Proceso de mover a todos los equipos de un sistema viejo a uno nuevo; según Larson, es la única forma escalable de pagar la deuda técnica y solo aporta valor cuando se completa y se retira el sistema viejo."
  },
  {
+  "slug": "modelo-de-decision-en-tres-etapas",
+  "term": "Modelo de decisión en tres etapas",
+  "english": "Three-stage decision-making model",
+  "definition": "Proceso de Grove para decidir en grupo: discusión libre donde todos opinan, decisión clara tomada por el responsable y apoyo total de todos, incluso de quienes no estaban de acuerdo."
+ },
+ {
+  "slug": "modos-de-control",
+  "term": "Modos de control",
+  "english": "Modes of control",
+  "definition": "Tres formas de coordinar conductas en una organización según Grove: incentivos de mercado (situaciones simples), reglas y procedimientos (tareas repetibles) y valores culturales compartidos (situaciones complejas e inciertas)."
+ },
+ {
   "slug": "modos-de-interaccion",
   "term": "Modos de interacción entre equipos",
   "english": "Team interaction modes",
@@ -510,10 +546,22 @@
   "definition": "Técnica de promediar dos o más juicios independientes de una misma persona hechos en momentos distintos; el promedio suele ser más preciso que cada juicio por separado."
  },
  {
+  "slug": "objetivos-y-resultados-clave",
+  "term": "Objetivos y resultados clave (OKR)",
+  "english": "Objectives and key results",
+  "definition": "Sistema de gestión por objetivos que combina unos pocos objetivos que dan dirección con resultados clave medibles que indican si se está avanzando."
+ },
+ {
   "slug": "oferta-explosiva",
   "term": "Oferta explosiva",
   "english": "Exploding offer",
   "definition": "Oferta que vence en muy poco tiempo para que quien la recibe no pueda comparar con otras opciones antes de decidir."
+ },
+ {
+  "slug": "organizacion-hibrida",
+  "term": "Organización híbrida",
+  "english": "Hybrid organization",
+  "definition": "Estructura que combina grupos organizados por función (especialidad) y grupos organizados por misión (producto o cliente), porque cada forma resuelve problemas distintos."
  },
  {
   "slug": "paradoja-de-braess",
@@ -526,6 +574,12 @@
   "term": "Paseo aleatorio",
   "english": "Random walk",
   "definition": "Patrón de los precios en un mercado eficiente: como toda la información conocida ya está en el precio, solo cambia con noticias nuevas e impredecibles, por lo que sus movimientos parecen al azar."
+ },
+ {
+  "slug": "paso-limitante",
+  "term": "Paso limitante",
+  "english": "Limiting step",
+  "definition": "Etapa de un proceso que fija la capacidad del conjunto por ser la más lenta o difícil; el proceso debe organizarse alrededor de ella, porque mejorar otras etapas no aumenta el resultado."
  },
  {
   "slug": "patrocinio",
@@ -604,6 +658,12 @@
   "term": "Priming (preactivación)",
   "english": "Priming",
   "definition": "Efecto por el que la exposición a una palabra, imagen o idea activa asociaciones que influyen en percepciones y acciones posteriores sin que la persona lo note."
+ },
+ {
+  "slug": "principio-de-peter",
+  "term": "Principio de Peter",
+  "english": "Peter principle",
+  "definition": "Tendencia a ascender a las personas cada vez que rinden bien, hasta que llegan a un puesto donde ya no rinden; se evita ascendiendo según la capacidad para el nuevo rol."
  },
  {
   "slug": "problema-de-exposicion",
