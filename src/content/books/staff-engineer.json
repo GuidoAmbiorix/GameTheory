@@ -1,0 +1,1990 @@
+{
+ "title": "Staff Engineer",
+ "titleEs": "Staff Engineer: liderazgo más allá de la gerencia",
+ "author": "Will Larson",
+ "year": 2021,
+ "level": 9,
+ "order": 30,
+ "intro": "Larson describe el camino técnico de liderazgo sin gente a cargo: los arquetipos de staff engineer, qué hacen en el día a día, cómo trabajan en lo que importa, cómo escriben estrategia técnica, cómo ganan influencia y cómo llegan al rol.",
+ "whyItMatters": "Es el mapa directo de tu meta. Explica qué se espera de un líder técnico y cómo se gana influencia sin autoridad formal, que es un juego de reputación y coaliciones.",
+ "slug": "staff-engineer",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Prefacio: liderazgo más allá de la gerencia",
+   "lede": "Durante años, la única forma de crecer en tecnología fue pasar a la gerencia. Hoy muchas empresas tienen un camino técnico paralelo con roles Staff-plus: Staff, Principal, Distinguished. Pero esos roles suelen estar mal definidos y cada empresa los interpreta distinto. Larson reúne su experiencia y la de muchos ingenieros en esos roles para explicar qué hacen, cómo trabajan, cómo se obtiene el título en la empresa actual y cuándo conviene cambiar de empresa para conseguirlo.",
+   "centralIdea": "El camino técnico de liderazgo existe, pero está mal definido; este libro explica qué es, cómo se ejerce y cómo se llega a él.",
+   "simple": [
+    "En muchas empresas, el ingeniero senior que quiere seguir creciendo siente que solo puede hacerlo volviéndose gerente. El rol Staff ofrece otra opción: liderar desde lo técnico, sin gente a cargo.",
+    "El libro es un mapa para ese camino."
+   ],
+   "rules": [
+    {
+     "label": "Partes del libro",
+     "text": "1) Panorama del rol. 2) Cómo operar como Staff. 3) Cómo obtener el título en tu empresa. 4) Cómo cambiar de empresa para obtenerlo.",
+     "note": "Se puede leer en orden o saltar a la parte que más interese."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Un camino paralelo a la gerencia",
+     "simple": "Los roles Staff-plus permiten crecer en responsabilidad e impacto sin gestionar personas. Su alcance es comparable al de la gerencia, pero el trabajo se centra en la dirección técnica, la calidad y el crecimiento de otros ingenieros.",
+     "lesson": "Se puede liderar sin gente a cargo.",
+     "life": "Si te gusta lo técnico pero quieres más impacto, el camino Staff es una alternativa real a la gerencia.",
+     "crossRef": "Conecta con The Manager's Path."
+    },
+    {
+     "title": "Roles mal definidos",
+     "simple": "Cada empresa define los roles Staff de forma distinta, y muchas escaleras de carrera usan un solo nombre para trabajos muy diferentes. Por eso es difícil saber qué se espera y cómo llegar.",
+     "lesson": "El mismo título puede significar trabajos distintos.",
+     "life": "Pregunta en tu empresa qué hace concretamente un Staff, no solo qué dice la escalera de carrera.",
+     "crossRef": "Conecta con los arquetipos del capítulo 1."
+    },
+    {
+     "title": "Tomar lo que sirva",
+     "simple": "Como cada empresa es distinta, no todo lo del libro aplicará a cada caso. La recomendación es tomar lo que resuene con la propia realidad y descartar el resto.",
+     "lesson": "Adapta los consejos a tu contexto.",
+     "life": "Usa el libro como referencia, no como receta; contrasta cada idea con cómo funciona tu empresa.",
+     "crossRef": "Conecta con la estrategia como hipótesis."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Considera el camino técnico",
+     "text": "No solo la gerencia permite crecer."
+    },
+    {
+     "title": "Averigua qué significa el rol",
+     "text": "En tu empresa concreta."
+    },
+    {
+     "title": "Adapta los consejos",
+     "text": "A tu contexto."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Paralelo",
+     "text": "Se lidera sin gente a cargo."
+    },
+    {
+     "title": "Definición",
+     "text": "Cada empresa entiende el rol distinto."
+    },
+    {
+     "title": "Contexto",
+     "text": "Toma lo que sirva."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "Arquetipos de Staff engineer",
+   "lede": "Las escaleras de carrera suelen describir un solo conjunto de expectativas para los Staff engineers, pero en la práctica hay cuatro tipos de rol muy distintos. El Tech Lead guía el enfoque y la ejecución de un equipo. El Arquitecto es responsable de un dominio técnico importante. El Solucionador se mete en problemas difíciles hasta resolverlos. La Mano Derecha amplía la atención de un ejecutivo en organizaciones grandes. Cada arquetipo aparece en distintas etapas de las empresas y requiere distintas habilidades.",
+   "centralIdea": "Hay cuatro arquetipos de Staff engineer (Tech Lead, Arquitecto, Solucionador y Mano Derecha), y elegir el que te encaja depende del trabajo que te da energía y de lo que tu empresa necesita.",
+   "simple": [
+    "Un Staff que lidera el día a día técnico de un equipo hace un trabajo muy distinto de uno que va de incendio en incendio resolviendo los problemas más difíciles de la empresa. Ambos tienen el mismo título.",
+    "Conocer los arquetipos aclara qué camino quieres."
+   ],
+   "rules": [
+    {
+     "label": "Los cuatro arquetipos",
+     "text": "Tech Lead: guía el enfoque y la ejecución de un equipo o grupo de equipos. Arquitecto: responsable de la dirección y calidad de un dominio técnico central. Solucionador: se mete a fondo en problemas críticos hasta resolverlos. Mano Derecha: extiende la atención y autoridad de un ejecutivo en organizaciones grandes.",
+     "note": "El Tech Lead es el más común y el más accesible como primer rol Staff."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Tech Lead",
+     "simple": "El Tech Lead guía a un equipo en su enfoque técnico y su ejecución: define el alcance de tareas complejas, coordina al equipo, lo desbloquea y mantiene las relaciones con otros equipos. Programa menos que antes y delega lo más complejo para que el equipo crezca.",
+     "lesson": "El Tech Lead multiplica al equipo en lugar de hacer todo él.",
+     "life": "Si eres el más fuerte técnicamente del equipo, delegar el proyecto difícil a otro y acompañarlo es más impacto que hacerlo tú.",
+     "crossRef": "Conecta con la delegación de High Output Management."
+    },
+    {
+     "title": "Arquitecto",
+     "simple": "El Arquitecto es responsable de un dominio técnico complejo y central para la empresa, como la estrategia de datos o la plataforma de interfaz. Los buenos arquitectos no diseñan aislados: conocen a fondo las necesidades del negocio, de los usuarios y las restricciones técnicas, y ganan autoridad con buen juicio sostenido.",
+     "lesson": "El buen arquitecto se gana la autoridad con juicio, no con el título.",
+     "life": "Si aspiras a ser arquitecto de un dominio, invierte en entender el negocio y a los usuarios de ese dominio, no solo la tecnología.",
+     "crossRef": "Conecta con la reputación como activo."
+    },
+    {
+     "title": "Solucionador",
+     "simple": "El Solucionador es un agente de confianza al que la organización envía a los problemas difíciles que no tienen un camino claro o tienen mucho riesgo. Trabaja en ellos hasta resolverlos y luego pasa al siguiente. Debe cuidar a los equipos que quedan manteniendo lo que él resolvió.",
+     "lesson": "El Solucionador resuelve lo crítico y debe dejar a otros capaces de sostenerlo.",
+     "life": "Si te mandan a apagar un incendio técnico, documenta y transfiere el conocimiento antes de irte.",
+     "crossRef": "Conecta con el traspaso de la carga de Meadows."
+    },
+    {
+     "title": "Mano Derecha",
+     "simple": "La Mano Derecha extiende la atención de un ejecutivo, usando su alcance y autoridad para operar en organizaciones grandes. Trabaja en problemas que mezclan negocio, tecnología, personas y procesos, y suele saltar de un problema esencial a otro.",
+     "lesson": "La Mano Derecha trabaja en lo esencial con autoridad prestada.",
+     "life": "Este rol aparece en organizaciones de cientos de ingenieros. Si tu empresa es pequeña, no lo busques todavía.",
+     "crossRef": "Conecta con el poder de Pfeffer."
+    },
+    {
+     "title": "Elegir el arquetipo",
+     "simple": "Para elegir, piensa en qué tipo de trabajo te da energía y en qué roles existen en tu empresa. Tech Lead y Arquitecto trabajan con las mismas personas por años; Solucionador y Mano Derecha van de problema en problema, con más reconocimiento pero menos sentido de equipo.",
+     "lesson": "Elige según lo que te da energía y lo que tu empresa necesita.",
+     "life": "Si disfrutas construir con un equipo estable, apunta a Tech Lead o Arquitecto. Si te motiva la variedad y la urgencia, a Solucionador.",
+     "crossRef": "Conecta con la ventaja comparativa de Harford."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Identifica tu arquetipo",
+     "text": "Según el trabajo que te energiza."
+    },
+    {
+     "title": "Mira qué existe en tu empresa",
+     "text": "Algunos roles solo aparecen en empresas grandes."
+    },
+    {
+     "title": "Delega lo complejo",
+     "text": "Como Tech Lead, haz crecer al equipo."
+    },
+    {
+     "title": "Deja capacidad instalada",
+     "text": "Como Solucionador, transfiere antes de irte."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tech Lead",
+     "text": "Multiplica al equipo."
+    },
+    {
+     "title": "Arquitecto",
+     "text": "Autoridad ganada con juicio."
+    },
+    {
+     "title": "Solucionador",
+     "text": "Resuelve y transfiere."
+    },
+    {
+     "title": "Mano Derecha",
+     "text": "Lo esencial con autoridad prestada."
+    },
+    {
+     "title": "Elección",
+     "text": "Energía y necesidad."
+    }
+   ],
+   "keyTerms": [
+    "arquetipos-staff",
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "¿Qué hacen realmente los Staff engineers?",
+   "lede": "Los Staff engineers siguen haciendo mucho de lo que los hizo exitosos como seniors, pero esas tareas pasan a ser secundarias. Su trabajo central es fijar y editar la dirección técnica, dar mentoría y patrocinio, aportar la perspectiva de ingeniería en decisiones de la organización, explorar problemas ambiguos y ser el «pegamento» que mantiene el trabajo en marcha. Programan menos y los ciclos de retroalimentación de su trabajo son mucho más largos.",
+   "centralIdea": "El trabajo de un Staff engineer se centra en la dirección técnica, el crecimiento de otros y la perspectiva de ingeniería en las decisiones; programar pasa a ser secundario.",
+   "simple": [
+    "Antes medías tu día por las funcionalidades que entregabas. Como Staff, un buen día puede ser uno en que ayudaste a dos equipos a ponerse de acuerdo sobre una interfaz y revisaste el diseño de un junior. No escribiste código, pero tu impacto fue mayor.",
+    "El trabajo cambia de forma."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Fijar y editar la dirección técnica",
+     "simple": "Los Staff engineers hablan en nombre de la tecnología de la empresa: definen y ajustan el rumbo técnico según las necesidades reales de la organización, no según las tecnologías que les gustaría aprender. Funcionan como gerentes de producto de la tecnología.",
+     "lesson": "La dirección técnica sirve a la organización, no a tus gustos.",
+     "life": "Al proponer una tecnología, explica qué problema de la empresa resuelve, no solo por qué es interesante.",
+     "crossRef": "Conecta con el capítulo 5 sobre estrategia."
+    },
+    {
+     "title": "Mentoría y patrocinio",
+     "simple": "Cambias más la trayectoria de la empresa haciendo crecer a los ingenieros que te rodean que con heroísmos personales. La mentoría comparte experiencia; el patrocinio pone tu influencia a favor de otros para que avancen. Los Staff más efectivos combinan algo de mentoría con mucho patrocinio.",
+     "lesson": "Hacer crecer a otros tiene más impacto que el heroísmo.",
+     "life": "Recomienda a alguien de tu equipo para un proyecto visible y respáldalo en público. Eso es patrocinio.",
+     "crossRef": "Conecta con el capítulo 10."
+    },
+    {
+     "title": "Aportar la perspectiva de ingeniería",
+     "simple": "Los Staff engineers son llamados a decisiones importantes, como reorganizaciones o planes de producto, donde pueden aportar la perspectiva técnica cuando todavía es barato cambiar el rumbo. Esos momentos breves tienen un impacto desproporcionado.",
+     "lesson": "Opinar a tiempo vale más que opinar bien tarde.",
+     "life": "Pide estar en las conversaciones tempranas de planificación. Tu aporte vale más antes de que se tomen las decisiones.",
+     "crossRef": "Conecta con el capítulo 17."
+    },
+    {
+     "title": "Explorar y ser pegamento",
+     "simple": "Algunos Staff exploran problemas ambiguos donde la empresa no sabe cómo avanzar, un trabajo arriesgado que requiere mucha confianza. Otros hacen el trabajo de pegamento: tareas necesarias e invisibles que mantienen los proyectos en marcha. Ambos son valiosos y fáciles de subestimar.",
+     "lesson": "El trabajo invisible también es trabajo de liderazgo.",
+     "life": "Si coordinas, desbloqueas y das seguimiento a lo que nadie más atiende, asegúrate de que ese trabajo sea reconocido.",
+     "crossRef": "Conecta con la visibilidad del capítulo 18."
+    },
+    {
+     "title": "Programar menos, ciclos más largos",
+     "simple": "La mayoría de los Staff programa algo, pero mucho menos que antes; si programan demasiado, suele ser señal de que trabajan en lo cómodo y no en lo importante. Además, sus resultados se ven en semanas o meses, no en el ciclo rápido de escribir y desplegar.",
+     "lesson": "Programar mucho puede ser señal de evitar lo importante.",
+     "life": "Si pasas la semana entera programando, pregúntate qué trabajo de liderazgo estás evitando.",
+     "crossRef": "Conecta con el capítulo 4."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Justifica la tecnología",
+     "text": "Por el problema de la empresa que resuelve."
+    },
+    {
+     "title": "Patrocina",
+     "text": "Usa tu influencia a favor de otros."
+    },
+    {
+     "title": "Entra temprano",
+     "text": "Opina cuando cambiar es barato."
+    },
+    {
+     "title": "Visibiliza el pegamento",
+     "text": "Que el trabajo invisible se reconozca."
+    },
+    {
+     "title": "Vigila tu código",
+     "text": "Programar mucho puede ser evasión."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Dirección",
+     "text": "La tecnología sirve a la organización."
+    },
+    {
+     "title": "Crecimiento",
+     "text": "Hacer crecer a otros supera al héroe."
+    },
+    {
+     "title": "Tiempo",
+     "text": "Opinar temprano vale más."
+    },
+    {
+     "title": "Pegamento",
+     "text": "Lo invisible también cuenta."
+    },
+    {
+     "title": "Ciclos",
+     "text": "El impacto se ve en meses."
+    }
+   ],
+   "keyTerms": [
+    "patrocinio",
+    "trabajo-de-pegamento",
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "¿Importa el título?",
+   "lede": "Conseguir el título Staff exige mucho tiempo, energía y algo de suerte. ¿Vale la pena? El título trae tres ventajas consistentes: evita tener que demostrar la propia competencia una y otra vez ante medidas informales de antigüedad, da acceso a las conversaciones donde se toman las decisiones y aumenta la compensación. Pero no es mágico: el rol es distinto, no mejor, y puede eliminar el trabajo que antes daba energía.",
+   "centralIdea": "El título Staff evita tener que demostrar tu valor una y otra vez, te da acceso a las decisiones y mejora tu compensación, pero trae un trabajo distinto que no a todos les gusta.",
+   "simple": [
+    "Sin el título, cada vez que entras a una reunión nueva tienes que demostrar que sabes. Con él, la gente te escucha desde el principio y puedes usar esa energía en el trabajo real.",
+    "Pero el trabajo de un Staff no es el mismo que el de un senior."
+   ],
+   "rules": [
+    {
+     "label": "Ventajas del título Staff",
+     "text": "1) Evitar las medidas informales de antigüedad. 2) Acceso a «la sala» donde se decide. 3) Mayor compensación actual y futura.",
+     "note": "Algunos ganan también más libertad para elegir proyectos, aunque viene con más responsabilidad."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dejar de demostrar",
+     "simple": "Cuando no hay medidas formales de antigüedad, la gente juzga la competencia con señales informales, a menudo sesgadas, que confunden seguridad con capacidad. El título te libera de tener que demostrar tu valor en cada nueva interacción, sobre todo si no encajas en el estereotipo del tecnólogo experimentado.",
+     "lesson": "El título ahorra la energía de demostrarte una y otra vez.",
+     "life": "Si dedicas mucha energía a que te tomen en serio en reuniones nuevas, el título puede devolverte ese tiempo para el trabajo importante.",
+     "crossRef": "Conecta con la reputación como señal."
+    },
+    {
+     "title": "Estar en la sala",
+     "simple": "El título suele dar acceso a las conversaciones donde se toman decisiones importantes, en el momento en que el aporte técnico todavía puede cambiar el resultado. Después, cuando la implementación avanzó, el mismo aporte ya no se incorpora.",
+     "lesson": "Estar presente cuando se decide cambia los resultados.",
+     "life": "Si te enteras de las decisiones técnicas cuando ya están tomadas, buscar el rol Staff puede darte acceso antes.",
+     "crossRef": "Conecta con el capítulo 17."
+    },
+    {
+     "title": "Compensación",
+     "simple": "En empresas medianas y grandes, las bandas salariales suelen subir con el nivel, y los roles Staff-plus se equiparan con roles de gerencia en compensación. Incluso donde no hay mucha diferencia, el título mejora la posición para futuras negociaciones.",
+     "lesson": "El título mejora la compensación presente y futura.",
+     "life": "Al negociar en otra empresa, haber tenido el título Staff te posiciona en una banda salarial más alta.",
+     "crossRef": "Conecta con el capítulo 22."
+    },
+    {
+     "title": "Distinto, no mejor",
+     "simple": "El rol Staff tiene privilegios, pero también expectativas muy distintas que pueden eliminar el trabajo que antes daba energía, como programar mucho. No conviene perseguir el título solo por el título.",
+     "lesson": "Busca el rol si quieres el trabajo, no solo el título.",
+     "life": "Antes de perseguir el ascenso, pregúntate si te gustaría pasar más tiempo en estrategia, alineación y mentoría que en programar.",
+     "crossRef": "Conecta con la ilusión de concentración de Kahneman."
+    },
+    {
+     "title": "Útil pero no mágico",
+     "simple": "El título da herramientas, pero no resuelve por sí solo los problemas. Quien cree que solo le falta el título para decidir la tecnología del equipo suele descubrir que la autoridad organizacional requiere mucho matiz y contención. Desarrollar el enfoque y las habilidades rinde más que el título.",
+     "lesson": "Las habilidades hacen más trabajo que el título.",
+     "life": "En lugar de esperar el título para influir, desarrolla ya la capacidad de alinear a otros. El título llegará como consecuencia.",
+     "crossRef": "Conecta con el poder de Pfeffer."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide tu energía de demostración",
+     "text": "Cuánto gastas en que te tomen en serio."
+    },
+    {
+     "title": "Busca estar temprano",
+     "text": "En las decisiones importantes."
+    },
+    {
+     "title": "Evalúa si quieres el trabajo",
+     "text": "No solo el título."
+    },
+    {
+     "title": "Desarrolla la habilidad primero",
+     "text": "El título no resuelve todo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Demostrar",
+     "text": "El título ahorra energía."
+    },
+    {
+     "title": "Sala",
+     "text": "Estar cuando se decide."
+    },
+    {
+     "title": "Compensación",
+     "text": "Sube con el nivel."
+    },
+    {
+     "title": "Distinto",
+     "text": "Otro trabajo, no uno mejor."
+    },
+    {
+     "title": "Herramienta",
+     "text": "Útil pero no mágico."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Trabaja en lo que importa",
+   "lede": "A medida que avanzas en tu carrera, el tiempo disponible se reduce y las expectativas de impacto crecen. Por eso hay que elegir con cuidado en qué trabajar. Larson advierte contra tres trampas: el «picoteo» de tareas fáciles y de poco impacto, el lucimiento de trabajo visible pero sin valor, y perseguir fantasmas. Y recomienda dónde poner la energía: en los problemas existenciales, en las áreas importantes que todavía tienen espacio, en hacer crecer al equipo, en editar, en terminar proyectos y en lo que solo tú puedes hacer.",
+   "centralIdea": "Con tiempo cada vez más escaso, el impacto viene de evitar el trabajo fácil o vistoso y concentrarse en lo importante que tiene espacio, en hacer crecer a otros y en terminar lo que se empieza.",
+   "simple": [
+    "Es tentador pasar la semana respondiendo tickets sencillos: dan sensación de avance. Pero cualquiera podría hacerlos, y mientras tanto el problema difícil que solo tú puedes resolver sigue esperando.",
+    "Elegir en qué trabajar es la decisión más importante."
+   ],
+   "rules": [
+    {
+     "label": "Dónde poner la energía",
+     "text": "1) Problemas existenciales para la empresa. 2) Áreas importantes con espacio y atención disponibles. 3) Hacer crecer al equipo. 4) Editar el trabajo de otros. 5) Terminar proyectos. 6) Lo que solo tú puedes hacer.",
+     "note": "Y evitar el picoteo, el lucimiento y perseguir fantasmas."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Evitar el picoteo",
+     "simple": "Cuando se acaban las tareas fáciles e importantes, queda elegir entre lo difícil e importante o lo fácil y poco importante. Lo segundo es picotear: da sensación de logro, pero no enseña, otros podrían hacerlo y tiene un gran costo de oportunidad.",
+     "lesson": "Lo fácil y poco importante roba el tiempo de lo importante.",
+     "life": "Revisa tu semana: ¿cuántas horas fueron tareas que cualquiera podía hacer? Delega algunas como oportunidad de crecimiento para otros.",
+     "crossRef": "Conecta con el costo de oportunidad de Harford."
+    },
+    {
+     "title": "Evitar el lucimiento y los fantasmas",
+     "simple": "Lucirse es hacer trabajo visible que la dirección aprecia pero que no tiene valor real. Perseguir fantasmas es llegar a un lugar nuevo e impulsar grandes cambios antes de entender por qué las cosas son como son. Ambos desvían energía del trabajo que importa.",
+     "lesson": "Entiende antes de cambiar y no confundas visibilidad con valor.",
+     "life": "Al llegar a un equipo nuevo, pasa semanas entendiendo el estado actual antes de proponer una reescritura.",
+     "crossRef": "Conecta con observar antes de intervenir de Meadows."
+    },
+    {
+     "title": "Donde hay espacio y atención",
+     "simple": "Los problemas existenciales merecen toda la ayuda posible. Fuera de ellos, conviene desconfiar de sumarse a donde todos ya están enfocados. Los lugares más efectivos son los que importan pero todavía tienen espacio para hacer trabajo real, como prioridades futuras o áreas que funcionan bien pero podrían funcionar mucho mejor.",
+     "lesson": "Busca lo importante donde todavía hay espacio para aportar.",
+     "life": "En lugar de sumarte al proyecto estrella donde ya hay diez seniors, busca un área clave que nadie está atendiendo.",
+     "crossRef": "Conecta con buscar los vacíos de la ley 41."
+    },
+    {
+     "title": "Hacer crecer, editar y terminar",
+     "simple": "Hacer crecer al equipo (incorporación, mentoría, coaching) es un área muy descuidada y de gran palanca. Editar, es decir, ajustar el enfoque del trabajo de otros con pequeñas intervenciones, cambia mucho el resultado. Y ayudar a terminar un proyecto atascado, reduciendo su alcance o desbloqueando fricciones, convierte riesgo en valor.",
+     "lesson": "Crecer, editar y terminar multiplican el impacto.",
+     "life": "Busca un proyecto de alguien del equipo que lleva meses sin cerrar. Ayúdalo a redefinir el alcance y a desbloquear lo que lo frena.",
+     "crossRef": "Conecta con High Output Management y el apalancamiento."
+    },
+    {
+     "title": "Lo que solo tú puedes hacer",
+     "simple": "Hay trabajo que solo tú puedes hacer, por tu combinación de experiencia, relaciones o perspectiva. Ese trabajo, si es valioso, debería tener prioridad, porque nadie más lo hará.",
+     "lesson": "Prioriza lo que nadie más puede hacer.",
+     "life": "Si eres el único que entiende cómo se conectan dos sistemas críticos, documentarlo y explicarlo es trabajo que solo tú puedes hacer.",
+     "crossRef": "Conecta con la ventaja comparativa."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa tu semana",
+     "text": "Cuánto fue picoteo."
+    },
+    {
+     "title": "Entiende antes de cambiar",
+     "text": "Evita perseguir fantasmas."
+    },
+    {
+     "title": "Busca espacio",
+     "text": "Lo importante que nadie atiende."
+    },
+    {
+     "title": "Termina proyectos ajenos",
+     "text": "Redefine alcance y desbloquea."
+    },
+    {
+     "title": "Haz lo único",
+     "text": "Lo que nadie más puede hacer."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Picoteo",
+     "text": "Lo fácil roba tiempo."
+    },
+    {
+     "title": "Lucimiento",
+     "text": "Visible no es valioso."
+    },
+    {
+     "title": "Espacio",
+     "text": "Aporta donde hay lugar."
+    },
+    {
+     "title": "Terminar",
+     "text": "Solo lo terminado da valor."
+    },
+    {
+     "title": "Único",
+     "text": "Lo que solo tú puedes hacer."
+    }
+   ],
+   "keyTerms": [
+    "costo-de-oportunidad",
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Escribir la estrategia de ingeniería",
+   "lede": "Pocas empresas entienden su estrategia y su visión de ingeniería, y se cree que son documentos difíciles y casi místicos. Larson propone una receta simple: para escribir una estrategia, escribe cinco documentos de diseño y extrae lo que tienen en común; para escribir una visión, escribe cinco estrategias y proyecta sus implicaciones a dos años. La buena estrategia es aburrida, específica y está basada en decisiones reales.",
+   "centralIdea": "La estrategia de ingeniería se construye desde lo concreto: cinco documentos de diseño dan una estrategia, y cinco estrategias proyectadas dan una visión.",
+   "simple": [
+    "Si en tu equipo se discute una y otra vez qué base de datos usar para cada caso, falta una estrategia. Escribirla ahorra semanas de discusión y permite que cualquiera decida rápido.",
+    "La estrategia no es inspiración: es decisiones repetidas, escritas."
+   ],
+   "rules": [
+    {
+     "label": "La receta",
+     "text": "1) Escribe cinco documentos de diseño sobre decisiones reales. 2) Extrae sus similitudes: esa es la estrategia. 3) Escribe cinco estrategias. 4) Proyecta sus implicaciones a dos años: esa es la visión.",
+     "note": "Escribe una estrategia cuando la misma discusión se repite tres o cuatro veces."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cuándo y para qué",
+     "simple": "Las estrategias son herramientas de alineación proactiva: permiten que todos tomen decisiones rápidas y seguras sin una semana de discusión. Conviene escribir una cuando se repite la misma discusión varias veces, y una visión cuando el futuro está demasiado borroso para saber en qué invertir.",
+     "lesson": "Una estrategia escrita ahorra discusiones repetidas.",
+     "life": "Si tu equipo discute de nuevo cada vez cómo estructurar los servicios, escribe la estrategia una vez.",
+     "crossRef": "Conecta con la política guía de Rumelt."
+    },
+    {
+     "title": "Empieza por los documentos de diseño",
+     "simple": "Un documento de diseño describe una decisión concreta y sus compromisos. Tienen lo que les falta a las malas estrategias: detalles anclados en la realidad. Para escribirlos bien: empieza por el problema, usa una plantilla simple, muéstralo pronto a otros y prefiere bueno a perfecto.",
+     "lesson": "Lo concreto alinea mejor que lo abstracto.",
+     "life": "Antes de escribir una estrategia de arquitectura, revisa los últimos documentos de diseño del equipo y busca los patrones.",
+     "crossRef": "Conecta con An Elegant Puzzle."
+    },
+    {
+     "title": "Sintetizar una estrategia",
+     "simple": "La estrategia resume los patrones de esas decisiones: describe el problema y las políticas que guían cómo decidir. Corresponde al diagnóstico y la política guía de Rumelt; las acciones coherentes quedan en los documentos de diseño. Hay que empezar donde uno está, escribir con especificidad y aceptar que cambiará.",
+     "lesson": "La estrategia es diagnóstico y política guía, escritos con detalle.",
+     "life": "Una estrategia útil puede ser tan concreta como «qué base de datos usamos para cada caso de uso».",
+     "crossRef": "Conecta con el núcleo de la estrategia de Rumelt."
+    },
+    {
+     "title": "Extrapolar una visión",
+     "simple": "Una visión toma varias estrategias, proyecta cómo interactúan en el futuro y describe el estado deseado a dos o tres años. Debe estar anclada en el negocio y los usuarios, ser optimista pero no audaz, y ser concreta para ayudar a resolver conflictos entre estrategias.",
+     "lesson": "La visión proyecta las estrategias y reconcilia sus tensiones.",
+     "life": "Escribe cómo se vería tu plataforma en dos años si cada proyecto saliera a tiempo, sin suponer recursos infinitos.",
+     "crossRef": "Conecta con la visión de Rumelt."
+    },
+    {
+     "title": "La buena estrategia es aburrida",
+     "simple": "La estrategia efectiva no es una demostración de brillantez: es aburrida, específica y práctica. Por eso conviene escribir muchas estrategias pequeñas y casuales en lugar de pocas grandiosas, y descartarlas cuando dejan de servir.",
+     "lesson": "Muchas estrategias concretas valen más que una grandiosa.",
+     "life": "No esperes a tener la gran estrategia técnica del año. Escribe hoy la que resuelve la discusión que se repite.",
+     "crossRef": "Conecta con la mala estrategia de Rumelt."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Detecta discusiones repetidas",
+     "text": "Son la señal para escribir estrategia."
+    },
+    {
+     "title": "Escribe documentos de diseño",
+     "text": "Lo concreto alimenta la estrategia."
+    },
+    {
+     "title": "Sé específico",
+     "text": "Una estrategia vaga no alinea."
+    },
+    {
+     "title": "Proyecta a dos años",
+     "text": "La visión reconcilia estrategias."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cuándo",
+     "text": "Cuando la discusión se repite."
+    },
+    {
+     "title": "Diseño",
+     "text": "Lo concreto alinea."
+    },
+    {
+     "title": "Estrategia",
+     "text": "Patrones de decisiones reales."
+    },
+    {
+     "title": "Visión",
+     "text": "Estrategias proyectadas."
+    },
+    {
+     "title": "Aburrida",
+     "text": "La buena estrategia no brilla."
+    }
+   ],
+   "keyTerms": [
+    "estrategia-de-ingenieria",
+    "documento-de-diseno",
+    "nucleo-de-la-estrategia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Gestionar la calidad técnica",
+   "lede": "La calidad técnica se deteriora con el crecimiento, y mejorarla es una de las tareas centrales de un Staff engineer. Larson propone una escalera de intervenciones, de la más ligera a la más pesada: arreglar los puntos calientes, adoptar buenas prácticas, invertir en los puntos de palanca, alinear los vectores técnicos, medir la calidad técnica, crear equipos de calidad y lanzar programas de calidad. La regla es empezar por lo más ligero que funcione y escalar solo cuando haga falta.",
+   "centralIdea": "La calidad técnica se mejora con intervenciones escalonadas, empezando por las más ligeras y escalando solo cuando las anteriores no bastan.",
+   "simple": [
+    "Si un solo servicio causa la mitad de los incidentes, no hace falta lanzar un gran programa de calidad: basta con arreglar ese servicio. Solo cuando los problemas están por todas partes conviene una intervención más grande.",
+    "Primero lo simple, luego lo complejo."
+   ],
+   "rules": [
+    {
+     "label": "Escalera de intervenciones de calidad",
+     "text": "1) Arreglar los puntos calientes. 2) Adoptar buenas prácticas. 3) Invertir en los puntos de palanca (interfaces, sistemas con estado, modelos de datos). 4) Alinear los vectores técnicos. 5) Medir la calidad técnica. 6) Crear equipos de calidad técnica. 7) Lanzar un programa de calidad.",
+     "note": "Empieza por el escalón más bajo que resuelva el problema."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Arreglar los puntos calientes",
+     "simple": "A menudo los problemas de calidad se concentran en unos pocos lugares. Identificarlos y arreglarlos directamente es la intervención más barata y efectiva. Muchas veces no hace falta nada más.",
+     "lesson": "La mayoría de los problemas están en pocos lugares.",
+     "life": "Revisa qué componentes generan más incidentes o retrabajo y empieza por ahí.",
+     "crossRef": "Conecta con el eslabón más débil de Rumelt."
+    },
+    {
+     "title": "Buenas prácticas",
+     "simple": "Cuando los problemas están más repartidos, adoptar unas pocas buenas prácticas, como revisión de código, pruebas o despliegues pequeños, mejora la calidad general. Conviene adoptar pocas a la vez y asegurarse de que se cumplan antes de agregar más.",
+     "lesson": "Pocas prácticas bien adoptadas valen más que muchas a medias.",
+     "life": "En lugar de imponer diez reglas nuevas, elige dos que ataquen los problemas más comunes y verifica que se cumplan.",
+     "crossRef": "Conecta con las capacidades de Accelerate."
+    },
+    {
+     "title": "Puntos de palanca técnicos",
+     "simple": "Algunos elementos del software tienen un efecto desproporcionado en la calidad: las interfaces entre sistemas, los sistemas con estado y los modelos de datos. Son difíciles de cambiar después, así que invertir en hacerlos bien desde el principio rinde mucho.",
+     "lesson": "Interfaces, estado y modelos de datos son la palanca de la calidad.",
+     "life": "Dedica más tiempo a revisar el diseño de una API pública o un esquema de base de datos que a revisar la implementación interna.",
+     "crossRef": "Conecta con los puntos de palanca de Meadows."
+    },
+    {
+     "title": "Vectores técnicos y medición",
+     "simple": "Cuando muchos equipos toman decisiones técnicas que van en direcciones distintas, la calidad global sufre. Alinear esos vectores con guías, revisiones de arquitectura o herramientas compartidas ayuda. Medir la calidad técnica hace visible el problema y permite priorizar.",
+     "lesson": "Alinear direcciones y medir permite mejorar a escala.",
+     "life": "Define unos pocos indicadores de calidad, como tasa de fallos en cambios o tiempo de recuperación, y revísalos con todos los equipos.",
+     "crossRef": "Conecta con Accelerate."
+    },
+    {
+     "title": "Equipos y programas de calidad",
+     "simple": "Cuando la calidad es un problema persistente y extendido, puede justificarse un equipo dedicado a herramientas y plataforma, o un programa de calidad con metas, métricas y apoyo de la dirección. Son intervenciones pesadas y solo convienen cuando lo más ligero no bastó.",
+     "lesson": "Las intervenciones pesadas son para problemas persistentes y amplios.",
+     "life": "Antes de proponer un equipo de calidad dedicado, demuestra que los arreglos puntuales y las buenas prácticas no fueron suficientes.",
+     "crossRef": "Conecta con Team Topologies y los equipos de plataforma."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca los puntos calientes",
+     "text": "Donde se concentran los problemas."
+    },
+    {
+     "title": "Adopta pocas prácticas",
+     "text": "Y verifica su cumplimiento."
+    },
+    {
+     "title": "Cuida interfaces y datos",
+     "text": "Son difíciles de cambiar después."
+    },
+    {
+     "title": "Mide la calidad",
+     "text": "Hazla visible."
+    },
+    {
+     "title": "Escala con cuidado",
+     "text": "Lo pesado solo si lo ligero no bastó."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Puntos calientes",
+     "text": "Los problemas se concentran."
+    },
+    {
+     "title": "Prácticas",
+     "text": "Pocas y bien cumplidas."
+    },
+    {
+     "title": "Palanca",
+     "text": "Interfaces, estado y datos."
+    },
+    {
+     "title": "Medición",
+     "text": "Lo visible se mejora."
+    },
+    {
+     "title": "Escalera",
+     "text": "Empieza por lo ligero."
+    }
+   ],
+   "keyTerms": [
+    "calidad-tecnica",
+    "deuda-tecnica",
+    "puntos-de-palanca"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Mantente alineado con la autoridad",
+   "lede": "Los Staff engineers tienen una autoridad organizacional que depende de mantenerse alineados con los líderes de la empresa. Si se desalinean, pierden esa autoridad, aunque tengan razón técnicamente. Larson explica que el desalineamiento suele empezar de forma gradual, por desconocer el contexto de la dirección, y propone mantenerse conectado: entender qué le importa a la dirección, compartir pronto los desacuerdos y evitar sorpresas.",
+   "centralIdea": "La autoridad de un Staff engineer depende de estar alineado con la dirección; perder esa alineación hace perder influencia, aunque se tenga razón.",
+   "simple": [
+    "Puedes tener toda la razón técnica sobre una migración, pero si la dirección cambió de prioridades y tú no te enteraste, tu propuesta parecerá desconectada y perderás credibilidad.",
+    "Estar alineado es parte del trabajo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La autoridad prestada",
+     "simple": "Gran parte de la autoridad de un Staff engineer viene de la confianza que le tiene la dirección. No es una autoridad propia y permanente: se mantiene mientras se esté alineado con lo que la organización necesita.",
+     "lesson": "Tu influencia depende de la confianza de la dirección.",
+     "life": "Cuida la relación con tu director como un activo: es la fuente de buena parte de tu capacidad de influir.",
+     "crossRef": "Conecta con la Mano Derecha del capítulo 1."
+    },
+    {
+     "title": "El desalineamiento gradual",
+     "simple": "El desalineamiento rara vez es un conflicto abierto: empieza cuando el Staff engineer pierde el contexto de lo que le importa a la dirección y sigue persiguiendo prioridades que ya no son relevantes. Cuando lo nota, ya perdió credibilidad.",
+     "lesson": "Perder el contexto es la forma más común de desalinearse.",
+     "life": "Pregunta regularmente a tu jefe qué le preocupa a él y a sus jefes. Así detectas cambios de prioridad a tiempo.",
+     "crossRef": "Conecta con el capítulo 9."
+    },
+    {
+     "title": "Desacuerdos a tiempo y sin sorpresas",
+     "simple": "Estar alineado no significa estar siempre de acuerdo. Significa compartir los desacuerdos pronto, en privado y con argumentos, y apoyar la decisión final aunque no sea la tuya. Sorprender a la dirección en público destruye la confianza.",
+     "lesson": "Discrepa pronto y en privado; nunca sorprendas en público.",
+     "life": "Si no estás de acuerdo con una decisión técnica de tu director, díselo en una reunión uno a uno antes de la presentación general.",
+     "crossRef": "Conecta con el compromiso sin consenso de Lencioni."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuida la confianza",
+     "text": "Es la base de tu autoridad."
+    },
+    {
+     "title": "Pregunta por las prioridades",
+     "text": "Detecta cambios a tiempo."
+    },
+    {
+     "title": "Discrepa en privado",
+     "text": "Y apoya la decisión final."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Autoridad",
+     "text": "Depende de la confianza."
+    },
+    {
+     "title": "Contexto",
+     "text": "Perderlo es desalinearse."
+    },
+    {
+     "title": "Desacuerdo",
+     "text": "Pronto, en privado, sin sorpresas."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Para liderar, hay que seguir",
+   "lede": "Los Staff engineers no siempre lideran: a menudo su mejor aporte es apoyar las iniciativas de otros. Larson explica que, si quieres que otros sigan tus propuestas, tienes que estar dispuesto a seguir las suyas. Apoyar el liderazgo de otros construye confianza, ayuda a crecer al equipo y evita que todo dependa de ti.",
+   "centralIdea": "Para que otros sigan tu liderazgo, tienes que estar dispuesto a seguir el suyo y apoyar sus iniciativas.",
+   "simple": [
+    "Si un desarrollador del equipo propone una mejora razonable, aunque tú lo habrías hecho distinto, apoyarla y ayudarlo a que salga bien vale más que imponer tu versión.",
+    "Seguir bien también es liderar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "No siempre ser quien dirige",
+     "simple": "Un Staff engineer que siempre quiere ser quien decide y dirige crea dependencia y frustra a los demás. Saber cuándo dar un paso atrás y apoyar a otro permite que más gente lidere y que el equipo crezca.",
+     "lesson": "Dar espacio al liderazgo de otros multiplica el liderazgo.",
+     "life": "En el próximo proyecto, deja que otra persona del equipo lo lidere y tú ofrece apoyo y revisión.",
+     "crossRef": "Conecta con el capítulo 10."
+    },
+    {
+     "title": "Apoyar lo suficientemente bueno",
+     "simple": "Muchas propuestas de otros no serán como las harías tú, pero serán suficientemente buenas. Insistir en que todo se haga a tu manera desgasta relaciones y frena el progreso. Apoyar lo bueno, aunque no sea lo ideal, mantiene el avance.",
+     "lesson": "Lo suficientemente bueno de otro supera a lo perfecto que nunca se hace.",
+     "life": "Antes de objetar una propuesta, pregúntate si es mala o solo distinta a como la harías tú.",
+     "crossRef": "Conecta con preferir bueno a perfecto del capítulo 5."
+    },
+    {
+     "title": "Reciprocidad en el liderazgo",
+     "simple": "La gente está más dispuesta a seguir a quien antes la ha seguido y apoyado. Apoyar las iniciativas de otros crea una relación recíproca que facilita conseguir apoyo para las propias.",
+     "lesson": "Quien apoya a otros recibe apoyo cuando lo necesita.",
+     "life": "Apoya activamente las propuestas de otros equipos. Cuando necesites su apoyo para la tuya, será más fácil.",
+     "crossRef": "Conecta con la reciprocidad de Influence."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cede el liderazgo",
+     "text": "Deja que otros dirijan proyectos."
+    },
+    {
+     "title": "Distingue malo de distinto",
+     "text": "Antes de objetar."
+    },
+    {
+     "title": "Apoya a otros equipos",
+     "text": "Construye reciprocidad."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Espacio",
+     "text": "Dar espacio multiplica líderes."
+    },
+    {
+     "title": "Suficiente",
+     "text": "Lo bueno de otro supera a lo ideal propio."
+    },
+    {
+     "title": "Reciprocidad",
+     "text": "Seguir para ser seguido."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus",
+    "reciprocidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Aprende a nunca equivocarte",
+   "lede": "Casi todos han trabajado con alguien que cree que nunca se equivoca y domina cada discusión hasta ganarla. Suele tener razón, pero de una forma que asfixia al resto, y su supuesta capacidad de persuasión es en realidad la resignación de sus colegas. Larson describe otra forma de «nunca equivocarse»: escuchar, aclarar el problema, leer el ambiente, no forzar acuerdos antes de tiempo, compartir las ideas pronto para recibir correcciones y ser flexible con las propias opiniones.",
+   "centralIdea": "Los mejores líderes técnicos no ganan discusiones: alinean al grupo escuchando, compartiendo pronto y cambiando de opinión cuando aprenden algo, y así rara vez quedan equivocados.",
+   "simple": [
+    "En una reunión de arquitectura, el ingeniero que llega a imponer su solución puede ganar la discusión, pero el equipo sale desmotivado y sin aprender nada. El que llega a entender el problema y las necesidades de cada uno termina con una solución que todos apoyan.",
+    "Nunca equivocarse no es nunca ceder."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ganar discusiones no es persuadir",
+     "simple": "Quien domina cada discusión hasta que su punto gana suele confundir la resignación de los demás con persuasión. Con el tiempo, la gente deja de aportar, y esa persona pierde información y apoyo.",
+     "lesson": "Imponerse no es convencer.",
+     "life": "Si sientes que siempre ganas las discusiones técnicas, pregunta si los demás están de acuerdo o simplemente se cansaron.",
+     "crossRef": "Conecta con la ley 9 de Greene: gana con acciones, no discutiendo."
+    },
+    {
+     "title": "Escuchar, aclarar y leer el ambiente",
+     "simple": "Los ingenieros efectivos entran a cada reunión buscando acordar el problema, entender las necesidades y perspectivas de los presentes, e identificar qué hace falta para alinearse. Si el grupo está listo para decidir, lo llevan a una decisión; si no, no la fuerzan.",
+     "lesson": "Primero acordar el problema, después la solución.",
+     "life": "Abre las reuniones de diseño preguntando: ¿estamos de acuerdo en qué problema queremos resolver?",
+     "crossRef": "Conecta con Crucial Conversations."
+    },
+    {
+     "title": "Compartir pronto",
+     "simple": "Mostrar las ideas temprano, cuando todavía son borradores, permite recibir correcciones antes de invertir mucho en ellas. Quien comparte pronto rara vez queda expuesto con un error grande, porque los errores se corrigen en el camino.",
+     "lesson": "Compartir temprano evita equivocarse en grande.",
+     "life": "Comparte el borrador de tu documento de diseño con dos o tres personas antes de presentarlo al grupo.",
+     "crossRef": "Conecta con el capítulo 5."
+    },
+    {
+     "title": "Opiniones firmes, pero flexibles",
+     "simple": "Tener opiniones claras es valioso, pero hay que estar dispuesto a cambiarlas cuando aparece información nueva. Cambiar de opinión de forma visible por buenos argumentos genera respeto y hace que los demás también se abran.",
+     "lesson": "Cambiar de opinión con buenas razones fortalece la credibilidad.",
+     "life": "Cuando alguien te dé un buen argumento, dilo en voz alta: «me convenciste, cambiemos el enfoque».",
+     "crossRef": "Conecta con la mentalidad abierta activa de Noise."
+    },
+    {
+     "title": "Relaciones a largo plazo",
+     "simple": "La permanencia de un líder depende tanto de sus relaciones como de sus éxitos. Quien brilla un tiempo a costa de los demás termina sin apoyo para avanzar. Alinear y escuchar parece más lento, pero lleva a terminar el trabajo sin interrupciones.",
+     "lesson": "Las relaciones sostienen la influencia a largo plazo.",
+     "life": "Trata cada reunión como una ronda de una relación larga, no como una pelea que hay que ganar.",
+     "crossRef": "Conecta con los juegos repetidos de Axelrod."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta si convences",
+     "text": "O si los demás se resignan."
+    },
+    {
+     "title": "Acuerda el problema",
+     "text": "Antes de discutir soluciones."
+    },
+    {
+     "title": "Comparte borradores",
+     "text": "Recibe correcciones temprano."
+    },
+    {
+     "title": "Cambia de opinión en voz alta",
+     "text": "Cuando te den buenos argumentos."
+    },
+    {
+     "title": "Piensa en relaciones largas",
+     "text": "Cada reunión es una ronda más."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Imponer",
+     "text": "Ganar no es convencer."
+    },
+    {
+     "title": "Escuchar",
+     "text": "Primero el problema."
+    },
+    {
+     "title": "Temprano",
+     "text": "Compartir pronto evita errores grandes."
+    },
+    {
+     "title": "Flexibilidad",
+     "text": "Cambiar de opinión da credibilidad."
+    },
+    {
+     "title": "Relaciones",
+     "text": "Sostienen la influencia."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus",
+    "mentalidad-abierta-activa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Crea espacio para otros",
+   "lede": "Una de las mejores medidas del éxito a largo plazo de un Staff engineer es que la organización se beneficie cada vez más de sus aportes sin depender de ellos. Muchos llegan al rol por ser la persona a la que todos acuden, y les cuesta pasar de ser imprescindibles a ser un apoyo. Esa transición exige crear espacio para otros: involucrarlos en las discusiones, dejarles las decisiones y, finalmente, darles el crédito.",
+   "centralIdea": "El éxito de un Staff engineer se mide por cuánto se beneficia la organización de él sin depender de él, y eso exige ceder espacio, decisiones y crédito a otros.",
+   "simple": [
+    "Si todas las decisiones de arquitectura del equipo pasan por ti, eres un cuello de botella, aunque decidas bien. Si enseñas a otros a decidir y los respaldas, el equipo avanza aunque no estés.",
+    "Ser imprescindible es una trampa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "De imprescindible a apoyo",
+     "simple": "Muchos llegan al rol Staff por ser la persona clave de la organización. Pero quedarse en ese papel limita el crecimiento de los demás y convierte al Staff en un cuello de botella. La meta es que el equipo funcione bien sin necesitarte para todo.",
+     "lesson": "Ser imprescindible limita al equipo.",
+     "life": "Identifica las decisiones que solo tú tomas y enseña a otros a tomarlas.",
+     "crossRef": "Conecta con la ley 11 de Greene y su límite ético."
+    },
+    {
+     "title": "Involucrar en las discusiones",
+     "simple": "Crear espacio empieza por incluir a otros en las conversaciones importantes y dejarlos hablar primero. Si el Staff habla primero, los demás suelen alinearse con él y pierden la oportunidad de pensar por sí mismos.",
+     "lesson": "Habla al final para que otros piensen primero.",
+     "life": "En las revisiones de diseño, pide la opinión de los más nuevos antes de dar la tuya.",
+     "crossRef": "Conecta con la independencia de Noise."
+    },
+    {
+     "title": "Ceder decisiones y crédito",
+     "simple": "El paso siguiente es dejar que otros tomen las decisiones, aunque las tomarías distinto, y darles el crédito público cuando salen bien. Esto los hace crecer y construye una organización que no depende de una sola persona.",
+     "lesson": "Ceder decisiones y crédito construye una organización fuerte.",
+     "life": "Cuando un proyecto liderado por alguien del equipo salga bien, asegúrate de que la dirección sepa quién lo hizo.",
+     "crossRef": "Conecta con el patrocinio del capítulo 2."
+    },
+    {
+     "title": "Siempre habrá trabajo nuevo",
+     "simple": "Ceder espacio puede sentirse incómodo, como si se perdiera relevancia. Pero siempre aparecerá trabajo nuevo e importante para quien ha liberado su tiempo. Ceder es lo que permite pasar al siguiente nivel.",
+     "lesson": "Lo que cedes libera espacio para trabajo más importante.",
+     "life": "Cuando delegues un área que dominas, busca el problema nuevo que nadie está atendiendo.",
+     "crossRef": "Conecta con el capítulo 4."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Detecta tus cuellos de botella",
+     "text": "Decisiones que solo tú tomas."
+    },
+    {
+     "title": "Habla al final",
+     "text": "Deja que otros opinen primero."
+    },
+    {
+     "title": "Da el crédito",
+     "text": "En público y a la dirección."
+    },
+    {
+     "title": "Busca lo nuevo",
+     "text": "Usa el tiempo liberado en problemas importantes."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Imprescindible",
+     "text": "Ser clave limita al equipo."
+    },
+    {
+     "title": "Orden",
+     "text": "Habla al final."
+    },
+    {
+     "title": "Crédito",
+     "text": "Ceder construye."
+    },
+    {
+     "title": "Liberar",
+     "text": "Ceder abre espacio para más."
+    }
+   ],
+   "keyTerms": [
+    "patrocinio",
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Construye una red de pares",
+   "lede": "Los gerentes suelen tener un grupo de pares con quienes compartir problemas y aprender. Los Staff engineers, en cambio, a menudo están solos en su nivel dentro de la empresa. Larson recomienda construir deliberadamente una red de pares, dentro y fuera de la empresa: personas en roles similares con quienes intercambiar ideas, pedir consejo y aprender cómo otros resuelven los mismos problemas.",
+   "centralIdea": "Los Staff engineers suelen estar solos en su nivel, por eso conviene construir a propósito una red de pares dentro y fuera de la empresa para aprender y pedir consejo.",
+   "simple": [
+    "Cuando enfrentas una decisión difícil sobre cómo influir en otro equipo, poder escribirle a un colega de otra empresa que ya pasó por eso vale mucho. Esa red no aparece sola: hay que construirla.",
+    "Los pares son una fuente de aprendizaje."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La soledad del rol",
+     "simple": "En muchas empresas hay pocos Staff engineers, y cada uno trabaja en un área distinta. A diferencia de los gerentes, que tienen pares naturales, los Staff suelen carecer de un grupo con quien compartir problemas del mismo nivel.",
+     "lesson": "El rol Staff puede ser solitario si no se busca compañía.",
+     "life": "Identifica a las personas de nivel similar en tu empresa, aunque estén en otras áreas, y crea un espacio regular para conversar.",
+     "crossRef": "Conecta con el aislamiento de la ley 18 de Greene."
+    },
+    {
+     "title": "Pares dentro de la empresa",
+     "simple": "Los pares internos ayudan a entender el contexto de la organización, a coordinar iniciativas y a detectar problemas que cruzan áreas. Un grupo de Staff engineers que se reúne con regularidad puede alinear la dirección técnica de toda la empresa.",
+     "lesson": "Los pares internos alinean y dan contexto.",
+     "life": "Propón un encuentro mensual de los ingenieros senior de distintas áreas para revisar decisiones técnicas que afectan a todos.",
+     "crossRef": "Conecta con la alineación de vectores técnicos."
+    },
+    {
+     "title": "Pares fuera de la empresa",
+     "simple": "Los pares externos aportan perspectivas que la empresa no tiene: cómo otros resolvieron problemas parecidos. Se construyen con contactos sencillos, como escribir a alguien con una pregunta concreta, ayudar cuando te piden algo y mantener el contacto de vez en cuando.",
+     "lesson": "Los pares externos traen soluciones que tu empresa no conoce.",
+     "life": "Escribe a alguien cuyo trabajo admiras con una pregunta concreta. Si no responde, no pasa nada; si responde, ganaste un contacto.",
+     "crossRef": "Conecta con la red de Supercommunicators."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Encuentra tus pares internos",
+     "text": "Aunque estén en otras áreas."
+    },
+    {
+     "title": "Crea un espacio regular",
+     "text": "Para alinear decisiones técnicas."
+    },
+    {
+     "title": "Contacta afuera",
+     "text": "Preguntas concretas a gente que admiras."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Soledad",
+     "text": "El rol puede ser solitario."
+    },
+    {
+     "title": "Internos",
+     "text": "Alinean y dan contexto."
+    },
+    {
+     "title": "Externos",
+     "text": "Traen otras soluciones."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Presentar a los ejecutivos",
+   "lede": "A medida que avanzas, tu impacto depende cada vez más de influir en los ejecutivos, y muchas presentaciones fracasan: se desvían en la segunda diapositiva o terminan con un «buen trabajo» sin decisión. Larson explica por qué: cada ejecutivo procesa la información de forma distinta y tiene poco tiempo. Propone estructurar la comunicación con el problema y la propuesta al principio, adaptarse al estilo de cada ejecutivo, prepararse con quienes los conocen y buscar retroalimentación antes de la reunión.",
+   "centralIdea": "Para influir en ejecutivos hay que empezar por la conclusión, adaptarse a cómo procesa información cada uno y llegar a la reunión con el terreno preparado.",
+   "simple": [
+    "Si presentas una migración contando primero toda la historia técnica, el ejecutivo te interrumpirá antes de llegar a lo que necesitas. Si empiezas diciendo «necesitamos tres meses de dos equipos para reducir los incidentes a la mitad», la conversación será sobre la decisión.",
+    "Con ejecutivos, la conclusión va primero."
+   ],
+   "rules": [
+    {
+     "label": "Estructura de la comunicación",
+     "text": "Situación (el contexto mínimo), complicación (qué problema hay), pregunta (qué hay que decidir) y respuesta (tu propuesta). Empieza por lo que necesitas de ellos.",
+     "note": "Es la estructura SCQA, útil para escribir y presentar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Por qué es difícil",
+     "simple": "Los ejecutivos tienen poco tiempo, mucho contexto distinto al tuyo y formas particulares de procesar la información. Algunos necesitan detalles para encontrar patrones, otros solo aceptan argumentos con datos, otros quieren la conclusión primero. Presentar a todos igual produce malentendidos.",
+     "lesson": "Cada ejecutivo procesa la información a su manera.",
+     "life": "Antes de presentar, averigua cómo prefiere recibir información ese ejecutivo: datos, historia o conclusión.",
+     "crossRef": "Conecta con Supercommunicators."
+    },
+    {
+     "title": "Empieza por la conclusión",
+     "simple": "Con ejecutivos, conviene empezar por lo que se necesita decidir y la propuesta, y dejar el detalle para cuando lo pidan. Si la conclusión está al final, puede que nunca se llegue a ella.",
+     "lesson": "Lo que necesitas de ellos va al principio.",
+     "life": "La primera diapositiva de tu presentación debe decir qué decisión necesitas y cuál es tu recomendación.",
+     "crossRef": "Conecta con la facilidad cognitiva de Kahneman."
+    },
+    {
+     "title": "Preparar el terreno",
+     "simple": "Las presentaciones importantes se ganan antes de la reunión: compartiendo el material con antelación, recogiendo objeciones de las personas clave y ajustando la propuesta. Así la reunión confirma una decisión en lugar de empezar la discusión desde cero.",
+     "lesson": "Las decisiones importantes se preparan antes de la reunión.",
+     "life": "Habla con cada persona clave por separado antes de la reunión de aprobación para conocer sus dudas.",
+     "crossRef": "Conecta con la ley 4 y la preparación de Never Split the Difference."
+    },
+    {
+     "title": "Manejar las desviaciones",
+     "simple": "Si el ejecutivo se desvía con preguntas, conviene responder y volver al tema, o anotar la pregunta para después. No hay que resistirse a su forma de procesar, sino guiarla hacia la decisión.",
+     "lesson": "Responde las desviaciones y vuelve a la decisión.",
+     "life": "Ten preparadas respuestas breves para las preguntas probables y un apéndice con los detalles.",
+     "crossRef": "Conecta con el control de la conversación."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Conoce al ejecutivo",
+     "text": "Cómo prefiere recibir información."
+    },
+    {
+     "title": "Conclusión primero",
+     "text": "Qué decisión necesitas."
+    },
+    {
+     "title": "Prepara el terreno",
+     "text": "Recoge objeciones antes."
+    },
+    {
+     "title": "Guía las desviaciones",
+     "text": "Vuelve siempre a la decisión."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Estilos",
+     "text": "Cada ejecutivo procesa distinto."
+    },
+    {
+     "title": "Conclusión",
+     "text": "Lo que necesitas va primero."
+    },
+    {
+     "title": "Preparación",
+     "text": "Se gana antes de la reunión."
+    },
+    {
+     "title": "Desvíos",
+     "text": "Responde y vuelve."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "Obtener el título donde estás",
+   "lede": "En la mayoría de las empresas, senior es el «nivel de carrera»: nadie espera que pases de ahí, y los sistemas de ascenso pueden incluso frenar el avance. Desde ese punto, ya no hay un camino estándar y hay que tomar el control de la propia progresión. Las herramientas son el documento de ascenso, un patrocinador, los proyectos adecuados, entrar en las conversaciones donde se decide y ser visible. También conviene saber que las oportunidades están repartidas de forma desigual dentro de las empresas.",
+   "centralIdea": "Pasar de senior a Staff no ocurre solo: exige tomar el control de la propia carrera con un plan, un patrocinador, visibilidad y acceso a las decisiones.",
+   "simple": [
+    "Hasta senior, tu jefe y el sistema de ascensos te van llevando. Después, puedes quedarte veinte años en el mismo nivel sin que nadie lo vea como un problema. Si quieres más, tienes que trazar tu propio camino.",
+    "El ascenso a Staff no es automático."
+   ],
+   "rules": [
+    {
+     "label": "Herramientas para el ascenso",
+     "text": "1) Documento de ascenso como mapa. 2) Un patrocinador, normalmente tu jefe directo. 3) Proyectos con alcance Staff. 4) Entrar y mantenerse en las conversaciones donde se decide. 5) Visibilidad sin acaparar.",
+     "note": "Se desarrollan en los capítulos 14 a 18."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El nivel de carrera",
+     "simple": "Las empresas esperan que todos lleguen a senior, pero no que pasen de ahí. Por eso, después de senior, el sistema deja de empujarte y puede incluso funcionar como una puerta cerrada, protegida por quienes ya tienen el título.",
+     "lesson": "Después de senior, nadie te empuja: tienes que avanzar tú.",
+     "life": "Si quieres llegar a Staff, no esperes a que tu evaluación anual lo proponga. Habla de ese objetivo explícitamente con tu jefe.",
+     "crossRef": "Conecta con The Manager's Path."
+    },
+    {
+     "title": "Tomar el control",
+     "simple": "Más allá de senior, la carrera se vuelve autodirigida. Hay que fijar el objetivo, entender qué se espera, buscar apoyos y elegir el trabajo con intención. Quien sigue esperando que su jefe lo guíe puede quedarse estancado.",
+     "lesson": "La carrera sénior es autodirigida.",
+     "life": "Escribe tu plan de carrera hacia Staff y revísalo con tu jefe cada trimestre.",
+     "crossRef": "Conecta con el capítulo 14."
+    },
+    {
+     "title": "Oportunidades desiguales",
+     "simple": "Dentro de una empresa, las oportunidades para demostrar trabajo de nivel Staff no están repartidas por igual: dependen de qué áreas valora la dirección, de qué trabajo es visible y de qué equipos reciben los proyectos importantes. A veces el área en que trabajas limita tu avance.",
+     "lesson": "Dónde trabajas dentro de la empresa influye en tus oportunidades.",
+     "life": "Si tu área tiene poca visibilidad, considera moverte a un equipo donde el trabajo de alto impacto sea más reconocido.",
+     "crossRef": "Conecta con el éxito para los exitosos de Meadows."
+    },
+    {
+     "title": "Suerte, tiempo y trabajo",
+     "simple": "Llegar a Staff suele combinar suerte, buen momento y trabajo. No se controla la suerte, pero sí se puede aumentar la probabilidad de aprovecharla preparándose, siendo visible y estando cerca de los problemas importantes.",
+     "lesson": "Prepárate para aprovechar la suerte cuando llegue.",
+     "life": "Mantén tu documento de logros al día y tus relaciones activas, para estar listo cuando aparezca la oportunidad.",
+     "crossRef": "Conecta con Thinking in Bets."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Declara tu objetivo",
+     "text": "Habla del ascenso explícitamente."
+    },
+    {
+     "title": "Escribe tu plan",
+     "text": "Y revísalo con tu jefe."
+    },
+    {
+     "title": "Evalúa tu área",
+     "text": "Si limita tus oportunidades."
+    },
+    {
+     "title": "Prepárate para la suerte",
+     "text": "Logros documentados y relaciones activas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Nivel de carrera",
+     "text": "Después de senior nadie empuja."
+    },
+    {
+     "title": "Control",
+     "text": "La carrera es autodirigida."
+    },
+    {
+     "title": "Desigualdad",
+     "text": "Las oportunidades no son parejas."
+    },
+    {
+     "title": "Suerte",
+     "text": "Prepárate para aprovecharla."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus",
+    "patrocinio"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 14,
+   "title": "El documento de ascenso",
+   "lede": "Muchos ven el documento de ascenso como el paso final antes de la promoción, pero Larson recomienda lo contrario: empezar a escribirlo mucho antes, como un mapa para llegar al objetivo. El documento resume por qué quieres el rol, tu impacto, tus proyectos, cómo ayudaste a otros, tus fortalezas y las brechas que podrían frenarte. Revisarlo con tu jefe y otras personas permite descubrir qué falta y trabajar en ello.",
+   "centralIdea": "Escribir el documento de ascenso mucho antes de pedirlo lo convierte en un mapa para llegar a Staff, no en un trámite final.",
+   "simple": [
+    "Si escribes hoy tu documento para Staff, verás enseguida qué secciones están vacías: quizás no tienes un proyecto que haya impactado a varios equipos. Ahora sabes en qué trabajar este año.",
+    "El documento es un mapa, no un trofeo."
+   ],
+   "rules": [
+    {
+     "label": "Contenido del documento",
+     "text": "Por qué quieres el rol. Resumen de tu impacto. Proyectos clave y tu papel en ellos. Cómo has hecho crecer a otros. Fortalezas. Brechas reales o percibidas y cómo las vas a cerrar.",
+     "note": "Cada punto en pocas oraciones."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El documento como mapa",
+     "simple": "Escribir el documento antes de estar listo muestra con claridad qué falta para llegar. Así se usa como guía para elegir proyectos y desarrollar habilidades, no solo como un formulario para un comité.",
+     "lesson": "Escribir temprano revela qué te falta.",
+     "life": "Abre hoy un documento con las secciones de tu ascenso y llena lo que puedas. Lo vacío es tu plan de trabajo.",
+     "crossRef": "Conecta con la vista externa y los objetivos próximos."
+    },
+    {
+     "title": "Saber por qué",
+     "simple": "Muchas personas deciden no buscar el nivel Staff, y está bien. Quien lo busca debe tener una razón clara, porque el rol implica un trabajo distinto. Sin esa razón, es fácil terminar en un puesto que no se disfruta.",
+     "lesson": "Ten claro por qué quieres el rol.",
+     "life": "Escribe en una frase por qué quieres ser Staff. Si no puedes, revisa si de verdad lo quieres.",
+     "crossRef": "Conecta con el capítulo 3."
+    },
+    {
+     "title": "No es una tarea solitaria",
+     "simple": "Conseguir un rol de liderazgo requiere el apoyo de otros. Revisar el documento con tu jefe, con colegas y con personas que ya son Staff te ayuda a ver tus brechas y a construir el apoyo que necesitarás.",
+     "lesson": "El ascenso se construye con el apoyo de otros.",
+     "life": "Pide a un Staff de tu empresa que revise tu documento y te diga qué le parece débil.",
+     "crossRef": "Conecta con el patrocinio del capítulo 15."
+    },
+    {
+     "title": "Nombrar las brechas",
+     "simple": "Incluir las brechas, reales o percibidas, permite trabajar en ellas antes de que alguien las use para frenar el ascenso. Reconocerlas muestra madurez y hace la conversación más honesta.",
+     "lesson": "Nombrar tus brechas permite cerrarlas a tiempo.",
+     "life": "Si te perciben como alguien que no se comunica bien con producto, planifica cómo cambiar esa percepción con hechos.",
+     "crossRef": "Conecta con Radical Candor."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Escribe hoy el documento",
+     "text": "Lo vacío es tu plan."
+    },
+    {
+     "title": "Define tu porqué",
+     "text": "En una frase."
+    },
+    {
+     "title": "Pide revisiones",
+     "text": "Jefe, colegas y Staff actuales."
+    },
+    {
+     "title": "Nombra tus brechas",
+     "text": "Y cómo cerrarlas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Mapa",
+     "text": "El documento guía el camino."
+    },
+    {
+     "title": "Porqué",
+     "text": "Ten una razón clara."
+    },
+    {
+     "title": "Apoyo",
+     "text": "Nadie asciende solo."
+    },
+    {
+     "title": "Brechas",
+     "text": "Nombrarlas permite cerrarlas."
+    }
+   ],
+   "keyTerms": [
+    "documento-de-ascenso",
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 15,
+   "title": "Encuentra a tu patrocinador",
+   "lede": "Muchas personas que ya hacen trabajo de nivel Staff no logran que se reconozca, y se frustran por la distancia entre su impacto real y el reconocido. La pieza que suele faltar es un patrocinador: alguien que hable a favor de tu trabajo en los espacios donde se decide, como las reuniones de calibración. Para el ascenso, casi siempre ese patrocinador tiene que ser tu jefe directo, a veces apoyado por otros líderes.",
+   "centralIdea": "Para que tu trabajo se reconozca en un ascenso necesitas un patrocinador que lo defienda donde se decide, y casi siempre ese patrocinador debe ser tu jefe directo.",
+   "simple": [
+    "En la reunión donde se deciden los ascensos, tú no estás. Lo que te ascienda o no depende de quién hable por ti y de qué tan convencido esté.",
+    "Ese es el papel del patrocinador."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Impacto real e impacto reconocido",
+     "simple": "Algunas personas no han llegado al nivel porque todavía no hacen trabajo de Staff, que no es simplemente ser un senior más rápido. Pero otras sí lo hacen y no son reconocidas, porque nadie con influencia defiende su trabajo donde se decide.",
+     "lesson": "Hacer el trabajo no basta si nadie lo defiende donde se decide.",
+     "life": "Pregunta a tu jefe con honestidad si tu trabajo ya es de nivel Staff o si te falta algo concreto.",
+     "crossRef": "Conecta con la visibilidad del capítulo 18."
+    },
+    {
+     "title": "El jefe directo como patrocinador",
+     "simple": "Para el ascenso, el patrocinador casi siempre tiene que ser el jefe directo: es quien convierte tu documento al formato de la empresa, quien te defiende en las reuniones de calibración y quien debe decirte con franqueza qué te falta.",
+     "lesson": "Sin el apoyo activo de tu jefe, el ascenso es muy difícil.",
+     "life": "Asegúrate de que tu jefe conoce tu objetivo, tu documento y está dispuesto a defenderte.",
+     "crossRef": "Conecta con el patrocinio del capítulo 2."
+    },
+    {
+     "title": "Patrocinadores adicionales",
+     "simple": "Además del jefe directo, puede hacer falta el apoyo del jefe de tu jefe u otros líderes que conozcan tu trabajo, sobre todo si tu jefe tiene poca influencia o es nuevo. Esos apoyos refuerzan la defensa en la calibración.",
+     "lesson": "Varios defensores pesan más que uno.",
+     "life": "Construye relación con el jefe de tu jefe mostrándole tu trabajo en reuniones periódicas.",
+     "crossRef": "Conecta con el poder de Pfeffer."
+    },
+    {
+     "title": "Cuando el jefe no puede patrocinar",
+     "simple": "Si tu jefe no tiene la influencia o la disposición para patrocinarte, el ascenso será muy difícil en esa posición. A veces la solución es cambiar de equipo o de jefe, más que esforzarse más.",
+     "lesson": "Sin un patrocinador posible, cambiar de lugar puede ser la salida.",
+     "life": "Si tras varias conversaciones tu jefe no apoya tu ascenso, evalúa moverte a un equipo con un líder que sí pueda hacerlo.",
+     "crossRef": "Conecta con el capítulo 19."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pide franqueza",
+     "text": "¿Mi trabajo es de nivel Staff?"
+    },
+    {
+     "title": "Alinea a tu jefe",
+     "text": "Que conozca y defienda tu objetivo."
+    },
+    {
+     "title": "Suma defensores",
+     "text": "Relación con el jefe de tu jefe."
+    },
+    {
+     "title": "Evalúa tu posición",
+     "text": "Si nadie puede patrocinarte, muévete."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Reconocimiento",
+     "text": "El trabajo necesita defensores."
+    },
+    {
+     "title": "Jefe",
+     "text": "Es el patrocinador clave."
+    },
+    {
+     "title": "Varios",
+     "text": "Más defensores pesan más."
+    },
+    {
+     "title": "Moverse",
+     "text": "Sin patrocinador, cambia de lugar."
+    }
+   ],
+   "keyTerms": [
+    "patrocinio",
+    "documento-de-ascenso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 16,
+   "title": "Proyectos Staff",
+   "lede": "Existe la idea de que para ascender a Staff hace falta completar un «proyecto Staff»: un proyecto tan complejo e importante que demuestra el nivel de quien lo lidera. La realidad es más variada: en algunas empresas es casi obligatorio, en otras no existe, y muchos llegaron al rol sin uno. Lo importante es entender qué valora tu empresa, y si hace falta un proyecto, elegir uno que importe y llevarlo hasta el final.",
+   "centralIdea": "El proyecto Staff es un requisito en algunas empresas y en otras no; lo importante es saber qué valora la tuya y, si hace falta, elegir un proyecto importante y terminarlo.",
+   "simple": [
+    "En una empresa, el ascenso a Staff casi siempre llega después de liderar un proyecto que involucra a varios equipos. En otra, llega por ser la persona que hace funcionar mejor a toda la organización, sin un proyecto estrella.",
+    "Averigua cuál es el caso en la tuya."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Un requisito informal en algunas empresas",
+     "simple": "En algunas empresas, aunque no esté escrito, se espera que quien asciende a Staff haya liderado un proyecto complejo con varias personas. En esas empresas, el proyecto funciona como prueba visible del nivel.",
+     "lesson": "Algunas empresas esperan un proyecto que demuestre el nivel.",
+     "life": "Pregunta a los Staff de tu empresa qué proyecto los llevó al ascenso. Verás si hay un patrón.",
+     "crossRef": "Conecta con las señales de Roth."
+    },
+    {
+     "title": "No siempre hace falta",
+     "simple": "Muchas personas llegaron a Staff sin un gran proyecto, porque su valor estaba en hacer funcionar mejor a toda la organización, en ser expertos a quienes todos consultan o en mejorar la calidad de forma continua. No todos los arquetipos encajan con la idea del gran proyecto.",
+     "lesson": "Hay caminos a Staff que no pasan por un gran proyecto.",
+     "life": "Si tu valor está en desbloquear a muchos equipos, documenta ese impacto en lugar de buscar un proyecto artificial.",
+     "crossRef": "Conecta con los arquetipos del capítulo 1."
+    },
+    {
+     "title": "Elegir y terminar",
+     "simple": "Si tu empresa espera un proyecto Staff, conviene elegir uno que realmente importe para la organización, que tenga apoyo de la dirección y que puedas llevar hasta el final. Un proyecto importante a medio terminar no demuestra nada.",
+     "lesson": "Un proyecto importante solo cuenta si se termina.",
+     "life": "Antes de aceptar liderar un proyecto grande, verifica que tenga patrocinio y un alcance que se pueda completar.",
+     "crossRef": "Conecta con terminar las cosas del capítulo 4."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Averigua qué se espera",
+     "text": "Pregunta cómo ascendieron otros."
+    },
+    {
+     "title": "Documenta otros impactos",
+     "text": "No todos necesitan un gran proyecto."
+    },
+    {
+     "title": "Elige proyectos con apoyo",
+     "text": "Y que puedas terminar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Requisito",
+     "text": "Depende de la empresa."
+    },
+    {
+     "title": "Caminos",
+     "text": "No todos pasan por un proyecto."
+    },
+    {
+     "title": "Terminar",
+     "text": "Solo cuenta lo terminado."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus",
+    "arquetipos-staff"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 17,
+   "title": "Entra en la sala, y quédate",
+   "lede": "Una de las frustraciones más comunes de los ingenieros es no estar en la sala donde se toman las decisiones importantes. No hay una sola sala: a lo largo de la carrera aparecen salas nuevas, desde la planificación del sprint hasta la estrategia de la empresa. Larson explica cómo entrar, aportando valor, pidiendo acceso con razones y trayendo una perspectiva que falta, y cómo quedarse: ser útil, discreto, preparado y no acaparar.",
+   "centralIdea": "Entrar en las conversaciones donde se decide requiere aportar algo que falta, y quedarse requiere ser útil, preparado y discreto.",
+   "simple": [
+    "Si te enteras de las decisiones de arquitectura cuando ya están tomadas, pide participar explicando qué perspectiva aportarías. Una vez dentro, prepárate, aporta poco pero valioso y respeta la confidencialidad.",
+    "Así te vuelven a invitar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "No hay una sola sala",
+     "simple": "A lo largo de la carrera hay muchas salas: la planificación del equipo, la del área, la de la dirección técnica, la de la empresa. Entrar en cada una es un desafío que se repite, por lo que conviene aprender a hacerlo bien.",
+     "lesson": "Entrar en las salas es una habilidad que se practica toda la carrera.",
+     "life": "Identifica cuál es la próxima sala donde tu perspectiva haría falta y apunta a ella.",
+     "crossRef": "Conecta con el capítulo 3."
+    },
+    {
+     "title": "Cómo entrar",
+     "simple": "Se entra a una sala aportando algo que falta: una perspectiva técnica, información o capacidad de ejecución. Pedir acceso explicando qué se aportaría funciona mejor que pedirlo por estatus.",
+     "lesson": "Entras cuando aportas lo que la sala necesita.",
+     "life": "Dile a tu director: «En la planificación del trimestre podría ayudar a detectar dependencias técnicas antes de comprometer fechas».",
+     "crossRef": "Conecta con el interés del otro de la ley 13."
+    },
+    {
+     "title": "Cómo quedarse",
+     "simple": "Para seguir siendo invitado, hay que ser útil: llegar preparado, aportar de forma breve y valiosa, no acaparar la conversación y mantener la confidencialidad. Quien convierte cada reunión en su escenario deja de ser invitado.",
+     "lesson": "Te quedas en la sala si haces que tu presencia valga la pena.",
+     "life": "En reuniones con la dirección, habla menos y con más precisión. Y nunca compartas fuera lo que se discutió en confianza.",
+     "crossRef": "Conecta con la ley 4 de Greene."
+    },
+    {
+     "title": "Cuando no te dejan entrar",
+     "simple": "A veces no se consigue acceso por razones que no dependen de uno. En ese caso, se puede influir a través de quienes sí están en la sala, compartiendo con ellos la perspectiva y la información antes de la reunión.",
+     "lesson": "Si no puedes entrar, influye a través de quien sí está.",
+     "life": "Si no estás en la reunión de presupuesto, prepara a tu jefe con los datos técnicos que necesita para defender tu proyecto.",
+     "crossRef": "Conecta con el eslabón débil de la ley 33."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Identifica la próxima sala",
+     "text": "Donde tu perspectiva falta."
+    },
+    {
+     "title": "Pide acceso con razones",
+     "text": "Explica qué aportarías."
+    },
+    {
+     "title": "Sé útil y discreto",
+     "text": "Para que te vuelvan a invitar."
+    },
+    {
+     "title": "Influye indirectamente",
+     "text": "Prepara a quien sí está."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Salas",
+     "text": "Siempre hay una más."
+    },
+    {
+     "title": "Entrar",
+     "text": "Aportando lo que falta."
+    },
+    {
+     "title": "Quedarse",
+     "text": "Siendo útil y discreto."
+    },
+    {
+     "title": "Indirecto",
+     "text": "Influye a través de otros."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 18,
+   "title": "Ser visible",
+   "lede": "Llegar a Staff combina suerte y trabajo, y una parte del trabajo es la reputación: no se llega a Staff sin una buena reputación en la empresa. Muchas personas tienen la capacidad técnica pero no la visibilidad. Larson propone formas de ser visible sin acaparar: escribir y compartir, enseñar, hablar en espacios internos, mostrar el trabajo del equipo y relacionarse con la dirección. Ser visible no es presumir, es que tu trabajo se conozca.",
+   "centralIdea": "No se llega a Staff sin una buena reputación; ser visible es que tu trabajo y su impacto se conozcan, sin acaparar.",
+   "simple": [
+    "Si resolviste un problema difícil que ahorró meses de trabajo a otros equipos, pero nadie fuera de tu equipo lo sabe, para la empresa es como si no hubiera pasado.",
+    "El trabajo invisible no se reconoce."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La reputación importa",
+     "simple": "Para llegar a Staff hace falta una buena reputación dentro de la empresa, no solo capacidad técnica. Muchas personas tienen las habilidades, pero su trabajo no se conoce más allá de su equipo.",
+     "lesson": "La capacidad sin reputación no se reconoce.",
+     "life": "Pregunta a alguien de otra área qué sabe de tu trabajo. Su respuesta mide tu reputación.",
+     "crossRef": "Conecta con la ley 5 de Greene."
+    },
+    {
+     "title": "Escribir y compartir",
+     "simple": "Escribir documentos, notas técnicas o resúmenes de lo aprendido y compartirlos ampliamente es una de las formas más efectivas de ser visible, porque llega a muchas personas y deja un registro duradero.",
+     "lesson": "Lo escrito y compartido llega lejos.",
+     "life": "Después de resolver un problema complejo, escribe un resumen de lo aprendido y compártelo con otros equipos.",
+     "crossRef": "Conecta con la escritura de estrategia."
+    },
+    {
+     "title": "Enseñar y hablar",
+     "simple": "Dar charlas internas, enseñar a otros o participar en espacios técnicos de la empresa da visibilidad y además hace crecer a otros. Es una forma de visibilidad que aporta valor en sí misma.",
+     "lesson": "Enseñar te hace visible y ayuda a otros.",
+     "life": "Ofrece una charla interna sobre algo que dominas, como una práctica o una herramienta que usa tu equipo.",
+     "crossRef": "Conecta con el patrocinio."
+    },
+    {
+     "title": "Visible sin acaparar",
+     "simple": "Ser visible no debe significar quedarse con el crédito de otros ni acaparar la atención. La mejor visibilidad incluye mostrar el trabajo del equipo y reconocer a quienes participaron.",
+     "lesson": "La buena visibilidad incluye al equipo.",
+     "life": "Cuando presentes un logro, nombra a quienes lo hicieron posible. Eso mejora tu reputación, no la reduce.",
+     "crossRef": "Conecta con el límite ético de la ley 7."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide tu reputación",
+     "text": "Pregunta fuera de tu equipo."
+    },
+    {
+     "title": "Escribe lo aprendido",
+     "text": "Y compártelo."
+    },
+    {
+     "title": "Enseña",
+     "text": "Charlas y mentoría."
+    },
+    {
+     "title": "Incluye al equipo",
+     "text": "Reconoce a quienes participaron."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Reputación",
+     "text": "Sin ella, no hay ascenso."
+    },
+    {
+     "title": "Escritura",
+     "text": "Llega lejos y dura."
+    },
+    {
+     "title": "Enseñar",
+     "text": "Visibilidad con valor."
+    },
+    {
+     "title": "Incluir",
+     "text": "Visible sin acaparar."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus",
+    "trabajo-de-pegamento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 19,
+   "title": "Cambiar de empresa para obtener el título",
+   "lede": "Muchas personas llegan a Staff cambiando de empresa. La empresa actual es la que mejor conoce tus fortalezas, pero también tus debilidades pasadas, y puede seguir viéndote como eras hace años. Una empresa nueva te evalúa por lo que eres hoy. Larson explica cuándo conviene quedarse y cuándo irse, reconociendo que no todos tienen la misma flexibilidad para cambiar de trabajo.",
+   "centralIdea": "Cambiar de empresa puede ser la vía más rápida a Staff porque te evalúan por lo que eres hoy, pero quedarse conserva la credibilidad acumulada.",
+   "simple": [
+    "En tu empresa actual, quizás todavía te ven como el desarrollador junior que entró hace seis años. En una empresa nueva, te contratan por lo que sabes hoy, y puedes entrar directamente como Staff.",
+    "A veces cambiar de lugar cambia cómo te ven."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Por qué funciona irse",
+     "simple": "La empresa actual conoce tu historia completa, incluidas tus etapas anteriores, y puede tardar en actualizar su imagen de ti. Una empresa nueva te evalúa por tu experiencia actual, y en el proceso de contratación es posible negociar el nivel directamente.",
+     "lesson": "Una empresa nueva te ve como eres hoy.",
+     "life": "Si sientes que tu empresa te sigue viendo como eras al entrar, explorar otras opciones puede darte el nivel que mereces.",
+     "crossRef": "Conecta con el punto de referencia de Kahneman."
+    },
+    {
+     "title": "Lo que se pierde al irse",
+     "simple": "Al cambiar de empresa se pierde la credibilidad interna acumulada, las relaciones y el conocimiento del contexto. Hay que reconstruirlos, y eso toma tiempo. A veces quedarse y construir el caso es mejor.",
+     "lesson": "Irse cuesta la credibilidad y las relaciones construidas.",
+     "life": "Antes de irte, compara el tiempo que te tomaría ascender donde estás con el tiempo de reconstruir tu credibilidad en otro lugar.",
+     "crossRef": "Conecta con el costo de oportunidad."
+    },
+    {
+     "title": "No todos tienen la misma libertad",
+     "simple": "Cambiar de trabajo es más fácil para unos que para otros: algunas personas dependen de una visa, sostienen a su familia o viven donde hay pocas empresas. Los consejos sobre cambiar de empresa deben adaptarse a esas restricciones.",
+     "lesson": "Adapta la decisión a tus restricciones reales.",
+     "life": "Si cambiar de empresa es arriesgado para tu situación, concéntrate en construir el caso donde estás y en buscar un buen patrocinador.",
+     "crossRef": "Conecta con el capítulo 15."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Evalúa cómo te ven",
+     "text": "Si tu empresa te sigue viendo como antes."
+    },
+    {
+     "title": "Compara tiempos",
+     "text": "Ascender aquí frente a reconstruir allá."
+    },
+    {
+     "title": "Considera tus restricciones",
+     "text": "Visa, familia, mercado."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Nueva mirada",
+     "text": "Otra empresa te ve como eres hoy."
+    },
+    {
+     "title": "Costo",
+     "text": "Irse cuesta credibilidad."
+    },
+    {
+     "title": "Restricciones",
+     "text": "No todos son igual de libres."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus",
+    "costo-de-oportunidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 20,
+   "title": "Encontrar la empresa adecuada",
+   "lede": "Hay pocas formas de llegar a Staff: negociar el título al cambiar de empresa, o encontrar un lugar donde crecer con un patrocinador que te apoye. En ambos casos, elegir bien la empresa es lo más importante. Larson recomienda buscar empresas que estén creciendo rápido, que tengan roles Staff definidos y que valoren el tipo de trabajo que te gusta hacer, y evaluar con cuidado el liderazgo y la cultura antes de aceptar.",
+   "centralIdea": "Elegir la empresa adecuada es decisivo para llegar a Staff: conviene buscar crecimiento, roles Staff definidos y una cultura que valore tu tipo de trabajo.",
+   "simple": [
+    "Una empresa que crece rápido necesita líderes técnicos nuevos cada año; una estancada tiene pocos puestos y mucha competencia por ellos.",
+    "El contexto decide cuántas oportunidades hay."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Empresas que crecen",
+     "simple": "Las empresas que crecen rápido crean más puestos de liderazgo técnico de los que pueden cubrir internamente, por lo que ofrecen más oportunidades de ascenso. En empresas estancadas, los puestos Staff son pocos y están ocupados.",
+     "lesson": "El crecimiento de la empresa multiplica las oportunidades.",
+     "life": "Al evaluar una oferta, pregunta cuánto ha crecido el equipo de ingeniería en el último año y cuánto planea crecer.",
+     "crossRef": "Conecta con el aprovechar las olas de Rumelt."
+    },
+    {
+     "title": "Roles Staff definidos",
+     "simple": "En empresas donde el rol Staff está definido y hay varias personas en él, es más claro qué se espera y cómo se llega. En empresas sin ese rol, puede que el único camino de crecimiento sea la gerencia.",
+     "lesson": "Busca empresas que ya tengan el camino técnico definido.",
+     "life": "Pregunta en las entrevistas cuántos Staff hay, qué hacen y cómo llegaron.",
+     "crossRef": "Conecta con los arquetipos."
+    },
+    {
+     "title": "Cultura y valores",
+     "simple": "Lo que una empresa valora determina qué trabajo se reconoce. Si la dirección premia la urgencia actuada o la lealtad personal, el éxito dependerá de eso. Conviene investigar qué valora de verdad la empresa antes de entrar.",
+     "lesson": "Lo que la empresa valora decide qué se reconoce.",
+     "life": "Pregunta a empleados actuales qué tipo de trabajo fue reconocido en las últimas promociones.",
+     "crossRef": "Conecta con el lucimiento del capítulo 4."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta por el crecimiento",
+     "text": "Más crecimiento, más oportunidades."
+    },
+    {
+     "title": "Pregunta por los Staff actuales",
+     "text": "Qué hacen y cómo llegaron."
+    },
+    {
+     "title": "Investiga qué se premia",
+     "text": "Antes de aceptar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Crecimiento",
+     "text": "Multiplica las oportunidades."
+    },
+    {
+     "title": "Definición",
+     "text": "Busca caminos claros."
+    },
+    {
+     "title": "Cultura",
+     "text": "Decide qué se reconoce."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 21,
+   "title": "Entrevistas para roles Staff-plus",
+   "lede": "Para roles senior, las entrevistas son bastante predecibles. Para roles Staff, cada empresa hace algo distinto: puede ser la misma entrevista que para senior, una entrevista de gerente con un problema de programación o algo totalmente diferente. Larson describe los componentes comunes, como diseño de sistemas, presentación de proyectos pasados, preguntas de liderazgo y conversaciones con la dirección, y recomienda preparar historias concretas de impacto y aclarar con la empresa qué evaluarán.",
+   "centralIdea": "Las entrevistas Staff varían mucho entre empresas; conviene preguntar qué se evaluará y llevar historias concretas de impacto y liderazgo.",
+   "simple": [
+    "En una entrevista Staff te pueden pedir que expliques cómo convenciste a tres equipos de adoptar un cambio técnico. No basta con decir que lo hiciste: hay que contar qué problema había, qué hiciste y qué resultado tuvo.",
+    "Prepara tus historias de impacto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Entrevistas poco estandarizadas",
+     "simple": "Muchas empresas no tienen claro cómo evaluar a un Staff, así que sus entrevistas varían mucho. Conviene preguntar al reclutador qué etapas habrá y qué se evaluará en cada una, para prepararse bien.",
+     "lesson": "Pregunta qué se evaluará antes de prepararte.",
+     "life": "Pide al reclutador una descripción de cada entrevista y qué buscan los entrevistadores.",
+     "crossRef": "Conecta con la estructura de la contratación de Noise."
+    },
+    {
+     "title": "Historias de impacto",
+     "simple": "En los roles Staff se evalúa sobre todo el impacto y el liderazgo. Preparar historias concretas, con el problema, lo que hiciste y el resultado, permite demostrar ese nivel mejor que respuestas generales.",
+     "lesson": "Las historias concretas demuestran el nivel.",
+     "life": "Prepara cinco historias de proyectos donde tuviste impacto más allá de tu equipo, con datos del resultado.",
+     "crossRef": "Conecta con el documento de ascenso."
+    },
+    {
+     "title": "Evaluar a la empresa",
+     "simple": "La entrevista también es una oportunidad para evaluar a la empresa: qué hacen sus Staff, cómo se toman las decisiones técnicas y si el rol que ofrecen encaja con el arquetipo que quieres.",
+     "lesson": "Entrevista también a la empresa.",
+     "life": "Pregunta a tus entrevistadores cómo se tomó la última decisión técnica importante y quién participó.",
+     "crossRef": "Conecta con el capítulo 20."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta el proceso",
+     "text": "Qué se evaluará en cada etapa."
+    },
+    {
+     "title": "Prepara historias",
+     "text": "Problema, acción y resultado."
+    },
+    {
+     "title": "Evalúa la empresa",
+     "text": "Cómo deciden y qué hacen sus Staff."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Variedad",
+     "text": "Cada empresa entrevista distinto."
+    },
+    {
+     "title": "Historias",
+     "text": "Lo concreto demuestra el nivel."
+    },
+    {
+     "title": "Doble vía",
+     "text": "Tú también evalúas."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 22,
+   "title": "Negociar tu oferta",
+   "lede": "Durante gran parte de la carrera, las ofertas se calculan con un sistema: una tabla, un rango o el salario anterior. Pero a partir de cierto nivel, las empresas están dispuestas a hacer ofertas a la medida, negociando aspectos que normalmente no se negocian, como el título, el alcance del rol o condiciones de trabajo. Nadie avisa cuando se cruza ese umbral, así que hay que saber reconocerlo y negociar con preparación.",
+   "centralIdea": "A partir de cierto nivel, las ofertas dejan de salir de una tabla y se pueden negociar a la medida, incluidos el título y el alcance del rol.",
+   "simple": [
+    "Como junior, la oferta viene de una tabla y apenas se mueve. Como Staff en una empresa grande con pocos de tu nivel, puedes negociar el título, el alcance del puesto e incluso dónde trabajar.",
+    "Hay que saber cuándo se puede pedir más."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ofertas por sistema y a la medida",
+     "simple": "La mayoría de las ofertas salen de un sistema: rangos fijos por nivel o el salario anterior. A partir de cierto nivel, sobre todo en empresas grandes con pocas personas en ese nivel, las empresas aceptan ofertas a la medida y negocian aspectos fuera del sistema.",
+     "lesson": "En niveles altos, la oferta se puede construir a la medida.",
+     "life": "Si te contratan como Staff en una empresa grande, pregunta qué otros aspectos además del salario son negociables.",
+     "crossRef": "Conecta con Never Split the Difference."
+    },
+    {
+     "title": "Qué se puede negociar",
+     "simple": "Además del salario, se pueden negociar el título, el nivel, el alcance del rol, el equipo, las acciones, el bono de entrada, la fecha de inicio, el tiempo libre y la flexibilidad de lugar u horario.",
+     "lesson": "La oferta tiene muchas dimensiones además del salario.",
+     "life": "Prepara una lista de lo que más valoras (título, alcance, flexibilidad) y negocia esos puntos, no solo el sueldo.",
+     "crossRef": "Conecta con ampliar el pastel de Getting to Yes."
+    },
+    {
+     "title": "Prepararse para negociar",
+     "simple": "Negociar bien requiere conocer el mercado, tener alternativas reales y saber qué se quiere. Tener otra oferta mejora mucho la posición, porque es la mejor alternativa si no hay acuerdo.",
+     "lesson": "Las alternativas reales son la base de la negociación.",
+     "life": "Antes de negociar, investiga los rangos del mercado para tu nivel y, si puedes, ten otra oferta en curso.",
+     "crossRef": "Conecta con el MAAN de Getting to Yes."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Reconoce el umbral",
+     "text": "Cuándo la oferta se puede hacer a la medida."
+    },
+    {
+     "title": "Lista lo que valoras",
+     "text": "Más allá del salario."
+    },
+    {
+     "title": "Construye alternativas",
+     "text": "Conoce el mercado y ten opciones."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Medida",
+     "text": "En niveles altos, todo se negocia."
+    },
+    {
+     "title": "Dimensiones",
+     "text": "La oferta no es solo salario."
+    },
+    {
+     "title": "Alternativas",
+     "text": "Son tu fuerza."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus",
+    "mejor-alternativa-maan"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 23,
+   "title": "Lecciones de quienes ya llegaron",
+   "lede": "El libro incluye entrevistas a ingenieros en roles Staff-plus de distintas empresas. Aquí se resumen, sin anécdotas, los patrones que se repiten: el rol cambia según la empresa y el arquetipo, casi todos programan menos, el patrocinio de un jefe fue decisivo, la visibilidad importa tanto como la capacidad, y el trabajo que más energía les da es el que los mantiene en el rol a largo plazo.",
+   "centralIdea": "Quienes llegaron a Staff coinciden en que el rol varía mucho, que el patrocinio y la visibilidad fueron decisivos y que lo que sostiene la carrera es el trabajo que da energía.",
+   "simple": [
+    "Si comparas las carreras de muchos Staff, los detalles cambian, pero se repiten las mismas piezas: alguien que los patrocinó, trabajo visible más allá de su equipo y un tipo de problema que disfrutaban resolver.",
+    "Esos patrones son la lección."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El rol depende del contexto",
+     "simple": "Lo que hace un Staff varía mucho según la empresa, su tamaño, su cultura y el arquetipo del rol. No hay una sola forma correcta de ejercerlo; hay que adaptarlo a lo que la organización necesita.",
+     "lesson": "No hay una sola forma de ser Staff.",
+     "life": "No copies el rol de un Staff de otra empresa. Pregunta qué necesita tu organización de alguien en ese nivel.",
+     "crossRef": "Conecta con los arquetipos."
+    },
+    {
+     "title": "Programar menos, pero seguir cerca del código",
+     "simple": "Casi todos programan menos que antes, pero muchos mantienen algo de trabajo práctico para que sus decisiones estratégicas sigan conectadas con la realidad del equipo. Leen mucho código y hacen muchas revisiones.",
+     "lesson": "Programa menos, pero no te desconectes del código.",
+     "life": "Reserva algo de tiempo cada semana para revisar código o hacer una tarea pequeña, para mantenerte en contacto con la realidad técnica.",
+     "crossRef": "Conecta con el capítulo 2."
+    },
+    {
+     "title": "Patrocinio y visibilidad",
+     "simple": "Un tema común es que el apoyo de un buen jefe o patrocinador fue decisivo, y que trabajar la reputación fuera del propio equipo fue tan importante como la habilidad técnica.",
+     "lesson": "Patrocinio y reputación pesan tanto como la habilidad.",
+     "life": "Invierte en la relación con tu jefe y en que tu trabajo se conozca en otras áreas.",
+     "crossRef": "Conecta con los capítulos 15 y 18."
+    },
+    {
+     "title": "Buscar energía, no solo impacto",
+     "simple": "Varios coinciden en que lo que los mantiene en el rol es encontrar el trabajo que les da energía, no solo el que tiene más impacto para la empresa. Un rol que no disfrutas es difícil de sostener.",
+     "lesson": "La energía sostiene la carrera a largo plazo.",
+     "life": "Al elegir proyectos, considera también cuáles te dan energía. Un rol sostenible combina impacto y motivación.",
+     "crossRef": "Conecta con el bienestar experimentado de Kahneman."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Adapta el rol",
+     "text": "A lo que tu organización necesita."
+    },
+    {
+     "title": "Mantente cerca del código",
+     "text": "Revisiones y tareas pequeñas."
+    },
+    {
+     "title": "Cuida patrocinio y reputación",
+     "text": "Pesan tanto como la habilidad."
+    },
+    {
+     "title": "Busca energía",
+     "text": "Para sostener el rol."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Contexto",
+     "text": "No hay una sola forma."
+    },
+    {
+     "title": "Código",
+     "text": "Menos, pero cerca."
+    },
+    {
+     "title": "Apoyo",
+     "text": "Patrocinio y reputación."
+    },
+    {
+     "title": "Energía",
+     "text": "Sostiene la carrera."
+    }
+   ],
+   "keyTerms": [
+    "staff-plus",
+    "arquetipos-staff",
+    "patrocinio"
+   ],
+   "exercises": []
+  }
+ ]
+}

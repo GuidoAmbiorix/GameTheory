@@ -18,6 +18,12 @@
   "definition": "Forma de razonar que compara con la última unidad o la peor alternativa todavía en uso; el valor de lo escaso se mide por su diferencia con esa alternativa marginal."
  },
  {
+  "slug": "arquetipos-staff",
+  "term": "Arquetipos de Staff engineer",
+  "english": "Staff engineer archetypes",
+  "definition": "Cuatro patrones de rol técnico sénior: Tech Lead (guía un equipo), Arquitecto (dueño de un dominio técnico), Solucionador (resuelve problemas críticos) y Mano Derecha (extiende la atención de un ejecutivo)."
+ },
+ {
   "slug": "arrepentimiento",
   "term": "Arrepentimiento (regret)",
   "english": "Regret",
@@ -58,6 +64,12 @@
   "term": "Bienestar social",
   "english": "Social welfare",
   "definition": "Suma de las valoraciones de los participantes por lo que reciben; un mecanismo que lo maximiza asigna cada bien a quien más lo valora."
+ },
+ {
+  "slug": "calidad-tecnica",
+  "term": "Calidad técnica",
+  "english": "Technical quality",
+  "definition": "Grado en que el software y sus prácticas permiten avanzar con rapidez y seguridad; se gestiona con intervenciones escalonadas, desde arreglar puntos calientes hasta programas de calidad."
  },
  {
   "slug": "ciclo-de-balance",
@@ -120,6 +132,18 @@
   "definition": "Uso de la economía y la teoría de juegos para crear o corregir las reglas de un mercado de modo que funcione bien para quienes participan."
  },
  {
+  "slug": "documento-de-ascenso",
+  "term": "Documento de ascenso",
+  "english": "Promotion packet",
+  "definition": "Documento que resume el impacto, los proyectos, las fortalezas y las brechas de una persona para justificar un ascenso; conviene escribirlo con mucha antelación como mapa del camino."
+ },
+ {
+  "slug": "documento-de-diseno",
+  "term": "Documento de diseño",
+  "english": "Design document",
+  "definition": "Documento que describe una decisión técnica concreta, el problema que resuelve, las alternativas consideradas y sus compromisos."
+ },
+ {
   "slug": "ecuacion-del-error",
   "term": "Ecuación del error",
   "english": "Error equation",
@@ -172,6 +196,12 @@
   "term": "Espesor del mercado",
   "english": "Market thickness",
   "definition": "Cantidad de participantes que están disponibles al mismo tiempo en un mercado. Un mercado espeso ofrece muchas opciones y facilita encontrar buenas coincidencias."
+ },
+ {
+  "slug": "estrategia-de-ingenieria",
+  "term": "Estrategia de ingeniería",
+  "english": "Engineering strategy",
+  "definition": "Documento que resume los patrones de decisiones técnicas reales en un diagnóstico y unas políticas guía, para que los equipos decidan rápido y alineados; varias estrategias proyectadas forman una visión."
  },
  {
   "slug": "estructura-del-sistema",
@@ -384,6 +414,12 @@
   "definition": "Patrón de los precios en un mercado eficiente: como toda la información conocida ya está en el precio, solo cambia con noticias nuevas e impredecibles, por lo que sus movimientos parecen al azar."
  },
  {
+  "slug": "patrocinio",
+  "term": "Patrocinio",
+  "english": "Sponsorship",
+  "definition": "Uso activo de la propia influencia y reputación para que otra persona avance: recomendarla para oportunidades, respaldarla en público y darle visibilidad. Va más allá de la mentoría, que comparte consejos."
+ },
+ {
   "slug": "patron-de-cuatro-casillas",
   "term": "Patrón de cuatro casillas",
   "english": "Fourfold pattern",
@@ -510,6 +546,12 @@
   "definition": "Tiempo que pasa entre un cambio y su percepción, la decisión de respuesta o el efecto de la acción; los retrasos en ciclos de balance producen oscilaciones."
  },
  {
+  "slug": "staff-plus",
+  "term": "Roles Staff-plus",
+  "english": "Staff-plus roles",
+  "definition": "Roles de liderazgo técnico por encima del nivel senior (Staff, Principal, Distinguished) que permiten crecer en impacto sin gestionar personas."
+ },
+ {
   "slug": "ruido",
   "term": "Ruido (en el juicio)",
   "english": "Noise",
@@ -586,6 +628,12 @@
   "term": "Teoría de las perspectivas",
   "english": "Prospect theory",
   "definition": "Modelo de decisión con riesgo de Kahneman y Tversky: los resultados se evalúan como ganancias o pérdidas respecto a un punto de referencia, con sensibilidad decreciente y con las pérdidas pesando más que las ganancias equivalentes."
+ },
+ {
+  "slug": "trabajo-de-pegamento",
+  "term": "Trabajo de pegamento",
+  "english": "Glue work",
+  "definition": "Tareas necesarias pero poco visibles que mantienen un equipo avanzando: coordinar, desbloquear, documentar y dar seguimiento; son valiosas y fáciles de subestimar."
  },
  {
   "slug": "trampas-de-los-sistemas",
