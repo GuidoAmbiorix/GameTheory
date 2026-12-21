@@ -12,10 +12,40 @@
   "definition": "Proceso en el que los participantes cierran tratos cada vez más temprano para ganarle a la competencia, hasta que el mercado decide con poca información y pierde espesor."
  },
  {
+  "slug": "analisis-marginal",
+  "term": "Análisis marginal",
+  "english": "Marginal analysis",
+  "definition": "Forma de razonar que compara con la última unidad o la peor alternativa todavía en uso; el valor de lo escaso se mide por su diferencia con esa alternativa marginal."
+ },
+ {
+  "slug": "autoseleccion",
+  "term": "Autoselección",
+  "english": "Self-selection",
+  "definition": "Mecanismo en el que se ofrecen varias opciones diseñadas para que cada persona, al elegir, revele su tipo o cuánto valora algo, sin que haya que preguntarle."
+ },
+ {
+  "slug": "bandido-estacionario",
+  "term": "Bandido estacionario",
+  "english": "Stationary bandit",
+  "definition": "Idea de Mancur Olson: un gobernante que espera quedarse mucho tiempo tiene interés en que la gente produzca para seguir cobrándole, por lo que extrae menos y protege más que un bandido de paso."
+ },
+ {
+  "slug": "competencia-perfecta",
+  "term": "Competencia perfecta",
+  "english": "Perfect competition",
+  "definition": "Situación de mercado con muchos compradores y vendedores de un producto igual, donde nadie puede fijar el precio y este termina igual al costo de producir una unidad más."
+ },
+ {
   "slug": "congestion-del-mercado",
   "term": "Congestión del mercado",
   "english": "Market congestion",
   "definition": "Situación en la que los participantes no tienen tiempo suficiente para considerar todas las opciones disponibles, por lo que deciden con información parcial."
+ },
+ {
+  "slug": "costo-de-oportunidad",
+  "term": "Costo de oportunidad",
+  "english": "Opportunity cost",
+  "definition": "Valor de la mejor alternativa a la que se renuncia al elegir algo; es el costo real de cualquier decisión."
  },
  {
   "slug": "diseno-de-mercados",
@@ -28,6 +58,18 @@
   "term": "Espesor del mercado",
   "english": "Market thickness",
   "definition": "Cantidad de participantes que están disponibles al mismo tiempo en un mercado. Un mercado espeso ofrece muchas opciones y facilita encontrar buenas coincidencias."
+ },
+ {
+  "slug": "impuesto-pigouviano",
+  "term": "Impuesto pigouviano",
+  "english": "Pigouvian tax",
+  "definition": "Cobro igual al daño que una actividad causa a terceros, para que quien decide considere el costo completo y reduzca la actividad hasta el nivel conveniente para todos."
+ },
+ {
+  "slug": "instituciones",
+  "term": "Instituciones",
+  "english": "Institutions",
+  "definition": "Reglas formales e informales que deciden quién puede quedarse con qué, como los derechos de propiedad, los tribunales y las leyes que se cumplen; determinan si vale la pena invertir y producir."
  },
  {
   "slug": "intercambio-de-rinones",
@@ -60,6 +102,30 @@
   "definition": "Oferta que vence en muy poco tiempo para que quien la recibe no pueda comparar con otras opciones antes de decidir."
  },
  {
+  "slug": "paseo-aleatorio",
+  "term": "Paseo aleatorio",
+  "english": "Random walk",
+  "definition": "Patrón de los precios en un mercado eficiente: como toda la información conocida ya está en el precio, solo cambia con noticias nuevas e impredecibles, por lo que sus movimientos parecen al azar."
+ },
+ {
+  "slug": "poder-de-la-escasez",
+  "term": "Poder de la escasez",
+  "english": "Scarcity power",
+  "definition": "Poder de negociación que obtiene quien controla algo difícil de reemplazar; le permite quedarse con una parte mayor del valor creado."
+ },
+ {
+  "slug": "senal-de-precios",
+  "term": "Precio como señal",
+  "english": "Price signal",
+  "definition": "Función de los precios de resumir información dispersa sobre escasez y valor, para que cada persona ajuste sus decisiones sin conocer toda la información."
+ },
+ {
+  "slug": "renta-economica",
+  "term": "Renta económica",
+  "english": "Economic rent",
+  "definition": "Pago que recibe el dueño de un recurso escaso por encima de lo necesario para que ese recurso esté disponible; premia la posesión, no el esfuerzo."
+ },
+ {
   "slug": "senal-costosa",
   "term": "Señal costosa",
   "english": "Costly signal",
@@ -76,6 +142,12 @@
   "term": "Transacción repugnante",
   "english": "Repugnant transaction",
   "definition": "Intercambio que algunas personas quieren hacer pero que otras rechazan por razones morales, aunque no les afecte directamente, sobre todo cuando involucra dinero."
+ },
+ {
+  "slug": "ventaja-comparativa",
+  "term": "Ventaja comparativa",
+  "english": "Comparative advantage",
+  "definition": "Capacidad de producir algo con menor costo de oportunidad que otro. Dos partes ganan al comerciar si cada una se especializa en lo que hace con menor costo de oportunidad, aunque una sea mejor en todo."
  },
  {
   "slug": "eso-es",

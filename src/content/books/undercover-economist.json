@@ -1,0 +1,1031 @@
+{
+ "title": "The Undercover Economist",
+ "titleEs": "El economista camuflado",
+ "author": "Tim Harford",
+ "year": 2005,
+ "level": 7,
+ "order": 25,
+ "sourceNote": "Resumen basado en la edición en español (Temas de Hoy, 2008).",
+ "intro": "Harford usa situaciones cotidianas para explicar las ideas centrales de la economía: escasez, poder de mercado, discriminación de precios, externalidades, información asimétrica y por qué algunos países son pobres. Es la base económica de la teoría de los incentivos.",
+ "whyItMatters": "Antes de diseñar reglas hay que entender cómo responden las personas a precios, escasez e información. Para un líder técnico, explica proveedores, licencias, precios de la nube y por qué ciertas decisiones de la empresa tienen sentido económico.",
+ "slug": "undercover-economist",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Introducción: mirar el mundo como un economista",
+   "lede": "Harford propone mirar situaciones cotidianas con los ojos de un economista: detrás de una taza de café hay un sistema de cooperación entre miles de personas que nadie dirige, y un juego de señales, negociaciones y poder sobre quién se queda con qué. El libro promete enseñar a ver quién obtiene qué, cómo y por qué, usando ideas económicas simples aplicadas a la vida diaria.",
+   "centralIdea": "Cada transacción cotidiana es el resultado de un sistema de cooperación sin jefe y de una lucha por quién se queda con el valor creado.",
+   "simple": [
+    "Para que te tomes un café en una cafetería de Piantini participan caficultores, transportistas, fabricantes de máquinas, vaqueros, bancos y meseros, y ninguno conoce a los demás. Nadie dirige ese equipo, pero funciona.",
+    "Y mientras funciona, cada eslabón trata de quedarse con una parte del dinero que pagas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Un sistema que nadie dirige",
+     "simple": "Productos simples requieren el trabajo coordinado de miles de personas que no se conocen. Los precios y los mercados coordinan ese esfuerzo sin que haya un jefe central que lo planifique todo.",
+     "lesson": "Los mercados son un mecanismo de coordinación descentralizada muy poderoso.",
+     "life": "Un ecosistema de librerías de código abierto también funciona sin jefe central: cada quien aporta y usa lo de otros. Entender esa coordinación te ayuda a decidir cuándo centralizar y cuándo no.",
+     "crossRef": "Conecta con Team Topologies: coordinar sin un centro que decida todo."
+    },
+    {
+     "title": "Quién obtiene qué",
+     "simple": "Además de cooperar, los participantes compiten por el valor que se crea. El economista se pregunta quién se queda con cada parte del precio y por qué, y la respuesta casi siempre tiene que ver con quién controla algo escaso.",
+     "lesson": "Para entender un precio, pregunta quién tiene poder de negociación y de dónde viene.",
+     "life": "Cuando un proveedor de software sube su licencia, pregúntate qué parte de tu dependencia es escasa para ti y difícil de reemplazar: ahí está su poder.",
+     "crossRef": "Anticipa el poder de la escasez del capítulo 1."
+    },
+    {
+     "title": "Ver con ojos de economista",
+     "simple": "Pensar como economista es buscar los incentivos, la escasez y la información detrás de lo que la gente hace. No es saber de finanzas: es entender por qué las personas y las empresas responden como responden.",
+     "lesson": "Los incentivos, la escasez y la información explican mucho del comportamiento cotidiano.",
+     "life": "Si tu equipo siempre entrega tarde, antes de culpar a las personas pregunta qué incentivos y qué información tienen.",
+     "crossRef": "Conecta con la teoría de juegos: cada jugador responde a sus pagos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca los incentivos",
+     "text": "Pregunta qué gana cada quien con la conducta que observas."
+    },
+    {
+     "title": "Identifica lo escaso",
+     "text": "El poder suele estar en quien controla lo que no abunda."
+    },
+    {
+     "title": "Valora la coordinación",
+     "text": "No todo necesita un jefe central para funcionar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Coordinación",
+     "text": "Los mercados coordinan sin jefe."
+    },
+    {
+     "title": "Reparto",
+     "text": "Todo precio refleja quién tiene poder."
+    },
+    {
+     "title": "Mirada",
+     "text": "Incentivos, escasez e información explican la conducta."
+    }
+   ],
+   "keyTerms": [
+    "incentivos",
+    "poder-de-la-escasez"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "¿Quién paga tu café?",
+   "lede": "Una cafetería bien ubicada cobra caro, pero gran parte de ese dinero no se queda en la cafetería: se lo lleva el dueño del local. Harford explica por qué: el poder de negociación viene de la escasez, y quien controla el recurso escaso se queda con la renta. Con la idea de la tierra marginal, muestra cómo el valor de lo escaso depende de la diferencia con la mejor alternativa, y cómo este modelo sirve para entender sueldos, alquileres y negocios.",
+   "centralIdea": "Quien controla lo verdaderamente escaso se queda con la mayor parte del valor; los demás solo cobran lo que les cuesta su alternativa.",
+   "simple": [
+    "Un puesto de empanadas frente a la universidad vende muchísimo. Pero cuando renueva el contrato, el dueño del local le sube el alquiler, porque sabe que esa esquina es única y hay diez vendedores esperando para ocuparla.",
+    "La esquina es lo escaso; las empanadas no."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El poder viene de la escasez",
+     "simple": "En cualquier negocio, quien aporta algo fácil de reemplazar tiene poco poder para negociar su parte. Quien aporta algo escaso, difícil de reemplazar, puede exigir más. Por eso el valor tiende a acumularse en quien controla el recurso escaso.",
+     "lesson": "Tu poder de negociación depende de cuán difícil es reemplazarte.",
+     "life": "Un desarrollador que domina un sistema crítico que nadie más entiende tiene poder escaso. Como líder, reparte ese conocimiento; como profesional, cultiva habilidades difíciles de encontrar.",
+     "crossRef": "Conecta con la ley 11 de Greene y con Pfeffer: la dependencia da poder."
+    },
+    {
+     "title": "La renta de la escasez",
+     "simple": "La renta es lo que se paga por un recurso escaso por encima de lo necesario para que esté disponible. El dueño de una buena ubicación cobra renta porque esa ubicación no se puede multiplicar, aunque él no haga nada extra.",
+     "lesson": "La renta premia la posesión de lo escaso, no el esfuerzo.",
+     "life": "Cuando una empresa cobra caro por un servicio que solo ella ofrece, está cobrando renta. Busca alternativas para reducir tu dependencia antes de negociar.",
+     "crossRef": "Conecta con el aislamiento de la ventaja en Good Strategy / Bad Strategy."
+    },
+    {
+     "title": "La tierra marginal",
+     "simple": "El valor de un recurso escaso se mide comparándolo con la peor alternativa que todavía se usa, la marginal. Si la peor tierra en uso produce poco, la buena vale mucho; si aparece una alternativa mejor, el valor de la buena cae.",
+     "lesson": "El valor de lo escaso depende de la calidad de la mejor alternativa disponible.",
+     "life": "Tu salario no depende solo de lo que produces, sino de lo que costaría reemplazarte. Mejorar tus alternativas fuera de la empresa sube tu valor dentro.",
+     "crossRef": "Conecta con el MAAN de Getting to Yes."
+    },
+    {
+     "title": "Quién captura el valor en una cadena",
+     "simple": "En una cadena de producción, cada eslabón negocia con los demás. Los que ofrecen algo abundante (granos, mano de obra poco calificada, locales comunes) reciben poco; los que controlan el cuello de botella reciben mucho.",
+     "lesson": "En una cadena, el valor se concentra en el cuello de botella.",
+     "life": "En tu arquitectura, el componente que todos necesitan y solo un equipo controla se vuelve un centro de poder. Decide si eso es lo que quieres.",
+     "crossRef": "Conecta con la teoría de restricciones y con los eslabones de Rumelt."
+    },
+    {
+     "title": "Modelos simples que se llevan a todas partes",
+     "simple": "El modelo de la escasez y la renta es simple, pero sirve para entender sueldos, alquileres, licencias y precios de cualquier cosa. Un buen modelo económico es una herramienta portátil para pensar, no una descripción completa de la realidad.",
+     "lesson": "Un modelo simple que captura lo esencial vale más que una descripción completa y confusa.",
+     "life": "Antes de negociar cualquier cosa, pregúntate: ¿qué es lo escaso aquí y quién lo controla?",
+     "crossRef": "Conecta con la teoría de juegos como modelo simplificado."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mapea lo escaso",
+     "text": "Identifica qué recursos de tu área son difíciles de reemplazar."
+    },
+    {
+     "title": "Reduce dependencias",
+     "text": "No dejes que un proveedor o una persona controle un cuello de botella sin alternativa."
+    },
+    {
+     "title": "Mejora tus alternativas",
+     "text": "Tu poder de negociación depende de ellas."
+    },
+    {
+     "title": "Usa el modelo",
+     "text": "Antes de negociar, pregunta quién controla lo escaso."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Escasez",
+     "text": "El poder viene de lo difícil de reemplazar."
+    },
+    {
+     "title": "Renta",
+     "text": "La posesión de lo escaso cobra sin esfuerzo extra."
+    },
+    {
+     "title": "Margen",
+     "text": "El valor depende de la mejor alternativa."
+    },
+    {
+     "title": "Cuello de botella",
+     "text": "El valor se concentra donde todo pasa."
+    },
+    {
+     "title": "Modelos",
+     "text": "Lo simple bien elegido se lleva a todas partes."
+    }
+   ],
+   "keyTerms": [
+    "poder-de-la-escasez",
+    "renta-economica",
+    "analisis-marginal"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Lo que los supermercados no quieren que sepas",
+   "lede": "Las empresas quieren cobrar a cada cliente lo máximo que está dispuesto a pagar, pero no pueden leer mentes. Por eso diseñan estrategias para separar a los clientes sensibles al precio de los que no lo son: versiones premium, ofertas que requieren esfuerzo, precios distintos según el grupo. Harford explica la discriminación de precios, cómo detectarla y por qué no siempre es mala para el consumidor.",
+   "centralIdea": "Las empresas cobran precios distintos a distintos clientes diseñando opciones que hacen que cada cliente revele, con su elección, cuánto está dispuesto a pagar.",
+   "simple": [
+    "La misma botella de agua cuesta una cosa en el colmado, otra en el supermercado y el triple en el aeropuerto. No es que el agua sea distinta: es que en el aeropuerto no tienes alternativa y la empresa lo sabe.",
+    "Cobrar distinto según quién compra es la discriminación de precios."
+   ],
+   "rules": [
+    {
+     "label": "Tres formas de separar clientes",
+     "text": "1) Por grupo identificable (estudiantes, mayores, residentes). 2) Por autoselección: ofrecer versiones u opciones para que cada cliente elija según cuánto le importa el precio. 3) Por precio a la medida, cuando la empresa conoce al cliente.",
+     "note": "La autoselección es la más común porque no requiere saber nada del cliente."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La discriminación de precios",
+     "simple": "Si una empresa cobra a todos el mismo precio, pierde dinero con quienes habrían pagado más y pierde ventas con quienes solo pagarían menos. Por eso busca formas de cobrar más a los menos sensibles al precio y menos a los más sensibles.",
+     "lesson": "Un precio único deja dinero sobre la mesa; por eso las empresas fragmentan sus precios.",
+     "life": "Los proveedores de software con planes básico, profesional y empresarial te están clasificando. Revisa qué plan necesitas de verdad y no el que te hacen sentir que necesitas.",
+     "crossRef": "Es un problema de información asimétrica: la empresa no conoce tu disposición a pagar."
+    },
+    {
+     "title": "Autoselección: que el cliente se clasifique solo",
+     "simple": "Como la empresa no sabe cuánto está dispuesto a pagar cada cliente, le ofrece opciones: una versión barata con alguna incomodidad y una cara sin ella. Al elegir, el cliente revela su tipo. La incomodidad está diseñada para que solo quien de verdad cuida el precio la acepte.",
+     "lesson": "Las opciones de un menú están diseñadas para que reveles cuánto valoras el producto.",
+     "life": "Los cupones, las ofertas que hay que esperar o los descuentos que exigen trámites existen para separar a quienes cuidan el precio. Úsalos cuando el esfuerzo te valga la pena.",
+     "crossRef": "Es un mecanismo de revelación, como en el diseño de mecanismos."
+    },
+    {
+     "title": "Las versiones degradadas",
+     "simple": "A veces la empresa empeora a propósito su producto barato para que los clientes que pueden pagar más no lo elijan. La versión básica no es más barata de producir: es peor para que la cara valga la pena.",
+     "lesson": "Algunas limitaciones de los productos baratos son decisiones de precio, no de costo.",
+     "life": "Si un servicio en la nube limita una función simple en su plan básico, probablemente es para empujarte al siguiente plan. Calcula si de verdad la necesitas.",
+     "crossRef": "Conecta con el control de las opciones de la ley 31 de Greene."
+    },
+    {
+     "title": "Detectar dónde pagas de más",
+     "simple": "Los precios más altos aparecen donde el cliente compra por impulso, sin comparar o sin alternativas cerca: productos de conveniencia, compras en lugares cautivos, extras añadidos al final de una compra grande.",
+     "lesson": "Pagas de más cuando no comparas o cuando no tienes alternativa a mano.",
+     "life": "Las horas extra de soporte o los servicios añadidos al final de un contrato grande suelen tener los márgenes más altos. Negócialos desde el principio.",
+     "crossRef": "Conecta con el principio de contraste de Influence."
+    },
+    {
+     "title": "La discriminación no siempre perjudica",
+     "simple": "Cobrar distinto a distintos clientes puede permitir que algunos compren un producto que con un precio único no podrían pagar. A veces la discriminación de precios amplía el acceso y financia el producto para todos.",
+     "lesson": "La discriminación de precios puede ser eficiente y hasta inclusiva, no solo abusiva.",
+     "life": "Los descuentos para estudiantes o los planes gratuitos para proyectos de código abierto son discriminación de precios que amplía el acceso.",
+     "crossRef": "Conecta con la eficiencia del capítulo 3."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Lee el menú",
+     "text": "Pregúntate por qué existen las opciones que te ofrece un proveedor."
+    },
+    {
+     "title": "Compara antes",
+     "text": "Negocia extras y servicios desde el inicio del contrato."
+    },
+    {
+     "title": "Paga por lo que usas",
+     "text": "Elige el plan según tus necesidades reales."
+    },
+    {
+     "title": "Diseña tus propios planes",
+     "text": "Si ofreces un servicio interno, distintos niveles pueden servir a distintos equipos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Precio único",
+     "text": "Un solo precio deja dinero sobre la mesa."
+    },
+    {
+     "title": "Autoselección",
+     "text": "Al elegir una opción revelas tu tipo."
+    },
+    {
+     "title": "Degradar",
+     "text": "Lo barato a veces es peor a propósito."
+    },
+    {
+     "title": "Atención",
+     "text": "Pagas de más cuando no comparas."
+    },
+    {
+     "title": "Acceso",
+     "text": "Discriminar precios puede ampliar el acceso."
+    }
+   ],
+   "keyTerms": [
+    "discriminacion-de-precios",
+    "autoseleccion",
+    "informacion-asimetrica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Los mercados perfectos y «el mundo de la verdad»",
+   "lede": "Harford describe un mundo imaginario de mercados perfectamente competitivos, donde los precios reflejan con exactitud lo que cuesta producir cada cosa y lo que vale para cada persona. En ese «mundo de la verdad», los precios transmiten información, coordinan las decisiones de millones y producen resultados eficientes. El capítulo explica qué es la eficiencia, por qué los precios son tan poderosos como señales y por qué eficiencia no es lo mismo que justicia.",
+   "centralIdea": "En mercados competitivos, los precios dicen la verdad sobre costos y valores, y esa información permite que una economía sea eficiente sin un plan central.",
+   "simple": [
+    "Si sube el precio de la harina, los panaderos usan menos, los agricultores siembran más trigo y los clientes compran más casabe. Nadie tuvo que dar órdenes: el precio avisó a todos.",
+    "Eso es lo que hace un precio en un mercado competitivo: transmite información y coordina."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El mundo de la verdad",
+     "simple": "En un mercado perfectamente competitivo, ninguna empresa puede subir el precio porque los clientes se irían con otra, y el precio termina igual al costo de producir una unidad más. Así, el precio revela lo que cuesta producir y lo que la gente valora.",
+     "lesson": "La competencia obliga a los precios a reflejar los costos reales.",
+     "life": "Cuando hay muchos proveedores de un servicio estándar, los precios se acercan al costo y puedes usarlos como referencia para estimar.",
+     "crossRef": "Contrasta con el poder de la escasez del capítulo 1."
+    },
+    {
+     "title": "Los precios como señales",
+     "simple": "Un precio resume en un número información dispersa entre millones de personas: lo escaso, lo abundante, lo que la gente quiere. Cada persona solo necesita mirar el precio para ajustar su decisión, sin conocer el resto de la información.",
+     "lesson": "Los precios coordinan porque comprimen información que nadie podría reunir por sí solo.",
+     "life": "Si en tu empresa los recursos de cómputo no tienen costo visible para los equipos, nadie sabe que son escasos y los desperdician. Mostrar el costo es transmitir información.",
+     "crossRef": "Conecta con la agregación de información de Superforecasting."
+    },
+    {
+     "title": "La vida sin precios",
+     "simple": "Cuando un sistema asigna recursos sin precios, necesita otro mecanismo para saber qué es escaso y quién lo necesita más: planificadores, filas, contactos. Esos mecanismos suelen ser más lentos y menos informados.",
+     "lesson": "Quitar los precios no elimina la escasez: solo cambia la forma de racionarla.",
+     "life": "Si todo pedido interno es «gratis», se racionará por quién grita más o quién conoce al líder. Hace falta otro mecanismo de prioridad.",
+     "crossRef": "Conecta con los mercados sin dinero de Roth."
+    },
+    {
+     "title": "Eficiencia",
+     "simple": "Un resultado es eficiente cuando no se puede mejorar la situación de alguien sin empeorar la de otro. Los mercados competitivos tienden a la eficiencia porque se aprovechan todos los intercambios en los que ambas partes ganan.",
+     "lesson": "La eficiencia significa no desperdiciar oportunidades de ganancia mutua.",
+     "life": "Si dos equipos podrían intercambiar responsabilidades y ambos ganarían, pero la estructura no lo permite, hay ineficiencia.",
+     "crossRef": "Es la eficiencia de Pareto."
+    },
+    {
+     "title": "Eficiencia no es justicia",
+     "simple": "Un resultado eficiente puede ser muy desigual: si alguien empezó con mucho y otro con poco, el mercado eficiente respeta esas diferencias. La justicia del reparto es otra pregunta, que se resuelve mejor redistribuyendo que distorsionando los precios.",
+     "lesson": "Eficiencia y equidad son metas distintas; mezclarlas en el mismo precio daña ambas.",
+     "life": "Un sistema de bonos puede ser eficiente y percibirse injusto. Separa la pregunta de cómo incentivar de la pregunta de cómo repartir con justicia.",
+     "crossRef": "Conecta con los valores en las prioridades de Roth."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Haz visibles los costos",
+     "text": "Que los equipos vean lo que cuestan los recursos que usan."
+    },
+    {
+     "title": "Define cómo racionar",
+     "text": "Si algo es gratis, decide qué mecanismo asigna la escasez."
+    },
+    {
+     "title": "Busca ganancias mutuas",
+     "text": "Facilita intercambios entre equipos que beneficien a ambos."
+    },
+    {
+     "title": "Separa eficiencia y justicia",
+     "text": "Diseña incentivos y repartos como problemas distintos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Competencia",
+     "text": "La competencia acerca el precio al costo."
+    },
+    {
+     "title": "Señales",
+     "text": "Un precio resume información de millones."
+    },
+    {
+     "title": "Sin precios",
+     "text": "La escasez se raciona de otra forma."
+    },
+    {
+     "title": "Eficiencia",
+     "text": "No desperdiciar ganancias mutuas."
+    },
+    {
+     "title": "Justicia",
+     "text": "Eficiente no significa justo."
+    }
+   ],
+   "keyTerms": [
+    "competencia-perfecta",
+    "eficiencia-de-pareto",
+    "senal-de-precios"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "El tráfico urbano: costos que pagan otros",
+   "lede": "Cuando decides salir en carro a la hora pico, pagas tu gasolina y tu tiempo, pero no pagas el atraso que les causas a todos los demás. Ese costo que recae en terceros es una externalidad, y es la razón por la que el «mundo de la verdad» de los mercados perfectos falla. Harford explica las externalidades, la diferencia entre costo marginal y costo medio, y por qué cobrar el daño causado, por ejemplo con peajes de congestión o impuestos a la contaminación, suele funcionar mejor que prohibir.",
+   "centralIdea": "Cuando una decisión impone costos a otros que quien decide no paga, el mercado produce demasiado de esa actividad; la solución es hacer que el precio refleje el daño.",
+   "simple": [
+    "Si a las cinco de la tarde decides tomar la 27 de Febrero, tu carro es uno más en el tapón y hace que miles de personas lleguen un poco más tarde. Tú no pagas ese costo; lo pagan ellos.",
+    "Como nadie paga el daño que causa, todos salen a la misma hora y el tapón es peor de lo que tendría que ser."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Externalidades",
+     "simple": "Una externalidad es un costo o un beneficio que una actividad impone a personas que no participan en la decisión. Como quien decide no lo paga ni lo cobra, hace demasiado de lo que daña a otros y muy poco de lo que los beneficia.",
+     "lesson": "Las externalidades rompen la verdad de los precios: el precio no incluye todo el costo.",
+     "life": "Un equipo que despliega cambios sin pruebas ahorra tiempo propio y le pasa el costo a soporte y a otros equipos. Es una externalidad dentro de tu empresa.",
+     "crossRef": "Conecta con la tragedia de los comunes."
+    },
+    {
+     "title": "Costo marginal frente a costo medio",
+     "simple": "Lo que importa para decidir es el costo de la última unidad, no el promedio. El último carro que entra a una vía congestionada causa mucho más atraso que el carro promedio, porque se suma a una vía ya llena.",
+     "lesson": "Para decidir bien, mira el costo de la unidad adicional, no el promedio.",
+     "life": "Añadir una persona más a un proyecto atrasado puede costar mucho más que el promedio por persona, porque aumenta la coordinación necesaria.",
+     "crossRef": "Conecta con el análisis marginal del capítulo 1."
+    },
+    {
+     "title": "Que el precio refleje el daño",
+     "simple": "Una solución es cobrar a quien causa la externalidad un precio igual al daño que provoca, por ejemplo un peaje en horas de congestión. Así cada persona decide considerando el costo total, y solo hacen la actividad quienes la valoran más que el daño.",
+     "lesson": "Cobrar el daño causado hace que cada quien decida con el costo completo.",
+     "life": "Mostrar a cada equipo cuánto cuesta en incidentes cada despliegue sin pruebas cambia su conducta más que una prohibición genérica.",
+     "crossRef": "Es el impuesto pigouviano."
+    },
+    {
+     "title": "Por qué cobrar es mejor que prohibir",
+     "simple": "Prohibir una actividad trata igual a quien la necesita mucho y a quien la necesita poco. Un precio permite que quienes más la valoran la sigan haciendo pagando el costo, y que los demás la reduzcan. Así se logra el mismo resultado ambiental o de tráfico a menor costo.",
+     "lesson": "Un precio flexible reduce el daño con menos costo que una regla rígida.",
+     "life": "En vez de prohibir las reuniones largas, pon un costo visible en tiempo de equipo. Quien de verdad la necesita la hará; los demás se adaptarán.",
+     "crossRef": "Conecta con los incentivos del diseño de mecanismos."
+    },
+    {
+     "title": "Externalidades positivas",
+     "simple": "También hay actividades que benefician a terceros sin que quien las hace cobre por ello, como educarse o mantener limpio un espacio común. Como nadie paga ese beneficio, se hacen menos de lo deseable, y conviene subsidiarlas o premiarlas.",
+     "lesson": "Lo que beneficia a otros sin cobrarles se produce menos de lo que conviene.",
+     "life": "Documentar, mentorear o mejorar herramientas compartidas beneficia a todos pero no se premia. Reconócelo explícitamente o no se hará.",
+     "crossRef": "Conecta con los bienes públicos de Olson."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Busca externalidades",
+     "text": "Identifica qué costos de un equipo los pagan otros."
+    },
+    {
+     "title": "Mira el margen",
+     "text": "Evalúa el costo de la unidad adicional, no el promedio."
+    },
+    {
+     "title": "Pon precio al daño",
+     "text": "Haz visible el costo que cada decisión impone a otros."
+    },
+    {
+     "title": "Premia lo que beneficia a todos",
+     "text": "Reconoce documentación, mentoría y herramientas compartidas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Externalidad",
+     "text": "Quien no paga el daño, causa demasiado."
+    },
+    {
+     "title": "Margen",
+     "text": "La última unidad cuesta más que el promedio."
+    },
+    {
+     "title": "Precio",
+     "text": "Cobrar el daño alinea decisiones."
+    },
+    {
+     "title": "Flexibilidad",
+     "text": "Un precio es más barato que una prohibición."
+    },
+    {
+     "title": "Beneficios",
+     "text": "Lo que ayuda a otros gratis se hace poco."
+    }
+   ],
+   "keyTerms": [
+    "externalidad",
+    "costo-marginal",
+    "impuesto-pigouviano",
+    "tragedia-de-los-comunes"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "La verdad secreta: información privilegiada",
+   "lede": "Los mercados fallan cuando una parte sabe algo importante que la otra no sabe. El vendedor de un carro usado conoce sus defectos; el que compra un seguro médico conoce su salud mejor que la aseguradora. Harford explica el problema de los «limones», la selección adversa en los seguros, cómo las señales y los filtros intentan corregirlo y por qué los fallos del mercado no siempre se arreglan mejor con el Estado.",
+   "centralIdea": "Cuando una parte tiene información que la otra no tiene, el mercado puede llenarse de productos malos o desaparecer, a menos que existan señales, garantías o reglas que equilibren la información.",
+   "simple": [
+    "Cuando compras un carro usado en un dealer de la Abraham Lincoln, el vendedor sabe si el carro tiene problemas y tú no. Como no puedes distinguir, solo pagas un precio medio, y los dueños de carros buenos prefieren no vender a ese precio.",
+    "Al final, en el mercado quedan sobre todo los carros malos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El problema de los limones",
+     "simple": "Si los compradores no pueden distinguir la calidad, pagan un precio promedio. Los vendedores de productos buenos se retiran porque ese precio es bajo para ellos, la calidad media baja, el precio baja más, y el mercado puede terminar lleno de productos malos o desaparecer.",
+     "lesson": "La información desigual puede expulsar lo bueno del mercado.",
+     "life": "Si en tu empresa todos los candidatos internos se evalúan igual sin importar su calidad, los mejores buscarán oportunidades afuera, donde sí los distinguen.",
+     "crossRef": "Es la selección adversa de Akerlof."
+    },
+    {
+     "title": "Selección adversa en los seguros",
+     "simple": "Quien sabe que tiene más riesgo es quien más quiere un seguro. Si la aseguradora cobra un precio promedio, atrae sobre todo a los de alto riesgo, pierde dinero, sube el precio y espanta a los de bajo riesgo. El mercado de seguros puede derrumbarse.",
+     "lesson": "Cuando quien más compra es quien más riesgo trae, el precio promedio no se sostiene.",
+     "life": "Si ofreces trabajo remoto solo a quien lo pida, puede que lo pidan sobre todo quienes menos se adaptan. Diseña criterios en lugar de dejarlo a la autoselección.",
+     "crossRef": "Conecta con la autoselección del capítulo 2."
+    },
+    {
+     "title": "Señales y filtros",
+     "simple": "Para superar la falta de información, quien sabe más puede enviar señales costosas (garantías, certificaciones, reputación) y quien sabe menos puede usar filtros (pruebas, preguntas, opciones que separan tipos). Ambos acercan el mercado a la verdad.",
+     "lesson": "Las señales y los filtros reducen la brecha de información.",
+     "life": "Un período de prueba con entregables claros es un filtro; un portafolio de proyectos propios es una señal. Usa ambos al contratar.",
+     "crossRef": "Conecta con las señales de Roth."
+    },
+    {
+     "title": "Riesgo moral",
+     "simple": "Además del problema de quién llega al mercado, está el de qué hace la gente después: quien está asegurado puede cuidarse menos porque el costo lo paga otro. Ese cambio de conducta es el riesgo moral.",
+     "lesson": "Proteger a alguien del costo de sus actos puede cambiar sus actos.",
+     "life": "Si un equipo sabe que otro siempre arreglará sus incidentes, tendrá menos cuidado. Que cada equipo cargue con parte de sus errores.",
+     "crossRef": "Conecta con los incentivos de la delegación."
+    },
+    {
+     "title": "Fallo del mercado y fallo del Estado",
+     "simple": "Que un mercado falle no garantiza que el Estado lo arregle mejor: el Estado también enfrenta problemas de información e incentivos. La pregunta útil es qué combinación de mercado y reglas funciona mejor en cada caso.",
+     "lesson": "Compara el mercado imperfecto con la alternativa real, no con una ideal.",
+     "life": "Si un proceso descentralizado de tu empresa falla, centralizarlo no garantiza mejorarlo: el comité central también tendrá información limitada.",
+     "crossRef": "Conecta con The Dictator's Handbook: los gobiernos también responden a incentivos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Identifica quién sabe más",
+     "text": "En cada negociación, pregunta qué información tiene el otro que tú no."
+    },
+    {
+     "title": "Usa filtros",
+     "text": "Diseña pruebas que separen a los buenos de los malos."
+    },
+    {
+     "title": "Pide señales costosas",
+     "text": "Garantías y compromisos verificables valen más que promesas."
+    },
+    {
+     "title": "Cuida el riesgo moral",
+     "text": "No elimines por completo las consecuencias de los errores."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Limones",
+     "text": "La información desigual expulsa lo bueno."
+    },
+    {
+     "title": "Seguros",
+     "text": "El precio promedio atrae a los riesgosos."
+    },
+    {
+     "title": "Señales",
+     "text": "Las señales y los filtros cierran brechas."
+    },
+    {
+     "title": "Conducta",
+     "text": "Proteger del costo cambia la conducta."
+    },
+    {
+     "title": "Comparación",
+     "text": "Compara con la alternativa real."
+    }
+   ],
+   "keyTerms": [
+    "seleccion-adversa",
+    "riesgo-moral",
+    "informacion-asimetrica",
+    "senal-costosa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Una locura racional: la bolsa y las burbujas",
+   "lede": "Los precios de las acciones parecen moverse al azar, y en cierto sentido así debe ser: si toda la información disponible ya está en el precio, solo las noticias nuevas e impredecibles lo mueven. Harford explica el paseo aleatorio, la diferencia entre precio y valor, por qué gente racional puede alimentar una burbuja y cómo pensar a largo plazo sobre la escasez y la tecnología.",
+   "centralIdea": "En un mercado donde la información se incorpora rápido al precio, es casi imposible ganarle sistemáticamente, pero las burbujas pueden surgir incluso con participantes racionales.",
+   "simple": [
+    "Si todos en la oficina saben que mañana sube el precio del dólar, hoy ya todos compraron y el precio ya subió. Solo te puede sorprender lo que nadie sabía, y eso, por definición, es impredecible.",
+    "Por eso los precios de los mercados líquidos se mueven como un paseo al azar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El paseo aleatorio",
+     "simple": "Si el precio de una acción ya refleja toda la información conocida, solo cambia cuando llega información nueva, y la información nueva es impredecible. Por eso los cambios de precio se parecen a un paseo al azar y es muy difícil predecirlos.",
+     "lesson": "En un mercado eficiente, lo predecible ya está en el precio.",
+     "life": "Si alguien te ofrece un método seguro para ganarle al mercado, desconfía: si funcionara y fuera conocido, ya estaría en el precio.",
+     "crossRef": "Conecta con la agregación de información de Superforecasting."
+    },
+    {
+     "title": "Precio y valor",
+     "simple": "El precio es lo que se paga hoy; el valor depende de los beneficios futuros que dará el activo. A corto plazo pueden separarse mucho, porque el precio refleja también lo que la gente cree que otros pagarán mañana.",
+     "lesson": "El precio de mercado no siempre coincide con el valor de largo plazo.",
+     "life": "Una tecnología de moda puede tener un precio alto en el mercado laboral y poco valor de largo plazo para tu producto. Evalúa el valor, no la moda.",
+     "crossRef": "Conecta con la diferencia entre resultado y calidad de decisión de Thinking in Bets."
+    },
+    {
+     "title": "Tontos racionales",
+     "simple": "En una burbuja, alguien puede comprar algo sobrevalorado de forma racional si espera venderlo más caro a otro antes de que la burbuja explote. Cada uno apuesta a no ser el último, y así gente racional puede sostener precios irracionales.",
+     "lesson": "Una burbuja puede crecer aunque cada participante actúe con lógica individual.",
+     "life": "Contratar o invertir en algo solo porque «todos lo están haciendo» es apostar a no ser el último. Pregunta qué valor tiene si la moda pasa.",
+     "crossRef": "Es una cascada de información y un problema de coordinación."
+    },
+    {
+     "title": "Pensar a largo plazo",
+     "simple": "A largo plazo, el rendimiento de una inversión depende del valor real que crea, no de los vaivenes de corto plazo. Diversificar y mantener reduce el riesgo de equivocarse por intentar adivinar el próximo movimiento.",
+     "lesson": "El largo plazo premia el valor real y castiga los intentos de adivinar el corto plazo.",
+     "life": "Invertir de forma constante en la calidad de tu código rinde más que perseguir cada herramienta nueva.",
+     "crossRef": "Conecta con la paciencia de la ley 35 de Greene."
+    },
+    {
+     "title": "Escasez y tecnología",
+     "simple": "Los recursos que parecen escasos pueden dejar de serlo cuando la tecnología encuentra sustitutos o formas más eficientes de usarlos. Por eso las predicciones de escasez basadas en la tecnología actual suelen fallar.",
+     "lesson": "La escasez depende de la tecnología, no solo de la cantidad física.",
+     "life": "Una habilidad escasa hoy puede volverse común cuando aparece una herramienta que la automatiza. Invierte en lo que sigue siendo difícil de reemplazar.",
+     "crossRef": "Conecta con el poder de la escasez del capítulo 1."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Desconfía de lo seguro",
+     "text": "Si parece una ganancia segura y conocida, probablemente ya está en el precio."
+    },
+    {
+     "title": "Separa precio y valor",
+     "text": "Evalúa tecnologías y decisiones por su valor de largo plazo."
+    },
+    {
+     "title": "No seas el último",
+     "text": "Pregunta qué pasa con tu decisión cuando la moda termine."
+    },
+    {
+     "title": "Invierte constante",
+     "text": "Mejora continua en lugar de apuestas de corto plazo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Azar",
+     "text": "Lo predecible ya está en el precio."
+    },
+    {
+     "title": "Valor",
+     "text": "Precio y valor pueden separarse."
+    },
+    {
+     "title": "Burbujas",
+     "text": "Gente racional puede inflar una burbuja."
+    },
+    {
+     "title": "Largo plazo",
+     "text": "El tiempo premia el valor real."
+    },
+    {
+     "title": "Tecnología",
+     "text": "La escasez cambia con la tecnología."
+    }
+   ],
+   "keyTerms": [
+    "paseo-aleatorio",
+    "burbuja-financiera",
+    "cascada-de-informacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Los que no conocían el valor de nada: subastas y teoría de juegos",
+   "lede": "Cuando un gobierno vende algo escaso y valioso, como licencias para usar frecuencias de telefonía, no sabe cuánto vale. Las empresas sí lo saben mejor, pero no quieren revelarlo. Una subasta bien diseñada obliga a revelar ese valor. Harford usa la teoría de juegos para explicar cómo se diseña una subasta, por qué el diseño decide cuánto se recauda y qué errores la arruinan.",
+   "centralIdea": "Una subasta bien diseñada es un mecanismo que obliga a los participantes a revelar cuánto valoran algo; un mal diseño permite que oculten ese valor o que se pongan de acuerdo.",
+   "simple": [
+    "Si el ayuntamiento quiere alquilar los locales del mercado nuevo y no sabe cuánto valen, puede preguntarle a cada comerciante. Todos dirán que poco. Pero si los pone a competir en una subasta, cada uno tendrá que mostrar cuánto le vale de verdad para no perderlo.",
+    "La subasta convierte información privada en un precio."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La teoría de juegos detrás de la subasta",
+     "simple": "En una subasta, cada participante decide cuánto ofrecer pensando en lo que harán los demás. La teoría de juegos permite anticipar esas estrategias y diseñar reglas para que el resultado sea el deseado: asignar el bien a quien más lo valora y recaudar bien.",
+     "lesson": "Diseñar una subasta es diseñar un juego cuyas estrategias conducen al resultado buscado.",
+     "life": "Cuando pides cotizaciones a proveedores, estás organizando una subasta. Las reglas que pongas (una ronda o varias, abiertas o cerradas) cambian lo que ofrecen.",
+     "crossRef": "Conecta con el diseño de mecanismos y con Roughgarden."
+    },
+    {
+     "title": "Escasez y competencia",
+     "simple": "Una subasta recauda mucho solo si hay competencia real. Si hay tantos lotes como participantes, nadie necesita pujar alto; si hay menos lotes que participantes fuertes, la escasez obliga a competir.",
+     "lesson": "La fuerza de una subasta viene de que haya menos bienes que interesados serios.",
+     "life": "Si invitas a cotizar solo a proveedores que ya sabes que ganarán algo, no habrá presión de precio. Asegura competencia real.",
+     "crossRef": "Es el poder de la escasez del capítulo 1."
+    },
+    {
+     "title": "Atraer a los participantes débiles",
+     "simple": "Si los participantes débiles creen que no tienen oportunidad, no se presentan, y los fuertes ganan barato. Un buen diseño da a los débiles alguna posibilidad real de ganar para que participen y mantengan alta la competencia.",
+     "lesson": "Sin participantes débiles creíbles, los fuertes no tienen que esforzarse.",
+     "life": "En una licitación interna, si siempre gana el mismo proveedor, los demás dejarán de participar y perderás la presión de precio.",
+     "crossRef": "Conecta con el espesor del mercado de Roth."
+    },
+    {
+     "title": "Evitar acuerdos entre participantes",
+     "simple": "En subastas con varias rondas, los participantes pueden enviarse señales con sus ofertas para repartirse los lotes sin competir. El diseño debe dificultar esas señales, por ejemplo con ofertas cerradas o reglas sobre cómo se puja.",
+     "lesson": "Una subasta mal diseñada permite que los participantes coordinen en lugar de competir.",
+     "life": "Si los proveedores ven las ofertas de los demás en tiempo real, pueden ponerse de acuerdo sin hablar. Usa ofertas cerradas cuando haya pocos proveedores.",
+     "crossRef": "Conecta con la coordinación tácita de Schelling."
+    },
+    {
+     "title": "La maldición del ganador",
+     "simple": "Cuando el valor real del bien es incierto e igual para todos, quien gana suele ser quien más lo sobreestimó. Un participante sensato descuenta su oferta para no pagar de más si gana.",
+     "lesson": "Ganar una subasta con valor incierto puede significar que fuiste el más optimista.",
+     "life": "Si ganas un contrato porque ofreciste el plazo más corto, revisa si los demás sabían algo que tú no.",
+     "crossRef": "Conecta con la maldición del ganador del nivel 3."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diseña tus licitaciones",
+     "text": "Define rondas, visibilidad y criterios antes de pedir ofertas."
+    },
+    {
+     "title": "Asegura competencia",
+     "text": "Invita suficientes participantes serios."
+    },
+    {
+     "title": "Dale opción al débil",
+     "text": "Que los participantes pequeños crean que pueden ganar."
+    },
+    {
+     "title": "Descuenta tu optimismo",
+     "text": "Si ganas, pregunta si sobreestimaste."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Juego",
+     "text": "Una subasta es un juego diseñado."
+    },
+    {
+     "title": "Escasez",
+     "text": "Sin escasez no hay competencia."
+    },
+    {
+     "title": "Débiles",
+     "text": "Los débiles creíbles obligan a los fuertes."
+    },
+    {
+     "title": "Colusión",
+     "text": "Las reglas deben impedir los acuerdos."
+    },
+    {
+     "title": "Maldición",
+     "text": "Ganar puede significar sobrestimar."
+    }
+   ],
+   "keyTerms": [
+    "subasta",
+    "maldicion-del-ganador",
+    "diseno-de-mecanismos",
+    "coordinacion-tacita"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Por qué los países pobres son pobres",
+   "lede": "La pobreza de muchos países no se explica por falta de recursos naturales ni de gente trabajadora, sino por instituciones que destruyen los incentivos para invertir y producir. Cuando los gobernantes y funcionarios pueden quedarse con lo que otros producen, nadie invierte. Harford explica la pieza que falta en el rompecabezas del desarrollo: las instituciones, la corrupción y la idea del gobierno como bandido.",
+   "centralIdea": "Los países son pobres sobre todo porque sus instituciones permiten que los poderosos se apropien de lo que otros producen, y eso destruye los incentivos para invertir.",
+   "simple": [
+    "Si montas un colmado y cada semana tienes que pagar a un inspector distinto para que no te cierre, al final no vale la pena ampliar el negocio. Tu esfuerzo termina en el bolsillo de otro.",
+    "Cuando eso pasa en todo un país, nadie invierte y el país se queda pobre."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La pieza que falta",
+     "simple": "Tener tierra, trabajadores y capital no basta para crecer. Hace falta que quienes invierten puedan quedarse con los frutos de su inversión. Sin esa seguridad, el capital se va o no se forma, y los recursos se desperdician.",
+     "lesson": "Sin reglas que protejan los frutos del esfuerzo, los recursos no producen riqueza.",
+     "life": "Si en tu equipo las buenas ideas de alguien terminan atribuidas a otro, la gente dejará de proponer. Protege el crédito y el esfuerzo.",
+     "crossRef": "Conecta con el crédito de la ley 7 de Greene."
+    },
+    {
+     "title": "El gobierno como bandido",
+     "simple": "Un bandido errante roba todo lo que puede porque no volverá. Un bandido estacionario, que se queda en un lugar, tiene interés en que la gente produzca para seguir cobrándole, por eso roba menos y hasta protege. Muchos gobiernos se comportan como bandidos estacionarios o errantes según cuánto tiempo esperan quedarse.",
+     "lesson": "Quien espera quedarse mucho tiempo tiene más interés en que los demás prosperen.",
+     "life": "Un líder que espera quedarse años en el equipo invierte en su gente; uno de paso exprime resultados de corto plazo. Ten en cuenta ese horizonte al evaluar decisiones.",
+     "crossRef": "Es la teoría del bandido estacionario de Mancur Olson."
+    },
+    {
+     "title": "La corrupción en todos los niveles",
+     "simple": "La corrupción no está solo arriba: cuando muchos funcionarios pueden cobrar por permisos, trámites o protección, cada uno toma una parte, y el costo total para quien quiere producir se vuelve enorme. Nadie controla el total.",
+     "lesson": "Muchos pequeños cobros independientes pueden ser peores que un solo gran abuso.",
+     "life": "Si cada área de tu empresa añade su propia aprobación a un proceso, el total puede paralizarlo aunque cada aprobación parezca pequeña.",
+     "crossRef": "Conecta con The Dictator's Handbook."
+    },
+    {
+     "title": "Las instituciones importan",
+     "simple": "Las instituciones son las reglas formales e informales que deciden quién puede quedarse con qué: derechos de propiedad, tribunales, leyes que se cumplen. Las buenas instituciones hacen que invertir sea seguro y que el esfuerzo valga la pena.",
+     "lesson": "Las instituciones son la infraestructura invisible del crecimiento.",
+     "life": "Las reglas de tu equipo sobre revisión de código, despliegue y crédito son instituciones. Si son claras y se cumplen, la gente invierte en calidad.",
+     "crossRef": "Conecta con el diseño de reglas del nivel 7."
+    },
+    {
+     "title": "Instituciones que se resisten a cambiar",
+     "simple": "Las malas instituciones persisten porque benefician a quienes tienen poder para cambiarlas. Por eso el desarrollo no se logra solo con dinero o ayuda, sino cambiando los incentivos de quienes deciden.",
+     "lesson": "Las malas reglas sobreviven porque benefician a quien podría cambiarlas.",
+     "life": "Un proceso ineficiente que da poder a un área no se arreglará solo con quejas. Busca cómo cambiar los incentivos de esa área.",
+     "crossRef": "Conecta con la reforma en The Dictator's Handbook."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Protege los frutos del esfuerzo",
+     "text": "Asegura que el crédito y las recompensas lleguen a quien hizo el trabajo."
+    },
+    {
+     "title": "Piensa en el horizonte",
+     "text": "Evalúa decisiones según cuánto tiempo esperan quedarse quienes las toman."
+    },
+    {
+     "title": "Cuenta las aprobaciones",
+     "text": "Suma el costo total de todos los pasos de un proceso."
+    },
+    {
+     "title": "Cambia incentivos",
+     "text": "Para reformar, alinea los intereses de quien decide."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Seguridad",
+     "text": "Sin protección del esfuerzo no hay inversión."
+    },
+    {
+     "title": "Bandido",
+     "text": "Quien se queda tiene interés en que otros prosperen."
+    },
+    {
+     "title": "Corrupción",
+     "text": "Muchos pequeños cobros suman un gran freno."
+    },
+    {
+     "title": "Instituciones",
+     "text": "Las reglas son infraestructura invisible."
+    },
+    {
+     "title": "Resistencia",
+     "text": "Las malas reglas sobreviven si benefician al que decide."
+    }
+   ],
+   "keyTerms": [
+    "instituciones",
+    "bandido-estacionario",
+    "incentivos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Cerveza, papitas y globalización",
+   "lede": "El comercio internacional genera mucho debate, pero la idea central de la economía es simple: dos países ganan al comerciar si cada uno se especializa en lo que hace relativamente mejor, aunque uno sea más productivo en todo. Harford explica la ventaja comparativa, responde objeciones sobre medio ambiente y talleres de trabajo duro, y muestra por qué los grupos de presión logran protecciones que perjudican a la mayoría.",
+   "centralIdea": "El comercio beneficia a ambas partes cuando cada una se especializa en lo que hace con menor costo de oportunidad, aunque una sea mejor en todo.",
+   "simple": [
+    "Tu tía cocina mejor que tú y también limpia mejor que tú. Aun así, conviene que ella cocine y tú limpies, porque así terminan antes. Lo que importa no es quién es mejor en todo, sino en qué cada uno sacrifica menos.",
+    "Eso es la ventaja comparativa, y explica por qué los países comercian."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La ventaja comparativa",
+     "simple": "Aunque alguien sea mejor que otro en todas las tareas, ambos ganan si cada uno se dedica a lo que hace con menor costo de oportunidad, es decir, sacrificando menos de lo otro. El comercio permite aprovechar esa especialización.",
+     "lesson": "No hace falta ser el mejor en algo para que te convenga especializarte en eso.",
+     "life": "Aunque seas el mejor programador del equipo, si dedicas tu tiempo a programar todo, nadie lidera. Tu ventaja comparativa como líder puede ser coordinar, aunque programes mejor que otros.",
+     "crossRef": "Conecta con la delegación de High Output Management."
+    },
+    {
+     "title": "Costo de oportunidad",
+     "simple": "El costo real de hacer algo es lo que dejas de hacer por hacerlo. Comparar costos de oportunidad, y no solo habilidades absolutas, es lo que revela quién debe hacer qué.",
+     "lesson": "Cada hora en una tarea es una hora que no das a otra; ese es su costo real.",
+     "life": "Si un desarrollador sénior pasa horas configurando entornos, el costo no es su sueldo por hora: es la arquitectura que no diseñó en ese tiempo.",
+     "crossRef": "Conecta con el análisis marginal del capítulo 1."
+    },
+    {
+     "title": "Comercio y medio ambiente",
+     "simple": "El comercio puede reducir el impacto ambiental cuando cada bien se produce donde se usa menos energía y recursos, aunque haya que transportarlo. Lo que daña el ambiente no es el comercio en sí, sino que los precios no incluyan el costo ambiental.",
+     "lesson": "El problema ambiental es de precios mal fijados, no del comercio en sí.",
+     "life": "Mover una carga a una región de la nube más eficiente puede costar menos energía aunque esté más lejos. Mide el costo total, no la distancia.",
+     "crossRef": "Conecta con las externalidades del capítulo 4."
+    },
+    {
+     "title": "¿Es bueno el comercio para los pobres?",
+     "simple": "Los empleos en fábricas de países pobres suelen ser duros, pero a menudo son mejores que las alternativas disponibles para esos trabajadores. Cerrar el comercio con ellos puede dejarlos peor, no mejor.",
+     "lesson": "Juzga una opción comparándola con las alternativas reales de quien la elige.",
+     "life": "Antes de eliminar una práctica que parece mala para tu equipo, pregunta qué alternativa real tendrían las personas afectadas.",
+     "crossRef": "Conecta con comparar con la alternativa real del capítulo 5."
+    },
+    {
+     "title": "El poder de los grupos de presión",
+     "simple": "Una protección comercial beneficia mucho a pocos productores y perjudica un poco a muchos consumidores. Los pocos se organizan y presionan; los muchos no, porque a cada uno le cuesta poco. Así se mantienen políticas que dañan a la mayoría.",
+     "lesson": "Los beneficios concentrados vencen a los costos dispersos en la política.",
+     "life": "Un área que gana mucho con una regla interna la defenderá con fuerza, aunque perjudique un poco a todas las demás. Haz visible el costo total.",
+     "crossRef": "Es la lógica de la acción colectiva de Olson."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Asigna por ventaja comparativa",
+     "text": "Reparte tareas según lo que cada uno sacrifica menos, no solo según quién es mejor."
+    },
+    {
+     "title": "Mide el costo de oportunidad",
+     "text": "Pregunta qué deja de hacerse cuando alguien hace una tarea."
+    },
+    {
+     "title": "Compara con alternativas reales",
+     "text": "No juzgues contra un ideal imposible."
+    },
+    {
+     "title": "Expón los costos dispersos",
+     "text": "Muestra el costo total de las reglas que benefician a pocos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Especialización",
+     "text": "Conviene especializarse aunque no seas el mejor."
+    },
+    {
+     "title": "Oportunidad",
+     "text": "El costo real es lo que dejas de hacer."
+    },
+    {
+     "title": "Ambiente",
+     "text": "El daño viene de precios mal fijados."
+    },
+    {
+     "title": "Alternativas",
+     "text": "Compara con lo que realmente hay."
+    },
+    {
+     "title": "Presión",
+     "text": "Pocos organizados vencen a muchos dispersos."
+    }
+   ],
+   "keyTerms": [
+    "ventaja-comparativa",
+    "costo-de-oportunidad",
+    "externalidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Cómo China se hizo rica",
+   "lede": "El crecimiento económico más rápido de la historia reciente no vino de un plan perfecto, sino de devolver poco a poco los incentivos a la gente: permitir que los agricultores vendieran lo que producían por encima de una cuota, abrir espacios para empresas privadas y para el comercio con el mundo. Harford usa este caso para resumir las ideas del libro: incentivos, mercados, escasez e instituciones, y cierra preguntándose si la economía importa.",
+   "centralIdea": "Cuando la gente puede quedarse con los frutos de su trabajo adicional, la productividad se dispara; el crecimiento viene de cambiar los incentivos, no de planificar cada detalle.",
+   "simple": [
+    "Si en una finca comunitaria todos reciben lo mismo trabajen o no, nadie se esfuerza de más. Si cada familia puede vender lo que produce por encima de lo que debe entregar, de repente todos trabajan más y mejor.",
+    "No cambió la tierra ni la gente: cambió el incentivo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Incentivos en el margen",
+     "simple": "Permitir que la gente se quede con lo que produce por encima de una cuota cambia su decisión en el margen: cada unidad adicional de esfuerzo ahora le pertenece. Ese pequeño cambio puede multiplicar la producción sin cambiar nada más.",
+     "lesson": "Lo que mueve la productividad es quién se queda con el resultado del esfuerzo adicional.",
+     "life": "Si las mejoras que un equipo hace a su propio proceso le liberan tiempo para proyectos que le interesan, mejorará más. Deja que se quede con parte de lo que gana.",
+     "crossRef": "Conecta con el análisis marginal y los incentivos."
+    },
+    {
+     "title": "Reforma gradual",
+     "simple": "En lugar de cambiar todo de golpe, se puede reformar por partes: mantener el sistema antiguo para lo básico y abrir espacios nuevos donde funcionen los incentivos de mercado. Lo nuevo crece y, con el tiempo, supera a lo viejo.",
+     "lesson": "Una reforma gradual que abre espacios nuevos puede avanzar sin provocar resistencia masiva.",
+     "life": "Para modernizar un sistema heredado, no lo reescribas todo de golpe: construye lo nuevo al lado, deja que crezca y retira lo viejo por partes.",
+     "crossRef": "Conecta con la ley 45 de Greene y con el patrón de migración gradual."
+    },
+    {
+     "title": "Crecer sin plan maestro",
+     "simple": "Gran parte del crecimiento vino de iniciativas locales y privadas que nadie planificó desde el centro. El papel del gobierno fue permitirlas y no destruirlas, más que dirigirlas en detalle.",
+     "lesson": "A veces lo más útil que puede hacer quien manda es quitar obstáculos y dejar que otros prueben.",
+     "life": "Dar a los equipos libertad para experimentar dentro de límites claros puede producir más innovación que un plan central detallado.",
+     "crossRef": "Conecta con el sistema sin jefe de la introducción."
+    },
+    {
+     "title": "Invertir para el futuro",
+     "simple": "Un crecimiento sostenido necesita inversión en capital, infraestructura y educación. Esa inversión solo ocurre si la gente confía en que podrá aprovechar sus frutos, lo que vuelve a las instituciones y los incentivos.",
+     "lesson": "La inversión depende de la confianza en que se podrán cosechar sus frutos.",
+     "life": "Tu equipo invertirá en pagar deuda técnica si confía en que ese tiempo será respetado y reconocido, no castigado por entregar menos funciones a corto plazo.",
+     "crossRef": "Conecta con el capítulo 8."
+    },
+    {
+     "title": "¿Importa la economía?",
+     "simple": "Las ideas económicas sencillas (incentivos, escasez, información, precios que dicen la verdad) explican por qué algunas sociedades prosperan y otras no, y ayudan a tomar mejores decisiones en la vida diaria. Pensar como economista es una herramienta práctica.",
+     "lesson": "Las ideas económicas básicas son herramientas prácticas para entender y mejorar el mundo cercano.",
+     "life": "Antes de una decisión importante en tu equipo, pregúntate: ¿qué incentivos crea?, ¿qué es escaso?, ¿quién tiene la información?",
+     "crossRef": "Lleva al proyecto integrador del nivel 7."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa los incentivos marginales",
+     "text": "Pregunta quién se queda con el fruto del esfuerzo adicional."
+    },
+    {
+     "title": "Reforma por partes",
+     "text": "Abre espacios nuevos en lugar de reemplazar todo de golpe."
+    },
+    {
+     "title": "Quita obstáculos",
+     "text": "Deja experimentar a los equipos dentro de límites claros."
+    },
+    {
+     "title": "Respeta la inversión",
+     "text": "No castigues el tiempo dedicado a mejorar el futuro."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Margen",
+     "text": "El incentivo al esfuerzo adicional lo cambia todo."
+    },
+    {
+     "title": "Gradual",
+     "text": "Lo nuevo puede crecer al lado de lo viejo."
+    },
+    {
+     "title": "Sin plan",
+     "text": "Permitir puede valer más que dirigir."
+    },
+    {
+     "title": "Inversión",
+     "text": "Se invierte si se confía en cosechar."
+    },
+    {
+     "title": "Economía",
+     "text": "Las ideas simples explican mucho."
+    }
+   ],
+   "keyTerms": [
+    "incentivos",
+    "analisis-marginal",
+    "instituciones"
+   ],
+   "exercises": []
+  }
+ ]
+}
