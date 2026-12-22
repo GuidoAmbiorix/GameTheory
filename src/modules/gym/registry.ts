@@ -1,6 +1,8 @@
 import type { Component } from 'vue'
 import type { GymId } from '@/db/database'
 import { calibrationGoal, dilemmaLevel, lightningLevel, ruleLevel, visualLevel } from './logic/levels'
+import { AUCTION_LEVELS, ROUNDS, auctionLevel } from './logic/auction'
+import { LIAR_LEVELS, liarLevel } from './logic/liar'
 import { COLOR_LEVELS, colorLevel, ideaLevel } from './trains/engine'
 import { PACKS } from './trains/ideas'
 
@@ -84,6 +86,22 @@ export const GYM: GymEntry[] = [
     hint: (k) => { const c = dilemmaLevel(k); return `${c.pool} estrategias posibles${c.noise ? `, que se equivocan el ${c.noise * 100} % de las veces` : ''}. Identifícala y logra el ${c.goal} % del máximo.` },
     score: (n) => `${n} % del máximo`, load: () => import('./games/HiddenRival.vue'),
     evidence: 'Practica conceptos de los libros en un caso concreto. No se ha medido su efecto fuera del juego.',
+  },
+  {
+    id: 'subasta', name: 'Subasta a ciegas', pace: 'lento', tagline: 'La maldición del ganador', minutes: 5, concepts: ['maldicion-del-ganador', 'valor-esperado', 'informacion-incompleta'],
+    trains: 'Preguntarte qué significa ganar antes de ofertar, y corregir tu optimismo a tiempo.',
+    tracks: [{ name: 'Cofres', levels: AUCTION_LEVELS }],
+    hint: (k) => { const c = auctionLevel(k); return `${ROUNDS} cofres, ${c.rivals} ${c.rivals === 1 ? 'rival' : 'rivales'} y un error de hasta ${c.error}. Termina con ganancia.` },
+    score: (n) => `${n > 0 ? '+' : ''}${n} de ganancia`, load: () => import('./games/Auction.vue'),
+    evidence: 'Practica un error bien documentado en subastas. No se ha medido si este ejercicio cambia decisiones fuera del juego.',
+  },
+  {
+    id: 'mentiroso', name: 'Dados del mentiroso', pace: 'lento', tagline: 'Probabilidad y faroles', minutes: 5, concepts: ['probabilidad-condicional', 'actualizacion-bayesiana', 'senal'],
+    trains: 'Estimar probabilidades de cabeza y leer lo que revela cada apuesta.',
+    tracks: [{ name: 'Mesa', levels: LIAR_LEVELS }],
+    hint: (k) => { const c = liarLevel(k); return `${c.dice} dados por jugador. ${c.read ? 'La máquina deduce tus dados por lo que apuestas' : 'La máquina solo mira sus dados'}${c.bluff >= 0.1 ? ' y farolea' : ''}.` },
+    score: (n) => (n > 0 ? `+${n} rondas` : `${n} rondas`), load: () => import('./games/LiarDice.vue'),
+    evidence: 'Practica probabilidad con información oculta. No se ha medido su efecto fuera del juego.',
   },
 ]
 export const gymById = (id: string) => GYM.find((g) => g.id === id)

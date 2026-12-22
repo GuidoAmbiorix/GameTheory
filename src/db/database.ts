@@ -59,7 +59,7 @@ export interface MissionRow {
   doneAt: string
 }
 export type GameId = 'nim' | 'hex' | 'poker' | 'domino' | 'chess'
-export type GymId = 'relampago' | 'visual' | 'regla' | 'calibracion' | 'dilema' | 'niebla' | 'trenes'
+export type GymId = 'relampago' | 'visual' | 'regla' | 'calibracion' | 'dilema' | 'niebla' | 'trenes' | 'subasta' | 'mentiroso'
 /** Resultado de un juego. id: `juego:lesson:<lección>`, `juego:guess:<lección>:<paso>` o `juego:match:<uuid>`. */
 export interface GameRecordRow {
   id: string

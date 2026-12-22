@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { IconHexagons, IconCards, IconChess, IconCircles, IconSquares, IconBolt, IconEye, IconSearch, IconGauge, IconMasksTheater, IconCloudFog, IconTrain } from '@tabler/icons-vue'
+import { IconHexagons, IconCards, IconChess, IconCircles, IconSquares, IconBolt, IconEye, IconSearch, IconGauge, IconMasksTheater, IconCloudFog, IconTrain, IconGavel, IconDice5 } from '@tabler/icons-vue'
 import { db } from '@/db/database'
 import { useLive } from '@/modules/shared/composables/useLive'
 import PageHeader from '@/modules/shared/components/PageHeader.vue'
@@ -8,7 +8,7 @@ import { statsOf } from '../records'
 import { GYM, todaySession } from '@/modules/gym/registry'
 
 const icons = { nim: IconCircles, hex: IconHexagons, poker: IconCards, domino: IconSquares, chess: IconChess }
-const gymIcons = { niebla: IconCloudFog, trenes: IconTrain, relampago: IconBolt, visual: IconEye, regla: IconSearch, calibracion: IconGauge, dilema: IconMasksTheater }
+const gymIcons = { niebla: IconCloudFog, trenes: IconTrain, relampago: IconBolt, visual: IconEye, regla: IconSearch, calibracion: IconGauge, dilema: IconMasksTheater, subasta: IconGavel, mentiroso: IconDice5 }
 const paceTone = { 'rápido': 'bg-gold-soft text-gold', lento: 'bg-violet-soft text-violet', medir: 'bg-teal-soft text-teal' }
 const session = todaySession()
 const today = new Date().toDateString()

@@ -76,4 +76,24 @@ export const GYM_LESSONS: Partial<Record<GymId, MiniLesson>> = {
     ],
     takeaway: 'Mide igual, a la misma hora y varios días. Usa el resultado para probar cambios de sueño y ejercicio, no para juzgarte.',
   },
+  subasta: {
+    title: 'Ganar también informa',
+    steps: [
+      { text: 'Varias personas estiman el mismo valor. En promedio aciertan, pero cada una se equivoca un poco hacia arriba o hacia abajo.' },
+      { text: 'Gana la oferta más alta, y esa suele venir de quien más exageró. El promedio de todas las estimaciones es bueno; la mayor de todas, no.', ask: { q: 'Cinco personas estiman sin sesgo y tú resultas tener la estimación más alta. ¿Cómo está probablemente?', options: ['Por encima del valor real', 'Justo en el valor real', 'Por debajo del valor real'], answer: 0, why: 'Cada una es imparcial por separado, pero la más alta fue elegida por ser alta. Esa selección es la maldición del ganador.' } },
+      { text: 'La corrección se hace antes de ofertar: supón que ya ganaste, es decir, que nadie estimó más que tú. ¿Cuánto vale el objeto en ese caso?', ask: { q: 'Pasas de 2 rivales a 6, con el mismo margen de error. ¿Qué pasa con el valor esperado si ganas?', options: ['Sube', 'Baja', 'No cambia'], answer: 1, why: 'Ser el más alto entre siete exige un error más optimista que serlo entre tres. Más competencia pide más cautela, no menos.' } },
+      { text: 'Recortar demasiado también cuesta: nunca ganas. Con errores repartidos por igual, restar cerca de todo el margen de error es una buena guía.', ask: { q: 'Estimas 70 y el error llega a 12. ¿Qué oferta sigue esa guía?', options: ['70', '64', '58'], answer: 2, why: '70 − 12 = 58. Si ganas con esa oferta, el valor real no puede estar por debajo de lo que pagas.' } },
+    ],
+    takeaway: 'Antes de competir por algo, pregunta: si gano, ¿qué me dice eso sobre lo que los demás vieron y yo no? Vale para subastas, fichajes, compras de empresas y casas.',
+  },
+  mentiroso: {
+    title: 'Contar lo que no ves',
+    steps: [
+      { text: 'Cada dado oculto muestra un número concreto 1 de cada 6 veces. Con 6 dados ocultos esperas uno de cada número. Súmale los tuyos y tienes tu punto de partida.', ask: { q: 'Tienes dos cincos y el rival esconde 6 dados. ¿Cuántos cincos esperas en total?', options: ['Dos', 'Tres', 'Cuatro'], answer: 1, why: 'Los tuyos, 2, más 6 × 1/6 = 1 oculto en promedio.' } },
+      { text: 'Que el promedio sea uno no lo garantiza. Entre 6 dados ocultos, que haya al menos uno ocurre unas 67 de cada 100 veces; al menos dos, solo unas 26.', ask: { q: 'Sin ningún cuatro propio y con 6 dados ocultos, te dicen «hay 2 cuatros». ¿Qué haces si solo miras los números?', options: ['Creerle', 'Llamar mentira'], answer: 1, why: 'Al menos dos cuatros entre 6 dados sale unas 26 de cada 100 veces: llamar acierta cerca de 74.' } },
+      { text: 'Pero el rival ve sus dados. Si apuesta cuatros, es más probable que tenga cuatros. Su apuesta es una señal y debe mover tu estimación.', ask: { q: '¿Cuánto debe mover tu estimación la apuesta de alguien que farolea a menudo?', options: ['Mucho', 'Poco', 'Nada, nunca'], answer: 1, why: 'Una señal informa según cuánto cambia entre quien tiene la carta y quien no. Si apuesta igual en ambos casos, casi no dice nada.' } },
+      { text: 'Lo mismo vale para ti: si solo apuestas números que tienes, tus apuestas cuentan tus dados. Farolear de vez en cuando protege tus apuestas verdaderas.' },
+    ],
+    takeaway: 'Parte de la frecuencia base, suma lo que sabes y ajusta por lo que revela el otro. En ese orden: empezar por la historia del rival lleva a creer de más.',
+  },
 }
