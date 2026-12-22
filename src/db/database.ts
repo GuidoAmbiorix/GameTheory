@@ -59,16 +59,21 @@ export interface MissionRow {
   doneAt: string
 }
 export type GameId = 'nim' | 'hex' | 'poker' | 'domino' | 'chess'
+export type GymId = 'relampago' | 'visual' | 'regla' | 'calibracion' | 'dilema' | 'niebla'
 /** Resultado de un juego. id: `juego:lesson:<lección>`, `juego:guess:<lección>:<paso>` o `juego:match:<uuid>`. */
 export interface GameRecordRow {
   id: string
-  game: GameId
+  game: GameId | GymId
   kind: 'lesson' | 'guess' | 'match'
   ref: string
   result: 'done' | 'win' | 'loss' | 'draw'
   /** 1–4 en partidas contra la máquina; 0 en lecciones. */
   difficulty: number
   at: string
+  /** Medida principal de un ejercicio del gimnasio (ms, Brier, puntos…). */
+  score?: number
+  /** Detalle numérico del ejercicio. */
+  data?: Record<string, number>
 }
 export interface ProfileRow {
   key: string

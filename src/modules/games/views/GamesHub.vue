@@ -1,12 +1,18 @@
 <script setup lang="ts">
-import { IconHexagons, IconCards, IconChess, IconCircles, IconSquares } from '@tabler/icons-vue'
+import { IconHexagons, IconCards, IconChess, IconCircles, IconSquares, IconBolt, IconEye, IconSearch, IconGauge, IconMasksTheater, IconCloudFog } from '@tabler/icons-vue'
 import { db } from '@/db/database'
 import { useLive } from '@/modules/shared/composables/useLive'
 import PageHeader from '@/modules/shared/components/PageHeader.vue'
 import { GAMES } from '../registry'
 import { statsOf } from '../records'
+import { GYM, todaySession } from '@/modules/gym/registry'
 
 const icons = { nim: IconCircles, hex: IconHexagons, poker: IconCards, domino: IconSquares, chess: IconChess }
+const gymIcons = { niebla: IconCloudFog, relampago: IconBolt, visual: IconEye, regla: IconSearch, calibracion: IconGauge, dilema: IconMasksTheater }
+const paceTone = { 'rápido': 'bg-gold-soft text-gold', lento: 'bg-violet-soft text-violet', medir: 'bg-teal-soft text-teal' }
+const session = todaySession()
+const today = new Date().toDateString()
+const doneToday = useLive(async () => new Set((await db.gameRecords.toArray()).filter((r) => new Date(r.at).toDateString() === today).map((r) => r.game as string)), new Set<string>())
 const stats = useLive(async () => {
   const rows = await db.gameRecords.toArray()
   return Object.fromEntries(GAMES.map((g) => [g.id, statsOf(rows.filter((r) => r.game === g.id))]))
@@ -17,7 +23,38 @@ const wins = (id: string) => Object.values(stats.value[id]?.byLevel ?? {}).reduc
 
 <template>
   <div class="flex flex-col gap-8">
-    <PageHeader eyebrow="sala de juegos" title="Aprende jugando" lede="Cada juego entrena una idea de la teoría de juegos. Primero estudia partidas comentadas y prueba qué jugarías; después enfréntate a la máquina. Todo suma experiencia a tu personaje." />
+    <PageHeader eyebrow="sala de juegos" title="Aprende jugando" lede="Partidas comentadas y contra la máquina para aprender teoría de juegos, y ejercicios cortos para pensar rápido, pensar despacio y medir tu claridad." />
+
+    <section class="panel-hl flex flex-col gap-3 p-4 sm:p-5">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 class="text-xl font-bold">Sesión de hoy · {{ session.reduce((s, g) => s + g.minutes, 0) }} min</h2>
+        <RouterLink to="/juegos/ciencia" class="font-mono text-[12px] text-teal hover:underline">qué dice la ciencia →</RouterLink>
+      </div>
+      <ol class="grid gap-2 sm:grid-cols-3">
+        <li v-for="(g, k) in session" :key="g.id">
+          <RouterLink :to="`/juegos/gimnasio/${g.id}`" class="flex items-center gap-3 rounded-xl border border-line bg-surface px-3 py-2.5 transition hover:border-teal">
+            <span class="font-mono font-bold" :class="doneToday.has(g.id) ? 'text-teal' : 'text-muted'">{{ doneToday.has(g.id) ? '✓' : k + 1 }}</span>
+            <span class="flex flex-col"><span class="font-bold">{{ g.name }}</span><span class="font-mono text-[11px] text-muted">{{ g.pace }} · {{ g.minutes }} min</span></span>
+          </RouterLink>
+        </li>
+      </ol>
+    </section>
+
+    <section class="flex flex-col gap-3">
+      <h2 class="text-2xl font-bold">Gimnasio mental</h2>
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <RouterLink v-for="g in GYM" :key="g.id" :to="`/juegos/gimnasio/${g.id}`" class="card group flex flex-col gap-3 !p-5 transition hover:-translate-y-0.5 hover:border-teal">
+          <div class="flex items-center gap-3">
+            <span class="grid h-11 w-11 flex-none place-items-center rounded-xl border border-teal/50 bg-teal-soft text-teal"><component :is="gymIcons[g.id]" :size="24" /></span>
+            <span class="flex min-w-0 flex-col"><span class="text-lg font-bold group-hover:text-teal">{{ g.name }}</span><span class="font-mono text-[11px] uppercase tracking-wider text-muted">{{ g.tagline }}</span></span>
+            <span class="pill ml-auto self-start" :class="paceTone[g.pace]">{{ g.pace }}</span>
+          </div>
+          <p class="text-[15px]">{{ g.trains }}</p>
+        </RouterLink>
+      </div>
+    </section>
+
+    <h2 class="-mb-5 text-2xl font-bold">Juegos con lecciones</h2>
     <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       <component
         :is="g.load ? 'RouterLink' : 'div'"
