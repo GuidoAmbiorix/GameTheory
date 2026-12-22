@@ -84,7 +84,3 @@ export function puzzleFor(level: number, rnd: () => number = Math.random) {
   const own = rnd() < 0.6
   return makePuzzle(KINDS[own ? level - 1 : Math.floor(rnd() * level)], rnd)
 }
-
-export const START_LIMIT = [6000, 8000, 10000, 13000]
-/** Tiempo límite siguiente: baja al acertar, sube al fallar. */
-export const nextLimit = (ms: number, ok: boolean) => Math.round(Math.min(20000, Math.max(1500, ms * (ok ? 0.9 : 1.2))))

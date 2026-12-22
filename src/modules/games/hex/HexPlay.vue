@@ -2,12 +2,12 @@
 import { onBeforeUnmount, ref } from 'vue'
 import HexBoard from './HexBoard.vue'
 import { fromName, initial, play, winner, type HexColor, type HexState } from './rules'
-import { ITERATIONS } from './mcts'
+import { hexLevel } from './mcts'
 
 const props = defineProps<{ difficulty: number }>()
 const emit = defineEmits<{ (e: 'finished', result: 'win' | 'loss' | 'draw'): void }>()
 
-const size = ref(7)
+const { size, iterations } = hexLevel(props.difficulty)
 const color = ref<HexColor>(1)
 const state = ref<HexState | null>(null)
 const last = ref<number | null>(null)
@@ -18,7 +18,7 @@ let worker: Worker | null = null
 onBeforeUnmount(() => worker?.terminate())
 
 function start() {
-  state.value = initial(size.value)
+  state.value = initial(size)
   last.value = null
   over.value = null
   if (color.value === 2) machine()
@@ -35,8 +35,6 @@ function check() {
 function machine() {
   thinking.value = true
   worker ??= new Worker(new URL('./hex.worker.ts', import.meta.url), { type: 'module' })
-  // Más casillas = más difícil para la misma búsqueda: se escala con el tamaño.
-  const iterations = Math.round(ITERATIONS[props.difficulty - 1] * (size.value <= 7 ? 1 : size.value <= 9 ? 1.5 : 2))
   const s = state.value!
   worker.onmessage = (e: MessageEvent<number>) => {
     if (state.value !== s) return
@@ -61,10 +59,6 @@ function move(name: string) {
 <template>
   <div class="flex flex-col gap-4">
     <div v-if="!state" class="card flex flex-col gap-4 !p-5">
-      <div class="flex flex-wrap items-center gap-2">
-        <span class="font-mono text-[12px] text-muted">Tablero</span>
-        <button v-for="n in [7, 9, 11]" :key="n" class="btn-ghost !py-1.5" :class="size === n ? '!border-teal !text-teal' : ''" @click="size = n">{{ n }}×{{ n }}</button>
-      </div>
       <div class="flex flex-wrap items-center gap-2">
         <span class="font-mono text-[12px] text-muted">Juegas con</span>
         <button class="btn-ghost !py-1.5" :class="color === 1 ? '!border-[#f87171] !text-[#f87171]' : ''" @click="color = 1">Rojo · empiezas</button>

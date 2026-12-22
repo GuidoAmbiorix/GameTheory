@@ -28,8 +28,6 @@ export const STRATEGIES: Strategy[] = [
   { id: 'recelosa', name: 'Recelosa', text: 'Empieza traicionando y luego copia tu jugada anterior.', start: 1, coop: [1, 0], next: last },
   { id: 'pavlov', name: 'Gana-sigue, pierde-cambia', text: 'Coopera si en la ronda anterior ambos hicieron lo mismo.', start: 0, coop: [1, 0], next: (_s, mine, theirs) => (mine === theirs ? 0 : 1) },
 ]
-export const POOL = [3, 5, 8, 8]
-export const NOISE = [0, 0, 0, 0.05]
 
 export const coopProb = (s: Strategy, state: number, noise: number) => s.coop[state] * (1 - noise) + (1 - s.coop[state]) * noise
 

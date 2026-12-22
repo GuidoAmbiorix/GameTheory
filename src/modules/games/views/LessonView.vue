@@ -24,7 +24,7 @@ const next = computed(() => {
     <div class="flex justify-between gap-3">
       <RouterLink :to="`/juegos/${def.id}`" class="btn-ghost text-[14px]">← Lecciones</RouterLink>
       <RouterLink v-if="next" :to="`/juegos/${def.id}/leccion/${next.id}`" class="btn-ghost text-[14px]">Siguiente: {{ next.title }} →</RouterLink>
-      <RouterLink v-else :to="`/juegos/${def.id}/jugar/2`" class="btn-primary text-[14px]">Jugar contra la máquina →</RouterLink>
+      <RouterLink v-else :to="`/juegos/${def.id}/jugar/1`" class="btn-primary text-[14px]">Jugar contra la máquina →</RouterLink>
     </div>
   </div>
   <p v-else class="font-mono text-[13px] text-teal">&gt; cargando lección…</p>

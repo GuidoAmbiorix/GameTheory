@@ -2,10 +2,12 @@
 import { computed, ref } from 'vue'
 import { useLive } from '@/modules/shared/composables/useLive'
 import { LEVELS, brier, pickQuestions, table, toData, type Answer } from '../logic/calibration'
+import { calibrationGoal } from '../logic/levels'
 import type { Question } from '../logic/questions'
 import { gymRows, type GymResult } from '../records'
 
-defineProps<{ level: number }>()
+const props = defineProps<{ level: number }>()
+const goal = calibrationGoal(props.level)
 const emit = defineEmits<{ (e: 'finished', r: GymResult): void }>()
 
 const qs = ref<Question[]>([])
@@ -44,7 +46,7 @@ function advance() {
     return next()
   }
   phase.value = 'end'
-  emit('finished', { result: total.value < 0.2 ? 'win' : 'loss', score: Math.round(total.value * 1000) / 1000, data: toData(answers.value), ref: answers.value.map((a) => a.id).join(',') })
+  emit('finished', { stars: total.value < goal * 0.6 ? 3 : total.value < goal * 0.8 ? 2 : total.value < goal ? 1 : 0, score: Math.round(total.value * 1000) / 1000, data: toData(answers.value), ref: answers.value.map((a) => a.id).join(',') })
 }
 const reading = (r: { conf: number; hit: number | null; n: number }) => (r.n < 10 ? 'pocos datos' : r.hit! < r.conf - 10 ? 'exceso de confianza' : r.hit! > r.conf + 10 ? 'te falta confianza' : 'calibrado')
 </script>
@@ -53,7 +55,7 @@ const reading = (r: { conf: number; hit: number | null; n: number }) => (r.n < 1
   <div class="card flex flex-col gap-4 !p-5">
     <template v-if="phase === 'intro'">
       <p>Diez afirmaciones. Decide si son verdaderas o falsas y di qué tan seguro estás: 50 % es una moneda al aire, 100 % es que apostarías todo.</p>
-      <p class="text-[14px] text-muted">Se mide con el puntaje Brier: 0 es perfecto y decir siempre 50 % da 0,25. Estar seguro y fallar cuesta mucho. Meta: menos de 0,20.</p>
+      <p class="text-[14px] text-muted">Se mide con el puntaje Brier: 0 es perfecto y decir siempre 50 % da 0,25. Estar seguro y fallar cuesta mucho. Meta: menos de {{ comma(goal) }}.</p>
       <button class="btn-primary self-start" @click="start">Empezar</button>
     </template>
     <template v-else-if="phase !== 'end' && q">
@@ -76,7 +78,7 @@ const reading = (r: { conf: number; hit: number | null; n: number }) => (r.n < 1
     </template>
     <template v-else>
       <h2 class="text-2xl font-bold">Brier {{ comma(total) }} · {{ answers.filter((a) => a.ok).length }} de {{ answers.length }}</h2>
-      <p>{{ total < 0.2 ? 'Meta cumplida: tu confianza informó de verdad.' : total < 0.25 ? 'Apenas mejor que decir siempre 50 %.' : 'Peor que decir siempre 50 %: tu confianza fue mayor que tus aciertos.' }}</p>
+      <p>{{ total < goal ? 'Meta cumplida: tu confianza informó de verdad.' : total < 0.25 ? 'Apenas mejor que decir siempre 50 %.' : 'Peor que decir siempre 50 %: tu confianza fue mayor que tus aciertos.' }}</p>
       <button class="btn-primary self-start" @click="start">Otras diez</button>
     </template>
     <div v-if="all.length && (phase === 'intro' || phase === 'end')" class="overflow-x-auto border-t border-line pt-3">

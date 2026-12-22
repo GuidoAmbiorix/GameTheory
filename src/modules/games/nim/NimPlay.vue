@@ -2,7 +2,7 @@
 import { ref } from 'vue'
 import NimBoard from './NimBoard.vue'
 import { apply, initial, winner, type NimMove, type NimState } from './rules'
-import { aiMove } from './ai'
+import { aiMove, deal, nimLevel } from './ai'
 
 const props = defineProps<{ difficulty: number }>()
 const emit = defineEmits<{ (e: 'finished', result: 'win' | 'loss' | 'draw'): void }>()
@@ -14,14 +14,9 @@ const thinking = ref(false)
 const over = ref<'win' | 'loss' | null>(null)
 const me = ref<0 | 1>(0)
 
-function randomHeaps() {
-  const n = 3 + Math.floor(Math.random() * 2)
-  return Array.from({ length: n }, () => 1 + Math.floor(Math.random() * 7))
-}
-
 function start() {
   me.value = youFirst.value ? 0 : 1
-  state.value = initial(randomHeaps())
+  state.value = initial(deal(props.difficulty, youFirst.value))
   over.value = null
   if (!youFirst.value) machine()
 }
@@ -37,7 +32,7 @@ function check() {
 function machine() {
   thinking.value = true
   setTimeout(() => {
-    state.value = apply(state.value!, aiMove(state.value!, props.difficulty))
+    state.value = apply(state.value!, aiMove(state.value!, nimLevel(props.difficulty).mistake))
     thinking.value = false
     check()
   }, 650)
@@ -53,7 +48,7 @@ function play(m: NimMove) {
 <template>
   <div class="flex flex-col gap-4">
     <div v-if="!state" class="card flex flex-col gap-3 !p-5">
-      <p class="text-[15px] text-muted">Montones al azar. Quien quita la última ficha gana. Antes de cada jugada, calcula la suma nim.</p>
+      <p class="text-[15px] text-muted">Siempre hay una forma de ganar, empieces tú o la máquina. Quien quita la última ficha gana. Antes de cada jugada, calcula la suma nim.</p>
       <label class="flex items-center gap-2 text-[15px]"><input v-model="youFirst" type="checkbox" class="accent-[#a3e635]" /> Empiezo yo</label>
       <button class="btn-primary self-start" @click="start">Repartir</button>
     </div>

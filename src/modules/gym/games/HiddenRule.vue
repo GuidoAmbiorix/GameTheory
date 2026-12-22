@@ -1,13 +1,15 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { MAX_TESTS, RULES, START, consistent, optionsFor, type HiddenRule, type Trial, type Triple } from '../logic/rules246'
+import { RULES, START, consistent, optionsFor, type HiddenRule, type Trial, type Triple } from '../logic/rules246'
+import { ruleLevel } from '../logic/levels'
 import type { GymResult } from '../records'
 
 const props = defineProps<{ level: number }>()
 const emit = defineEmits<{ (e: 'finished', r: GymResult): void }>()
-const max = MAX_TESTS[props.level - 1]
+const { tests: max, pool: size } = ruleLevel(props.level)
+const pool = RULES.slice(0, size)
 
-const rule = ref<HiddenRule>(RULES[0])
+const rule = ref<HiddenRule>(pool[0])
 const trials = ref<Trial[]>([])
 const input = ref<(number | '')[]>(['', '', ''])
 const phase = ref<'test' | 'guess' | 'end'>('test')
@@ -15,7 +17,7 @@ const options = ref<HiddenRule[]>([])
 const picked = ref<HiddenRule | null>(null)
 
 function start() {
-  rule.value = RULES[Math.floor(Math.random() * RULES.length)]
+  rule.value = pool[Math.floor(Math.random() * pool.length)]
   trials.value = []
   input.value = ['', '', '']
   picked.value = null
@@ -24,7 +26,7 @@ function start() {
 start()
 
 const valid = computed(() => input.value.every((x) => typeof x === 'number' && Number.isInteger(x) && Math.abs(x) <= 999))
-const alive = computed(() => consistent(trials.value))
+const alive = computed(() => consistent(trials.value, pool))
 const noes = computed(() => trials.value.filter((t) => !t.ok).length)
 
 function test() {
@@ -35,21 +37,22 @@ function test() {
   if (trials.value.length >= max) guess()
 }
 function guess() {
-  options.value = optionsFor(rule.value, trials.value)
+  options.value = optionsFor(rule.value, trials.value, Math.random, pool)
   phase.value = 'guess'
 }
 function choose(r: HiddenRule) {
   picked.value = r
   phase.value = 'end'
   const right = r.id === rule.value.id
-  // Acertar con varias reglas aún posibles es suerte: no cuenta como logro.
-  emit('finished', { result: right ? (alive.value.length === 1 ? 'win' : 'draw') : 'loss', score: alive.value.length, data: { tests: trials.value.length, noes: noes.value }, ref: rule.value.id })
+  // Acertar con varias reglas aún posibles tiene algo de suerte: vale menos estrellas.
+  emit('finished', { stars: !right ? 0 : alive.value.length === 1 ? 3 : alive.value.length <= 3 ? 2 : 1, score: alive.value.length, data: { tests: trials.value.length, noes: noes.value }, ref: rule.value.id })
 }
 </script>
 
 <template>
   <div class="card flex flex-col gap-4 !p-5">
     <p v-if="phase === 'test'">La máquina tiene una regla para tríos de números. <b class="font-mono text-teal">{{ START.join(' · ') }}</b> la cumple. Prueba otros tríos y descubre la regla. Cuando estés seguro, responde: tienes una sola oportunidad.</p>
+    <details v-if="phase === 'test'" class="text-[14.5px] text-muted"><summary class="cursor-pointer hover:text-teal">Ver las {{ pool.length }} reglas posibles</summary><ul class="mt-1 list-disc columns-1 pl-5 sm:columns-2"><li v-for="r in pool" :key="r.id">{{ r.text }}</li></ul></details>
     <form v-if="phase === 'test'" class="flex flex-wrap items-center gap-2" @submit.prevent="test">
       <input v-for="k in 3" :key="k" v-model.number="input[k - 1]" type="number" step="1" class="field !w-20 text-center font-mono" :aria-label="`Número ${k}`" />
       <button class="btn-primary" :disabled="!valid">Probar</button>
@@ -70,7 +73,7 @@ function choose(r: HiddenRule) {
       <p>La regla: <b>{{ rule.text }}</b>.</p>
       <p v-if="alive.length === 1">Tus pruebas dejaban una sola regla posible: lo demostraste, no lo adivinaste.</p>
       <div v-else>
-        <p>Con tus pruebas todavía cabían <b>{{ alive.length }}</b> reglas de {{ RULES.length }}<template v-if="picked?.id === rule.id">: acertaste, pero con suerte</template>. Seguían en pie:</p>
+        <p>Con tus pruebas todavía cabían <b>{{ alive.length }}</b> reglas de {{ pool.length }}<template v-if="picked?.id === rule.id">: acertaste, pero con suerte</template>. Seguían en pie:</p>
         <ul class="mt-1 list-disc pl-5 text-[15px] text-muted"><li v-for="r in alive" :key="r.id">{{ r.text }}</li></ul>
       </div>
       <p class="text-[15px] text-muted">Recibiste {{ noes }} «no» en {{ trials.length }} pruebas. Un «sí» esperado enseña poco; una prueba que podría hundir tu idea enseña mucho.</p>

@@ -24,20 +24,19 @@ export const RULES: HiddenRule[] = [
   { id: 'parescrecientes', text: 'Son pares y van en aumento', test: ([a, b, c]) => even(a) && even(b) && even(c) && a < b && b < c },
 ]
 export const START: Triple = [2, 4, 6]
-export const MAX_TESTS = [12, 9, 7, 5]
 
 export interface Trial {
   t: Triple
   ok: boolean
 }
 /** Reglas que siguen siendo compatibles con todo lo probado. */
-export const consistent = (trials: Trial[]) => RULES.filter((r) => trials.every((x) => r.test(x.t) === x.ok))
+export const consistent = (trials: Trial[], pool = RULES) => pool.filter((r) => trials.every((x) => r.test(x.t) === x.ok))
 
-export function optionsFor(rule: HiddenRule, trials: Trial[], rnd: () => number = Math.random): HiddenRule[] {
+export function optionsFor(rule: HiddenRule, trials: Trial[], rnd: () => number = Math.random, pool = RULES): HiddenRule[] {
   // Se ofrecen primero las que aún caben: así acertar exige haberlas descartado antes.
   const shuffle = (xs: HiddenRule[]) => xs.map((r) => ({ r, k: rnd() })).sort((a, b) => a.k - b.k).map((x) => x.r)
-  const alive = new Set(consistent(trials).map((r) => r.id))
-  const rest = RULES.filter((r) => r.id !== rule.id)
+  const alive = new Set(consistent(trials, pool).map((r) => r.id))
+  const rest = pool.filter((r) => r.id !== rule.id)
   const others = [...shuffle(rest.filter((r) => alive.has(r.id))), ...shuffle(rest.filter((r) => !alive.has(r.id)))].slice(0, 5)
   return shuffle([rule, ...others])
 }

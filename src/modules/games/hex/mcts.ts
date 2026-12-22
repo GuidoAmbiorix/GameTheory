@@ -4,7 +4,12 @@
 // de quien hizo la jugada que llevó a cada nodo.
 import { connected, type HexColor } from './rules'
 
-export const ITERATIONS = [300, 1500, 5000, 15000] as const
+export const HEX_LEVELS = 10
+/** Por nivel: lado del tablero y partidas que simula la máquina antes de mover. */
+export const hexLevel = (k: number) => ({
+  size: [5, 5, 6, 7, 7, 8, 9, 9, 10, 11][k - 1],
+  iterations: [60, 200, 400, 800, 2000, 3500, 6000, 12000, 18000, 25000][k - 1],
+})
 
 interface Node {
   move: number

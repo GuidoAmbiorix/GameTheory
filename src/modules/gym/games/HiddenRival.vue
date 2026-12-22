@@ -1,12 +1,13 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { NOISE, PAY, POOL, STRATEGIES, bestScore, posterior, reply, score, type Act, type Round, type Strategy } from '../logic/dilemma'
+import { PAY, STRATEGIES, bestScore, posterior, reply, score, type Act, type Round, type Strategy } from '../logic/dilemma'
+import { dilemmaLevel } from '../logic/levels'
 import type { GymResult } from '../records'
 
 const props = defineProps<{ level: number }>()
 const emit = defineEmits<{ (e: 'finished', r: GymResult): void }>()
-const pool = STRATEGIES.slice(0, POOL[props.level - 1])
-const noise = NOISE[props.level - 1]
+const { pool: size, noise, goal } = dilemmaLevel(props.level)
+const pool = STRATEGIES.slice(0, size)
 
 const rival = ref<Strategy>(pool[0])
 const rounds = ref<Round[]>([])
@@ -40,8 +41,7 @@ function choose(s: Strategy) {
   picked.value = s
   phase.value = 'end'
   const right = s.id === rival.value.id
-  const good = pct.value >= 80
-  emit('finished', { result: right && good ? 'win' : right || good ? 'draw' : 'loss', score: pct.value, data: { points: pts.value, rounds: length.value, right: right ? 1 : 0 }, ref: rival.value.id })
+  emit('finished', { stars: !right ? 0 : pct.value >= goal + 10 ? 3 : pct.value >= goal ? 2 : 1, score: pct.value, data: { points: pts.value, rounds: length.value, right: right ? 1 : 0 }, ref: rival.value.id })
 }
 const word = (a: Act) => (a === 'C' ? 'coopera' : 'traiciona')
 </script>
@@ -49,7 +49,7 @@ const word = (a: Act) => (a === 'C' ? 'coopera' : 'traiciona')
 <template>
   <div class="card flex flex-col gap-4 !p-5">
     <template v-if="phase === 'play'">
-      <p>Juegas entre 12 y 18 rondas contra una estrategia oculta. Gana puntos y averigua cuál es. Meta: identificarla y lograr el 80 % de lo máximo posible contra ella.</p>
+      <p>Juegas entre 12 y 18 rondas contra una estrategia oculta. Gana puntos y averigua cuál es. Meta: identificarla y lograr el {{ goal }} % de lo máximo posible contra ella.</p>
       <div class="grid grid-cols-2 gap-2 text-center font-mono text-[13px] sm:grid-cols-4">
         <span class="rounded-lg border border-line p-2">Cooperan ambos<br /><b class="text-teal">+{{ PAY.C.C }}</b></span>
         <span class="rounded-lg border border-line p-2">Solo tú traicionas<br /><b class="text-teal">+{{ PAY.D.C }}</b></span>
@@ -62,7 +62,7 @@ const word = (a: Act) => (a === 'C' ? 'coopera' : 'traiciona')
         <span class="font-mono text-[13px] text-muted">Ronda {{ rounds.length + 1 }} · {{ pts }} puntos</span>
       </div>
       <p v-if="last" aria-live="polite">El rival <b :class="last.theirs === 'C' ? 'text-teal' : 'text-red'">{{ word(last.theirs) }}</b>. Sumas {{ PAY[last.mine][last.theirs] }}.</p>
-      <p v-if="noise" class="text-[14px] text-muted">En este nivel el rival se equivoca el 5 % de las veces.</p>
+      <p v-if="noise" class="text-[14px] text-muted">En este nivel el rival se equivoca el {{ noise * 100 }} % de las veces.</p>
     </template>
     <div v-if="rounds.length" class="flex flex-col gap-1">
       <span class="font-mono text-[12px] text-muted">Arriba tú, abajo el rival · C coopera, T traiciona</span>

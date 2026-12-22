@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { apply, initial, isLegal, legalMoves, nimSum, winner, winningMove, type NimState } from '@/modules/games/nim/rules'
-import { aiMove } from '@/modules/games/nim/ai'
+import { NIM_LEVELS, aiMove, deal } from '@/modules/games/nim/ai'
 import { nimAdapter, nimLessons } from '@/modules/games/nim/adapter'
 
 function seeded(seed: number) {
@@ -39,10 +39,17 @@ describe('IA de Nim', () => {
       if (nimSum(heaps) === 0) continue
       // La IA es el jugador 0 (empieza en posición N); el rival juega al azar.
       while (winner(s) === null) {
-        s = apply(s, s.turn === 0 ? aiMove(s, 4, rnd) : legalMoves(s)[Math.floor(rnd() * legalMoves(s).length)])
+        s = apply(s, s.turn === 0 ? aiMove(s, 0, rnd) : legalMoves(s)[Math.floor(rnd() * legalMoves(s).length)])
       }
       expect(winner(s)).toBe(0)
     }
+  })
+})
+
+describe('niveles de Nim', () => {
+  it('siempre reparten una partida que puedes ganar', () => {
+    const rnd = seeded(3)
+    for (let k = 1; k <= NIM_LEVELS; k++) for (const first of [true, false]) expect(nimSum(deal(k, first, rnd)) !== 0).toBe(first)
   })
 })
 

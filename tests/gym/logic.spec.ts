@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { KINDS, bestRow, dominantCol, dominantRow, makePuzzle, nashCells, nextLimit, type Grid } from '@/modules/gym/logic/matrix'
+import { KINDS, bestRow, dominantCol, dominantRow, makePuzzle, nashCells, type Grid } from '@/modules/gym/logic/matrix'
 import { compareDays, median, stepStair, summarizeReactions } from '@/modules/gym/logic/stats'
 import { RULES, START, consistent, optionsFor } from '@/modules/gym/logic/rules246'
 import { STRATEGIES, bestScore, posterior, reply, score, type Act, type Round } from '@/modules/gym/logic/dilemma'
@@ -34,11 +34,6 @@ describe('Relámpago', () => {
       }
       expect(seen.size).toBe(makePuzzle(kind, rnd).options.length)
     }
-  })
-  it('el tiempo se adapta dentro de los límites', () => {
-    expect(nextLimit(10000, true)).toBe(9000)
-    expect(nextLimit(1500, true)).toBe(1500)
-    expect(nextLimit(19000, false)).toBe(20000)
   })
 })
 

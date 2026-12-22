@@ -1,24 +1,24 @@
-import { db, newUid, type GameId, type GameRecordRow } from '@/db/database'
+import { db, newUid, type GameId, type GameRecordRow, type GymId } from '@/db/database'
 
 const now = () => new Date().toISOString()
 
 /** Lección terminada (una vez por lección). */
-export async function recordLesson(game: GameId, lessonId: string) {
+export async function recordLesson(game: GameId | GymId, lessonId: string) {
   const id = `${game}:lesson:${lessonId}`
   if (await db.gameRecords.get(id)) return
   await db.gameRecords.put({ id, game, kind: 'lesson', ref: lessonId, result: 'done', difficulty: 0, at: now() })
 }
 
 /** Jugada acertada en una pausa (una vez por pausa). Devuelve true si es la primera vez. */
-export async function recordGuess(game: GameId, lessonId: string, step: number) {
+export async function recordGuess(game: GameId | GymId, lessonId: string, step: number) {
   const id = `${game}:guess:${lessonId}:${step}`
   if (await db.gameRecords.get(id)) return false
   await db.gameRecords.put({ id, game, kind: 'guess', ref: `${lessonId}:${step}`, result: 'done', difficulty: 0, at: now() })
   return true
 }
 
-export async function recordMatch(game: GameId, result: 'win' | 'loss' | 'draw', difficulty: number, ref = '') {
-  await db.gameRecords.put({ id: `${game}:match:${newUid()}`, game, kind: 'match', ref, result, difficulty, at: now() })
+export async function recordMatch(game: GameId, result: 'win' | 'loss' | 'draw', difficulty: number, level: number, ref = '') {
+  await db.gameRecords.put({ id: `${game}:match:${newUid()}`, game, kind: 'match', ref, result, difficulty, at: now(), data: { level } })
 }
 
 export interface GameStats {

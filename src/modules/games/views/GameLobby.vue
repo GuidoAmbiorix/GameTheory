@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { IconCircleCheckFilled, IconCircle, IconSwords } from '@tabler/icons-vue'
 import { useLive } from '@/modules/shared/composables/useLive'
@@ -7,6 +7,8 @@ import PageHeader from '@/modules/shared/components/PageHeader.vue'
 import { useGame } from '../useGame'
 import { gameById } from '../registry'
 import { gameRows, statsOf } from '../records'
+import { progressOf, tierOf } from '../progress'
+import LevelMap from '../components/LevelMap.vue'
 import { XP } from '@/modules/rpg/rules'
 import type { GameId } from '../types'
 
@@ -14,8 +16,11 @@ const route = useRoute()
 const id = computed(() => String(route.params.game))
 const entry = computed(() => gameById(id.value))
 const def = useGame(() => id.value)
-const stats = useLive(async () => statsOf(await gameRows(id.value as GameId)), statsOf([]), () => id.value)
-const level = ref(2)
+const rows = useLive(() => gameRows(id.value as GameId), [], () => id.value)
+const stats = computed(() => statsOf(rows.value))
+const progress = computed(() => progressOf(rows.value, def.value?.levels ?? 1))
+const level = ref(1)
+watch(() => progress.value.open, (k) => (level.value = k), { immediate: true })
 </script>
 
 <template>
@@ -46,21 +51,8 @@ const level = ref(2)
 
       <aside class="card flex flex-col gap-4 !p-5">
         <h2 class="flex items-center gap-2 text-xl font-bold"><IconSwords :size="22" class="text-teal" /> Contra la máquina</h2>
-        <div class="grid grid-cols-2 gap-2">
-          <button
-            v-for="(name, k) in def.levels"
-            :key="name"
-            class="flex flex-col items-start rounded-xl border px-3 py-2 text-left transition"
-            :class="level === k + 1 ? 'border-teal bg-teal-soft text-teal' : 'border-line hover:border-teal/50'"
-            @click="level = k + 1"
-          >
-            <span class="font-bold">{{ name }}</span>
-            <span class="font-mono text-[11px] text-muted">
-              {{ stats.byLevel[k + 1]?.win ?? 0 }}G · {{ stats.byLevel[k + 1]?.loss ?? 0 }}P · +{{ XP.win * (k + 1) }} XP
-            </span>
-          </button>
-        </div>
-        <RouterLink :to="`/juegos/${id}/jugar/${level}`" class="btn-primary justify-center">Jugar contra «{{ def.levels[level - 1] }}»</RouterLink>
+        <LevelMap v-model="level" :count="def.levels" :progress="progress" :hint="def.hint" />
+        <RouterLink :to="`/juegos/${id}/jugar/${level}`" class="btn-primary justify-center">Jugar nivel {{ level }} · +{{ XP.win * tierOf(level, def.levels) }} XP</RouterLink>
       </aside>
     </section>
     <p v-else class="font-mono text-[13px] text-teal">&gt; cargando juego…</p>

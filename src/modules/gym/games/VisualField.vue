@@ -2,17 +2,18 @@
 import { onBeforeUnmount, ref } from 'vue'
 import { IconChessKnightFilled, IconChessRookFilled } from '@tabler/icons-vue'
 import { stepStair, type Stair } from '../logic/stats'
+import { visualLevel } from '../logic/levels'
 import type { GymResult } from '../records'
 
 const props = defineProps<{ level: number }>()
 const emit = defineEmits<{ (e: 'finished', r: GymResult): void }>()
 const TOTAL = 24
-const NOISE = [0, 7, 15, 23][props.level - 1]
+const { goal, noise: NOISE } = visualLevel(props.level)
 const MIN = 17
 
 const phase = ref<'intro' | 'fix' | 'show' | 'mask' | 'center' | 'side' | 'result' | 'end'>('intro')
 const n = ref(0)
-const stair = ref<Stair>({ value: 500, streak: 0 })
+const stair = ref<Stair>({ value: goal * 1.8, streak: 0 })
 const center = ref(0)
 const target = ref(0)
 const noise = ref<number[]>([])
@@ -36,7 +37,7 @@ function start() {
   n.value = 0
   hits.value = 0
   used.value = []
-  stair.value = { value: 500, streak: 0 }
+  stair.value = { value: goal * 1.8, streak: 0 }
   trial()
 }
 function trial() {
@@ -76,7 +77,7 @@ function end() {
   // Media geométrica de los últimos 8 destellos, cuando la escalera ya se estabilizó.
   final.value = Math.round(Math.exp(used.value.slice(-8).reduce((s, x) => s + Math.log(x), 0) / 8))
   phase.value = 'end'
-  emit('finished', { result: final.value <= 150 ? 'win' : 'loss', score: final.value, data: { hits: hits.value, total: TOTAL } })
+  emit('finished', { stars: final.value <= goal * 0.7 ? 3 : final.value <= goal * 0.85 ? 2 : final.value <= goal ? 1 : 0, score: final.value, data: { hits: hits.value, total: TOTAL } })
 }
 </script>
 
@@ -84,12 +85,12 @@ function end() {
   <div class="card flex flex-col items-center gap-4 !p-5">
     <div v-if="phase === 'intro'" class="flex flex-col gap-3 self-stretch">
       <p>Mira la cruz. Aparece un destello con una <b>pieza en el centro</b> (caballo o torre) y un <b class="text-gold">círculo dorado</b> en el borde. Di qué pieza era y dónde estaba el círculo.</p>
-      <p class="text-[14px] text-muted">24 destellos. Dos aciertos seguidos los hacen más breves; un fallo, más largos. Meta: 150 ms o menos. Si los destellos te molestan o tienes epilepsia fotosensible, no uses este ejercicio.</p>
+      <p class="text-[14px] text-muted">24 destellos. Dos aciertos seguidos los hacen más breves; un fallo, más largos. Meta: {{ goal }} ms o menos. Si los destellos te molestan o tienes epilepsia fotosensible, no uses este ejercicio.</p>
       <button class="btn-primary self-start" @click="start">Empezar</button>
     </div>
     <div v-else-if="phase === 'end'" class="flex flex-col gap-3 self-stretch">
       <h2 class="text-2xl font-bold">{{ final }} ms</h2>
-      <p>Es la duración a la que aciertas unas 7 de cada 10 veces. {{ final <= 150 ? 'Meta cumplida: sube el ruido.' : 'Compárala con tus próximas sesiones, no con la de otros: depende también de la pantalla.' }}</p>
+      <p>Es la duración a la que aciertas unas 7 de cada 10 veces. {{ final <= goal ? 'Meta cumplida.' : 'Compárala con tus próximas sesiones, no con la de otros: depende también de la pantalla.' }}</p>
       <button class="btn-primary self-start" @click="start">Otra ronda</button>
     </div>
     <template v-else>

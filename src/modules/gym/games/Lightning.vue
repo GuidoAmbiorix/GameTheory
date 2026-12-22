@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
-import { START_LIMIT, nextLimit, puzzleFor, type Puzzle } from '../logic/matrix'
+import { puzzleFor, type Puzzle } from '../logic/matrix'
+import { lightningLevel } from '../logic/levels'
 import { median } from '../logic/stats'
 import type { GymResult } from '../records'
 
@@ -11,7 +12,7 @@ const TOTAL = 15
 const phase = ref<'intro' | 'play' | 'feedback' | 'end'>('intro')
 const n = ref(0)
 const p = ref<Puzzle | null>(null)
-const limit = ref(START_LIMIT[props.level - 1])
+const { tier, limit } = lightningLevel(props.level)
 const hits = ref(0)
 const times = ref<number[]>([])
 const last = ref<{ ok: boolean; picked: number | null } | null>(null)
@@ -30,15 +31,14 @@ function start() {
   n.value = 0
   hits.value = 0
   times.value = []
-  limit.value = START_LIMIT[props.level - 1]
   ask()
 }
 function ask() {
-  p.value = puzzleFor(props.level)
+  p.value = puzzleFor(tier)
   n.value++
   phase.value = 'play'
   shownAt = performance.now()
-  timer = window.setTimeout(() => answer(null), limit.value)
+  timer = window.setTimeout(() => answer(null), limit)
 }
 function answer(k: number | null) {
   if (phase.value !== 'play' || !p.value) return
@@ -48,7 +48,6 @@ function answer(k: number | null) {
     hits.value++
     times.value.push(performance.now() - shownAt)
   }
-  limit.value = nextLimit(limit.value, ok)
   last.value = { ok, picked: k }
   phase.value = 'feedback'
   // Un acierto sigue solo; un fallo espera a que leas el porqué.
@@ -58,12 +57,12 @@ function advance() {
   clearTimeout(timer)
   if (n.value < TOTAL) return ask()
   phase.value = 'end'
-  emit('finished', { result: hits.value >= 12 ? 'win' : 'loss', score: Math.round(median(times.value)), data: { hits: hits.value, total: TOTAL } })
+  emit('finished', { stars: hits.value === TOTAL ? 3 : hits.value >= 14 ? 2 : hits.value >= 12 ? 1 : 0, score: Math.round(median(times.value)), data: { hits: hits.value, total: TOTAL } })
 }
 const advice = computed(() => {
   const r = hits.value / TOTAL
   if (r < 0.7) return 'Vas más rápido de lo que piensas bien. Frena: compara primero solo tus números y luego los del rival.'
-  if (r > 0.9) return 'Preciso y con margen: prueba el nivel siguiente o responde antes.'
+  if (r > 0.9) return 'Preciso y con margen: pasa al nivel siguiente.'
   return 'Buen punto: el reloj te exige sin hacerte adivinar.'
 })
 function onKey(e: KeyboardEvent) {
@@ -77,8 +76,8 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
 <template>
   <div class="card flex flex-col gap-4 !p-5">
     <template v-if="phase === 'intro'">
-      <p>15 matrices. En cada casilla, <b class="text-teal">tu pago</b> va primero y <b class="text-gold">el del rival</b> después. El tiempo se acorta si aciertas y se alarga si fallas.</p>
-      <p class="text-[14px] text-muted">Meta: 12 aciertos. Primero preciso, luego rápido. Teclas 1–5 para responder.</p>
+      <p>15 matrices. En cada casilla, <b class="text-teal">tu pago</b> va primero y <b class="text-gold">el del rival</b> después.</p>
+      <p class="text-[14px] text-muted">Primero preciso, luego rápido. Teclas 1–5 para responder.</p>
       <button class="btn-primary self-start" @click="start">Empezar</button>
     </template>
     <template v-else-if="phase !== 'end' && p">

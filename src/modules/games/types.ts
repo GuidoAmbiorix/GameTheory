@@ -59,9 +59,7 @@ export interface GameDef {
   lessons: Lesson<any>[]
   Board: Component
   Play: Component
-  /** Nombre de cada dificultad (1–4). */
-  levels: [string, string, string, string]
+  /** Cuántos niveles tiene contra la máquina y qué cambia en cada uno. */
+  levels: number
+  hint: (level: number) => string
 }
-
-export const DIFFICULTIES = [1, 2, 3, 4] as const
-export type Difficulty = (typeof DIFFICULTIES)[number]

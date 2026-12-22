@@ -69,7 +69,7 @@ function done(ms: number) {
 function end() {
   res.value = summarizeReactions(rts, early)
   phase.value = 'end'
-  emit('finished', { result: 'done', score: res.value.median, data: { sleep: sleep.value, fog: fog.value ?? 0, moved: moved.value ? 1 : 0, dur: dur.value, lapses: res.value.lapses, early } })
+  emit('finished', { score: res.value.median, data: { sleep: sleep.value, fog: fog.value ?? 0, moved: moved.value ? 1 : 0, dur: dur.value, lapses: res.value.lapses, early } })
 }
 function onKey(e: KeyboardEvent) {
   if (e.code !== 'Space' || e.repeat || !['wait', 'go', 'shown'].includes(phase.value)) return
