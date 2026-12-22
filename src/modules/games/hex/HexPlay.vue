@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { onBeforeUnmount, ref } from 'vue'
+import { computed, onBeforeUnmount, ref, toRaw } from 'vue'
+import GameCoach from '@/modules/school/GameCoach.vue'
+import { look } from './school/coach'
 import HexBoard from './HexBoard.vue'
 import { fromName, initial, play, winner, type HexColor, type HexState } from './rules'
 import { hexLevel } from './mcts'
@@ -13,6 +15,9 @@ const state = ref<HexState | null>(null)
 const last = ref<number | null>(null)
 const thinking = ref(false)
 const over = ref<'win' | 'loss' | null>(null)
+
+const coach = ref(props.difficulty <= 3)
+const coaching = computed(() => (coach.value && state.value && !over.value && !thinking.value && state.value.turn === color.value ? look(toRaw(state.value)) : null))
 
 let worker: Worker | null = null
 onBeforeUnmount(() => worker?.terminate())
@@ -65,12 +70,14 @@ function move(name: string) {
         <button class="btn-ghost !py-1.5" :class="color === 2 ? '!border-[#60a5fa] !text-[#60a5fa]' : ''" @click="color = 2">Azul · segundo</button>
       </div>
       <p class="text-[14px] text-muted">Sin regla de intercambio: con Rojo tienes la ventaja del primero (el robo de estrategia dice que existe una estrategia ganadora para ti).</p>
+      <GameCoach v-model="coach" game="hex" setup />
       <button class="btn-primary self-start" @click="start">Empezar</button>
     </div>
     <template v-else>
       <div class="card flex justify-center !p-3 sm:!p-5">
         <HexBoard :state="state" :last="last" :interactive="!over && !thinking && state.turn === color" @move="move" />
       </div>
+      <GameCoach v-if="!over" v-model="coach" game="hex" :coaching="coaching" />
       <p v-if="thinking" class="font-mono text-[13px] text-teal">&gt; la máquina simula partidas…</p>
       <div v-if="over" class="panel-hl flex flex-wrap items-center gap-3 p-4">
         <span class="text-lg font-bold">{{ over === 'win' ? '¡Conectaste!' : 'Conectó la máquina' }}</span>

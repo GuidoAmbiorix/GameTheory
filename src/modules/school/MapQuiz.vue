@@ -1,31 +1,32 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { BRANCHES, IDEAS, type Letter } from './framework'
-import { recordLesson } from '../../records'
-import { refOf } from './modules'
+import { recordLesson } from '@/modules/games/records'
+import { mix } from './kit'
+import { ideasOf, refOf, type School } from './types'
 
+const props = defineProps<{ school: School }>()
 const N = 10
-const deck = ref<typeof IDEAS>([])
+const deck = ref<ReturnType<typeof ideasOf>>([])
 const k = ref(0)
-const picked = ref<Letter | null>(null)
+const picked = ref<number | null>(null)
 const ok = ref(0)
 const now = computed(() => deck.value[k.value])
 const over = computed(() => deck.value.length > 0 && k.value >= deck.value.length)
 
 function start() {
-  deck.value = IDEAS.map((i) => ({ i, r: Math.random() })).sort((a, b) => a.r - b.r).slice(0, N).map((x) => x.i)
+  deck.value = mix(Math.random, ideasOf(props.school)).slice(0, N)
   k.value = ok.value = 0
   picked.value = null
 }
-function pick(l: Letter) {
-  if (picked.value) return
-  picked.value = l
-  if (l === now.value.letter) ok.value++
+function pick(b: number) {
+  if (picked.value !== null) return
+  picked.value = b
+  if (b === now.value.branch) ok.value++
 }
 function next() {
   k.value++
   picked.value = null
-  if (over.value && ok.value >= N - 1) recordLesson('domino', refOf('mapa'))
+  if (over.value && ok.value >= N - 1) recordLesson(props.school.id, refOf('mapa'))
 }
 </script>
 
@@ -40,10 +41,10 @@ function next() {
     <template v-else>
       <p class="text-xl font-bold">«{{ now.rule }}»</p>
       <div class="flex flex-wrap gap-2">
-        <button v-for="b in BRANCHES" :key="b.letter" class="btn-ghost" :disabled="!!picked" :class="!picked ? '' : b.letter === now.letter ? '!border-teal !bg-teal-soft !opacity-100' : b.letter === picked ? '!border-red !opacity-100' : ''" @click="pick(b.letter)"><b class="text-teal">{{ b.letter }}</b> {{ b.name }}</button>
+        <button v-for="(b, i) in school.branches" :key="b.letter" class="btn-ghost" :disabled="picked !== null" :class="picked === null ? '' : i === now.branch ? '!border-teal !bg-teal-soft !opacity-100' : i === picked ? '!border-red !opacity-100' : ''" @click="pick(i)"><b class="text-teal">{{ b.letter }}</b> {{ b.name }}</button>
       </div>
-      <template v-if="picked">
-        <p class="rounded-xl p-3 text-[15.5px]" :class="picked === now.letter ? 'bg-teal-soft' : 'bg-gold-soft'" role="status"><b>{{ now.title }}.</b> {{ now.why }}</p>
+      <template v-if="picked !== null">
+        <p class="rounded-xl p-3 text-[15.5px]" :class="picked === now.branch ? 'bg-teal-soft' : 'bg-gold-soft'" role="status"><b>{{ now.title }}.</b> {{ now.why }}</p>
         <button class="btn-primary self-start" @click="next">Seguir</button>
       </template>
     </template>

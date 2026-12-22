@@ -10,6 +10,7 @@ import { GYM_LESSONS } from '../lessons'
 import GymLesson from '../GymLesson.vue'
 import { gymRows, recordGym, type GymResult } from '../records'
 import { progressOf, tierOf } from '@/modules/games/progress'
+import SchoolLink from '@/modules/school/SchoolLink.vue'
 import LevelMap from '@/modules/games/components/LevelMap.vue'
 
 const route = useRoute()
@@ -65,6 +66,7 @@ const date = (iso: string) => new Date(iso).toLocaleDateString('es', { day: 'num
     <PageHeader :eyebrow="`gimnasio · ${entry.pace}`" :title="entry.name" :lede="entry.trains">
       <RouterLink to="/juegos" class="font-mono text-[12px] text-muted hover:text-teal">← sala de juegos</RouterLink>
     </PageHeader>
+    <SchoolLink :id="id" />
     <button v-if="lesson" class="flex items-center gap-3 rounded-xl border px-4 py-3 text-left transition hover:border-teal" :class="learned ? 'border-line' : 'border-teal bg-teal-soft'" :aria-expanded="learning" @click="learning = !learning">
       <span class="font-mono text-teal">{{ learned ? '✓' : '▶' }}</span>
       <span class="flex min-w-0 flex-1 flex-col"><b>Lección: {{ lesson.title }}</b><span class="text-[14px] text-muted">{{ learning ? 'Volver a practicar' : learned ? 'Repasar' : `Empieza por aquí · +${XP.lesson} XP` }}</span></span>

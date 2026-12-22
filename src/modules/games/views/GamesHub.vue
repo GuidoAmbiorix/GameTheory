@@ -40,6 +40,8 @@ const wins = (id: string) => Object.values(stats.value[id]?.byLevel ?? {}).reduc
       </ol>
     </section>
 
+    <RouterLink to="/juegos/escuelas" class="panel-hl flex flex-wrap items-center gap-x-4 gap-y-1 p-4 hover:border-teal"><b class="text-xl">Escuelas</b><span class="text-muted">Todos los juegos desde cero, cada uno con su método y su mapa mental.</span><span class="ml-auto font-mono text-[12px] text-teal">ver las 14 →</span></RouterLink>
+
     <section class="flex flex-col gap-3">
       <h2 class="text-2xl font-bold">Gimnasio mental</h2>
       <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

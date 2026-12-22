@@ -8,6 +8,7 @@ import { useGame } from '../useGame'
 import { gameById } from '../registry'
 import { gameRows, statsOf } from '../records'
 import { progressOf, tierOf } from '../progress'
+import SchoolLink from '@/modules/school/SchoolLink.vue'
 import LevelMap from '../components/LevelMap.vue'
 import { XP } from '@/modules/rpg/rules'
 import type { GameId } from '../types'
@@ -29,7 +30,7 @@ watch(() => progress.value.open, (k) => (level.value = k), { immediate: true })
       <RouterLink to="/juegos" class="font-mono text-[12px] text-muted hover:text-teal">← sala de juegos</RouterLink>
     </PageHeader>
 
-    <RouterLink v-if="def?.school" :to="def.school.to" class="panel-hl flex flex-wrap items-center gap-x-4 gap-y-1 p-4 hover:border-teal"><b class="text-xl">{{ def.school.title }}</b><span class="text-muted">{{ def.school.text }}</span><span class="ml-auto font-mono text-[12px] text-teal">entrar →</span></RouterLink>
+    <SchoolLink :id="id" />
 
     <section v-if="def" class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
       <div class="flex flex-col gap-3">

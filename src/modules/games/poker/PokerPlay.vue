@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, shallowRef } from 'vue'
+import GameCoach from '@/modules/school/GameCoach.vue'
+import { look } from './school/coach'
 import PokerBoard from './PokerBoard.vue'
 import { act, net, randomDeal, type Action, type Hand } from './engine'
 import { KUHN_STYLES, machineMove, pokerLevel, review, type Advice } from './ai'
@@ -15,6 +17,8 @@ const notes = ref<Advice[]>([])
 const good = ref(0)
 const bad = ref(0)
 const over = ref(false)
+const coach = ref(props.difficulty <= 3)
+const coaching = computed(() => (coach.value && hand.value && !hand.value.over && hand.value.turn === hand.value.hero ? look(hand.value) : null))
 let timer = 0
 onBeforeUnmount(() => clearTimeout(timer))
 
@@ -70,6 +74,7 @@ const signed = computed(() => (chips.value > 0 ? '+' : '') + chips.value)
         <p><b>Hold'em mano a mano, con límite.</b> Dos cartas propias y cinco comunes. Ciegas de 1 y 2; las apuestas son de 2 antes del flop y en el flop, y de 4 en el turn y el river.</p>
       </template>
       <p class="text-[15px] text-muted">Ganas el nivel si terminas las {{ hands }} manos con fichas a favor. En tan pocas manos la suerte pesa: mira también la revisión de tus decisiones.</p>
+      <GameCoach v-model="coach" game="poker" setup />
       <button class="btn-primary self-start" @click="start">Repartir</button>
     </div>
     <template v-else>
@@ -79,6 +84,7 @@ const signed = computed(() => (chips.value > 0 ? '+' : '') + chips.value)
         <span v-if="good + bad">Decisiones revisadas <b class="text-ink">{{ good }} bien · {{ bad }} a mejorar</b></span>
       </div>
       <div class="card flex justify-center !p-3 sm:!p-5"><PokerBoard :state="hand" :interactive="hand.turn === hand.hero" @move="play" /></div>
+      <GameCoach v-if="!hand.over" v-model="coach" game="poker" :coaching="coaching" />
       <ul v-if="hand.over && notes.length" class="flex flex-col gap-2">
         <li v-for="(r, k) in notes" :key="k" class="rounded-xl px-3 py-2 text-[15px]" :class="r.good ? 'bg-teal-soft' : 'bg-gold-soft'">{{ r.text }}</li>
       </ul>

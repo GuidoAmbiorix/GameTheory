@@ -1,14 +1,10 @@
+import type { Module as Base } from '@/modules/school/types'
 import type { Tile } from '../rules'
-import type { DrillKind } from './drills'
 
-export interface Step { text: string; /** Fichas de ejemplo, sueltas o en cadena. */ tiles?: Tile[]; chain?: boolean }
-export interface Module { id: string; stage: string; title: string; goal: string; steps: Step[]; drills: DrillKind[] }
+/** Pasos con fichas de ejemplo, sueltas o en cadena. */
+type Raw = Omit<Base, 'steps'> & { steps: { text: string; tiles?: Tile[]; chain?: boolean }[] }
 
-/** Aciertos que hacen falta de cada ronda. */
-export const ROUND = 8
-export const PASS = 6
-
-export const MODULES: Module[] = [
+const RAW: Raw[] = [
   { id: 'ficha', stage: 'Desde cero', title: 'La ficha', goal: 'Reconocer las 28 fichas y sumar sus puntos.', drills: ['puntos'], steps: [
     { text: 'Una ficha tiene dos mitades. Cada mitad muestra un número del 0 al 6; el 0 se llama blanco.', tiles: [[2, 5], [0, 3]] },
     { text: 'Existe una sola ficha para cada combinación. En total son 28: 21 con dos números distintos y 7 dobles.', tiles: [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4], [5, 5], [6, 6]] },
@@ -99,5 +95,4 @@ export const MODULES: Module[] = [
     { text: 'Al principio irás lento. Usa el entrenador en la partida y tapa una letra cada vez, hasta que no lo necesites.' },
   ] },
 ]
-export const moduleById = (id: string) => MODULES.find((m) => m.id === id)
-export const refOf = (id: string) => `escuela-${id}`
+export const MODULES: Base[] = RAW.map((m) => ({ ...m, steps: m.steps.map(({ text, tiles, chain }) => ({ text, fig: tiles && { tiles, chain } })) }))

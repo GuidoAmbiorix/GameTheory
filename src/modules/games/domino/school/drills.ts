@@ -1,9 +1,11 @@
+import { cap, choice, int, list, mix, numbers, pick } from '@/modules/school/kit'
+import type { Drill, Rnd } from '@/modules/school/types'
 import { simple, rate } from '../bot'
 import { ALL, apply, dealHands, ends, legal, newHand, pips, same, sameMove, type DMove, type DState, type Seat, type Tile } from '../rules'
 import { blockEdge, facts, ladder, seenOf, type Facts } from './ladder'
 
 export type DrillKind = 'puntos' | 'jugables' | 'cobro' | 'siete' | 'doble' | 'salida' | 'libre' | 'pase' | 'quien' | 'certeza' | 'siguiente' | 'companero' | 'tranque' | 'ultima'
-export interface Drill {
+interface Raw {
   kind: DrillKind
   q: string
   /** Mesa completa; se juega sobre ella si no hay opciones. */
@@ -17,14 +19,8 @@ export interface Drill {
   good?: DMove[]
   explain?: (m: DMove) => string
 }
-type Rnd = () => number
 const WHO = ['tú', 'el rival derecho', 'tu compañero', 'el rival izquierdo']
 const name = (t: Tile) => t.join('·')
-const cap = (s: string) => s[0].toUpperCase() + s.slice(1)
-const int = (rnd: Rnd, n: number) => Math.floor(rnd() * n)
-const pick = <T,>(rnd: Rnd, xs: T[]) => xs[int(rnd, xs.length)]
-const mix = <T,>(rnd: Rnd, xs: T[]) => xs.map((x) => [rnd(), x] as const).sort((a, b) => a[0] - b[0]).map((x) => x[1])
-const list = (xs: (string | number)[]) => (xs.length < 2 ? String(xs[0] ?? '') : `${xs.slice(0, -1).join(', ')} y ${xs[xs.length - 1]}`)
 
 /** Posición real de una mano jugada por máquinas, en tu turno y que cumpla la condición. */
 function position(rnd: Rnd, ok: (s: DState) => boolean, tries = 4000): DState | null {
@@ -39,14 +35,6 @@ function position(rnd: Rnd, ok: (s: DState) => boolean, tries = 4000): DState | 
   }
   return null
 }
-/** Opciones numéricas alrededor de la correcta, ordenadas. */
-function numbers(rnd: Rnd, right: number, step: number, min: number, max = Infinity) {
-  const set = new Set([right])
-  while (set.size < 4) { const v = right + (int(rnd, 7) - 3) * step; if (v >= min && v <= max) set.add(v) }
-  const xs = [...set].sort((a, b) => a - b)
-  return { options: xs.map(String), answer: xs.indexOf(right) }
-}
-const choice = (rnd: Rnd, right: string, wrong: string[]) => { const options = mix(rnd, [right, ...wrong]); return { options, answer: options.indexOf(right) } }
 const hidden = (s: DState) => ALL.filter((t) => ![...s.line, ...s.hands[0]].some((x) => same(x, t)))
 
 /** Razones de una jugada, en palabras de COMPA. */
@@ -64,7 +52,7 @@ export function reasons(s: DState, f: Facts): string {
 }
 
 /** Pregunta de «mejor jugada»: solo se acepta si la simulación separa con claridad lo bueno de lo malo. */
-function play(kind: DrillKind, q: string, rnd: Rnd, ok: (s: DState, f: Facts[]) => boolean, want?: (best: Facts) => boolean): Drill | null {
+function play(kind: DrillKind, q: string, rnd: Rnd, ok: (s: DState, f: Facts[]) => boolean, want?: (best: Facts) => boolean): Raw | null {
   for (let k = 0; k < 25; k++) {
     const s = position(rnd, (x) => { const l = legal(x); return l.length > 1 && ok(x, ladder(x)) })
     if (!s) return null
@@ -89,7 +77,7 @@ function play(kind: DrillKind, q: string, rnd: Rnd, ok: (s: DState, f: Facts[]) 
   return null
 }
 
-const MAKE: Record<DrillKind, (rnd: Rnd) => Drill | null> = {
+const MAKE: Record<DrillKind, (rnd: Rnd) => Raw | null> = {
   puntos: (rnd) => {
     const tiles = mix(rnd, ALL).slice(0, 3 + int(rnd, 5))
     const n = pips(tiles)
@@ -201,10 +189,9 @@ const MAKE: Record<DrillKind, (rnd: Rnd) => Drill | null> = {
   ultima: (rnd) => play('ultima', 'Te quedan pocas fichas. Planea el orden hasta la última y juega la primera.', rnd, (s) => s.hands[0].length <= 3 && s.hands[0].length >= 2),
 }
 
-export function makeDrill(kind: DrillKind, rnd: Rnd = Math.random): Drill {
-  for (let k = 0; k < 30; k++) {
-    const d = MAKE[kind](rnd)
-    if (d) return d
-  }
-  return MAKE.siete(rnd)!
+export function make(kind: string, rnd: Rnd): Drill | null {
+  const d = MAKE[kind as DrillKind](rnd)
+  if (!d) return null
+  const { state, tiles, good, explain, ...rest } = d
+  return { ...rest, fig: (state || tiles) && { state, tiles }, ...(good && { judge: (m: DMove) => ({ good: good.some((g) => sameMove(g, m)), text: explain!(m) }) }) }
 }

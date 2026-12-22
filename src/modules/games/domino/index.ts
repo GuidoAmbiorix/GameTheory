@@ -10,7 +10,6 @@ const def: GameDef = {
   tagline: 'Dominicano, por parejas',
   trains: 'Deducir qué tiene cada uno por lo que juega y por lo que pasa, y coordinarte con tu compañero sin hablar.',
   concepts: ['actualizacion-bayesiana', 'senal', 'juego-cooperativo'],
-  school: { to: '/juegos/domino/escuela', title: 'Escuela de dominó: desde cero', text: 'Un método de cinco miradas, un mapa mental y 13 módulos con práctica sin fin.' },
   adapter: dominoAdapter,
   lessons: dominoLessons,
   Board: DominoBoard,

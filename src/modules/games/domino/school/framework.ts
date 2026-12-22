@@ -1,16 +1,5 @@
 // El marco mental: COMPA, cinco miradas en orden antes de cada jugada, y los nodos del mapa.
-export type Letter = 'C' | 'O' | 'M' | 'P' | 'A'
-export interface Idea {
-  id: string
-  title: string
-  /** Regla corta para recordar en la mesa. */
-  rule: string
-  why: string
-  /** Puntos medidos con el simulador (ver MEASURE). */
-  value?: string
-  module: string
-}
-export interface Branch { letter: Letter; name: string; question: string; ideas: Idea[] }
+import type { Branch } from '@/modules/school/types'
 
 /** Cómo se obtuvieron los valores: se muestra tal cual en la escuela. */
 export const MEASURE = 'Los puntos salen de miles de manos jugadas por las máquinas de esta app: cuánto rinde esa jugada frente al promedio de tus otras opciones, contando 15 puntos extra por ganar la mano. Las máquinas no usan señas, así que con un compañero que las entienda algunos valores pueden cambiar.'
@@ -47,4 +36,3 @@ export const BRANCHES: Branch[] = [
     { id: 'ultima', title: 'Prepara la última', rule: 'Con tres fichas, planea las tres.', why: 'Al final ya hay pocas fichas ocultas. Elige el orden que deja tu última ficha en un extremo que otros no puedan tapar.', module: 'final' },
   ] },
 ]
-export const IDEAS = BRANCHES.flatMap((b) => b.ideas.map((i) => ({ ...i, letter: b.letter })))

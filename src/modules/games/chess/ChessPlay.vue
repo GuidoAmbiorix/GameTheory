@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, shallowRef } from 'vue'
 import { Chess } from 'chess.js'
+import GameCoach from '@/modules/school/GameCoach.vue'
+import { look as advise } from './school/coach'
 import ChessBoard from './ChessBoard.vue'
 import { spanish, split, type CMove, type CState } from './adapter'
 import { Engine, showScore, type Line } from './engine'
@@ -24,6 +26,8 @@ const slips = ref<{ n: string; played: string; best: string; fen: string; move: 
 const progress = ref(0)
 const shown = ref<CState | null>(null)
 const arrow = ref('')
+const coach = ref(props.difficulty <= 3)
+const coaching = computed(() => (coach.value && state.value && !over.value && !thinking.value ? advise(state.value.fen) : null))
 onBeforeUnmount(() => engine?.close())
 
 function sync(last?: CMove) {
@@ -135,6 +139,7 @@ const pairs = computed(() => Array.from({ length: Math.ceil(sans.value.length / 
       <button class="btn-ghost" :class="color === 'w' ? '!border-teal !text-teal' : ''" :aria-pressed="color === 'w'" @click="color = 'w'">Blancas</button>
       <button class="btn-ghost" :class="color === 'b' ? '!border-teal !text-teal' : ''" :aria-pressed="color === 'b'" @click="color = 'b'">Negras</button>
     </div>
+    <GameCoach v-model="coach" game="chess" setup />
     <button class="btn-primary self-start" @click="start">Empezar</button>
   </div>
   <div v-else class="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
@@ -157,6 +162,7 @@ const pairs = computed(() => Array.from({ length: Math.ceil(sans.value.length / 
           <button class="btn-ghost" :disabled="thinking" @click="finish('loss', 'Te rendiste.')">Rendirse</button>
         </div>
       </template>
+      <GameCoach v-if="!over" v-model="coach" game="chess" :coaching="coaching" />
       <ol v-if="lines.length" class="flex flex-col gap-1.5">
         <li v-for="l in lines" :key="l.first"><button class="flex w-full gap-3 rounded-xl border border-line bg-bg px-3 py-2 text-left font-mono text-[13px] hover:border-teal" @click="arrow = l.first"><b class="w-12 flex-none text-teal">{{ l.score }}</b>{{ l.text }}</button></li>
         <li class="text-[13px] text-muted">Ventaja en peones; positivo favorece a las blancas. M3 = mate en 3.</li>

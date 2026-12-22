@@ -2,7 +2,9 @@
 import { computed, onBeforeUnmount, ref, shallowRef } from 'vue'
 import DominoBoard from './DominoBoard.vue'
 import { apply, dealHands, legal, newHand, sameMove, teamOf, type DMove, type DState, type Seat } from './rules'
-import CoachPanel from './school/CoachPanel.vue'
+import CoachPanel from '@/modules/school/CoachPanel.vue'
+import { look } from './school/coach'
+import { BRANCHES } from './school/framework'
 import { PARTNER, botMove, dominoLevel, rate } from './bot'
 
 const props = defineProps<{ difficulty: number }>()
@@ -64,6 +66,7 @@ function play(m: DMove) {
   state.value = apply(s, m)
   step()
 }
+const coaching = computed(() => (state.value && !state.value.over && state.value.turn === 0 ? look(state.value) : null))
 const ending = computed(() => {
   const o = state.value?.over
   if (!o) return ''
@@ -94,7 +97,7 @@ const ending = computed(() => {
         <button class="ml-auto underline hover:text-teal" :aria-pressed="coach" @click="coach = !coach">{{ coach ? 'quitar' : 'poner' }} entrenador</button>
       </div>
       <div class="card flex justify-center !p-3 sm:!p-5"><DominoBoard :state="state" :interactive="state.turn === 0 && !state.over" @move="play" /></div>
-      <CoachPanel v-if="coach && !state.over && state.turn === 0" :state="state" />
+      <CoachPanel v-if="coach && coaching" :branches="BRANCHES" :coaching="coaching" verdict="la escalera" />
       <div v-if="state.over" class="panel-hl flex flex-col gap-2 p-4" role="status">
         <div class="flex flex-wrap items-center gap-3">
           <b class="text-lg">{{ over ? (points[0] >= goal ? '¡Partida ganada!' : 'Ganaron los rivales') : ending }}</b>
