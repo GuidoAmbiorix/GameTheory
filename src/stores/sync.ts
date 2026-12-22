@@ -4,7 +4,7 @@ import { liveQuery, type Subscription } from 'dexie'
 import { db } from '@/db/database'
 import { exportDoc, importDoc } from '@/modules/sync/doc'
 import { fingerprint, isSaveDoc, merge, type SaveDoc } from '@/modules/sync/merge'
-import { isValidCode, loadCode, newCode, normalizeCode, storeCode } from '@/modules/sync/code'
+import { isValidCode, loadCode, normalizeCode, storeCode } from '@/modules/sync/code'
 
 export type SyncStatus = 'off' | 'idle' | 'syncing' | 'offline' | 'error'
 
@@ -14,10 +14,10 @@ const POLL_MS = 120_000
 /**
  * Sincroniza la partida local (Dexie) con el servidor. La base local siempre manda en el día a día:
  * la app funciona sin red y los cambios se suben unos segundos después, o al volver la conexión.
+ * El servidor sabe de quién es la partida por la sesión del miembro; aquí no se maneja ninguna clave.
  */
 export const useSyncStore = defineStore('sync', () => {
-  const code = ref<string | null>(loadCode())
-  const status = ref<SyncStatus>(code.value ? 'idle' : 'off')
+  const status = ref<SyncStatus>('off')
   const lastSync = ref<string | null>(null)
   const error = ref('')
 
@@ -29,7 +29,7 @@ export const useSyncStore = defineStore('sync', () => {
   let sub: Subscription | undefined
 
   async function syncNow() {
-    if (!code.value) return
+    if (!started) return
     if (running) {
       again = true
       return
@@ -44,7 +44,7 @@ export const useSyncStore = defineStore('sync', () => {
       const local = await exportDoc(db)
       const res = await fetch('/api/partida', {
         method: 'PUT',
-        headers: { 'content-type': 'application/json', 'x-partida': code.value },
+        headers: { 'content-type': 'application/json' },
         body: JSON.stringify(local),
       })
       if (!res.ok) throw new Error(((await res.json().catch(() => null)) as { error?: string } | null)?.error ?? `El servidor respondió ${res.status}.`)
@@ -78,7 +78,7 @@ export const useSyncStore = defineStore('sync', () => {
     started = true
     sub = liveQuery(() => exportDoc(db)).subscribe({
       next: (d) => {
-        if (code.value && lastPrint && fingerprint(d) !== lastPrint) schedule()
+        if (lastPrint && fingerprint(d) !== lastPrint) schedule()
       },
       error: (e) => console.error('[sync]', e),
     })
@@ -87,45 +87,40 @@ export const useSyncStore = defineStore('sync', () => {
       if (document.visibilityState === 'visible') syncNow()
     })
     setInterval(() => document.visibilityState === 'visible' && syncNow(), POLL_MS)
-    syncNow()
-  }
-
-  function use(c: string) {
-    code.value = c
-    storeCode(c)
     status.value = 'idle'
-    lastPrint = ''
-    return syncNow()
+    void adoptOldCode().finally(syncNow)
   }
 
-  /** Crea una partida nueva con lo que ya tienes en este dispositivo. */
-  function createGame() {
-    return use(newCode())
-  }
-
-  /** Une este dispositivo a una partida existente; lo local se mezcla con lo guardado, nada se pierde. */
-  async function joinGame(input: string): Promise<string | null> {
+  /** Trae el progreso de un código GT- anterior y lo mezcla con el tuyo; nada se pierde. */
+  async function bringOldGame(input: string): Promise<string | null> {
     const c = normalizeCode(input)
     if (!isValidCode(c)) return 'Ese código no tiene el formato GT-XXXX-XXXX-XXXX.'
-    await use(c)
-    return status.value === 'error' ? error.value : null
+    try {
+      const res = await fetch('/api/partida', { headers: { 'x-partida': c } })
+      if (!res.ok) return `El servidor respondió ${res.status}.`
+      const old: unknown = await res.json()
+      if (!isSaveDoc(old)) return 'El servidor devolvió una partida inválida.'
+      if (!Object.values(old.records).some((r) => r.length)) return 'No hay progreso guardado con ese código.'
+      await importDoc(db, merge(await exportDoc(db), old))
+      await syncNow()
+      return null
+    } catch {
+      return 'No hay conexión con el servidor.'
+    }
   }
 
-  /** Desconecta este dispositivo. Los datos locales se quedan. */
-  function leave() {
-    clearTimeout(timer)
-    code.value = null
-    storeCode(null)
-    status.value = 'off'
-    lastPrint = ''
+  /** Si este dispositivo tenía un código GT-, su progreso pasa a tu silla y el código se olvida. */
+  async function adoptOldCode() {
+    const old = loadCode()
+    if (old && (await bringOldGame(old)) === null) storeCode(null)
   }
 
   /** Mezcla un archivo de partida con lo local (no borra nada que no esté borrado en ambos). */
   async function importFile(data: unknown) {
-    if (!isSaveDoc(data)) throw new Error('El archivo no es una partida de Game Theory.')
+    if (!isSaveDoc(data)) throw new Error('El archivo no es una partida de esta app.')
     await importDoc(db, merge(await exportDoc(db), data as SaveDoc))
-    if (code.value) schedule(300)
+    schedule(300)
   }
 
-  return { code, status, lastSync, error, start, syncNow, createGame, joinGame, leave, importFile, stop: () => sub?.unsubscribe() }
+  return { status, lastSync, error, start, syncNow, bringOldGame, importFile, stop: () => sub?.unsubscribe() }
 })

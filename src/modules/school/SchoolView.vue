@@ -51,7 +51,7 @@ const count = ['', '', '', 'tres', 'cuatro', 'cinco']
       <div class="grid gap-3 md:grid-cols-2">
         <RouterLink v-for="(m, k) in school.modules" :key="m.id" :to="`/juegos/${id}/escuela/${m.id}`" class="card flex items-start gap-3 !p-4 hover:border-teal/60" :class="next?.id === m.id ? '!border-teal' : ''">
           <IconCircleCheckFilled v-if="done.has(m.id)" :size="26" class="flex-none text-teal" /><b v-else class="grid h-[26px] w-[26px] flex-none place-items-center rounded-full border border-line font-mono text-[12px]">{{ k + 1 }}</b>
-          <span><span class="block font-mono text-[11px] uppercase tracking-wider text-teal">{{ m.stage }}</span><b class="text-lg">{{ m.title }}</b><span class="block text-[15px] text-muted">{{ m.goal }}</span></span>
+          <span><span class="block font-mono text-[11px]  text-teal">{{ m.stage }}</span><b class="text-lg">{{ m.title }}</b><span class="block text-[15px] text-muted">{{ m.goal }}</span></span>
         </RouterLink>
       </div>
     </section>
@@ -64,5 +64,5 @@ const count = ['', '', '', 'tres', 'cuatro', 'cinco']
     </section>
   </div>
   <p v-else-if="missing" class="text-muted">Esa escuela no existe. <RouterLink to="/juegos/escuelas" class="text-teal underline">Ver todas</RouterLink></p>
-  <p v-else class="font-mono text-[13px] text-teal">&gt; abriendo la escuela…</p>
+  <p v-else class="font-mono text-[13px] text-teal">abriendo la escuela…</p>
 </template>

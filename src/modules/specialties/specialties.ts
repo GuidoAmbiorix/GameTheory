@@ -1,0 +1,64 @@
+// Las nueve especializaciones: los asientos de la mesa. Cada libro pertenece a una sola.
+export interface Specialty {
+  id: string
+  name: string
+  trains: string
+  books: string[]
+  /** Trazos del emblema en una caja de 24×24. */
+  icon: string
+}
+
+export const SPECIALTIES: readonly Specialty[] = [
+  {
+    id: 'estrategia',
+    name: 'Estrategia',
+    trains: 'Teoría de juegos: anticipar lo que harán los demás y elegir tu mejor jugada.',
+    books: ['art-of-strategy', 'thinking-strategically', 'games-of-strategy', 'osborne-intro-game-theory', 'gibbons-game-theory', 'bonanno-game-theory', 'strategy-of-conflict', 'evolution-of-cooperation', 'complexity-of-cooperation', 'logic-of-collective-action', 'behavioral-game-theory', 'good-strategy-bad-strategy', 'who-gets-what', 'algorithmic-game-theory'],
+    icon: 'M12 3l9 9-9 9-9-9zM12 3v18M3 12h18',
+  },
+  {
+    id: 'influencia',
+    name: 'Influencia',
+    trains: 'Negociar, persuadir y leer el poder.',
+    books: ['getting-to-yes', 'never-split-the-difference', 'influence', 'supercommunicators', 'crucial-conversations', 'power-pfeffer', '48-laws-of-power', 'dictators-handbook'],
+    icon: 'M3 12a5.500 5.500 0 1 0 11 0a5.500 5.500 0 1 0-11 0M10 12a5.500 5.500 0 1 0 11 0a5.500 5.500 0 1 0-11 0',
+  },
+  {
+    id: 'mando',
+    name: 'Mando',
+    trains: 'Dirigir personas, dar feedback y organizar equipos.',
+    books: ['five-dysfunctions', 'managers-path', 'staff-engineer', 'elegant-puzzle', 'team-topologies', 'accelerate', 'high-output-management', 'radical-candor', 'the-effective-executive'],
+    icon: 'M4 18V7l4 4 4-7 4 7 4-4v11zM4 21h16',
+  },
+  {
+    id: 'juicio',
+    name: 'Juicio',
+    trains: 'Decidir con dudas, calibrarte y evitar sesgos.',
+    books: ['thinking-in-bets', 'superforecasting', 'thinking-fast-and-slow', 'noise', 'thinking-in-systems', 'undercover-economist', 'the-scout-mindset'],
+    icon: 'M12 4v17M5 7h14M8 21h8M5 7l-3 7h6zM19 7l-3 7h6z',
+  },
+  { id: 'palabra', name: 'Palabra', trains: 'Hablar, escribir y debatir con claridad.', books: ['made-to-stick'], icon: 'M4 20C8 9 13 5 20 4c0 8-5 12-12 12M4 20l8-8' },
+  { id: 'capital', name: 'Capital', trains: 'Entender el dinero, los negocios y la inversión.', books: ['psychology-of-money'], icon: 'M4 21v-8h4v8M10 21V8h4v13M16 21V3h4v18M2 21h20' },
+  { id: 'mente', name: 'Mente', trains: 'Memoria, atención, aprendizaje y hábitos.', books: ['make-it-stick', 'atomic-habits'], icon: 'M2 12c5-8 15-8 20 0-5 8-15 8-20 0zM9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0' },
+  { id: 'logica', name: 'Lógica', trains: 'Argumentos, falacias y probabilidad.', books: ['rulebook-for-arguments'], icon: 'M12 3l9 17H3zM12 10v5M7.500 15h9' },
+  { id: 'historia', name: 'Historia', trains: 'Estrategia militar, diplomacia e imperios.', books: ['art-of-war'], icon: 'M12 2l2.500 12h-5zM6 14h12M12 14v8' },
+]
+
+export const specialtyOf = (book: string) => SPECIALTIES.find((s) => s.books.includes(book))
+export const specialtyById = (id: string) => SPECIALTIES.find((s) => s.id === id)
+
+export interface Seat extends Specialty {
+  read: number
+  total: number
+  /** Parte de sus capítulos ya leída, de 0 a 1. */
+  share: number
+}
+
+export function seatsFrom(progress: { book: { slug: string }; read: number; total: number }[]): Seat[] {
+  return SPECIALTIES.map((s) => {
+    const mine = progress.filter((p) => s.books.includes(p.book.slug))
+    const read = mine.reduce((n, p) => n + p.read, 0)
+    const total = mine.reduce((n, p) => n + p.total, 0)
+    return { ...s, read, total, share: total ? read / total : 0 }
+  })
+}

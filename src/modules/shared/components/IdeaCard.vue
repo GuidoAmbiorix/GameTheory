@@ -16,7 +16,7 @@ const color = colorAt(props.index)
     <DiagramView v-if="idea.diagram" :diagram="idea.diagram" />
     <p class="text-[16px]">{{ idea.simple }}</p>
     <div class="soft-box" :class="softBg[color]">
-      <b class="mb-1 block font-mono text-[11.5px] uppercase tracking-wider">Lección</b>
+      <b class="mb-1 block font-mono text-[11.5px] ">Lección</b>
       {{ idea.lesson }}
     </div>
     <p class="border-t border-dashed border-line pt-2.5 text-[15px] text-muted"><b class="text-ink">En tu vida:</b> {{ idea.life }}</p>

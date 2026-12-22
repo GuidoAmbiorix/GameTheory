@@ -57,7 +57,7 @@ function send(b: number) {
         <p>Tu estimación: <b class="text-3xl text-gold">{{ now.mine }}</b></p>
         <p class="text-[15px] text-muted">El valor real está entre {{ now.mine - error }} y {{ now.mine + error }}.</p>
         <label class="flex flex-col gap-2">Tu oferta: <b class="font-mono text-2xl text-teal">{{ bid }}</b>
-          <input v-model.number="bid" type="range" :min="Math.max(1, now.mine - error * 2)" :max="now.mine + error" class="w-full accent-[#a3e635]" />
+          <input v-model.number="bid" type="range" :min="Math.max(1, now.mine - error * 2)" :max="now.mine + error" class="w-full accent-[#d6a864]" />
         </label>
         <div class="flex flex-wrap gap-2"><button class="btn-primary" @click="send(bid)">Ofertar {{ bid }}</button><button class="btn-ghost" @click="send(0)">No participar</button></div>
       </template>

@@ -75,7 +75,7 @@ function play(m: unknown) {
 <template>
   <div v-if="school && mod" class="mx-auto flex w-full max-w-3xl flex-col gap-5">
     <header class="flex flex-col gap-1">
-      <RouterLink :to="home" class="eyebrow hover:underline">// escuela: {{ school.name }} · {{ mod.stage }}</RouterLink>
+      <RouterLink :to="home" class="eyebrow hover:underline">escuela: {{ school.name }} · {{ mod.stage }}</RouterLink>
       <h1 class="text-[clamp(26px,5vw,40px)] font-bold leading-tight">{{ mod.title }}</h1>
       <p class="text-muted">{{ mod.goal }}</p>
     </header>
@@ -118,5 +118,5 @@ function play(m: unknown) {
     </section>
   </div>
   <p v-else-if="missing || school" class="text-muted">Ese módulo no existe. <RouterLink to="/juegos/escuelas" class="text-teal underline">Ver todas las escuelas</RouterLink></p>
-  <p v-else class="font-mono text-[13px] text-teal">&gt; abriendo el módulo…</p>
+  <p v-else class="font-mono text-[13px] text-teal">abriendo el módulo…</p>
 </template>

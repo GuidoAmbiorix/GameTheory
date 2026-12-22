@@ -15,5 +15,5 @@ const emit = defineEmits<{ (e: 'move', m: DMove): void }>()
 </template>
 
 <style scoped>
-.mesa { background: radial-gradient(ellipse at center, #1d4f63, #0d2733 80%); }
+.mesa { background: radial-gradient(ellipse at center, #5a211c, #24100d 80%); }
 </style>

@@ -69,9 +69,9 @@ const last = (p: 0 | 1) => {
 .pcard { display: flex; height: 62px; width: 44px; flex-direction: column; align-items: center; justify-content: center; border-radius: 7px; background: #fbfdf8; line-height: 1; box-shadow: 0 3px 8px rgba(0, 0, 0, .4); animation: deal .28s ease-out backwards; }
 .pcard b { font-size: 21px; }
 .pcard i { font-size: 19px; font-style: normal; }
-.back { background: repeating-linear-gradient(45deg, #3f6212 0 5px, #1a2e05 5px 10px); border: 3px solid #fbfdf8; }
+.back { background: repeating-linear-gradient(45deg, #7a2620 0 5px, #2a1a0a 5px 10px); border: 3px solid #fbfdf8; }
 .empty { background: rgba(0, 0, 0, .2); border: 1px dashed rgba(255, 255, 255, .2); box-shadow: none; animation: none; }
-.win { box-shadow: 0 0 0 3px #a3e635, 0 0 18px rgba(163, 230, 53, .6); }
+.win { box-shadow: 0 0 0 3px #d6a864, 0 0 18px rgba(214,168,100, .6); }
 @keyframes deal { from { opacity: 0; transform: translateY(-16px) rotate(-6deg); } }
 @media (prefers-reduced-motion: reduce) { .pcard { animation: none; } }
 </style>

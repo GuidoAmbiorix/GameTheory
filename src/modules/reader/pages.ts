@@ -17,4 +17,11 @@ export const ratioOf = (page: number, total: number) => (total <= 1 ? 1 : page /
 export const pageFromRatio = (ratio: number, total: number) =>
   Math.min(total - 1, Math.max(0, Math.round(ratio * (total - 1))))
 
+/** Texto del contador. `first` y `last` empiezan en 0: en un pliego se ven dos páginas. */
+export const pageLabel = (first: number, last: number, total: number) =>
+  last > first ? `Páginas ${first + 1} y ${last + 1} de ${total}` : `Página ${first + 1} de ${total}`
+
+/** Avance que se muestra: 0 al abrir y 100 al llegar al final, aunque el pliego enseñe dos páginas. */
+export const shownPct = (first: number, last: number, total: number) => (last >= total - 1 ? 100 : Math.round(ratioOf(first, total) * 100))
+
 export const pagesEquivalent = (chars: number) => Math.max(1, Math.ceil(chars / CHARS_PER_PAGE))

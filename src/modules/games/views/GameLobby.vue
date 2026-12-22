@@ -34,7 +34,7 @@ watch(() => progress.value.open, (k) => (level.value = k), { immediate: true })
 
     <section v-if="def" class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
       <div class="flex flex-col gap-3">
-        <h2 class="text-xl font-bold"><span class="eyebrow mr-2">//</span>Lecciones</h2>
+        <h2 class="text-xl font-bold">Lecciones</h2>
         <RouterLink
           v-for="(l, k) in def.lessons"
           :key="l.id"
@@ -44,7 +44,7 @@ watch(() => progress.value.open, (k) => (level.value = k), { immediate: true })
           <IconCircleCheckFilled v-if="stats.lessonsDone.has(l.id)" :size="22" class="mt-0.5 flex-none text-teal" />
           <IconCircle v-else :size="22" class="mt-0.5 flex-none text-muted" />
           <span class="flex min-w-0 flex-col gap-0.5">
-            <span class="font-mono text-[11px] uppercase tracking-wider text-teal">{{ k + 1 }} · {{ l.concept }}</span>
+            <span class="font-mono text-[11px]  text-teal">{{ k + 1 }} · {{ l.concept }}</span>
             <span class="font-bold">{{ l.title }}</span>
             <span class="text-[14px] text-muted">{{ l.summary }}</span>
           </span>
@@ -58,7 +58,7 @@ watch(() => progress.value.open, (k) => (level.value = k), { immediate: true })
         <RouterLink :to="`/juegos/${id}/jugar/${level}`" class="btn-primary justify-center">Jugar nivel {{ level }} · +{{ XP.win * tierOf(level, def.levels) }} XP</RouterLink>
       </aside>
     </section>
-    <p v-else class="font-mono text-[13px] text-teal">&gt; cargando juego…</p>
+    <p v-else class="font-mono text-[13px] text-teal">cargando juego…</p>
   </div>
   <p v-else class="text-muted">Ese juego no existe.</p>
 </template>

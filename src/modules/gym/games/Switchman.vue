@@ -185,7 +185,7 @@ const advice = computed(() => {
 <template>
   <div class="card flex flex-col gap-4 !p-3 sm:!p-5">
     <template v-if="phase === 'intro'">
-      <span class="eyebrow">// {{ WORLDS[world].name }}</span>
+      <span class="eyebrow">{{ WORLDS[world].name }}</span>
       <p v-if="ideas">Cada tren trae un caso, que lees antes de que salga del túnel. Toca los <b class="text-teal">discos</b> para girar las vías y llévalo a la estación del concepto que lo explica.</p>
       <p v-else>Los trenes salen del túnel y no se detienen. Toca los <b class="text-teal">discos</b> para girar las vías y lleva cada tren a la estación de su color y letra.</p>
       <p class="font-mono text-[12px] text-muted">Teclado: números 1–9 para los discos (de arriba abajo), P para pausar.</p>

@@ -1,0 +1,733 @@
+{
+ "slug": "the-scout-mindset",
+ "title": "The Scout Mindset",
+ "titleEs": "La mentalidad del explorador",
+ "author": "Julia Galef",
+ "year": 2021,
+ "level": 8,
+ "order": 43,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas; puede faltar algún detalle.",
+ "intro": "Hay dos formas de tratar las ideas: como un soldado que defiende su posición o como un explorador que dibuja el mapa. El libro explica por qué defendemos, por qué conviene explorar y cómo entrenarlo.",
+ "whyItMatters": "Conocer los sesgos no basta si no quieres ver la verdad. Este libro trabaja la motivación, la parte que casi todos los demás dan por hecha.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Dos formas de pensar",
+   "lede": "El razonamiento motivado es normal y pasa sin que lo notemos. Reconocer las dos actitudes es el primer paso.",
+   "centralIdea": "Ante una idea, el soldado pregunta si puede creerla o si está obligado a creerla; el explorador pregunta si es cierta.",
+   "simple": [
+    "El abogado busca ganar el caso. El cartógrafo busca no perderse."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dos preguntas distintas",
+     "simple": "Con lo que nos gusta preguntamos «¿puedo creerlo?». Con lo que no, «¿debo creerlo?». La exigencia cambia sin avisar.",
+     "lesson": "Aplica la misma vara a ambos lados.",
+     "life": "Cuando un dato te agrade, busca un fallo como si te molestara.",
+     "crossRef": "Es el sesgo de confirmación desde la motivación."
+    },
+    {
+     "title": "Un espectro",
+     "simple": "Nadie es solo explorador. Cambiamos según el tema, el cansancio y lo que nos jugamos.",
+     "lesson": "Mira en qué temas te vuelves soldado.",
+     "life": "Anota un tema en el que te enojas al discutir. Ahí está tu punto ciego."
+    },
+    {
+     "title": "Honestidad más que inteligencia",
+     "simple": "Ser listo da mejores argumentos para defender un error. La actitud decide hacia dónde se usa esa inteligencia.",
+     "lesson": "Mejora primero la intención.",
+     "life": "Antes de discutir, escribe qué te haría cambiar de opinión."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Es cierto?",
+     "text": "No: ¿me conviene?"
+    },
+    {
+     "title": "Mapa, no muralla",
+     "text": "Ese es el objetivo."
+    }
+   ],
+   "keyTerms": [
+    "mentalidad-de-explorador",
+    "mentalidad-de-soldado",
+    "razonamiento-motivado",
+    "sesgo-de-confirmacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Qué protege el soldado",
+   "lede": "El autoengaño cumple funciones reales. Si no se reconocen, exigir objetividad no sirve.",
+   "centralIdea": "Defendemos creencias porque nos dan consuelo, autoestima, ánimo, persuasión, imagen y pertenencia.",
+   "simple": [
+    "Nadie suelta el paraguas mientras llueve, aunque esté roto."
+   ],
+   "rules": [
+    {
+     "label": "Seis funciones",
+     "text": "Consuelo, autoestima, motivación, persuadirnos para persuadir a otros, elegir ideas que favorecen nuestra imagen y pertenecer al grupo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Beneficios emocionales",
+     "simple": "Creer que todo saldrá bien o que la culpa fue de otro alivia. El alivio llega ya y el costo tarda.",
+     "lesson": "Busca un alivio que no exija mentirte.",
+     "life": "Tras un error, cambia «no fue culpa mía» por «ya sé qué haré distinto»."
+    },
+    {
+     "title": "Beneficios sociales",
+     "simple": "Algunas ideas funcionan como ropa: dicen quién eres. Cambiarlas cuesta relaciones.",
+     "lesson": "Distingue creer de pertenecer.",
+     "life": "Pregúntate si defenderías esa idea en un grupo donde nadie la compartiera."
+    },
+    {
+     "title": "Nombrar la función",
+     "simple": "Al ver qué te da una creencia, puedes conseguirlo de otra forma y soltar la distorsión.",
+     "lesson": "Primero comprende tu defensa.",
+     "life": "Escribe junto a una creencia incómoda de cuestionar: «Me sirve para…»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué me da creerlo?",
+     "text": "La respuesta es la puerta."
+    },
+    {
+     "title": "Seis motivos",
+     "text": "Todos humanos."
+    }
+   ],
+   "keyTerms": [
+    "razonamiento-motivado",
+    "sesgo-de-autoservicio",
+    "identidad-social"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Por qué la verdad vale más de lo que creemos",
+   "lede": "La mente pesa de más lo inmediato y lo social. Por eso el autoengaño parece mejor negocio de lo que es.",
+   "centralIdea": "Subestimamos el valor de ver claro porque sus beneficios tardan y se reparten.",
+   "simple": [
+    "Mirar el nivel de gasolina arruina el momento y salva el viaje."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Costos a plazos",
+     "simple": "Cada pequeña distorsión refuerza el hábito y no se ve la factura. Pasa igual con las mentiras que obligan a otras.",
+     "lesson": "Cuenta el costo acumulado.",
+     "life": "Lleva una semana una lista de pequeñas excusas. Léelas juntas."
+    },
+    {
+     "title": "Beneficio para todo lo demás",
+     "simple": "Practicar la honestidad en lo pequeño fortalece la costumbre para lo grande.",
+     "lesson": "Entrena con lo barato.",
+     "life": "Admite hoy un error sin importancia. Mañana costará menos el importante."
+    },
+    {
+     "title": "Un mundo con más opciones",
+     "simple": "Hoy puedes cambiar de trabajo, ciudad o grupo. Ver claro sirve más cuando puedes actuar con lo que ves.",
+     "lesson": "A más opciones, más vale el mapa.",
+     "life": "Si evitas mirar tus finanzas o tu salud, pide el dato esta semana.",
+     "crossRef": "Es el valor de la información."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Factura diferida",
+     "text": "Existe aunque no la veas."
+    },
+    {
+     "title": "Entrena en pequeño",
+     "text": "Para lo grande."
+    }
+   ],
+   "keyTerms": [
+    "valor-de-la-informacion",
+    "factor-de-descuento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Señales de un explorador",
+   "lede": "Saber mucho o ser educado tampoco basta. El capítulo da señales de conducta para examinarte.",
+   "centralIdea": "Sentirte objetivo no prueba nada; cuentan los actos.",
+   "simple": [
+    "Todos creen que manejan mejor que la media."
+   ],
+   "rules": [
+    {
+     "label": "Cinco señales",
+     "text": "Dices a otros que tenían razón, aceptas la crítica sin castigar, te demuestras a ti mismo que estabas equivocado, tomas precauciones para no engañarte y tienes buenos críticos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Actos y no sensación",
+     "simple": "El soldado también se siente razonable. Busca ejemplos concretos y recientes.",
+     "lesson": "Sin ejemplo, duda.",
+     "life": "Recuerda la última vez que dijiste «tenías razón». Si fue hace más de un mes, presta atención."
+    },
+    {
+     "title": "Precauciones",
+     "simple": "Pedir una segunda opinión sin decir la tuya o fijar el criterio antes de ver el resultado impide hacerte trampa.",
+     "lesson": "Átate las manos antes.",
+     "life": "Decide hoy qué resultado haría fracasar tu prueba y escríbelo."
+    },
+    {
+     "title": "Tener críticos",
+     "simple": "Nombra personas que no piensan como tú y a las que consideras sensatas.",
+     "lesson": "Si no hay ninguna, el problema es tuyo.",
+     "life": "Busca una y léela durante un mes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cuándo fue la última vez?",
+     "text": "Que cambiaste de idea."
+    },
+    {
+     "title": "Críticos buenos",
+     "text": "Tenlos a mano."
+    }
+   ],
+   "keyTerms": [
+    "mente-activamente-abierta",
+    "exceso-de-confianza",
+    "contrato-de-ulises"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Notar el sesgo",
+   "lede": "Cinco pruebas breves cambian una pieza de la situación y observan si tu juicio cambia con ella.",
+   "centralIdea": "El sesgo es invisible desde dentro; un experimento mental lo hace visible.",
+   "simple": [
+    "Para ver si la mesa cojea, no la mires: muévela."
+   ],
+   "rules": [
+    {
+     "label": "Cinco pruebas",
+     "text": "Doble rasero, extraño, conformidad, escéptico selectivo y statu quo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Doble rasero",
+     "simple": "¿Juzgarías igual si lo hiciera alguien de otro grupo?",
+     "lesson": "Cambia los nombres y repite.",
+     "life": "Ante la falta de un colega que te cae mal, imagina que la cometió tu mejor amigo."
+    },
+    {
+     "title": "El extraño",
+     "simple": "Imagina que otra persona ocupa hoy tu lugar, sin tu historia. ¿Qué haría?",
+     "lesson": "Sal de tu pasado.",
+     "life": "Aplícala a un proyecto que arrastras. Quien llegara nuevo, ¿lo seguiría?",
+     "crossRef": "Rompe el costo hundido."
+    },
+    {
+     "title": "Conformidad",
+     "simple": "Si los demás cambiaran de opinión, ¿mantendrías la tuya?",
+     "lesson": "Separa razones de compañía.",
+     "life": "Antes de votar en una reunión, escribe tu opinión en privado.",
+     "crossRef": "Evita la cascada de información."
+    },
+    {
+     "title": "Escéptico selectivo",
+     "simple": "Si esa prueba apuntara al lado contrario, ¿te parecería igual de buena?",
+     "lesson": "Mismo filtro para todos.",
+     "life": "Al leer un estudio que te da la razón, busca sus límites primero."
+    },
+    {
+     "title": "Statu quo",
+     "simple": "Si tu situación actual no fuera la actual, ¿la elegirías?",
+     "lesson": "Lo que ya tienes no merece ventaja.",
+     "life": "Imagina que te ofrecen hoy tu empleo actual desde fuera. ¿Lo tomarías?"
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cambia una pieza",
+     "text": "Y mira si cambias tú."
+    },
+    {
+     "title": "Cinco pruebas",
+     "text": "Una siempre sirve."
+    }
+   ],
+   "keyTerms": [
+    "prueba-del-doble-rasero",
+    "prueba-del-statu-quo",
+    "costo-hundido",
+    "sesgo-del-statu-quo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "¿Qué tan seguro estás?",
+   "lede": "Decir «seguro» simplifica y se equivoca a menudo. Poner porcentajes te hace pensar y permite corregir.",
+   "centralIdea": "La certeza debe expresarse en grados y comprobarse; estar calibrado se entrena.",
+   "simple": [
+    "El parte del tiempo no dice «lloverá»: dice cuánto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Calibración",
+     "simple": "De lo que dices con 80 % de confianza debería cumplirse un 80 %. Con práctica se logra pronto.",
+     "lesson": "Mide tus aciertos por grado.",
+     "life": "Haz diez predicciones con porcentaje esta semana y revísalas.",
+     "crossRef": "Es el entrenamiento de Superforecasting."
+    },
+    {
+     "title": "La prueba de la apuesta",
+     "simple": "Pregúntate si preferirías apostar a tu afirmación o a una urna con una probabilidad conocida. El punto de indiferencia es tu confianza real.",
+     "lesson": "Una apuesta imaginaria corrige el adorno.",
+     "life": "Antes de prometer una fecha, imagina apostar un sueldo a que la cumples. Ajusta la fecha."
+    },
+    {
+     "title": "Afirmar o creer",
+     "simple": "Muchas frases seguras son animar o quedar bien. La apuesta obliga a decir lo que esperas.",
+     "lesson": "Distingue lema de pronóstico.",
+     "life": "Cuando digas «esto va a funcionar», añade un número."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Ponle número",
+     "text": "Y revisa."
+    },
+    {
+     "title": "¿Apostarías?",
+     "text": "Ahí está tu creencia."
+    }
+   ],
+   "keyTerms": [
+    "calibracion",
+    "exceso-de-confianza",
+    "granularidad-probabilistica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Afrontar la realidad",
+   "lede": "En momentos duros la mente toma la primera excusa que alivia. Casi siempre hay otra que alivia y además es cierta.",
+   "centralIdea": "Se puede estar tranquilo sin engañarse: busca un consuelo que sea verdadero.",
+   "simple": [
+    "Una linterna quita más miedo que cerrar los ojos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Consuelo honesto",
+     "simple": "Un plan para lo peor, ver el lado útil o recordar que avanzas calma sin deformar.",
+     "lesson": "Exige que sea cierto.",
+     "life": "Ante el miedo a perder el empleo, escribe tus tres primeros pasos si ocurriera. El miedo baja."
+    },
+    {
+     "title": "No todo exige acción inmediata",
+     "simple": "Aceptar un hecho no obliga a resolverlo hoy. Separar ambas cosas permite mirar.",
+     "lesson": "Primero ver, luego decidir.",
+     "life": "Di: «Puede que esto esté mal. No tengo que arreglarlo ahora». Y mira el dato."
+    },
+    {
+     "title": "Dudar de los estudios que elogian el autoengaño",
+     "simple": "Parte de la evidencia que dice que engañarse da felicidad mide mal: confunde estar contento con mentirse.",
+     "lesson": "Revisa cómo se midió.",
+     "life": "Cuando un estudio te venda una ilusión útil, mira qué preguntaron."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Consuelo verdadero",
+     "text": "Existe casi siempre."
+    },
+    {
+     "title": "Ver no obliga",
+     "text": "A resolver hoy."
+    }
+   ],
+   "keyTerms": [
+    "mentalidad-de-explorador",
+    "resiliencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Motivación sin autoengaño",
+   "lede": "Exagerar tus posibilidades impide elegir bien y prepararte. Hay otra fuente de ánimo: el valor esperado.",
+   "centralIdea": "No hace falta creer que ganarás; basta con que la apuesta valga la pena.",
+   "simple": [
+    "Sembrar no garantiza lluvia, y aun así conviene sembrar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Apuestas que merecen la pena",
+     "simple": "Con baja probabilidad y gran premio, intentarlo puede ser sensato, siempre que perder sea soportable.",
+     "lesson": "Decide por el conjunto de resultados.",
+     "life": "Antes de un proyecto arriesgado, escribe la probabilidad real, el premio y qué pierdes si falla.",
+     "crossRef": "Es el valor esperado."
+    },
+    {
+     "title": "Ver el riesgo ayuda",
+     "simple": "Quien conoce sus probabilidades prepara alternativas y sabe cuándo parar.",
+     "lesson": "La lucidez es parte del plan.",
+     "life": "Fija hoy la señal que te haría cambiar de camino."
+    },
+    {
+     "title": "Aceptar la varianza",
+     "simple": "Una sola apuesta puede salir mal; muchas buenas apuestas tienden a salir bien.",
+     "lesson": "Piensa en la serie.",
+     "life": "Trata cada intento como una tirada de muchas y no como un juicio sobre ti."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Vale la pena",
+     "text": "Aunque no sea seguro."
+    },
+    {
+     "title": "Una entre muchas",
+     "text": "Así pesa menos."
+    }
+   ],
+   "keyTerms": [
+    "valor-esperado",
+    "riesgo-de-ruina"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Influir sin exceso de confianza",
+   "lede": "A la gente le importa que parezcas competente y tranquilo. No exige que lo sepas todo.",
+   "centralIdea": "Puedes inspirar confianza sin fingir certeza: la seguridad al hablar y la certeza sobre los hechos son cosas distintas.",
+   "simple": [
+    "Un buen médico dice «no lo sé todavía» con voz firme, y le crees."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dos confianzas",
+     "simple": "La social es cómo te comportas; la epistémica es cuánto afirmas saber. La primera convence; la segunda debe ser honesta.",
+     "lesson": "Cuida la postura y di la verdad.",
+     "life": "Presenta tu plan mirando de frente y di qué parte es incierta."
+    },
+    {
+     "title": "Tres formas de decir que no sabes",
+     "simple": "Explica que la duda está en el mundo, da tu estimación razonada y muestra un plan.",
+     "lesson": "Duda con plan da confianza.",
+     "life": "Di: «Nadie puede saberlo aún; calculo 60 % por esto, y así lo mediremos»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Voz firme, dato honesto",
+     "text": "Las dos a la vez."
+    },
+    {
+     "title": "Duda con plan",
+     "text": "Convence."
+    }
+   ],
+   "keyTerms": [
+    "credibilidad",
+    "calibracion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Cómo equivocarse",
+   "lede": "Los buenos pronosticadores corrigen poco y a menudo. El error se vuelve información.",
+   "centralIdea": "Cambiar de opinión es actualizar un mapa, no rendirse.",
+   "simple": [
+    "El navegador recalcula la ruta sin pedir perdón."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Actualizar, no confesar",
+     "simple": "Hablar de «actualizar» quita drama y permite cambios pequeños.",
+     "lesson": "Mueve el porcentaje, no el orgullo.",
+     "life": "Di «con esto bajo de 80 a 60». Es más fácil que «me equivoqué».",
+     "crossRef": "Es la actualización bayesiana."
+    },
+    {
+     "title": "La lección general",
+     "simple": "Tras un error pregunta qué dice sobre cómo decides, no solo sobre este caso.",
+     "lesson": "Un error bien leído evita diez.",
+     "life": "Escribe un renglón: «Tiendo a subestimar…». Consúltalo antes de estimar."
+    },
+    {
+     "title": "No necesitas ser perfecto",
+     "simple": "Todos se equivocan. La diferencia está en cuánto tardas en corregir.",
+     "lesson": "Mide la velocidad de corrección.",
+     "life": "Celebra en el equipo la corrección más rápida del mes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Recalcular",
+     "text": "Sin vergüenza."
+    },
+    {
+     "title": "Poco y a menudo",
+     "text": "Mejor que tarde y todo."
+    }
+   ],
+   "keyTerms": [
+    "actualizacion-bayesiana",
+    "beta-perpetua"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Seguir la confusión",
+   "lede": "Tendemos a explicar lo raro y seguir. El explorador lo guarda y vuelve a mirarlo.",
+   "centralIdea": "Lo que no encaja con tu explicación es la pista más valiosa.",
+   "simple": [
+    "Si sobra una pieza al armar el mueble, no está bien armado."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "No barrer las anomalías",
+     "simple": "Una excepción explicada con prisa se pierde. Varias juntas pueden derribar el modelo.",
+     "lesson": "Anota lo raro.",
+     "life": "Lleva una lista de cosas que no entiendes de tu trabajo. Revísala cada mes."
+    },
+    {
+     "title": "Sorpresa como dato",
+     "simple": "Si alguien actúa de forma absurda según tú, tu modelo de esa persona falla.",
+     "lesson": "Pregunta qué sabe que tú no.",
+     "life": "Ante una respuesta incomprensible en una negociación, di: «Ayúdame a entender qué ves»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué no encaja?",
+     "text": "Empieza por ahí."
+    },
+    {
+     "title": "Guarda lo raro",
+     "text": "Ya hablará."
+    }
+   ],
+   "keyTerms": [
+    "anomalia",
+    "empirismo-cientifico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Sal de tu burbuja",
+   "lede": "Leer a los más ruidosos del bando contrario endurece tus ideas. Conviene buscar gente razonable y con puntos en común.",
+   "centralIdea": "Escuchar al otro lado sirve solo si eliges bien a quién escuchas.",
+   "simple": [
+    "Nadie aprende de cocina mirando una pelea en la cocina."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Elegir la fuente",
+     "simple": "Aprende más de quien te cae bien o comparte tu meta aunque discrepe.",
+     "lesson": "Busca al mejor representante, no al peor.",
+     "life": "Pide a alguien sensato del otro lado una sola lectura. Léela completa."
+    },
+    {
+     "title": "Esperar lentitud",
+     "simple": "Entender una postura distinta lleva varias conversaciones, malentendidos y supuestos ocultos.",
+     "lesson": "No exijas cambio en una charla.",
+     "life": "Pon como meta entender un motivo nuevo, no llegar a un acuerdo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "El mejor contrario",
+     "text": "No el más ruidoso."
+    },
+    {
+     "title": "Despacio",
+     "text": "Así se cambia de idea."
+    }
+   ],
+   "keyTerms": [
+    "efecto-eco",
+    "principio-de-caridad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "Cuando la creencia se vuelve identidad",
+   "lede": "La identidad convierte un tema en territorio. Entonces ya no se evalúan pruebas, se defiende el nombre.",
+   "centralIdea": "Una idea se vuelve parte de ti cuando sientes que su crítica te ataca.",
+   "simple": [
+    "Nadie discute con calma sobre su propio apellido."
+   ],
+   "rules": [
+    {
+     "label": "Señales",
+     "text": "Usas la frase «yo creo en…», te molesta la crítica, eliges palabras desafiantes, te sientes en minoría asediada o disfrutas cuando el contrario se equivoca."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cómo ocurre",
+     "simple": "Sentirse atacado u orgulloso de sostener una idea la une a la persona.",
+     "lesson": "Vigila el orgullo y la ofensa.",
+     "life": "La próxima vez que te hierva la sangre por una herramienta o un método, para: ya es identidad."
+    },
+    {
+     "title": "También en lo cotidiano",
+     "simple": "Ocurre con dietas, crianza, equipos o lenguajes de programación.",
+     "lesson": "Ningún tema está a salvo.",
+     "life": "Escribe tres etiquetas que usas para describirte y qué te impiden ver."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Me ofendió?",
+     "text": "Entonces ya es identidad."
+    },
+    {
+     "title": "Yo no soy mi idea",
+     "text": "La tengo, por ahora."
+    }
+   ],
+   "keyTerms": [
+    "identidad-social",
+    "razonamiento-motivado"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 14,
+   "title": "Llevar la identidad con ligereza",
+   "lede": "Una identidad ligera te deja apoyar una causa y reconocer sus fallos.",
+   "centralIdea": "No hace falta vivir sin identidad, sino tenerla como una descripción y no como una bandera.",
+   "simple": [
+    "Una chaqueta se quita al entrar. La piel, no."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Descripción y no lema",
+     "simple": "«Coincido con la mayoría de sus ideas» deja espacio; «soy de los suyos» lo cierra.",
+     "lesson": "Cambia el verbo.",
+     "life": "Reescribe una etiqueta tuya como una frase con «suelo estar de acuerdo en…»."
+    },
+    {
+     "title": "Prueba de Turing ideológica",
+     "simple": "Explica la postura contraria de modo que alguien de ese lado no note que no la compartes.",
+     "lesson": "Si no puedes, aún no la entiendes.",
+     "life": "Hazlo por escrito y pídele a esa persona que lo corrija.",
+     "crossRef": "Es el principio de caridad llevado a examen."
+    },
+    {
+     "title": "Efecto e identidad",
+     "simple": "Los gestos que más identidad expresan no siempre son los que más ayudan.",
+     "lesson": "Elige por impacto.",
+     "life": "Antes de publicar indignación, pregunta qué acción pequeña cambiaría algo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Chaqueta, no piel",
+     "text": "Así se lleva."
+    },
+    {
+     "title": "Explica al otro",
+     "text": "Que se reconozca."
+    }
+   ],
+   "keyTerms": [
+    "principio-de-caridad",
+    "identidad-social"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 15,
+   "title": "Una identidad de explorador",
+   "lede": "Si la identidad influye tanto, conviene elegir una que empuje hacia la verdad.",
+   "centralIdea": "Puedes hacer que tu orgullo venga de ver claro, y rodearte de gente que lo premie.",
+   "simple": [
+    "Si te sientes corredor, sales aunque llueva."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Orgullo por corregir",
+     "simple": "Al sentir satisfacción por admitir un error, el incentivo cambia de lado.",
+     "lesson": "Premia la corrección.",
+     "life": "Date crédito, por escrito, cada vez que cambies de idea con razones."
+    },
+    {
+     "title": "La comunidad cuenta",
+     "simple": "Adoptamos las normas del grupo. Busca uno donde decir «no lo sé» suba tu prestigio.",
+     "lesson": "Elige bien tu mesa.",
+     "life": "En tu círculo, pregunta cada mes: «¿En qué cambiaste de opinión?»."
+    },
+    {
+     "title": "Modelos",
+     "simple": "Tener ejemplos de personas honestas intelectualmente hace deseable la actitud.",
+     "lesson": "Elige a quién admiras.",
+     "life": "Escribe el nombre de alguien que cambia de opinión con dignidad y qué hace exactamente."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Da el ejemplo",
+     "text": "Cuenta al equipo el último error que corregiste y cómo lo notaste."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Orgullo nuevo",
+     "text": "De corregir."
+    },
+    {
+     "title": "Tu grupo te forma",
+     "text": "Elígelo."
+    }
+   ],
+   "keyTerms": [
+    "mentalidad-de-explorador",
+    "normas-emergentes"
+   ],
+   "exercises": []
+  }
+ ]
+}

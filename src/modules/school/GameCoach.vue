@@ -12,7 +12,7 @@ const word = schoolEntry(props.game)?.word
 
 <template>
   <div v-if="setup" class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[15px]">
-    <label class="flex items-center gap-2"><input v-model="on" type="checkbox" class="accent-[#a3e635]" /> Entrenador {{ word }} en cada turno</label>
+    <label class="flex items-center gap-2"><input v-model="on" type="checkbox" class="accent-[#d6a864]" /> Entrenador {{ word }} en cada turno</label>
     <RouterLink :to="`/juegos/${game}/escuela`" class="text-teal underline">Aprender desde cero</RouterLink>
   </div>
   <div v-else class="flex flex-col gap-2">

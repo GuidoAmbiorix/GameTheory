@@ -1,0 +1,469 @@
+{
+ "slug": "made-to-stick",
+ "title": "Made to Stick",
+ "titleEs": "Ideas que pegan",
+ "author": "Chip Heath y Dan Heath",
+ "year": 2007,
+ "level": 11,
+ "order": 38,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas; puede faltar algún detalle.",
+ "intro": "Por qué unas ideas se recuerdan años y otras mueren al salir de la reunión. Los autores encuentran seis rasgos comunes en las que perduran y muestran cómo añadirlos a cualquier mensaje.",
+ "whyItMatters": "Un líder técnico vive de explicar. Este libro da una lista de comprobación corta para que tus ideas se entiendan, se recuerden y cambien lo que la gente hace.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 0,
+   "title": "Qué hace que una idea pegue",
+   "lede": "La introducción plantea el problema y su enemigo principal. Las buenas ideas no triunfan solas: hay que darles forma. Y quien más sabe del tema suele ser quien peor lo explica.",
+   "centralIdea": "Las ideas que perduran comparten seis rasgos: son simples, inesperadas, concretas, creíbles, emotivas y se cuentan como historia.",
+   "simple": [
+    "Tararea una canción en tu cabeza y golpea el ritmo en la mesa. Tú oyes la música; el otro solo oye golpes. Así suena un experto que no nota lo que da por sabido."
+   ],
+   "rules": [
+    {
+     "label": "Los seis rasgos",
+     "text": "Simple, Inesperado, Concreto, Creíble, Emotivo, con Historia.",
+     "note": "En inglés forman casi la palabra «success»."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pegar es cambiar algo",
+     "simple": "Una idea pega cuando se entiende, se recuerda y tiene efecto en lo que la gente piensa o hace. Ser escuchada con agrado no basta.",
+     "lesson": "Mide tu mensaje por lo que cambia después.",
+     "life": "Una semana después de una presentación, pregunta a tres personas qué recuerdan. Eso fue lo que dijiste de verdad."
+    },
+    {
+     "title": "La maldición del conocimiento",
+     "simple": "Al saber algo, cuesta imaginar no saberlo. Por eso el experto resume en abstracto lo que para él está lleno de ejemplos, y el oyente recibe solo la cáscara.",
+     "lesson": "Lo que para ti es obvio es justo lo que falta decir.",
+     "life": "Antes de enviar una propuesta, dásela a alguien de otra área y pídele que la cuente con sus palabras.",
+     "crossRef": "Make It Stick la trata como una ilusión de saber."
+    },
+    {
+     "title": "Una lista, no un don",
+     "simple": "La creatividad útil sigue patrones que se pueden aprender. La lista de seis rasgos permite mejorar un mensaje normal sin ser un genio.",
+     "lesson": "Mejora por revisión, no por inspiración.",
+     "life": "Pega los seis rasgos junto a tu pantalla y revisa con ellos el próximo correo importante."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Primero, el oyente",
+     "text": "El mensaje existe en la cabeza de quien lo recibe."
+    },
+    {
+     "title": "Seis preguntas",
+     "text": "Repásalas antes de hablar."
+    }
+   ],
+   "keyTerms": [
+    "idea-pegajosa",
+    "maldicion-del-conocimiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 1,
+   "title": "Simple",
+   "lede": "Simplificar es elegir. Hay que descartar cosas importantes para proteger la más importante, y luego expresarla de modo que quepa en la memoria.",
+   "centralIdea": "Simple no significa tonto ni corto: significa hallar el núcleo de la idea y decirlo de forma compacta.",
+   "simple": [
+    "Si dices diez cosas, la gente no recuerda diez: recuerda una al azar. Mejor elígela tú."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Encontrar el núcleo",
+     "simple": "Los planes detallados se rompen al chocar con la realidad. La intención del mando resume el resultado buscado y permite decidir cuando nadie da instrucciones.",
+     "lesson": "Di el fin con tanta claridad que los medios puedan cambiar.",
+     "life": "Escribe encima de cada proyecto: «Si solo logramos una cosa, será…». Usa esa frase para resolver discusiones.",
+     "crossRef": "Es la estrategia como criterio para actuar de Good Strategy/Bad Strategy."
+    },
+    {
+     "title": "Empezar por lo esencial",
+     "simple": "Quien sabe mucho tiende a enterrar lo importante bajo el contexto. El remedio es poner primero lo que más cambia la decisión y dejar el detalle para después.",
+     "lesson": "Si te cortan a la primera frase, que esa frase baste.",
+     "life": "Empieza el informe con «Recomiendo aplazar el lanzamiento dos semanas» y luego explica por qué."
+    },
+    {
+     "title": "Demasiadas prioridades paralizan",
+     "simple": "Cuando varias opciones parecen buenas, la gente se bloquea o decide al azar. Un núcleo claro ordena las demás.",
+     "lesson": "Una prioridad decide; cinco discuten.",
+     "life": "Ordena tus tres objetivos y di cuál gana si chocan. Hazlo antes de que choquen."
+    },
+    {
+     "title": "Compacto y con contenido",
+     "simple": "Un buen refrán es corto y a la vez guía conductas. Se logra apoyándose en algo que el oyente ya conoce, por ejemplo una analogía.",
+     "lesson": "Usa lo que ya saben como escalón hacia lo nuevo.",
+     "life": "Explica una cola de mensajes como la fila de un banco con varios cajeros."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Una frase de intención",
+     "text": "Abre cada iniciativa con el resultado en una oración y pide que el equipo la repita con sus palabras."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Elegir duele",
+     "text": "Si no dejaste fuera nada bueno, no simplificaste."
+    },
+    {
+     "title": "Núcleo y forma compacta",
+     "text": "Las dos cosas, no una."
+    }
+   ],
+   "keyTerms": [
+    "intencion-del-mando",
+    "idea-pegajosa",
+    "enfoque"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Inesperado",
+   "lede": "No puedes exigir atención: tienes que ganarla. La sorpresa la despierta y el interés la conserva. El capítulo enseña a usar ambas sin caer en trucos vacíos.",
+   "centralIdea": "Para captar la atención rompe un patrón; para mantenerla abre una pregunta y tarda en cerrarla.",
+   "simple": [
+    "Dejamos de oír el ventilador hasta que cambia de ruido. La mente se fija en lo que cambia."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Romper la suposición",
+     "simple": "Tenemos un modelo de cómo funciona todo. Cuando algo lo contradice, paramos a mirar. La sorpresa útil es la que va en la dirección del mensaje.",
+     "lesson": "Sorprende con tu idea, no con un adorno.",
+     "life": "Busca lo contraintuitivo de tu propuesta y ponlo al frente: «Entregaremos antes si trabajamos en menos cosas»."
+    },
+    {
+     "title": "La sorpresa debe explicarse después",
+     "simple": "Una sorpresa sin sentido se olvida o molesta. Debe parecer inevitable cuando se entiende.",
+     "lesson": "Primero rompe el modelo; después, repáralo.",
+     "life": "Tras el dato sorprendente, dedica una frase a mostrar la causa."
+    },
+    {
+     "title": "Abrir una brecha de curiosidad",
+     "simple": "La curiosidad nace al notar un hueco en lo que sabemos. Si solo das datos, no hay hueco. Haz primero la pregunta.",
+     "lesson": "Haz que quieran la respuesta antes de darla.",
+     "life": "Empieza con «¿Por qué el sistema falla solo los martes?» y no con la tabla de errores."
+    },
+    {
+     "title": "Dar contexto para que exista el hueco",
+     "simple": "Quien no sabe nada de un tema no siente que le falte algo. A veces hay que enseñar lo suficiente para que la pregunta importe.",
+     "lesson": "Enseña un poco para que quieran más.",
+     "life": "Antes de pedir presupuesto para observabilidad, muestra un incidente y señala el tramo que nadie pudo ver."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Empieza por el misterio",
+     "text": "Organiza la reunión alrededor de una pregunta sin responder, no de una lista de temas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "La atención se gana",
+     "text": "Nadie te la debe."
+    },
+    {
+     "title": "Pregunta antes de responder",
+     "text": "Sin hueco no hay interés."
+    }
+   ],
+   "keyTerms": [
+    "brecha-de-curiosidad",
+    "idea-pegajosa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Concreto",
+   "lede": "La abstracción es el lujo del experto. Lo concreto permite que personas distintas entiendan lo mismo y puedan trabajar juntas.",
+   "centralIdea": "Lo que se puede ver, tocar o hacer se entiende igual por todos y se recuerda mejor.",
+   "simple": [
+    "«Mejorar la experiencia» no se puede ver. «Que el cliente pague en tres toques» sí."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ver para entender",
+     "simple": "Los conceptos se aprenden mejor desde casos palpables. La palabra abstracta deja que cada quien imagine algo diferente.",
+     "lesson": "Si no se puede señalar, aún es vago.",
+     "life": "Cambia «código de calidad» por «cualquier persona nueva puede publicar un cambio en su primera semana»."
+    },
+    {
+     "title": "Más ganchos en la memoria",
+     "simple": "Una idea concreta activa imágenes, sonidos y acciones, y cada una sirve para recuperarla. Una definición ofrece un solo gancho.",
+     "lesson": "Da varias maneras de recordar lo mismo.",
+     "life": "Acompaña cada principio del equipo con el caso real que lo hizo necesario."
+    },
+    {
+     "title": "Lo concreto coordina",
+     "simple": "Cuando especialistas distintos discuten sobre un objeto común, un prototipo o un plano, encuentran los desacuerdos antes.",
+     "lesson": "Un objeto en la mesa ahorra diez reuniones.",
+     "life": "Lleva a la discusión un boceto feo de la pantalla. Verás salir objeciones que la especificación escondía.",
+     "crossRef": "Sirve de punto focal, como los de The Strategy of Conflict."
+    },
+    {
+     "title": "Pensar en una persona",
+     "simple": "Hablar de un usuario con nombre, trabajo y problema concreto activa lo que sabemos de la gente. Hablar de un segmento, no.",
+     "lesson": "Una persona clara guía mejor que un promedio.",
+     "life": "Antes de decidir, pregunta al equipo qué haría hoy la clienta que más llama a soporte."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Prohíbe una abstracción",
+     "text": "Elige una palabra gastada del equipo, como «escalable», y exige que se cambie por un ejemplo medible."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Señálalo",
+     "text": "Si no lo puedes señalar, concrétalo."
+    },
+    {
+     "title": "Todos ven lo mismo",
+     "text": "Eso es lo que da lo concreto."
+    }
+   ],
+   "keyTerms": [
+    "idea-pegajosa",
+    "maldicion-del-conocimiento",
+    "punto-focal"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Creíble",
+   "lede": "No siempre hay una autoridad que te respalde. El capítulo muestra cómo conseguir que la propia idea genere confianza.",
+   "centralIdea": "Una idea convence más cuando lleva su prueba dentro: detalles, escala humana y cosas que el oyente puede comprobar.",
+   "simple": [
+    "«Créeme» no convence. «Pruébalo tú» sí."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Autoridad y antiautoridad",
+     "simple": "Los expertos dan crédito, pero también lo da quien vivió el problema y no gana nada contándolo. La honestidad cuenta más que el cargo.",
+     "lesson": "Busca al testigo, no solo al experto.",
+     "life": "Para defender un cambio de proceso, deja hablar a la persona que hizo la guardia del fin de semana."
+    },
+    {
+     "title": "Detalles vivos",
+     "simple": "Los detalles precisos sugieren conocimiento real. Funcionan si además apoyan la idea central.",
+     "lesson": "Un detalle pertinente vale por varios adjetivos.",
+     "life": "En vez de «fallos frecuentes», di «cuatro caídas en marzo, tres de ellas durante la nómina»."
+    },
+    {
+     "title": "Estadísticas a escala humana",
+     "simple": "Las cifras grandes no se sienten. Sirven para mostrar una relación, y se entienden al traducirlas a algo cotidiano.",
+     "lesson": "Que recuerden la relación, no el número.",
+     "life": "Convierte «900 horas al año» en «media jornada de una persona, todas las semanas».",
+     "crossRef": "Es el remedio a la insensibilidad al alcance."
+    },
+    {
+     "title": "Que lo comprueben",
+     "simple": "Invitar al oyente a verificar por sí mismo traslada la prueba a su experiencia.",
+     "lesson": "La mejor evidencia es la que el otro obtiene solo.",
+     "life": "Abre la app en el teléfono de quien decide y déjale esperar los ocho segundos de carga."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Usa el caso más duro",
+     "text": "Si tu solución funcionó en la situación más difícil, cuenta esa: responde de una vez a muchas dudas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Prueba incluida",
+     "text": "Una buena idea trae su evidencia."
+    },
+    {
+     "title": "Traduce los números",
+     "text": "Cámbialos por días, personas o pesos."
+    }
+   ],
+   "keyTerms": [
+    "credencial-comprobable",
+    "credibilidad",
+    "insensibilidad-al-alcance"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Emotivo",
+   "lede": "Creer no basta para actuar: hay que sentir. Eso no exige dramatismo, sino unir la idea a algo que el oyente ya aprecia.",
+   "centralIdea": "La gente actúa cuando algo le importa, y le importa por personas concretas, por su identidad y por lo que ya valora.",
+   "simple": [
+    "Una cifra informa; una persona conmueve."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Una persona, no una masa",
+     "simple": "Un caso individual despierta más ayuda que una estadística, e incluso pensar en modo analítico puede enfriar la respuesta.",
+     "lesson": "Muestra a quién le pasa.",
+     "life": "Al pedir tiempo para accesibilidad, enseña a una persona intentando usar tu formulario con lector de pantalla."
+    },
+    {
+     "title": "Asociar con cuidado",
+     "simple": "Unir la idea a algo que ya importa la hace importar. Pero las palabras muy usadas se gastan y dejan de producir efecto.",
+     "lesson": "Toma prestado un valor que siga vivo.",
+     "life": "En lugar de «excelencia», di «que nadie tenga que despertarse a las tres por esto»."
+    },
+    {
+     "title": "El interés propio, bien descrito",
+     "simple": "A la gente le importa lo que gana. Funciona mejor si puede imaginarse disfrutándolo que si lees una lista de ventajas.",
+     "lesson": "Describe su día después del cambio.",
+     "life": "Di «el lunes abrirás el tablero y ya estará cuadrado», no «automatiza la conciliación»."
+    },
+    {
+     "title": "La identidad pesa",
+     "simple": "Muchas decisiones no calculan beneficio: responden a «¿qué haría alguien como yo?». Apelar al grupo y a sus valores puede mover más que un incentivo.",
+     "lesson": "Pregunta qué identidad está en juego.",
+     "life": "Presenta las pruebas como «así trabajan los ingenieros que cuidan su oficio», no como una norma impuesta.",
+     "crossRef": "Conecta con la identidad social de Influence."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Tres porqués",
+     "text": "Pregunta «¿por qué importa?» hasta tres veces y usa la última respuesta para hablar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sentir para actuar",
+     "text": "Entender no siempre mueve."
+    },
+    {
+     "title": "No todo es dinero",
+     "text": "La identidad también decide."
+    }
+   ],
+   "keyTerms": [
+    "identidad-social",
+    "incentivos",
+    "influencia-social"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Historias",
+   "lede": "Los relatos unen los rasgos anteriores. No hace falta inventarlos; basta con reconocer los buenos cuando ocurren.",
+   "centralIdea": "Una historia funciona como simulador: enseña qué hacer y da ganas de hacerlo.",
+   "simple": [
+    "Oír cómo alguien resolvió un problema es ensayarlo sin riesgo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Simular",
+     "simple": "Seguir una historia hace imaginar la situación paso a paso, y ese ensayo mental prepara para actuar.",
+     "lesson": "Una historia es práctica barata.",
+     "life": "Reserva diez minutos semanales para que alguien cuente cómo encontró un fallo difícil, incluidas las pistas falsas."
+    },
+    {
+     "title": "Inspirar",
+     "simple": "Hay tres tramas útiles: superar un obstáculo grande, tender un puente entre personas distintas y resolver algo con ingenio.",
+     "lesson": "Elige la trama según lo que quieres provocar.",
+     "life": "Usa la de superación ante un plazo duro; la de puente cuando dos equipos no se hablan."
+    },
+    {
+     "title": "Detectar mejor que inventar",
+     "simple": "Las historias que sirven suelen estar ya ahí, contadas de pasada. Quien conoce los rasgos las reconoce y las rescata.",
+     "lesson": "Escucha con los seis rasgos en mente.",
+     "life": "Lleva una lista de anécdotas del equipo. La próxima presentación ya tendrá apertura."
+    },
+    {
+     "title": "Historia con mensaje",
+     "simple": "Un relato que no lleva al núcleo solo entretiene. Al contarlo, recorta lo que no apunte a la idea.",
+     "lesson": "La historia sirve al mensaje.",
+     "life": "Antes de contarla, completa: «Cuento esto para que recuerden que…»."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuenta el fallo",
+     "text": "Una historia propia con error y corrección enseña más que un éxito impecable y da permiso para hablar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Ensayo mental",
+     "text": "Escuchar también entrena."
+    },
+    {
+     "title": "Rescata, no fabriques",
+     "text": "La realidad tiene mejores tramas."
+    }
+   ],
+   "keyTerms": [
+    "historias-personales",
+    "idea-pegajosa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Epílogo: el uso de la lista",
+   "lede": "El cierre ordena los rasgos según lo que tienen que conseguir y sirve para diagnosticar mensajes que no funcionan.",
+   "centralIdea": "Una idea debe lograr cinco cosas, en orden: que atiendan, entiendan y recuerden, crean, les importe y puedan actuar.",
+   "simple": [
+    "Si tu mensaje falla, no lo repitas más alto. Averigua en qué escalón se cayó."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Diagnosticar",
+     "simple": "Si no atienden, falta sorpresa. Si no entienden o no recuerdan, falta concreción. Si no creen, falta prueba. Si no les importa, falta emoción. Si no actúan, falta una historia que muestre cómo.",
+     "lesson": "Cada fallo tiene su remedio.",
+     "life": "Toma una petición que ignoraron, encuentra el escalón roto y reescríbela solo ahí."
+    },
+    {
+     "title": "Hablar bien no es pegar",
+     "simple": "Quien presenta con más gracia no siempre es a quien más se recuerda. Lo recordado suele ser un ejemplo o un relato, no el estilo.",
+     "lesson": "Invierte en la idea antes que en la actuación.",
+     "life": "Dedica más tiempo a buscar el ejemplo que a los colores de las diapositivas."
+    },
+    {
+     "title": "El público también edita",
+     "simple": "La gente se queda con una versión propia de tu idea. A veces mejora la tuya; lo que importa es que conserve el núcleo.",
+     "lesson": "Comprueba el núcleo, no las palabras.",
+     "life": "Si el equipo repite tu lema de otra forma pero decide bien, adopta su versión."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisión de cinco escalones",
+     "text": "Úsala como lista antes de cualquier mensaje a toda la empresa."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Encuentra el escalón",
+     "text": "Diagnostica antes de insistir."
+    },
+    {
+     "title": "El ejemplo gana",
+     "text": "Se recuerda el caso, no la elocuencia."
+    }
+   ],
+   "keyTerms": [
+    "idea-pegajosa",
+    "diagnostico"
+   ],
+   "exercises": []
+  }
+ ]
+}

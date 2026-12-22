@@ -76,7 +76,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
 <template>
   <div class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_380px]">
     <div class="flex min-w-0 flex-col gap-3">
-      <div class="card relative flex min-h-[280px] items-center justify-center overflow-x-auto !p-3 sm:!p-5" :class="asking ? '!border-teal/70 shadow-[0_0_24px_rgba(163,230,53,.15)]' : ''">
+      <div class="card relative flex min-h-[280px] items-center justify-center overflow-x-auto !p-3 sm:!p-5" :class="asking ? '!border-teal/70' : ''">
         <component :is="def.Board" :state="states[i]" :interactive="asking" @move="onMove" />
       </div>
       <div class="flex items-center gap-2">
@@ -95,7 +95,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
     </div>
 
     <aside class="card flex flex-col gap-3 !p-4 sm:!p-5">
-      <span class="eyebrow">// {{ lesson.concept }}</span>
+      <span class="eyebrow">{{ lesson.concept }}</span>
       <template v-if="asking">
         <h2 class="text-xl font-bold">{{ next?.prompt ?? '¿Qué jugarías tú?' }}</h2>
         <p class="text-[15px] text-muted">Haz tu jugada en el tablero. Si aciertas ganas experiencia; si no, verás la jugada y la razón.</p>
@@ -116,7 +116,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
         <p class="font-mono text-[12px] text-muted">→ avanza con ▶ o la flecha derecha</p>
       </template>
       <div v-if="done" class="panel-hl mt-1 flex flex-col gap-1 p-3">
-        <span class="font-mono text-[11px] uppercase tracking-wider text-teal">Lo que te llevas · +100 XP</span>
+        <span class="font-mono text-[11px]  text-teal">Lo que te llevas · +100 XP</span>
         <p class="text-[15px]">{{ lesson.takeaway }}</p>
       </div>
       <ol v-if="history.length" class="mt-auto flex max-h-40 flex-wrap gap-1.5 overflow-y-auto border-t border-line pt-3 font-mono text-[12px] text-muted">

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { IconChessKnight, IconPencil, IconFlame } from '@tabler/icons-vue'
+import { IconPencil, IconFlame } from '@tabler/icons-vue'
+import SealMark from '@/modules/shared/components/SealMark.vue'
 import { db } from '@/db/database'
 import { useLive } from '@/modules/shared/composables/useLive'
 import { useCharacterStore } from '@/stores/character'
@@ -45,13 +46,13 @@ const totalStars = computed(() => c.value.branches.reduce((s, b) => s + b.stars,
   <div class="flex flex-col gap-8">
     <!-- Ficha del jugador -->
     <section class="card relative flex flex-col gap-5 overflow-hidden !p-5 sm:flex-row sm:items-center sm:!p-7">
-      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_0%_0%,rgba(163,230,53,.12),transparent)]" aria-hidden="true"></div>
-      <div class="relative grid h-24 w-24 flex-none place-items-center rounded-2xl border border-teal/60 bg-teal-soft text-teal shadow-[0_0_30px_rgba(163,230,53,.2)]">
-        <IconChessKnight :size="56" stroke-width="1.4" />
-        <span class="absolute -bottom-2 -right-2 rounded-lg bg-teal px-2 py-0.5 font-mono text-[12px] font-bold text-bg">NV {{ c.level }}</span>
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_0%_0%,rgba(214,168,100,.12),transparent)]" aria-hidden="true"></div>
+      <div class="relative grid h-24 w-24 flex-none place-items-center rounded-2xl border border-teal/60 bg-teal-soft text-teal">
+        <SealMark :size="78" />
+        <span class="absolute -bottom-2 -right-2 rounded-lg bg-teal px-2 py-0.5 font-mono text-[12px] font-bold text-bg">Nivel {{ c.level }}</span>
       </div>
       <div class="relative flex min-w-0 flex-1 flex-col gap-2">
-        <span class="eyebrow">// ficha del jugador</span>
+        <span class="eyebrow">ficha del jugador</span>
         <form v-if="editing" class="flex gap-2" @submit.prevent="save">
           <input v-model="draft" class="field max-w-xs" maxlength="32" aria-label="Nombre del personaje" autofocus />
           <button class="btn-primary">Guardar</button>
@@ -60,9 +61,9 @@ const totalStars = computed(() => c.value.branches.reduce((s, b) => s + b.stars,
           <span class="truncate">{{ store.name }}</span>
           <button class="text-muted hover:text-teal" aria-label="Cambiar nombre" @click="edit"><IconPencil :size="18" /></button>
         </h1>
-        <span class="font-mono text-[13px] uppercase tracking-[0.14em] text-teal">{{ c.title }}</span>
+        <span class="font-mono text-[13px] text-teal">{{ c.title }}</span>
         <span class="mt-1 block h-2.5 overflow-hidden rounded-full bg-line">
-          <span class="block h-full rounded-full bg-teal shadow-[0_0_12px_rgb(var(--gt-teal)/.7)] transition-[width] duration-700" :style="{ width: pct + '%' }"></span>
+          <span class="block h-full rounded-full bg-teal transition-[width] duration-700" :style="{ width: pct + '%' }"></span>
         </span>
         <span class="flex flex-wrap justify-between gap-2 font-mono text-[12px] text-muted">
           <span>{{ c.into.toLocaleString('es') }} / {{ c.need.toLocaleString('es') }} XP al nivel {{ c.level + 1 }}</span>
@@ -71,10 +72,10 @@ const totalStars = computed(() => c.value.branches.reduce((s, b) => s + b.stars,
       </div>
       <div class="relative flex flex-none flex-row gap-3 sm:flex-col">
         <span class="flex items-center gap-2 rounded-xl border border-line bg-bg px-3 py-2 font-mono text-[13px]">
-          <IconFlame :size="18" class="text-gold" /> {{ c.streak }} {{ c.streak === 1 ? 'día' : 'días' }} de racha
+          <IconFlame :size="18" class="text-teal" /> {{ c.streak }} {{ c.streak === 1 ? 'día' : 'días' }} de racha
         </span>
         <span class="flex items-center gap-2 rounded-xl border border-line bg-bg px-3 py-2 font-mono text-[13px]">
-          <span class="text-gold">★</span> {{ totalStars }} / {{ c.branches.length * 3 }} estrellas
+          <span class="text-teal">★</span> {{ totalStars }} / {{ c.branches.length * 3 }} estrellas
         </span>
       </div>
     </section>
@@ -91,7 +92,7 @@ const totalStars = computed(() => c.value.branches.reduce((s, b) => s + b.stars,
     <!-- Árbol de habilidades -->
     <section class="flex flex-col gap-4">
       <div class="flex flex-col gap-1">
-        <span class="eyebrow">// árbol de habilidades</span>
+        <span class="eyebrow">árbol de habilidades</span>
         <h2 class="text-2xl font-bold">Lo que estás aprendiendo a hacer</h2>
         <p class="text-[15px] text-muted">
           Cada nivel de la especialización es una rama. ★ al leer la mitad de sus libros, ★★ al terminarlos todos y ★★★ al cumplir además {{ MISSIONS_FOR_MASTERY }} misiones de la rama.
@@ -114,7 +115,7 @@ const totalStars = computed(() => c.value.branches.reduce((s, b) => s + b.stars,
               <span class="font-mono text-[11px] text-muted">{{ b.booksDone }}/{{ b.booksTotal }} libros · {{ Math.min(b.missions, MISSIONS_FOR_MASTERY) }}/{{ MISSIONS_FOR_MASTERY }} misiones</span>
             </div>
             <span class="flex-none text-[18px] tracking-[2px]" :aria-label="`${b.stars} de 3 estrellas`">
-              <span v-for="i in 3" :key="i" :class="i <= b.stars ? 'text-gold drop-shadow-[0_0_6px_rgba(251,191,36,.6)]' : 'text-line'">★</span>
+              <span v-for="i in 3" :key="i" :class="i <= b.stars ? 'text-teal' : 'text-line'">★</span>
             </span>
           </div>
           <ul class="flex flex-col gap-1.5 border-t border-line pt-3">
@@ -130,7 +131,7 @@ const totalStars = computed(() => c.value.branches.reduce((s, b) => s + b.stars,
     <!-- Misiones -->
     <section class="flex flex-col gap-4">
       <div class="flex flex-col gap-1">
-        <span class="eyebrow">// bitácora de misiones</span>
+        <span class="eyebrow">bitácora de misiones</span>
         <h2 class="text-2xl font-bold">Lo que ya aplicaste</h2>
       </div>
       <div v-if="recent.length" class="flex flex-col gap-2">
@@ -149,7 +150,7 @@ const totalStars = computed(() => c.value.branches.reduce((s, b) => s + b.stars,
         </RouterLink>
       </div>
       <p v-else class="card text-[15px] text-muted">
-        Aún no hay misiones. Al leer un capítulo, cada idea trae una caja «Misión · En tu vida»: cuando la pongas en práctica en tu trabajo, pulsa «La apliqué».
+        Aún no hay misiones. Al leer un capítulo, cada idea trae una caja «Acción: en tu vida»: cuando la pongas en práctica en tu trabajo, pulsa «La apliqué».
       </p>
     </section>
   </div>

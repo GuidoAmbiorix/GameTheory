@@ -85,7 +85,7 @@ const ending = computed(() => {
         <li>Tranque: gana la pareja con menos puntos y suma todo. Si empatan, nadie suma.</li>
       </ul>
       <p class="text-[15px]">Gana la primera pareja que llega a <b class="text-teal">{{ goal }}</b>.</p>
-      <label class="flex items-center gap-2 text-[15px]"><input v-model="coach" type="checkbox" class="accent-[#a3e635]" /> Entrenador COMPA en cada turno</label>
+      <label class="flex items-center gap-2 text-[15px]"><input v-model="coach" type="checkbox" class="accent-[#d6a864]" /> Entrenador COMPA en cada turno</label>
       <div class="flex flex-wrap gap-2"><button class="btn-primary" @click="start">Repartir</button><RouterLink to="/juegos/domino/escuela" class="btn-ghost">Aprender desde cero</RouterLink></div>
     </div>
     <template v-else>

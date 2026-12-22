@@ -3,22 +3,24 @@ import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import {
   IconHome, IconRoute, IconBooks, IconBulb, IconPencil, IconNotes, IconSearch, IconLock,
-  IconUserBolt, IconDeviceGamepad2, IconPuzzle, IconDots, IconX, IconChessKnight,
+  IconUserBolt, IconPuzzle, IconDots, IconX, IconArmchair, IconUsersGroup,
 } from '@tabler/icons-vue'
 import { useLayoutStore } from '@/stores/layout'
-import { useLockStore } from '@/stores/lock'
+import { useMemberStore } from '@/stores/member'
 import PlayerChip from '@/modules/rpg/components/PlayerChip.vue'
 import RpgToasts from '@/modules/rpg/components/RpgToasts.vue'
+import SealMark from '@/modules/shared/components/SealMark.vue'
 import { useSyncStore } from '@/stores/sync'
 
 const layout = useLayoutStore()
-const lock = useLockStore()
+const member = useMemberStore()
 const route = useRoute()
 const router = useRouter()
 const q = ref('')
 
 const nav = [
   { to: '/', label: 'Inicio', icon: IconHome },
+  { to: '/mesa', label: 'La mesa', icon: IconUsersGroup },
   { to: '/especializacion', label: 'Especialización', short: 'Ruta', icon: IconRoute },
   { to: '/biblioteca', label: 'Biblioteca', icon: IconBooks },
   { to: '/personaje', label: 'Personaje', icon: IconUserBolt },
@@ -26,7 +28,7 @@ const nav = [
   { to: '/conceptos', label: 'Conceptos', icon: IconBulb },
   { to: '/ejercicios', label: 'Ejercicios', icon: IconPencil },
   { to: '/notas', label: 'Notas y marcadores', short: 'Notas', icon: IconNotes },
-  { to: '/partida', label: 'Partida', icon: IconDeviceGamepad2 },
+  { to: '/partida', label: 'Mi silla', icon: IconArmchair },
 ]
 const tabs = nav.filter((n) => ['/', '/biblioteca', '/juegos', '/personaje'].includes(n.to))
 const more = nav.filter((n) => !tabs.includes(n))
@@ -42,10 +44,10 @@ watch(() => route.fullPath, () => (layout.sidebarOpen = false))
 const sync = useSyncStore()
 onMounted(() => sync.start())
 const link = computed(() =>
-  sync.status === 'off' ? { text: 'PARTIDA LOCAL', dot: 'bg-muted' }
-  : sync.status === 'error' ? { text: 'SIN SINCRONIZAR', dot: 'bg-red' }
-  : sync.status === 'offline' ? { text: 'SIN CONEXIÓN', dot: 'bg-gold' }
-  : { text: 'CONECTADO', dot: 'bg-teal shadow-[0_0_10px_rgb(var(--gt-teal))]' })
+  sync.status === 'off' ? { text: 'Progreso solo en este dispositivo', dot: 'bg-muted' }
+  : sync.status === 'error' ? { text: 'Sin sincronizar', dot: 'bg-red' }
+  : sync.status === 'offline' ? { text: 'Sin conexión', dot: 'bg-gold' }
+  : { text: 'Progreso sincronizado', dot: 'bg-teal' })
 </script>
 
 <template>
@@ -53,11 +55,11 @@ const link = computed(() =>
     <!-- Barra lateral (escritorio) -->
     <aside class="sticky top-0 hidden h-screen w-60 flex-none flex-col gap-6 overflow-y-auto border-r border-line bg-bg/80 p-5 backdrop-blur lg:flex">
       <RouterLink to="/" class="flex items-center gap-2.5">
-        <span class="grid h-9 w-9 place-items-center rounded-lg border border-teal/50 bg-teal-soft text-teal"><IconChessKnight :size="20" /></span>
-        <span class="font-display text-[18px] font-bold leading-none">Game <span class="text-teal">Theory</span></span>
+        <SealMark :size="38" simple class="flex-none text-teal" />
+        <span class="font-display text-[19px] font-medium leading-[1.1]">Una guía para la acción</span>
       </RouterLink>
-      <RouterLink to="/partida" class="flex items-center gap-2 font-mono text-[11px] text-teal hover:underline">
-        <span class="h-2 w-2 rounded-full" :class="link.dot"></span> JUGADOR 1 · {{ link.text }}
+      <RouterLink to="/partida" class="flex items-center gap-2 text-[13.5px] text-muted hover:text-ink">
+        <span class="h-2 w-2 rounded-full" :class="link.dot"></span> {{ link.text }}
       </RouterLink>
       <PlayerChip />
       <nav class="flex flex-col gap-0.5" aria-label="Principal">
@@ -66,23 +68,23 @@ const link = computed(() =>
           :key="item.to"
           :to="item.to"
           class="flex items-center gap-3 rounded-lg border px-3 py-2 text-[15px] font-medium transition"
-          :class="isActive(item.to) ? 'border-teal/40 bg-teal-soft text-teal' : 'border-transparent text-muted hover:text-ink'"
+          :class="isActive(item.to) ? 'border-transparent bg-teal-soft text-teal' : 'border-transparent text-muted hover:text-ink'"
         >
           <component :is="item.icon" :size="19" stroke-width="1.8" />
           {{ item.label }}
         </RouterLink>
       </nav>
-      <button class="btn-ghost mt-auto justify-center" @click="lock.lock()"><IconLock :size="18" /> Bloquear</button>
+      <button class="btn-ghost mt-auto justify-center" @click="member.leave()"><IconLock :size="18" /> Salir</button>
     </aside>
 
     <div class="flex min-w-0 flex-1 flex-col">
       <header class="sticky top-0 z-20 flex items-center gap-3 border-b border-line bg-bg/85 px-4 py-2.5 pt-[max(0.625rem,env(safe-area-inset-top))] backdrop-blur sm:px-5">
-        <RouterLink to="/" class="grid h-9 w-9 flex-none place-items-center rounded-lg border border-teal/50 bg-teal-soft text-teal lg:hidden" aria-label="Inicio">
-          <IconChessKnight :size="20" />
+        <RouterLink to="/" class="flex-none text-teal lg:hidden" aria-label="Inicio">
+          <SealMark :size="36" simple />
         </RouterLink>
         <form class="relative w-full max-w-lg" role="search" @submit.prevent="search">
           <IconSearch :size="17" class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted" />
-          <input id="global-search" v-model="q" type="search" class="field py-1.5 pl-9 font-mono text-[14px]" placeholder="> buscar conceptos, ideas…" aria-label="Buscar" />
+          <input id="global-search" v-model="q" type="search" class="field py-1.5 pl-9 font-mono text-[14px]" placeholder="Buscar conceptos, ideas…" aria-label="Buscar" />
         </form>
         <PlayerChip compact class="ml-auto lg:hidden" />
       </header>
@@ -99,13 +101,13 @@ const link = computed(() =>
         v-for="item in tabs"
         :key="item.to"
         :to="item.to"
-        class="flex flex-col items-center gap-0.5 py-2 font-mono text-[10.5px]"
+        class="flex flex-col items-center gap-0.5 py-2 text-[12px]"
         :class="isActive(item.to) ? 'text-teal' : 'text-muted'"
       >
         <component :is="item.icon" :size="22" stroke-width="1.8" />
         {{ item.short ?? item.label }}
       </RouterLink>
-      <button class="flex flex-col items-center gap-0.5 py-2 font-mono text-[10.5px]" :class="moreActive ? 'text-teal' : 'text-muted'" @click="layout.sidebarOpen = true">
+      <button class="flex flex-col items-center gap-0.5 py-2 text-[12px]" :class="moreActive ? 'text-teal' : 'text-muted'" @click="layout.sidebarOpen = true">
         <IconDots :size="22" stroke-width="1.8" /> Más
       </button>
     </nav>
@@ -119,7 +121,7 @@ const link = computed(() =>
       aria-label="Más secciones"
     >
       <div class="mb-2 flex items-center justify-between">
-        <span class="eyebrow">// menú</span>
+        <span class="eyebrow">Más secciones</span>
         <button aria-label="Cerrar" @click="layout.sidebarOpen = false"><IconX :size="22" /></button>
       </div>
       <RouterLink
@@ -131,7 +133,7 @@ const link = computed(() =>
       >
         <component :is="item.icon" :size="20" stroke-width="1.8" /> {{ item.label }}
       </RouterLink>
-      <button class="flex items-center gap-3 rounded-lg px-3 py-2.5 font-medium text-red" @click="lock.lock()"><IconLock :size="20" /> Bloquear</button>
+      <button class="flex items-center gap-3 rounded-lg px-3 py-2.5 font-medium text-red" @click="member.leave()"><IconLock :size="20" /> Salir</button>
     </div>
   </div>
 </template>

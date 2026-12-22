@@ -40,7 +40,7 @@ function next() {
       <button class="btn-primary self-start" :disabled="!!step.ask && picked === null" @click="next">Seguir</button>
     </template>
     <template v-else>
-      <span class="eyebrow">// lo que te llevas</span>
+      <span class="eyebrow">lo que te llevas</span>
       <p class="text-[17px]">{{ lesson.takeaway }}</p>
       <button class="btn-primary self-start" @click="$emit('practice')">Practicar</button>
     </template>

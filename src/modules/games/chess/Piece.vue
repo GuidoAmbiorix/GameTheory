@@ -14,7 +14,7 @@ const MARK: Record<string, string> = { b: 'M22.5 13.500v7M19 17h7', n: 'M20.3 14
 </script>
 
 <template>
-  <svg viewBox="0 0 45 45" :fill="white ? '#fbf8ee' : '#25302b'" :stroke="white ? '#1c2420' : '#d9e3d4'" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+  <svg viewBox="0 0 45 45" :fill="white ? '#fbf8ee' : '#241a15'" :stroke="white ? '#241a15' : '#ead9bd'" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
     <path :d="SHAPE[type]" /><path :d="BASE" /><path v-if="MARK[type]" :d="MARK[type]" fill="none" :stroke-width="type === 'n' ? 2.8 : 1.6" />
   </svg>
 </template>

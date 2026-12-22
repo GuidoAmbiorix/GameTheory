@@ -53,7 +53,7 @@ function play(m: NimMove) {
   <div class="flex flex-col gap-4">
     <div v-if="!state" class="card flex flex-col gap-3 !p-5">
       <p class="text-[15px] text-muted">Siempre hay una forma de ganar, empieces tú o la máquina. Quien quita la última ficha gana. Antes de cada jugada, calcula la suma nim.</p>
-      <label class="flex items-center gap-2 text-[15px]"><input v-model="youFirst" type="checkbox" class="accent-[#a3e635]" /> Empiezo yo</label>
+      <label class="flex items-center gap-2 text-[15px]"><input v-model="youFirst" type="checkbox" class="accent-[#d6a864]" /> Empiezo yo</label>
       <GameCoach v-model="coach" game="nim" setup />
       <button class="btn-primary self-start" @click="start">Repartir</button>
     </div>
@@ -62,7 +62,7 @@ function play(m: NimMove) {
         <NimBoard :state="state" :interactive="!over && !thinking && state.turn === me" :names="me === 0 ? ['Tú', 'Máquina'] : ['Máquina', 'Tú']" @move="play" />
       </div>
       <GameCoach v-if="!over" v-model="coach" game="nim" :coaching="coaching" />
-      <p v-if="thinking" class="font-mono text-[13px] text-teal">&gt; la máquina calcula…</p>
+      <p v-if="thinking" class="font-mono text-[13px] text-teal">la máquina calcula…</p>
       <div v-if="over" class="panel-hl flex flex-wrap items-center gap-3 p-4">
         <span class="text-lg font-bold">{{ over === 'win' ? '¡Ganaste!' : 'Ganó la máquina' }}</span>
         <span class="text-[14px] text-muted">{{ over === 'win' ? 'Llevaste a la máquina a posiciones P.' : 'Revisa con «ver binario» en qué turno pudiste dejar la suma en 0.' }}</span>

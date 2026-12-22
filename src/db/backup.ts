@@ -31,7 +31,7 @@ function isBackup(x: unknown): x is UserBackup {
  * `merge` conserva lo actual y agrega lo del archivo (las notas y marcadores entran como nuevos).
  */
 export async function importUserData(db: GTDatabase, data: unknown, mode: 'merge' | 'replace') {
-  if (!isBackup(data)) throw new Error('El archivo no es un respaldo de Game Theory.')
+  if (!isBackup(data)) throw new Error('El archivo no es un respaldo de esta app.')
   const strip = <T extends { id?: number }>(rows: T[]) => rows.map(({ id: _id, ...rest }) => rest as T)
   await db.transaction('rw', [db.progress, db.notes, db.bookmarks], async () => {
     if (mode === 'replace') {

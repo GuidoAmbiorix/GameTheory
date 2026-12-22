@@ -78,7 +78,7 @@ function move(name: string) {
         <HexBoard :state="state" :last="last" :interactive="!over && !thinking && state.turn === color" @move="move" />
       </div>
       <GameCoach v-if="!over" v-model="coach" game="hex" :coaching="coaching" />
-      <p v-if="thinking" class="font-mono text-[13px] text-teal">&gt; la máquina simula partidas…</p>
+      <p v-if="thinking" class="font-mono text-[13px] text-teal">la máquina simula partidas…</p>
       <div v-if="over" class="panel-hl flex flex-wrap items-center gap-3 p-4">
         <span class="text-lg font-bold">{{ over === 'win' ? '¡Conectaste!' : 'Conectó la máquina' }}</span>
         <button class="btn-primary ml-auto" @click="state = null">Otra partida</button>

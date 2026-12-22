@@ -1,0 +1,683 @@
+{
+ "slug": "rulebook-for-arguments",
+ "title": "A Rulebook for Arguments",
+ "titleEs": "Las claves de la argumentación",
+ "author": "Anthony Weston",
+ "year": 1986,
+ "level": 14,
+ "order": 40,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas; sigue el orden de las ediciones recientes y puede faltar algún detalle.",
+ "intro": "Un manual breve para construir y revisar argumentos. Cada parte da reglas prácticas para un tipo de razonamiento: ejemplos, analogías, fuentes, causas y deducciones.",
+ "whyItMatters": "Discutir bien no es ganar, es averiguar qué opinión se sostiene mejor. Estas reglas sirven igual para una propuesta técnica, un correo delicado o una noticia dudosa.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Argumentos cortos: reglas generales",
+   "lede": "Antes de estudiar tipos de argumento conviene dominar lo básico: distinguir premisas de conclusión, partir de razones fiables y escribir con términos claros y constantes.",
+   "centralIdea": "Un argumento da razones para una conclusión; primero aclara cuál es cada una y luego preséntalas en orden natural.",
+   "simple": [
+    "«Porque sí» no es un argumento. «Conviene salir ya, porque a las cinco se forma tapón» sí: hay una conclusión y una razón."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Identifica premisas y conclusión",
+     "simple": "Pregúntate qué intentas demostrar y con qué. Muchas discusiones se enredan porque nadie ha dicho qué defiende.",
+     "lesson": "Sin conclusión clara no hay nada que apoyar.",
+     "life": "Escribe tu propuesta como «Debemos X porque A y B». Si no te sale, aún no la tienes."
+    },
+    {
+     "title": "Orden natural",
+     "simple": "Pon la conclusión al principio y después las razones, o las razones en cadena hasta la conclusión. No las mezcles.",
+     "lesson": "El lector no debe reconstruir tu razonamiento.",
+     "life": "En un documento de diseño, la decisión va en el primer párrafo; las razones, una por apartado."
+    },
+    {
+     "title": "Parte de premisas fiables",
+     "simple": "Un razonamiento impecable sobre una premisa falsa no vale. Si una razón es dudosa, apóyala o déjala.",
+     "lesson": "La cadena vale lo que su primer eslabón.",
+     "life": "Subraya la premisa más débil de tu plan y busca un dato que la confirme antes de presentarlo."
+    },
+    {
+     "title": "Concreto y sin carga",
+     "simple": "Las palabras generales y las cargadas de emoción sustituyen a las razones. Describe la postura contraria de forma que su dueño la acepte.",
+     "lesson": "Si tu adjetivo hace el trabajo, falta la razón.",
+     "life": "Cambia «ese código es un desastre» por «esa función tiene cuatro responsabilidades y ninguna prueba»."
+    },
+    {
+     "title": "Términos constantes",
+     "simple": "Cambiar de palabra para nombrar lo mismo, o usar una palabra en dos sentidos, rompe la conexión entre las razones.",
+     "lesson": "Una idea, un término.",
+     "life": "Acuerda qué significa «terminado» antes de discutir si algo está terminado."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pide la conclusión",
+     "text": "Cuando un debate se alargue, pregunta: «¿Qué decisión concreta propone cada uno?»."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Razones, no volumen",
+     "text": "Hablar más fuerte no añade premisas."
+    },
+    {
+     "title": "Di primero qué defiendes",
+     "text": "Luego, por qué."
+    }
+   ],
+   "keyTerms": [
+    "argumento",
+    "premisa",
+    "conclusion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Generalizar a partir de ejemplos",
+   "lede": "Casi todo lo que creemos sobre grupos viene de casos. El capítulo da las comprobaciones mínimas para pasar de unos casos a una regla.",
+   "centralIdea": "Una generalización necesita varios ejemplos, representativos y con datos de fondo, y debe sobrevivir a los contraejemplos.",
+   "simple": [
+    "Que tu tío fumara hasta los noventa no dice nada sobre el tabaco. Es un caso, no una regla."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Más de un ejemplo",
+     "simple": "Un caso puede ilustrar, no demostrar. Cuántos hacen falta depende del tamaño y la variedad del grupo.",
+     "lesson": "Un ejemplo abre la pregunta; no la cierra.",
+     "life": "Antes de decir «los clientes odian la función», cuenta cuántos se quejaron y de cuántos.",
+     "crossRef": "Es la ley de los pequeños números de Kahneman."
+    },
+    {
+     "title": "Ejemplos representativos",
+     "simple": "Una muestra grande pero sesgada engaña con más seguridad. Pregunta quién quedó fuera.",
+     "lesson": "Importa cómo se eligió, no solo cuántos son.",
+     "life": "Tu encuesta la contestan quienes usan la app. Falta preguntar a quienes la dejaron."
+    },
+    {
+     "title": "La tasa de fondo",
+     "simple": "Un número suelto no dice si es mucho o poco. Hace falta la frecuencia normal o el total.",
+     "lesson": "Pregunta siempre: «¿comparado con qué?».",
+     "life": "«Diez fallos tras el cambio» solo significa algo si sabes cuántos había antes."
+    },
+    {
+     "title": "Mirar las estadísticas con calma",
+     "simple": "Un porcentaje exacto puede salir de una muestra mínima o de una definición discutible. La precisión no es fiabilidad.",
+     "lesson": "Averigua de dónde sale el número.",
+     "life": "Ante «productividad +37 %», pide la definición de productividad."
+    },
+    {
+     "title": "Buscar contraejemplos",
+     "simple": "Intenta refutar tu propia regla. Si aparece un caso contrario, ajusta la afirmación: «muchos» en lugar de «todos», o añade una condición.",
+     "lesson": "Una regla con límites es más fuerte.",
+     "life": "Antes de proponer una norma general, busca el proyecto en que habría hecho daño.",
+     "crossRef": "Es la misma disciplina del juego Regla oculta."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pide el denominador",
+     "text": "Convierte en costumbre preguntar «¿de cuántos?» ante cada cifra."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Un caso no es una regla",
+     "text": "Aunque sea muy vivo."
+    },
+    {
+     "title": "Busca lo que te contradice",
+     "text": "Es la prueba más barata."
+    }
+   ],
+   "keyTerms": [
+    "contraejemplo",
+    "argumento-inductivo",
+    "ley-de-los-pequenos-numeros"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Argumentar por analogía",
+   "lede": "En lugar de muchos ejemplos, la analogía usa uno muy parecido. Es útil y persuasiva, y por eso conviene revisar en qué se apoya.",
+   "centralIdea": "Una analogía prueba algo solo si los dos casos se parecen en lo que importa para la conclusión.",
+   "simple": [
+    "«Una empresa es como una familia». ¿En qué? A la familia no la despides por presupuesto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cómo funciona",
+     "simple": "Primero se afirma algo de un caso conocido. Después se afirma que el caso nuevo se le parece. La segunda premisa es la que suele fallar.",
+     "lesson": "Revisa el parecido, no solo el caso conocido.",
+     "life": "Si alguien dice «hagamos microservicios, a la empresa grande le funcionó», pregunta si comparten tamaño, equipo y tráfico."
+    },
+    {
+     "title": "Parecido relevante",
+     "simple": "Los dos casos no tienen que ser iguales; tienen que coincidir en los rasgos que producen el resultado.",
+     "lesson": "Las diferencias que no afectan al resultado no cuentan.",
+     "life": "Escribe la causa del éxito ajeno. Si esa causa no está en tu caso, la analogía cae."
+    },
+    {
+     "title": "Responder a una analogía",
+     "simple": "No basta con decir «no es lo mismo». Señala la diferencia concreta y explica por qué cambia la conclusión.",
+     "lesson": "Nombra la diferencia que importa.",
+     "life": "«Ellos podían parar un día para migrar; nosotros procesamos nóminas a diario»."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Analogía con límites",
+     "text": "Al usar una, di hasta dónde llega: «Se parece en esto y no en esto otro»."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Parecido no es igualdad",
+     "text": "Pregunta en qué se parecen."
+    },
+    {
+     "title": "Ilustrar no es probar",
+     "text": "Muchas analogías solo explican."
+    }
+   ],
+   "keyTerms": [
+    "argumento-por-analogia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Fuentes",
+   "lede": "Buena parte de lo que sabemos depende de otros. El capítulo enseña a apoyarse en ellos sin entregarles el juicio.",
+   "centralIdea": "Nadie comprueba todo por sí mismo; apóyate en fuentes citadas, informadas, imparciales y contrastadas.",
+   "simple": [
+    "Preguntarías por un dolor de muelas a un dentista, no a un cantante, por famoso que sea."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cita la fuente",
+     "simple": "Decir de dónde sale una afirmación permite comprobarla y te libra de cargar con ella.",
+     "lesson": "Una afirmación sin origen no se puede revisar.",
+     "life": "Enlaza el panel o la consulta junto a cada cifra de tu informe."
+    },
+    {
+     "title": "Busca fuentes informadas",
+     "simple": "La autoridad vale dentro de su campo. El cargo o la fama en otra cosa no la trasladan.",
+     "lesson": "Pregunta por qué esta persona sabría esto.",
+     "life": "Para estimar una migración, pregunta a quien hizo una parecida, no a quien tiene el cargo más alto."
+    },
+    {
+     "title": "Busca imparcialidad",
+     "simple": "Quien gana con una respuesta tiende a verla más clara. No significa que mienta; significa que necesitas otra voz.",
+     "lesson": "Pregunta quién se beneficia.",
+     "life": "Lee la comparativa del proveedor y busca otra escrita por quien dejó de usarlo.",
+     "crossRef": "Es información asimétrica: el vendedor sabe algo que tú no."
+    },
+    {
+     "title": "Contrasta",
+     "simple": "Si las fuentes competentes discrepan, no hay autoridad que cierre el tema: toca examinar las razones.",
+     "lesson": "El desacuerdo experto es un dato.",
+     "life": "Pide dos opiniones independientes antes de una decisión cara y compáralas por escrito."
+    },
+    {
+     "title": "Cuidado en la red",
+     "simple": "Cualquiera puede publicar con buen aspecto. Mira quién firma, con qué pruebas y si otros sitios fiables coinciden.",
+     "lesson": "El buen diseño no es evidencia.",
+     "life": "Antes de reenviar una noticia alarmante, busca su origen durante un minuto."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Fuentes a la vista",
+     "text": "Exige enlace para todo dato que cambie una decisión."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Fama no es saber",
+     "text": "Cada autoridad tiene su terreno."
+    },
+    {
+     "title": "Dos fuentes de verdad",
+     "text": "Que no hayan copiado una de otra."
+    }
+   ],
+   "keyTerms": [
+    "informacion-asimetrica",
+    "credibilidad",
+    "argumento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Argumentos sobre causas",
+   "lede": "Preguntar por la causa es preguntar qué cambiar. El capítulo muestra cómo pasar de una correlación a una explicación defendible.",
+   "centralIdea": "Que dos cosas ocurran juntas es una pista, no una prueba; hay que comparar explicaciones y elegir la más probable.",
+   "simple": [
+    "Los paraguas aparecen cuando hay charcos, pero no los producen. La lluvia causa ambos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Empieza por la correlación",
+     "simple": "Observa si al variar una cosa varía la otra, y compara grupos o momentos con y sin la posible causa.",
+     "lesson": "La correlación abre la investigación.",
+     "life": "Compara los errores de las semanas con despliegue y sin él antes de culpar al despliegue."
+    },
+    {
+     "title": "Explicaciones rivales",
+     "simple": "Puede ser azar, puede que la causa vaya al revés o que un tercer factor produzca ambas. Enuméralas siempre.",
+     "lesson": "Antes de creer una causa, escribe otras tres.",
+     "life": "¿Los equipos con más reuniones rinden menos, o tienen más reuniones porque van mal?"
+    },
+    {
+     "title": "Elegir la más probable",
+     "simple": "Prefiere la explicación que encaja con lo que ya sabes y que cuenta cómo una cosa lleva a la otra.",
+     "lesson": "Sin mecanismo, la causa está coja.",
+     "life": "Exige el paso intermedio: «El cambio vacía la caché, y por eso sube la carga»."
+    },
+    {
+     "title": "Causas complejas",
+     "simple": "Muchos sucesos tienen varias causas, y algunas se alimentan entre sí. Quedarse con una sola tranquiliza, pero puede llevar a un arreglo inútil.",
+     "lesson": "«La» causa suele ser «las» causas.",
+     "life": "En un análisis de incidente, busca al menos tres condiciones que tuvieron que coincidir.",
+     "crossRef": "Es el pensamiento en ciclos de Thinking in Systems."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cambia una sola cosa",
+     "text": "Si puedes experimentar, altera un factor y deja quieto el resto."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Juntos no es por culpa de",
+     "text": "Repite la frase ante cada gráfico."
+    },
+    {
+     "title": "Pide el mecanismo",
+     "text": "¿Cómo exactamente?"
+    }
+   ],
+   "keyTerms": [
+    "correlacion-y-causa",
+    "pensamiento-sistemico",
+    "ciclo-de-refuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Argumentos deductivos",
+   "lede": "Hay formas de razonar que nunca fallan si se parte de verdades. El capítulo presenta las más comunes y las imitaciones que engañan.",
+   "centralIdea": "En una deducción bien formada, aceptar las premisas obliga a aceptar la conclusión.",
+   "simple": [
+    "Si todos los que entran pagan, y Ana entró, Ana pagó. Para negarlo tendrías que negar una de las dos primeras."
+   ],
+   "rules": [
+    {
+     "label": "Afirmar la condición",
+     "text": "Si P, entonces Q. P. Por tanto, Q."
+    },
+    {
+     "label": "Negar la consecuencia",
+     "text": "Si P, entonces Q. No Q. Por tanto, no P."
+    },
+    {
+     "label": "Cadena",
+     "text": "Si P, entonces Q. Si Q, entonces R. Por tanto, si P, entonces R."
+    },
+    {
+     "label": "Descarte",
+     "text": "P o Q. No P. Por tanto, Q.",
+     "note": "Solo funciona si no hay más opciones."
+    },
+    {
+     "label": "Dilema",
+     "text": "P o Q. Si P, entonces R. Si Q, entonces S. Por tanto, R o S."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Las dos formas válidas del «si»",
+     "simple": "Con «si llueve, se moja la calle»: si llueve, está mojada; si no está mojada, no llovió. Esas dos direcciones son seguras.",
+     "lesson": "Una condición permite avanzar desde la causa o negar desde el efecto.",
+     "life": "«Si el certificado hubiera caducado, fallarían todas las peticiones. Algunas pasan. No es el certificado»."
+    },
+    {
+     "title": "Las dos imitaciones",
+     "simple": "De «la calle está mojada» no se sigue que llovió; de «no llovió» no se sigue que esté seca. Otra causa pudo mojarla.",
+     "lesson": "El efecto puede tener más de una causa.",
+     "life": "«Si hay fuga de memoria, el servicio se reinicia. Se reinició» no prueba la fuga."
+    },
+    {
+     "title": "Descartar opciones",
+     "simple": "Eliminar alternativas demuestra la que queda solo si la lista estaba completa.",
+     "lesson": "Antes de descartar, comprueba que están todas.",
+     "life": "Al buscar un fallo, escribe todas las capas posibles y añade «otra cosa» al final."
+    },
+    {
+     "title": "Reducción al absurdo",
+     "simple": "Supón lo contrario de lo que defiendes. Si te lleva a algo imposible, tu afirmación queda probada.",
+     "lesson": "Prueba la tesis opuesta hasta que se rompa.",
+     "life": "«Supongamos que basta una persona para la guardia. Entonces no podría dormir ni enfermar».",
+     "crossRef": "Las lecciones de Nim y Hex usan este tipo de prueba."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Separa forma y verdad",
+     "text": "Pregunta por separado: ¿se sigue la conclusión?, ¿son ciertas las premisas?"
+    }
+   ],
+   "morals": [
+    {
+     "title": "Válido no es verdadero",
+     "text": "La forma no arregla una premisa falsa."
+    },
+    {
+     "title": "Cuidado con el si al revés",
+     "text": "Es el error lógico más común."
+    }
+   ],
+   "keyTerms": [
+    "argumento-deductivo",
+    "premisa",
+    "falacia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Argumentos extensos",
+   "lede": "Cuando el asunto es serio, un párrafo no alcanza. El capítulo describe el trabajo previo a escribir: investigar, esquematizar y atacar la propia idea.",
+   "centralIdea": "Un argumento largo exige explorar el tema, defender cada premisa básica, considerar objeciones y comparar alternativas.",
+   "simple": [
+    "Primero camina todo el terreno. Después decide dónde construir."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Explora antes de elegir",
+     "simple": "Estudia las posturas en juego y sus razones antes de adoptar una. Si empiezas por la conclusión, solo buscarás lo que la confirma.",
+     "lesson": "Investiga para decidir, no para justificarte.",
+     "life": "Dedica la primera semana de una elección técnica a escribir el mejor caso de cada opción.",
+     "crossRef": "Evita el sesgo de confirmación."
+    },
+    {
+     "title": "Desarrolla la idea como argumento",
+     "simple": "Escribe el esquema de premisas y conclusión. Luego toma cada premisa discutible y conviértela en conclusión de otro argumento pequeño.",
+     "lesson": "Cada razón dudosa necesita sus propias razones.",
+     "life": "En tu documento, marca qué afirmaciones pediría justificar un compañero escéptico y añade su apoyo."
+    },
+    {
+     "title": "Busca objeciones",
+     "simple": "Pregunta qué diría un oponente inteligente y responde a eso. Si no puedes, cambia la idea.",
+     "lesson": "La objeción que callas es la que te harán.",
+     "life": "Nombra a alguien para atacar tu plan durante veinte minutos.",
+     "crossRef": "Es el equipo rojo de los libros de estrategia."
+    },
+    {
+     "title": "Compara alternativas",
+     "simple": "Mostrar que algo es bueno no basta: hay que mostrar que es mejor que otras opciones, incluida la de no hacer nada.",
+     "lesson": "Una propuesta se defiende frente a las demás.",
+     "life": "Incluye siempre la fila «dejarlo como está» en tu tabla de opciones."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Objeciones por escrito",
+     "text": "Añade a la plantilla de propuestas un apartado de objeciones y respuestas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Ataca tu propia idea",
+     "text": "Antes de que lo hagan otros."
+    },
+    {
+     "title": "Frente a qué",
+     "text": "Ninguna opción es buena sola."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-confirmacion",
+    "equipo-rojo",
+    "argumento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Ensayos argumentativos",
+   "lede": "Con el argumento listo falta exponerlo. El capítulo da una estructura simple y avisos sobre el tono.",
+   "centralIdea": "Escribir un ensayo es conducir al lector: plantea la pregunta, propone algo definido, defiéndelo y no prometas de más.",
+   "simple": [
+    "El lector no estaba en tu cabeza. Llévalo de la mano, paso por paso."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Entra rápido",
+     "simple": "Empieza con la cuestión y por qué importa. Los preámbulos generales gastan la atención del lector.",
+     "lesson": "La primera frase ya debe trabajar.",
+     "life": "Borra el primer párrafo de tu próximo correo largo y mira si falta algo."
+    },
+    {
+     "title": "Propuesta definida",
+     "simple": "«Hay que hacer algo» no se puede defender ni discutir. Di qué, quién y cuándo.",
+     "lesson": "Una propuesta vaga no recibe apoyo real.",
+     "life": "«Propongo congelar cambios los viernes desde el día 1, durante dos meses»."
+    },
+    {
+     "title": "Un argumento bien desarrollado",
+     "simple": "Más vale una razón completa que cinco apuntadas. Muchas razones flojas invitan a atacar la peor.",
+     "lesson": "Profundidad antes que cantidad.",
+     "life": "Elige tu mejor razón y dedícale la mitad del texto."
+    },
+    {
+     "title": "Objeciones y modestia",
+     "simple": "Presenta las objeciones con detalle y justicia. Al concluir, afirma solo lo que mostraste.",
+     "lesson": "Reconocer límites da credibilidad.",
+     "life": "Cierra con «esto resuelve A; B queda pendiente»."
+    },
+    {
+     "title": "Pide opinión y reescribe",
+     "simple": "Lo que es claro para quien escribe puede no serlo para quien lee. Un lector externo encuentra los huecos.",
+     "lesson": "El primer borrador es para ti; el segundo, para ellos.",
+     "life": "Deja reposar el documento una noche y léelo en voz alta."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Un ejemplo de casa",
+     "text": "Guarda un documento bien argumentado como modelo para el equipo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Define la propuesta",
+     "text": "Si nadie puede oponerse, no dijiste nada."
+    },
+    {
+     "title": "No prometas de más",
+     "text": "La exageración cuesta la confianza."
+    }
+   ],
+   "keyTerms": [
+    "argumento",
+    "conclusion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Argumentos orales",
+   "lede": "Las mismas razones necesitan otra forma cuando se dicen en voz alta. El capítulo adapta las reglas a presentaciones y charlas.",
+   "centralIdea": "Al hablar, el oyente no puede volver atrás; ayúdalo con respeto, estructura visible y un cierre claro.",
+   "simple": [
+    "Leyendo puedes regresar una línea. Escuchando, lo que se fue, se fue."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Pide que te escuchen",
+     "simple": "La atención se gana mostrando respeto y conectando con lo que preocupa a quienes te oyen.",
+     "lesson": "Empieza donde están ellos.",
+     "life": "Abre con el problema que el público mencionó, no con tu solución."
+    },
+    {
+     "title": "Hazte presente",
+     "simple": "Hablar es un encuentro entre personas. Mirar, responder y hablar en vez de leer aprovecha lo que un documento no da.",
+     "lesson": "Si vas a leer, manda el texto.",
+     "life": "Reduce tus notas a cinco palabras por punto."
+    },
+    {
+     "title": "Señala el camino",
+     "simple": "Anuncia la estructura, marca los cambios y resume. La repetición que sobra en un escrito ayuda en una charla.",
+     "lesson": "Di dónde estás en cada momento.",
+     "life": "«Son tres razones. La primera…». «Con eso termina la primera»."
+    },
+    {
+     "title": "Ofrece algo positivo",
+     "simple": "Un público que solo oye problemas se va paralizado. Da una acción posible.",
+     "lesson": "Termina con un paso, no con un lamento.",
+     "life": "Cierra diciendo qué pueden hacer antes del viernes."
+    },
+    {
+     "title": "Acaba con fuerza",
+     "simple": "El final se recuerda más. Prepáralo y no lo diluyas con «bueno, eso es todo».",
+     "lesson": "Escribe la última frase antes que la primera.",
+     "life": "Apréndete de memoria solo el cierre.",
+     "crossRef": "Es la regla del pico y el final de Kahneman."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Ensaya en voz alta",
+     "text": "Una vez con reloj y otra con una persona ajena al tema."
+    }
+   ],
+   "morals": [
+    {
+     "title": "El oído no retrocede",
+     "text": "Señaliza y repite."
+    },
+    {
+     "title": "Cierra con intención",
+     "text": "La última frase es tuya."
+    }
+   ],
+   "keyTerms": [
+    "argumento",
+    "regla-del-pico-y-el-final",
+    "escucha-activa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Debates y errores comunes",
+   "lede": "La última parte trata la conversación con quien discrepa y repasa los errores de razonamiento más frecuentes.",
+   "centralIdea": "Un debate público sirve cuando todos escuchan, critican razones y buscan mejorar la decisión; las falacias lo impiden.",
+   "simple": [
+    "Si solo esperas tu turno para hablar, no estás debatiendo. Estás haciendo fila."
+   ],
+   "rules": [
+    {
+     "label": "Contra la persona",
+     "text": "Atacar a quien habla en lugar de lo que dice."
+    },
+    {
+     "label": "Hombre de paja",
+     "text": "Refutar una versión deformada de la postura ajena."
+    },
+    {
+     "label": "Falso dilema",
+     "text": "Presentar dos opciones cuando hay más."
+    },
+    {
+     "label": "Petición de principio",
+     "text": "Dar por probado lo que se discute."
+    },
+    {
+     "label": "Después, luego por causa de",
+     "text": "Creer que lo que vino después fue causado por lo anterior."
+    },
+    {
+     "label": "Pregunta cargada",
+     "text": "Preguntar de modo que cualquier respuesta admita algo no probado."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Escucha y aprende",
+     "simple": "Entiende la postura contraria tan bien que su dueño diga «eso es». Solo entonces tu respuesta toca lo que importa.",
+     "lesson": "Primero repite; después responde.",
+     "life": "Antes de discrepar di «si te entiendo bien, te preocupa…» y espera el sí.",
+     "crossRef": "Es la escucha activa de Never Split the Difference."
+    },
+    {
+     "title": "Construye sobre lo del otro",
+     "simple": "En vez de demoler, toma lo que sirve y mejóralo. La crítica sola rara vez deja una solución.",
+     "lesson": "Trae una opción, no solo un no.",
+     "life": "Usa «sí, y para resolver el riesgo podríamos…»."
+    },
+    {
+     "title": "Reconoce falacias sin usarlas de garrote",
+     "simple": "Saber su nombre ayuda a encontrar el fallo, no a humillar. Explica qué paso falta.",
+     "lesson": "Señala el hueco, no la etiqueta.",
+     "life": "Cambia «eso es un hombre de paja» por «no propongo eliminar las revisiones, sino acortarlas»."
+    },
+    {
+     "title": "Define antes de discutir",
+     "simple": "Muchas disputas son sobre palabras. Acuerden un significado con casos claros de lo que entra y lo que no.",
+     "lesson": "Una definición compartida acorta el debate.",
+     "life": "Antes de discutir si alguien es «sénior», escribe tres conductas que lo muestren."
+    },
+    {
+     "title": "Deja la puerta abierta",
+     "simple": "Nadie cambia de opinión en público y de golpe. Retirarse con respeto permite que la idea trabaje después.",
+     "lesson": "No necesitas ganar hoy.",
+     "life": "Termina con «piénsalo y lo vemos el jueves».",
+     "crossRef": "En un juego repetido, la relación vale más que una ronda."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Reglas del debate",
+     "text": "Una persona a la vez, repetir antes de responder y criticar propuestas, no personas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Comprende antes de rebatir",
+     "text": "Hasta que el otro diga «eso es»."
+    },
+    {
+     "title": "Las etiquetas no convencen",
+     "text": "Las razones, sí."
+    }
+   ],
+   "keyTerms": [
+    "falacia",
+    "hombre-de-paja",
+    "falso-dilema",
+    "peticion-de-principio",
+    "principio-de-caridad",
+    "escucha-activa",
+    "juego-repetido"
+   ],
+   "exercises": []
+  }
+ ]
+}

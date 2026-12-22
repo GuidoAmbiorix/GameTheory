@@ -51,7 +51,7 @@ function onMission(idea: number, done: boolean) {
 <template>
   <article v-if="chapter && book" class="flex flex-col gap-4">
     <header class="flex flex-wrap items-center gap-x-3 gap-y-2">
-      <RouterLink :to="`/libro/${slug}`" class="eyebrow min-w-0 truncate hover:underline">// {{ book.title }} · {{ label(chapter.number) }}</RouterLink>
+      <RouterLink :to="`/libro/${slug}`" class="eyebrow min-w-0 truncate hover:underline">{{ book.title }} · {{ label(chapter.number) }}</RouterLink>
       <div class="ml-auto flex gap-2">
         <button class="btn-ghost !px-3 !py-1.5 text-[13px]" :class="isRead ? '!border-teal/60 !text-teal' : ''" :aria-pressed="isRead" @click="toggleRead(slug, n, !isRead)">
           <IconCircleCheckFilled v-if="isRead" :size="16" /><IconCircle v-else :size="16" />
@@ -89,24 +89,24 @@ function onMission(idea: number, done: boolean) {
     </nav>
 
     <details v-if="chapter.exercises.length" class="card group">
-      <summary class="cursor-pointer list-none font-bold"><span class="eyebrow mr-2">//</span>Ejercicios resueltos ({{ chapter.exercises.length }})</summary>
+      <summary class="cursor-pointer list-none font-bold">Ejercicios resueltos ({{ chapter.exercises.length }})</summary>
       <div class="mt-4 flex flex-col gap-4">
         <ExerciseItem v-for="(e, i) in chapter.exercises" :key="e.id" :exercise="e" :index="i" />
       </div>
     </details>
 
     <details class="card">
-      <summary class="cursor-pointer list-none font-bold"><span class="eyebrow mr-2">//</span>Tus notas del capítulo</summary>
+      <summary class="cursor-pointer list-none font-bold">Tus notas del capítulo</summary>
       <div class="mt-4"><ChapterNotes :book-slug="slug" :chapter="n" /></div>
     </details>
   </article>
-  <p v-else class="font-mono text-[13px] text-teal">&gt; abriendo el libro…</p>
+  <p v-else class="font-mono text-[13px] text-teal">abriendo el libro…</p>
 </template>
 
 <style scoped>
 .end-link {
   display: inline-block;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'Instrument Sans', sans-serif;
   font-size: 0.75em;
   font-weight: 700;
   padding: 0.6em 1em;

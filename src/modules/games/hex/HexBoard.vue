@@ -72,7 +72,7 @@ function click(i: number) {
         <path
           :d="hexPath(c.x, c.y)"
           :fill="fill(c.v, c.i)"
-          :stroke="last === c.i ? '#a3e635' : 'rgb(var(--gt-muted) / .45)'"
+          :stroke="last === c.i ? '#d6a864' : 'rgb(var(--gt-muted) / .45)'"
           :stroke-width="last === c.i ? 2.5 : 1.2"
           :class="interactive && c.v === 0 ? 'cursor-pointer' : ''"
           @mouseenter="hover = c.i"

@@ -10,9 +10,9 @@ const store = useCharacterStore()
       <div
         v-for="t in store.toasts"
         :key="t.id"
-        class="pointer-events-auto flex w-full max-w-sm flex-col rounded-xl border border-teal/60 bg-surface/95 px-4 py-3 shadow-[0_0_30px_rgba(163,230,53,.25)] backdrop-blur"
+        class="pointer-events-auto flex w-full max-w-sm flex-col rounded-xl border border-teal/60 bg-surface/95 px-4 py-3 backdrop-blur"
       >
-        <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-teal">// logro desbloqueado</span>
+        <span class="font-mono text-[11px]  text-teal">logro desbloqueado</span>
         <span class="text-[17px] font-bold">{{ t.title }}</span>
         <span class="text-[14px] text-muted">{{ t.text }}</span>
       </div>

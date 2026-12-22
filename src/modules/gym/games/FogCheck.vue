@@ -97,7 +97,7 @@ const FOG = ['Muy claro', 'Claro', 'Normal', 'Nublado', 'Muy nublado']
   <div class="flex flex-col gap-4">
     <div v-if="phase === 'form'" class="card flex flex-col gap-4 !p-5">
       <p v-if="aborted" class="rounded-xl bg-gold-soft p-3 text-[15px]">La prueba se anuló porque saliste de la pestaña. Repítela sin interrupciones.</p>
-      <label class="flex flex-wrap items-center gap-3"><span class="w-full font-bold sm:w-auto">Horas dormidas anoche</span><input v-model.number="sleep" type="range" min="0" max="12" step="0.5" class="min-w-0 flex-1 accent-[#a3e635]" /><b class="w-14 text-right font-mono text-teal">{{ String(sleep).replace('.', ',') }} h</b></label>
+      <label class="flex flex-wrap items-center gap-3"><span class="w-full font-bold sm:w-auto">Horas dormidas anoche</span><input v-model.number="sleep" type="range" min="0" max="12" step="0.5" class="min-w-0 flex-1 accent-[#d6a864]" /><b class="w-14 text-right font-mono text-teal">{{ String(sleep).replace('.', ',') }} h</b></label>
       <div class="flex flex-col gap-2"><span class="font-bold">¿Cómo sientes la mente ahora?</span>
         <div class="flex flex-wrap gap-2"><button v-for="(f, k) in FOG" :key="f" class="btn-ghost !py-1.5 text-[14px]" :class="fog === k + 1 ? '!border-teal !bg-teal-soft !text-teal' : ''" :aria-pressed="fog === k + 1" @click="fog = k + 1">{{ f }}</button></div></div>
       <div class="flex flex-col gap-2"><span class="font-bold">¿Hiciste ejercicio en las últimas 24 horas?</span>

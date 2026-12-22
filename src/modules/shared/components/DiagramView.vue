@@ -63,7 +63,7 @@ const outcomeClass = { win: 'bg-teal-soft', lose: 'bg-red-soft', risk: 'bg-gold-
       <table class="w-full border-collapse text-[14px] sm:text-[15px]">
         <thead>
           <tr>
-            <th v-for="h in diagram.headers" :key="h" class="border-b border-line bg-bg px-2.5 py-2 text-left font-mono sm:px-3.5 sm:py-2.5 text-[12px] font-semibold uppercase tracking-wide text-muted">{{ h }}</th>
+            <th v-for="h in diagram.headers" :key="h" class="border-b border-line bg-bg px-2.5 py-2 text-left font-mono sm:px-3.5 sm:py-2.5 text-[12px] font-semibold  tracking-wide text-muted">{{ h }}</th>
           </tr>
         </thead>
         <tbody>

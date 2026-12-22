@@ -84,7 +84,7 @@ function end() {
 <template>
   <div class="card flex flex-col items-center gap-4 !p-5">
     <div v-if="phase === 'intro'" class="flex flex-col gap-3 self-stretch">
-      <p>Mira la cruz. Aparece un destello con una <b>pieza en el centro</b> (caballo o torre) y un <b class="text-gold">círculo dorado</b> en el borde. Di qué pieza era y dónde estaba el círculo.</p>
+      <p>Mira la cruz. Aparece un destello con una <b>pieza en el centro</b> (caballo o torre) y un <b class="text-[#f2c14e]">círculo dorado</b> en el borde. Di qué pieza era y dónde estaba el círculo.</p>
       <p class="text-[14px] text-muted">24 destellos. Dos aciertos seguidos los hacen más breves; un fallo, más largos. Meta: {{ goal }} ms o menos. Si los destellos te molestan o tienes epilepsia fotosensible, no uses este ejercicio.</p>
       <button class="btn-primary self-start" @click="start">Empezar</button>
     </div>
@@ -100,7 +100,7 @@ function end() {
         <template v-if="phase === 'show'">
           <span class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-ink"><component :is="center ? IconChessRookFilled : IconChessKnightFilled" :size="40" /></span>
           <span v-for="i in noise" :key="i" class="absolute h-6 w-6 -translate-x-1/2 -translate-y-1/2 rotate-45 border-2 border-muted" :style="spots[i]"></span>
-          <span class="absolute h-7 w-7 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold" :style="spots[16 + target]"></span>
+          <span class="absolute h-7 w-7 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#f2c14e]" :style="spots[16 + target]"></span>
         </template>
         <span v-if="phase === 'mask'" class="mask absolute inset-0"></span>
         <div v-if="phase === 'center'" class="absolute inset-0 flex flex-col items-center justify-center gap-3">

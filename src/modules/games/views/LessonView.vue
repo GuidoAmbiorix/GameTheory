@@ -17,7 +17,7 @@ const next = computed(() => {
 <template>
   <div v-if="def && lesson" class="flex flex-col gap-4">
     <header class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-      <RouterLink :to="`/juegos/${def.id}`" class="eyebrow hover:underline">// {{ def.name }}</RouterLink>
+      <RouterLink :to="`/juegos/${def.id}`" class="eyebrow hover:underline">{{ def.name }}</RouterLink>
       <h1 class="w-full text-[clamp(22px,4vw,32px)] font-bold">{{ lesson.title }}</h1>
     </header>
     <LessonPlayer :key="lesson.id" :def="def" :lesson="lesson" />
@@ -27,5 +27,5 @@ const next = computed(() => {
       <RouterLink v-else :to="`/juegos/${def.id}/jugar/1`" class="btn-primary text-[14px]">Jugar contra la máquina →</RouterLink>
     </div>
   </div>
-  <p v-else class="font-mono text-[13px] text-teal">&gt; cargando lección…</p>
+  <p v-else class="font-mono text-[13px] text-teal">cargando lección…</p>
 </template>

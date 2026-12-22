@@ -15,10 +15,12 @@ export default {
         violet: { DEFAULT: 'rgb(var(--gt-violet) / <alpha-value>)', soft: 'rgb(var(--gt-violet-soft) / <alpha-value>)' },
         paper: { DEFAULT: 'rgb(var(--gt-paper) / <alpha-value>)', ink: 'rgb(var(--gt-paper-ink) / <alpha-value>)', muted: 'rgb(var(--gt-paper-muted) / <alpha-value>)' },
       },
+      borderRadius: { md: '3px', lg: '3px', xl: '4px', '2xl': '6px' },
       fontFamily: {
-        display: ['"Space Grotesk"', 'Segoe UI', 'system-ui', 'sans-serif'],
-        body: ['"Space Grotesk"', 'Segoe UI', 'system-ui', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'ui-monospace', 'Consolas', 'monospace'],
+        display: ['"Bodoni Moda"', 'Didot', 'Georgia', 'serif'],
+        body: ['"Instrument Sans"', 'Segoe UI', 'system-ui', 'sans-serif'],
+        // Sin letra de consola: las etiquetas usan la misma sans, con cifras de ancho fijo (main.css).
+        mono: ['"Instrument Sans"', 'Segoe UI', 'system-ui', 'sans-serif'],
         book: ['Literata', 'Georgia', 'serif'],
       },
     },

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { pageCount, spreadStart, pageFromRatio, ratioOf, pagesEquivalent } from '@/modules/reader/pages'
+import { pageCount, spreadStart, pageFromRatio, pageLabel, ratioOf, pagesEquivalent, shownPct } from '@/modules/reader/pages'
 
 describe('paginación por columnas', () => {
   it('cuenta páginas a partir del ancho total', () => {
@@ -23,6 +23,14 @@ describe('paginación por columnas', () => {
     expect(pageFromRatio(0.5, 21)).toBe(10)
     expect(pageFromRatio(0.99, 1)).toBe(0)
     expect(ratioOf(0, 1)).toBe(1)
+  })
+  it('al abrir dice página 1 y 0 %, y al final 100 %', () => {
+    expect(pageLabel(0, 1, 8)).toBe('Páginas 1 y 2 de 8')
+    expect(pageLabel(0, 0, 8)).toBe('Página 1 de 8')
+    expect(pageLabel(6, 6, 7)).toBe('Página 7 de 7')
+    expect(shownPct(0, 1, 8)).toBe(0)
+    expect(shownPct(6, 7, 8)).toBe(100)
+    expect(shownPct(0, 0, 1)).toBe(100)
   })
   it('calcula páginas estándar por caracteres', () => {
     expect(pagesEquivalent(0)).toBe(1)

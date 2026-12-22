@@ -1,0 +1,509 @@
+{
+ "slug": "make-it-stick",
+ "title": "Make It Stick",
+ "titleEs": "Apréndetelo",
+ "author": "Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel",
+ "year": 2014,
+ "level": 13,
+ "order": 37,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas; puede faltar algún detalle.",
+ "intro": "Dos psicólogos de la memoria y un escritor explican qué hace que algo aprendido dure. Casi todo contradice la intuición: releer se siente productivo y enseña poco; recordar con esfuerzo se siente torpe y enseña mucho.",
+ "whyItMatters": "Este libro mejora todos los demás. Si aplicas sus tres hábitos (recordar, espaciar y mezclar), cada capítulo que leas en esta guía te rendirá más.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Aprender se entiende mal",
+   "lede": "Aprender es adquirir conocimientos y poder usarlos más tarde. Medido así, los métodos favoritos de casi todos fallan. El capítulo separa la sensación de aprender del aprendizaje real y presenta las estrategias que el resto del libro desarrolla.",
+   "centralIdea": "Las técnicas que se sienten más productivas, releer y repetir seguido, son de las que menos enseñan.",
+   "simple": [
+    "Leer tres veces una página la vuelve familiar. Pero reconocer no es saber: la prueba es cerrar el libro y poder decirlo.",
+    "Lo que cuesta un poco se queda. Lo que entra sin esfuerzo se va pronto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Aprender es poder usarlo después",
+     "simple": "El aprendizaje tiene tres condiciones: necesita memoria, continúa toda la vida y se adquiere con técnica. Pensar bien requiere tener conocimientos guardados: no se puede razonar sobre lo que no se recuerda.",
+     "lesson": "Memoria y pensamiento son aliados, no rivales.",
+     "life": "Cuando estudies una herramienta nueva, no te conformes con «sé dónde buscarlo». Memoriza las diez ideas base; con ellas entenderás lo que busques."
+    },
+    {
+     "title": "Releer engaña",
+     "simple": "Releer aumenta la fluidez, y la mente toma esa fluidez como señal de dominio. Además gasta tiempo y suele producir recuerdos poco duraderos, sobre todo si se hace de inmediato.",
+     "lesson": "Fácil de leer no significa aprendido.",
+     "life": "Después de leer un documento de arquitectura, ciérralo y dibuja el sistema de memoria. Lo que no puedas dibujar es lo que falta.",
+     "crossRef": "Es la facilidad cognitiva que describe Thinking, Fast and Slow."
+    },
+    {
+     "title": "La práctica masiva rinde poco",
+     "simple": "Repetir lo mismo muchas veces seguidas mejora rápido el desempeño de ese momento, pero usa memoria de corto plazo. Al cabo de días queda poco.",
+     "lesson": "El avance de hoy no mide lo que sabrás el mes que viene.",
+     "life": "Cambia el curso de fin de semana por cuatro ratos de treinta minutos repartidos en dos semanas."
+    },
+    {
+     "title": "El conocimiento se construye sobre conocimiento",
+     "simple": "Cuanto más sabes de un tema, más ganchos tienes para colgar lo nuevo. Por eso conviene extraer principios y formar un modelo mental, no juntar datos sueltos.",
+     "lesson": "Busca la regla que está debajo de los ejemplos.",
+     "life": "Al cerrar un incidente, no anotes solo el arreglo: escribe el principio general que habría evitado tres incidentes parecidos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pide que lo expliquen",
+     "text": "En una inducción, no preguntes «¿se entiende?». Pide que la persona te explique el flujo a ti."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Desconfía de la fluidez",
+     "text": "Si entró sin esfuerzo, compruébalo mañana."
+    },
+    {
+     "title": "La memoria importa",
+     "text": "Sin conocimientos guardados no hay buen juicio."
+    }
+   ],
+   "keyTerms": [
+    "ilusion-de-saber",
+    "facilidad-cognitiva",
+    "practica-de-recuperacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Para aprender, recupera",
+   "lede": "El llamado efecto de la prueba es uno de los hallazgos más sólidos sobre la memoria: responder preguntas fija más que repasar. El capítulo explica por qué y cómo convertirlo en hábito.",
+   "centralIdea": "Cada vez que recuerdas algo con esfuerzo, lo refuerzas; examinarse es una forma de estudiar, no solo de medir.",
+   "simple": [
+    "Piensa en un sendero en el monte. Mirar el mapa no lo abre; caminarlo, sí. Recordar es caminar el sendero."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El efecto de la prueba",
+     "simple": "Al recordar, el cerebro reconstruye la huella, la conecta con otras cosas y la hace más fácil de encontrar. Repasar no produce ese trabajo.",
+     "lesson": "Recordar cambia la memoria; mirar, casi no.",
+     "life": "Al terminar cada capítulo de esta app, di en voz alta sus tres ideas antes de pasar al siguiente."
+    },
+    {
+     "title": "El esfuerzo cuenta",
+     "simple": "Una pregunta abierta suele enseñar más que reconocer la opción correcta, porque obliga a producir la respuesta. Y un recuerdo algo olvidado se refuerza más al recuperarlo.",
+     "lesson": "Cuanto más trabajo sano al recordar, más queda.",
+     "life": "Hazte tarjetas con preguntas de «por qué» y «cómo», no de definiciones para reconocer."
+    },
+    {
+     "title": "La corrección es indispensable",
+     "simple": "Recordar mal sin corregir puede fijar el error. La respuesta correcta, incluso con una breve demora, evita que el fallo se asiente.",
+     "lesson": "Pruébate primero y corrige después.",
+     "life": "Tras responder de memoria, contrasta con la fuente y marca solo lo que fallaste para la próxima vuelta."
+    },
+    {
+     "title": "Pruebas pequeñas y frecuentes",
+     "simple": "Muchas pruebas de poco peso reducen los nervios, muestran a tiempo lo que falta y reparten el estudio. Una sola prueba grande hace lo contrario.",
+     "lesson": "Muchas comprobaciones pequeñas superan a un examen grande.",
+     "life": "Abre la reunión semanal con dos preguntas sobre lo decidido la anterior. Verás qué quedó y qué se perdió.",
+     "crossRef": "En términos de juegos, cambia un solo juego decisivo por uno repetido."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Simulacros antes que manuales",
+     "text": "Un simulacro breve de caída enseña más que mandar a releer el procedimiento."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cierra y recuerda",
+     "text": "El libro cerrado enseña más que el libro abierto."
+    },
+    {
+     "title": "Corrige siempre",
+     "text": "Una prueba sin respuesta correcta puede enseñar el error."
+    }
+   ],
+   "keyTerms": [
+    "practica-de-recuperacion",
+    "ilusion-de-saber",
+    "juego-repetido"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Mezcla tu práctica",
+   "lede": "Practicar una sola cosa hasta dominarla parece lógico. La evidencia apunta en otra dirección: conviene dejar pasar tiempo, mezclar temas y cambiar las condiciones.",
+   "centralIdea": "Espaciar, intercalar y variar la práctica se siente más lento, pero produce un aprendizaje más duradero y flexible.",
+   "simple": [
+    "Si solo practicas tiros desde el mismo punto, aprendes ese tiro. Si cambias de sitio, aprendes a tirar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Espaciar",
+     "simple": "El recuerdo necesita tiempo para consolidarse. Volver a él cuando empieza a borrarse obliga a reconstruirlo y lo hace más resistente.",
+     "lesson": "Deja que se olvide un poco antes de repasar.",
+     "life": "Repasa un tema al día siguiente, a la semana y al mes. Pon los tres avisos en el calendario al terminar de leerlo."
+    },
+    {
+     "title": "Intercalar",
+     "simple": "Al mezclar tipos de problemas no solo practicas cómo resolver cada uno, sino cómo reconocer cuál tienes delante. En la vida real nadie te dice de qué tipo es.",
+     "lesson": "Aprende a elegir la herramienta, no solo a usarla.",
+     "life": "Practica diagnósticos con casos mezclados: red, base de datos y código. Primero di de qué tipo es; luego resuélvelo."
+    },
+    {
+     "title": "Variar",
+     "simple": "Practicar en condiciones distintas crea una comprensión más general, que se traslada mejor a situaciones nuevas.",
+     "lesson": "La variedad convierte un truco en habilidad.",
+     "life": "Ensaya la misma presentación con un técnico, con alguien de finanzas y con un familiar.",
+     "crossRef": "Es la misma razón por la que las escuelas de juegos de esta app cambian las posiciones en cada ronda."
+    },
+    {
+     "title": "No parar al primer acierto",
+     "simple": "Acertar una vez no prueba dominio. Lo que ya sabes puede espaciarse más, pero no abandonarse.",
+     "lesson": "Aprender también exige mantenimiento.",
+     "life": "Guarda tus tarjetas en tres grupos: diario, semanal y mensual. Las que fallas vuelven al grupo diario."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Rota al equipo",
+     "text": "Repartir las guardias y los módulos enseña a distinguir problemas; tener siempre al mismo experto en lo suyo, no."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Lento ahora, firme después",
+     "text": "La mezcla baja el ritmo de hoy y sube el dominio de mañana."
+    },
+    {
+     "title": "Reconocer es media solución",
+     "text": "Saber qué problema tienes vale tanto como saber resolverlo."
+    }
+   ],
+   "keyTerms": [
+    "practica-espaciada",
+    "practica-intercalada",
+    "dificultad-deseable"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Acepta las dificultades",
+   "lede": "Aprender pasa por codificar, consolidar y recuperar. Ciertos obstáculos fortalecen esas etapas. El capítulo muestra cuáles ayudan y cuáles solo estorban.",
+   "centralIdea": "Algunas dificultades mejoran el aprendizaje porque obligan a un procesamiento más profundo; son deseables solo si puedes superarlas.",
+   "simple": [
+    "El músculo crece con un peso que puedes levantar con trabajo. Con una pluma no crece, y con un carro tampoco."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres etapas",
+     "simple": "Primero se registra la experiencia, luego se ordena y se une a lo que ya sabías, y por último se recupera. Recuperar vuelve a abrir el recuerdo y permite reordenarlo y actualizarlo.",
+     "lesson": "Recordar también es volver a guardar, mejor.",
+     "life": "Cuando vuelvas a un tema viejo, añádele algo que aprendiste desde entonces."
+    },
+    {
+     "title": "Intentar antes de saber",
+     "simple": "Tratar de resolver un problema antes de recibir la explicación prepara la mente: muestra qué te falta y da sitio a la respuesta.",
+     "lesson": "Un intento fallido hace que la explicación entre mejor.",
+     "life": "Antes de leer la solución de un caso, escribe la tuya en dos líneas. Luego compara."
+    },
+    {
+     "title": "El error no es el enemigo",
+     "simple": "Equivocarse mientras se aprende no fija el error si llega la corrección. El miedo a fallar, en cambio, ocupa la atención que hacía falta para pensar.",
+     "lesson": "Un error corregido es información barata.",
+     "life": "En la revisión de código, presenta los fallos como datos sobre el sistema y no como notas sobre la persona.",
+     "crossRef": "Conecta con la seguridad para hablar de Crucial Conversations."
+    },
+    {
+     "title": "Cuándo una dificultad no ayuda",
+     "simple": "No sirve la que no puedes vencer porque te faltan bases, ni la que no se relaciona con lo que quieres aprender, como una letra ilegible o un ambiente que distrae.",
+     "lesson": "Difícil no basta: debe ser superable y pertinente.",
+     "life": "Si alguien nuevo lleva dos días bloqueado sin avanzar, eso ya no enseña. Dale la pieza que falta y deja el resto."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Dosifica el reto",
+     "text": "Asigna tareas un paso por encima del nivel de la persona, con ayuda disponible."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Busca el peso correcto",
+     "text": "Ni pluma ni carro."
+    },
+    {
+     "title": "Intenta primero",
+     "text": "La respuesta entra mejor donde ya hubo una pregunta."
+    }
+   ],
+   "keyTerms": [
+    "dificultad-deseable",
+    "generacion",
+    "madurez-para-la-tarea"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Evita las ilusiones de saber",
+   "lede": "Decidir qué estudiar depende de saber qué no sabes, y ese juicio falla con frecuencia. El capítulo repasa las trampas y las herramientas para corregirlas.",
+   "centralIdea": "Juzgamos mal lo que sabemos; hacen falta medidas externas para calibrarnos.",
+   "simple": [
+    "Un piloto entre nubes no puede fiarse de lo que siente su cuerpo; mira los instrumentos. Con lo que sabes ocurre igual."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dos sistemas",
+     "simple": "Una parte de la mente responde rápido y con seguridad; otra revisa despacio. La rápida produce impresiones de dominio que la lenta no siempre comprueba.",
+     "lesson": "La seguridad que sientes no es una prueba.",
+     "life": "Antes de decir «eso lo domino», nombra la última vez que lo hiciste sin ayuda.",
+     "crossRef": "Es el marco de Thinking, Fast and Slow."
+    },
+    {
+     "title": "La memoria se deforma",
+     "simple": "Los recuerdos se rellenan con suposiciones, se mezclan con lo que otros cuentan y se ajustan a la versión que más repetimos.",
+     "lesson": "Recordar algo con claridad no garantiza que ocurriera así.",
+     "life": "Escribe la decisión y sus razones el mismo día. Dentro de seis meses cada quien recordará una historia distinta."
+    },
+    {
+     "title": "La maldición del conocimiento",
+     "simple": "Quien domina un tema olvida cómo era no saberlo y calcula mal lo que otro tardará en entenderlo.",
+     "lesson": "Saber mucho dificulta explicar.",
+     "life": "Pide a la persona más nueva que revise la guía de instalación: ella ve los huecos que tú ya no ves.",
+     "crossRef": "Es el villano central de Made to Stick."
+    },
+    {
+     "title": "Quien menos sabe, menos lo nota",
+     "simple": "La falta de habilidad impide también reconocer el propio error. La salida es recibir comparaciones claras con un trabajo bien hecho.",
+     "lesson": "Para juzgarte necesitas un patrón, no una opinión.",
+     "life": "Compara tu diseño con uno de alguien que admires y anota tres diferencias concretas."
+    },
+    {
+     "title": "Instrumentos para calibrarte",
+     "simple": "Pruebas, explicaciones a otros, trabajo entre compañeros y respuestas del mundo real sustituyen la sensación por evidencia.",
+     "lesson": "Cambia «creo que lo sé» por una comprobación.",
+     "life": "Predice cuánto acertarás en el próximo módulo de esta app, hazlo y compara.",
+     "crossRef": "Es la calibración de Superforecasting."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pide pruebas de dominio",
+     "text": "Para dar un permiso crítico, haz que la persona ejecute el procedimiento delante de ti."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Vuela con instrumentos",
+     "text": "La impresión propia es el peor medidor."
+    },
+    {
+     "title": "Escribe lo decidido",
+     "text": "La memoria edita sin avisar."
+    }
+   ],
+   "keyTerms": [
+    "ilusion-de-saber",
+    "calibracion",
+    "efecto-dunning-kruger",
+    "exceso-de-confianza"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Más allá de los estilos de aprendizaje",
+   "lede": "La idea de los estilos es popular y cómoda, pero carece de apoyo sólido. El capítulo propone mirar otras diferencias que sí cuentan: conocimientos previos, creencias y forma de construir estructuras.",
+   "centralIdea": "No hay buena evidencia de que enseñar según tu «estilo» visual o auditivo mejore el aprendizaje; sí importa cómo organizas lo que aprendes.",
+   "simple": [
+    "Decir «yo solo aprendo viendo» suena a conocerse. En la práctica, te cierra puertas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El problema de los estilos",
+     "simple": "Para demostrar que funcionan habría que ver que cada persona aprende mejor solo con el formato que le corresponde. Esa demostración no aparece de forma convincente.",
+     "lesson": "El formato debe ajustarse al contenido, no a una etiqueta tuya.",
+     "life": "Aprende un mapa viéndolo y una pronunciación oyéndola, sea cual sea tu «estilo»."
+    },
+    {
+     "title": "Construir estructuras",
+     "simple": "Hay quien extrae las ideas principales y arma con ellas un esquema, y hay quien se pierde en los detalles. Lo primero se puede aprender.",
+     "lesson": "Separa el esqueleto de los adornos.",
+     "life": "Al leer un capítulo, escribe primero sus tres afirmaciones centrales. Después cuelga los detalles.",
+     "crossRef": "El mapa mental de cada escuela de juegos hace este trabajo."
+    },
+    {
+     "title": "Aprender reglas, no casos",
+     "simple": "Unas personas memorizan ejemplos; otras comparan ejemplos hasta hallar la regla. Las segundas se adaptan mejor a lo nuevo.",
+     "lesson": "Dos ejemplos comparados enseñan más que cinco sueltos.",
+     "life": "Pon lado a lado dos proyectos que se retrasaron y busca qué tuvieron en común."
+    },
+    {
+     "title": "Hacerse cargo",
+     "simple": "Definir una meta, encontrar qué te falta y practicarlo con pruebas y espacio importa más que el tipo de inteligencia que creas tener.",
+     "lesson": "Actúa como dueño de tu aprendizaje.",
+     "life": "Escribe una habilidad para este trimestre, la prueba con que sabrás que la tienes y la fecha."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No etiquetes",
+     "text": "Evita repartir trabajo por estilos supuestos. Reparte según lo que la persona ya sabe y lo que quiere aprender."
+    }
+   ],
+   "morals": [
+    {
+     "title": "La etiqueta limita",
+     "text": "«No soy de números» suele querer decir «no he practicado números»."
+    },
+    {
+     "title": "Primero el esqueleto",
+     "text": "Sin estructura, los detalles se caen."
+    }
+   ],
+   "keyTerms": [
+    "elaboracion",
+    "practica-de-recuperacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Aumenta tus capacidades",
+   "lede": "El cerebro cambia con el uso. El capítulo reúne lo que se sabe sobre esa plasticidad y sobre las palancas que están en tus manos: creencias, práctica y herramientas de memoria.",
+   "centralIdea": "La capacidad no es fija: crece con esfuerzo, estrategia y práctica dirigida.",
+   "simple": [
+    "No eliges con qué cartas empiezas, pero sí cuánto practicas y con qué método."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Mentalidad de crecimiento",
+     "simple": "Quien cree que la inteligencia es fija evita retos que puedan dejarlo mal. Quien cree que crece usa el fallo como información y persiste.",
+     "lesson": "Lo que crees sobre tu capacidad cambia lo que haces con un fallo.",
+     "life": "Cambia «no sirvo para presentar» por «todavía no presento bien», y fija el siguiente ensayo."
+    },
+    {
+     "title": "Elogiar el proceso",
+     "simple": "Alabar el talento empuja a protegerlo; alabar el esfuerzo y la estrategia empuja a seguir intentando.",
+     "lesson": "Reconoce lo que la persona puede repetir.",
+     "life": "Di «separaste bien el problema en partes», no «eres un genio»."
+    },
+    {
+     "title": "Práctica deliberada",
+     "simple": "El dominio alto se asocia con mucha práctica orientada a lo que aún no sale, con metas concretas y corrección. Repetir lo que ya haces bien no basta.",
+     "lesson": "Practica en el borde de lo que puedes.",
+     "life": "Dedica veinte minutos semanales a tu punto más débil al negociar, por ejemplo guardar silencio después de pedir.",
+     "crossRef": "Es el tema central de Peak."
+    },
+    {
+     "title": "Ayudas para la memoria",
+     "simple": "Los trucos mnemotécnicos, como colocar ideas en lugares conocidos, no dan comprensión, pero ordenan lo ya entendido para encontrarlo rápido.",
+     "lesson": "Entiende primero; después, ponle un gancho.",
+     "life": "Usa las palabras-método de las escuelas, como JAQUE o COMPA, para recordar el orden al decidir."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Reconoce la estrategia",
+     "text": "Cuando algo salga bien, pregunta «¿cómo lo hiciste?» para que el método quede a la vista."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Todavía",
+     "text": "Añade esa palabra a cada «no sé»."
+    },
+    {
+     "title": "Practica lo que falla",
+     "text": "Lo que ya sale bien enseña poco."
+    }
+   ],
+   "keyTerms": [
+    "mentalidad-de-crecimiento",
+    "dificultad-deseable"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Haz que se quede",
+   "lede": "El capítulo final traduce todo a consejos para estudiantes, profesores, adultos que aprenden solos y empresas. Es la parte para volver a consultar.",
+   "centralIdea": "Convierte la ciencia en tres hábitos: recuerda, espacia y mezcla; el resto son apoyos.",
+   "simple": [
+    "No necesitas más horas. Necesitas que las mismas horas trabajen de otra manera."
+   ],
+   "rules": [
+    {
+     "label": "Recuerda",
+     "text": "Hazte preguntas y respóndelas sin mirar."
+    },
+    {
+     "label": "Espacia",
+     "text": "Reparte los repasos y alárgalos a medida que dominas."
+    },
+    {
+     "label": "Mezcla",
+     "text": "Alterna temas y tipos de problema en la misma sesión."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Explicar con tus palabras",
+     "simple": "Relacionar lo nuevo con tu vida o contárselo a alguien multiplica los caminos para llegar a ello.",
+     "lesson": "Si no puedes explicarlo sencillo, aún no es tuyo.",
+     "life": "Cuéntale a alguien en la cena una idea que leíste hoy, sin nombrar el libro."
+    },
+    {
+     "title": "Reflexionar es practicar",
+     "simple": "Repasar qué pasó, qué funcionó y qué harías distinto combina recuerdo, elaboración y generación en pocos minutos.",
+     "lesson": "La experiencia enseña cuando la revisas.",
+     "life": "Cierra cada viernes con tres líneas: qué salió bien, qué no y qué cambio pruebo el lunes."
+    },
+    {
+     "title": "Explicar el método a quien aprende",
+     "simple": "Como estas técnicas se sienten peor que releer, la gente las abandona si no sabe por qué se usan.",
+     "lesson": "Avisa que la incomodidad es parte del efecto.",
+     "life": "Antes de un taller, di: «Les costará recordar, y para eso está hecho así»."
+    },
+    {
+     "title": "Aprendizaje en el trabajo",
+     "simple": "Las empresas aprenden mejor con preguntas repartidas en el tiempo, práctica en situaciones reales y responsables claros de cada tema que con un curso anual.",
+     "lesson": "Reparte la formación; no la concentres.",
+     "life": "Sustituye el curso anual de seguridad por una pregunta de un minuto cada semana."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diseña el olvido",
+     "text": "Programa el repaso cuando programes la formación. Sin él, casi todo se pierde."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Recuerda, espacia, mezcla",
+     "text": "Tres verbos resumen el libro."
+    },
+    {
+     "title": "Incómodo y eficaz",
+     "text": "La torpeza de hoy es señal de trabajo, no de fracaso."
+    }
+   ],
+   "keyTerms": [
+    "practica-de-recuperacion",
+    "practica-espaciada",
+    "practica-intercalada",
+    "elaboracion",
+    "generacion"
+   ],
+   "exercises": []
+  }
+ ]
+}

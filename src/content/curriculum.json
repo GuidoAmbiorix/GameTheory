@@ -1,6 +1,6 @@
 {
- "title": "Game Theory",
- "intro": "36 libros ordenados en 10 niveles: primero aprendes a decidir y anticipar, luego dominas la teoría formal y sus clásicos sobre cooperación, y después la llevas a la negociación, la comunicación, el liderazgo de equipos, la estrategia y el poder. Los últimos niveles te enseñan a diseñar reglas e incentivos, a pensar con claridad, a ejercer el liderazgo técnico y a dirigir personas. Cada nivel se apoya en el anterior.",
+ "title": "La especialización",
+ "intro": "Una biblioteca que crece, ordenada en 15 niveles. Primero aprendes a decidir y anticipar, luego dominas la teoría formal y sus clásicos sobre cooperación, y después la llevas a la negociación, el liderazgo, la estrategia y el poder. Los últimos niveles abren la mesa: la palabra, el capital, la mente, la lógica y la historia.",
  "levels": [
   {
    "level": 1,
@@ -231,7 +231,8 @@
    "books": [
     "thinking-fast-and-slow",
     "noise",
-    "thinking-in-systems"
+    "thinking-in-systems",
+    "the-scout-mindset"
    ],
    "intro": "Un líder decide todo el día y lidera sistemas que se comportan de formas que nadie eligió. Este nivel te enseña cómo se equivoca tu propia mente (Kahneman), por qué personas distintas juzgan distinto el mismo caso y cómo reducir esa variabilidad (Noise), y cómo funcionan los sistemas con ciclos de retroalimentación, retrasos y puntos de palanca (Meadows).",
    "outcomes": [
@@ -294,7 +295,8 @@
    "books": [
     "high-output-management",
     "radical-candor",
-    "crucial-conversations"
+    "crucial-conversations",
+    "the-effective-executive"
    ],
    "intro": "El último nivel trata de lo que más pesa cuando lideras: la gente. Aprendes a ver la gestión como un sistema de producción con apalancamiento (Grove), a dar retroalimentación directa sin destruir la relación (Scott) y a manejar las conversaciones donde hay mucho en juego, opiniones opuestas y emociones fuertes (Patterson y coautores). Aquí se cierra el círculo con la teoría de juegos: liderar es jugar un juego repetido con las mismas personas.",
    "outcomes": [
@@ -316,6 +318,102 @@
       "text": "Rediseña tus reuniones uno a uno para que la agenda sea de la otra persona y salgan problemas reales antes de que crezcan."
      }
     ]
+   }
+  },
+  {
+   "level": 11,
+   "title": "La palabra",
+   "subtitle": "Explicar, convencer y que se recuerde",
+   "books": [
+    "made-to-stick"
+   ],
+   "intro": "Una buena idea mal contada no cambia nada. Este nivel enseña a encontrar el núcleo de un mensaje y a darle una forma que se entienda y se recuerde.",
+   "outcomes": [
+    "Reducir una idea a su núcleo en una frase",
+    "Convertir lo abstracto en algo que se pueda ver",
+    "Diagnosticar por qué un mensaje no funcionó"
+   ],
+   "capstone": {
+    "title": "Proyecto integrador: un mensaje que pegue",
+    "text": "Elige una idea que lleves tiempo intentando transmitir. Pásala por los seis rasgos, preséntala y, una semana después, pregunta a tres personas qué recuerdan.",
+    "cases": []
+   }
+  },
+  {
+   "level": 12,
+   "title": "El capital",
+   "subtitle": "Pensar con calma sobre el dinero",
+   "books": [
+    "psychology-of-money"
+   ],
+   "intro": "El dinero pone a prueba la paciencia y el ego más que la inteligencia. Este nivel trata el riesgo, el tiempo y la libertad. Es educación, no una recomendación de inversión.",
+   "outcomes": [
+    "Distinguir una buena decisión de un buen resultado",
+    "Calcular tu margen de seguridad",
+    "Definir qué es suficiente para ti"
+   ],
+   "capstone": {
+    "title": "Proyecto integrador: tu plan razonable",
+    "text": "Escribe en una página qué es suficiente para ti, cuántos meses de margen tienes, qué no arriesgarías y a qué juego juegas. Revísala dentro de seis meses.",
+    "cases": []
+   }
+  },
+  {
+   "level": 13,
+   "title": "La mente",
+   "subtitle": "Aprender de forma que dure",
+   "books": [
+    "make-it-stick",
+    "atomic-habits"
+   ],
+   "intro": "Todo lo demás depende de cómo aprendes. Este nivel cambia hábitos cómodos, como releer, por otros que funcionan: recordar, espaciar y mezclar.",
+   "outcomes": [
+    "Estudiar recordando en lugar de releer",
+    "Programar repasos espaciados",
+    "Medir lo que sabes sin fiarte de la impresión"
+   ],
+   "capstone": {
+    "title": "Proyecto integrador: un mes de práctica",
+    "text": "Escoge un tema de esta guía. Durante un mes repásalo de memoria al día siguiente, a la semana y al final. Compara lo que creías saber con lo que recordaste.",
+    "cases": []
+   }
+  },
+  {
+   "level": 14,
+   "title": "La lógica",
+   "subtitle": "Construir y revisar argumentos",
+   "books": [
+    "rulebook-for-arguments"
+   ],
+   "intro": "Antes de convencer conviene tener razón. Este nivel da reglas para apoyar una conclusión y para encontrar el paso que falta en la de otros.",
+   "outcomes": [
+    "Separar premisas y conclusión",
+    "Exigir ejemplos representativos, fuentes y mecanismos",
+    "Reconocer las falacias comunes y responder con respeto"
+   ],
+   "capstone": {
+    "title": "Proyecto integrador: una propuesta a prueba",
+    "text": "Escribe una propuesta real con premisas, objeciones y alternativas. Pide a alguien que la ataque durante veinte minutos y publica la versión corregida.",
+    "cases": []
+   }
+  },
+  {
+   "level": 15,
+   "title": "La historia",
+   "subtitle": "Estrategia bajo presión real",
+   "books": [
+    "art-of-war"
+   ],
+   "intro": "Las ideas estratégicas nacieron donde el error costaba vidas. Este nivel vuelve a los clásicos y los lee con teoría de juegos y con límites éticos claros.",
+   "outcomes": [
+    "Comparar las condiciones de cada lado antes de actuar",
+    "Buscar la forma de lograr el fin sin choque",
+    "Leer hechos en lugar de palabras"
+   ],
+   "capstone": {
+    "title": "Proyecto integrador: ganar antes de pelear",
+    "text": "Toma un conflicto actual de tu trabajo. Contesta las siete preguntas de Sun Tzu para los dos lados, ordena tus opciones de la menos a la más costosa y ejecuta la primera viable.",
+    "cases": []
    }
   }
  ]

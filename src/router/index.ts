@@ -10,6 +10,8 @@ import { rpgRoutes } from '@/modules/rpg/routes'
 import { syncRoutes } from '@/modules/sync/routes'
 import { gamesRoutes } from '@/modules/games/routes'
 import { gymRoutes } from '@/modules/gym/routes'
+import { membersRoutes } from '@/modules/members/routes'
+import { specialtiesRoutes } from '@/modules/specialties/routes'
 
 const router = createRouter({
   // Hash: la app funciona sin configurar el servidor para rutas profundas.
@@ -18,8 +20,9 @@ const router = createRouter({
     {
       path: '/',
       component: DefaultLayout,
-      children: [...curriculumRoutes, ...libraryRoutes, ...conceptsRoutes, ...exercisesRoutes, ...notesRoutes, ...searchRoutes, ...rpgRoutes, ...syncRoutes, ...gamesRoutes, ...gymRoutes],
+      children: [...curriculumRoutes, ...libraryRoutes, ...conceptsRoutes, ...exercisesRoutes, ...notesRoutes, ...searchRoutes, ...rpgRoutes, ...syncRoutes, ...gamesRoutes, ...gymRoutes, ...specialtiesRoutes, ...membersRoutes],
     },
+    { path: '/admin', name: 'admin', component: () => import('@/modules/members/views/AdminView.vue'), meta: { title: 'Administrar la mesa', open: true } },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
   scrollBehavior: (to, _from, saved) => saved ?? (to.hash ? { el: to.hash, top: 80 } : { top: 0 }),
@@ -27,7 +30,7 @@ const router = createRouter({
 
 router.afterEach((to) => {
   const t = to.meta.title as string | undefined
-  document.title = t ? `${t} · Game Theory` : 'Game Theory'
+  document.title = t ? `${t} · Una guía para la acción` : 'Una guía para la acción'
 })
 
 export default router

@@ -1,25 +1,31 @@
 <script setup lang="ts">
 import { onMounted } from 'vue'
+import { useRoute } from 'vue-router'
 import { useBootStore } from '@/stores/boot'
 import { useLayoutStore } from '@/stores/layout'
 import AppError from '@/modules/shared/components/AppError.vue'
 import LockScreen from '@/modules/shared/components/LockScreen.vue'
-import { useLockStore } from '@/stores/lock'
+import SealMark from '@/modules/shared/components/SealMark.vue'
+import { useMemberStore } from '@/stores/member'
 
-const lock = useLockStore()
+const route = useRoute()
+const member = useMemberStore()
 const boot = useBootStore()
 useLayoutStore()
-onMounted(() => boot.boot())
+onMounted(() => {
+  boot.boot()
+  member.check()
+})
 </script>
 
 <template>
-  <LockScreen v-if="!lock.unlocked" />
+  <!-- El panel tiene su propia entrada -->
+  <RouterView v-if="route.meta.open" />
+  <LockScreen v-else-if="!member.me" />
   <div v-else-if="boot.status === 'loading'" class="grid min-h-screen place-items-center">
     <div class="flex flex-col items-center gap-4">
-      <span class="grid grid-cols-3 gap-1.5" aria-hidden="true">
-        <i v-for="i in 9" :key="i" class="h-3 w-3 animate-pulse rounded-sm bg-teal" :style="{ animationDelay: `${(i % 3) * 150 + Math.floor((i - 1) / 3) * 150}ms` }"></i>
-      </span>
-      <p class="font-mono text-[13px] text-teal">&gt; cargando la biblioteca…</p>
+      <SealMark :size="84" class="animate-pulse text-teal" />
+      <p class="text-[15px] text-muted">Abriendo la biblioteca…</p>
     </div>
   </div>
   <AppError

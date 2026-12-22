@@ -2,26 +2,28 @@ import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { VitePWA } from 'vite-plugin-pwa'
+import { mesaLocal } from './tools/mesa_local'
 
 export default defineConfig({
   // En GitHub Pages la app vive en /GameTheory/; el workflow lo pasa por BASE_PATH. En local es la raíz.
   base: process.env.BASE_PATH ?? '/',
   plugins: [
     vue(),
+    mesaLocal(),
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
-        name: 'Game Theory',
-        short_name: 'Game Theory',
-        description: 'Especialización en teoría de juegos: 12 libros resumidos capítulo por capítulo.',
+        name: 'Una guía para la acción',
+        short_name: 'La acción',
+        description: 'Libros, juegos y acciones para decidir, influir y liderar mejor.',
         lang: 'es',
         start_url: '.',
         scope: '.',
         display: 'standalone',
         orientation: 'portrait',
-        background_color: '#12142a',
-        theme_color: '#12142a',
+        background_color: '#0b0807',
+        theme_color: '#0b0807',
         icons: [
           { src: 'pwa-192x192.png', sizes: '192x192', type: 'image/png' },
           { src: 'pwa-512x512.png', sizes: '512x512', type: 'image/png' },

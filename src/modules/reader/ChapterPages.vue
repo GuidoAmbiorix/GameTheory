@@ -44,10 +44,10 @@ defineEmits<{ (e: 'mission', idea: number, done: boolean): void }>()
         <p>{{ idea.simple }}</p>
         <p class="lesson"><b>Lección.</b> {{ idea.lesson }}</p>
         <div class="mission" :class="{ done: missions.has(i) }">
-          <span class="smallcaps">Misión · En tu vida</span>
+          <span class="smallcaps">Acción: en tu vida</span>
           <p>{{ idea.life }}</p>
           <button type="button" class="mission-btn" :aria-pressed="missions.has(i)" @click="$emit('mission', i, !missions.has(i))">
-            {{ missions.has(i) ? '✓ Misión cumplida' : 'La apliqué · +120 XP' }}
+            {{ missions.has(i) ? '✓ Hecha' : 'La apliqué · +120 XP' }}
           </button>
         </div>
         <p v-if="idea.crossRef" class="note">{{ idea.crossRef }}</p>
@@ -109,14 +109,14 @@ defineEmits<{ (e: 'mission', idea: number, done: boolean): void }>()
 p { margin: 0 0 0.75em; }
 section p + p { text-indent: 1.4em; margin-top: -0.75em; }
 h1, h2, h3, h4 { font-family: Literata, Georgia, serif; text-align: left; break-after: avoid; hyphens: manual; }
-h1 { font-size: 1.85em; line-height: 1.12; font-weight: 700; margin: 0.2em 0 0.6em; letter-spacing: -0.01em; }
+h1 { font-family: 'Bodoni Moda', Literata, serif; font-size: 1.95em; line-height: 1.12; font-weight: 600; font-variation-settings: 'opsz' 6; margin: 0.2em 0 0.6em; letter-spacing: -0.01em; }
 h2 { font-size: 1.22em; font-weight: 700; margin: 1.4em 0 0.6em; padding-bottom: 0.25em; border-bottom: 1px solid rgb(var(--gt-line)); }
 h3 { font-size: 1.06em; font-weight: 700; margin: 1.2em 0 0.45em; }
 h4 { font-size: 1em; font-weight: 700; margin: 0 0 0.2em; }
 .num { color: rgb(var(--gt-teal)); }
-.kicker { font-family: 'JetBrains Mono', monospace; font-size: 0.68em; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(var(--gt-muted)); text-align: left; margin: 0; }
+.kicker { font-family: 'Instrument Sans', sans-serif; font-size: 0.8em; color: rgb(var(--gt-muted)); text-align: left; margin: 0; }
 .lede { font-style: italic; color: rgb(var(--gt-muted)); font-size: 1.04em; text-align: left; }
-.smallcaps { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.66em; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(var(--gt-teal)); margin-bottom: 0.3em; text-indent: 0; }
+.smallcaps { display: block; font-family: 'Instrument Sans', sans-serif; font-size: 0.8em; color: rgb(var(--gt-teal)); margin-bottom: 0.3em; text-indent: 0; }
 .central { break-inside: avoid; border-top: 2px solid rgb(var(--gt-ink)); border-bottom: 2px solid rgb(var(--gt-ink)); padding: 0.8em 0; margin: 1em 0 1.2em; }
 .central-text { font-size: 1.12em; font-weight: 600; line-height: 1.4; text-align: left; margin: 0; }
 .central-note { font-size: 0.9em; color: rgb(var(--gt-muted)); margin: 0.5em 0 0; text-align: left; }
@@ -125,12 +125,12 @@ h4 { font-size: 1em; font-weight: 700; margin: 0 0 0.2em; }
 .note { font-size: 0.88em; color: rgb(var(--gt-muted)); text-indent: 0 !important; margin-top: 0 !important; }
 .lesson { background: rgb(var(--gt-teal-soft)); border-radius: 6px; padding: 0.55em 0.75em; text-indent: 0 !important; margin-top: 0 !important; break-inside: avoid; }
 .idea p { text-indent: 0 !important; margin-top: 0 !important; }
-.figure { margin: 0.4em 0 0.9em; font-family: 'Space Grotesk', system-ui, sans-serif; text-align: left; hyphens: manual; }
+.figure { margin: 0.4em 0 0.9em; font-family: 'Instrument Sans', system-ui, sans-serif; text-align: left; hyphens: manual; }
 .figure.keep { break-inside: avoid; }
 .mission { break-inside: avoid; border: 1.5px dashed rgb(var(--gt-teal) / 0.7); border-radius: 8px; padding: 0.7em 0.85em; margin: 0 0 1em; text-align: left; }
 .mission.done { border-style: solid; background: rgb(var(--gt-teal-soft)); }
 .mission p { margin-bottom: 0.55em; }
-.mission-btn { font-family: 'JetBrains Mono', monospace; font-size: 0.72em; font-weight: 700; letter-spacing: 0.04em; padding: 0.45em 0.9em; border-radius: 6px; border: 1.5px solid rgb(var(--gt-teal)); color: rgb(var(--gt-teal)); background: transparent; cursor: pointer; }
+.mission-btn { font-family: 'Instrument Sans', sans-serif; font-size: 0.82em; font-weight: 700; letter-spacing: 0.04em; padding: 0.45em 0.9em; border-radius: 6px; border: 1.5px solid rgb(var(--gt-teal)); color: rgb(var(--gt-teal)); background: transparent; cursor: pointer; }
 .mission.done .mission-btn { background: rgb(var(--gt-teal)); color: rgb(var(--gt-surface)); }
 .steps { padding-left: 1.3em; margin: 0 0 0.8em; }
 .steps li { margin-bottom: 0.3em; }

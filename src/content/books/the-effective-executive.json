@@ -1,0 +1,479 @@
+{
+ "slug": "the-effective-executive",
+ "title": "The Effective Executive",
+ "titleEs": "El ejecutivo eficaz",
+ "author": "Peter F. Drucker",
+ "year": 1967,
+ "level": 10,
+ "order": 42,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas; puede faltar algún detalle.",
+ "intro": "La eficacia no es un don: es un conjunto de prácticas que se aprenden. Drucker las reduce a cinco: conocer tu tiempo, mirar la contribución, usar fortalezas, poner primero lo primero y decidir bien.",
+ "whyItMatters": "Antes de dirigir a otros hay que dirigirse a uno mismo. Este libro da el orden: qué hacer, qué dejar y cómo decidir una sola vez lo que otros deciden cien.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "La eficacia se aprende",
+   "lede": "En el trabajo de conocimiento nadie puede vigilar cada paso. La persona debe dirigirse a sí misma hacia lo que importa.",
+   "centralIdea": "Ser inteligente y trabajador no basta: la eficacia es un hábito que convierte el conocimiento en resultados.",
+   "simple": [
+    "Un motor potente sin ruedas hace ruido y no avanza."
+   ],
+   "rules": [
+    {
+     "label": "Las cinco prácticas",
+     "text": "Saber a dónde va tu tiempo, enfocarte en la contribución, apoyarte en fortalezas, concentrarte en pocas prioridades y tomar decisiones eficaces."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Todos somos ejecutivos",
+     "simple": "Lo es cualquiera cuyo trabajo con conocimiento afecta de verdad los resultados, tenga o no gente a cargo.",
+     "lesson": "No esperes un cargo para actuar como responsable.",
+     "life": "Escribe qué decisión tuya de este mes afectó más a otros. Trátala como trabajo directivo."
+    },
+    {
+     "title": "Eficiencia y eficacia",
+     "simple": "Eficiencia es hacer bien las cosas; eficacia es hacer las cosas correctas. Lo primero sin lo segundo produce trabajo inútil muy bien hecho.",
+     "lesson": "Pregunta antes si hay que hacerlo.",
+     "life": "Antes de optimizar un informe, averigua quién lo usa. Si nadie, elimínalo."
+    },
+    {
+     "title": "Cuatro realidades en contra",
+     "simple": "Tu tiempo pertenece a otros, la rutina te arrastra, solo eres útil si alguien usa lo que haces y desde dentro ves mal lo de fuera.",
+     "lesson": "Si no actúas, el entorno decide tu agenda.",
+     "life": "Bloquea esta semana una hora para hablar con alguien que use tu trabajo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Enseña el hábito",
+     "text": "La eficacia se practica como una tabla de multiplicar. Repasa las cinco prácticas con tu equipo cada trimestre."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Correcto antes que rápido",
+     "text": "Ese es el orden."
+    },
+    {
+     "title": "Se aprende",
+     "text": "Y se pierde si no se practica."
+    }
+   ],
+   "keyTerms": [
+    "contribucion",
+    "apalancamiento-gerencial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Conoce tu tiempo",
+   "lede": "La memoria engaña sobre el uso del tiempo. El método tiene tres pasos: registrar, eliminar y juntar.",
+   "centralIdea": "El tiempo es el recurso más escaso; no se empieza por planear, sino por averiguar a dónde se va.",
+   "simple": [
+    "No puedes tapar una fuga que no has visto."
+   ],
+   "rules": [
+    {
+     "label": "Tres pasos",
+     "text": "Registra el tiempo real, quita lo que no aporta y agrupa lo que queda en bloques largos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Registrar",
+     "simple": "Lo que crees que haces y lo que haces difieren mucho. Solo sirve anotar en el momento.",
+     "lesson": "Mide antes de planear.",
+     "life": "Durante una semana, anota cada media hora. No cambies nada todavía."
+    },
+    {
+     "title": "Tres preguntas para eliminar",
+     "simple": "¿Qué pasaría si esto no se hiciera? ¿Qué podría hacer otro igual o mejor? ¿Qué hago yo que hace perder tiempo a los demás?",
+     "lesson": "La tercera pregunta duele y rinde más.",
+     "life": "Pregunta a tu equipo: «¿Qué hago que te quita tiempo sin ayudarte?». Escucha sin defenderte."
+    },
+    {
+     "title": "Desperdicio de la organización",
+     "simple": "Crisis que se repiten, demasiada gente, exceso de reuniones e información que llega mal son fallos de sistema, no de agenda.",
+     "lesson": "Una crisis que vuelve debe convertirse en rutina.",
+     "life": "Si cada cierre de mes es un incendio, escribe el procedimiento y prepáralo dos semanas antes.",
+     "crossRef": "Es arreglar la estructura, como en Thinking in Systems."
+    },
+    {
+     "title": "Bloques grandes",
+     "simple": "Un trabajo importante no se hace en ratos sueltos. Quince minutos repetidos muchas veces no suman una hora útil.",
+     "lesson": "Junta el tiempo libre en trozos largos.",
+     "life": "Reserva dos mañanas por semana y mueve lo pequeño a las tardes."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Reuniones con motivo",
+     "text": "Cancela toda reunión que no termine en una decisión o un compromiso."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Registra, quita, junta",
+     "text": "En ese orden."
+    },
+    {
+     "title": "Tu memoria miente",
+     "text": "El registro, no."
+    }
+   ],
+   "keyTerms": [
+    "registro-de-tiempo",
+    "costo-de-oportunidad",
+    "horario-creador-vs-gerente"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "¿Qué puedo aportar?",
+   "lede": "Mirar la contribución cambia el foco del esfuerzo al resultado y de tu departamento al conjunto.",
+   "centralIdea": "La pregunta no es qué me deben ni qué tareas tengo, sino qué resultado necesita de mí la organización.",
+   "simple": [
+    "Un albañil puede poner ladrillos o levantar una escuela. El trabajo es el mismo y las decisiones no."
+   ],
+   "rules": [
+    {
+     "label": "Tres áreas de contribución",
+     "text": "Resultados directos, valores que se mantienen y personas que se forman para mañana."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "De la tarea al resultado",
+     "simple": "Quien se define por sus tareas se protege; quien se define por su aporte busca qué falta.",
+     "lesson": "Preséntate por lo que logras.",
+     "life": "Completa la frase: «Gracias a mi trabajo, la empresa puede…». Llévala a tu jefe y ajústenla juntos."
+    },
+    {
+     "title": "Preguntar a los demás",
+     "simple": "Tu trabajo solo rinde si otros lo usan. Pregúntales qué necesitan, cuándo y en qué forma.",
+     "lesson": "La utilidad la define quien recibe.",
+     "life": "Antes de tu próximo análisis, pregunta qué decisión van a tomar con él."
+    },
+    {
+     "title": "Relaciones que funcionan",
+     "simple": "Las buenas relaciones nacen de la contribución: comunicación, trabajo en equipo, desarrollo propio y de otros.",
+     "lesson": "La cordialidad sin resultado se agota.",
+     "life": "En la próxima reunión individual pregunta: «¿Qué debería aportar yo para que hagas tu mejor trabajo?»."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pide la contribución",
+     "text": "Que cada persona escriba cuál debería ser la suya. Las diferencias con tu idea son la conversación útil."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Para qué sirve?",
+     "text": "Pregúntalo cada lunes."
+    },
+    {
+     "title": "Lo usa otro",
+     "text": "O no cuenta."
+    }
+   ],
+   "keyTerms": [
+    "contribucion",
+    "metas-comunes"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Haz productivas las fortalezas",
+   "lede": "Buscar personas sin defectos produce mediocridad. Lo sensato es colocar la fuerza donde haga falta y cubrir lo demás.",
+   "centralIdea": "Se construye sobre lo que la gente hace bien; las debilidades se vuelven irrelevantes con buena organización.",
+   "simple": [
+    "A un delantero no le quitas el puesto porque ataja mal."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Contratar por fortaleza",
+     "simple": "La pregunta es qué hace excepcionalmente bien, no qué le falta. Quien tiene cumbres también tiene valles.",
+     "lesson": "Elige para un resultado, no para evitar quejas.",
+     "life": "En la próxima entrevista define una sola cosa en la que la persona debe ser excelente."
+    },
+    {
+     "title": "Puestos posibles",
+     "simple": "Si dos o tres personas capaces fracasan en un puesto, el puesto está mal diseñado.",
+     "lesson": "Sospecha del cargo antes que de la persona.",
+     "life": "Revisa el rol que más rota y parte sus exigencias en dos."
+    },
+    {
+     "title": "Hacer eficaz a tu jefe",
+     "simple": "Ayudar a tu jefe a usar sus fortalezas es una forma de ser eficaz. Algunos leen y otros escuchan.",
+     "lesson": "Adapta la forma, no el fondo.",
+     "life": "Averigua si tu jefe prefiere leer antes o conversar, y presenta así tu próxima propuesta."
+    },
+    {
+     "title": "Tus propias fortalezas",
+     "simple": "Observa qué te sale fácil y a otros les cuesta, y a qué hora rindes. Trabaja a favor de eso.",
+     "lesson": "Conócete por resultados, no por deseos.",
+     "life": "Revisa tus tres mejores logros del año y busca qué hiciste igual en todos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Una debilidad que sí cuenta",
+     "text": "La falta de integridad no se compensa con talento: destruye a la gente y el ejemplo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cumbres con valles",
+     "text": "Busca la cumbre."
+    },
+    {
+     "title": "Rediseña el puesto",
+     "text": "Si rompe a los buenos."
+    }
+   ],
+   "keyTerms": [
+    "ventaja-comparativa",
+    "diseno-organizacional",
+    "brillante-toxico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Primero lo primero",
+   "lede": "Hay más tareas valiosas que tiempo. Concentrarse exige quitar el pasado de en medio y decidir qué no se hará.",
+   "centralIdea": "Los eficaces hacen una cosa a la vez y empiezan por la que más importa.",
+   "simple": [
+    "La lupa quema porque junta la luz en un punto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Soltar el pasado",
+     "simple": "Pregunta: si no estuviéramos haciendo esto, ¿empezaríamos hoy? Si la respuesta es no, déjalo o redúcelo.",
+     "lesson": "Lo viejo ocupa a la mejor gente.",
+     "life": "Aplica la pregunta a un servicio que mantienes por costumbre y pon fecha para apagarlo.",
+     "crossRef": "Es la cura del costo hundido."
+    },
+    {
+     "title": "Posterioridades",
+     "simple": "Fijar prioridades es fácil; lo difícil es decidir qué se aplaza y sostenerlo.",
+     "lesson": "Una prioridad sin renuncia es un deseo.",
+     "life": "Junto a tus tres prioridades, escribe tres cosas que no harás y díselo a quien las espera."
+    },
+    {
+     "title": "Valentía para elegir",
+     "simple": "Mira al futuro y no al pasado, a la oportunidad y no solo al problema, y busca un cambio que se note.",
+     "lesson": "Elige por efecto, no por comodidad.",
+     "life": "Dedica tu mejor hora de mañana a una oportunidad y no a una queja."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Una entra, una sale",
+     "text": "Ninguna iniciativa nueva empieza sin cerrar otra."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Una a la vez",
+     "text": "Así salen muchas."
+    },
+    {
+     "title": "¿Empezaríamos hoy?",
+     "text": "Si no, fuera."
+    }
+   ],
+   "keyTerms": [
+    "abandono-planificado",
+    "costo-hundido",
+    "enfoque",
+    "concentracion-estrategica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Los elementos de la decisión",
+   "lede": "Decidir no es reaccionar rápido. El proceso tiene cinco elementos que van del tipo de problema a la comprobación.",
+   "centralIdea": "Los eficaces toman pocas decisiones, pero al nivel del principio, no del caso.",
+   "simple": [
+    "Si cada lunes reparas la misma gotera, el problema es el techo."
+   ],
+   "rules": [
+    {
+     "label": "Cinco elementos",
+     "text": "Ver si es genérico, fijar las condiciones límite, buscar lo correcto antes de ceder, convertir la decisión en acción y comprobar el resultado."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Genérico o único",
+     "simple": "La mayoría de los problemas son síntomas de uno general y piden una regla. Tratarlos como excepciones los multiplica.",
+     "lesson": "Resuelve la clase, no el ejemplo.",
+     "life": "Si apruebas la misma excepción por tercera vez, escribe la regla."
+    },
+    {
+     "title": "Condiciones límite",
+     "simple": "Define qué debe lograr la decisión como mínimo. Si no puede cumplirlo, es inútil aunque sea popular.",
+     "lesson": "Sabe cuándo abandonar.",
+     "life": "Antes de elegir, escribe: «Esto solo sirve si…». Revisa las opciones contra esa frase."
+    },
+    {
+     "title": "Lo correcto antes que lo aceptable",
+     "simple": "Al final habrá que ceder. Si no sabes qué es lo correcto, no distinguirás el buen acuerdo del malo.",
+     "lesson": "Medio pan alimenta; medio bebé no sirve.",
+     "life": "Formula primero la solución ideal y después decide qué parte no es negociable.",
+     "crossRef": "Es la reserva en negociación."
+    },
+    {
+     "title": "Acción asignada",
+     "simple": "Una decisión no existe hasta que alguien tiene la tarea, el plazo y los medios.",
+     "lesson": "Decisión sin dueño es intención.",
+     "life": "Termina la reunión con tres datos: quién, qué y cuándo. Y a quién hay que avisar."
+    },
+    {
+     "title": "Comprobar en persona",
+     "simple": "Los informes simplifican. Ir a ver muestra si la decisión sigue siendo válida.",
+     "lesson": "Mira la realidad, no el resumen.",
+     "life": "Un mes después de un cambio, siéntate con quien lo usa."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pocas y de fondo",
+     "text": "Si decides todo el día, estás resolviendo casos. Busca la regla."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Regla o caso?",
+     "text": "Primera pregunta."
+    },
+    {
+     "title": "Quién, qué, cuándo",
+     "text": "Sin eso no hay decisión."
+    }
+   ],
+   "keyTerms": [
+    "condiciones-limite",
+    "precio-de-reserva",
+    "higiene-de-decisiones"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Decisiones eficaces",
+   "lede": "La gente empieza con opiniones y no con hechos. El trabajo es ponerlas a prueba y no fingir consenso.",
+   "centralIdea": "Una buena decisión nace del desacuerdo: se parte de opiniones, se contrastan y se elige entre alternativas.",
+   "simple": [
+    "Si todos asienten antes de empezar, nadie ha pensado todavía."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Opiniones como hipótesis",
+     "simple": "Pide a cada uno su opinión y qué tendría que ser cierto para sostenerla. Así se sabe qué hechos buscar.",
+     "lesson": "Empieza por la opinión y exige la prueba.",
+     "life": "En tu próxima propuesta añade: «Esto es falso si vemos…»."
+    },
+    {
+     "title": "Provocar el desacuerdo",
+     "simple": "El desacuerdo protege de los intereses ocultos, da alternativas y despierta la imaginación.",
+     "lesson": "Sin objeción, aplaza.",
+     "life": "Si nadie discrepa, asigna a una persona la tarea de defender lo contrario y decide otro día.",
+     "crossRef": "Es la defensa contra el pensamiento de grupo."
+    },
+    {
+     "title": "¿Hace falta decidir?",
+     "simple": "No hacer nada es una opción. Actúa si el beneficio supera con claridad el costo y el riesgo.",
+     "lesson": "Actúa o no actúes; a medias es lo peor.",
+     "life": "Pregunta qué ocurre si esperas tres meses. Si nada, espera."
+    },
+    {
+     "title": "Entender al que discrepa",
+     "simple": "Supón que quien piensa distinto ve otra realidad, no que es tonto.",
+     "lesson": "Averigua qué ve.",
+     "life": "Resume su postura hasta que diga «exacto». Luego responde."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Protege al disidente",
+     "text": "Agradece en público la objeción que mejoró la decisión."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Desacuerdo primero",
+     "text": "Decisión después."
+    },
+    {
+     "title": "Todo o nada",
+     "text": "No a medias."
+    }
+   ],
+   "keyTerms": [
+    "pensamiento-de-grupo",
+    "equipo-rojo",
+    "conflicto-productivo",
+    "principio-de-caridad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "La eficacia debe aprenderse",
+   "lede": "No se puede contratar solo a genios. Sí se puede ampliar lo que logra gente normal con mejores prácticas.",
+   "centralIdea": "Mejorar la eficacia de cada persona es la vía más realista para elevar a la organización y a uno mismo.",
+   "simple": [
+    "No todos corren como un campeón, pero todos pueden salir a tiempo y por el camino correcto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Paso a paso",
+     "simple": "Las prácticas se construyen en orden: el tiempo, la contribución, las fortalezas, las prioridades y la decisión.",
+     "lesson": "Empieza por la primera.",
+     "life": "No intentes las cinco. Haz el registro de tiempo este mes."
+    },
+    {
+     "title": "Desarrollo propio",
+     "simple": "Al preguntarte qué aportar descubres qué debes aprender. El crecimiento sigue a la responsabilidad.",
+     "lesson": "Aprende lo que tu contribución exige.",
+     "life": "Elige una habilidad que te falta para tu próximo resultado y ponle fecha."
+    },
+    {
+     "title": "Beneficio doble",
+     "simple": "La organización consigue resultados y la persona consigue sentido. No son metas opuestas.",
+     "lesson": "Une ambas cosas al diseñar trabajo.",
+     "life": "Pregunta a alguien del equipo qué tarea le hace crecer y dale más de esa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Primero el tiempo",
+     "text": "Luego lo demás."
+    },
+    {
+     "title": "Gente normal",
+     "text": "Resultados fuera de lo normal."
+    }
+   ],
+   "keyTerms": [
+    "contribucion",
+    "mentalidad-de-crecimiento"
+   ],
+   "exercises": []
+  }
+ ]
+}

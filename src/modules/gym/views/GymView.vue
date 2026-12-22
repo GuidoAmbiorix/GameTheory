@@ -80,7 +80,7 @@ const date = (iso: string) => new Date(iso).toLocaleDateString('es', { day: 'num
       <LevelMap v-model="level" :count="count" :progress="progress" :hint="(k) => entry!.hint?.(k, track) ?? ''" />
     </div>
     <div v-if="won !== null" class="panel-hl flex flex-wrap items-center gap-3 p-4" role="status">
-      <span class="text-2xl tracking-widest" :aria-label="`${won} de 3 estrellas`"><span v-for="s in 3" :key="s" class="star inline-block" :class="s <= won ? 'text-gold' : 'text-line'" :style="{ animationDelay: s * 120 + 'ms' }">★</span></span>
+      <span class="text-2xl tracking-widest" :aria-label="`${won} de 3 estrellas`"><span v-for="s in 3" :key="s" class="star inline-block" :class="s <= won ? 'text-teal' : 'text-line'" :style="{ animationDelay: s * 120 + 'ms' }">★</span></span>
       <b class="text-lg">{{ won ? `Nivel ${level} superado` : 'Todavía no' }}</b>
       <span v-if="won" class="font-mono text-[12px] text-muted">+{{ XP.win * tier }} XP</span>
       <span class="ml-auto flex gap-2">
@@ -92,7 +92,7 @@ const date = (iso: string) => new Date(iso).toLocaleDateString('es', { day: 'num
       <component :is="Game" :key="`${id}-${track}-${level}-${run}`" :level="level" :track="track" @finished="finished" />
       <aside class="grid gap-4" :class="entry.wide ? 'sm:grid-cols-2' : ''">
         <div class="card flex flex-col gap-2">
-          <span class="eyebrow">// qué esperar</span>
+          <span class="eyebrow">qué esperar</span>
           <p class="text-[14.5px] text-muted">{{ entry.evidence }}</p>
           <RouterLink to="/juegos/ciencia" class="font-mono text-[12px] text-teal hover:underline">ver las investigaciones →</RouterLink>
           <div v-if="concepts.length" class="flex flex-wrap gap-1.5">
@@ -100,7 +100,7 @@ const date = (iso: string) => new Date(iso).toLocaleDateString('es', { day: 'num
           </div>
         </div>
         <div v-if="recent.length" class="card flex flex-col gap-2">
-          <span class="eyebrow">// tus últimas veces</span>
+          <span class="eyebrow">tus últimas veces</span>
           <ul class="flex flex-col gap-1 font-mono text-[12.5px]">
             <li v-for="r in recent" :key="r.id" class="flex justify-between gap-2">
               <span class="text-muted">{{ date(r.at) }}<template v-if="r.data?.level"> · N{{ r.data.level }}</template></span>

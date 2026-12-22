@@ -1,0 +1,906 @@
+{
+ "slug": "art-of-war",
+ "title": "The Art of War",
+ "titleEs": "El arte de la guerra",
+ "author": "Sun Tzu",
+ "level": 15,
+ "order": 41,
+ "sourceNote": "Escrito a partir de la traducción inglesa de Lionel Giles (dominio público).",
+ "intro": "Trece capítulos breves sobre cómo ganar gastando lo menos posible. No enseñan a pelear más, sino a calcular antes, elegir dónde actuar y evitar los choques inútiles.",
+ "whyItMatters": "Es el antepasado de toda la estrategia que estudias aquí: información, engaño, compromiso y posición. Leído con teoría de juegos, cada consejo se vuelve una jugada que puedes analizar.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Los cálculos previos",
+   "lede": "La guerra es asunto de vida o muerte y no admite improvisación. El capítulo propone cinco factores para evaluar la situación, siete preguntas para comparar y una advertencia sobre el engaño.",
+   "centralIdea": "El resultado se decide en gran parte antes de empezar, al comparar con honestidad las condiciones de cada lado.",
+   "simple": [
+    "Antes de apostar, cuenta las cartas. Si no calculas, la suerte decide por ti."
+   ],
+   "rules": [
+    {
+     "label": "Los cinco factores",
+     "text": "Causa compartida, clima, terreno, mando, y método con disciplina.",
+     "note": "La causa compartida es que la gente esté de acuerdo con quien la dirige."
+    },
+    {
+     "label": "Las virtudes del mando",
+     "text": "Sabiduría, sinceridad, humanidad, valor y rigor."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Comparar, no presumir",
+     "simple": "Las siete preguntas miran a los dos lados: quién tiene más acuerdo interno, mejor mando, mejores condiciones, más disciplina, fuerza, preparación y constancia al premiar y castigar.",
+     "lesson": "Tu fuerza solo significa algo frente a la del otro.",
+     "life": "Antes de competir por un cliente, haz dos columnas con las siete preguntas. Si pierdes en cinco, cambia de terreno."
+    },
+    {
+     "title": "Muchos cálculos",
+     "simple": "Quien calcula mucho antes de actuar tiende a ganar; quien calcula poco, a perder; quien no calcula, ni se diga.",
+     "lesson": "Pensar antes es la parte más barata del conflicto.",
+     "life": "Reserva una hora para imaginar las tres respuestas más probables a tu propuesta.",
+     "crossRef": "Es la inducción hacia atrás: mirar al final para decidir el principio."
+    },
+    {
+     "title": "El engaño",
+     "simple": "Mostrar debilidad siendo fuerte, lejanía estando cerca, calma estando listo. Quien controla lo que el otro cree influye en lo que hace.",
+     "lesson": "La información es parte del terreno.",
+     "life": "En una negociación legítima no reveles tu plazo límite. Callar es estrategia; mentir te cuesta la reputación.",
+     "crossRef": "Es un juego de información asimétrica con señales."
+    },
+    {
+     "title": "Adaptarse a lo que surja",
+     "simple": "El plan es el punto de partida. Si las circunstancias favorecen otra cosa, hay que modificarlo.",
+     "lesson": "Planea en serio y cambia sin drama.",
+     "life": "Escribe en tu plan qué hecho te haría cambiarlo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Siete preguntas antes del proyecto",
+     "text": "Contéstalas con el equipo antes de comprometer una fecha."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Calcula en casa",
+     "text": "En el campo ya es tarde."
+    },
+    {
+     "title": "Dos columnas",
+     "text": "Una para ti y otra para el rival."
+    }
+   ],
+   "keyTerms": [
+    "razonar-hacia-atras",
+    "informacion-asimetrica",
+    "comportamiento-estrategico",
+    "conocimiento-previo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "El costo de la guerra",
+   "lede": "Un ejército cuesta cada día. El capítulo hace las cuentas y saca una conclusión económica: rapidez, recursos del entorno y fin claro.",
+   "centralIdea": "Los conflictos largos arruinan incluso al que gana; busca la victoria, no la campaña.",
+   "simple": [
+    "Un pleito que dura tres años puede ganarse y dejarte peor que antes de empezar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El tiempo desgasta",
+     "simple": "Con la demora se gastan las armas, el ánimo y el dinero. Entonces aparecen terceros a aprovecharse.",
+     "lesson": "Cada día de conflicto tiene precio aunque no pase nada.",
+     "life": "Suma las horas de reunión que lleva una disputa entre equipos. Suele costar más que ceder el punto.",
+     "crossRef": "Es una guerra de desgaste."
+    },
+    {
+     "title": "Prisa torpe y demora hábil",
+     "simple": "El texto dice que se ha visto prisa torpe, pero nunca habilidad unida a una larga demora.",
+     "lesson": "Mejor un final suficiente que una espera perfecta.",
+     "life": "Lanza la versión que resuelve el problema principal y deja fuera lo que no lo hace."
+    },
+    {
+     "title": "Aprovechar recursos del lugar",
+     "simple": "Traer todo desde lejos empobrece. Un carro tomado al enemigo vale por veinte propios, porque ahorra el transporte.",
+     "lesson": "Usa lo que ya está ahí.",
+     "life": "Antes de construir una herramienta, mira qué puedes reutilizar de lo que la empresa ya paga."
+    },
+    {
+     "title": "Premiar y tratar bien",
+     "simple": "Quien logra la primera captura recibe premio, y a los prisioneros se los trata bien para sumar su fuerza.",
+     "lesson": "Convierte lo ganado en fuerza propia.",
+     "life": "Al absorber otro equipo, reconoce lo que hacía bien y dale trabajo importante desde el inicio."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Presupuesto de conflicto",
+     "text": "Fija de antemano cuánto tiempo merece una disputa. Al agotarlo, decide."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Victoria, no campaña",
+     "text": "Si pelear se volvió costumbre, perdiste el fin."
+    },
+    {
+     "title": "El tercero gana",
+     "text": "Los conflictos largos benefician a quien mira."
+    }
+   ],
+   "keyTerms": [
+    "guerra-de-desgaste",
+    "costo-de-oportunidad",
+    "costo-de-esperar"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Vencer sin combatir",
+   "lede": "El capítulo ordena las formas de imponerse de la mejor a la peor y termina con la frase más conocida del libro: conocerse y conocer al otro.",
+   "centralIdea": "Lo mejor no es ganar cien batallas, sino conseguir lo que buscas sin pelear.",
+   "simple": [
+    "Romper el jarrón para quedarte con él no es ganar."
+   ],
+   "rules": [
+    {
+     "label": "Orden de preferencia",
+     "text": "Frustrar los planes del rival; luego, impedir sus alianzas; luego, enfrentar su ejército; en último lugar, sitiar ciudades."
+    },
+    {
+     "label": "Cinco claves de la victoria",
+     "text": "Saber cuándo luchar, manejar fuerzas grandes y pequeñas, unidad de ánimo, preparación frente al descuido ajeno y un mando capaz sin interferencias."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Conservar intacto",
+     "simple": "Tomar algo entero vale más que destruirlo. El objetivo es el valor que queda después.",
+     "lesson": "Cuida lo que quieres ganar.",
+     "life": "En un desacuerdo con un proveedor, busca el arreglo que deje viva la relación si la vas a necesitar.",
+     "crossRef": "Es un juego de suma variable: el choque reduce el total."
+    },
+    {
+     "title": "Atacar los planes",
+     "simple": "Desmontar la intención del otro antes de que actúe evita todo lo demás.",
+     "lesson": "Interviene temprano, cuando aún es una idea.",
+     "life": "Si otro equipo piensa duplicar tu servicio, habla antes de que escriba la primera línea."
+    },
+    {
+     "title": "El asedio es lo último",
+     "simple": "Prepararlo tarda meses, y un jefe impaciente pierde un tercio de su gente sin tomar la plaza.",
+     "lesson": "No ataques donde el otro es más fuerte por pura rabia.",
+     "life": "Discutir en público con quien tiene el cargo es un asedio. Busca otra puerta."
+    },
+    {
+     "title": "Actuar según la proporción",
+     "simple": "Con gran ventaja, rodea; con igualdad, se puede luchar; con desventaja, evita. No hay valor en un choque perdido.",
+     "lesson": "La fuerza relativa decide el tipo de jugada.",
+     "life": "Si no tienes los votos, aplaza la propuesta y consíguelos primero."
+    },
+    {
+     "title": "El jefe que estorba",
+     "simple": "Un gobernante daña a su ejército si ordena sin conocer la situación, si aplica reglas de otro ámbito o si asigna cargos sin criterio.",
+     "lesson": "Quien está lejos debe fijar el fin, no cada paso.",
+     "life": "Dale al equipo el resultado y los límites; no dictes la solución desde fuera."
+    },
+    {
+     "title": "Conocer a ambos",
+     "simple": "Quien se conoce a sí mismo y al otro no teme cien batallas. Si solo se conoce a sí mismo, gana y pierde por igual. Si no conoce a ninguno, pierde siempre.",
+     "lesson": "Son dos investigaciones distintas y hacen falta las dos.",
+     "life": "Antes de pedir aumento, escribe tu valor real y las presiones que tiene tu jefe.",
+     "crossRef": "Es calcular tu BATNA y la del otro."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta por la opción sin pelea",
+     "text": "Antes de escalar, exige al menos una vía que no lo requiera."
+    }
+   ],
+   "morals": [
+    {
+     "title": "La mejor batalla",
+     "text": "La que no hizo falta."
+    },
+    {
+     "title": "Dos espejos",
+     "text": "Uno para ti y otro para el rival."
+    }
+   ],
+   "keyTerms": [
+    "juego-de-suma-variable",
+    "batna",
+    "incentivos",
+    "comportamiento-estrategico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Disposiciones: primero, no perder",
+   "lede": "El buen combatiente asegura su defensa y espera. Las victorias más hábiles parecen fáciles y no dan fama.",
+   "centralIdea": "No ser vencido depende de ti; vencer depende de que el otro dé la ocasión.",
+   "simple": [
+    "Cierra tu casa antes de mirar la del vecino."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo que controlas",
+     "simple": "Puedes hacerte difícil de vencer, pero no puedes obligar al otro a equivocarse.",
+     "lesson": "Trabaja primero en tu solidez.",
+     "life": "Antes de prometer funciones nuevas, asegura copias de respaldo, pruebas y vuelta atrás.",
+     "crossRef": "Es la estrategia maximin: elevar tu peor resultado."
+    },
+    {
+     "title": "Ganar antes de pelear",
+     "simple": "El que vence crea primero las condiciones y después busca el combate. El que pierde combate primero y luego busca cómo ganar.",
+     "lesson": "Llega a la reunión con la decisión ya trabajada.",
+     "life": "Habla uno a uno con cada persona clave antes de presentar la propuesta.",
+     "crossRef": "Es la ventaja de posición."
+    },
+    {
+     "title": "La victoria fácil no luce",
+     "simple": "Quien evita el problema no recibe aplausos, porque nadie vio el peligro. Gana por no cometer errores.",
+     "lesson": "La ausencia de drama es un logro.",
+     "life": "Reconoce en público a quien hizo una migración aburrida y sin incidentes."
+    },
+    {
+     "title": "Medir en cadena",
+     "simple": "El terreno lleva a medir; la medida, a estimar cantidades; estas, a calcular, a comparar y por fin a la victoria.",
+     "lesson": "Una conclusión vale lo que sus medidas.",
+     "life": "Para prometer una fecha, parte del tamaño medido del trabajo, no de la fecha deseada."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Premia la prevención",
+     "text": "Pregunta cada mes qué problema no ocurrió y gracias a quién."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Primero, sólido",
+     "text": "Después, brillante."
+    },
+    {
+     "title": "Lo fácil costó trabajo",
+     "text": "Solo que antes."
+    }
+   ],
+   "keyTerms": [
+    "ventaja-de-posicion",
+    "minimax",
+    "gestion-de-proyectos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Energía",
+   "lede": "Dirigir a muchos es como dirigir a pocos si están bien divididos y las señales son claras. El capítulo habla de combinar lo esperado con lo inesperado y de acumular impulso.",
+   "centralIdea": "Con pocos elementos bien combinados y soltados a tiempo, un grupo logra más que la suma de sus esfuerzos.",
+   "simple": [
+    "Una piedra redonda en llano no se mueve. En una ladera, basta tocarla."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dividir y dar señales",
+     "simple": "Manejar una fuerza grande es cuestión de partirla bien y acordar señales.",
+     "lesson": "El tamaño se gobierna con estructura.",
+     "life": "Si tu reunión tiene veinte personas, el problema es la división del trabajo, no la reunión.",
+     "crossRef": "Conecta con Team Topologies."
+    },
+    {
+     "title": "Directo e indirecto",
+     "simple": "Lo directo traba el combate y lo indirecto lo decide. Cada uno lleva al otro, y sus combinaciones no se agotan, como las melodías con cinco notas.",
+     "lesson": "Ocupa la atención con una cosa y resuelve con otra.",
+     "life": "Defiende tu propuesta con datos en la reunión y, a la vez, consigue que un cliente la pida."
+    },
+    {
+     "title": "Fuerza y momento",
+     "simple": "La energía es la ballesta tensada; la decisión, soltar el disparador. Acumular sin soltar no sirve, y soltar sin acumular tampoco.",
+     "lesson": "Prepara despacio y ejecuta en un instante.",
+     "life": "Reúne pruebas durante semanas y preséntalas el día que se decide el presupuesto."
+    },
+    {
+     "title": "Orden bajo el desorden",
+     "simple": "Aparentar caos exige disciplina; aparentar debilidad exige fuerza.",
+     "lesson": "Solo quien domina puede improvisar.",
+     "life": "Un equipo que ensaya los incidentes parece tranquilo cuando ocurre uno de verdad."
+    },
+    {
+     "title": "Confiar en la situación",
+     "simple": "El hábil busca el efecto del conjunto y no exige demasiado a cada individuo.",
+     "lesson": "Diseña la pendiente en vez de empujar la piedra.",
+     "life": "Si todos olvidan un paso, automatízalo; no pidas más atención."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mira la pendiente",
+     "text": "Ante un mal resultado repetido, cambia el sistema antes que a la persona."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tensar y soltar",
+     "text": "Las dos mitades importan."
+    },
+    {
+     "title": "La ladera trabaja",
+     "text": "Colócate donde el esfuerzo rinda."
+    }
+   ],
+   "keyTerms": [
+    "metodo-directo-e-indirecto",
+    "apalancamiento",
+    "diseno-organizacional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Puntos débiles y fuertes",
+   "lede": "Quien llega primero descansa y fija las condiciones. El capítulo explica cómo tener la iniciativa y usar la incertidumbre del rival.",
+   "centralIdea": "Lleva tu fuerza concentrada contra lo desprotegido y obliga al otro a repartirse.",
+   "simple": [
+    "El agua no choca con la roca: la rodea y encuentra el hueco."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Imponer la voluntad",
+     "simple": "El que toma la iniciativa atrae al otro con ventajas o lo frena con daños. No va donde lo llevan.",
+     "lesson": "Decide tú el tema, el lugar y el momento.",
+     "life": "Propón la agenda y el primer borrador. Lo que se discute es lo que está escrito.",
+     "crossRef": "Es el control de agenda."
+    },
+    {
+     "title": "Quien defiende todo no defiende nada",
+     "simple": "Si el rival no sabe dónde actuarás, se prepara en todas partes y queda débil en todas.",
+     "lesson": "La incertidumbre divide fuerzas.",
+     "life": "Al revés, no te disperses tú: elige dos riesgos y cúbrelos bien.",
+     "crossRef": "Es el valor de una estrategia mixta: ser imprevisible."
+    },
+    {
+     "title": "Superioridad local",
+     "simple": "Aunque seas menor en total, puedes ser mayor en el punto que importa.",
+     "lesson": "Concentra; no compitas en todo.",
+     "life": "Una empresa pequeña gana atendiendo mejor un solo tipo de cliente.",
+     "crossRef": "Es la concentración de Good Strategy/Bad Strategy."
+    },
+    {
+     "title": "Provocar para ver",
+     "simple": "Mueve algo pequeño y observa la reacción: revela costumbres y zonas sensibles.",
+     "lesson": "Una prueba barata informa más que una suposición.",
+     "life": "Lanza el cambio al cinco por ciento de los usuarios y mira qué se queja."
+    },
+    {
+     "title": "No repetir la fórmula",
+     "simple": "El método que ganó una vez respondía a unas circunstancias. Como el agua, la forma cambia con el terreno.",
+     "lesson": "Copia el razonamiento, no la jugada.",
+     "life": "Antes de usar el plan del proyecto anterior, escribe qué es distinto ahora."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Concentra la fuerza",
+     "text": "Quita prioridades hasta que la principal tenga gente de sobra."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Fuerte contra débil",
+     "text": "Nunca fuerte contra fuerte si hay opción."
+    },
+    {
+     "title": "Sin forma fija",
+     "text": "La forma la da el terreno."
+    }
+   ],
+   "keyTerms": [
+    "control-de-agenda",
+    "estrategia-mixta",
+    "concentracion-estrategica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Maniobrar",
+   "lede": "Moverse es lo más difícil. El capítulo advierte sobre la prisa que rompe al grupo, explica las señales comunes y enseña a leer el ánimo.",
+   "centralIdea": "La maniobra convierte el rodeo en atajo, pero solo si el grupo llega entero, abastecido y unido.",
+   "simple": [
+    "Llegar primero con la mitad de la gente agotada es llegar tarde."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El rodeo útil",
+     "simple": "A veces el camino largo llega antes, porque el directo está vigilado o bloqueado.",
+     "lesson": "Mide el camino por cuándo llegas, no por su longitud.",
+     "life": "Convencer primero a finanzas parece un desvío y suele ser el atajo hacia la aprobación."
+    },
+    {
+     "title": "La prisa parte al grupo",
+     "simple": "En las marchas forzadas llega solo una fracción: una décima parte en la más extrema. Sin suministros ni base, un ejército está perdido.",
+     "lesson": "La velocidad que no se sostiene es ilusión.",
+     "life": "Tras dos semanas de horas extra, planea menos trabajo y no más.",
+     "crossRef": "Es la marcha sostenible de los libros de gestión."
+    },
+    {
+     "title": "Señales comunes",
+     "simple": "Tambores y banderas dirigen todas las miradas al mismo punto, y así ni el valiente avanza solo ni el temeroso se queda.",
+     "lesson": "Una señal visible coordina mejor que muchas órdenes.",
+     "life": "Pon un solo tablero con el estado real y deja de mandar actualizaciones por tres canales.",
+     "crossRef": "Crea conocimiento común."
+    },
+    {
+     "title": "Leer el ánimo",
+     "simple": "La energía es alta por la mañana, baja al mediodía y por la noche solo piensa en volver.",
+     "lesson": "Elige la hora además del argumento.",
+     "life": "No pidas una decisión difícil al final de una tarde de reuniones."
+    },
+    {
+     "title": "Dejar una salida",
+     "simple": "Al rodear a un ejército se deja un hueco abierto y no se aprieta al desesperado.",
+     "lesson": "Quien no tiene salida pelea hasta el final.",
+     "life": "Al señalar un error, ofrece una forma digna de corregirlo.",
+     "crossRef": "Cambia los pagos del otro: retirarse debe valerle más que resistir."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Una sola bandera",
+     "text": "Define una única fuente de verdad para el estado del proyecto."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Llegar enteros",
+     "text": "Esa es la medida de la rapidez."
+    },
+    {
+     "title": "Deja un hueco",
+     "text": "La salida ajena protege tu victoria."
+    }
+   ],
+   "keyTerms": [
+    "conocimiento-comun",
+    "juego-de-coordinacion",
+    "incentivos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Variar las tácticas",
+   "lede": "Un capítulo corto sobre la flexibilidad. Hay caminos que no se deben tomar y órdenes que no conviene obedecer. Y hay cinco defectos que hunden a quien manda.",
+   "centralIdea": "Ninguna regla vale siempre; el buen jefe pesa ventajas y daños en cada caso y conoce sus propios defectos.",
+   "simple": [
+    "Saber el reglamento no te hace buen árbitro. Hay que leer la jugada."
+   ],
+   "rules": [
+    {
+     "label": "Cinco defectos peligrosos",
+     "text": "Temeridad, cobardía, ira fácil, honor quisquilloso y exceso de preocupación por los suyos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Lo que no se hace",
+     "simple": "Hay plazas que se podrían tomar y no conviene. Elegir es también renunciar.",
+     "lesson": "Que puedas no significa que debas.",
+     "life": "Escribe la lista de lo que el equipo no hará este trimestre."
+    },
+    {
+     "title": "Ventaja y daño juntos",
+     "simple": "Al planear, mezcla ambas cosas: en lo favorable busca el peligro y en lo difícil busca la oportunidad.",
+     "lesson": "Cada opción lleva su contrario dentro.",
+     "life": "En cada propuesta añade dos líneas: «qué puede salir mal» y «qué ganamos aunque falle»."
+    },
+    {
+     "title": "Prepararse en vez de confiar",
+     "simple": "No te apoyes en que el otro no vendrá, sino en estar listo si viene.",
+     "lesson": "Diseña para el peor caso razonable.",
+     "life": "No cuentes con que el proveedor cumpla: acuerda antes qué harás si se retrasa."
+    },
+    {
+     "title": "Tus defectos son su palanca",
+     "simple": "Al iracundo se le provoca, al orgulloso se le avergüenza, al compasivo se le acosa por los suyos. Incluso una virtud, llevada al exceso, es un asidero.",
+     "lesson": "Conoce el botón que otros pueden pulsarte.",
+     "life": "Identifica qué comentario te hace responder sin pensar y fija una regla: esperar una hora."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Autoexamen",
+     "text": "Pregunta a alguien de confianza cuál de los cinco defectos ve en ti."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Las reglas tienen contexto",
+     "text": "Aprende también cuándo no aplican."
+    },
+    {
+     "title": "Virtud en exceso",
+     "text": "También derrota."
+    }
+   ],
+   "keyTerms": [
+    "comportamiento-estrategico",
+    "criterio-intuitivo",
+    "inteligencia-emocional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "El ejército en marcha: leer señales",
+   "lede": "El capítulo recorre terrenos y, sobre todo, enseña a interpretar indicios: polvo, pájaros, palabras, silencios. Cierra con el equilibrio entre afecto y disciplina.",
+   "centralIdea": "Los hechos pequeños revelan la situación real mejor que las palabras.",
+   "simple": [
+    "Si el restaurante está vacío un sábado, no hace falta leer la carta."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Indicios físicos",
+     "simple": "Pájaros que levantan vuelo delatan una emboscada; el polvo alto y en columna, carros; el bajo y extendido, infantería.",
+     "lesson": "Busca la huella que deja lo que no ves.",
+     "life": "Si los mensajes de guardia se duplican, algo se degrada aunque los tableros estén en verde."
+    },
+    {
+     "title": "Palabras y hechos",
+     "simple": "Palabras humildes con preparativos crecientes anuncian un avance; lenguaje violento, a menudo, una retirada. Una paz sin compromiso firme huele a plan oculto.",
+     "lesson": "Cuando chocan, cree a los hechos.",
+     "life": "Si te dicen «es prioridad» y no asignan a nadie, no lo es.",
+     "crossRef": "Es charla barata frente a señal costosa."
+    },
+    {
+     "title": "Señales de agotamiento",
+     "simple": "Soldados apoyados en las lanzas, premios demasiado frecuentes o castigos excesivos indican que el mando se queda sin recursos.",
+     "lesson": "El exceso de premios o de castigos es un síntoma.",
+     "life": "Si un jefe reparte bonos de urgencia cada mes, pregunta qué se está rompiendo."
+    },
+    {
+     "title": "Afecto y disciplina",
+     "simple": "Castigar antes de que exista apego produce rechazo; no exigir después de crearlo produce inutilidad. Primero humanidad y luego firmeza.",
+     "lesson": "El orden importa: vínculo y después exigencia.",
+     "life": "Con alguien nuevo, dedica las primeras semanas a conocerlo. Luego corrige con claridad.",
+     "crossRef": "Es la franqueza radical de Kim Scott."
+    },
+    {
+     "title": "Órdenes que se cumplen siempre",
+     "simple": "La disciplina nace del hábito: si las reglas se aplican siempre, se obedecen en el momento difícil.",
+     "lesson": "Una norma que se salta a veces no existe.",
+     "life": "Ten pocas reglas de equipo y cúmplelas también tú."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Lista de indicios",
+     "text": "Anota tres señales tempranas de que un proyecto va mal y míralas cada semana."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Mira los pies",
+     "text": "No la boca."
+    },
+    {
+     "title": "Primero el vínculo",
+     "text": "Después, la exigencia."
+    }
+   ],
+   "keyTerms": [
+    "senal-costosa",
+    "cheap-talk",
+    "franqueza-radical",
+    "diagnostico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "El terreno",
+   "lede": "Seis tipos de terreno y seis desastres. El capítulo separa lo que impone la situación de lo que es responsabilidad de quien dirige.",
+   "centralIdea": "Cada terreno pide una conducta, y la mayoría de las derrotas vienen de fallos del mando, no del terreno.",
+   "simple": [
+    "El mapa no tiene la culpa de que no lo miraras."
+   ],
+   "rules": [
+    {
+     "label": "Seis desastres del mando",
+     "text": "Huida, insubordinación, colapso, ruina, desorganización y derrota total."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Terrenos como situaciones",
+     "simple": "Uno accesible premia llegar antes; otro es fácil de dejar y difícil de recuperar; en otro nadie gana moviéndose primero.",
+     "lesson": "Pregunta qué premia este terreno.",
+     "life": "Dejar un trabajo suele ser terreno de ida sin vuelta. Comprueba tu próximo paso antes de salir."
+    },
+    {
+     "title": "Cuando moverse primero pierde",
+     "simple": "Si ninguno gana al iniciar, no muerdas el cebo: retírate y deja que el otro avance.",
+     "lesson": "A veces la mejor jugada es hacer mover al otro.",
+     "life": "En una negociación estancada, haz una pregunta abierta y espera.",
+     "crossRef": "Es el zugzwang del ajedrez y la posición perdedora de Nim."
+    },
+    {
+     "title": "Desequilibrio entre jefes y equipo",
+     "simple": "Gente fuerte con mandos débiles trae insubordinación; mandos fuertes con gente sin preparar traen colapso.",
+     "lesson": "Sube los dos niveles a la vez.",
+     "life": "Si asciendes a alguien, forma también a quien ocupa su lugar."
+    },
+    {
+     "title": "Desorganización",
+     "simple": "Un jefe sin autoridad, con órdenes poco claras y tareas sin dueño, produce un ejército sin forma.",
+     "lesson": "La claridad es trabajo del mando.",
+     "life": "Cada tarea importante lleva un nombre y una fecha, no «el equipo»."
+    },
+    {
+     "title": "Responsabilidad propia",
+     "simple": "El buen general avanza sin buscar fama y se retira sin temer la vergüenza; decide por el bien común incluso contra una orden equivocada.",
+     "lesson": "Tu lealtad es con el fin, no con quedar bien.",
+     "life": "Si una fecha es imposible, dilo por escrito el primer día y propone otra.",
+     "crossRef": "Es el conflicto entre agente y principal."
+    },
+    {
+     "title": "Cuidar sin malcriar",
+     "simple": "Trata a tu gente como a hijos y te seguirá; pero si no puedes exigirle, la vuelves inútil.",
+     "lesson": "Cariño y límites van juntos.",
+     "life": "Protege al equipo del ruido y no lo protejas de saber qué falló."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa primero el mando",
+     "text": "En un análisis de fracaso, pregunta antes qué orden faltó o confundió."
+    }
+   ],
+   "morals": [
+    {
+     "title": "El terreno no elige",
+     "text": "Eliges tú dónde estar."
+    },
+    {
+     "title": "Sin fama ni vergüenza",
+     "text": "Así se decide mejor."
+    }
+   ],
+   "keyTerms": [
+    "zugzwang",
+    "principal-agente",
+    "diseno-organizacional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Las nueve situaciones",
+   "lede": "Es el capítulo más largo. Clasifica nueve situaciones según la profundidad de la entrada y las salidas disponibles, y estudia cómo afecta eso al ánimo.",
+   "centralIdea": "La conducta de las personas cambia según lo comprometidas que estén; el estratega elige cuánta salida dejar.",
+   "simple": [
+    "En tu casa peleas a medias, porque puedes entrar y cerrar. En alta mar, todos reman."
+   ],
+   "rules": [
+    {
+     "label": "Terrenos y respuesta",
+     "text": "Disperso: no luches. Fácil: no te detengas. Disputado: no ataques. Abierto: no bloquees. De cruce: busca aliados. Serio: asegura recursos. Difícil: sigue avanzando. Cercado: usa ingenio. Desesperado: lucha."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Profundidad y unión",
+     "simple": "Cerca de casa la gente se dispersa; lejos y comprometida, se une.",
+     "lesson": "El compromiso compartido cohesiona.",
+     "life": "Un piloto a medias muere. Pon un equipo dedicado, una fecha y un cliente real."
+    },
+    {
+     "title": "Quemar las naves",
+     "simple": "Quitarse la retirada cambia los incentivos: seguir pasa a ser la mejor opción para todos.",
+     "lesson": "Atarte puede fortalecerte, y es peligroso si calculaste mal.",
+     "life": "Anuncia la fecha de apagado del sistema viejo solo cuando el nuevo ya aguante la carga.",
+     "crossRef": "Es el compromiso creíble de The Strategy of Conflict."
+    },
+    {
+     "title": "El mismo barco",
+     "simple": "Dos pueblos enemigos que cruzan un río en una tormenta se ayudan como la mano izquierda a la derecha.",
+     "lesson": "Un peligro común crea cooperación.",
+     "life": "Junta a dos equipos rivales alrededor de una meta que ninguno logra solo.",
+     "crossRef": "Transforma un dilema del prisionero en un juego de seguridad."
+    },
+    {
+     "title": "Tomar lo que el otro valora",
+     "simple": "Frente a una fuerza mayor y ordenada, toma primero algo que le importe y te escuchará.",
+     "lesson": "Negocia desde lo que el otro no quiere perder.",
+     "life": "Pregúntate qué teme perder tu interlocutor. Ahí está la conversación.",
+     "crossRef": "Es la aversión a la pérdida."
+    },
+    {
+     "title": "Responder como una serpiente",
+     "simple": "Si golpean la cabeza, responde la cola. Cada parte acude por las demás sin esperar órdenes.",
+     "lesson": "La coordinación rápida nace de la práctica, no del aviso.",
+     "life": "Ensaya con soporte y desarrollo quién hace qué en los primeros diez minutos de una caída."
+    },
+    {
+     "title": "El límite ético",
+     "simple": "El texto aconseja ocultar a la propia tropa la gravedad y llevarla al peligro sin explicación. En una empresa eso destruye la confianza.",
+     "lesson": "Toma la lógica de los incentivos, no el secreto con los tuyos.",
+     "life": "Si hay un riesgo serio, díselo al equipo junto con el plan. La gente informada también se compromete."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Regula las salidas",
+     "text": "Decide a propósito qué decisiones son reversibles y comunícalo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Las salidas cambian el ánimo",
+     "text": "Ábrelas o ciérralas con intención."
+    },
+    {
+     "title": "No engañes a los tuyos",
+     "text": "La confianza es tu suministro."
+    }
+   ],
+   "keyTerms": [
+    "compromiso",
+    "credibilidad",
+    "juego-de-la-seguridad",
+    "aversion-a-la-perdida"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "El ataque con fuego",
+   "lede": "El capítulo describe cinco usos del fuego y sus condiciones, pero su parte duradera es el final: no moverse sin ventaja, no luchar por enojo.",
+   "centralIdea": "Las herramientas muy destructivas exigen el momento justo y cabeza fría; nunca se actúa por ira.",
+   "simple": [
+    "El enojo se pasa. Lo que quemaste, no vuelve."
+   ],
+   "rules": [
+    {
+     "label": "Cinco objetivos del fuego",
+     "text": "Soldados, provisiones, transportes, arsenales y líneas de abastecimiento."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Condiciones y momento",
+     "simple": "El fuego exige material preparado, tiempo seco y viento a favor. Sin ellos se vuelve contra ti.",
+     "lesson": "Una medida fuerte necesita condiciones, no solo ganas.",
+     "life": "Antes de anunciar un despido o un cierre, prepara el mensaje, los accesos y el relevo."
+    },
+    {
+     "title": "Seguir el efecto",
+     "simple": "Al ver el fuego, se responde según lo que ocurre: atacar, esperar o abstenerse.",
+     "lesson": "La acción fuerte no termina al lanzarla.",
+     "life": "Tras un cambio brusco de precios, vigila las cancelaciones cada día y ten lista la marcha atrás."
+    },
+    {
+     "title": "No moverse sin ventaja",
+     "simple": "Actúa solo si hay algo que ganar, usa la fuerza solo si hay algo que lograr y pelea solo si es crítico.",
+     "lesson": "Pregunta qué mejora si ganas.",
+     "life": "Antes de contestar un correo hiriente, escribe qué quieres que pase. Si no sale nada, no contestes."
+    },
+    {
+     "title": "Ira pasajera, daño permanente",
+     "simple": "La rabia puede volverse alegría, pero lo destruido no se recupera.",
+     "lesson": "No tomes decisiones irreversibles con emociones temporales.",
+     "life": "Deja en borrador toda respuesta escrita con enojo y léela por la mañana.",
+     "crossRef": "En un juego repetido, una venganza cara contamina todas las rondas siguientes."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Regla de una noche",
+     "text": "Ninguna decisión irreversible se firma el mismo día del disgusto."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Qué gano?",
+     "text": "Si no hay respuesta, quieto."
+    },
+    {
+     "title": "Lo quemado no vuelve",
+     "text": "Decide frío."
+    }
+   ],
+   "keyTerms": [
+    "costo-de-oportunidad",
+    "juego-repetido",
+    "inteligencia-emocional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "El uso de informantes",
+   "lede": "Mantener un ejército cuesta fortunas; ahorrar en información es un mal negocio. El capítulo clasifica fuentes y explica cómo tratarlas.",
+   "centralIdea": "Lo que permite acertar es el conocimiento previo, y ese solo se obtiene de personas que conocen la situación del otro.",
+   "simple": [
+    "Gastar mil y ahorrar diez en averiguar es la forma más cara de ahorrar."
+   ],
+   "rules": [
+    {
+     "label": "Cinco tipos de fuente",
+     "text": "Locales, internas del rival, convertidas, portadoras de información falsa y las que regresan con noticias."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El valor de saber antes",
+     "simple": "No se obtiene de presagios, de analogías ni de cálculos, sino de personas que saben.",
+     "lesson": "Pregunta a quien está dentro.",
+     "life": "Antes de aceptar un empleo, habla con dos personas que trabajen o hayan trabajado allí.",
+     "crossRef": "Es el valor de la información: paga hasta lo que mejora tu decisión."
+    },
+    {
+     "title": "Tratar bien a la fuente",
+     "simple": "Nadie debe recibir trato más cercano, premio mayor ni más secreto. Quien informa se arriesga.",
+     "lesson": "La información fluye hacia quien la protege.",
+     "life": "Si alguien te avisa de un problema serio, cuida su nombre y dile qué hiciste con el aviso."
+    },
+    {
+     "title": "La fuente convertida",
+     "simple": "Es la más valiosa, porque conoce al otro por dentro y abre las demás.",
+     "lesson": "Un antiguo contrario enseña más que diez informes.",
+     "life": "Pregunta al cliente que vino de la competencia por qué la dejó."
+    },
+    {
+     "title": "Juzgar la información",
+     "simple": "Usar fuentes requiere criterio, trato humano y sutileza para separar lo verdadero.",
+     "lesson": "Toda fuente tiene motivos; averígualos.",
+     "life": "Contrasta cada rumor con un segundo origen independiente.",
+     "crossRef": "Conecta con las reglas de fuentes de Weston."
+    },
+    {
+     "title": "El límite ético",
+     "simple": "Investigar con fuentes públicas y conversaciones honestas es legítimo. Robar datos, suplantar o pedir que alguien viole su contrato no lo es, y puede ser delito.",
+     "lesson": "Averigua sin pedir traiciones.",
+     "life": "En una entrevista a alguien de la competencia, avisa que no quieres información confidencial."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Presupuesto para averiguar",
+     "text": "Dedica parte del proyecto a hablar con usuarios antes de construir."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Personas, no presagios",
+     "text": "Quien sabe está ahí: pregúntale."
+    },
+    {
+     "title": "Protege a quien avisa",
+     "text": "O nadie te avisará."
+    }
+   ],
+   "keyTerms": [
+    "conocimiento-previo",
+    "valor-de-la-informacion",
+    "informacion-privilegiada"
+   ],
+   "exercises": []
+  }
+ ]
+}

@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router'
 import { useLive } from '@/modules/shared/composables/useLive'
 import { booksProgress, getCurriculum } from '@/db/queries'
 import BookTile from '@/modules/library/components/BookTile.vue'
+import { PATH_LEVELS } from '@/modules/specialties/paths'
 import { chipBg, levelColor, softBg } from '@/modules/shared/colors'
 
 const route = useRoute()
@@ -16,7 +17,7 @@ const info = (slug: string) => progress.value.find((p) => p.book.slug === slug)
 <template>
   <div v-if="level" class="flex flex-col gap-10">
     <header class="flex flex-col gap-4">
-      <span class="eyebrow">Nivel {{ level.level }} de {{ curriculum?.levels.length }}</span>
+      <p class="text-[15px] text-muted"><RouterLink to="/especializacion/estrategia" class="text-teal underline underline-offset-4">Estrategia</RouterLink>, nivel {{ level.level }} de {{ PATH_LEVELS }}</p>
       <h1 class="text-[clamp(28px,5vw,46px)] font-extrabold tracking-tight">{{ level.title }}</h1>
       <p class="lede">{{ level.subtitle }}</p>
       <div class="panel-hl p-6">
@@ -53,9 +54,9 @@ const info = (slug: string) => progress.value.find((p) => p.book.slug === slug)
     </section>
 
     <nav class="flex justify-between border-t border-line pt-5">
-      <RouterLink v-if="level.level > 1" :to="`/especializacion/${level.level - 1}`" class="btn-ghost">← Nivel {{ level.level - 1 }}</RouterLink>
+      <RouterLink v-if="level.level > 1" :to="`/especializacion/estrategia/${level.level - 1}`" class="btn-ghost">← Nivel {{ level.level - 1 }}</RouterLink>
       <span v-else></span>
-      <RouterLink v-if="level.level < 5" :to="`/especializacion/${level.level + 1}`" class="btn-primary">Nivel {{ level.level + 1 }} →</RouterLink>
+      <RouterLink v-if="level.level < PATH_LEVELS" :to="`/especializacion/estrategia/${level.level + 1}`" class="btn-primary">Nivel {{ level.level + 1 }} →</RouterLink>
     </nav>
   </div>
 </template>

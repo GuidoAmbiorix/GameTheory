@@ -48,7 +48,7 @@ const wins = (id: string) => Object.values(stats.value[id]?.byLevel ?? {}).reduc
         <RouterLink v-for="g in GYM" :key="g.id" :to="`/juegos/gimnasio/${g.id}`" class="card group flex flex-col gap-3 !p-5 transition hover:-translate-y-0.5 hover:border-teal">
           <div class="flex items-center gap-3">
             <span class="grid h-11 w-11 flex-none place-items-center rounded-xl border border-teal/50 bg-teal-soft text-teal"><component :is="gymIcons[g.id]" :size="24" /></span>
-            <span class="flex min-w-0 flex-col"><span class="text-lg font-bold group-hover:text-teal">{{ g.name }}</span><span class="font-mono text-[11px] uppercase tracking-wider text-muted">{{ g.tagline }}</span></span>
+            <span class="flex min-w-0 flex-col"><span class="text-lg font-bold group-hover:text-teal">{{ g.name }}</span><span class="font-mono text-[11px]  text-muted">{{ g.tagline }}</span></span>
             <span class="pill ml-auto self-start" :class="paceTone[g.pace]">{{ g.pace }}</span>
           </div>
           <p class="text-[15px]">{{ g.trains }}</p>
@@ -71,7 +71,7 @@ const wins = (id: string) => Object.values(stats.value[id]?.byLevel ?? {}).reduc
           <span class="grid h-11 w-11 place-items-center rounded-xl border border-teal/50 bg-teal-soft text-teal"><component :is="icons[g.id]" :size="24" /></span>
           <span class="flex flex-col">
             <span class="text-lg font-bold group-hover:text-teal">{{ g.name }}</span>
-            <span class="font-mono text-[11px] uppercase tracking-wider text-muted">{{ g.tagline }}</span>
+            <span class="font-mono text-[11px]  text-muted">{{ g.tagline }}</span>
           </span>
         </div>
         <p class="text-[15px]">{{ g.trains }}</p>

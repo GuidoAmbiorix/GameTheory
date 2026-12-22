@@ -50,22 +50,22 @@ const line = computed(() => {
         v-for="s in squares"
         :key="s.sq"
         class="sq relative grid aspect-square place-items-center"
-        :class="[s.dark ? 'bg-[#4b7a5e]' : 'bg-[#dfe8d2]', state.last?.includes(s.sq) ? 'last' : '', from === s.sq ? 'from' : '', checked === s.sq ? 'check' : '', interactive ? '' : 'cursor-default']"
+        :class="[s.dark ? 'bg-[#80563b]' : 'bg-[#ead9bd]', state.last?.includes(s.sq) ? 'last' : '', from === s.sq ? 'from' : '', checked === s.sq ? 'check' : '', interactive ? '' : 'cursor-default']"
         :aria-label="`${s.sq}${s.piece ? ` ${NAMES[s.piece.type]} ${s.piece.color === 'w' ? 'blanco' : 'negro'}` : ''}${targets.has(s.sq) ? ', jugada posible' : ''}`"
         :tabindex="interactive ? 0 : -1"
         @click="tap(s.sq)"
         @dragover.prevent
         @drop.prevent="drop(s.sq)"
       >
-        <span v-if="s.rank" class="absolute left-0.5 top-0 text-[10px] font-bold" :class="s.dark ? 'text-[#dfe8d2]' : 'text-[#4b7a5e]'">{{ s.rank }}</span>
-        <span v-if="s.file" class="absolute bottom-0 right-0.5 text-[10px] font-bold" :class="s.dark ? 'text-[#dfe8d2]' : 'text-[#4b7a5e]'">{{ s.file }}</span>
+        <span v-if="s.rank" class="absolute left-0.5 top-0 text-[10px] font-bold" :class="s.dark ? 'text-[#ead9bd]' : 'text-[#80563b]'">{{ s.rank }}</span>
+        <span v-if="s.file" class="absolute bottom-0 right-0.5 text-[10px] font-bold" :class="s.dark ? 'text-[#ead9bd]' : 'text-[#80563b]'">{{ s.file }}</span>
         <span v-if="s.piece" class="h-[90%] w-[90%]" :draggable="interactive && s.piece.color === game.turn()" @dragstart="from = s.sq"><Piece :type="s.piece.type" :white="s.piece.color === 'w'" /></span>
-        <span v-if="targets.has(s.sq)" class="pointer-events-none absolute rounded-full" :class="s.piece ? 'inset-[5%] border-[4px] border-[#1a2e05]/50' : 'h-[28%] w-[28%] bg-[#1a2e05]/45'"></span>
+        <span v-if="targets.has(s.sq)" class="pointer-events-none absolute rounded-full" :class="s.piece ? 'inset-[5%] border-[4px] border-[#2a1a0a]/50' : 'h-[28%] w-[28%] bg-[#2a1a0a]/45'"></span>
       </button>
     </div>
     <svg v-if="line" viewBox="0 0 8 8" class="pointer-events-none absolute inset-0" aria-hidden="true">
-      <defs><marker id="tip" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f59e0b" /></marker></defs>
-      <line v-bind="line" stroke="#f59e0b" stroke-width=".16" stroke-opacity=".9" marker-end="url(#tip)" />
+      <defs><marker id="tip" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8e2b26" /></marker></defs>
+      <line v-bind="line" stroke="#8e2b26" stroke-width=".16" stroke-opacity=".9" marker-end="url(#tip)" />
     </svg>
     <div v-if="promo" class="absolute inset-0 grid place-items-center rounded-xl bg-bg/70">
       <div class="card flex gap-2 !p-3" role="group" aria-label="Elige la pieza"><button v-for="t in ['q', 'r', 'b', 'n']" :key="t" class="h-14 w-14 rounded-lg border border-line bg-[#7fa58c] hover:border-teal" :aria-label="NAMES[t]" @click="emit('move', promo + t)"><Piece :type="t" :white="game.turn() === 'w'" /></button></div>
@@ -74,8 +74,8 @@ const line = computed(() => {
 </template>
 
 <style scoped>
-.last { box-shadow: inset 0 0 0 100px rgba(250, 204, 21, .38); }
-.from { box-shadow: inset 0 0 0 100px rgba(163, 230, 53, .55); }
+.last { box-shadow: inset 0 0 0 100px rgba(226, 176, 74, .42); }
+.from { box-shadow: inset 0 0 0 100px rgba(214,168,100, .55); }
 .check { box-shadow: inset 0 0 0 100px rgba(239, 68, 68, .6); }
-.sq:focus-visible { outline: 3px solid #a3e635; outline-offset: -3px; z-index: 1; }
+.sq:focus-visible { outline: 3px solid #d6a864; outline-offset: -3px; z-index: 1; }
 </style>

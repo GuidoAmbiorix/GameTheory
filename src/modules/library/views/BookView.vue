@@ -5,6 +5,7 @@ import { IconCircleCheckFilled, IconCircle } from '@tabler/icons-vue'
 import { useLive } from '@/modules/shared/composables/useLive'
 import { key, listChapters, readSet } from '@/db/queries'
 import { db } from '@/db/database'
+import { specialtyOf } from '@/modules/specialties/specialties'
 import ProgressBar from '@/modules/shared/components/ProgressBar.vue'
 
 const route = useRoute()
@@ -20,13 +21,13 @@ const firstUnread = computed(() => chapters.value.find((c) => !done.value.has(ke
 <template>
   <div v-if="book" class="flex flex-col gap-10">
     <header class="flex flex-col gap-4">
-      <span class="eyebrow">Nivel {{ book.level }} · Libro {{ book.order }} de 12</span>
+      <RouterLink v-if="specialtyOf(slug)" :to="`/especializacion/${specialtyOf(slug)?.id}`" class="self-start text-[15px] text-teal underline underline-offset-4">{{ specialtyOf(slug)?.name }}</RouterLink>
       <h1 class="text-[clamp(28px,5vw,46px)] font-extrabold tracking-tight">{{ book.title }}</h1>
       <p class="text-lg text-muted">{{ book.titleEs }} · {{ book.author }}<template v-if="book.year"> · {{ book.year }}</template></p>
       <p v-if="book.sourceNote" class="soft-box bg-gold-soft"><b>Nota sobre la fuente:</b> {{ book.sourceNote }}</p>
       <p class="lede !text-ink">{{ book.intro }}</p>
       <div class="panel-hl p-6">
-        <span class="font-mono text-[12.5px] uppercase tracking-[0.1em] opacity-70">Por qué está en la especialización</span>
+        <span class="font-mono text-[12.5px]  opacity-70">Por qué está en la especialización</span>
         <p class="mt-2 text-[17px]">{{ book.whyItMatters }}</p>
       </div>
       <div class="flex flex-wrap items-center gap-4">

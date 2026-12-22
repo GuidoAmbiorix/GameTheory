@@ -5,7 +5,7 @@ import { IconChevronLeft, IconChevronRight, IconTextDecrease, IconTextIncrease }
 import type { ChapterRow } from '@/db/database'
 import type { Concept } from '@/content/schema'
 import ChapterPages from './ChapterPages.vue'
-import { pageCount, pageFromRatio, pagesEquivalent, ratioOf, spreadStart } from './pages'
+import { pageCount, pageFromRatio, pageLabel, pagesEquivalent, ratioOf, shownPct, spreadStart } from './pages'
 
 const props = defineProps<{ bookTitle: string; chapter: ChapterRow; label: string; terms: Concept[]; missions: Set<number>; startRatio: number }>()
 const emit = defineEmits<{
@@ -32,7 +32,7 @@ let ratio = props.startRatio
 
 const offset = computed(() => spreadStart(page.value, perSpread.value) * (colW.value + gap.value))
 const lastVisible = computed(() => Math.min(total.value - 1, spreadStart(page.value, perSpread.value) + perSpread.value - 1))
-const pct = computed(() => Math.round(ratioOf(lastVisible.value, total.value) * 100))
+const pct = computed(() => shownPct(spreadStart(page.value, perSpread.value), lastVisible.value, total.value))
 const leftNum = computed(() => spreadStart(page.value, perSpread.value) + 1)
 
 function readFont() {
@@ -41,6 +41,26 @@ function readFont() {
     return v >= 0 && v < FONT_SIZES.length ? v : 1
   } catch {
     return 1
+  }
+}
+// Papel, sepia o noche: se recuerda en este dispositivo.
+const TONES = [{ id: 'papel', label: 'Papel' }, { id: 'sepia', label: 'Sepia' }, { id: 'noche', label: 'Noche' }] as const
+type Tone = (typeof TONES)[number]['id']
+const TONE_KEY = 'gt-papel'
+const tone = ref<Tone>(readTone())
+function readTone(): Tone {
+  try {
+    return TONES.find((t) => t.id === localStorage.getItem(TONE_KEY))?.id ?? 'papel'
+  } catch {
+    return 'papel'
+  }
+}
+function setTone(t: Tone) {
+  tone.value = t
+  try {
+    localStorage.setItem(TONE_KEY, t)
+  } catch {
+    /* sin almacenamiento */
   }
 }
 function setFont(step: number) {
@@ -155,7 +175,7 @@ watch([fontStep, perSpread, () => props.chapter], () => layout())
   <div class="flex flex-col gap-3">
     <div
       class="book paper relative w-full select-text overflow-hidden rounded-[6px] lg:rounded-[10px]"
-      :class="wide ? 'h-[min(calc(100dvh-230px),860px)] min-h-[460px]' : 'h-[calc(100dvh-210px)] min-h-[420px]'"
+      :class="[tone, wide ? 'h-[min(calc(100dvh-270px),860px)] min-h-[460px]' : 'h-[calc(100dvh-300px)] min-h-[380px]']"
       @pointerdown="onDown"
       @pointerup="onUp"
       @click="onClick"
@@ -196,14 +216,17 @@ watch([fontStep, perSpread, () => props.chapter], () => layout())
     </div>
 
     <!-- Barra de lectura -->
+    <div class="flex justify-center gap-1" role="group" aria-label="Color del papel">
+      <button v-for="t in TONES" :key="t.id" class="rounded-[3px] border px-3.5 py-1.5 text-[14px] transition" :class="tone === t.id ? 'border-teal text-ink' : 'border-transparent text-muted hover:text-ink'" :aria-pressed="tone === t.id" @click="setTone(t.id)">{{ t.label }}</button>
+    </div>
     <div class="flex items-center gap-2 sm:gap-3">
       <button class="btn-ghost !px-2.5" aria-label="Página anterior" :disabled="page === 0" @click="go(-1)"><IconChevronLeft :size="18" /></button>
       <div class="flex min-w-0 flex-1 flex-col gap-1">
         <span class="block h-1.5 overflow-hidden rounded-full bg-line" role="progressbar" :aria-valuenow="pct" aria-valuemin="0" aria-valuemax="100">
-          <span class="block h-full rounded-full bg-teal shadow-[0_0_8px_rgb(var(--gt-teal)/.6)] transition-[width] duration-300" :style="{ width: pct + '%' }"></span>
+          <span class="block h-full rounded-full bg-teal transition-[width] duration-300" :style="{ width: pct + '%' }"></span>
         </span>
-        <span class="flex justify-between font-mono text-[11px] text-muted">
-          <span>{{ lastVisible + 1 }} / {{ total }}</span><span>{{ pct }}%</span>
+        <span class="flex justify-between text-[13px] text-muted">
+          <span>{{ pageLabel(leftNum - 1, lastVisible, total) }}</span><span>{{ pct }}%</span>
         </span>
       </div>
       <button class="btn-ghost !px-2.5" aria-label="Letra más pequeña" :disabled="fontStep === 0" @click="setFont(fontStep - 1)"><IconTextDecrease :size="18" /></button>
@@ -220,11 +243,11 @@ watch([fontStep, perSpread, () => props.chapter], () => layout())
     radial-gradient(120% 90% at 50% 40%, transparent 60%, rgba(120, 90, 50, 0.12) 100%),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .2 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.4) inset,
+    0 1px 0 rgba(255, 255, 255, 0.06) inset,
     0 0 0 1px rgba(0, 0, 0, 0.25),
-    3px 3px 0 -1px #e9dfcb, 6px 6px 0 -2px #ddd1b9,
+    3px 3px 0 -1px var(--edge-1), 6px 6px 0 -2px var(--edge-2),
     0 24px 60px rgba(0, 0, 0, 0.55),
-    0 0 40px rgba(163, 230, 53, 0.06);
+    0 0 40px rgba(214,168,100, 0.04);
   touch-action: pan-y;
   cursor: default;
 }
@@ -234,7 +257,7 @@ watch([fontStep, perSpread, () => props.chapter], () => layout())
 }
 .running {
   position: absolute; top: 16px; max-width: calc(50% - 70px); overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
-  font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(var(--gt-muted));
+  font-family: 'Instrument Sans', sans-serif; font-size: 12px; color: rgb(var(--gt-muted));
 }
 .running.text-center { max-width: none; }
 .folio { position: absolute; bottom: 14px; font-family: Literata, Georgia, serif; font-size: 12.5px; color: rgb(var(--gt-muted)); }

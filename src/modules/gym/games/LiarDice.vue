@@ -91,15 +91,15 @@ function next() {
         <div v-for="side in ['Máquina', 'Tú']" :key="side" class="flex flex-wrap items-center gap-3">
           <span class="w-20 font-bold">{{ side }}</span>
           <svg v-for="(d, k) in side === 'Tú' ? mine : his" :key="k" viewBox="0 0 30 30" class="die h-11 w-11" :aria-label="side === 'Tú' || phase === 'show' ? `dado ${d}` : 'dado oculto'" role="img">
-            <rect x="1" y="1" width="28" height="28" rx="6" :fill="side === 'Tú' || phase === 'show' ? (phase === 'show' && last?.face === d ? '#fbbf24' : '#fbf8ee') : '#1a2e05'" stroke="#84cc16" />
+            <rect x="1" y="1" width="28" height="28" rx="6" :fill="side === 'Tú' || phase === 'show' ? (phase === 'show' && last?.face === d ? '#fbbf24' : '#fbf8ee') : '#2a1a0a'" stroke="#b98a45" />
             <template v-if="side === 'Tú' || phase === 'show'"><circle v-for="(p, i) in [[], [[15, 15]], [[8, 8], [22, 22]], [[8, 8], [15, 15], [22, 22]], [[8, 8], [22, 22], [8, 22], [22, 8]], [[8, 8], [22, 22], [8, 22], [22, 8], [15, 15]], [[8, 7], [8, 15], [8, 23], [22, 7], [22, 15], [22, 23]]][d]" :key="i" :cx="p[0]" :cy="p[1]" r="2.6" fill="#16201b" /></template>
-            <text v-else x="15" y="21" text-anchor="middle" font-size="16" font-weight="700" fill="#a3e635">?</text>
+            <text v-else x="15" y="21" text-anchor="middle" font-size="16" font-weight="700" fill="#d6a864">?</text>
           </svg>
         </div>
         <ol v-if="log.length" class="flex flex-wrap gap-2 text-[14px]"><li v-for="(x, k) in log" :key="k" class="rounded-lg border px-2.5 py-1" :class="k === log.length - 1 ? 'border-gold bg-gold-soft font-bold' : 'border-line text-muted'">{{ x.me ? 'Tú' : 'Máquina' }}: {{ say(x.b) }}</li></ol>
       </template>
       <template v-if="phase === 'play'">
-        <p v-if="turn === 'it'" class="font-mono text-[13px] text-teal">&gt; la máquina piensa…</p>
+        <p v-if="turn === 'it'" class="font-mono text-[13px] text-teal">la máquina piensa…</p>
         <template v-else>
           <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Tu apuesta">
             <button class="btn-ghost !px-3" aria-label="Menos dados" :disabled="pick.n <= 1" @click="pick.n--">−</button><b class="w-20 text-center">{{ pick.n }} {{ pick.n === 1 ? 'dado' : 'dados' }}</b><button class="btn-ghost !px-3" aria-label="Más dados" :disabled="pick.n >= dice * 2" @click="pick.n++">+</button>

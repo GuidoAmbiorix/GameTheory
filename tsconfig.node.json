@@ -2,7 +2,11 @@
   "extends": "@tsconfig/node20/tsconfig.json",
   "include": [
     "vite.config.*",
-    "vitest.config.*"
+    "vitest.config.*",
+    "tools/mesa_local.ts",
+    "src/modules/members/types.ts",
+    "src/modules/members/server/*.ts",
+    "src/modules/sync/merge.ts"
   ],
   "compilerOptions": {
     "composite": true,

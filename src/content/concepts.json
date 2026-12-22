@@ -4801,5 +4801,293 @@
   "term": "Zorro y erizo",
   "english": "Fox and hedgehog",
   "definition": "Estilos de pensamiento según Tetlock: el erizo explica todo con una gran idea; el zorro combina muchas perspectivas y matices. Los zorros pronostican mejor."
+ },
+ {
+  "slug": "practica-de-recuperacion",
+  "term": "Práctica de recuperación",
+  "english": "Retrieval practice",
+  "definition": "Traer algo a la memoria sin mirarlo. El esfuerzo de recordar fortalece el recuerdo más que volver a leer."
+ },
+ {
+  "slug": "practica-espaciada",
+  "term": "Práctica espaciada",
+  "english": "Spaced practice",
+  "definition": "Repartir los repasos en el tiempo, dejando que se olvide un poco entre uno y otro."
+ },
+ {
+  "slug": "practica-intercalada",
+  "term": "Práctica intercalada",
+  "english": "Interleaving",
+  "definition": "Mezclar tipos de problemas o habilidades en la misma sesión para aprender a distinguir cuál es cuál."
+ },
+ {
+  "slug": "dificultad-deseable",
+  "term": "Dificultad deseable",
+  "english": "Desirable difficulty",
+  "definition": "Obstáculo que frena el avance a corto plazo pero mejora el aprendizaje, siempre que puedas superarlo."
+ },
+ {
+  "slug": "ilusion-de-saber",
+  "term": "Ilusión de saber",
+  "english": "Illusion of knowing",
+  "definition": "Confundir la familiaridad con un texto con dominarlo."
+ },
+ {
+  "slug": "elaboracion",
+  "term": "Elaboración",
+  "english": "Elaboration",
+  "definition": "Dar sentido a lo nuevo explicándolo con tus palabras y uniéndolo a lo que ya sabes."
+ },
+ {
+  "slug": "generacion",
+  "term": "Generación",
+  "english": "Generation",
+  "definition": "Intentar una respuesta antes de que te la enseñen; aun fallando, prepara la mente para aprenderla."
+ },
+ {
+  "slug": "mentalidad-de-crecimiento",
+  "term": "Mentalidad de crecimiento",
+  "english": "Growth mindset",
+  "definition": "Creer que la capacidad aumenta con esfuerzo y buena estrategia, no que viene fijada."
+ },
+ {
+  "slug": "idea-pegajosa",
+  "term": "Idea pegajosa",
+  "english": "Sticky idea",
+  "definition": "Idea que se entiende, se recuerda y cambia lo que alguien piensa o hace."
+ },
+ {
+  "slug": "maldicion-del-conocimiento",
+  "term": "Maldición del conocimiento",
+  "english": "Curse of knowledge",
+  "definition": "Dificultad de quien sabe algo para imaginar cómo es no saberlo, lo que vuelve abstractas sus explicaciones."
+ },
+ {
+  "slug": "intencion-del-mando",
+  "term": "Intención del mando",
+  "english": "Commander's intent",
+  "definition": "Frase simple que dice el resultado buscado, para que cada quien pueda improvisar cuando el plan falle."
+ },
+ {
+  "slug": "brecha-de-curiosidad",
+  "term": "Brecha de curiosidad",
+  "english": "Curiosity gap",
+  "definition": "Tensión que aparece al notar que falta una pieza entre lo que sabemos y lo que queremos saber."
+ },
+ {
+  "slug": "credencial-comprobable",
+  "term": "Credencial comprobable",
+  "english": "Testable credential",
+  "definition": "Afirmación que el oyente puede verificar por sí mismo, sin fiarse de una autoridad."
+ },
+ {
+  "slug": "argumento",
+  "term": "Argumento",
+  "english": "Argument",
+  "definition": "Conjunto de razones o pruebas que apoyan una conclusión. No es una pelea ni una simple opinión."
+ },
+ {
+  "slug": "premisa",
+  "term": "Premisa",
+  "english": "Premise",
+  "definition": "Afirmación que se ofrece como razón para aceptar la conclusión."
+ },
+ {
+  "slug": "conclusion",
+  "term": "Conclusión",
+  "english": "Conclusion",
+  "definition": "Afirmación que se quiere sostener con las premisas."
+ },
+ {
+  "slug": "argumento-deductivo",
+  "term": "Argumento deductivo",
+  "english": "Deductive argument",
+  "definition": "Razonamiento cuya forma garantiza que, si las premisas son verdaderas, la conclusión también lo es."
+ },
+ {
+  "slug": "argumento-inductivo",
+  "term": "Argumento inductivo",
+  "english": "Inductive argument",
+  "definition": "Razonamiento cuyas premisas hacen probable la conclusión, sin garantizarla."
+ },
+ {
+  "slug": "contraejemplo",
+  "term": "Contraejemplo",
+  "english": "Counterexample",
+  "definition": "Caso que muestra que una afirmación general no siempre se cumple."
+ },
+ {
+  "slug": "argumento-por-analogia",
+  "term": "Argumento por analogía",
+  "english": "Argument by analogy",
+  "definition": "Razonar que, si dos casos se parecen en lo importante, lo cierto en uno lo será también en el otro."
+ },
+ {
+  "slug": "correlacion-y-causa",
+  "term": "Correlación y causa",
+  "english": "Correlation and causation",
+  "definition": "Que dos cosas varíen juntas no prueba que una produzca la otra; puede haber azar, causa inversa o una causa común."
+ },
+ {
+  "slug": "falacia",
+  "term": "Falacia",
+  "english": "Fallacy",
+  "definition": "Error de razonamiento que parece convincente."
+ },
+ {
+  "slug": "hombre-de-paja",
+  "term": "Hombre de paja",
+  "english": "Straw man",
+  "definition": "Deformar la postura ajena para refutarla con facilidad."
+ },
+ {
+  "slug": "peticion-de-principio",
+  "term": "Petición de principio",
+  "english": "Begging the question",
+  "definition": "Usar como razón, de forma disimulada, lo mismo que se quería demostrar."
+ },
+ {
+  "slug": "falso-dilema",
+  "term": "Falso dilema",
+  "english": "False dilemma",
+  "definition": "Presentar solo dos opciones cuando hay más."
+ },
+ {
+  "slug": "principio-de-caridad",
+  "term": "Principio de caridad",
+  "english": "Principle of charity",
+  "definition": "Interpretar la postura del otro en su versión más razonable antes de criticarla."
+ },
+ {
+  "slug": "metodo-directo-e-indirecto",
+  "term": "Método directo e indirecto",
+  "english": "Direct and indirect methods",
+  "definition": "Combinar una acción esperada, que ocupa al rival, con otra inesperada, que decide el resultado."
+ },
+ {
+  "slug": "ventaja-de-posicion",
+  "term": "Ventaja de posición",
+  "english": "Positional advantage",
+  "definition": "Colocarse de modo que el resultado sea favorable antes de que empiece el enfrentamiento."
+ },
+ {
+  "slug": "zugzwang",
+  "term": "Zugzwang",
+  "english": "Zugzwang",
+  "definition": "Situación en la que tener que mover perjudica: cualquier jugada empeora la posición."
+ },
+ {
+  "slug": "conocimiento-previo",
+  "term": "Conocimiento previo",
+  "english": "Foreknowledge",
+  "definition": "Información sobre la situación real del otro, obtenida de personas y no de suposiciones."
+ },
+ {
+  "slug": "interes-compuesto",
+  "term": "Interés compuesto",
+  "english": "Compounding",
+  "definition": "Crecimiento que se calcula también sobre lo ya ganado; lo decisivo es el tiempo que se deja actuar."
+ },
+ {
+  "slug": "margen-de-seguridad",
+  "term": "Margen de seguridad",
+  "english": "Margin of safety",
+  "definition": "Distancia entre lo que esperas que ocurra y lo que puedes soportar si te equivocas."
+ },
+ {
+  "slug": "eventos-de-cola",
+  "term": "Eventos de cola",
+  "english": "Tail events",
+  "definition": "Sucesos poco frecuentes que producen la mayor parte del resultado."
+ },
+ {
+  "slug": "riesgo-de-ruina",
+  "term": "Riesgo de ruina",
+  "english": "Risk of ruin",
+  "definition": "Posibilidad de una pérdida que te saca del juego y te impide aprovechar lo que venga después."
+ },
+ {
+  "slug": "riqueza-invisible",
+  "term": "Riqueza invisible",
+  "english": "Hidden wealth",
+  "definition": "Lo que se tiene y no se ha gastado. No se ve, a diferencia del lujo."
+ },
+ {
+  "slug": "suficiencia",
+  "term": "Suficiencia",
+  "english": "Enough",
+  "definition": "Punto en el que arriesgar lo que tienes y necesitas por algo que no necesitas deja de tener sentido."
+ },
+ {
+  "slug": "registro-de-tiempo",
+  "term": "Registro de tiempo",
+  "english": "Time log",
+  "definition": "Anotar en el momento en qué se va el tiempo, para decidir con datos y no con la memoria."
+ },
+ {
+  "slug": "contribucion",
+  "term": "Contribución",
+  "english": "Contribution",
+  "definition": "Resultado que la organización necesita de ti, distinto de las tareas que haces."
+ },
+ {
+  "slug": "abandono-planificado",
+  "term": "Abandono planificado",
+  "english": "Planned abandonment",
+  "definition": "Dejar a propósito lo que ya no produce, para liberar gente y tiempo."
+ },
+ {
+  "slug": "condiciones-limite",
+  "term": "Condiciones límite",
+  "english": "Boundary conditions",
+  "definition": "Requisitos mínimos que una decisión debe cumplir para resolver el problema."
+ },
+ {
+  "slug": "mentalidad-de-explorador",
+  "term": "Mentalidad de explorador",
+  "english": "Scout mindset",
+  "definition": "Querer ver las cosas como son y no como te gustaría que fueran."
+ },
+ {
+  "slug": "mentalidad-de-soldado",
+  "term": "Mentalidad de soldado",
+  "english": "Soldier mindset",
+  "definition": "Usar el razonamiento para defender lo que ya crees y atacar lo contrario."
+ },
+ {
+  "slug": "prueba-del-doble-rasero",
+  "term": "Prueba del doble rasero",
+  "english": "Double standard test",
+  "definition": "Preguntarte si juzgarías igual a otra persona o a otro grupo en la misma situación."
+ },
+ {
+  "slug": "prueba-del-statu-quo",
+  "term": "Prueba del statu quo",
+  "english": "Status quo bias test",
+  "definition": "Imaginar que tu situación actual no fuera la actual y preguntarte si la elegirías."
+ },
+ {
+  "slug": "bucle-del-habito",
+  "term": "Bucle del hábito",
+  "english": "Habit loop",
+  "definition": "Secuencia de señal, anhelo, respuesta y recompensa que fija una conducta."
+ },
+ {
+  "slug": "intencion-de-implementacion",
+  "term": "Intención de implementación",
+  "english": "Implementation intention",
+  "definition": "Plan que fija cuándo y dónde harás algo concreto."
+ },
+ {
+  "slug": "acumulacion-de-habitos",
+  "term": "Acumulación de hábitos",
+  "english": "Habit stacking",
+  "definition": "Unir un hábito nuevo a otro que ya haces."
+ },
+ {
+  "slug": "regla-de-los-dos-minutos",
+  "term": "Regla de los dos minutos",
+  "english": "Two-minute rule",
+  "definition": "Reducir el comienzo de un hábito a algo que tome dos minutos o menos."
  }
 ]

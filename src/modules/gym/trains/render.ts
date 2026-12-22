@@ -263,7 +263,7 @@ export class Renderer {
     c.fillStyle = '#14201b'
     c.textAlign = 'center'
     c.textBaseline = 'middle'
-    c.font = `700 ${Math.round(s * 0.62)}px "Space Grotesk", sans-serif`
+    c.font = `700 ${Math.round(s * 0.62)}px "Instrument Sans", sans-serif`
     c.fillText(letter(k), 0, s * 0.15)
     c.fillStyle = '#ffe9a8'
     c.fillRect(-s * 0.62, s * 0.55, s * 0.24, s * 0.2)
@@ -369,7 +369,7 @@ export class Renderer {
       this.house(c, x + shake, y, k, 1 + Math.max(0, pulse) * 0.16)
       if (!names) return
       const f = Math.max(10.5, Math.min(14, size * 0.17))
-      c.font = `700 ${f}px "Space Grotesk", sans-serif`
+      c.font = `700 ${f}px "Instrument Sans", sans-serif`
       const lines = wrap(c, names[k], Math.max(size * 1.35, 74))
       const bw = Math.max(...lines.map((q) => c.measureText(q).width)) + 12
       const bh = lines.length * f * 1.12 + 6
@@ -440,7 +440,7 @@ export class Renderer {
         c.fillStyle = '#14201b'
         c.textAlign = 'center'
         c.textBaseline = 'middle'
-        c.font = `700 ${Math.round(s * 1.25)}px "Space Grotesk", sans-serif`
+        c.font = `700 ${Math.round(s * 1.25)}px "Instrument Sans", sans-serif`
         c.fillText(names ? String(t.id) : letter(t.target), x, y + s * 0.08)
       }
     }
@@ -517,7 +517,7 @@ export class Renderer {
       c.arc(x, y, 13, 0, 6.3)
       c.fill()
       c.fillStyle = '#fff'
-      c.font = '700 16px "Space Grotesk", sans-serif'
+      c.font = '700 16px "Instrument Sans", sans-serif'
       c.fillText(q.text, x, y + 1)
     }
     c.globalAlpha = 1

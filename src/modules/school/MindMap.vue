@@ -83,7 +83,7 @@ function toggle() {
       <aside class="card hidden flex-col gap-3 !p-5 md:flex" aria-live="polite">
         <p v-if="covered(idea)" class="text-muted">Toca una idea tapada cuando la hayas dicho.</p>
         <template v-else>
-          <span class="eyebrow">// {{ school.branches[idea.branch].question }}</span>
+          <span class="eyebrow">{{ school.branches[idea.branch].question }}</span>
           <h3 class="text-xl font-bold">{{ idea.title }}</h3>
           <p class="text-[17px] font-bold text-teal">{{ idea.rule }}</p>
           <p class="text-[15.5px]">{{ idea.why }}</p>
@@ -97,6 +97,6 @@ function toggle() {
 
 <style scoped>
 .node:focus-visible { outline: none; }
-.node:focus-visible rect { stroke: #a3e635; stroke-width: 3; }
-.node:hover rect { stroke: #a3e635; }
+.node:focus-visible rect { stroke: #d6a864; stroke-width: 3; }
+.node:hover rect { stroke: #d6a864; }
 </style>

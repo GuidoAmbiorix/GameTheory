@@ -2,25 +2,26 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Tokens RGB (canales separados para que Tailwind aplique opacidad). Estilo consola «C»: siempre oscuro. */
+/* Tokens RGB (canales separados para que Tailwind aplique opacidad). Diseño «La mesa»: siempre oscuro. */
 :root {
-  --gt-bg: 10 15 13;
-  --gt-surface: 17 26 22;
-  --gt-ink: 231 245 233;
-  --gt-muted: 150 162 156;
-  --gt-line: 39 53 46;
-  --gt-red: 248 113 113;
-  --gt-teal: 163 230 53;
-  --gt-gold: 251 191 36;
-  --gt-violet: 167 139 250;
-  --gt-red-soft: 42 22 22;
-  --gt-teal-soft: 26 38 16;
-  --gt-gold-soft: 40 32 12;
-  --gt-violet-soft: 30 26 48;
+  --gt-bg: 11 8 7;
+  --gt-surface: 21 16 14;
+  --gt-ink: 236 225 207;
+  --gt-muted: 170 154 132;
+  --gt-line: 53 40 31;
+  --gt-red: 232 104 90;
+  --gt-teal: 214 168 100; /* latón: color principal */
+  --gt-gold: 148 178 210; /* acero: color secundario, el rival */
+  --gt-violet: 190 158 198;
+  --gt-red-soft: 46 20 17;
+  --gt-teal-soft: 42 31 19;
+  --gt-gold-soft: 22 31 42;
+  --gt-violet-soft: 38 27 41;
+  --gt-ox: 142 43 38; /* rojo sangre: avance */
   /* Papel del lector */
   --gt-paper: 246 239 226;
   --gt-paper-ink: 43 36 28;
-  --gt-paper-muted: 120 106 88;
+  --gt-paper-muted: 112 98 80;
   color-scheme: dark;
 }
 
@@ -29,29 +30,32 @@
   body {
     line-height: 1.6;
     background-color: rgb(var(--gt-bg));
-    background-image: radial-gradient(rgba(163, 230, 53, 0.07) 1px, transparent 1px);
-    background-size: 18px 18px;
-    background-attachment: fixed;
   }
-  h1, h2, h3, h4 { font-family: theme('fontFamily.display'); line-height: 1.15; text-wrap: balance; letter-spacing: -0.01em; }
+  h1, h2, h3, h4 { line-height: 1.15; text-wrap: balance; }
+  /* En grande, la Bodoni afina tanto sus trazos que en claro sobre negro parecen brillar: se fija el corte de texto, más firme. */
+  h1, h2 { font-family: theme('fontFamily.display'); font-weight: 600 !important; }
+  h1, h2, .font-display { font-variation-settings: 'opsz' 6; }
+  .font-mono { font-variant-numeric: tabular-nums; }
   :focus-visible { outline: 2px solid rgb(var(--gt-teal)); outline-offset: 2px; }
   ::selection { background: rgb(var(--gt-teal) / 0.35); }
 }
 
 @layer components {
-  .eyebrow { @apply font-mono text-[12px] uppercase tracking-[0.12em] text-teal; }
-  .card { @apply rounded-[14px] border border-line bg-surface p-4 sm:p-5; }
+  .eyebrow { @apply text-[14px] text-muted; }
+  .eyebrow { display: inline-block; }
+  .eyebrow::first-letter { text-transform: uppercase; }
+  .card { @apply rounded border border-line bg-surface p-4 sm:p-5; }
   .lede { @apply text-[17px] sm:text-[19px] text-muted max-w-[66ch]; }
   .prose-gt p { @apply max-w-[68ch]; }
-  .btn { @apply inline-flex items-center gap-2 rounded-xl px-4 py-2 font-bold text-[15px] transition disabled:opacity-50 disabled:cursor-default; }
-  .btn-primary { @apply btn bg-teal text-bg shadow-[0_0_18px_rgba(163,230,53,.25)] hover:brightness-110; }
+  .btn { @apply inline-flex items-center gap-2 rounded-[3px] px-4 py-2 font-semibold text-[15px] transition disabled:opacity-50 disabled:cursor-default; }
+  .btn-primary { @apply btn bg-teal text-bg hover:brightness-110; }
   .btn-red { @apply btn bg-red text-bg hover:brightness-110; }
   .btn-ghost { @apply btn border border-line bg-surface text-ink hover:border-teal hover:text-teal; }
-  .chip { @apply grid h-11 w-11 flex-none place-items-center rounded-xl font-mono text-[15px] font-bold; }
-  .pill { @apply inline-flex items-center rounded-full px-2.5 py-0.5 font-mono text-[11px] font-bold; }
-  .soft-box { @apply rounded-xl px-3.5 py-3 sm:px-4 text-[15.5px]; }
-  .field { @apply w-full rounded-xl border border-line bg-surface px-3 py-2 text-ink placeholder:text-muted/70 focus:border-teal focus:outline-none; }
-  .panel-hl { @apply rounded-[14px] border border-teal/40 bg-teal-soft text-ink; }
+  .chip { @apply grid h-11 w-11 flex-none place-items-center rounded font-mono text-[15px] font-bold; }
+  .pill { @apply inline-flex items-center rounded-[3px] px-2.5 py-0.5 font-mono text-[11px] font-bold; }
+  .soft-box { @apply rounded px-3.5 py-3 sm:px-4 text-[15.5px]; }
+  .field { @apply w-full rounded-[3px] border border-line bg-bg px-3 py-2 text-ink placeholder:text-muted/70 focus:border-teal focus:outline-none; }
+  .panel-hl { @apply rounded border border-teal/40 bg-teal-soft text-ink; }
 }
 
 /* Dentro del papel, los tokens pasan a tinta sobre crema: los componentes compartidos (diagramas) se adaptan solos. */
@@ -59,18 +63,56 @@
   --gt-bg: 236 226 206;
   --gt-surface: 246 239 226;
   --gt-ink: 43 36 28;
-  --gt-muted: 112 98 80;
+  --gt-muted: 106 92 74;
   --gt-line: 214 199 172;
-  --gt-teal: 72 110 20;
-  --gt-teal-soft: 226 232 196;
-  --gt-red: 168 50 38;
+  --gt-teal: 122 76 18;
+  --gt-teal-soft: 238 223 190;
+  --gt-red: 160 42 34;
   --gt-red-soft: 243 218 206;
-  --gt-gold: 146 98 8;
-  --gt-gold-soft: 244 226 186;
-  --gt-violet: 88 70 170;
-  --gt-violet-soft: 228 222 240;
+  --gt-gold: 44 84 126;
+  --gt-gold-soft: 218 227 233;
+  --gt-violet: 104 62 120;
+  --gt-violet-soft: 232 220 236;
+  --edge-1: #e9dfcb;
+  --edge-2: #ddd1b9;
   color: rgb(var(--gt-ink));
   color-scheme: light;
+}
+.paper.sepia {
+  --gt-bg: 208 187 146;
+  --gt-surface: 220 200 162;
+  --gt-ink: 46 33 21;
+  --gt-muted: 84 64 38;
+  --gt-line: 186 160 114;
+  --gt-teal: 98 56 8;
+  --gt-teal-soft: 206 180 130;
+  --gt-red: 134 28 22;
+  --gt-red-soft: 222 182 152;
+  --gt-gold: 28 64 104;
+  --gt-gold-soft: 196 198 184;
+  --gt-violet: 86 46 100;
+  --gt-violet-soft: 210 188 186;
+  --edge-1: #cdb68c;
+  --edge-2: #bfa678;
+}
+/* Noche: gris cálido y crema suave; blanco puro sobre negro cansa la vista. */
+.paper.noche {
+  --gt-bg: 16 14 13;
+  --gt-surface: 24 21 19;
+  --gt-ink: 216 207 191;
+  --gt-muted: 158 147 130;
+  --gt-line: 58 50 43;
+  --gt-teal: 208 166 104;
+  --gt-teal-soft: 42 33 23;
+  --gt-red: 226 112 98;
+  --gt-red-soft: 50 25 21;
+  --gt-gold: 146 174 204;
+  --gt-gold-soft: 26 34 44;
+  --gt-violet: 186 156 194;
+  --gt-violet-soft: 40 31 43;
+  --edge-1: #14110f;
+  --edge-2: #100e0c;
+  color-scheme: dark;
 }
 
 @media (prefers-reduced-motion: reduce) {

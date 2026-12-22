@@ -1,0 +1,970 @@
+{
+ "slug": "psychology-of-money",
+ "title": "The Psychology of Money",
+ "titleEs": "La psicología del dinero",
+ "author": "Morgan Housel",
+ "year": 2020,
+ "level": 12,
+ "order": 39,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas; puede faltar algún detalle.",
+ "intro": "Veinte capítulos breves con una tesis: con el dinero importa más el comportamiento que la inteligencia. Enseña a pensar en riesgo, paciencia, libertad y suficiencia. Es educación, no una recomendación de inversión.",
+ "whyItMatters": "Un plan mediocre que puedes mantener veinte años suele superar a uno brillante que abandonas en la primera caída. Es teoría de juegos contigo mismo como rival.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Nadie está loco",
+   "lede": "Tus experiencias son una parte mínima de lo que ha pasado en el mundo, pero forman la mayor parte de lo que crees. El capítulo invita a entender antes de juzgar.",
+   "centralIdea": "Cada persona decide con el dinero según el mundo que le tocó vivir, y eso le parece razonable.",
+   "simple": [
+    "Quien creció con una moneda que se hundía ve el ahorro distinto de quien creció con precios estables. Ninguno está loco."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La experiencia pesa más que el dato",
+     "simple": "Haber vivido una crisis enseña de un modo que leerla no puede. Por eso dos personas igual de listas llegan a conclusiones opuestas.",
+     "lesson": "Lo que viviste es una muestra pequeña.",
+     "life": "Pregunta en tu familia qué crisis recuerdan. Entenderás sus consejos sobre dinero.",
+     "crossRef": "Es la heurística de disponibilidad."
+    },
+    {
+     "title": "Toda decisión tiene su lógica",
+     "simple": "Conductas que desde fuera parecen absurdas responden a una necesidad o una esperanza que no ves.",
+     "lesson": "Busca el motivo antes que el error.",
+     "life": "Antes de criticar una compra de tu pareja, pregunta qué resolvía para ella."
+    },
+    {
+     "title": "Todos somos novatos",
+     "simple": "Muchas herramientas financieras modernas, como los planes de jubilación, son recientes. No hay generaciones de práctica acumulada.",
+     "lesson": "Equivocarse aquí es normal; no aprender, no.",
+     "life": "Trata tus finanzas como una habilidad: una lectura y un cambio pequeño por mes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Pregunta qué vivió",
+     "text": "Antes de decir que está mal."
+    },
+    {
+     "title": "Tu historia no es el mundo",
+     "text": "Es una muestra."
+    }
+   ],
+   "keyTerms": [
+    "heuristica-de-disponibilidad",
+    "ley-de-los-pequenos-numeros"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Suerte y riesgo",
+   "lede": "Los resultados dependen de más cosas que el esfuerzo individual. Reconocerlo cambia a quién admiras, qué copias y cómo te tratas al fallar.",
+   "centralIdea": "La suerte y el riesgo son hermanos: ningún resultado es tan bueno ni tan malo como parece.",
+   "simple": [
+    "Cruzar la calle sin mirar y llegar no te hace prudente."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Resultado y decisión son distintos",
+     "simple": "Una buena decisión puede salir mal y una mala puede salir bien. Al ver solo el resultado, aprendes la lección equivocada.",
+     "lesson": "Juzga el proceso además del final.",
+     "life": "Anota por qué invertiste o compraste. Revísalo después, saliera como saliera.",
+     "crossRef": "Es el error que Thinking in Bets llama juzgar por el resultado."
+    },
+    {
+     "title": "Cuidado con a quién copias",
+     "simple": "Los casos extremos son los que más suerte o mala suerte contienen y los menos repetibles. Los patrones amplios enseñan más.",
+     "lesson": "Copia lo que funciona a muchos, no a uno.",
+     "life": "En vez de imitar a un fundador famoso, mira qué hacen cien familias que llegaron tranquilas a los sesenta."
+    },
+    {
+     "title": "Perdonarse y no confiarse",
+     "simple": "Si hay suerte en el éxito y riesgo en el fracaso, toca humildad en lo primero y compasión en lo segundo.",
+     "lesson": "Prepara tu vida para que un golpe no te saque.",
+     "life": "Tras un buen año no subas tus gastos fijos al mismo ritmo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Ni genio ni tonto",
+     "text": "Casi siempre hay azar en medio."
+    },
+    {
+     "title": "Patrones, no ídolos",
+     "text": "Lo extremo no se repite."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-resultado",
+    "regresion-a-la-media"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Nunca es suficiente",
+   "lede": "Sin una idea de «suficiente», la meta se mueve cada vez que la alcanzas. El capítulo trata de poner un límite antes de perder lo importante.",
+   "centralIdea": "Arriesgar lo que tienes y necesitas por lo que no tienes y no necesitas no tiene sentido.",
+   "simple": [
+    "Si la meta corre contigo, nunca llegas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La meta que se mueve",
+     "simple": "Si la expectativa crece con el resultado, el esfuerzo sube y la satisfacción no.",
+     "lesson": "Detener la meta es una habilidad.",
+     "life": "Escribe hoy qué cifra y qué vida te bastarían. Vuelve a ella antes de aceptar más riesgo."
+    },
+    {
+     "title": "La comparación no tiene techo",
+     "simple": "Siempre hay alguien por encima. Esa carrera solo se gana no corriéndola.",
+     "lesson": "Elige con quién te comparas o deja de hacerlo.",
+     "life": "Compara tu ahorro con el tuyo de hace un año, no con el auto del vecino.",
+     "crossRef": "Es una carrera de ratas: todos gastan más y nadie avanza."
+    },
+    {
+     "title": "Lo que no se arriesga",
+     "simple": "Reputación, libertad, familia y salud no se recuperan con ganancias.",
+     "lesson": "Hay apuestas que no se aceptan a ningún precio.",
+     "life": "Haz una lista corta de lo que no pondrías en juego y consúltala ante una oferta tentadora."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Pon la línea",
+     "text": "Antes de necesitarla."
+    },
+    {
+     "title": "Suficiente no es poco",
+     "text": "Es saber parar."
+    }
+   ],
+   "keyTerms": [
+    "suficiencia",
+    "carrera-de-ratas",
+    "escala-relativa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "El efecto compuesto confunde",
+   "lede": "La mente calcula bien las sumas y mal las multiplicaciones repetidas. Por eso subestimamos lo que hace el tiempo.",
+   "centralIdea": "Los resultados enormes no exigen fuerzas enormes, sino un crecimiento aceptable mantenido mucho tiempo.",
+   "simple": [
+    "Ocho más ocho, nueve veces, es fácil. Ocho por ocho, nueve veces, nadie lo adivina."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El tiempo es el ingrediente",
+     "simple": "Buena parte de las grandes fortunas inversoras se explica por haber empezado temprano y no parar, además de por la habilidad.",
+     "lesson": "Los años valen más que los trucos.",
+     "life": "Automatiza un aporte pequeño este mes. La cantidad se ajusta después; el tiempo perdido, no."
+    },
+    {
+     "title": "Lo sostenible gana a lo óptimo",
+     "simple": "El mejor rendimiento de un año no se repite siempre. Uno aceptable durante décadas llega más lejos.",
+     "lesson": "Pregunta cuánto puedes mantener, no cuánto puedes alcanzar.",
+     "life": "Elige un ritmo de ahorro que no abandonarías en un mal mes."
+    },
+    {
+     "title": "No interrumpir",
+     "simple": "El crecimiento compuesto se rompe al detenerlo. Las decisiones que obligan a vender en mal momento son las más caras.",
+     "lesson": "Protege la continuidad.",
+     "life": "Mantén separado un fondo de emergencia para no tocar lo de largo plazo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Empieza y no pares",
+     "text": "En ese orden."
+    },
+    {
+     "title": "La intuición es lineal",
+     "text": "El crecimiento, no."
+    }
+   ],
+   "keyTerms": [
+    "interes-compuesto",
+    "ciclo-de-refuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Hacerse rico y seguir siéndolo",
+   "lede": "Son dos habilidades distintas y a veces opuestas. El capítulo pone la supervivencia en el centro de la estrategia.",
+   "centralIdea": "Conseguir dinero pide optimismo y riesgo; conservarlo pide humildad y miedo a perderlo todo.",
+   "simple": [
+    "Subir la montaña es una cosa. Bajar vivo, otra."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Sobrevivir es la estrategia",
+     "simple": "Quien sigue en pie en las malas épocas recoge las buenas. Una sola ruina anula muchos aciertos.",
+     "lesson": "Primero no quedar fuera.",
+     "life": "Antes de endeudarte para una oportunidad, calcula qué pasa si tus ingresos caen seis meses.",
+     "crossRef": "Es el «primero no perder» de Sun Tzu."
+    },
+    {
+     "title": "Un plan que admita fallos",
+     "simple": "Planear importa, pero lo más valioso del plan es que siga sirviendo cuando no se cumpla.",
+     "lesson": "Espera que algo salga distinto.",
+     "life": "Haz tu presupuesto con un ingreso algo menor que el real."
+    },
+    {
+     "title": "Optimista y paranoico a la vez",
+     "simple": "Se puede confiar en el largo plazo y temer el corto. La mezcla mantiene el rumbo y la prudencia.",
+     "lesson": "Cree en el destino y duda del camino.",
+     "life": "Invierte para dentro de veinte años y guarda efectivo para el mes que viene."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Seguir en el juego",
+     "text": "Es la primera meta."
+    },
+    {
+     "title": "Dos oficios",
+     "text": "Ganar y conservar."
+    }
+   ],
+   "keyTerms": [
+    "riesgo-de-ruina",
+    "margen-de-seguridad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Las colas mandan",
+   "lede": "En carteras, empresas y carreras, la mayoría de los intentos aporta poco y unos cuantos lo explican casi todo.",
+   "centralIdea": "Unos pocos sucesos producen la mayor parte del resultado, así que fallar mucho puede ser normal.",
+   "simple": [
+    "Un pescador vuelve con las manos vacías muchos días y paga el año con tres."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Pocos ganadores",
+     "simple": "En un mercado amplio, una minoría de empresas genera gran parte de la ganancia total. Quien diversifica no necesita adivinar cuáles.",
+     "lesson": "Puedes fallar a menudo y terminar bien.",
+     "life": "Prueba varias iniciativas pequeñas en el trabajo y no exijas que todas salgan."
+    },
+    {
+     "title": "Los días que cuentan",
+     "simple": "Tu conducta en los pocos momentos de pánico pesa más que miles de días tranquilos.",
+     "lesson": "Decide ahora cómo actuarás en la próxima caída.",
+     "life": "Escribe una carta para ti mismo que leerás cuando todo baje. Incluye por qué empezaste."
+    },
+    {
+     "title": "Mirar el conjunto",
+     "simple": "Juzgar cada inversión por separado causa dolor y malas decisiones. Lo que importa es la cartera completa.",
+     "lesson": "Evalúa el total.",
+     "life": "Revisa tus resultados una o dos veces al año, no cada mañana.",
+     "crossRef": "Es el encuadre amplio de Kahneman."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Fallar es parte",
+     "text": "Si el total acompaña."
+    },
+    {
+     "title": "Prepárate para el raro",
+     "text": "El día raro decide."
+    }
+   ],
+   "keyTerms": [
+    "eventos-de-cola",
+    "cisne-negro",
+    "encuadre-amplio"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Libertad",
+   "lede": "Hacer lo que quieres, cuando quieres y con quien quieres pesa más en la satisfacción que muchos bienes. El dinero vale por las opciones que compra.",
+   "centralIdea": "El mayor beneficio del dinero es controlar tu tiempo.",
+   "simple": [
+    "Un sueldo alto sin una hora libre es una jaula bien pintada."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Comprar tiempo",
+     "simple": "Unos ahorros dan margen para enfermar, esperar un trabajo mejor o decir que no.",
+     "lesson": "Cada ahorro es una porción de independencia.",
+     "life": "Mide tu ahorro en meses de libertad y no en pesos."
+    },
+    {
+     "title": "El control importa más que la tarea",
+     "simple": "Incluso un trabajo que te gusta pesa si no controlas el horario.",
+     "lesson": "Negocia autonomía además de sueldo.",
+     "life": "En tu próxima revisión pide un día sin reuniones o un horario flexible. Puede costarle poco a la empresa.",
+     "crossRef": "Es crear valor, como en Getting to Yes."
+    },
+    {
+     "title": "El trabajo que no se apaga",
+     "simple": "Quien trabaja con la cabeza se lleva el trabajo a casa. Tener más y sentirse con menos tiempo es posible a la vez.",
+     "lesson": "Pon un final al día.",
+     "life": "Fija una hora de cierre y anota lo pendiente para que no te siga."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Meses, no pesos",
+     "text": "Así se mide la libertad."
+    },
+    {
+     "title": "Tiempo propio",
+     "text": "El dividendo más alto."
+    }
+   ],
+   "keyTerms": [
+    "valor-de-opcion",
+    "batna"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "La paradoja del auto",
+   "lede": "Se compra lujo esperando respeto. Quien mira, piensa en el auto y no en su dueño.",
+   "centralIdea": "Nadie admira tus cosas tanto como tú; las miran imaginándose a sí mismos con ellas.",
+   "simple": [
+    "¿Recuerdas quién conducía el último auto bonito que viste? Yo tampoco."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La señal que no llega",
+     "simple": "El objeto caro quiere decir «admírame», pero el observador lo usa para soñar con su propia vida.",
+     "lesson": "Pregunta qué quieres conseguir con la compra.",
+     "life": "Antes de un gasto grande, completa: «Con esto espero que…». Si la respuesta es respeto, busca otra vía."
+    },
+    {
+     "title": "Lo que sí da respeto",
+     "simple": "Humildad, amabilidad e inteligencia suelen lograrlo mejor que los caballos de fuerza.",
+     "lesson": "Invierte en trato.",
+     "life": "Dedica una hora a ayudar a alguien nuevo. Se recordará más que tu reloj.",
+     "crossRef": "Es una señal costosa más creíble, porque el lujo se puede financiar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Miran el auto",
+     "text": "No al que conduce."
+    },
+    {
+     "title": "Respeto barato",
+     "text": "Se gana escuchando."
+    }
+   ],
+   "keyTerms": [
+    "senal-costosa",
+    "escala-relativa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "La riqueza es lo que no se ve",
+   "lede": "Juzgamos por lo visible: casas, ropa, viajes. El patrimonio es justamente el gasto que no ocurrió.",
+   "centralIdea": "Rico es quien ingresa mucho; con patrimonio es quien no lo ha gastado, y eso no se nota.",
+   "simple": [
+    "El auto que ves es dinero que alguien ya no tiene."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ingreso y patrimonio",
+     "simple": "Un ingreso alto puede ir acompañado de deudas altas. El patrimonio son opciones guardadas para después.",
+     "lesson": "Lo visible es gasto, no riqueza.",
+     "life": "Calcula una vez al año lo que tienes menos lo que debes. Ese número es el que cuenta."
+    },
+    {
+     "title": "Modelos invisibles",
+     "simple": "Es fácil copiar a quien gasta porque se ve; el que ahorra no se nota y no sirve de ejemplo.",
+     "lesson": "Busca a tus modelos, que no se anuncian.",
+     "life": "Pregunta a alguien mayor y tranquilo con su dinero qué decidió no comprar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Gasto que no ocurrió",
+     "text": "Eso es patrimonio."
+    },
+    {
+     "title": "Pregunta a los discretos",
+     "text": "Saben cómo se hace."
+    }
+   ],
+   "keyTerms": [
+    "riqueza-invisible",
+    "informacion-asimetrica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Ahorra",
+   "lede": "El ahorro es la parte que más controlas. Ni los mercados ni tu jefe la deciden del todo.",
+   "centralIdea": "La tasa de ahorro depende más de tu ego que de tu sueldo, y no necesita un motivo concreto.",
+   "simple": [
+    "Hay dos formas de tener más: ganar más o necesitar menos. La segunda depende de ti."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo que controlas",
+     "simple": "El rendimiento es incierto; gastar menos tiene efecto seguro.",
+     "lesson": "Empieza por lo que está en tus manos.",
+     "life": "Elige un gasto repetido que no te da alegría y cancélalo hoy."
+    },
+    {
+     "title": "Ahorrar sin meta",
+     "simple": "No hace falta un objetivo. El ahorro cubre lo que no puedes prever, que es lo más habitual.",
+     "lesson": "Ahorra para lo desconocido.",
+     "life": "Pon un aporte automático con nombre «por si acaso»."
+    },
+    {
+     "title": "Flexibilidad como ventaja",
+     "simple": "Cuando mucha gente es capaz, poder esperar, cambiar de rumbo o aceptar un sueldo menor en un sitio mejor marca la diferencia.",
+     "lesson": "El margen te deja elegir.",
+     "life": "Con seis meses cubiertos, negocias tu sueldo sin miedo.",
+     "crossRef": "El ahorro mejora tu BATNA."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Menos ego",
+     "text": "Más margen."
+    },
+    {
+     "title": "Sin motivo también",
+     "text": "Lo imprevisto llega."
+    }
+   ],
+   "keyTerms": [
+    "valor-de-opcion",
+    "batna",
+    "margen-de-seguridad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Mejor razonable que racional",
+   "lede": "Las hojas de cálculo no sienten miedo; las personas sí. El capítulo defiende decisiones algo imperfectas que te dejen dormir.",
+   "centralIdea": "Un plan razonable que puedes mantener vence a uno perfecto que abandonarás.",
+   "simple": [
+    "La dieta perfecta que dejas el martes pierde contra la buena que sigues un año."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Poder mantenerlo",
+     "simple": "El factor más ligado al buen resultado a largo plazo es quedarse. Lo que te ayude a hacerlo tiene valor aunque no sea óptimo.",
+     "lesson": "Diseña para la persona que eres.",
+     "life": "Si una deuda te quita el sueño, pagarla antes puede ser razonable aunque el cálculo diga otra cosa."
+    },
+    {
+     "title": "Minimizar el arrepentimiento",
+     "simple": "Una mezcla que no te haga lamentarte demasiado en ningún escenario es una meta legítima.",
+     "lesson": "Elige lo que puedas mirar atrás con calma.",
+     "life": "Imagina las dos opciones saliendo mal y pregunta cuál lamentarías más.",
+     "crossRef": "Es la idea del arrepentimiento en teoría de la decisión."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Dormir tiene valor",
+     "text": "Inclúyelo en la cuenta."
+    },
+    {
+     "title": "Lo que se mantiene",
+     "text": "Gana."
+    }
+   ],
+   "keyTerms": [
+    "racionalidad-limitada",
+    "arrepentimiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Sorpresa",
+   "lede": "Usar el pasado como mapa exacto falla, porque los hechos decisivos son los que nadie había visto.",
+   "centralIdea": "La historia muestra cómo se comporta la gente, no qué va a pasar; lo que más cambia el mundo no tiene precedentes.",
+   "simple": [
+    "El peor caso registrado fue, en su día, algo que nunca había ocurrido."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El peor caso no es el límite",
+     "simple": "Prepararse solo para lo peor ya visto olvida que ese récord también rompió el anterior.",
+     "lesson": "Deja sitio para algo peor.",
+     "life": "Al calcular la capacidad de un sistema, no uses como techo el pico del año pasado.",
+     "crossRef": "Es el cisne negro."
+    },
+    {
+     "title": "La estructura cambia",
+     "simple": "Reglas, empresas y herramientas de hoy no existían hace unas décadas. Un dato muy antiguo puede describir otro mundo.",
+     "lesson": "Cuanto más atrás miras, más general debe ser la lección.",
+     "life": "De una crisis vieja aprende cómo reacciona la gente, no el porcentaje exacto de caída."
+    },
+    {
+     "title": "Lo que sí se repite",
+     "simple": "Codicia, miedo, comportamiento bajo presión y respuesta a incentivos son estables.",
+     "lesson": "Apóyate en la conducta, no en la cifra.",
+     "life": "Ante una moda de inversión, busca la conducta conocida: prisa, envidia y promesas de dinero fácil."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Historia como maestra",
+     "text": "No como profeta."
+    },
+    {
+     "title": "Más allá del récord",
+     "text": "Ahí estará la sorpresa."
+    }
+   ],
+   "keyTerms": [
+    "cisne-negro",
+    "incentivos",
+    "burbuja-financiera"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "Margen de error",
+   "lede": "El margen de seguridad hace innecesario acertar. Permite resistir varios resultados y seguir jugando.",
+   "centralIdea": "Lo más importante de un plan es contar con que no salga según el plan.",
+   "simple": [
+    "El puente no se diseña para el peso exacto del camión."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Pensar en rangos",
+     "simple": "En lugar de una cifra única, considera un abanico de resultados y asegúrate de soportar los malos.",
+     "lesson": "No apuestes a un punto.",
+     "life": "Planifica tu retiro con un rendimiento menor que el histórico. Si sobra, mejor."
+    },
+    {
+     "title": "Margen emocional",
+     "simple": "Una caída puede ser soportable en números e insoportable en casa. Ambos límites cuentan.",
+     "lesson": "Mide también lo que aguantas.",
+     "life": "Pregúntate con sinceridad si seguirías igual viendo un tercio menos en la cuenta."
+    },
+    {
+     "title": "Evitar el punto único de fallo",
+     "simple": "Lo que depende de una sola pieza se romperá con ella. El caso más común es depender de un único sueldo sin ahorros.",
+     "lesson": "Duplica lo que no puede fallar.",
+     "life": "Haz tu lista de puntos únicos, como harías con un servidor: ingreso, contraseña, persona que sabe."
+    },
+    {
+     "title": "Riesgo con ruina",
+     "simple": "Probabilidades muy favorables no compensan si el resultado malo te elimina.",
+     "lesson": "Nunca apuestes lo que te saca del juego.",
+     "life": "Rechaza la deuda que, en el peor caso, te quitaría la vivienda.",
+     "crossRef": "En póker, es la gestión de la banca."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Espacio para fallar",
+     "text": "Es parte del plan."
+    },
+    {
+     "title": "Una sola pieza",
+     "text": "Un solo fallo."
+    }
+   ],
+   "keyTerms": [
+    "margen-de-seguridad",
+    "riesgo-de-ruina",
+    "vista-externa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 14,
+   "title": "Vas a cambiar",
+   "lede": "Vemos con claridad cuánto cambiamos en el pasado y creemos que ya terminamos. No es así.",
+   "centralIdea": "Subestimamos cuánto cambiarán nuestros gustos y metas; por eso los planes extremos envejecen mal.",
+   "simple": [
+    "Pregúntale a tu yo de hace diez años qué quería. Ahora imagina dentro de diez."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Evitar los extremos",
+     "simple": "Vivir con casi nada o trabajar sin descanso parece aceptable hoy y se vuelve arrepentimiento mañana.",
+     "lesson": "El equilibrio se mantiene mejor.",
+     "life": "Ahorra y a la vez reserva algo para vivir este año."
+    },
+    {
+     "title": "Permiso para cambiar",
+     "simple": "Aferrarse a una meta porque ya invertiste mucho es dejar que mande alguien que ya no eres.",
+     "lesson": "El esfuerzo pasado no obliga.",
+     "life": "Si tu carrera ya no te encaja, pregunta si la elegirías hoy desde cero.",
+     "crossRef": "Es el costo hundido."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "No has terminado",
+     "text": "Ni en gustos ni en metas."
+    },
+    {
+     "title": "Soltar a tiempo",
+     "text": "También es planear."
+    }
+   ],
+   "keyTerms": [
+    "costo-hundido",
+    "yo-que-experimenta-y-yo-que-recuerda"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 15,
+   "title": "Nada es gratis",
+   "lede": "Las bajadas del mercado no son una multa por hacer algo mal, sino la entrada que se paga por el rendimiento. Quien no la acepta busca atajos y acaba pagando más.",
+   "centralIdea": "Todo tiene precio; el de invertir es soportar incertidumbre, dudas y caídas.",
+   "simple": [
+    "La entrada del parque no es un castigo. Es lo que cuesta pasar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Precio y multa",
+     "simple": "Si ves la caída como multa, intentarás evitarla. Si la ves como tarifa, decides si vale la pena.",
+     "lesson": "Encuadra bien el costo.",
+     "life": "Antes de invertir, escribe: «Acepto ver esto bajar mucho y sin aviso». Si no puedes firmarlo, reduce el riesgo."
+    },
+    {
+     "title": "El precio escondido",
+     "simple": "El costo no aparece en la etiqueta y se nota solo al pagarlo.",
+     "lesson": "Averigua el costo que nadie menciona.",
+     "life": "Ante un ascenso, pregunta por las noches y las guardias además del sueldo.",
+     "crossRef": "Es el costo de oportunidad."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tarifa, no multa",
+     "text": "Cambia lo que haces al pagarla."
+    },
+    {
+     "title": "Busca la letra pequeña",
+     "text": "Siempre hay precio."
+    }
+   ],
+   "keyTerms": [
+    "efecto-de-encuadre",
+    "costo-de-oportunidad",
+    "aversion-a-la-perdida"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 16,
+   "title": "Tú y yo",
+   "lede": "En un mismo mercado conviven quien compra para una hora y quien compra para treinta años. El precio que tiene sentido para uno arruina al otro.",
+   "centralIdea": "No copies las decisiones financieras de quien juega a otro juego.",
+   "simple": [
+    "El velocista y el maratonista comparten pista, pero no ritmo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Juegos distintos",
+     "simple": "Las burbujas dañan cuando inversores de largo plazo siguen señales de quienes piensan salir mañana.",
+     "lesson": "Un precio responde al plazo de quien lo paga.",
+     "life": "Antes de seguir un consejo, pregunta a la persona cuándo piensa vender."
+    },
+    {
+     "title": "Define tu juego",
+     "simple": "Escribir qué buscas y en cuánto tiempo te protege de la presión de otros.",
+     "lesson": "Sin misión propia, adoptas la ajena.",
+     "life": "Resume en dos líneas para qué inviertes y léelas antes de cualquier cambio."
+    },
+    {
+     "title": "Cómo se forma la burbuja",
+     "simple": "Si muchos compran porque sube, la subida atrae a más. El plazo se acorta y el valor deja de importar.",
+     "lesson": "Pregunta quién comprará después.",
+     "life": "Desconfía cuando el único argumento es que todos están entrando.",
+     "crossRef": "Es una cascada de información."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿A qué juegas?",
+     "text": "Contéstalo antes de copiar."
+    },
+    {
+     "title": "Plazo propio",
+     "text": "Señales propias."
+    }
+   ],
+   "keyTerms": [
+    "burbuja-financiera",
+    "cascada-de-informacion",
+    "efecto-de-arrastre"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 17,
+   "title": "La seducción del pesimismo",
+   "lede": "Los daños son repentinos y se ven; las mejoras son lentas y pasan inadvertidas. Eso inclina la atención.",
+   "centralIdea": "El pesimismo suena inteligente y el optimismo ingenuo, aunque el progreso lento sea real.",
+   "simple": [
+    "Un árbol que cae hace ruido. Un bosque que crece, no."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La pérdida pesa más",
+     "simple": "Estamos hechos para atender primero a la amenaza. Quien anuncia desastres recibe más atención.",
+     "lesson": "Ajusta por el volumen de la alarma.",
+     "life": "Cuando una noticia te asuste, busca el mismo dato de los últimos diez años.",
+     "crossRef": "Es la aversión a la pérdida."
+    },
+    {
+     "title": "La gente se adapta",
+     "simple": "Los pronósticos sombríos suelen prolongar una tendencia sin contar con que los problemas provocan respuestas.",
+     "lesson": "Pregunta quién gana si lo resuelve.",
+     "life": "Ante una escasez, piensa qué harán los que ahora cobran más por aquello.",
+     "crossRef": "Los precios altos son incentivos."
+    },
+    {
+     "title": "Optimismo sensato",
+     "simple": "No es creer que todo irá bien, sino que las probabilidades favorecen la mejora con tropiezos.",
+     "lesson": "Espera avances y prepárate para golpes.",
+     "life": "Haz planes a diez años y ten un colchón para este."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "El progreso no grita",
+     "text": "Búscalo en los datos largos."
+    },
+    {
+     "title": "La alarma vende",
+     "text": "Tenlo en cuenta."
+    }
+   ],
+   "keyTerms": [
+    "aversion-a-la-perdida",
+    "heuristica-de-disponibilidad",
+    "senal-de-precios"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 18,
+   "title": "Cuando creerás cualquier cosa",
+   "lede": "Todos completamos con relatos lo que no sabemos. Cuando hay mucho en juego y poco control, el relato atractivo gana.",
+   "centralIdea": "Cuanto más deseas que algo sea cierto, más fácil te resulta creerlo.",
+   "simple": [
+    "Con sed, cualquier brillo parece agua."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ficciones atractivas",
+     "simple": "La necesidad de solución baja la exigencia. Por eso prosperan los remedios milagrosos y las inversiones seguras.",
+     "lesson": "Exige más prueba cuanto más lo desees.",
+     "life": "Si una oferta te ilusiona mucho, enséñala a alguien que no gane nada con ella.",
+     "crossRef": "Es el sesgo de confirmación."
+    },
+    {
+     "title": "La visión incompleta",
+     "simple": "Cada quien explica el mundo con las piezas que tiene, sin notar las que faltan.",
+     "lesson": "Pregúntate qué no estás viendo.",
+     "life": "Escribe tres cosas que tendrías que saber para cambiar de opinión."
+    },
+    {
+     "title": "Margen contra el deseo",
+     "simple": "Cuanta más distancia haya entre lo que quieres que pase y lo que necesitas que pase, menos te engañas.",
+     "lesson": "Necesitar poco aclara la vista.",
+     "life": "No planees tus gastos contando con un bono que aún no llega."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Deseo no es dato",
+     "text": "Revísalo dos veces."
+    },
+    {
+     "title": "Falta una pieza",
+     "text": "Siempre."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-confirmacion",
+    "wysiati",
+    "falacia-narrativa",
+    "margen-de-seguridad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 19,
+   "title": "Todo junto",
+   "lede": "Un repaso práctico de lo anterior. No son órdenes, porque cada situación es distinta, sino principios para adaptar.",
+   "centralIdea": "Las ideas del libro se resumen en humildad, menos ego, tiempo, margen y un juego propio.",
+   "simple": [
+    "Las reglas caben en una hoja. Lo difícil es cumplirlas un martes malo."
+   ],
+   "rules": [
+    {
+     "label": "Humildad y compasión",
+     "text": "Humildad cuando va bien; compasión cuando va mal."
+    },
+    {
+     "label": "Menos ego, más patrimonio",
+     "text": "Lo que no gastas por presumir se queda contigo."
+    },
+    {
+     "label": "Que te deje dormir",
+     "text": "Es la mejor guía para el riesgo."
+    },
+    {
+     "label": "Alarga el plazo",
+     "text": "El tiempo reduce el papel de la mala suerte."
+    },
+    {
+     "label": "Acepta que muchas cosas fallen",
+     "text": "Mira el total."
+    },
+    {
+     "label": "Usa el dinero para mandar en tu tiempo",
+     "text": "Es su mejor uso."
+    },
+    {
+     "label": "Define tu juego",
+     "text": "Y no te dejes arrastrar por otros."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Elegir pocos principios",
+     "simple": "Una lista corta que sigues vale más que veinte consejos.",
+     "lesson": "Escoge los que respondan a tu punto débil.",
+     "life": "Elige dos reglas y pégalas donde pagas tus cuentas."
+    },
+    {
+     "title": "Respetar el desorden",
+     "simple": "Personas sensatas pueden no estar de acuerdo, porque tienen metas distintas. No hay una única respuesta.",
+     "lesson": "Busca la que sirve para ti.",
+     "life": "Si tu pareja y tú discrepan, comparen metas antes que números.",
+     "crossRef": "Es pasar de posiciones a intereses."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Consulta cuando importe",
+     "text": "Para decisiones grandes habla con un asesor cualificado que conozca tu caso y diga cómo cobra."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Pocas reglas",
+     "text": "Bien cumplidas."
+    },
+    {
+     "title": "Tu respuesta",
+     "text": "No la de todos."
+    }
+   ],
+   "keyTerms": [
+    "intereses-vs-posiciones",
+    "margen-de-seguridad",
+    "interes-compuesto",
+    "suficiencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 20,
+   "title": "Lo que hace el autor",
+   "lede": "Housel cuenta sus propias elecciones como ejemplo de un sistema coherente. No pide que lo copies.",
+   "centralIdea": "Las decisiones financieras del autor buscan independencia y tranquilidad más que el máximo rendimiento.",
+   "simple": [
+    "Pregunta a tu médico qué haría él. La respuesta suele ser más sencilla que el folleto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Vivir por debajo del ingreso",
+     "simple": "Mantener estable el estilo de vida mientras suben los ingresos crea ahorro sin esfuerzo diario.",
+     "lesson": "Congela el gasto, no la vida.",
+     "life": "Cuando recibas un aumento, manda la mitad al ahorro antes de verlo en la cuenta."
+    },
+    {
+     "title": "Sencillez que se mantiene",
+     "simple": "El autor prefiere fondos amplios y de bajo costo y pocas decisiones, porque le resulta fácil no tocarlos.",
+     "lesson": "Menos piezas, menos errores.",
+     "life": "Cuenta cuántas decisiones exige tu sistema al mes y elimina una."
+    },
+    {
+     "title": "Coherencia con su meta",
+     "simple": "Algunas de sus elecciones no son óptimas en una hoja de cálculo y le dan calma. Las defiende como razonables, no como universales.",
+     "lesson": "Un buen plan encaja con quien lo sigue.",
+     "life": "Escribe por qué haces lo que haces con tu dinero. Si no hay razón, revísalo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Sistema antes que genialidad",
+     "text": "Lo simple aguanta."
+    },
+    {
+     "title": "No lo copies",
+     "text": "Entiende por qué le sirve."
+    }
+   ],
+   "keyTerms": [
+    "racionalidad-limitada",
+    "suficiencia",
+    "interes-compuesto"
+   ],
+   "exercises": []
+  }
+ ]
+}

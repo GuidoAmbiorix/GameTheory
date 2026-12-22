@@ -39,7 +39,7 @@ const marked = (heap: number, k: number) => hover.value?.heap === heap && k >= h
             type="button"
             class="h-11 w-3.5 rounded-full transition sm:w-4"
             :class="[
-              marked(heap, k - 1) ? 'scale-95 bg-red/80 shadow-[0_0_10px_rgba(248,113,113,.5)]' : 'bg-teal shadow-[0_0_8px_rgba(163,230,53,.35)]',
+              marked(heap, k - 1) ? 'scale-95 bg-red/80' : 'bg-teal',
               interactive ? 'cursor-pointer' : 'cursor-default',
             ]"
             :disabled="!interactive"

@@ -16,7 +16,7 @@ const mid = computed(() => [(props.a[0] + props.b[0]) / 2, (props.a[1] + props.b
 <template>
   <g>
     <rect :x="box.x + 0.04" :y="box.y + 0.09" :width="box.w" :height="box.h" rx=".16" fill="rgba(0,0,0,.4)" />
-    <rect :x="box.x" :y="box.y" :width="box.w" :height="box.h" rx=".16" fill="#fbf8ee" :stroke="glow ? '#84cc16' : '#b9b29b'" :stroke-width="glow ? 0.12 : 0.04" />
+    <rect :x="box.x" :y="box.y" :width="box.w" :height="box.h" rx=".16" fill="#fbf8ee" :stroke="glow ? '#b98a45' : '#b9b29b'" :stroke-width="glow ? 0.12 : 0.04" />
     <line :x1="mid[0] - (flat ? 0 : 0.32)" :x2="mid[0] + (flat ? 0 : 0.32)" :y1="mid[1] - (flat ? 0.32 : 0)" :y2="mid[1] + (flat ? 0.32 : 0)" stroke="#8d866f" stroke-width=".05" />
     <circle v-for="(d, k) in dots" :key="k" :cx="d[0]" :cy="d[1]" r=".105" fill="#16201b" />
   </g>

@@ -1,0 +1,877 @@
+{
+ "slug": "atomic-habits",
+ "title": "Atomic Habits",
+ "titleEs": "Hábitos atómicos",
+ "author": "James Clear",
+ "year": 2018,
+ "level": 13,
+ "order": 44,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas; puede faltar algún detalle.",
+ "intro": "Los cambios grandes salen de mejoras pequeñas y repetidas. El libro da un sistema de cuatro leyes para crear un hábito y su inverso para dejarlo.",
+ "whyItMatters": "Una estrategia que depende de la voluntad de cada día falla. Los hábitos la convierten en conducta automática.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "El poder de lo pequeño",
+   "lede": "Los hábitos son el interés compuesto de la mejora personal: su efecto tarda en verse y por eso se abandonan.",
+   "centralIdea": "Mejorar un uno por ciento cada vez parece nada y con el tiempo cambia el resultado entero.",
+   "simple": [
+    "Un avión que gira un poco al salir aterriza en otra ciudad."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Meseta de lo latente",
+     "simple": "El esfuerzo se acumula antes de notarse, como el hielo que no cambia hasta llegar a cero grados.",
+     "lesson": "La falta de resultado visible no es falta de avance.",
+     "life": "Comprométete a treinta días antes de juzgar un hábito."
+    },
+    {
+     "title": "Sistemas y no metas",
+     "simple": "La meta marca la dirección; el sistema produce el avance. Ganadores y perdedores suelen tener la misma meta.",
+     "lesson": "Mejora el proceso diario.",
+     "life": "Cambia «leer veinte libros» por «leer diez páginas después de cenar».",
+     "crossRef": "Es la diferencia entre resultado y proceso."
+    },
+    {
+     "title": "También en contra",
+     "simple": "Los errores pequeños se componen igual.",
+     "lesson": "Vigila la dirección, no el tamaño.",
+     "life": "Elige un mal hábito menor y calcula su efecto en un año."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Uno por ciento",
+     "text": "Cada día."
+    },
+    {
+     "title": "No te elevas a tu meta",
+     "text": "Caes al nivel de tu sistema."
+    }
+   ],
+   "keyTerms": [
+    "interes-compuesto",
+    "ciclo-de-refuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Hábitos e identidad",
+   "lede": "Hay tres capas: resultados, procesos e identidad. Empezar por la última hace que la conducta encaje contigo.",
+   "centralIdea": "El cambio dura cuando nace de quién quieres ser y no solo de lo que quieres lograr.",
+   "simple": [
+    "«No, gracias, no fumo» pesa más que «estoy intentando dejarlo»."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cada acción es un voto",
+     "simple": "Ninguna acción aislada te define, pero cada una suma pruebas de quién eres.",
+     "lesson": "Gana votaciones, no la unanimidad.",
+     "life": "Tras escribir un párrafo, di: «Eso hace alguien que escribe»."
+    },
+    {
+     "title": "Dos pasos",
+     "simple": "Decide qué tipo de persona quieres ser y demuéstralo con victorias pequeñas.",
+     "lesson": "La prueba va antes que la fe.",
+     "life": "Completa: «Soy alguien que nunca falta a…» y hazlo mañana en versión mínima."
+    },
+    {
+     "title": "La identidad también frena",
+     "simple": "«Soy malo con los números» dirige tu conducta igual.",
+     "lesson": "Revisa tus etiquetas.",
+     "life": "Cambia «no soy bueno en esto» por «todavía estoy aprendiendo».",
+     "crossRef": "Coincide con llevar la identidad ligera, de Galef."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién lo haría?",
+     "text": "Sé esa persona dos minutos."
+    },
+    {
+     "title": "Un voto más",
+     "text": "Hoy."
+    }
+   ],
+   "keyTerms": [
+    "consistencia",
+    "autopercepcion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Cuatro pasos sencillos",
+   "lede": "El cerebro automatiza lo que resolvió antes. Conocer la secuencia permite diseñarla.",
+   "centralIdea": "Todo hábito sigue señal, anhelo, respuesta y recompensa; las cuatro leyes actúan sobre cada paso.",
+   "simple": [
+    "Suena el teléfono, quieres saber quién es, miras y se calma la duda. Así nace el hábito."
+   ],
+   "rules": [
+    {
+     "label": "Las cuatro leyes",
+     "text": "Hazlo obvio, atractivo, fácil y satisfactorio."
+    },
+    {
+     "label": "Para dejar un hábito",
+     "text": "Hazlo invisible, poco atractivo, difícil e insatisfactorio."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Diagnosticar por pasos",
+     "simple": "Si un hábito no arranca, falla la señal; si te da pereza, el atractivo o la facilidad; si no se repite, la satisfacción.",
+     "lesson": "Arregla el eslabón roto.",
+     "life": "Toma un hábito fallido y marca cuál de los cuatro pasos faltó."
+    },
+    {
+     "title": "Libertad por automatismo",
+     "simple": "Automatizar lo básico libera atención para lo difícil.",
+     "lesson": "La rutina no te encierra.",
+     "life": "Fija una rutina de inicio de jornada para no gastar decisiones en ella."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Señal, anhelo, respuesta, recompensa",
+     "text": "Los cuatro."
+    },
+    {
+     "title": "Al revés",
+     "text": "Para dejarlo."
+    }
+   ],
+   "keyTerms": [
+    "bucle-del-habito",
+    "ley-del-menor-esfuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Notar lo que haces",
+   "lede": "Lo automático ocurre fuera de la conciencia. Hacer una lista y decirlo en voz alta lo devuelve a la vista.",
+   "centralIdea": "No puedes cambiar un hábito que no ves.",
+   "simple": [
+    "Nadie recuerda si cerró la puerta. La cerró sin mirar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lista de hábitos",
+     "simple": "Escribe lo que haces desde que despiertas y marca si te acerca a quien quieres ser.",
+     "lesson": "Observa antes de cambiar.",
+     "life": "Hazla mañana por la mañana, sin corregir nada."
+    },
+    {
+     "title": "Señalar y nombrar",
+     "simple": "Decir en voz alta la acción y su consecuencia sube la atención.",
+     "lesson": "Lo dicho se ve.",
+     "life": "Antes de abrir una red social, di: «Voy a perder veinte minutos»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Lista primero",
+     "text": "Cambio después."
+    },
+    {
+     "title": "Dilo en voz alta",
+     "text": "Se rompe el automático."
+    }
+   ],
+   "keyTerms": [
+    "bucle-del-habito"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "La mejor forma de empezar",
+   "lede": "Mucha gente no carece de motivación, sino de claridad. Dos técnicas la dan.",
+   "centralIdea": "Un plan con hora y lugar vale más que las ganas.",
+   "simple": [
+    "«Algún día» no está en el calendario."
+   ],
+   "rules": [
+    {
+     "label": "La fórmula",
+     "text": "Haré tal cosa a tal hora en tal lugar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Hora y lugar",
+     "simple": "La decisión tomada antes evita negociar contigo en el momento.",
+     "lesson": "Decide una vez.",
+     "life": "Escribe: «Repasaré diez minutos a las 7:00 en la mesa del comedor».",
+     "crossRef": "Es un compromiso previo."
+    },
+    {
+     "title": "Encadenar",
+     "simple": "Tras un hábito que ya existe, añade el nuevo. La señal ya viene puesta.",
+     "lesson": "Usa lo que nunca falla.",
+     "life": "«Después de servirme el café, escribiré mi tarea principal». La señal debe ser precisa y con la misma frecuencia."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cuándo y dónde",
+     "text": "Siempre."
+    },
+    {
+     "title": "Después de…",
+     "text": "haré…"
+    }
+   ],
+   "keyTerms": [
+    "intencion-de-implementacion",
+    "acumulacion-de-habitos",
+    "compromiso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "El entorno pesa más",
+   "lede": "Elegimos muchas cosas por dónde están y no por lo que son. Diseñar el espacio es diseñar la conducta.",
+   "centralIdea": "Lo que tienes a la vista decide más que la motivación.",
+   "simple": [
+    "Si la fruta está en la mesa, se come. Si está en la gaveta, se pudre."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Señales visibles",
+     "simple": "Pon a la vista lo que quieres hacer.",
+     "lesson": "Una señal clara por hábito.",
+     "life": "Deja el libro sobre la almohada por la mañana."
+    },
+    {
+     "title": "Un lugar, un uso",
+     "simple": "Mezclar actividades mezcla señales. Donde trabajas y descansas a la vez, gana lo más fácil.",
+     "lesson": "Separa zonas.",
+     "life": "Usa una silla solo para leer. Si vas a mirar el teléfono, levántate.",
+     "crossRef": "Es el principio de Nudge."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "A la vista",
+     "text": "O no existe."
+    },
+    {
+     "title": "Un sitio por hábito",
+     "text": "Aunque sea una silla."
+    }
+   ],
+   "keyTerms": [
+    "bucle-del-habito",
+    "efecto-de-encuadre"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "El secreto del autocontrol",
+   "lede": "Un hábito aprendido no se borra: su señal lo despierta. Lo eficaz es reducir la exposición.",
+   "centralIdea": "Quien parece disciplinado suele evitar la tentación, no vencerla.",
+   "simple": [
+    "Es más fácil no pasar por la panadería que pasar y no entrar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Quitar la señal",
+     "simple": "Hacerlo invisible es la primera ley al revés.",
+     "lesson": "Cambia el entorno y no la voluntad.",
+     "life": "Carga el teléfono fuera del cuarto durante dos semanas."
+    },
+    {
+     "title": "La voluntad es de corto plazo",
+     "simple": "Sirve un rato y no todo el día.",
+     "lesson": "No la uses como plan.",
+     "life": "Borra la aplicación en vez de prometer no abrirla.",
+     "crossRef": "Es el contrato de Ulises."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Evita, no resistas",
+     "text": "Cuesta menos."
+    },
+    {
+     "title": "Fuera de la vista",
+     "text": "Fuera del hábito."
+    }
+   ],
+   "keyTerms": [
+    "contrato-de-ulises",
+    "compromiso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Hacerlo atractivo",
+   "lede": "El anhelo mueve la conducta. Se puede unir algo que necesitas a algo que deseas.",
+   "centralIdea": "Actuamos por la expectativa de la recompensa más que por la recompensa misma.",
+   "simple": [
+    "El olor del café despierta antes que el café."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Vincular tentaciones",
+     "simple": "Permite lo que te gusta solo mientras haces lo que te conviene.",
+     "lesson": "El deseo tira del deber.",
+     "life": "Escucha tu programa favorito solo al caminar."
+    },
+    {
+     "title": "Cuidado con los estímulos exagerados",
+     "simple": "Comida, juegos y pantallas están diseñados para disparar el anhelo.",
+     "lesson": "Reconoce el diseño.",
+     "life": "Quita los colores y avisos del teléfono y mira qué cambia en una semana."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Lo que debo con lo que quiero",
+     "text": "Juntos."
+    },
+    {
+     "title": "Mueve la expectativa",
+     "text": "No el premio."
+    }
+   ],
+   "keyTerms": [
+    "bucle-del-habito",
+    "motivacion-intrinseca"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Familia y amigos",
+   "lede": "Lo que tu grupo ve normal te parece fácil. Elegir grupo es elegir hábitos.",
+   "centralIdea": "Adoptamos las costumbres de los cercanos, de la mayoría y de quienes tienen prestigio.",
+   "simple": [
+    "En una casa donde todos leen, leer no es disciplina."
+   ],
+   "rules": [
+    {
+     "label": "Tres grupos que imitamos",
+     "text": "Los cercanos, los muchos y los poderosos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Grupo con tu meta como norma",
+     "simple": "Entra donde la conducta que buscas sea la habitual y tengas algo en común.",
+     "lesson": "El grupo sostiene el hábito.",
+     "life": "Propón en tu círculo una meta semanal compartida y visible.",
+     "crossRef": "Es prueba social a tu favor."
+    },
+    {
+     "title": "Contra la mayoría cuesta",
+     "simple": "Si el grupo va en otra dirección, el hábito dura poco.",
+     "lesson": "No luches solo.",
+     "life": "Busca una sola persona que te acompañe y acuerden avisarse."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Elige tu mesa",
+     "text": "Y elegirás tus hábitos."
+    },
+    {
+     "title": "Normal allí",
+     "text": "Fácil para ti."
+    }
+   ],
+   "keyTerms": [
+    "prueba-social",
+    "presion-de-pares",
+    "normas-emergentes"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "La causa de los malos hábitos",
+   "lede": "Bajo cada anhelo hay motivos básicos: conectar, calmarse, ser aprobado. La predicción que haces antes de actuar crea el deseo.",
+   "centralIdea": "Un mal hábito resuelve una necesidad antigua con un método malo; cambia el método o su significado.",
+   "simple": [
+    "No quieres el cigarrillo. Quieres la pausa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Buscar el motivo",
+     "simple": "Pregunta qué alivia esa conducta y busca otra vía.",
+     "lesson": "Sustituye, no solo elimines.",
+     "life": "Si miras el teléfono por cansancio, prueba a caminar tres minutos."
+    },
+    {
+     "title": "Cambiar la lectura",
+     "simple": "«Tengo que» pasa a «puedo»; los nervios pasan a «estoy listo».",
+     "lesson": "El marco cambia el anhelo.",
+     "life": "Reescribe una tarea pesada como una oportunidad concreta.",
+     "crossRef": "Es el efecto de encuadre."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué me alivia?",
+     "text": "Dale otra salida."
+    },
+    {
+     "title": "Tengo que, puedo",
+     "text": "Cambia una palabra."
+    }
+   ],
+   "keyTerms": [
+    "efecto-de-encuadre",
+    "necesidades-humanas-basicas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Avanzar despacio, no retroceder",
+   "lede": "Prepararse da sensación de avance sin riesgo. Solo la acción produce el hábito.",
+   "centralIdea": "Los hábitos se forman por repetición y no por tiempo; practicar vale más que planear.",
+   "simple": [
+    "Leer sobre natación no moja."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Movimiento y acción",
+     "simple": "Investigar diez dietas es movimiento; comer una ensalada es acción.",
+     "lesson": "Pasa pronto a hacer.",
+     "life": "Limita la planificación a una hora y haz el primer intento hoy."
+    },
+    {
+     "title": "Cuántas veces",
+     "simple": "No importan los días, sino las repeticiones.",
+     "lesson": "Aumenta la frecuencia.",
+     "life": "Haz versiones pequeñas y diarias en lugar de una grande semanal."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Haz, no prepares",
+     "text": "Aunque salga mal."
+    },
+    {
+     "title": "Repeticiones",
+     "text": "No días."
+    }
+   ],
+   "keyTerms": [
+    "practica-espaciada",
+    "pensamiento-exploratorio"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "La ley del menor esfuerzo",
+   "lede": "No es pereza, es ahorro. Un buen diseño hace que lo correcto sea lo más fácil.",
+   "centralIdea": "Tendemos a lo que exige menos trabajo; reduce la fricción de lo bueno y auméntala en lo malo.",
+   "simple": [
+    "El agua baja por donde hay menos piedras."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Quitar fricción",
+     "simple": "Cada paso eliminado aumenta la probabilidad de actuar.",
+     "lesson": "Prepara el terreno la víspera.",
+     "life": "Deja la ropa de ejercicio lista por la noche."
+    },
+    {
+     "title": "Añadir fricción",
+     "simple": "Unos segundos extra bastan para frenar un impulso.",
+     "lesson": "Haz incómodo lo malo.",
+     "life": "Cierra la sesión de la red social cada vez. Tener que escribir la clave te frenará."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Menos pasos",
+     "text": "Más hábito."
+    },
+    {
+     "title": "Prepara la víspera",
+     "text": "Actúa sin pensar."
+    }
+   ],
+   "keyTerms": [
+    "ley-del-menor-esfuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "La regla de los dos minutos",
+   "lede": "Lo difícil es comenzar. Una versión mínima crea la puerta de entrada y luego crece.",
+   "centralIdea": "Al empezar, un hábito debe tomar menos de dos minutos.",
+   "simple": [
+    "No te propongas correr. Ponte los zapatos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dominar la llegada",
+     "simple": "Primero hazte alguien que aparece; después mejora.",
+     "lesson": "No optimices lo que no existe.",
+     "life": "Convierte «estudiar» en «abrir el cuaderno y escribir una pregunta»."
+    },
+    {
+     "title": "Momentos decisivos",
+     "simple": "Pequeñas elecciones abren o cierran la siguiente hora.",
+     "lesson": "Cuida la bifurcación.",
+     "life": "Al llegar a casa, decide qué haces en los primeros dos minutos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Dos minutos",
+     "text": "Luego, si quieres, más."
+    },
+    {
+     "title": "Aparece",
+     "text": "Ya es ganar."
+    }
+   ],
+   "keyTerms": [
+    "regla-de-los-dos-minutos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 14,
+   "title": "Hacer inevitables los buenos hábitos",
+   "lede": "Los compromisos previos y la tecnología quitan la elección del momento débil.",
+   "centralIdea": "Una decisión tomada una vez puede asegurar cientos de conductas futuras.",
+   "simple": [
+    "Si la puerta se cierra sola, nadie la deja abierta."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Compromiso previo",
+     "simple": "Limita hoy tus opciones de mañana.",
+     "lesson": "Átate con tiempo.",
+     "life": "Paga la clase por adelantado o acuerda la cita con otra persona."
+    },
+    {
+     "title": "Acciones de una sola vez",
+     "simple": "Automatizar un ahorro o cancelar avisos rinde cada día sin esfuerzo.",
+     "lesson": "Busca la decisión única.",
+     "life": "Programa hoy una transferencia al ahorro para el día de cobro."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Una vez",
+     "text": "Vale por cien."
+    },
+    {
+     "title": "Cierra la salida",
+     "text": "Antes de querer usarla."
+    }
+   ],
+   "keyTerms": [
+    "compromiso",
+    "contrato-de-ulises",
+    "quemar-los-puentes"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 15,
+   "title": "La regla cardinal del cambio",
+   "lede": "Los buenos hábitos cobran ahora y pagan después; los malos, al revés. Conviene añadir algo de satisfacción inmediata.",
+   "centralIdea": "Lo que se premia al momento se repite; lo que se castiga al momento se evita.",
+   "simple": [
+    "El postre gana porque llega ya. La salud, en diez años."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Premio inmediato",
+     "simple": "Una pequeña recompensa mantiene la conducta hasta que llegan los resultados.",
+     "lesson": "Que no contradiga tu meta.",
+     "life": "Al evitar una compra, pasa ese dinero a una cuenta con nombre de viaje."
+    },
+    {
+     "title": "Hacer visible el evitar",
+     "simple": "No hacer algo no se siente. Dale una marca.",
+     "lesson": "Convierte la ausencia en avance.",
+     "life": "Pon una moneda en un frasco cada día sin el mal hábito.",
+     "crossRef": "Es luchar contra el descuento del futuro."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Que se sienta bien",
+     "text": "Al terminar."
+    },
+    {
+     "title": "Paga hoy",
+     "text": "Lo que rinde mañana."
+    }
+   ],
+   "keyTerms": [
+    "factor-de-descuento",
+    "incentivos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 16,
+   "title": "Seguir cada día",
+   "lede": "El registro es señal, atractivo y premio a la vez. Tiene un riesgo: confundir la medida con la meta.",
+   "centralIdea": "Ver el avance motiva, y fallar una vez no rompe un hábito; fallar dos empieza otro.",
+   "simple": [
+    "La cadena de equis en el calendario tira de ti."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Registrar",
+     "simple": "Marca justo después de hacerlo. Pocas medidas y automáticas si se puede.",
+     "lesson": "Lo que se marca se repite.",
+     "life": "Usa un calendario en la pared para un solo hábito."
+    },
+    {
+     "title": "Nunca dos veces",
+     "simple": "Todos fallan un día. Lo que cuenta es volver rápido, aunque sea en mínimo.",
+     "lesson": "Protege el regreso.",
+     "life": "Tras faltar, haz la versión de dos minutos al día siguiente."
+    },
+    {
+     "title": "La medida no es la meta",
+     "simple": "Cuando un número se vuelve objetivo, deja de medir bien.",
+     "lesson": "Cambia de medida si te desvía.",
+     "life": "Si la báscula te desanima, mide energía o constancia.",
+     "crossRef": "Es el riesgo de los indicadores únicos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "No dos seguidas",
+     "text": "Esa es la regla."
+    },
+    {
+     "title": "Marca hoy",
+     "text": "Y sigue."
+    }
+   ],
+   "keyTerms": [
+    "indicadores-en-pares",
+    "ciclo-de-refuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 17,
+   "title": "Un compañero que lo cambia todo",
+   "lede": "Nos importa lo que otros piensan. Un acuerdo con testigos hace insatisfactorio fallar.",
+   "centralIdea": "Un costo inmediato y público frena mejor que uno lejano.",
+   "simple": [
+    "Llegas puntual porque alguien te espera."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Contrato de hábito",
+     "simple": "Escribe qué harás y qué pagas si fallas, y fírmalo con otros.",
+     "lesson": "El castigo debe doler y llegar pronto.",
+     "life": "Acuerda con un amigo pagar la comida cada vez que faltes.",
+     "crossRef": "Es la amenaza creíble aplicada a ti."
+    },
+    {
+     "title": "Alguien que mira",
+     "simple": "Saber que te observan basta muchas veces.",
+     "lesson": "Haz visible tu compromiso.",
+     "life": "Envía cada viernes tu avance a una persona de la mesa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Testigo",
+     "text": "Más que voluntad."
+    },
+    {
+     "title": "Firma",
+     "text": "Y cumple."
+    }
+   ],
+   "keyTerms": [
+    "amenaza",
+    "credibilidad",
+    "compromiso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 18,
+   "title": "La verdad sobre el talento",
+   "lede": "Un hábito que encaja con tu personalidad cuesta menos mantenerlo. Elige bien el terreno.",
+   "centralIdea": "Los genes no fijan tu destino, pero sí dónde te será más fácil destacar.",
+   "simple": [
+    "El pez no debería competir trepando."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Elegir el juego",
+     "simple": "Pregunta qué te divierte mientras a otros les pesa y dónde rindes más que la media.",
+     "lesson": "Escoge un campo a tu favor.",
+     "life": "Lista tres tareas en las que pierdes la noción del tiempo."
+    },
+    {
+     "title": "Crear tu propio juego",
+     "simple": "Combinar dos habilidades buenas puede hacerte único sin ser el mejor en ninguna.",
+     "lesson": "Combina en vez de competir.",
+     "life": "Une tu oficio con otra destreza y ofrece esa mezcla.",
+     "crossRef": "Es ventaja comparativa."
+    },
+    {
+     "title": "Los genes no eximen",
+     "simple": "Señalan en qué trabajar, no si trabajar.",
+     "lesson": "Primero esfuerzo; luego compárate.",
+     "life": "No digas que te falta talento antes de cien repeticiones."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Juego a tu favor",
+     "text": "Elígelo."
+    },
+    {
+     "title": "Mezcla",
+     "text": "Si no eres el mejor."
+    }
+   ],
+   "keyTerms": [
+    "ventaja-comparativa",
+    "aptitud"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 19,
+   "title": "La zona justa",
+   "lede": "Ni aburrida ni imposible. Y aun así llegará el aburrimiento, que es la prueba real.",
+   "centralIdea": "La motivación es máxima cuando la tarea está justo en el borde de tu capacidad.",
+   "simple": [
+    "Juegas mejor contra alguien un poco mejor que tú."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dificultad ajustada",
+     "simple": "Un reto apenas mayor mantiene la atención.",
+     "lesson": "Sube poco y seguido.",
+     "life": "Aumenta la dificultad cuando aciertes ocho de cada diez."
+    },
+    {
+     "title": "Amar el aburrimiento",
+     "simple": "Los profesionales siguen el plan cuando no tienen ganas.",
+     "lesson": "La constancia vence al ánimo.",
+     "life": "Haz la sesión aburrida igual, aunque sea corta."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Un poco más",
+     "text": "No mucho más."
+    },
+    {
+     "title": "Aburrido y presente",
+     "text": "Ahí está la ventaja."
+    }
+   ],
+   "keyTerms": [
+    "dificultad-deseable"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 20,
+   "title": "El precio de los buenos hábitos",
+   "lede": "Un hábito libera la mente y también adormece los errores. Hay que volver a mirar de vez en cuando.",
+   "centralIdea": "Lo automático deja de mejorar; hacen falta práctica deliberada y revisión.",
+   "simple": [
+    "Llevas veinte años firmando y tu letra no mejora."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Hábito más práctica deliberada",
+     "simple": "Domina una parte hasta que sea automática y pasa a la siguiente.",
+     "lesson": "Automatiza y sube de nivel.",
+     "life": "Cada mes elige un detalle de tu trabajo para mejorar a propósito.",
+     "crossRef": "Continúa en Peak."
+    },
+    {
+     "title": "Revisar",
+     "simple": "Una revisión anual muestra qué va bien, qué no y qué aprendiste.",
+     "lesson": "Pon fecha a mirar.",
+     "life": "Agenda dos revisiones al año: resultados en una y valores en la otra."
+    },
+    {
+     "title": "Identidad flexible",
+     "simple": "Aferrarse a un papel te hace frágil si cambia.",
+     "lesson": "Define la cualidad, no el cargo.",
+     "life": "Cambia «soy el jefe» por «soy alguien que ayuda a otros a crecer»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Automático no es mejor",
+     "text": "Es solo automático."
+    },
+    {
+     "title": "Revisa",
+     "text": "Dos veces al año."
+    }
+   ],
+   "keyTerms": [
+    "beta-perpetua",
+    "retrospectiva",
+    "mentalidad-de-crecimiento"
+   ],
+   "exercises": []
+  }
+ ]
+}

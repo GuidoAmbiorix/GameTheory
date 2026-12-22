@@ -131,6 +131,6 @@ describe('respaldo', () => {
   })
 
   it('rechaza archivos que no son respaldos de la app', async () => {
-    await expect(importUserData(db, { hola: 1 }, 'merge')).rejects.toThrow('no es un respaldo de Game Theory')
+    await expect(importUserData(db, { hola: 1 }, 'merge')).rejects.toThrow('no es un respaldo de esta app')
   })
 })
