@@ -1,0 +1,728 @@
+{
+ "slug": "the-art-of-statistics",
+ "title": "The Art of Statistics",
+ "titleEs": "El arte de la estadística",
+ "author": "David Spiegelhalter",
+ "year": 2019,
+ "level": 14,
+ "order": 82,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "La estadística empieza con una pregunta y no con una fórmula. Spiegelhalter enseña a plantear problemas, mirar datos, comparar riesgos, inferir de una muestra y desconfiar de conclusiones demasiado limpias.",
+ "whyItMatters": "Cada día alguien usa un número para convencerte. Saber de dónde salió, contra qué se compara y cuánta duda trae te protege más que saber calcular.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Primero la pregunta",
+   "lede": "El ciclo tiene cinco pasos: problema, plan, datos, análisis y conclusión. La mayoría corre al cuarto. Los errores graves suelen estar en los tres primeros.",
+   "centralIdea": "Los datos no hablan solos; hay que saber qué se quiere averiguar y qué se midió de verdad.",
+   "simple": [
+    "Contar cuántos árboles hay parece fácil. ¿Qué tamaño tiene que tener para ser árbol?"
+   ],
+   "rules": [
+    {
+     "label": "Ciclo",
+     "text": "Problema, plan, datos, análisis, conclusión, y vuelta a empezar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Definir es decidir",
+     "simple": "Contar desempleados, delitos o citas exige una definición. Si cambia la definición, cambia el número sin que cambie el mundo.",
+     "lesson": "Pregunta siempre qué cuenta como uno.",
+     "life": "Elige un indicador de tu trabajo y escribe tres casos dudosos. ¿Entran o no?"
+    },
+    {
+     "title": "Medir es aproximar",
+     "simple": "Entre lo que importa y lo que se registra hay distancia: satisfacción no es una carita en una pantalla.",
+     "lesson": "El dato es una huella y no la cosa.",
+     "life": "Junto a cada indicador anota qué deja fuera."
+    },
+    {
+     "title": "Clases de preguntas",
+     "simple": "Describir, explicar, predecir y decidir necesitan métodos distintos.",
+     "lesson": "No contestes una con los datos de otra.",
+     "life": "Clasifica la próxima petición de datos que recibas antes de abrir la hoja."
+    },
+    {
+     "title": "Conclusión con destinatario",
+     "simple": "Un análisis sirve cuando alguien entiende qué puede hacer con él.",
+     "lesson": "Escribe para quien decide.",
+     "life": "Termina con tres líneas: qué vimos, qué tan seguros estamos y qué no sabemos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué cuenta como uno?",
+     "text": "Pregunta."
+    },
+    {
+     "title": "Antes del cálculo",
+     "text": "Tres pasos."
+    }
+   ],
+   "keyTerms": [
+    "ciclo-ppdac",
+    "heuristica-de-polya",
+    "constructo-latente",
+    "diagnostico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Proporciones y maneras de contarlas",
+   "lede": "Un aumento del 18 % suena enorme. Pasar de seis a siete personas por cada cien no tanto. Ambas pueden describir lo mismo.",
+   "centralIdea": "El mismo número puede asustar o tranquilizar según cómo se presente.",
+   "simple": [
+    "Comes el doble de caramelos que ayer. Ayer comiste uno."
+   ],
+   "rules": [
+    {
+     "label": "Traducción",
+     "text": "Convierte porcentajes en personas de un grupo de cien o mil."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Relativo y absoluto",
+     "simple": "El relativo compara; el absoluto dice cuántos. Las noticias prefieren el primero.",
+     "lesson": "Pide los dos.",
+     "life": "Ante «duplica el riesgo», busca de cuánto a cuánto y escríbelo por cada mil personas."
+    },
+    {
+     "title": "Marco positivo o negativo",
+     "simple": "Decir 98 % de supervivencia o 2 % de mortalidad cambia la reacción.",
+     "lesson": "Da ambos lados.",
+     "life": "Reescribe un aviso de tu institución con las dos versiones y la misma letra."
+    },
+    {
+     "title": "Gráficos",
+     "simple": "Un eje que no empieza en cero exagera; un pastel con ocho trozos confunde.",
+     "lesson": "Elige barras y ordénalas.",
+     "life": "Toma un gráfico de prensa, mira el eje y dibújalo de nuevo desde cero."
+    },
+    {
+     "title": "Denominador",
+     "simple": "Diez quejas no dicen nada sin saber cuántas visitas hubo.",
+     "lesson": "Una cifra suelta es un titular.",
+     "life": "Añade «de cuántos» a cada número de tu próximo informe."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿De cuánto a cuánto?",
+     "text": "Siempre."
+    },
+    {
+     "title": "¿De cuántos?",
+     "text": "También."
+    }
+   ],
+   "keyTerms": [
+    "riesgo-relativo-y-absoluto",
+    "frecuencias-naturales",
+    "efecto-de-encuadre",
+    "tasa-base"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Describir muchos números",
+   "lede": "Media, mediana y moda contestan cosas distintas. Unos pocos casos enormes tiran de la media. La dispersión importa tanto como el centro.",
+   "centralIdea": "Mira la forma completa antes de resumirla; la media puede no describir a nadie.",
+   "simple": [
+    "Entra un millonario al café. De promedio, ahora todos son ricos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Media o mediana",
+     "simple": "Con ingresos, esperas o precios, la mediana suele representar mejor al caso típico.",
+     "lesson": "Pregunta cuál te dan.",
+     "life": "Calcula ambas con los tiempos de espera de una semana. Si difieren mucho, hay casos extremos que mirar."
+    },
+    {
+     "title": "Dispersión",
+     "simple": "Dos servicios con espera media de treinta minutos pueden ser opuestos: uno siempre treinta y otro cinco o dos horas.",
+     "lesson": "El promedio esconde la experiencia.",
+     "life": "Informa también del valor que supera al 75 % y al 95 % de los casos."
+    },
+    {
+     "title": "Dibuja los puntos",
+     "simple": "Ver cada dato revela grupos, errores y huecos.",
+     "lesson": "La vista encuentra lo que el resumen borra.",
+     "life": "Antes de calcular, haz una línea con todos los puntos y busca algo raro."
+    },
+    {
+     "title": "Dos variables",
+     "simple": "Un gráfico de puntos muestra si se mueven juntas. El coeficiente resume cuánto se parecen a una recta y a los rangos, no la causa.",
+     "lesson": "Relaciones curvas pueden dar cero.",
+     "life": "Dibuja horas de sueño y errores de una semana antes de hablar de relación."
+    },
+    {
+     "title": "Contar una historia honesta",
+     "simple": "Un buen gráfico tiene título claro, unidades y nada que distraiga.",
+     "lesson": "Muestra también la duda.",
+     "life": "Pide a alguien que diga en una frase qué ve. Si no coincide contigo, rehazlo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Típico o promedio?",
+     "text": "No es igual."
+    },
+    {
+     "title": "Dibuja",
+     "text": "Luego calcula."
+    }
+   ],
+   "keyTerms": [
+    "ley-de-potencia",
+    "correlacion-y-causa",
+    "efecto-halo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "De la muestra a la población",
+   "lede": "Hay tres pasos: de lo que responden a la verdad de la muestra, de la muestra a la población estudiada y de ahí a la que nos interesa. Cada uno puede fallar.",
+   "centralIdea": "Para hablar de todos a partir de unos pocos hay que saber cómo llegaron esos pocos.",
+   "simple": [
+    "Para probar la sopa basta una cucharada, si antes la revuelves."
+   ],
+   "rules": [
+    {
+     "label": "Dos calidades",
+     "text": "Medida fiable y muestra sin sesgo. El tamaño no arregla lo segundo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Revolver",
+     "simple": "Elegir al azar da a cada persona su oportunidad.",
+     "lesson": "Los voluntarios no representan a los callados.",
+     "life": "Cambia una encuesta abierta por treinta personas sorteadas y ve a buscarlas."
+    },
+    {
+     "title": "Grande y mala",
+     "simple": "Un millón de respuestas de quien quiso contestar puede engañar más que mil al azar.",
+     "lesson": "Más datos dan más confianza y no más verdad.",
+     "life": "Pregunta en cada encuesta quién no contestó y por qué."
+    },
+    {
+     "title": "La pregunta guía",
+     "simple": "El orden y las palabras cambian la respuesta.",
+     "lesson": "Pruébala antes.",
+     "life": "Haz dos versiones de tu pregunta y dale cada una a la mitad."
+    },
+    {
+     "title": "Distribución como población",
+     "simple": "A veces la «población» son todas las posibilidades que pudieron ocurrir.",
+     "lesson": "La campana aparece cuando se suman muchas influencias pequeñas.",
+     "life": "Pregunta si lo que mides nace de muchas causas pequeñas o de pocas grandes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Revuelve la sopa",
+     "text": "Al azar."
+    },
+    {
+     "title": "¿Quién no contestó?",
+     "text": "Búscalo."
+    }
+   ],
+   "keyTerms": [
+    "ley-de-los-pequenos-numeros",
+    "sesgo-de-supervivencia",
+    "autoseleccion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Qué causa qué",
+   "lede": "Causa, en estadística, quiere decir que al intervenir cambian las probabilidades. No significa que ocurra siempre. Fumar causa cáncer aunque no a todos.",
+   "centralIdea": "Que dos cosas vayan juntas no dice cuál empuja; el sorteo es la mejor manera de saberlo.",
+   "simple": [
+    "Cuando se venden más helados hay más ahogados. No es el helado: es el verano."
+   ],
+   "rules": [
+    {
+     "label": "Buen ensayo",
+     "text": "Grupo de control, sorteo, nadie sabe a qué grupo pertenece, se cuenta a todos y se compara lo previsto."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Por qué sortear",
+     "simple": "El azar reparte lo que conocemos y lo que ignoramos. Así la diferencia final se debe al tratamiento o a la casualidad.",
+     "lesson": "Es sencillo y poderoso.",
+     "life": "Prueba dos mensajes de recordatorio asignando cada cita con una moneda."
+    },
+    {
+     "title": "Cuando no se puede",
+     "simple": "Se observa y se ajusta por edad, ingresos u otros factores.",
+     "lesson": "Queda lo que no se midió.",
+     "life": "Ante un estudio observacional pregunta qué otra diferencia podía haber entre los grupos."
+    },
+    {
+     "title": "La causa al revés",
+     "simple": "Tal vez el efecto produjo la supuesta causa: gente enferma que deja de beber hace parecer sana la bebida.",
+     "lesson": "Cambia la flecha.",
+     "life": "Lee un titular y escribe su versión invertida."
+    },
+    {
+     "title": "Paradoja de Simpson",
+     "simple": "Una relación puede invertirse al separar por grupos.",
+     "lesson": "Mira dentro.",
+     "life": "Divide tu dato principal por sede o por edad y comprueba si la conclusión se mantiene."
+    },
+    {
+     "title": "Señales a favor",
+     "simple": "Efecto grande, dosis que lo aumenta, orden en el tiempo, mecanismo creíble y repetición.",
+     "lesson": "Juntas pesan.",
+     "life": "Usa esa lista en una afirmación de salud antes de compartirla."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Verano?",
+     "text": "Busca el tercero."
+    },
+    {
+     "title": "Sortea",
+     "text": "Si puedes."
+    }
+   ],
+   "keyTerms": [
+    "ensayo-aleatorizado",
+    "variable-de-confusion",
+    "correlacion-y-causa",
+    "causalidad-de-granger"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Modelos y regresión",
+   "lede": "Observación igual a modelo más residuo. Una recta resume la relación y permite predecir dentro de lo visto. Fuera de ahí es fe.",
+   "centralIdea": "Un modelo separa lo que explica de lo que queda sin explicar.",
+   "simple": [
+    "El mapa no es el camino, pero te lleva."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Volver a la media",
+     "simple": "Tras un resultado extremo, lo siguiente suele ser menos extremo, sin que nadie hiciera nada.",
+     "lesson": "No premies ni castigues por eso.",
+     "life": "Antes de decir que una medida funcionó en tu peor sede, compara con sedes malas donde no se aplicó."
+    },
+    {
+     "title": "Ajustar por varios factores",
+     "simple": "Permite comparar a igualdad de los demás.",
+     "lesson": "No convierte una observación en experimento.",
+     "life": "Al leer «ajustado por», busca la lista y piensa qué falta."
+    },
+    {
+     "title": "Todos son falsos, algunos útiles",
+     "simple": "Un modelo simplifica a propósito.",
+     "lesson": "Juzga para qué sirve.",
+     "life": "Escribe el supuesto que más dañaría tu pronóstico si fuera falso."
+    },
+    {
+     "title": "Extrapolar",
+     "simple": "La recta de un bebé que crece daría un gigante.",
+     "lesson": "Quédate en el rango.",
+     "life": "Marca en tu gráfico hasta dónde llegan los datos y dibuja lo demás punteado."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Peor, luego mejor",
+     "text": "Quizá sin mérito."
+    },
+    {
+     "title": "Punteado",
+     "text": "Lo que no vi."
+    }
+   ],
+   "keyTerms": [
+    "regresion-a-la-media",
+    "modelo",
+    "ecuacion-del-error"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Algoritmos y predicción",
+   "lede": "Para clasificar o pronosticar basta acertar. Para decidir sobre personas hace falta además saber cuándo falla, a quién perjudica y si se puede discutir.",
+   "centralIdea": "Predecir bien no es explicar, y un algoritmo aprende también los defectos de sus datos.",
+   "simple": [
+    "Aprendió a distinguir lobos por la nieve del fondo."
+   ],
+   "rules": [
+    {
+     "label": "Prueba limpia",
+     "text": "Construye con unos datos y evalúa con otros que nunca vio."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Sobreajuste",
+     "simple": "Demasiado detalle memoriza el pasado.",
+     "lesson": "Más sencillo suele viajar mejor.",
+     "life": "Guarda un tercio de los datos y compara aciertos en ambas partes."
+    },
+    {
+     "title": "Porcentaje de aciertos engaña",
+     "simple": "Si solo uno de cada cien casos es positivo, decir siempre «no» acierta el 99 %.",
+     "lesson": "Pide falsos positivos y falsos negativos.",
+     "life": "Haz la tabla de cuatro casillas del sistema que uses."
+    },
+    {
+     "title": "Probabilidad bien calibrada",
+     "simple": "Cuando dice 70 %, debe ocurrir cerca de siete de cada diez veces.",
+     "lesson": "Compruébalo.",
+     "life": "Junta tus pronósticos de 70 % y cuenta cuántos se cumplieron.",
+     "crossRef": "Superforecasting usa el puntaje de Brier."
+    },
+    {
+     "title": "Transparencia",
+     "simple": "Quien recibe una decisión debe poder preguntar por qué.",
+     "lesson": "La precisión no basta.",
+     "life": "Pregunta al proveedor qué datos usa, en quién se probó y cómo se apela."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Con datos nuevos?",
+     "text": "O no cuenta."
+    },
+    {
+     "title": "Cuatro casillas",
+     "text": "No un porcentaje."
+    }
+   ],
+   "keyTerms": [
+    "sobreajuste",
+    "calibracion",
+    "puntaje-de-brier",
+    "errores-tipo-i-y-tipo-ii"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Cuánta duda queda",
+   "lede": "Con esta parte empieza la inferencia. Si repitieras el muestreo saldría otro número. La variación entre esas repeticiones mide tu incertidumbre.",
+   "centralIdea": "Toda estimación debe viajar con su margen.",
+   "simple": [
+    "No digas «llego a las cinco». Di «entre cinco menos diez y cinco y diez»."
+   ],
+   "rules": [
+    {
+     "label": "Regla del tamaño",
+     "text": "Para reducir el margen a la mitad necesitas cuatro veces más datos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Remuestrear",
+     "simple": "Saca al azar muchas muestras de tu propia muestra, con repetición, y mira cuánto cambia el resultado.",
+     "lesson": "El computador muestra la duda sin fórmulas.",
+     "life": "Escribe veinte tiempos en papeles, saca veinte devolviendo cada vez y calcula la media. Repite diez veces."
+    },
+    {
+     "title": "Encuesta",
+     "simple": "Con mil personas al azar el margen ronda tres puntos. Un cambio de un punto no es noticia.",
+     "lesson": "Compara cambio y margen.",
+     "life": "Mira la próxima encuesta política y decide si la diferencia supera el margen."
+    },
+    {
+     "title": "Lo que no incluye",
+     "simple": "El margen cuenta solo el azar del muestreo y no preguntas malas ni gente que no contestó.",
+     "lesson": "El error real suele ser mayor.",
+     "life": "Dobla mentalmente el margen si no conoces el método."
+    },
+    {
+     "title": "Decir la duda da confianza",
+     "simple": "Reconocer un rango no resta autoridad cuando se explica bien.",
+     "lesson": "Mejor honesto que redondo.",
+     "life": "Da tu próximo plazo como intervalo y explica qué lo alarga."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Con margen",
+     "text": "Siempre."
+    },
+    {
+     "title": "Mitad de margen",
+     "text": "Cuatro veces datos."
+    }
+   ],
+   "keyTerms": [
+    "intervalo-de-confianza",
+    "ley-de-los-pequenos-numeros",
+    "calibracion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Probabilidad, el idioma de la duda",
+   "lede": "Las reglas son pocas: lo que no ocurre es uno menos lo que ocurre; casos incompatibles se suman; sucesos independientes se multiplican. Lo difícil es saber de qué grupo hablas.",
+   "centralIdea": "Piensa en grupos de personas y la probabilidad deja de engañarte.",
+   "simple": [
+    "De cada cien, tacha los que no. Cuenta los que quedan."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Árbol con personas",
+     "simple": "Mil personas, diez enfermas. La prueba detecta nueve de ellas y da falsa alarma en unas cincuenta sanas. De cincuenta y nueve positivos, nueve están enfermos.",
+     "lesson": "Un positivo no es un diagnóstico.",
+     "life": "Cambia la cifra de enfermos a cien y repite. Verás cuánto manda el punto de partida."
+    },
+    {
+     "title": "El error del fiscal",
+     "simple": "«Si es inocente, esta coincidencia es rara» no es «si hay coincidencia, es raro que sea inocente».",
+     "lesson": "No gires la condición.",
+     "life": "Escribe las dos frases de un caso y ponles números."
+    },
+    {
+     "title": "Rachas",
+     "simple": "En lo independiente, el pasado no debe nada.",
+     "lesson": "La moneda no tiene memoria.",
+     "life": "Lanza veinte veces y subraya las repeticiones. Hay más de las esperadas."
+    },
+    {
+     "title": "Contar lo raro",
+     "simple": "Sucesos infrecuentes e independientes varían mucho de un año a otro sin causa especial.",
+     "lesson": "Un salto pequeño puede ser azar.",
+     "life": "Si esperas cuatro incidentes al año, no te asombres con siete ni celebres con dos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "De mil personas",
+     "text": "Dibújalas."
+    },
+    {
+     "title": "No gires la condición",
+     "text": "Nunca."
+    }
+   ],
+   "keyTerms": [
+    "frecuencias-naturales",
+    "regla-de-bayes",
+    "probabilidad-condicional",
+    "tasa-base"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Pruebas de hipótesis y valor p",
+   "lede": "Se supone que no pasa nada y se pregunta cuán raro sería ver esto. Si es muy raro, se duda del supuesto. Es útil y muy maltratado.",
+   "centralIdea": "Un valor p pequeño dice que los datos se llevan mal con «no hay efecto»; no dice que el efecto exista con esa probabilidad ni que importe.",
+   "simple": [
+    "Si digo que la moneda es normal y salen veinte caras, empiezas a sospechar."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro advertencias",
+     "text": "No mide la probabilidad de que la hipótesis sea cierta, ni el tamaño, ni la importancia, y el 0,05 no es una frontera mágica."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Significativo no es grande",
+     "simple": "Con muchísimos datos, una diferencia ridícula sale significativa.",
+     "lesson": "Pregunta el tamaño y el intervalo.",
+     "life": "Junto a cada «significativo», escribe la diferencia en unidades que entiendas."
+    },
+    {
+     "title": "No hallar no es que no haya",
+     "simple": "Un estudio pequeño puede pasar por alto un efecto real.",
+     "lesson": "Ausencia de prueba no es prueba de ausencia.",
+     "life": "Mira si el intervalo incluye efectos que te importarían."
+    },
+    {
+     "title": "Probar muchas cosas",
+     "simple": "Con veinte pruebas sin efecto, es esperable una falsa alarma al 5 %.",
+     "lesson": "Pregunta cuántas hicieron.",
+     "life": "Declara tu pregunta principal antes de mirar los datos."
+    },
+    {
+     "title": "Dos errores",
+     "simple": "Alarma falsa y alarma que no suena. Bajar una sube la otra si no aumentas datos.",
+     "lesson": "Decide cuál duele más.",
+     "life": "En tu control de calidad escribe el costo de cada error."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Raro si no hay nada?",
+     "text": "Eso es p."
+    },
+    {
+     "title": "¿Cuánto?",
+     "text": "Pregunta después."
+    }
+   ],
+   "keyTerms": [
+    "valor-p",
+    "errores-tipo-i-y-tipo-ii",
+    "intervalo-de-confianza",
+    "sesgo-de-confirmacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Aprender con Bayes",
+   "lede": "El enfoque bayesiano trata la probabilidad como grado de creencia razonada. Lo que añade una prueba es una razón: cuánto más esperable es si la hipótesis es cierta que si no lo es.",
+   "centralIdea": "Parte de lo que creías, pesa la evidencia y llega a una creencia nueva.",
+   "simple": [
+    "Ves charcos. Puede ser lluvia. Ves paraguas. Ahora casi seguro."
+   ],
+   "rules": [
+    {
+     "label": "Cuenta",
+     "text": "Apuesta inicial por razón de verosimilitud igual a apuesta final."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La fuerza de una prueba",
+     "simple": "Si algo es igual de probable en ambos casos, no enseña nada.",
+     "lesson": "Pregunta «¿qué vería si fuera falso?».",
+     "life": "Califica tres indicios de un problema según cuánto distinguen."
+    },
+    {
+     "title": "Punto de partida",
+     "simple": "Un dato sorprendente en una hipótesis inverosímil deja todavía duda.",
+     "lesson": "Lo extraordinario pide más.",
+     "life": "Antes de leer un estudio, escribe tu creencia en porcentaje. Actualízala después."
+    },
+    {
+     "title": "Prestar fuerza",
+     "simple": "Un grupo pequeño se estima mejor acercándolo un poco al conjunto.",
+     "lesson": "No creas al extremo de pocos casos.",
+     "life": "En una lista de sedes, desconfía de la mejor y de la peor si atienden a poca gente."
+    },
+    {
+     "title": "Dos escuelas",
+     "simple": "Una habla de frecuencia al repetir; otra, de creencia. Con muchos datos suelen acercarse.",
+     "lesson": "Entiende la pregunta de cada una.",
+     "life": "Expresa el mismo resultado de las dos maneras a un colega."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y si fuera falso?",
+     "text": "¿Lo vería igual?"
+    },
+    {
+     "title": "Creencia antes",
+     "text": "Número después."
+    }
+   ],
+   "keyTerms": [
+    "actualizacion-bayesiana",
+    "regla-de-bayes",
+    "regresion-a-la-media",
+    "valor-diagnostico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Cuando la estadística sale mal, y cómo hacerlo bien",
+   "lede": "Ocultar intentos, elegir la medida que salió bien o parar en el momento favorable produce descubrimientos falsos sin mentir en ningún número. La solución es transparencia.",
+   "centralIdea": "Muchos resultados publicados fallan al repetirse porque se buscó hasta encontrar.",
+   "simple": [
+    "Disparas a la pared y luego pintas la diana alrededor."
+   ],
+   "rules": [
+    {
+     "label": "Diez preguntas resumidas",
+     "text": "¿Cómo se hizo?, ¿qué tan seguro es?, ¿a quién aplica?, ¿quién lo dice y por qué?, ¿qué falta?, ¿es causa?, ¿qué tamaño?, ¿cabe en lo que ya se sabe?, ¿se repitió?, ¿importa?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Grados de libertad",
+     "simple": "Cada decisión pequeña del análisis abre otra puerta.",
+     "lesson": "Fíjalas antes.",
+     "life": "Escribe tu plan en media página antes de recoger datos y guarda la fecha."
+    },
+    {
+     "title": "Lo publicado y lo guardado",
+     "simple": "Lo negativo se queda en el cajón y el conjunto parece mejor.",
+     "lesson": "Busca revisiones que reúnan todo.",
+     "life": "Al investigar un tratamiento, empieza por una revisión sistemática y no por un estudio suelto."
+    },
+    {
+     "title": "De la revista al titular",
+     "simple": "Cada paso exagera un poco.",
+     "lesson": "Vuelve a la fuente.",
+     "life": "Compara el titular, el comunicado y el resumen original de una noticia de salud."
+    },
+    {
+     "title": "Datos fiables",
+     "simple": "Accesibles, comprensibles, evaluables y útiles.",
+     "lesson": "La confianza se merece y no se pide.",
+     "life": "Publica junto a tus resultados cómo los obtuviste y qué límites tienen."
+    },
+    {
+     "title": "Modestia",
+     "simple": "La estadística no reemplaza el juicio; lo obliga a mostrarse.",
+     "lesson": "Muchas decisiones tienen valores además de números.",
+     "life": "Separa en tu informe hechos, dudas y preferencias."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Premia la duda honesta",
+     "text": "Si solo celebras cifras buenas, recibirás cifras buenas. Agradece a quien muestra un límite."
+    }
+   ],
+   "morals": [
+    {
+     "title": "La diana después",
+     "text": "No vale."
+    },
+    {
+     "title": "¿Se repitió?",
+     "text": "Pregunta."
+    }
+   ],
+   "keyTerms": [
+    "valor-p",
+    "sesgo-de-confirmacion",
+    "escepticismo-organizado",
+    "credencial-comprobable"
+   ],
+   "exercises": []
+  }
+ ]
+}

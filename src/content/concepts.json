@@ -5089,5 +5089,1187 @@
   "term": "Regla de los dos minutos",
   "english": "Two-minute rule",
   "definition": "Reducir el comienzo de un hábito a algo que tome dos minutos o menos."
+ },
+ {
+  "slug": "momento-privilegiado",
+  "term": "Momento privilegiado",
+  "english": "Privileged moment",
+  "definition": "Instante en que la atención está puesta en una idea y el mensaje que encaja con ella gana fuerza."
+ },
+ {
+  "slug": "importancia-por-atencion",
+  "term": "Ilusión de importancia",
+  "english": "Focusing illusion",
+  "definition": "Creer que algo es importante solo porque lo estamos mirando."
+ },
+ {
+  "slug": "apertura",
+  "term": "Apertura",
+  "english": "Opener",
+  "definition": "Lo que se dice o se muestra justo antes de un mensaje para orientar la atención."
+ },
+ {
+  "slug": "unidad",
+  "term": "Unidad",
+  "english": "Unity",
+  "definition": "Influencia que nace de sentir que el otro es de los nuestros."
+ },
+ {
+  "slug": "senales-de-pertenencia",
+  "term": "Señales de pertenencia",
+  "english": "Belonging cues",
+  "definition": "Gestos repetidos que dicen: estás seguro aquí, importas y tenemos futuro juntos."
+ },
+ {
+  "slug": "bucle-de-vulnerabilidad",
+  "term": "Bucle de vulnerabilidad",
+  "english": "Vulnerability loop",
+  "definition": "Una persona muestra una duda o un límite, la otra responde igual y la confianza crece."
+ },
+ {
+  "slug": "entorno-de-alto-proposito",
+  "term": "Entorno de alto propósito",
+  "english": "High-purpose environment",
+  "definition": "Lugar lleno de señales que unen el trabajo de hoy con la meta común."
+ },
+ {
+  "slug": "marco-estrecho",
+  "term": "Marco estrecho",
+  "english": "Narrow framing",
+  "definition": "Ver una decisión como sí o no cuando hay más caminos."
+ },
+ {
+  "slug": "prueba-pequena",
+  "term": "Prueba en pequeño",
+  "english": "Ooching",
+  "definition": "Ensayar una opción a escala reducida antes de comprometerse."
+ },
+ {
+  "slug": "diez-diez-diez",
+  "term": "10/10/10",
+  "english": "10/10/10",
+  "definition": "Preguntar cómo verás la decisión en diez minutos, diez meses y diez años."
+ },
+ {
+  "slug": "cable-trampa",
+  "term": "Cable trampa",
+  "english": "Tripwire",
+  "definition": "Señal fijada de antemano que obliga a volver a decidir."
+ },
+ {
+  "slug": "piramide",
+  "term": "Pirámide de ideas",
+  "english": "Pyramid structure",
+  "definition": "Estructura con una idea arriba y, debajo, grupos de ideas que la sostienen."
+ },
+ {
+  "slug": "situacion-complicacion-pregunta",
+  "term": "Situación, complicación, pregunta",
+  "english": "SCQ",
+  "definition": "Introducción que recuerda lo conocido, muestra qué cambió y plantea la pregunta que el texto responde."
+ },
+ {
+  "slug": "mece",
+  "term": "MECE",
+  "english": "Mutually exclusive, collectively exhaustive",
+  "definition": "Grupo sin elementos que se repitan ni huecos importantes."
+ },
+ {
+  "slug": "heuristica-de-polya",
+  "term": "Heurística de resolución",
+  "english": "Problem-solving heuristic",
+  "definition": "Pregunta o estrategia que ayuda a descubrir una solución sin garantizarla."
+ },
+ {
+  "slug": "problema-auxiliar",
+  "term": "Problema auxiliar",
+  "english": "Auxiliary problem",
+  "definition": "Problema más sencillo que se resuelve porque ayuda a resolver el original."
+ },
+ {
+  "slug": "trabajar-hacia-atras",
+  "term": "Trabajar hacia atrás",
+  "english": "Working backwards",
+  "definition": "Partir de lo que se busca y preguntar qué haría falta para obtenerlo."
+ },
+ {
+  "slug": "modo-enfocado",
+  "term": "Modo enfocado",
+  "english": "Focused mode",
+  "definition": "Atención concentrada que sigue caminos conocidos."
+ },
+ {
+  "slug": "modo-difuso",
+  "term": "Modo difuso",
+  "english": "Diffuse mode",
+  "definition": "Estado relajado en que la mente conecta ideas lejanas."
+ },
+ {
+  "slug": "bloque-de-conocimiento",
+  "term": "Bloque de conocimiento",
+  "english": "Chunk",
+  "definition": "Piezas de información unidas por el significado que se manejan como una sola."
+ },
+ {
+  "slug": "pomodoro",
+  "term": "Pomodoro",
+  "english": "Pomodoro technique",
+  "definition": "Trabajar un rato fijo sin distracciones y descansar después."
+ },
+ {
+  "slug": "devengo",
+  "term": "Devengo",
+  "english": "Accrual",
+  "definition": "Registrar ingresos y gastos cuando ocurren, aunque el dinero se mueva en otra fecha."
+ },
+ {
+  "slug": "flujo-de-efectivo",
+  "term": "Flujo de efectivo",
+  "english": "Cash flow",
+  "definition": "Dinero que entra y sale de verdad en un periodo."
+ },
+ {
+  "slug": "capital-de-trabajo",
+  "term": "Capital de trabajo",
+  "english": "Working capital",
+  "definition": "Dinero que la operación diaria tiene ocupado en inventario y cobros, menos lo que debe a proveedores."
+ },
+ {
+  "slug": "valor-del-dinero-en-el-tiempo",
+  "term": "Valor del dinero en el tiempo",
+  "english": "Time value of money",
+  "definition": "Una cantidad hoy vale más que la misma cantidad después."
+ },
+ {
+  "slug": "virtu",
+  "term": "Virtù",
+  "english": "Virtù",
+  "definition": "Capacidad de actuar con energía, prudencia y adaptación ante las circunstancias."
+ },
+ {
+  "slug": "fortuna",
+  "term": "Fortuna",
+  "english": "Fortune",
+  "definition": "Parte de los hechos que no controlamos: el azar y el cambio de los tiempos."
+ },
+ {
+  "slug": "verdad-efectiva",
+  "term": "Verdad efectiva",
+  "english": "Effectual truth",
+  "definition": "Mirar cómo funcionan las cosas de hecho y no cómo se imaginan."
+ },
+ {
+  "slug": "estilo-de-negociacion",
+  "term": "Estilo de negociación",
+  "english": "Bargaining style",
+  "definition": "Inclinación natural ante el conflicto: competir, colaborar, ceder a medias, evitar o complacer."
+ },
+ {
+  "slug": "palanca-normativa",
+  "term": "Palanca normativa",
+  "english": "Normative leverage",
+  "definition": "Fuerza que obtienes al apoyarte en reglas o principios que la otra parte ya aceptó."
+ },
+ {
+  "slug": "aspiracion-optimista",
+  "term": "Aspiración optimista",
+  "english": "Optimistic goal",
+  "definition": "La meta más alta que puedes defender con una razón presentable."
+ },
+ {
+  "slug": "tercera-historia",
+  "term": "La tercera historia",
+  "english": "The third story",
+  "definition": "Descripción del desacuerdo como la contaría un observador neutral."
+ },
+ {
+  "slug": "sistema-de-contribucion",
+  "term": "Sistema de contribución",
+  "english": "Contribution system",
+  "definition": "Conjunto de actos y omisiones de todos que produjo el problema."
+ },
+ {
+  "slug": "conversacion-de-identidad",
+  "term": "Conversación de identidad",
+  "english": "Identity conversation",
+  "definition": "Diálogo interno sobre lo que la situación parece decir de ti."
+ },
+ {
+  "slug": "preparacion-del-escenario",
+  "term": "Preparación del escenario",
+  "english": "Setup",
+  "definition": "Actos fuera de la mesa que fijan partes, intereses, alternativas, secuencia y proceso."
+ },
+ {
+  "slug": "diseno-del-trato",
+  "term": "Diseño del trato",
+  "english": "Deal design",
+  "definition": "Forma de un acuerdo pensada para crear valor duradero a partir de las diferencias."
+ },
+ {
+  "slug": "mapa-hacia-atras",
+  "term": "Mapa hacia atrás",
+  "english": "Backward mapping",
+  "definition": "Partir del acuerdo deseado y averiguar, paso a paso, qué apoyo previo hace probable cada sí."
+ },
+ {
+  "slug": "contrato-social-del-trato",
+  "term": "Contrato social",
+  "english": "Social contract",
+  "definition": "Expectativas no escritas sobre cómo trabajarán juntas las partes después de firmar."
+ },
+ {
+  "slug": "aprecio-sincero",
+  "term": "Aprecio sincero",
+  "english": "Honest appreciation",
+  "definition": "Reconocer algo verdadero y concreto en otra persona, sin buscar nada a cambio en ese momento."
+ },
+ {
+  "slug": "deseo-de-importancia",
+  "term": "Deseo de sentirse importante",
+  "english": "Desire to be important",
+  "definition": "Necesidad de que los demás reconozcan nuestro valor."
+ },
+ {
+  "slug": "narcisismo-funcional",
+  "term": "Narcisismo sano",
+  "english": "Healthy narcissism",
+  "definition": "Amor propio estable que permite volver la atención hacia los demás."
+ },
+ {
+  "slug": "sombra-personal",
+  "term": "Sombra",
+  "english": "The Shadow",
+  "definition": "Rasgos propios que negamos y que aparecen en exageraciones, estallidos o juicios."
+ },
+ {
+  "slug": "senales-no-verbales",
+  "term": "Señales no verbales",
+  "english": "Nonverbal cues",
+  "definition": "Gestos, tono y postura que acompañan o contradicen las palabras."
+ },
+ {
+  "slug": "lider-lider",
+  "term": "Modelo líder-líder",
+  "english": "Leader-leader",
+  "definition": "Forma de organizar en que cada persona decide dentro de su ámbito, en vez de esperar órdenes."
+ },
+ {
+  "slug": "tengo-la-intencion",
+  "term": "«Tengo la intención de…»",
+  "english": "I intend to…",
+  "definition": "Fórmula con la que alguien anuncia lo que hará y por qué, y el jefe solo interviene si hace falta."
+ },
+ {
+  "slug": "accion-deliberada",
+  "term": "Acción deliberada",
+  "english": "Deliberate action",
+  "definition": "Pausar, nombrar y señalar lo que se va a hacer antes de hacerlo, para evitar errores automáticos."
+ },
+ {
+  "slug": "certificar-no-informar",
+  "term": "Certificar en vez de informar",
+  "english": "Certify, don't brief",
+  "definition": "Comprobar que cada quien sabe su parte haciéndole preguntas, en lugar de recitarle instrucciones."
+ },
+ {
+  "slug": "multiplicador",
+  "term": "Multiplicador",
+  "english": "Multiplier",
+  "definition": "Líder que usa y hace crecer la inteligencia de los demás."
+ },
+ {
+  "slug": "disminuidor-accidental",
+  "term": "Disminuidor accidental",
+  "english": "Accidental diminisher",
+  "definition": "Líder con buena intención cuyos hábitos reducen el aporte de otros."
+ },
+ {
+  "slug": "genio-nativo",
+  "term": "Genio nativo",
+  "english": "Native genius",
+  "definition": "Lo que una persona hace muy bien, con facilidad y sin que se lo pidan."
+ },
+ {
+  "slug": "motivacion-extrinseca",
+  "term": "Motivación extrínseca",
+  "english": "Extrinsic motivation",
+  "definition": "Impulso que viene de premios, castigos o presión externa."
+ },
+ {
+  "slug": "efecto-de-sobrejustificacion",
+  "term": "Sobrejustificación",
+  "english": "Overjustification effect",
+  "definition": "Pérdida de interés por algo agradable cuando se condiciona a un premio."
+ },
+ {
+  "slug": "autonomia-maestria-proposito",
+  "term": "Autonomía, maestría y propósito",
+  "english": "Autonomy, mastery, purpose",
+  "definition": "Tres apoyos de la motivación propia: dirigir lo que haces, mejorar y servir a algo mayor."
+ },
+ {
+  "slug": "estado-de-flujo",
+  "term": "Flujo",
+  "english": "Flow",
+  "definition": "Concentración plena cuando el reto encaja con la habilidad."
+ },
+ {
+  "slug": "la-lucha",
+  "term": "La lucha",
+  "english": "The struggle",
+  "definition": "Etapa en que el proyecto parece hundirse y quien dirige duda de todo, incluso de sí mismo."
+ },
+ {
+  "slug": "director-de-paz-y-de-guerra",
+  "term": "Líder en paz y líder en guerra",
+  "english": "Peacetime and wartime CEO",
+  "definition": "Dos modos de mando: ampliar ventajas cuando hay margen y concentrarse en una sola cosa cuando peligra la existencia."
+ },
+ {
+  "slug": "deuda-de-gestion",
+  "term": "Deuda de gestión",
+  "english": "Management debt",
+  "definition": "Solución cómoda de corto plazo sobre personas o estructura que se paga después con intereses."
+ },
+ {
+  "slug": "decision-por-reconocimiento",
+  "term": "Decisión por reconocimiento",
+  "english": "Recognition-primed decision",
+  "definition": "Reconocer un tipo de situación, recordar una acción típica y probarla mentalmente antes de actuar."
+ },
+ {
+  "slug": "simulacion-mental",
+  "term": "Simulación mental",
+  "english": "Mental simulation",
+  "definition": "Imaginar paso a paso cómo pasó algo o cómo saldrá un plan."
+ },
+ {
+  "slug": "decision-naturalista",
+  "term": "Decisión naturalista",
+  "english": "Naturalistic decision making",
+  "definition": "Estudio de cómo decide la gente con experiencia en condiciones reales, con prisa, riesgo y datos incompletos."
+ },
+ {
+  "slug": "satisfacer",
+  "term": "Satisfacer",
+  "english": "Satisficing",
+  "definition": "Elegir la primera opción suficientemente buena en vez de buscar la mejor posible."
+ },
+ {
+  "slug": "historias-alternativas",
+  "term": "Historias alternativas",
+  "english": "Alternative histories",
+  "definition": "Todos los resultados que pudieron ocurrir con la misma decisión, no solo el que ocurrió."
+ },
+ {
+  "slug": "sesgo-de-supervivencia",
+  "term": "Sesgo de supervivencia",
+  "english": "Survivorship bias",
+  "definition": "Juzgar por los que quedaron visibles y olvidar a los que desaparecieron."
+ },
+ {
+  "slug": "asimetria-de-pagos",
+  "term": "Asimetría de pagos",
+  "english": "Skewness",
+  "definition": "Situación en que importa más cuánto se gana o pierde que con qué frecuencia."
+ },
+ {
+  "slug": "simulacion-monte-carlo",
+  "term": "Simulación Monte Carlo",
+  "english": "Monte Carlo simulation",
+  "definition": "Generar muchas historias posibles al azar para ver el abanico de resultados."
+ },
+ {
+  "slug": "hipotesis-en-competencia",
+  "term": "Análisis de hipótesis en competencia",
+  "english": "Analysis of competing hypotheses",
+  "definition": "Comparar varias explicaciones a la vez buscando la evidencia que descarta, no la que confirma."
+ },
+ {
+  "slug": "valor-diagnostico",
+  "term": "Valor diagnóstico",
+  "english": "Diagnosticity",
+  "definition": "Capacidad de una evidencia para distinguir entre hipótesis."
+ },
+ {
+  "slug": "modelo-mental",
+  "term": "Modelo mental",
+  "english": "Mental model",
+  "definition": "Conjunto de supuestos con que interpretamos lo que llega."
+ },
+ {
+  "slug": "supuesto-clave",
+  "term": "Supuesto clave",
+  "english": "Linchpin assumption",
+  "definition": "Creencia que, de ser falsa, derrumba toda la conclusión."
+ },
+ {
+  "slug": "empujoncito",
+  "term": "Empujoncito",
+  "english": "Nudge",
+  "definition": "Cambio en la presentación que hace más probable una elección sin prohibir ni encarecer otras."
+ },
+ {
+  "slug": "arquitectura-de-decisiones",
+  "term": "Arquitectura de decisiones",
+  "english": "Choice architecture",
+  "definition": "Forma en que se organiza el contexto en que la gente elige."
+ },
+ {
+  "slug": "opcion-por-defecto",
+  "term": "Opción por defecto",
+  "english": "Default option",
+  "definition": "Lo que ocurre si la persona no hace nada."
+ },
+ {
+  "slug": "paternalismo-libertario",
+  "term": "Paternalismo libertario",
+  "english": "Libertarian paternalism",
+  "definition": "Orientar hacia lo que la persona consideraría mejor, dejando libertad fácil de elegir otra cosa."
+ },
+ {
+  "slug": "lodo-administrativo",
+  "term": "Lodo",
+  "english": "Sludge",
+  "definition": "Trabas y papeleo que dificultan hacer lo que a la persona le conviene."
+ },
+ {
+  "slug": "parada-optima",
+  "term": "Parada óptima",
+  "english": "Optimal stopping",
+  "definition": "Decidir cuándo dejar de buscar y quedarse con una opción."
+ },
+ {
+  "slug": "explorar-explotar",
+  "term": "Explorar o explotar",
+  "english": "Explore/exploit",
+  "definition": "Repartir esfuerzo entre probar lo nuevo y usar lo mejor conocido."
+ },
+ {
+  "slug": "sobreajuste",
+  "term": "Sobreajuste",
+  "english": "Overfitting",
+  "definition": "Adaptarse tanto a los datos vistos que se acierta menos con los nuevos."
+ },
+ {
+  "slug": "hiperpaginacion",
+  "term": "Hiperpaginación",
+  "english": "Thrashing",
+  "definition": "Gastar toda la capacidad en cambiar de tarea sin avanzar en ninguna."
+ },
+ {
+  "slug": "menos-usado-recientemente",
+  "term": "Menos usado recientemente",
+  "english": "Least recently used",
+  "definition": "Regla de sacar de la memoria rápida lo que lleva más tiempo sin usarse."
+ },
+ {
+  "slug": "relajacion-del-problema",
+  "term": "Relajación",
+  "english": "Relaxation",
+  "definition": "Resolver una versión más fácil del problema y usarla como guía."
+ },
+ {
+  "slug": "etos-patos-logos",
+  "term": "Etos, patos y logos",
+  "english": "Ethos, pathos, logos",
+  "definition": "Persuadir por el carácter, por la emoción y por la razón."
+ },
+ {
+  "slug": "retorica-deliberativa",
+  "term": "Retórica deliberativa",
+  "english": "Deliberative rhetoric",
+  "definition": "Argumento en futuro sobre qué conviene hacer."
+ },
+ {
+  "slug": "decoro",
+  "term": "Decoro",
+  "english": "Decorum",
+  "definition": "Ajustarse a lo que el público espera para ser aceptado por él."
+ },
+ {
+  "slug": "lugar-comun",
+  "term": "Lugar común",
+  "english": "Commonplace",
+  "definition": "Creencia o valor que un público comparte y da por evidente."
+ },
+ {
+  "slug": "concesion",
+  "term": "Concesión",
+  "english": "Concession",
+  "definition": "Aceptar un punto del otro y usarlo a tu favor."
+ },
+ {
+  "slug": "kairos",
+  "term": "Kairós",
+  "english": "Kairos",
+  "definition": "Momento y lugar oportunos para persuadir."
+ },
+ {
+  "slug": "entimema",
+  "term": "Entimema",
+  "english": "Enthymeme",
+  "definition": "Razonamiento persuasivo que parte de lo probable o aceptado y suele callar una premisa conocida."
+ },
+ {
+  "slug": "topicos",
+  "term": "Tópicos",
+  "english": "Topics",
+  "definition": "Lugares donde buscar argumentos: esquemas generales útiles para cualquier tema."
+ },
+ {
+  "slug": "retorica-forense",
+  "term": "Retórica judicial",
+  "english": "Forensic rhetoric",
+  "definition": "Discurso sobre hechos pasados que busca establecer lo justo o injusto."
+ },
+ {
+  "slug": "retorica-epidictica",
+  "term": "Retórica de elogio",
+  "english": "Epideictic rhetoric",
+  "definition": "Discurso que alaba o censura y muestra qué valora una comunidad."
+ },
+ {
+  "slug": "hilo-conductor",
+  "term": "Hilo conductor",
+  "english": "Throughline",
+  "definition": "Idea única que une todos los elementos de una charla."
+ },
+ {
+  "slug": "regalo-de-una-idea",
+  "term": "La idea como regalo",
+  "english": "Gift of an idea",
+  "definition": "Actitud de hablar para dar algo útil al público y no para obtener algo de él."
+ },
+ {
+  "slug": "cebar-la-intuicion",
+  "term": "Preparar la intuición",
+  "english": "Intuition pump",
+  "definition": "Ejemplo o metáfora que hace más creíble una conclusión antes de demostrarla."
+ },
+ {
+  "slug": "paja-verbal",
+  "term": "Paja verbal",
+  "english": "Clutter",
+  "definition": "Palabras que no trabajan: repiten, adornan o esconden."
+ },
+ {
+  "slug": "entradilla",
+  "term": "Entradilla",
+  "english": "Lead",
+  "definition": "Primeras frases de un texto, cuyo trabajo es lograr que se lea la siguiente."
+ },
+ {
+  "slug": "unidad-de-texto",
+  "term": "Unidad del texto",
+  "english": "Unity",
+  "definition": "Mantener la misma persona, tiempo y tono de principio a fin."
+ },
+ {
+  "slug": "estilo-clasico",
+  "term": "Estilo clásico",
+  "english": "Classic style",
+  "definition": "Escribir como si mostraras algo al lector, de igual a igual, en una conversación."
+ },
+ {
+  "slug": "arco-de-coherencia",
+  "term": "Coherencia",
+  "english": "Arc of coherence",
+  "definition": "Relación clara entre una oración y la siguiente que permite seguir el hilo."
+ },
+ {
+  "slug": "nominalizacion",
+  "term": "Sustantivo zombi",
+  "english": "Zombie noun",
+  "definition": "Verbo convertido en sustantivo abstracto que esconde quién hace qué."
+ },
+ {
+  "slug": "frase-jardin",
+  "term": "Frase trampa",
+  "english": "Garden path",
+  "definition": "Oración que hace tomar un camino equivocado y obliga a volver atrás."
+ },
+ {
+  "slug": "poder-de-negocio",
+  "term": "Poder",
+  "english": "Power",
+  "definition": "Condiciones que permiten ganancias superiores y duraderas: un beneficio propio y una barrera que impide copiarlo."
+ },
+ {
+  "slug": "contraposicionamiento",
+  "term": "Contraposicionamiento",
+  "english": "Counter-positioning",
+  "definition": "Modelo nuevo y mejor que el líder no copia porque dañaría su negocio actual."
+ },
+ {
+  "slug": "recurso-acaparado",
+  "term": "Recurso acaparado",
+  "english": "Cornered resource",
+  "definition": "Acceso preferente y en buenas condiciones a algo valioso que otros no pueden obtener."
+ },
+ {
+  "slug": "poder-de-proceso",
+  "term": "Poder de proceso",
+  "english": "Process power",
+  "definition": "Forma de trabajar tan integrada y pulida que imitarla exige muchos años."
+ },
+ {
+  "slug": "economias-de-escala",
+  "term": "Economías de escala",
+  "english": "Scale economies",
+  "definition": "Costo por unidad que baja al crecer el volumen."
+ },
+ {
+  "slug": "senor-mercado",
+  "term": "Señor Mercado",
+  "english": "Mr. Market",
+  "definition": "Socio imaginario que cada día ofrece comprar o vender según su humor; puedes ignorarlo."
+ },
+ {
+  "slug": "inversor-defensivo",
+  "term": "Inversor defensivo",
+  "english": "Defensive investor",
+  "definition": "Quien busca seguridad y poco trabajo y acepta resultados promedio."
+ },
+ {
+  "slug": "inversor-emprendedor",
+  "term": "Inversor emprendedor",
+  "english": "Enterprising investor",
+  "definition": "Quien dedica tiempo y método a analizar para intentar un resultado mejor."
+ },
+ {
+  "slug": "valor-intrinseco",
+  "term": "Valor intrínseco",
+  "english": "Intrinsic value",
+  "definition": "Estimación de lo que vale un negocio según sus activos, ganancias y perspectivas."
+ },
+ {
+  "slug": "mercado-eficiente",
+  "term": "Mercado eficiente",
+  "english": "Efficient market",
+  "definition": "Idea de que los precios ya reflejan la información disponible y por eso es difícil superarlos."
+ },
+ {
+  "slug": "diversificacion",
+  "term": "Diversificación",
+  "english": "Diversification",
+  "definition": "Repartir entre activos que no se mueven igual para reducir el riesgo sin renunciar a todo el rendimiento."
+ },
+ {
+  "slug": "fondo-indexado",
+  "term": "Fondo indexado",
+  "english": "Index fund",
+  "definition": "Fondo que copia un mercado entero a bajo costo en lugar de elegir."
+ },
+ {
+  "slug": "castillos-en-el-aire",
+  "term": "Castillos en el aire",
+  "english": "Castles in the air",
+  "definition": "Comprar por lo que se cree que otros pagarán y no por el valor del activo."
+ },
+ {
+  "slug": "pensamiento-de-segundo-nivel",
+  "term": "Pensamiento de segundo nivel",
+  "english": "Second-level thinking",
+  "definition": "Preguntar qué creen los demás, qué está ya incluido y en qué se equivoca el consenso."
+ },
+ {
+  "slug": "pendulo-del-mercado",
+  "term": "Péndulo del mercado",
+  "english": "Market pendulum",
+  "definition": "Oscilación del ánimo entre codicia y miedo que rara vez se detiene en el centro."
+ },
+ {
+  "slug": "perdida-permanente",
+  "term": "Pérdida permanente",
+  "english": "Permanent loss",
+  "definition": "Daño del que no te recuperas, distinto de una bajada pasajera."
+ },
+ {
+  "slug": "celosia-de-modelos",
+  "term": "Celosía de modelos",
+  "english": "Latticework of mental models",
+  "definition": "Conjunto de ideas de varias disciplinas conectadas entre sí para entender la realidad."
+ },
+ {
+  "slug": "inversion-del-problema",
+  "term": "Invertir el problema",
+  "english": "Inversion",
+  "definition": "Preguntar cómo se lograría el fracaso para evitarlo."
+ },
+ {
+  "slug": "circulo-de-competencia",
+  "term": "Círculo de competencia",
+  "english": "Circle of competence",
+  "definition": "Terreno que conoces lo bastante como para juzgar bien, con bordes que también conoces."
+ },
+ {
+  "slug": "efecto-lollapalooza",
+  "term": "Efecto lollapalooza",
+  "english": "Lollapalooza effect",
+  "definition": "Resultado extremo cuando varias fuerzas empujan en la misma dirección."
+ },
+ {
+  "slug": "de-cero-a-uno",
+  "term": "De cero a uno",
+  "english": "Zero to one",
+  "definition": "Crear algo que no existía, frente a repetir en más lugares lo conocido."
+ },
+ {
+  "slug": "secreto-de-negocio",
+  "term": "Secreto",
+  "english": "Secret",
+  "definition": "Verdad importante y descubrible que casi nadie reconoce todavía."
+ },
+ {
+  "slug": "ley-de-potencia",
+  "term": "Ley de potencia",
+  "english": "Power law",
+  "definition": "Distribución en que unos pocos casos pesan más que todos los demás juntos."
+ },
+ {
+  "slug": "ventaja-del-ultimo",
+  "term": "Ventaja del último",
+  "english": "Last mover advantage",
+  "definition": "Ganar al hacer el desarrollo definitivo de un mercado y conservarlo durante años."
+ },
+ {
+  "slug": "practica-deliberada",
+  "term": "Práctica deliberada",
+  "english": "Deliberate practice",
+  "definition": "Entrenamiento con metas concretas, en el borde de la capacidad, con respuesta inmediata y método conocido."
+ },
+ {
+  "slug": "practica-con-proposito",
+  "term": "Práctica con propósito",
+  "english": "Purposeful practice",
+  "definition": "Práctica enfocada, con meta y corrección, aunque no exista un camino ya probado por expertos."
+ },
+ {
+  "slug": "representacion-mental",
+  "term": "Representación mental",
+  "english": "Mental representation",
+  "definition": "Estructura en la mente que organiza información y permite ver, prever y corregir."
+ },
+ {
+  "slug": "meseta-de-aprendizaje",
+  "term": "Meseta",
+  "english": "Plateau",
+  "definition": "Periodo sin avance que suele romperse cambiando la forma de practicar."
+ },
+ {
+  "slug": "palacio-de-la-memoria",
+  "term": "Palacio de la memoria",
+  "english": "Memory palace",
+  "definition": "Lugar conocido que recorres mentalmente y donde dejas imágenes de lo que quieres recordar."
+ },
+ {
+  "slug": "codificacion-elaborada",
+  "term": "Codificación elaborada",
+  "english": "Elaborative encoding",
+  "definition": "Transformar un dato abstracto en una imagen vívida y con sentido."
+ },
+ {
+  "slug": "sistema-mayor",
+  "term": "Sistema mayor",
+  "english": "Major system",
+  "definition": "Código que convierte cifras en sonidos consonantes para formar palabras e imágenes."
+ },
+ {
+  "slug": "meseta-de-lo-suficiente",
+  "term": "Meseta de lo suficiente",
+  "english": "OK plateau",
+  "definition": "Punto en que dejamos de mejorar porque ya lo hacemos aceptablemente bien."
+ },
+ {
+  "slug": "trabajo-profundo",
+  "term": "Trabajo profundo",
+  "english": "Deep work",
+  "definition": "Actividad concentrada que lleva la mente a su límite, crea valor y es difícil de imitar."
+ },
+ {
+  "slug": "trabajo-superficial",
+  "term": "Trabajo superficial",
+  "english": "Shallow work",
+  "definition": "Tareas logísticas fáciles de repetir que se hacen con la atención repartida."
+ },
+ {
+  "slug": "residuo-de-atencion",
+  "term": "Residuo de atención",
+  "english": "Attention residue",
+  "definition": "Parte de la mente que sigue en la tarea anterior después de cambiar."
+ },
+ {
+  "slug": "ritual-de-cierre",
+  "term": "Ritual de cierre",
+  "english": "Shutdown ritual",
+  "definition": "Rutina breve que revisa pendientes y termina la jornada por completo."
+ },
+ {
+  "slug": "atencion-cinetica",
+  "term": "Atención cinética",
+  "english": "Kinetic attention",
+  "definition": "Atención que salta con rapidez entre pantallas, aplicaciones y tareas."
+ },
+ {
+  "slug": "autointerrupcion",
+  "term": "Autointerrupción",
+  "english": "Self-interruption",
+  "definition": "Dejar una tarea por impulso propio, sin que nadie llame."
+ },
+ {
+  "slug": "tipos-de-atencion",
+  "term": "Cuatro tipos de atención",
+  "english": "Types of attention",
+  "definition": "Enfocada, rutinaria, aburrida y frustrada, según interés y dificultad."
+ },
+ {
+  "slug": "metaconciencia",
+  "term": "Metaconciencia",
+  "english": "Meta-awareness",
+  "definition": "Darse cuenta de lo que uno hace mientras lo hace."
+ },
+ {
+  "slug": "ciclo-ppdac",
+  "term": "Ciclo PPDAC",
+  "english": "PPDAC cycle",
+  "definition": "Problema, plan, datos, análisis y conclusión: orden de una investigación estadística."
+ },
+ {
+  "slug": "riesgo-relativo-y-absoluto",
+  "term": "Riesgo relativo y absoluto",
+  "english": "Relative and absolute risk",
+  "definition": "El primero compara proporciones; el segundo dice cuántas personas más se ven afectadas."
+ },
+ {
+  "slug": "frecuencias-naturales",
+  "term": "Frecuencias naturales",
+  "english": "Expected frequencies",
+  "definition": "Expresar probabilidades como personas de un grupo, por ejemplo tres de cada cien."
+ },
+ {
+  "slug": "intervalo-de-confianza",
+  "term": "Intervalo de confianza",
+  "english": "Confidence interval",
+  "definition": "Rango calculado con un método que acierta el valor real en una proporción conocida de veces."
+ },
+ {
+  "slug": "valor-p",
+  "term": "Valor p",
+  "english": "P-value",
+  "definition": "Probabilidad de ver un resultado al menos tan extremo si la hipótesis de partida fuera cierta."
+ },
+ {
+  "slug": "variable-de-confusion",
+  "term": "Variable de confusión",
+  "english": "Confounder",
+  "definition": "Factor que influye en la causa y en el efecto y crea o deforma su relación."
+ },
+ {
+  "slug": "ensayo-aleatorizado",
+  "term": "Ensayo aleatorizado",
+  "english": "Randomised trial",
+  "definition": "Estudio que asigna tratamientos por sorteo para que los grupos sean comparables."
+ },
+ {
+  "slug": "validez",
+  "term": "Validez",
+  "english": "Validity",
+  "definition": "Propiedad de un argumento en el que es imposible que las premisas sean verdaderas y la conclusión falsa."
+ },
+ {
+  "slug": "tabla-de-verdad",
+  "term": "Tabla de verdad",
+  "english": "Truth table",
+  "definition": "Lista de todos los casos posibles con el valor de una fórmula en cada uno."
+ },
+ {
+  "slug": "condicional-material",
+  "term": "Condicional",
+  "english": "Material conditional",
+  "definition": "Conectiva «si… entonces» que solo es falsa con antecedente verdadero y consecuente falso."
+ },
+ {
+  "slug": "cuantificador",
+  "term": "Cuantificador",
+  "english": "Quantifier",
+  "definition": "Símbolo que dice de cuántos objetos hablamos: todos o al menos uno."
+ },
+ {
+  "slug": "dominio-de-discurso",
+  "term": "Dominio",
+  "english": "Domain",
+  "definition": "Conjunto de objetos sobre los que hablan los cuantificadores."
+ },
+ {
+  "slug": "deduccion-natural",
+  "term": "Deducción natural",
+  "english": "Natural deduction",
+  "definition": "Sistema de reglas para derivar una conclusión paso a paso."
+ },
+ {
+  "slug": "interpretacion-logica",
+  "term": "Interpretación",
+  "english": "Interpretation",
+  "definition": "Dominio y significado de nombres y predicados que hace verdaderas o falsas las fórmulas."
+ },
+ {
+  "slug": "espacio-muestral",
+  "term": "Espacio muestral",
+  "english": "Sample space",
+  "definition": "Conjunto de todos los resultados posibles de un experimento."
+ },
+ {
+  "slug": "probabilidad-total",
+  "term": "Ley de la probabilidad total",
+  "english": "Law of total probability",
+  "definition": "Calcular una probabilidad repartiendo en casos y sumando cada una con su peso."
+ },
+ {
+  "slug": "independencia",
+  "term": "Independencia",
+  "english": "Independence",
+  "definition": "Dos sucesos en que saber uno no cambia la probabilidad del otro."
+ },
+ {
+  "slug": "variable-aleatoria",
+  "term": "Variable aleatoria",
+  "english": "Random variable",
+  "definition": "Número que depende del resultado del azar."
+ },
+ {
+  "slug": "linealidad-de-la-esperanza",
+  "term": "Linealidad de la esperanza",
+  "english": "Linearity of expectation",
+  "definition": "El promedio de una suma es la suma de los promedios, aunque haya dependencia."
+ },
+ {
+  "slug": "variable-indicadora",
+  "term": "Variable indicadora",
+  "english": "Indicator variable",
+  "definition": "Variable que vale 1 si algo ocurre y 0 si no."
+ },
+ {
+  "slug": "distribucion-normal",
+  "term": "Distribución normal",
+  "english": "Normal distribution",
+  "definition": "Curva en forma de campana que aparece al sumar muchas influencias independientes."
+ },
+ {
+  "slug": "cadena-de-markov",
+  "term": "Cadena de Markov",
+  "english": "Markov chain",
+  "definition": "Proceso en que el siguiente estado depende solo del actual."
+ },
+ {
+  "slug": "escalera-de-la-causalidad",
+  "term": "Escalera de la causalidad",
+  "english": "Ladder of causation",
+  "definition": "Tres niveles: ver relaciones, hacer intervenciones e imaginar lo que habría pasado."
+ },
+ {
+  "slug": "diagrama-causal",
+  "term": "Diagrama causal",
+  "english": "Causal diagram",
+  "definition": "Dibujo con flechas que van de cada causa a su efecto."
+ },
+ {
+  "slug": "operador-hacer",
+  "term": "Operador «hacer»",
+  "english": "Do-operator",
+  "definition": "Notación para el efecto de imponer un valor, distinto de observarlo."
+ },
+ {
+  "slug": "colisionador",
+  "term": "Colisionador",
+  "english": "Collider",
+  "definition": "Variable causada por dos o más; al fijarla, sus causas parecen relacionadas."
+ },
+ {
+  "slug": "mediador",
+  "term": "Mediador",
+  "english": "Mediator",
+  "definition": "Variable que transmite el efecto de la causa al resultado."
+ },
+ {
+  "slug": "criterio-de-la-puerta-trasera",
+  "term": "Criterio de la puerta trasera",
+  "english": "Back-door criterion",
+  "definition": "Regla para saber qué variables controlar y así aislar un efecto."
+ },
+ {
+  "slug": "contrafactual",
+  "term": "Contrafactual",
+  "english": "Counterfactual",
+  "definition": "Lo que habría ocurrido si algo hubiera sido distinto."
+ },
+ {
+  "slug": "arte-de-crear-poder",
+  "term": "Arte de crear poder",
+  "english": "Art of creating power",
+  "definition": "Obtener de una situación más de lo que permitía el equilibrio inicial de fuerzas."
+ },
+ {
+  "slug": "metis",
+  "term": "Metis",
+  "english": "Metis",
+  "definition": "Inteligencia astuta y práctica que lee el momento y se adapta."
+ },
+ {
+  "slug": "guion-estrategico",
+  "term": "Guion estratégico",
+  "english": "Strategic script",
+  "definition": "Historia interna sobre cómo se desarrollará una situación y qué hará cada uno."
+ },
+ {
+  "slug": "batalla-decisiva",
+  "term": "Batalla decisiva",
+  "english": "Decisive battle",
+  "definition": "Idea de que un solo golpe grande resuelve el conflicto."
+ },
+ {
+  "slug": "hegemonia-cultural",
+  "term": "Hegemonía cultural",
+  "english": "Cultural hegemony",
+  "definition": "Dominio que se sostiene porque los gobernados aceptan como natural la visión del gobernante."
+ },
+ {
+  "slug": "guerra-absoluta-y-real",
+  "term": "Guerra absoluta y guerra real",
+  "english": "Absolute and real war",
+  "definition": "La primera es la escalada sin límite del concepto; la segunda, la que existe, frenada por política, tiempo y azar."
+ },
+ {
+  "slug": "friccion",
+  "term": "Fricción",
+  "english": "Friction",
+  "definition": "Suma de pequeñas dificultades que vuelve difícil hasta lo más simple."
+ },
+ {
+  "slug": "niebla-de-la-guerra",
+  "term": "Niebla de la guerra",
+  "english": "Fog of war",
+  "definition": "Incertidumbre por información escasa, falsa o contradictoria."
+ },
+ {
+  "slug": "trinidad-de-clausewitz",
+  "term": "Trinidad",
+  "english": "Trinity",
+  "definition": "Pasión, azar y razón: tres fuerzas presentes en toda guerra."
+ },
+ {
+  "slug": "golpe-de-vista",
+  "term": "Golpe de vista",
+  "english": "Coup d'oeil",
+  "definition": "Capacidad de reconocer pronto lo verdadero en una situación confusa."
+ },
+ {
+  "slug": "punto-culminante",
+  "term": "Punto culminante",
+  "english": "Culminating point",
+  "definition": "Momento en que el atacante ya no gana fuerza al avanzar y empieza a quedar expuesto."
+ },
+ {
+  "slug": "miedo-honor-interes",
+  "term": "Miedo, honor e interés",
+  "english": "Fear, honour and interest",
+  "definition": "Los tres motivos que mueven a los Estados según Tucídides."
+ },
+ {
+  "slug": "trampa-de-tucidides",
+  "term": "Trampa de Tucídides",
+  "english": "Thucydides trap",
+  "definition": "Nombre moderno del peligro que surge cuando una potencia que crece asusta a la que domina."
+ },
+ {
+  "slug": "causa-profunda-y-pretexto",
+  "term": "Causa profunda y motivo declarado",
+  "english": "Truest cause and stated grievance",
+  "definition": "Distinción entre lo que empuja a la guerra y las quejas que se anuncian."
+ },
+ {
+  "slug": "stasis",
+  "term": "Guerra civil",
+  "english": "Stasis",
+  "definition": "Ruptura interna en que la facción vale más que la ley, la familia y la verdad."
+ },
+ {
+  "slug": "extension-excesiva",
+  "term": "Extensión excesiva",
+  "english": "Overreach",
+  "definition": "Asumir más metas de las que permiten recursos, atención y apoyo."
+ },
+ {
+  "slug": "aproximacion-indirecta",
+  "term": "Aproximación indirecta",
+  "english": "Indirect approach",
+  "definition": "Avanzar por la línea menos esperada para desequilibrar antes de atacar."
+ },
+ {
+  "slug": "dislocacion",
+  "term": "Dislocación",
+  "english": "Dislocation",
+  "definition": "Pérdida del equilibrio físico y psicológico del contrario."
+ },
+ {
+  "slug": "linea-de-menor-expectativa",
+  "term": "Línea de menor expectativa",
+  "english": "Line of least expectation",
+  "definition": "Camino que el otro no prevé y para el que no está preparado."
+ },
+ {
+  "slug": "objetivos-alternativos",
+  "term": "Objetivos alternativos",
+  "english": "Alternative objectives",
+  "definition": "Amenazar varias metas para que el otro no sepa cuál defender."
+ },
+ {
+  "slug": "gran-estrategia",
+  "term": "Gran estrategia",
+  "english": "Grand strategy",
+  "definition": "Coordinación de todos los recursos de un país hacia el fin político y la paz posterior."
+ },
+ {
+  "slug": "razon-de-estado",
+  "term": "Razón de Estado",
+  "english": "Raison d'état",
+  "definition": "Principio de guiar la política por el interés del Estado y no por la moral privada o la religión."
+ },
+ {
+  "slug": "equilibrio-de-poder",
+  "term": "Equilibrio de poder",
+  "english": "Balance of power",
+  "definition": "Situación en que ninguna potencia puede dominar a las demás."
+ },
+ {
+  "slug": "legitimidad-internacional",
+  "term": "Legitimidad",
+  "english": "Legitimacy",
+  "definition": "Acuerdo sobre qué reglas y fronteras son aceptables."
+ },
+ {
+  "slug": "seguridad-colectiva",
+  "term": "Seguridad colectiva",
+  "english": "Collective security",
+  "definition": "Promesa de que todos responderán a cualquier agresión, venga de quien venga."
+ },
+ {
+  "slug": "realpolitik",
+  "term": "Realpolitik",
+  "english": "Realpolitik",
+  "definition": "Política basada en cálculo de fuerzas e intereses por encima de ideales."
+ },
+ {
+  "slug": "contencion",
+  "term": "Contención",
+  "english": "Containment",
+  "definition": "Impedir con paciencia la expansión de un rival hasta que cambie desde dentro."
+ },
+ {
+  "slug": "diplomacia-triangular",
+  "term": "Diplomacia triangular",
+  "english": "Triangular diplomacy",
+  "definition": "Mejorar la relación con dos rivales que también desconfían entre sí."
  }
 ]

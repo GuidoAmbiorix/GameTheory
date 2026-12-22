@@ -1,0 +1,601 @@
+{
+ "slug": "poor-charlies-almanack",
+ "title": "Poor Charlie's Almanack",
+ "titleEs": "El almanaque del pobre Charlie",
+ "author": "Charles T. Munger (edición de Peter D. Kaufman)",
+ "year": 2005,
+ "level": 12,
+ "order": 76,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Es material de estudio, no consejo de inversión.",
+ "intro": "Munger propone reunir las grandes ideas de muchas disciplinas y usarlas juntas. A eso añade invertir la pregunta, conocer los propios límites y estudiar las causas psicológicas del mal juicio.",
+ "whyItMatters": "Los problemas reales no vienen separados por asignaturas. Quien tiene una sola herramienta deforma el problema para que encaje. Este libro une casi todo lo que has leído en la guía.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Una celosía de modelos",
+   "lede": "Los datos sueltos no sirven si no cuelgan de una estructura. Con ochenta o cien modelos bien entendidos se cubre la mayor parte de los problemas; unos pocos cargan con casi todo el peso.",
+   "centralIdea": "Aprende las ideas principales de las disciplinas principales y úsalas juntas.",
+   "simple": [
+    "Al que solo tiene martillo, todo le parece clavo. Lleva la caja completa."
+   ],
+   "rules": [
+    {
+     "label": "Regla",
+     "text": "Varios modelos y de varias materias."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Las primeras de la lista",
+     "simple": "Probabilidad, interés compuesto, costos de oportunidad, incentivos, retroalimentación, margen de seguridad, selección natural y sesgos.",
+     "lesson": "Pocas ideas explican mucho.",
+     "life": "Escribe con tus palabras cada una de esas ocho. La que no puedas explicar es tu próxima lectura."
+    },
+    {
+     "title": "Entender y no nombrar",
+     "simple": "Saber el nombre de un concepto no es usarlo.",
+     "lesson": "La prueba es un caso nuevo.",
+     "life": "Toma una noticia y explica qué dos modelos la aclaran y qué predicen."
+    },
+    {
+     "title": "Contra el especialista encerrado",
+     "simple": "Cada profesión premia ver todo desde su ventana.",
+     "lesson": "Pide prestadas otras.",
+     "life": "Plantea tu problema a alguien de biología, de derecho y de ventas. Anota qué ve cada uno."
+    },
+    {
+     "title": "Conectar",
+     "simple": "Los modelos se refuerzan o chocan. Ahí aparece el juicio.",
+     "lesson": "La red vale más que la suma.",
+     "life": "Dibuja tres conceptos de esta guía y escribe una flecha con motivo entre cada par."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Caja completa",
+     "text": "No martillo."
+    },
+    {
+     "title": "Caso nuevo",
+     "text": "Prueba de que lo sabes."
+    }
+   ],
+   "keyTerms": [
+    "celosia-de-modelos",
+    "pensamiento-sistemico",
+    "interes-compuesto",
+    "costo-de-oportunidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Invertir, siempre invertir",
+   "lede": "Buscar la vida feliz es vago. Buscar lo que la arruina es concreto: rencor, adicciones, faltar a la palabra, no aprender de otros. Evitar la estupidez rinde más que perseguir la genialidad.",
+   "centralIdea": "Muchos problemas se resuelven mejor al revés: pregunta qué garantizaría el desastre y evítalo.",
+   "simple": [
+    "Quiero saber dónde me caería, para no pasar por ahí."
+   ],
+   "rules": [
+    {
+     "label": "Dos direcciones",
+     "text": "Resuelve hacia delante y también hacia atrás."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Receta del fracaso",
+     "simple": "Munger dio consejos para ser desgraciado: no ser confiable, aprender solo de lo propio, rendirse al primer golpe.",
+     "lesson": "Lo contrario es el plan.",
+     "life": "Escribe cinco formas seguras de arruinar tu proyecto y tacha las que ya haces."
+    },
+    {
+     "title": "Evitar primero",
+     "simple": "Quitar una mala costumbre suele ser más barato que añadir una brillante.",
+     "lesson": "Restar es estrategia.",
+     "life": "Haz una lista de «no hacer» para tu equipo con tres puntos."
+    },
+    {
+     "title": "Refutar lo propio",
+     "simple": "Buscar lo que desmiente tu mejor idea es una inversión aplicada a la mente.",
+     "lesson": "Destruye una idea querida cada año.",
+     "life": "Elige una creencia y dedica una hora a la mejor crítica."
+    },
+    {
+     "title": "Combinado con premortem",
+     "simple": "Imaginar el fracaso ocurrido despierta detalles.",
+     "lesson": "Dos nombres para la misma prudencia.",
+     "life": "Úsalo en los últimos diez minutos de toda planificación."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cómo lo arruino?",
+     "text": "No hagas eso."
+    },
+    {
+     "title": "Restar",
+     "text": "También avanza."
+    }
+   ],
+   "keyTerms": [
+    "inversion-del-problema",
+    "premortem",
+    "trabajar-hacia-atras",
+    "contraejemplo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El círculo de competencia",
+   "lede": "Jugar donde otros tienen habilidad y tú no es perder con seguridad. Munger clasifica ideas en sí, no y «demasiado difícil», y casi todo va a la tercera.",
+   "centralIdea": "No importa cuán grande sea tu círculo, sino que sepas dónde termina.",
+   "simple": [
+    "Nada donde haces pie. Y sabe dónde deja de haber."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cómo encontrar el borde",
+     "simple": "Puedes defender la postura contraria mejor que quien la sostiene. Si no, no tienes derecho a opinar fuerte.",
+     "lesson": "El límite se prueba y no se siente.",
+     "life": "Escoge una opinión y expón la contraria durante tres minutos ante alguien que la defienda."
+    },
+    {
+     "title": "Demasiado difícil",
+     "simple": "Un cajón para lo que no entiendes ahorra errores.",
+     "lesson": "Decir «no sé» es una decisión rentable.",
+     "life": "Crea esa carpeta y mete en ella dos asuntos esta semana."
+    },
+    {
+     "title": "Ampliarlo",
+     "simple": "Crece despacio con lectura y práctica.",
+     "lesson": "Unir dos campos da un círculo propio.",
+     "life": "Elige un borde vecino a lo que haces y estudia una hora diaria durante tres meses."
+    },
+    {
+     "title": "Falso conocimiento",
+     "simple": "Hay quien recita sin entender. Se nota al cambiar la pregunta.",
+     "lesson": "Distingue saber de repetir.",
+     "life": "Pregunta a un experto qué cambiaría si una condición fuera distinta. Pregúntatelo también."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Dónde termina?",
+     "text": "Dilo."
+    },
+    {
+     "title": "Demasiado difícil",
+     "text": "Carpeta útil."
+    }
+   ],
+   "keyTerms": [
+    "circulo-de-competencia",
+    "efecto-dunning-kruger",
+    "humildad-intelectual",
+    "ilusion-de-saber"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Incentivos",
+   "lede": "Casi todos creen comprender su fuerza y casi todos la subestiman. También cambian lo que la gente cree honestamente, no solo lo que hace.",
+   "centralIdea": "Muéstrame el incentivo y te mostraré el resultado.",
+   "simple": [
+    "Si pagas por ratón cazado, alguien criará ratones."
+   ],
+   "rules": [
+    {
+     "label": "Primera sospecha",
+     "text": "Ante una conducta extraña, busca qué la premia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Sesgo de quien cobra",
+     "simple": "Un consejo puede ser sincero y torcido a la vez.",
+     "lesson": "La buena intención no elimina el interés.",
+     "life": "Desconfía más si el consejo beneficia a quien lo da, aprende lo básico del oficio y comprueba."
+    },
+    {
+     "title": "Diseñar el pago",
+     "simple": "Se obtiene lo que se mide y se paga, incluso si destruye lo importante.",
+     "lesson": "Haz difícil la trampa.",
+     "life": "Toma un incentivo de tu área e imagina cómo lo explotaría alguien listo y sin escrúpulos."
+    },
+    {
+     "title": "La abuela",
+     "simple": "Primero la verdura y luego el postre: poner lo grato después de lo necesario.",
+     "lesson": "Un incentivo propio y barato.",
+     "life": "Haz tu tarea más ingrata antes de abrir el correo durante cinco días."
+    },
+    {
+     "title": "Más fuerte que un discurso",
+     "simple": "Si pides cooperación y premias lo individual, tendrás lo individual.",
+     "lesson": "Cambia el premio y ahorra sermones.",
+     "life": "Compara los valores de la pared con las tres últimas promociones."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué lo premia?",
+     "text": "Primera pregunta."
+    },
+    {
+     "title": "Verdura",
+     "text": "Luego postre."
+    }
+   ],
+   "keyTerms": [
+    "incentivos",
+    "principal-agente",
+    "razonamiento-motivado",
+    "indicadores-en-pares"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Tendencias que desvían el juicio",
+   "lede": "Munger hizo su propia lista antes de que fuera moda. Esta es la primera mitad, agrupada: afectos, coherencia, dudas y comparaciones.",
+   "centralIdea": "Hay unas veinticinco inclinaciones humanas útiles casi siempre y peligrosas en ciertos momentos.",
+   "simple": [
+    "El camino corto está bien. Menos cuando cruza el río."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Querer y odiar",
+     "simple": "Ignoramos defectos de quien queremos y virtudes de quien odiamos, y torcemos los hechos para mantenerlo.",
+     "lesson": "El afecto es un filtro.",
+     "life": "Escribe un defecto real de tu proyecto favorito y un mérito de tu rival."
+    },
+    {
+     "title": "Quitar la duda pronto",
+     "simple": "La incertidumbre molesta, sobre todo con presión, y elegimos rápido.",
+     "lesson": "La prisa por cerrar no es claridad.",
+     "life": "En decisiones importantes obliga una pausa de un día."
+    },
+    {
+     "title": "Coherencia",
+     "simple": "Guardamos hábitos y conclusiones aunque ya no sirvan. Lo dicho en público pega más.",
+     "lesson": "Evita gritar lo que aún estás pensando.",
+     "life": "Di «hoy pienso esto» en lugar de «siempre he creído»."
+    },
+    {
+     "title": "Contraste",
+     "simple": "Juzgamos por comparación. Un cambio lento no se nota.",
+     "lesson": "Mira el nivel y no solo la diferencia.",
+     "life": "Compara tu situación con la de hace tres años y con una medida absoluta."
+    },
+    {
+     "title": "Envidia y justicia",
+     "simple": "Muchos conflictos por dinero son en realidad conflictos por comparación.",
+     "lesson": "Nombrarlo ayuda.",
+     "life": "Antes de repartir premios, imagina que la lista completa se publica."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Hoy pienso esto",
+     "text": "Deja puerta."
+    },
+    {
+     "title": "¿Lo quiero?",
+     "text": "Entonces dudo más."
+    }
+   ],
+   "keyTerms": [
+    "consistencia",
+    "contraste-perceptivo",
+    "heuristica-del-afecto",
+    "aversion-a-la-desigualdad",
+    "sesgo-cognitivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Más tendencias",
+   "lede": "La otra mitad de la lista tiene que ver con lo que perdemos, lo que hacen los demás y el estado en que estamos.",
+   "centralIdea": "La presión, el grupo, la autoridad y el dolor deforman lo que vemos.",
+   "simple": [
+    "Con sueño, hambre y todos gritando, tu respuesta no es tuya."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Quitarnos algo",
+     "simple": "Perder o casi ganar provoca una reacción desmedida.",
+     "lesson": "Cuidado al negociar enojado.",
+     "life": "Si te ofendió una oferta, no contestes hasta poder escribir lo que sí tiene de bueno."
+    },
+    {
+     "title": "Negar lo que duele",
+     "simple": "La realidad insoportable se maquilla.",
+     "lesson": "Busca a alguien que te la diga.",
+     "life": "Pregunta a una persona de confianza qué llevas tiempo sin querer ver."
+    },
+    {
+     "title": "Grupo y autoridad",
+     "simple": "Hacemos lo que hacen y obedecemos aunque el jefe se equivoque.",
+     "lesson": "La seguridad pide permiso para contradecir.",
+     "life": "Acuerda una frase con la que cualquiera pueda frenar una decisión tuya.",
+     "crossRef": "The DevOps Handbook la aplica en la práctica."
+    },
+    {
+     "title": "Motivos",
+     "simple": "La gente obedece mejor con un porqué, incluso uno malo.",
+     "lesson": "Da siempre el verdadero y exige el real.",
+     "life": "Al recibir una instrucción sin razón, pregúntala con amabilidad."
+    },
+    {
+     "title": "Usar o perder",
+     "simple": "Las habilidades sin práctica se oxidan.",
+     "lesson": "Repasa las poco usadas.",
+     "life": "Elige una capacidad importante y rara, como dar una mala noticia, y ensáyala cada trimestre."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Quién, qué, cuándo, dónde, por qué",
+     "text": "Completo."
+    },
+    {
+     "title": "¿Qué no quiero ver?",
+     "text": "Pregunta a otro."
+    }
+   ],
+   "keyTerms": [
+    "aversion-a-la-perdida",
+    "prueba-social",
+    "autoridad",
+    "influencia-social",
+    "razonamiento-motivado"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Cuando todo empuja junto",
+   "lede": "Muchos desastres y éxitos extremos se explican por combinación. Por eso analizar una causa a la vez se queda corto.",
+   "centralIdea": "Varias tendencias en la misma dirección no suman: explotan.",
+   "simple": [
+    "Un empujón mueve el columpio. Cinco al mismo tiempo te tiran."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Reconocerlo",
+     "simple": "Una subasta abierta junta escasez, imitación, compromiso y contraste.",
+     "lesson": "La salida fácil es no ir.",
+     "life": "Lista qué fuerzas actuaron en tu peor compra."
+    },
+    {
+     "title": "Usarlo bien",
+     "simple": "Grupos de apoyo que funcionan unen compañía, promesa pública, ejemplo y reconocimiento.",
+     "lesson": "El mismo mecanismo construye.",
+     "life": "Diseña un hábito con cuatro apoyos a la vez: horario, compañero, registro y premio."
+    },
+    {
+     "title": "Análisis en dos pistas",
+     "simple": "Primero, qué intereses racionales explican el asunto. Segundo, qué está haciendo el cerebro sin avisar.",
+     "lesson": "Haz las dos.",
+     "life": "Divide una hoja en dos columnas para tu próxima decisión."
+    },
+    {
+     "title": "Umbral",
+     "simple": "Las cosas cambian poco hasta que cambian mucho.",
+     "lesson": "Busca la masa crítica.",
+     "life": "Pregunta qué hace falta para que tu proyecto avance solo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cuántas fuerzas?",
+     "text": "Cuéntalas."
+    },
+    {
+     "title": "Dos pistas",
+     "text": "Interés y cerebro."
+    }
+   ],
+   "keyTerms": [
+    "efecto-lollapalooza",
+    "masa-critica",
+    "armas-de-influencia",
+    "ciclo-de-refuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Paciencia y pocas decisiones",
+   "lede": "La mayoría de los resultados viene de unas pocas elecciones. Imagina una tarjeta con veinte agujeros para toda la vida: pensarías mucho cada uno.",
+   "centralIdea": "Prepárate mucho, espera casi siempre y actúa con decisión cuando la ocasión sea clara.",
+   "simple": [
+    "El buen bateador deja pasar las bolas malas."
+   ],
+   "rules": [
+    {
+     "label": "Lista antes de actuar",
+     "text": "Riesgo, independencia, preparación, humildad, rigor, reparto de recursos, paciencia, decisión, cambio y foco."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Calidad a precio justo",
+     "simple": "Prefiere un gran negocio a un precio razonable antes que uno mediocre regalado.",
+     "lesson": "Lo bueno trabaja mientras duermes.",
+     "life": "Aplica la idea a herramientas, amistades y empleos. No es recomendación de comprar nada."
+    },
+    {
+     "title": "Esperar",
+     "simple": "No hacer nada es una actividad difícil.",
+     "lesson": "La acción por aburrimiento cuesta.",
+     "life": "Calcula cuántos de tus cambios del último año mejoraron algo."
+    },
+    {
+     "title": "Costo de oportunidad",
+     "simple": "Compara cada opción con la mejor que ya tienes.",
+     "lesson": "Es el filtro más rápido.",
+     "life": "Antes de aceptar un proyecto, escribe a cuál le quitará horas."
+    },
+    {
+     "title": "Listas",
+     "simple": "Los pilotos las usan aunque sepan volar.",
+     "lesson": "La memoria falla bajo presión.",
+     "life": "Crea tu lista de diez comprobaciones y úsala en voz alta."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Veinte agujeros",
+     "text": "Piensa cada uno."
+    },
+    {
+     "title": "¿Mejor que lo que tengo?",
+     "text": "O paso."
+    }
+   ],
+   "keyTerms": [
+    "costo-de-oportunidad",
+    "ventaja-competitiva",
+    "valor-de-opcion",
+    "higiene-de-decisiones"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Aprender toda la vida",
+   "lede": "Para Munger, aprender es un deber. Se avanza paso a paso, leyendo mucho, también vidas ajenas, y cuidando el tiempo.",
+   "centralIdea": "Acuéstate un poco más sabio de lo que te levantaste.",
+   "simple": [
+    "Una moneda diaria al cochinito de la cabeza."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Leer con otros siglos",
+     "simple": "Las biografías pegan las ideas a personas y así se recuerdan.",
+     "lesson": "Conversa con los grandes muertos.",
+     "life": "Lee la vida de quien descubrió un concepto que uses y anota qué error superó."
+    },
+    {
+     "title": "Horas propias",
+     "simple": "Vende al trabajo tu mejor hora y te quedarás con las sobras. Guarda una para ti.",
+     "lesson": "Invertir en tu mente compone.",
+     "life": "Bloquea la primera hora de tres días por semana para estudiar."
+    },
+    {
+     "title": "Usarlo",
+     "simple": "Lo aprendido se fija al aplicarlo y contarlo.",
+     "lesson": "Sin uso se evapora.",
+     "life": "Explica cada semana una idea a un compañero y pide un ejemplo suyo."
+    },
+    {
+     "title": "Aprender de errores ajenos",
+     "simple": "Es más barato.",
+     "lesson": "No hace falta pisar todas las minas.",
+     "life": "Pregunta a tres personas mayores cuál fue su error más caro."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Hoy un poco",
+     "text": "Y mañana."
+    },
+    {
+     "title": "La mejor hora",
+     "text": "Para mí."
+    }
+   ],
+   "keyTerms": [
+    "interes-compuesto",
+    "elaboracion",
+    "practica-de-recuperacion",
+    "mentalidad-de-crecimiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Merecer lo que quieres",
+   "lede": "Confiabilidad, buena compañía y pocas quejas. La reputación permite una red de confianza sin papeleo, que es la manera más eficiente de trabajar.",
+   "centralIdea": "La forma más segura de obtener algo es merecerlo.",
+   "simple": [
+    "Cumple siempre y un día nadie te pedirá recibo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ser confiable",
+     "simple": "Con talento y sin palabra se llega poco.",
+     "lesson": "Es la virtud más barata.",
+     "life": "Cuenta las promesas que hiciste esta semana y cumple o avisa antes del viernes."
+    },
+    {
+     "title": "Compañía",
+     "simple": "Trabaja con quien admiras y evita a quien te corrompe, aunque pague.",
+     "lesson": "El entorno educa sin permiso.",
+     "life": "Haz una lista de las cinco personas con quienes más tiempo pasas y qué aprendes de cada una."
+    },
+    {
+     "title": "No sentirse víctima",
+     "simple": "Aunque tengas razón, la autocompasión no ayuda.",
+     "lesson": "Toda desgracia es ocasión de portarse bien.",
+     "life": "Escribe qué parte depende de ti y haz una sola cosa. Pedir ayuda no contradice esto."
+    },
+    {
+     "title": "Red de confianza",
+     "simple": "El equipo donde todos se fían necesita menos control.",
+     "lesson": "Se rompe con una sola excepción.",
+     "life": "Quita un trámite que exista solo por desconfianza y mira qué ocurre."
+    },
+    {
+     "title": "Ideología",
+     "simple": "Un apego extremo endurece la mente.",
+     "lesson": "Sé exigente también con tu bando.",
+     "life": "Señala un error de tu grupo político, religioso o profesional ante un amigo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Vive como quieres que trabajen",
+     "text": "El ejemplo pesa más que el reglamento. Si buscas honestidad, empieza por contar tus errores."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Merécelo",
+     "text": "Primero."
+    },
+    {
+     "title": "Promesas",
+     "text": "Cuéntalas."
+    }
+   ],
+   "keyTerms": [
+    "reputacion",
+    "credibilidad",
+    "norma-de-lealtad",
+    "mente-activamente-abierta"
+   ],
+   "exercises": []
+  }
+ ]
+}

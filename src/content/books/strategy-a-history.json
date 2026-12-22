@@ -1,0 +1,706 @@
+{
+ "slug": "strategy-a-history",
+ "title": "Strategy: A History",
+ "titleEs": "Estrategia: una historia",
+ "author": "Lawrence Freedman",
+ "year": 2013,
+ "level": 15,
+ "order": 86,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Freedman sigue la idea de estrategia por la guerra, la revolución, la empresa y las ciencias sociales. Concluye que no es un plan que lleva a una meta final, sino el arte de crear poder mientras los demás también juegan.",
+ "whyItMatters": "Muchos planes fracasan porque suponen que el mundo se quedará quieto. Este libro une casi todo lo que has leído en la guía y enseña a pensar en el siguiente estado, no en el final perfecto.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Qué es estrategia",
+   "lede": "Hay plan cuando nada se opone. Hay estrategia cuando otros tienen intereses distintos y responden. Por eso empieza con conflicto y termina casi siempre en otro problema.",
+   "centralIdea": "Es sacar de una situación más de lo que las fuerzas de partida prometían.",
+   "simple": [
+    "Si solo cuenta quién es más fuerte, no hace falta pensar. La estrategia es para el otro."
+   ],
+   "rules": [
+    {
+     "label": "Fórmula",
+     "text": "Fines, medios y maneras, en equilibrio y ajustados sin parar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Más que un plan",
+     "simple": "Un plan ordena pasos. La estrategia acepta que alguien los estorbará.",
+     "lesson": "Cuanto más depende de la conducta ajena, menos vale un guion fijo.",
+     "life": "Escribe junto a cada paso de tu plan quién puede cambiarlo y cómo."
+    },
+    {
+     "title": "Crear poder",
+     "simple": "Alianzas, momento, engaño o relato pueden dar fuerza que antes no existía.",
+     "lesson": "El débil necesita estrategia más que nadie.",
+     "life": "Haz lista de tus recursos y añade tres que podrías obtener mediante otros."
+    },
+    {
+     "title": "Sin punto final",
+     "simple": "Ganar una elección o una guerra abre la siguiente situación.",
+     "lesson": "Piensa en el próximo estado estable y no en el paraíso.",
+     "life": "Pregunta «si esto sale bien, ¿qué problema tendré el lunes?»."
+    },
+    {
+     "title": "Palabra gastada",
+     "simple": "Llamar estrategia a todo la vacía.",
+     "lesson": "Úsala donde haya oposición, incertidumbre y elección.",
+     "life": "Tacha «estratégico» de un documento y mira si pierde algo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién se opone?",
+     "text": "Sin él hay plan."
+    },
+    {
+     "title": "¿Y el lunes?",
+     "text": "Siguiente estado."
+    }
+   ],
+   "keyTerms": [
+    "arte-de-crear-poder",
+    "nucleo-de-la-estrategia",
+    "juego-estrategico",
+    "ventaja-competitiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Orígenes: fuerza y astucia",
+   "lede": "Los chimpancés forman coaliciones y engañan. Los griegos opusieron a Aquiles, la fuerza, y a Odiseo, la astucia. Los dos caminos siguen en pie y se necesitan.",
+   "centralIdea": "La estrategia es más antigua que la palabra; aparece en animales, mitos y textos sagrados.",
+   "simple": [
+    "El grande empuja la puerta. El listo pide que le abran."
+   ],
+   "rules": [
+    {
+     "label": "Dos caras",
+     "text": "Bía es fuerza. Metis es ingenio que se adapta."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Coaliciones",
+     "simple": "Entre primates, el más fuerte puede caer ante dos medianos que cooperan.",
+     "lesson": "La primera estrategia es social.",
+     "life": "Dibuja tu mapa de aliados antes de medir tus fuerzas."
+    },
+    {
+     "title": "Engaño",
+     "simple": "Puede ahorrar violencia y también gastar tu crédito. Quien es conocido por astuto deja de ser creído.",
+     "lesson": "La trampa sirve mejor cuanto menos se usa.",
+     "life": "Antes de ocultar algo, imagina que se descubre en un año."
+    },
+    {
+     "title": "David no es receta",
+     "simple": "Ganó por sorpresa y porque el golpe fue completo y el otro bando se rindió.",
+     "lesson": "El débil casi nunca tiene segunda oportunidad.",
+     "life": "Si dependes de un golpe, prepara qué pasa si solo aturde."
+    },
+    {
+     "title": "Pericles",
+     "simple": "La palabra también crea poder: convencer a los propios sostiene un plan difícil.",
+     "lesson": "Un buen plan que nadie apoya no es un buen plan.",
+     "life": "Explica tu plan a alguien de la base y pregúntale qué le parecería injusto."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Fuerza o ingenio",
+     "text": "Mejor ambas."
+    },
+    {
+     "title": "Dos medianos",
+     "text": "Vencen al grande."
+    }
+   ],
+   "keyTerms": [
+    "metis",
+    "coalicion-ganadora",
+    "agente-con-mandato",
+    "reputacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Sun Tzu, Maquiavelo y Satán",
+   "lede": "Sun Tzu busca vencer antes de combatir. Maquiavelo enseña a conservar el poder en un mundo incierto. El Satán de Milton planea contra quien ya lo sabe todo.",
+   "centralIdea": "Tres figuras del ingenio muestran su alcance y su límite.",
+   "simple": [
+    "Hacer trampas sirve, salvo que el otro vea tus cartas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Conocimiento",
+     "simple": "La ventaja de Sun Tzu viene de saber más y ser menos visible. Si los dos lo leyeron, se cancela.",
+     "lesson": "Una regla pública deja de ser secreta.",
+     "life": "Pregunta qué sabes tú que tu rival no sabe todavía."
+    },
+    {
+     "title": "Prudencia",
+     "simple": "Maquiavelo aconseja mezclar temor y aprecio, y evitar el odio.",
+     "lesson": "El engaño continuo destruye la base.",
+     "life": "Revisa si tus aliados te siguen por gusto, por interés o por miedo."
+    },
+    {
+     "title": "Oponente superior",
+     "simple": "Contra quien conoce todos tus movimientos, el ingenio solo empeora tu situación.",
+     "lesson": "A veces hay que cambiar de objetivo.",
+     "life": "Nombra una pelea que no puedes ganar y di qué harías con esa energía."
+    },
+    {
+     "title": "Libre albedrío",
+     "simple": "Si el otro puede elegir, no controlas su respuesta.",
+     "lesson": "La estrategia es influencia y no mando.",
+     "life": "Cambia en tu plan «harán» por «probablemente harán, si…»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Si ambos leyeron",
+     "text": "Empate."
+    },
+    {
+     "title": "«Harán»",
+     "text": "Quizá."
+    }
+   ],
+   "keyTerms": [
+    "fortuna",
+    "virtu",
+    "verdad-efectiva",
+    "informacion-asimetrica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "La batalla decisiva y sus sombras",
+   "lede": "Jomini buscó principios claros. Clausewitz mostró fricción, azar y política. Los ejércitos prefirieron la parte del golpe y olvidaron la otra.",
+   "centralIdea": "Napoleón hizo creer que un gran golpe resuelve la guerra; muchas veces no la resuelve.",
+   "simple": [
+    "Tumbaste al niño. ¿Se acabó la pelea? Pregúntale a él."
+   ],
+   "rules": [
+    {
+     "label": "Aviso",
+     "text": "La derrota militar solo decide si el derrotado la acepta como decisión política."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Atraer lo claro",
+     "simple": "Jomini se enseñaba bien porque daba reglas.",
+     "lesson": "Lo fácil de enseñar no siempre es lo verdadero.",
+     "life": "Duda de un manual que no menciona excepciones."
+    },
+    {
+     "title": "Aniquilar o agotar",
+     "simple": "Una vía busca destruir pronto; otra desgasta y espera.",
+     "lesson": "Cada una necesita recursos distintos.",
+     "life": "Di cuál siguen tú y tu rival. Si él puede esperar, tu prisa le ayuda."
+    },
+    {
+     "title": "Planes que no perdonan",
+     "simple": "El plan alemán de 1914 dependía de que todo saliera a tiempo.",
+     "lesson": "La precisión puede ser fragilidad.",
+     "life": "Marca el paso que, si se atrasa, tumba todo lo demás, y ponle holgura."
+    },
+    {
+     "title": "Ganar la batalla, perder la paz",
+     "simple": "El éxito táctico sin meta política se evapora.",
+     "lesson": "Empieza por el acuerdo que quieres.",
+     "life": "Escribe las tres condiciones que tu contrario podría aceptar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Lo acepta?",
+     "text": "Entonces terminó."
+    },
+    {
+     "title": "¿Y si se atrasa?",
+     "text": "Holgura."
+    }
+   ],
+   "keyTerms": [
+    "batalla-decisiva",
+    "guerra-de-desgaste",
+    "salida-negociada",
+    "centro-de-gravedad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Aproximación indirecta, maniobra y disuasión",
+   "lede": "Fuller y Liddell Hart apostaron por desorganizar. Boyd, por decidir más rápido. Schelling y otros pensaron la era nuclear como negociación con amenazas.",
+   "centralIdea": "Tras las grandes guerras se buscaron formas de vencer sin choque frontal y formas de no llegar a pelear.",
+   "simple": [
+    "No golpees la puerta. Quita el piso."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Indirecta",
+     "simple": "Atacar equilibrio, moral y comunicación. Es atractiva, pero solo se sabe que fue indirecta cuando funcionó.",
+     "lesson": "Una idea que explica toda victoria no explica nada.",
+     "life": "Define antes qué contarás como éxito y qué como fallo."
+    },
+    {
+     "title": "Ciclo de Boyd",
+     "simple": "Observar, orientarse, decidir y actuar. Quien lo recorre mejor deja al otro respondiendo a un mundo pasado.",
+     "lesson": "Orientarse pesa más que correr.",
+     "life": "Mide cuánto tardas entre ver una señal y cambiar la conducta."
+    },
+    {
+     "title": "Disuadir",
+     "simple": "El arma útil es la que no se usa. Importan credibilidad, comunicación y salida.",
+     "lesson": "Amenazar también ata al que amenaza.",
+     "life": "Antes de advertir, comprueba que puedes y quieres cumplir.",
+     "crossRef": "Es el tema de Schelling."
+    },
+    {
+     "title": "Teoría de juegos",
+     "simple": "Aclaró dilemas y mostró que ambos pueden perder.",
+     "lesson": "Ordena preguntas y no reemplaza la política.",
+     "life": "Haz la tabla de dos por dos de una tensión actual y revisa qué olvida."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "El piso",
+     "text": "No la puerta."
+    },
+    {
+     "title": "¿Puedo cumplir?",
+     "text": "O calla."
+    }
+   ],
+   "keyTerms": [
+    "disuasion",
+    "credibilidad",
+    "politica-al-borde-del-abismo",
+    "dilema-del-prisionero"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Guerrilla e ideas",
+   "lede": "Lawrence, Mao y otros describieron cómo resistir a un ejército mayor. La contrainsurgencia aprendió que la fuerza sin legitimidad produce más enemigos.",
+   "centralIdea": "El débil evita la batalla, gana tiempo y disputa la lealtad de la gente.",
+   "simple": [
+    "No puedes pelear con la niebla."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Espacio y tiempo",
+     "simple": "Cambiar terreno por tiempo desgasta la voluntad ajena.",
+     "lesson": "Quien no pierde puede acabar ganando.",
+     "life": "Si eres pequeño, pregunta qué le cuesta al grande cada mes de conflicto."
+    },
+    {
+     "title": "Gente",
+     "simple": "La población da información, refugio y sentido.",
+     "lesson": "Cada abuso la mueve.",
+     "life": "Mide tu conflicto en apoyos y no en bajas."
+    },
+    {
+     "title": "Fases de Mao",
+     "simple": "Defensa, equilibrio y ofensiva final. Saltarse una es peligroso.",
+     "lesson": "Conoce en cuál estás.",
+     "life": "Escribe la señal que te haría pasar de fase."
+    },
+    {
+     "title": "Batalla de relatos",
+     "simple": "Una acción pequeña puede tener efecto enorme por cómo se cuenta.",
+     "lesson": "El relato falso se rompe contra los hechos.",
+     "life": "Antes de actuar pregunta cómo lo contaría tu adversario."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Quien no pierde",
+     "text": "Espera."
+    },
+    {
+     "title": "¿Cómo lo contarán?",
+     "text": "Piensa."
+    }
+   ],
+   "keyTerms": [
+    "guerra-de-desgaste",
+    "costos-asimetricos",
+    "selectorado-real",
+    "hegemonia-cultural"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Desde abajo: revoluciones",
+   "lede": "Con esta parte pasamos de los Estados a los movimientos. Marx esperaba que la historia hiciera madurar la conciencia. Lenin organizó un partido disciplinado. Otros confiaron en la acción espontánea.",
+   "centralIdea": "Los movimientos sin poder deben resolver un dilema: cómo ser muchos, unidos y eficaces a la vez.",
+   "simple": [
+    "Cien personas gritan. Diez organizadas deciden."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Conciencia",
+     "simple": "Compartir un interés no basta: hay que verlo como común.",
+     "lesson": "Nadie se une a una causa que no entiende como suya.",
+     "life": "Pregunta a cinco personas afectadas cómo describen el problema. Usa sus palabras."
+    },
+    {
+     "title": "Vanguardia",
+     "simple": "Un grupo cerrado actúa rápido y tiende a mandar en nombre de todos.",
+     "lesson": "El medio elegido moldea el fin.",
+     "life": "Decide desde el inicio cómo se reemplazan los dirigentes."
+    },
+    {
+     "title": "Espontaneidad",
+     "simple": "La energía de la calle sorprende y se apaga.",
+     "lesson": "Sin estructura no se negocia.",
+     "life": "Tras una movilización fija en 48 horas responsables, lista de contactos y próxima acción."
+    },
+    {
+     "title": "Guerra de posición",
+     "simple": "Gramsci pensó que antes de tomar el poder se disputan ideas en escuelas, prensa y costumbres.",
+     "lesson": "Lo «normal» también se construye.",
+     "life": "Identifica una frase que todos repiten y que impide tu cambio. Ofrece otra."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Lo ven suyo?",
+     "text": "Primero."
+    },
+    {
+     "title": "¿Cómo se reemplazan?",
+     "text": "Desde el día uno."
+    }
+   ],
+   "keyTerms": [
+    "hegemonia-cultural",
+    "accion-colectiva",
+    "masa-critica",
+    "incentivo-selectivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "No violencia y campañas",
+   "lede": "Gandhi y el movimiento por los derechos civiles eligieron acciones visibles, entrenadas y con meta concreta. La campaña moderna tomó de ahí organización y mensaje.",
+   "centralIdea": "La disciplina de no golpear puede volver la fuerza del otro contra él.",
+   "simple": [
+    "Si solo uno grita, todos ven quién es."
+   ],
+   "rules": [
+    {
+     "label": "Condición",
+     "text": "Funciona mejor con público que mira, meta clara, disciplina y una autoridad que teme perder legitimidad."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dilema del adversario",
+     "simple": "Si permite, cedes terreno a su favor; si reprime, pierde apoyo.",
+     "lesson": "Diseña acciones donde ambas respuestas te sirvan.",
+     "life": "Escribe las dos reacciones probables y qué ganarías en cada una."
+    },
+    {
+     "title": "Entrenamiento",
+     "simple": "La calma se practica con simulaciones.",
+     "lesson": "No nace en el momento.",
+     "life": "Ensaya con tu equipo una reunión hostil antes de tenerla."
+    },
+    {
+     "title": "Victorias pequeñas",
+     "simple": "Una meta alcanzable crea confianza y nuevos miembros.",
+     "lesson": "Lo grande se sube por escalones.",
+     "life": "Elige un cambio que se pueda lograr en seis semanas."
+    },
+    {
+     "title": "Marcos",
+     "simple": "La gente entiende un asunto por el nombre que recibe.",
+     "lesson": "Quien pone el marco reparte las respuestas.",
+     "life": "Reescribe tu petición desde el valor que más respeta quien decide."
+    },
+    {
+     "title": "Campaña permanente",
+     "simple": "Las técnicas electorales ganan votos y pueden dejar difícil el gobierno.",
+     "lesson": "Piensa en quién necesitarás después.",
+     "life": "Antes de atacar a alguien, pregunta si lo necesitarás en tres meses."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Las dos respuestas",
+     "text": "Que sirvan."
+    },
+    {
+     "title": "Seis semanas",
+     "text": "Una victoria."
+    }
+   ],
+   "keyTerms": [
+    "efecto-de-encuadre",
+    "objetivo-proximo",
+    "norma-de-lealtad",
+    "influencia-social"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Desde arriba: gerentes",
+   "lede": "Taylor buscó el método único. Sloan ordenó la gran empresa. Drucker habló de objetivos. La planificación creció hasta que el mundo cambió más rápido que el informe.",
+   "centralIdea": "La empresa tomó de la guerra la palabra y a veces una falsa sensación de control.",
+   "simple": [
+    "Hicieron un mapa enorme. Cuando lo terminaron, el río se había movido."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Separar pensar de hacer",
+     "simple": "Unos diseñan y otros ejecutan. Se gana orden y se pierde lo que sabe quien toca el problema.",
+     "lesson": "La información está abajo.",
+     "life": "Incluye en tu próxima planificación a dos personas que atienden público."
+    },
+    {
+     "title": "Plan y estrategia",
+     "simple": "Mintzberg mostró que mucho de lo que resulta no fue lo previsto: surge de decisiones y aprendizaje.",
+     "lesson": "Deja sitio a lo emergente.",
+     "life": "Compara tu plan de hace dos años con lo ocurrido y mira de dónde vino lo mejor."
+    },
+    {
+     "title": "Competencia",
+     "simple": "Porter preguntó por la estructura del sector y la posición. Aclara y puede hacer olvidar la ejecución.",
+     "lesson": "Un buen lugar no se defiende solo.",
+     "life": "Une cada elección de posición con tres actividades que la sostengan."
+    },
+    {
+     "title": "Metáfora de guerra",
+     "simple": "En los negocios se puede cooperar, crear mercado y servir.",
+     "lesson": "La palabra trae consigo la conducta.",
+     "life": "Sustituye «aplastar a la competencia» por el valor concreto que darás."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "El río se movió",
+     "text": "Mira otra vez."
+    },
+    {
+     "title": "¿Qué surgió?",
+     "text": "Aprende."
+    }
+   ],
+   "keyTerms": [
+    "estrategia-como-hipotesis",
+    "acciones-coherentes",
+    "ventaja-competitiva",
+    "pensamiento-estrategico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Modas de gestión",
+   "lede": "Calidad total, reingeniería, excelencia, océanos azules. Los estudios que miran solo a triunfadores suelen confundir causas con consecuencias.",
+   "centralIdea": "Cada década promete la fórmula; casi todas aciertan en algo y exageran en lo demás.",
+   "simple": [
+    "Todos los que ganaron llevaban zapatos. No ganaron por los zapatos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Efecto halo",
+     "simple": "Al saber que una empresa va bien, todo en ella parece virtud.",
+     "lesson": "Los mismos rasgos se critican cuando cae.",
+     "life": "Busca en un caso de éxito qué otras empresas hacían lo mismo y fracasaron."
+    },
+    {
+     "title": "Reingeniería",
+     "simple": "Rediseñar procesos ayudó a algunas y en otras fue excusa para despedir.",
+     "lesson": "La consigna puede tapar el costo humano.",
+     "life": "Pregunta en cada reforma quién pierde y si fue consultado."
+    },
+    {
+     "title": "Contexto",
+     "simple": "Lo que sirvió allí dependía de historia, gente y suerte.",
+     "lesson": "Copia el razonamiento y no la forma.",
+     "life": "Escribe tres condiciones que hicieron posible el modelo que admiras y si las tienes."
+    },
+    {
+     "title": "Poder dentro",
+     "simple": "La organización también es política.",
+     "lesson": "Un cambio sin aliados se queda en folleto.",
+     "life": "Antes de anunciar, habla con quienes pueden frenarlo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y los que perdieron?",
+     "text": "También llevaban zapatos."
+    },
+    {
+     "title": "¿Quién pierde?",
+     "text": "Pregunta."
+    }
+   ],
+   "keyTerms": [
+    "efecto-halo",
+    "sesgo-de-supervivencia",
+    "habilidad-politica",
+    "inercia-organizacional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Razón, economía y personas reales",
+   "lede": "Suponer que todos calculan permite modelos limpios. En los experimentos la gente castiga la injusticia, coopera más de lo previsto y se equivoca de manera regular.",
+   "centralIdea": "La teoría de la elección racional dio claridad, y la psicología mostró que las personas usan atajos, normas y emociones.",
+   "simple": [
+    "Le ofreces una moneda de cien y la tira. No calculó mal: se ofendió."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Utilidad del modelo",
+     "simple": "Obliga a decir quién quiere qué y qué puede hacer.",
+     "lesson": "Es un punto de partida.",
+     "life": "Haz la tabla y luego añade una columna: «qué le parecería injusto»."
+    },
+    {
+     "title": "Coaliciones",
+     "simple": "Riker mostró que importa formar el grupo que baste para ganar, y cambiar la dimensión de la pelea.",
+     "lesson": "Si pierdes en un tema, mueve la pregunta.",
+     "life": "Encuentra un asunto que divida a la mayoría que te bloquea, sin engañar."
+    },
+    {
+     "title": "Dos sistemas",
+     "simple": "La intuición responde pronto y la reflexión revisa, si tiene tiempo.",
+     "lesson": "Muchas decisiones estratégicas nacen intuitivas y se justifican después.",
+     "life": "Escribe tu primera impresión, espera un día y busca una razón en contra."
+    },
+    {
+     "title": "Empatía",
+     "simple": "Ver con los ojos del otro es la mejor herramienta y la menos practicada.",
+     "lesson": "Sin eso el modelo se llena de ti.",
+     "life": "Escribe media página en primera persona como tu contrario, hasta que él la firmaría."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Se ofendió",
+     "text": "No calculó mal."
+    },
+    {
+     "title": "¿La firmaría?",
+     "text": "Entonces lo entiendes."
+    }
+   ],
+   "keyTerms": [
+    "racionalidad-limitada",
+    "juego-del-ultimatum",
+    "sistema-1-y-sistema-2",
+    "coalicion-ganadora"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Historias y guiones",
+   "lede": "Pensamos con guiones: sabemos cómo «va» una reunión o una negociación. Ayudan a actuar rápido y encierran. El estratega escribe un drama en el que los otros actores también improvisan.",
+   "centralIdea": "La estrategia es una historia sobre el futuro que se cuenta para lograrlo y que se reescribe cuando la realidad contesta.",
+   "simple": [
+    "No escribes el final. Escribes la escena siguiente con otros autores."
+   ],
+   "rules": [
+    {
+     "label": "Buen guion",
+     "text": "Empieza en la situación actual, deja abiertas varias salidas y sirve para coordinar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Guion heredado",
+     "simple": "Aplicamos el de la última crisis a la nueva.",
+     "lesson": "La semejanza engaña.",
+     "life": "Al decir «esto es como…», escribe tres diferencias."
+    },
+    {
+     "title": "Escribir en común",
+     "simple": "Una historia clara permite a muchos decidir en la misma dirección.",
+     "lesson": "La comprensión reemplaza al control.",
+     "life": "Cuenta tu estrategia en un minuto y pide a tres personas que la repitan."
+    },
+    {
+     "title": "Dejar abierto",
+     "simple": "Un final cerrado ciega ante la oportunidad.",
+     "lesson": "Lleva varios caminos.",
+     "life": "Para tu proyecto escribe tres escenas posibles y qué harías mañana en cada una."
+    },
+    {
+     "title": "Humildad",
+     "simple": "La estrategia influye en un mundo que no controla.",
+     "lesson": "Saberlo hace mejor al estratega.",
+     "life": "Tras cada etapa anota qué fue decisión, qué fue respuesta ajena y qué fue suerte."
+    },
+    {
+     "title": "Volver a empezar",
+     "simple": "Al llegar a un estado nuevo se revisan fines y medios.",
+     "lesson": "La habilidad es seguir jugando bien.",
+     "life": "Pon fecha a la próxima revisión antes de lanzar."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuenta la escena siguiente",
+     "text": "Tu equipo no necesita la profecía completa. Necesita saber dónde está, qué se intenta ahora y qué señal cambiaría el rumbo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "«Esto es como…»",
+     "text": "Tres diferencias."
+    },
+    {
+     "title": "Siguiente escena",
+     "text": "No el final."
+    }
+   ],
+   "keyTerms": [
+    "guion-estrategico",
+    "falacia-narrativa",
+    "mando-por-mision",
+    "arte-de-crear-poder"
+   ],
+   "exercises": []
+  }
+ ]
+}

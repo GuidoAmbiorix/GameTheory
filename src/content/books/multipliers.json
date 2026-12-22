@@ -1,0 +1,587 @@
+{
+ "slug": "multipliers",
+ "title": "Multipliers",
+ "titleEs": "Multiplicadores",
+ "author": "Liz Wiseman y Greg McKeown",
+ "year": 2010,
+ "level": 10,
+ "order": 59,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Algunos líderes hacen más inteligente a la gente que los rodea y otros la apagan. Wiseman describe cinco prácticas de los primeros y cómo dejamos, sin querer, de ser los segundos.",
+ "whyItMatters": "Puedes ser muy brillante y tener un equipo que rinde a medias por tu causa. La buena noticia es que casi todo se corrige hablando menos, preguntando mejor y soltando a tiempo.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "El efecto multiplicador",
+   "lede": "Quienes trabajan con un multiplicador sienten que dieron casi todo; con quien disminuye, más o menos la mitad. La cifra viene de percepciones, pero el contraste es muy conocido.",
+   "centralIdea": "La misma persona aporta mucho con un jefe y poco con otro.",
+   "simple": [
+    "Hay focos que alumbran la sala y focos que solo deslumbran."
+   ],
+   "rules": [
+    {
+     "label": "Dos creencias",
+     "text": "El disminuidor piensa: «sin mí no lo lograrán». El multiplicador piensa: «son listos y lo resolverán»."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Inteligencia sin usar",
+     "simple": "Pedir más personal es lo primero que se ocurre, aunque la capacidad presente esté a medio usar.",
+     "lesson": "Antes de sumar gente, aprovecha la que hay.",
+     "life": "Pregunta a cada persona qué sabe hacer que aquí nadie le pide."
+    },
+    {
+     "title": "La creencia crea la conducta",
+     "simple": "Si crees que los demás no pueden, controlas; al controlar, dejan de intentar y confirmas tu idea.",
+     "lesson": "Rompe el círculo por tu lado.",
+     "life": "Elige a alguien de quien esperas poco y dale un reto real con apoyo.",
+     "crossRef": "Es la profecía autocumplida."
+    },
+    {
+     "title": "No es ser blando",
+     "simple": "El multiplicador exige mucho y consigue el mejor esfuerzo.",
+     "lesson": "Respeto alto y expectativa alta van juntos.",
+     "life": "Pregúntate si tu equipo diría que trabajar contigo es exigente y emocionante, o solo agotador."
+    },
+    {
+     "title": "Cinco prácticas",
+     "simple": "Atraer talento, crear un ambiente que piense, retar, debatir e invertir en la responsabilidad ajena.",
+     "lesson": "Basta destacar en una o dos y no fallar grave en las demás.",
+     "life": "Puntúate del uno al cinco en cada una y pide a dos colegas que hagan lo mismo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Más gente?",
+     "text": "Primero usa la que tienes."
+    },
+    {
+     "title": "Son listos",
+     "text": "Lo resolverán."
+    }
+   ],
+   "keyTerms": [
+    "multiplicador",
+    "profecia-autocumplida",
+    "apalancamiento-gerencial",
+    "mentalidad-de-crecimiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "El imán de talento",
+   "lede": "Lo contrario es construir un imperio: acumular personas para parecer importante y dejarlas quietas.",
+   "centralIdea": "La gente buena busca a quien la usa por completo y la ayuda a crecer.",
+   "simple": [
+    "Un juguete en la vitrina no juega."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Busca en todas partes",
+     "simple": "El talento no depende del cargo ni del título.",
+     "lesson": "Aprecia muchas clases de inteligencia.",
+     "life": "En tu próximo proyecto invita a alguien de un área que nunca participa."
+    },
+    {
+     "title": "Encuentra el genio nativo",
+     "simple": "Pregunta qué hace mejor que otras cosas, mejor que otros, sin esfuerzo y sin que se lo pidan.",
+     "lesson": "Nombrarlo cambia cómo se ve la persona.",
+     "life": "Di a cada miembro cuál crees que es el suyo y pregúntale si coincide."
+    },
+    {
+     "title": "Conecta y usa",
+     "simple": "Una habilidad vale cuando toca un problema real.",
+     "lesson": "Reparte por capacidad y no solo por puesto.",
+     "life": "Dibuja una tabla de personas y fortalezas, y revisa una tarea mal asignada."
+    },
+    {
+     "title": "Quita lo que estorba",
+     "simple": "Una persona brillante que apaga a otras cuesta más de lo que aporta.",
+     "lesson": "A veces el obstáculo eres tú.",
+     "life": "Observa quién calla cuando cierta persona habla y atiéndelo.",
+     "crossRef": "Radical Candor y The Culture Code dicen lo mismo del talento tóxico."
+    },
+    {
+     "title": "Deja ir",
+     "simple": "Quien crece acaba necesitando otro lugar.",
+     "lesson": "Los exalumnos felices traen más talento.",
+     "life": "Ayuda a alguien listo a encontrar su siguiente puesto, aunque te cueste perderlo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué hace sin esfuerzo?",
+     "text": "Eso úsalo."
+    },
+    {
+     "title": "Crece y vuela",
+     "text": "Traerá a otros."
+    }
+   ],
+   "keyTerms": [
+    "genio-nativo",
+    "brillante-toxico",
+    "emparejamiento-meritocratico",
+    "patrocinio"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El liberador",
+   "lede": "El tirano llena de ansiedad y recibe ideas prudentes. El liberador separa el esfuerzo, que exige, del resultado, que no siempre se controla.",
+   "centralIdea": "Crea espacio seguro para pensar y presión sana para dar lo mejor.",
+   "simple": [
+    "La olla necesita calor y también una salida de vapor."
+   ],
+   "rules": [
+    {
+     "label": "El trato",
+     "text": "Yo doy espacio; tú das tu mejor trabajo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ocupa menos espacio",
+     "simple": "Tus palabras pesan más que las de otros.",
+     "lesson": "Habla menos veces y con más claridad.",
+     "life": "Entra a la próxima reunión con cinco fichas; cada intervención gasta una."
+    },
+    {
+     "title": "Marca lo que es opinión",
+     "simple": "La gente toma una ocurrencia tuya como mandato.",
+     "lesson": "Distingue idea suelta de decisión.",
+     "life": "Di «esto es opinión blanda, úsala o tírala» o «esto es firme»."
+    },
+    {
+     "title": "Pide el mejor trabajo",
+     "simple": "Preguntar «¿es lo mejor que puedes hacer?» funciona si esperas la respuesta con respeto.",
+     "lesson": "Exigir es una forma de creer.",
+     "life": "Antes de corregir un informe, devuélvelo con esa pregunta."
+    },
+    {
+     "title": "Haz normal el error",
+     "simple": "Cuenta los tuyos y qué aprendiste.",
+     "lesson": "Si el jefe nunca falla, nadie confiesa.",
+     "life": "Abre la reunión mensual con tu error del mes.",
+     "crossRef": "Es la confianza basada en vulnerabilidad."
+    },
+    {
+     "title": "Escucha la mayor parte",
+     "simple": "Quien dirige y habla poco recibe más información y mejores ideas. El silencio incómodo suele llenarse con lo valioso.",
+     "lesson": "Aguanta cinco segundos.",
+     "life": "Lleva cinco fichas a la reunión y gasta una cada vez que hables."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cinco fichas",
+     "text": "Úsalas bien."
+    },
+    {
+     "title": "¿Es tu mejor trabajo?",
+     "text": "Pregunta y espera."
+    }
+   ],
+   "keyTerms": [
+    "seguridad-psicologica",
+    "confianza-basada-en-vulnerabilidad",
+    "escucha-activa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "El retador",
+   "lede": "El sabelotodo limita al equipo a lo que él ya sabe. El retador muestra una oportunidad y deja que otros la descubran.",
+   "centralIdea": "En vez de dar respuestas, siembra una pregunta que obligue a todos a estirarse.",
+   "simple": [
+    "Señala la montaña. No los subas cargados."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Siembra la oportunidad",
+     "simple": "Deja que vean el problema con sus ojos.",
+     "lesson": "Lo descubierto mueve más que lo explicado.",
+     "life": "Lleva a tu equipo a observar durante una hora a los usuarios antes de hablar de soluciones."
+    },
+    {
+     "title": "Pon un reto concreto",
+     "simple": "Debe ser difícil, claro y medible.",
+     "lesson": "Un reto vago produce entusiasmo sin acción.",
+     "life": "Formula: «¿Cómo haríamos para reducir la espera a la mitad en noventa días sin más personal?»."
+    },
+    {
+     "title": "Deja preguntas sin contestar",
+     "simple": "Dar todo el plan te deja dueño del plan.",
+     "lesson": "Los huecos invitan.",
+     "life": "Presenta el qué y el por qué; deja escrito en grande «cómo: por definir con ustedes»."
+    },
+    {
+     "title": "Construye la fe",
+     "simple": "Un primer triunfo pequeño muestra que se puede.",
+     "lesson": "La creencia se fabrica con evidencia.",
+     "life": "Busca una parte que salga bien en dos semanas y celébrala."
+    },
+    {
+     "title": "Solo preguntas",
+     "simple": "Dirige una reunión entera preguntando.",
+     "lesson": "Obliga a confiar en otros.",
+     "life": "Hazlo una vez con un tema que domines y anota qué dijeron que no sabías."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Pregunta grande",
+     "text": "Primer paso chico."
+    },
+    {
+     "title": "Cómo: por definir",
+     "text": "Con ustedes."
+    }
+   ],
+   "keyTerms": [
+    "preguntas-abiertas",
+    "objetivo-proximo",
+    "brecha-de-curiosidad",
+    "motivacion-intrinseca"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "El que provoca debate",
+   "lede": "Decidir con un círculo pequeño y luego explicarlo deja al resto en la oscuridad. Un debate bien preparado cuesta una reunión y ahorra meses.",
+   "centralIdea": "Una decisión discutida de verdad se entiende y se ejecuta mejor.",
+   "simple": [
+    "Si solo dos vieron el mapa, los demás caminan a ciegas."
+   ],
+   "rules": [
+    {
+     "label": "Tres pasos",
+     "text": "Enmarca la cuestión, provoca el debate y anuncia la decisión."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Enmarca",
+     "simple": "Di qué se decide, por qué importa, quién participa y cómo se cerrará.",
+     "lesson": "Un debate sin marco se vuelve charla.",
+     "life": "Envía dos días antes la pregunta, los datos y qué preparar."
+    },
+    {
+     "title": "Seguridad y rigor",
+     "simple": "Todas las posturas caben, y todas deben traer pruebas.",
+     "lesson": "Pide datos sin atacar.",
+     "life": "Pregunta «¿qué evidencia tienes?» a las ideas que te gustan también."
+    },
+    {
+     "title": "Cambia de lado",
+     "simple": "Pide a cada persona defender lo contrario durante diez minutos.",
+     "lesson": "Separa la idea de su dueño.",
+     "life": "Úsalo cuando la mesa se divida en dos bandos.",
+     "crossRef": "Es el equipo rojo de forma sencilla."
+    },
+    {
+     "title": "Cierra con claridad",
+     "simple": "Aclara si decides tú, el grupo o alguien más.",
+     "lesson": "Sin cierre, todo se vuelve a discutir en el pasillo.",
+     "life": "Termina con decisión, razones y qué haría reabrirla."
+    },
+    {
+     "title": "Pregunta difícil antes",
+     "simple": "Un debate improvisado premia al rápido. Enviar la pregunta y los datos un día antes incluye al reflexivo.",
+     "lesson": "Preparar iguala.",
+     "life": "Manda hoy la pregunta central de tu próxima reunión y pide una posición escrita."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Marco, debate, cierre",
+     "text": "Los tres."
+    },
+    {
+     "title": "Defiende lo contrario",
+     "text": "Diez minutos."
+    }
+   ],
+   "keyTerms": [
+    "conflicto-productivo",
+    "equipo-rojo",
+    "pensamiento-de-grupo",
+    "procedimiento-justo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "El inversor",
+   "lede": "El microgestor salta dentro cuando ve un problema y luego desaparece. El inversor deja el trabajo en manos de su dueño y ayuda sin quitárselo.",
+   "centralIdea": "Da a otros la propiedad, los recursos y las consecuencias.",
+   "simple": [
+    "Presta el lápiz, pero devuelve el lápiz."
+   ],
+   "rules": [
+    {
+     "label": "Regla del 51 %",
+     "text": "Dile a la persona que el voto decisivo es suyo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Define dueño",
+     "simple": "Si todos son responsables, nadie lo es.",
+     "lesson": "Un nombre por resultado.",
+     "life": "Escribe junto a cada proyecto una sola persona y la proporción de decisión que tiene."
+    },
+    {
+     "title": "Ayuda y devuelve",
+     "simple": "Puedes tomar el marcador para mostrar algo, y después debes entregarlo.",
+     "lesson": "Enseñar no es quedarte.",
+     "life": "Termina cada ayuda con «esto es tuyo; ¿cuál es tu siguiente paso?»."
+    },
+    {
+     "title": "Pide soluciones junto al problema",
+     "simple": "Quien trae problemas sin pensar aprende a depender.",
+     "lesson": "Escucha, pero devuelve la pregunta.",
+     "life": "Cuando te traigan un problema, pide también la opción que recomienda. No castigues a quien no la tenga todavía, para que siga avisando."
+    },
+    {
+     "title": "Consecuencias naturales",
+     "simple": "Rescatar siempre impide aprender.",
+     "lesson": "Deja sentir el efecto cuando no haga daño grave.",
+     "life": "Permite que un informe flojo reciba las preguntas del cliente y luego repásenlo juntos."
+    },
+    {
+     "title": "El 51 % del voto",
+     "simple": "Decir «tú tienes la última palabra» cambia cómo prepara alguien su trabajo.",
+     "lesson": "La propiedad se nombra.",
+     "life": "Asigna a cada proyecto un dueño con derecho a decidir, y dilo delante de todos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "51 % tuyo",
+     "text": "De verdad."
+    },
+    {
+     "title": "Devuelve el lápiz",
+     "text": "Siempre."
+    }
+   ],
+   "keyTerms": [
+    "delegacion",
+    "rendicion-de-cuentas",
+    "microgestion",
+    "responsabilidad-interna"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "El disminuidor accidental",
+   "lede": "Las buenas intenciones no evitan el efecto. Lo que para ti es ayuda, para otro puede ser un techo.",
+   "centralIdea": "Muchos apagan a otros con sus mejores virtudes.",
+   "simple": [
+    "Tu sombra enorme también tapa a la planta que riegas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El de las ideas",
+     "simple": "Lanza tantas que todos corren tras la última.",
+     "lesson": "Guarda las ideas un día antes de contarlas.",
+     "life": "Lleva una libreta de ideas y comparte una por semana, diciendo si es para actuar."
+    },
+    {
+     "title": "El siempre encendido",
+     "simple": "Su energía llena la sala y agota el aire.",
+     "lesson": "Baja el volumen.",
+     "life": "Pon a alguien callado a abrir la reunión y habla al final."
+    },
+    {
+     "title": "El rescatador",
+     "simple": "Ayuda pronto y quita la oportunidad de aprender.",
+     "lesson": "Pregunta antes de actuar.",
+     "life": "Di «¿qué necesitas de mí: consejo, recurso o solo que escuche?»."
+    },
+    {
+     "title": "El que marca el paso",
+     "simple": "Va tan rápido que otros se sientan a mirar.",
+     "lesson": "Ir adelante no es lo mismo que llevar a otros.",
+     "life": "Mide el avance del equipo y no el tuyo."
+    },
+    {
+     "title": "El optimista y el protector",
+     "simple": "«Será fácil» niega el esfuerzo, y ocultar la realidad deja sin contexto.",
+     "lesson": "Nombra la dificultad y comparte la verdad.",
+     "life": "Di «esto es duro y puede salir mal; por eso los necesito»."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pide el espejo",
+     "text": "Pregunta a tu equipo de forma anónima: «¿Qué hago con buena intención que te frena?». Elige una sola respuesta y cámbiala a la vista."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Buena intención",
+     "text": "¿Buen efecto?"
+    },
+    {
+     "title": "¿Qué necesitas de mí?",
+     "text": "Antes de ayudar."
+    }
+   ],
+   "keyTerms": [
+    "disminuidor-accidental",
+    "sesgo-de-autoservicio",
+    "reuniones-uno-a-uno",
+    "auditoria-de-acusaciones"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Si tu jefe te disminuye",
+   "lede": "Pelear de frente o rendirse suele empeorar el ciclo. Funciona más multiplicar hacia arriba.",
+   "centralIdea": "No puedes obligarlo a cambiar; puedes cambiar cómo respondes y qué recibe de ti.",
+   "simple": [
+    "Si el paraguas no te cubre, muévete un poco y abre el tuyo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "No lo hagas personal",
+     "simple": "Quizás su control nace de miedo o presión.",
+     "lesson": "Buscar el motivo te devuelve opciones.",
+     "life": "Averigua qué necesita ver para estar tranquilo y dáselo antes de que lo pida."
+    },
+    {
+     "title": "Más información, menos control",
+     "simple": "Un reporte breve y regular reduce interrupciones.",
+     "lesson": "Anticipa sus dudas.",
+     "life": "Envía cada viernes tres líneas: hecho, en riesgo, siguiente."
+    },
+    {
+     "title": "Pide lo que necesitas",
+     "simple": "Explica cómo das tu mejor trabajo.",
+     "lesson": "Una petición concreta es más fácil de aceptar que una queja.",
+     "life": "«Trabajo mejor si me das el resultado y dos días para proponer el camino. ¿Probamos con este?»."
+    },
+    {
+     "title": "Usa sus fortalezas",
+     "simple": "También él tiene un genio nativo.",
+     "lesson": "Invítalo donde ayuda.",
+     "life": "Pídele revisar justo el punto que domina y no todo el documento."
+    },
+    {
+     "title": "Cuándo irse",
+     "simple": "Si hay abuso o nada cambia, cuidar tu salud también es una decisión.",
+     "lesson": "Quedarte apagado tiene costo.",
+     "life": "Fija una fecha para reevaluar y prepara alternativas mientras tanto."
+    },
+    {
+     "title": "Protege a los tuyos",
+     "simple": "Aunque recibas control de arriba, no tienes que pasarlo hacia abajo.",
+     "lesson": "La cadena puede cortarse en ti.",
+     "life": "Traduce la próxima exigencia en un resultado claro y deja libre el método."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué lo tranquiliza?",
+     "text": "Dáselo antes."
+    },
+    {
+     "title": "Pon fecha",
+     "text": "Y evalúa."
+    }
+   ],
+   "keyTerms": [
+    "influencia-sin-autoridad",
+    "batna"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Convertirte en multiplicador",
+   "lede": "El cambio se sostiene con experimentos cortos y visibles. Se empieza por las suposiciones y luego por la conducta.",
+   "centralIdea": "No intentes cambiar todo: sube tu mejor práctica y arregla tu peor hábito.",
+   "simple": [
+    "Un interruptor a la vez. Al final, toda la casa tiene luz."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Trabaja los extremos",
+     "simple": "Lleva tu punto débil a aceptable y tu punto fuerte a excelente.",
+     "lesson": "No necesitas ser perfecto en cinco.",
+     "life": "Elige uno de cada tipo y escribe la conducta exacta que cambiarás."
+    },
+    {
+     "title": "Empieza por la suposición",
+     "simple": "Pregúntate en cada tarea: «¿De qué formas es inteligente esta persona?».",
+     "lesson": "La pregunta cambia lo que buscas.",
+     "life": "Antes de una reunión individual, escribe dos respuestas."
+    },
+    {
+     "title": "Experimentos de treinta días",
+     "simple": "Un hábito, un mes y un testigo.",
+     "lesson": "Mide lo que cambia en otros, no lo que sientes tú.",
+     "life": "Prueba «solo preguntas» en una reunión semanal durante un mes.",
+     "crossRef": "Usa las reglas de Atomic Habits para sostenerlo."
+    },
+    {
+     "title": "Hazlo cultura",
+     "simple": "Un lenguaje común permite avisarse sin ofender.",
+     "lesson": "Ponle nombre a la conducta.",
+     "life": "Acuerden una palabra amable para decir «me estás rescatando»."
+    },
+    {
+     "title": "Pregunta a quien lo vive",
+     "simple": "Tu intención no dice cómo se siente trabajar contigo.",
+     "lesson": "El efecto lo conocen los demás.",
+     "life": "Pregunta de forma anónima «¿qué hago que te frena sin querer?» y elige una sola respuesta para cambiar."
+    },
+    {
+     "title": "Con cuidado de no exprimir",
+     "simple": "Usar toda la capacidad no significa usar todas las horas.",
+     "lesson": "El reto necesita descanso.",
+     "life": "Al dar una tarea exigente quita otra de la lista en la misma conversación."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Uno arriba, uno abajo",
+     "text": "Treinta días."
+    },
+    {
+     "title": "¿Cómo es listo?",
+     "text": "Búscalo."
+    }
+   ],
+   "keyTerms": [
+    "multiplicador",
+    "intencion-de-implementacion",
+    "mentalidad-de-crecimiento"
+   ],
+   "exercises": []
+  }
+ ]
+}

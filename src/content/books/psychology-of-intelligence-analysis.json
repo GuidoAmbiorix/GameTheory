@@ -1,0 +1,729 @@
+{
+ "slug": "psychology-of-intelligence-analysis",
+ "title": "Psychology of Intelligence Analysis",
+ "titleEs": "Psicología del análisis de inteligencia",
+ "author": "Richards J. Heuer, Jr.",
+ "year": 1999,
+ "level": 8,
+ "order": 63,
+ "sourceNote": "Escrito siguiendo el índice y pasajes de la edición original en inglés; no se cotejó página por página.",
+ "intro": "Heuer enseñó a analistas a desconfiar de su propia mente. Explica cómo percibimos y recordamos, por qué más datos no siempre ayudan y cómo comparar hipótesis en competencia para no quedarnos con la primera que encaja.",
+ "whyItMatters": "Diagnosticar un fallo, evaluar un rumor o explicar una caída de ventas es análisis con datos incompletos. El método de la matriz sirve en todos esos casos y cabe en una hoja.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Pensar sobre cómo pensamos",
+   "lede": "Nadie mira la realidad sin lentes. Los modelos mentales permiten entender rápido y también impiden ver lo que no encaja. No se trata de quitarse los lentes, sino de saber qué lentes llevas.",
+   "centralIdea": "La mente trabaja con supuestos que no ve; analizar bien empieza por sacarlos a la luz.",
+   "simple": [
+    "Con gafas azules el mundo es azul. Olvidas que las llevas puestas."
+   ],
+   "rules": [
+    {
+     "label": "Tres ideas base",
+     "text": "La mente está mal preparada para la incertidumbre. Conocer los sesgos no basta para corregirlos. Las herramientas que obligan a pensar de otro modo sí ayudan."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Los modelos son inevitables",
+     "simple": "Sin supuestos te ahogarías en datos. Un experto ve más porque sus modelos son más ricos, y por eso mismo puede tardar más en notar que el mundo cambió.",
+     "lesson": "La experiencia ayuda hasta que el terreno se mueve.",
+     "life": "Escribe cinco cosas que das por ciertas sobre tu cliente principal y pon la fecha en que las comprobaste."
+    },
+    {
+     "title": "Analizar es una habilidad",
+     "simple": "Como carpintería o conducir, se aprende practicando y con revisión, no leyendo una lista de errores.",
+     "lesson": "Entrena el proceso además del tema.",
+     "life": "Dedica una reunión al mes no a lo que concluyeron, sino a cómo llegaron a ello."
+    },
+    {
+     "title": "Sacar fuera el razonamiento",
+     "simple": "Lo que está en la cabeza no se puede criticar. En papel, otra persona puede señalar el paso débil.",
+     "lesson": "Muestra supuestos y cadena de inferencias.",
+     "life": "En tu próximo informe añade tres líneas: qué supongo, qué me haría cambiar y qué no sé."
+    },
+    {
+     "title": "El lector también tiene lentes",
+     "simple": "Quien recibe tu informe lo interpreta con lo que ya cree.",
+     "lesson": "Una frase vaga le devuelve su propia opinión.",
+     "life": "Pregunta a tu lector qué entendió y compáralo con lo que quisiste decir."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué lentes llevo?",
+     "text": "Escríbelos."
+    },
+    {
+     "title": "En papel",
+     "text": "Se puede corregir."
+    }
+   ],
+   "keyTerms": [
+    "modelo-mental",
+    "wysiati",
+    "sesgo-cognitivo",
+    "supuesto-clave"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Percibir es construir",
+   "lede": "Percibir no es recibir una foto. Es un proceso activo que usa experiencia y contexto. Hace falta más información para reconocer algo inesperado que algo esperado.",
+   "centralIdea": "Vemos lo que esperamos ver, y una primera impresión resiste a las pruebas nuevas.",
+   "simple": [
+    "Lees bien una palabra con letras cambiadas. Tu mente puso la que faltaba."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La expectativa manda",
+     "simple": "Preparados para ver un problema de personal, encontramos pruebas de eso en cualquier retraso.",
+     "lesson": "Pregunta qué verías si esperaras otra cosa.",
+     "life": "Pide a alguien de otra área que mire los mismos datos sin decirle tu sospecha."
+    },
+    {
+     "title": "Se forma rápido y dura",
+     "simple": "Una idea se construye con poco y luego asimila lo que llega. El cambio gradual pasa inadvertido porque cada dato, por separado, parece compatible.",
+     "lesson": "Lo pequeño repetido puede ser grande.",
+     "life": "Cada trimestre compara la situación con la de hace un año, no con la del mes pasado."
+    },
+    {
+     "title": "Empezar con datos borrosos estorba",
+     "simple": "Quien observa desde el inicio con poca claridad construye una hipótesis y después tarda más en reconocer lo evidente. Quien llega tarde a veces lo ve enseguida.",
+     "lesson": "Haber estado desde el principio tiene un costo.",
+     "life": "Invita a una mirada nueva cuando un caso lleve semanas abierto."
+    },
+    {
+     "title": "Posponer no basta",
+     "simple": "Se recomienda no juzgar pronto, pero la mente juzga sola.",
+     "lesson": "Mejor es trabajar con varias explicaciones desde el comienzo.",
+     "life": "Al abrir un caso escribe tres hipótesis antes de leer el segundo documento."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mirada nueva",
+     "text": "Sin mi sospecha."
+    },
+    {
+     "title": "Tres desde el inicio",
+     "text": "No una."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-confirmacion",
+    "error-de-percepcion",
+    "modelo-mental",
+    "priming"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "La memoria como red",
+   "lede": "La memoria de trabajo es corta. La larga es enorme, pero depende de los caminos que llevan a cada recuerdo. Los expertos agrupan y por eso ven conjuntos.",
+   "centralIdea": "Recuerdas lo que enlazaste; la forma en que guardas decide lo que podrás usar.",
+   "simple": [
+    "Un armario lleno sirve si sabes en qué gaveta está cada cosa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Pocas piezas a la vez",
+     "simple": "Solo manejamos unas cuantas cosas al mismo tiempo. Un problema complejo no cabe.",
+     "lesson": "No es falta de inteligencia, es capacidad.",
+     "life": "Si tienes más de cinco factores, escríbelos y deja de sostenerlos en la cabeza."
+    },
+    {
+     "title": "Esquemas",
+     "simple": "Un esquema reúne un conjunto de recuerdos que se activan juntos. Ayuda a reconocer patrones y encasilla lo nuevo en lo viejo.",
+     "lesson": "Una categoría equivocada esconde lo diferente.",
+     "life": "Cuando clasifiques un caso, anota qué rasgo no encaja en la etiqueta."
+    },
+    {
+     "title": "Caminos gastados",
+     "simple": "Cuanto más usas una conexión, más fácil vuelve a aparecer. Las alternativas quedan sin uso.",
+     "lesson": "La idea que viene primero no es la mejor, es la más transitada.",
+     "life": "Antes de concluir, busca a propósito una explicación que nunca hayas usado."
+    },
+    {
+     "title": "La memoria se reescribe poco",
+     "simple": "Al corregir un dato, las conclusiones que dependían de él no se corrigen solas.",
+     "lesson": "Hay que ir a buscarlas.",
+     "life": "Cuando descubras un dato falso, lista qué decisiones se apoyaron en él."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Más de cinco",
+     "text": "Al papel."
+    },
+    {
+     "title": "¿Qué no encaja?",
+     "text": "Anótalo."
+    }
+   ],
+   "keyTerms": [
+    "bloque-de-conocimiento",
+    "heuristica-de-disponibilidad",
+    "carga-cognitiva",
+    "modelo-mental"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Cuatro maneras de llegar a un juicio",
+   "lede": "Lo habitual es elegir la primera hipótesis que parece suficiente. Heuer propone otra estrategia: enfrentar varias y tratar de descartarlas.",
+   "centralIdea": "Aplicar teoría, conocer el caso, comparar con el pasado o dejar que hablen los datos: cada camino ayuda y falla a su modo.",
+   "simple": [
+    "Para saber qué fruta es, puedes olerla, buscarla en un libro o compararla con la de ayer."
+   ],
+   "rules": [
+    {
+     "label": "Lo que convence no siempre distingue",
+     "text": "Una evidencia compatible con todas las hipótesis no apoya ninguna."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Mirar desde dentro del caso",
+     "simple": "Conocer el detalle local da matices. El riesgo es atribuir todo a rasgos particulares y olvidar patrones generales.",
+     "lesson": "Pregunta cómo se vería desde los otros protagonistas.",
+     "life": "Al estudiar un conflicto entre áreas, escribe la lógica de cada una con sus propias palabras."
+    },
+    {
+     "title": "Aplicar una teoría",
+     "simple": "Una teoría permite ver antes de tener todas las pruebas y dice qué importa. También puede hacer ignorar señales contrarias.",
+     "lesson": "Úsala como guía y ponla a prueba.",
+     "life": "Si crees que «todo recorte produce renuncias», busca dos casos en que no pasó y averigua por qué."
+    },
+    {
+     "title": "Comparar con la historia",
+     "simple": "Un precedente llena huecos rápidamente. La semejanza de superficie seduce.",
+     "lesson": "Compara varios precedentes y no uno.",
+     "life": "Busca tres antecedentes y anota en qué se diferencian antes de extraer la lección.",
+     "crossRef": "Es el argumento por analogía."
+    },
+    {
+     "title": "Satisfacer y sus trampas",
+     "simple": "Tomar la primera explicación que encaja lleva a leer selectivamente, a no producir alternativas y a pasar por alto que la evidencia encaja con otras.",
+     "lesson": "Empezar bien es mejor que corregir después.",
+     "life": "Cuando digas «eso lo explica», pregunta «¿qué más lo explicaría?»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué más lo explica?",
+     "text": "Repite tres veces."
+    },
+    {
+     "title": "Tres precedentes",
+     "text": "No uno."
+    }
+   ],
+   "keyTerms": [
+    "satisfacer",
+    "argumento-por-analogia",
+    "valor-diagnostico",
+    "sesgo-de-confirmacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "¿De verdad necesitas más datos?",
+   "lede": "Varios estudios con expertos encontraron lo mismo: con más datos se sentían mucho más seguros y casi no acertaban más. Además usan menos factores de los que creen.",
+   "centralIdea": "Pasado un mínimo, más información sube la confianza más que el acierto.",
+   "simple": [
+    "Añadir más sal no hace que la sopa sea otra."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Datos que cambian y datos que adornan",
+     "simple": "Unos llenan el cuadro con detalle; otros cambian la importancia de las variables o el modelo mismo.",
+     "lesson": "Busca los segundos.",
+     "life": "Antes de pedir otro informe, escribe qué respuesta te haría decidir distinto."
+    },
+    {
+     "title": "No sabemos cómo decidimos",
+     "simple": "Al preguntarles, los expertos describen muchos factores con pesos cuidadosos. Sus decisiones reales se explican con dos o tres.",
+     "lesson": "Comprueba lo que de verdad pesa.",
+     "life": "Revisa tus diez últimas contrataciones y busca qué rasgo compartían los elegidos."
+    },
+    {
+     "title": "Mosaico o diagnóstico",
+     "simple": "Creemos que las piezas formarán solas una imagen. En realidad primero se forma una imagen y después se eligen piezas.",
+     "lesson": "Se parece más a la medicina: hipótesis, prueba, descarte.",
+     "life": "Ordena tu investigación por preguntas y no por fuentes."
+    },
+    {
+     "title": "Cuándo sí buscar más",
+     "simple": "Si la situación cambia, si ninguna hipótesis está clara o si un dato puede romper el empate.",
+     "lesson": "La búsqueda dirigida vale; la acumulación tranquiliza.",
+     "life": "Pon límite: tres datos críticos y una fecha para decidir."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Me haría cambiar?",
+     "text": "Entonces búscalo."
+    },
+    {
+     "title": "Más seguro",
+     "text": "No más acertado."
+    }
+   ],
+   "keyTerms": [
+    "valor-de-la-informacion",
+    "exceso-de-confianza",
+    "calibracion",
+    "ignorancia-objetiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Mantener la mente abierta",
+   "lede": "Los caminos viejos se recorren solos. Hacen falta preguntas que obliguen a salir de ellos: cuestionar supuestos, mirar desde otro lado y permitir ideas raras antes de juzgarlas.",
+   "centralIdea": "Una mente abierta necesita técnicas, porque querer tenerla no alcanza.",
+   "simple": [
+    "Para ver detrás del armario hay que moverlo."
+   ],
+   "rules": [
+    {
+     "label": "Del revés",
+     "text": "Supón que tu conclusión fue falsa. Explica cómo ocurrió."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pensar hacia atrás",
+     "simple": "En vez de preguntar si algo sucederá, da por hecho que sucedió y explica el camino. Aparecen vías que no veías.",
+     "lesson": "Cambia «¿podría?» por «¿cómo fue?».",
+     "life": "Imagina que tu proveedor más firme se fue ayer. Escribe tres historias creíbles.",
+     "crossRef": "Es el premortem."
+    },
+    {
+     "title": "Bola de cristal",
+     "simple": "Una fuente infalible te dice que tu supuesto es falso. ¿Qué explicación darías?",
+     "lesson": "Si se te ocurre enseguida, el supuesto era débil.",
+     "life": "Hazlo con el supuesto que más sostiene tu plan actual."
+    },
+    {
+     "title": "Representar papeles",
+     "simple": "Actuar como el otro revela presiones y opciones. No basta con pensar qué haría; hay que decidir en su lugar.",
+     "lesson": "Vivir el papel produce respuestas nuevas.",
+     "life": "Antes de negociar, pide a un colega que sea el cliente y toma tú el papel de su jefe."
+    },
+    {
+     "title": "Abogado del diablo",
+     "simple": "Alguien defiende la visión menor con sus mejores argumentos. Sirve si la persona lo hace en serio.",
+     "lesson": "Una crítica de trámite solo da tranquilidad falsa.",
+     "life": "Asigna el papel por turnos y pide un argumento que cambie alguna línea del plan."
+    },
+    {
+     "title": "Ideas primero, juicio después",
+     "simple": "Criticar mientras se crea apaga la creación. Mezclar gente distinta aumenta la variedad.",
+     "lesson": "Separa ambas etapas.",
+     "life": "Diez minutos para escribir en silencio, diez para compartir y solo después evaluar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Supón que fue falso",
+     "text": "¿Cómo pasó?"
+    },
+    {
+     "title": "Crea, luego juzga",
+     "text": "En ese orden."
+    }
+   ],
+   "keyTerms": [
+    "supuesto-clave",
+    "premortem",
+    "equipo-rojo",
+    "mente-activamente-abierta",
+    "lluvia-de-ideas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Dividir y poner por escrito",
+   "lede": "Dos principios sencillos: separa en piezas y muéstralas en una forma visible. Listas, tablas, árboles y diagramas no son para gente débil, sino para mentes limitadas, es decir, todas.",
+   "centralIdea": "Descomponer un problema y sacarlo de la cabeza permite tratar cada parte sin perder el conjunto.",
+   "simple": [
+    "Un rompecabezas se arma sobre la mesa, no en el bolsillo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Listas que siguen trabajando",
+     "simple": "Una lista a la vista invita a completarla durante días. Las primeras líneas sacan lo obvio y dejan sitio a lo nuevo.",
+     "lesson": "Escribir despeja y provoca.",
+     "life": "Pega la lista de causas de tu problema en la pared y añade una cada mañana durante una semana."
+    },
+    {
+     "title": "Tabla para elegir",
+     "simple": "Nombra lo que valoras, reparte cien puntos entre esos rasgos, puntúa cada opción y multiplica.",
+     "lesson": "El resultado importa menos que descubrir en qué difieren los pesos.",
+     "life": "Haz la tabla de una compra grande con tu pareja, por separado, y comparen los pesos."
+    },
+    {
+     "title": "Prueba de sensibilidad",
+     "simple": "Cambia un poco los pesos. Si el ganador cambia, la decisión depende de ese punto.",
+     "lesson": "Así sabes qué discutir de verdad.",
+     "life": "Mueve diez puntos del precio a la calidad y mira qué ocurre."
+    },
+    {
+     "title": "Elegir la estructura",
+     "simple": "Un árbol sirve para decisiones, una línea de tiempo para sucesos, un diagrama para causas y una matriz para comparar explicaciones.",
+     "lesson": "La forma orienta la pregunta.",
+     "life": "Antes de escribir, dibuja el problema de dos maneras y quédate con la que muestre algo nuevo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "En la mesa",
+     "text": "No en la cabeza."
+    },
+    {
+     "title": "Cien puntos",
+     "text": "¿Dónde van?"
+    }
+   ],
+   "keyTerms": [
+    "arbol-de-decision",
+    "mece",
+    "heuristica-de-polya",
+    "carga-cognitiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Hipótesis en competencia",
+   "lede": "Es el corazón del libro. Se ponen las hipótesis arriba, la evidencia al lado y se examina cada dato frente a todas. Lo que encaja con cualquiera no ayuda.",
+   "centralIdea": "No busques la explicación con más pruebas a favor, sino la que tiene menos en contra.",
+   "simple": [
+    "En el juego de adivinar personajes no confirmas uno. Bajas a los que no tienen sombrero."
+   ],
+   "rules": [
+    {
+     "label": "Ocho pasos",
+     "text": "Hipótesis, evidencias, matriz, depurar, conclusión provisional, prueba de sensibilidad, informe con todas las hipótesis y señales futuras."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "1. Reúne hipótesis",
+     "simple": "Júntalas con personas distintas y sin juzgar. Distingue lo no probado de lo desmentido: lo primero sigue vivo.",
+     "lesson": "Pocas son peligrosas; más de siete se vuelven inmanejables.",
+     "life": "Para una caída de ventas: precio, calidad, competidor, temporada, error de medición y problema de cobro."
+    },
+    {
+     "title": "2 y 3. Matriz y valor diagnóstico",
+     "simple": "Anota evidencias, supuestos y también ausencias. Recorre cada fila y pregunta si es consistente, inconsistente o neutra con cada hipótesis.",
+     "lesson": "Fiebre indica enfermedad, pero casi no distingue cuál.",
+     "life": "Usa C, I y N en una hoja. Tacha las filas donde todas las letras son iguales."
+    },
+    {
+     "title": "4 y 5. Depura e intenta refutar",
+     "simple": "Ajusta hipótesis, elimina filas inútiles y baja por cada columna contando las inconsistencias. La favorita suele ser la que menos tiene, no la que más ces reúne.",
+     "lesson": "La matriz ayuda a pensar; no decide por ti.",
+     "life": "Si el resultado contradice tu intuición, averigua qué dato falta en la tabla."
+    },
+    {
+     "title": "6. ¿De qué depende?",
+     "simple": "Localiza las dos o tres evidencias que sostienen todo. Pregunta qué ocurriría si fueran falsas, incompletas o engañosas.",
+     "lesson": "Una conclusión vale lo que valen sus apoyos.",
+     "life": "Vuelve a comprobar la fuente original de esos dos datos antes de presentar."
+    },
+    {
+     "title": "7 y 8. Informa y vigila",
+     "simple": "Presenta la probabilidad de cada hipótesis, no solo la ganadora, y qué hechos futuros indicarían que te equivocas.",
+     "lesson": "Un juicio es siempre provisional.",
+     "life": "Cierra con: «Cambiaría de opinión si en treinta días ocurre esto»."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Úsalo en desacuerdos",
+     "text": "Llenen juntos la matriz. La discusión pasa de «quién tiene razón» a «por qué lees distinto esta fila»."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Menos en contra",
+     "text": "No más a favor."
+    },
+    {
+     "title": "Letras iguales",
+     "text": "Fila fuera."
+    }
+   ],
+   "keyTerms": [
+    "hipotesis-en-competencia",
+    "valor-diagnostico",
+    "contraejemplo",
+    "actualizacion-bayesiana"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Sesgos y evaluación de la evidencia",
+   "lede": "Se parecen a las ilusiones ópticas: saber que las líneas son iguales no hace que las veas iguales. Con la evidencia, nos engaña sobre todo lo vívido, lo coherente y lo que falta.",
+   "centralIdea": "Los sesgos son errores previsibles de la forma de pensar, y persisten aunque los conozcas.",
+   "simple": [
+    "Una historia triste pesa más que una tabla de mil personas. Aunque la tabla sepa más."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo vívido",
+     "simple": "Lo que vimos o nos contó alguien con nombre pesa más que un dato general mejor.",
+     "lesson": "Fuerza emotiva no es fuerza probatoria.",
+     "life": "Ante un caso impactante, pregunta cuántos casos sin contar hay y de qué clase son."
+    },
+    {
+     "title": "Lo ausente",
+     "simple": "Olvidamos lo que no se dijo. Un análisis parece completo aunque falte una causa principal.",
+     "lesson": "Haz visible el hueco.",
+     "life": "Añade a tu tabla una fila llamada «lo que no sabemos» y baja tu confianza según su tamaño."
+    },
+    {
+     "title": "Coherencia con pocos datos",
+     "simple": "Tres testimonios que coinciden tranquilizan, aunque vengan de una sola fuente o de muy pocos casos.",
+     "lesson": "Coincidir no es confirmar.",
+     "life": "Rastrea de dónde sacó cada persona su información antes de contarla dos veces."
+    },
+    {
+     "title": "Datos dudosos y desmentidos",
+     "simple": "Tratamos lo probable como seguro, y una impresión sobrevive aunque su origen se demuestre falso.",
+     "lesson": "La corrección debe reabrir la conclusión.",
+     "life": "Al retirar un dato, reescribe el argumento sin él y mira si se sostiene."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿De la misma fuente?",
+     "text": "Cuenta una vez."
+    },
+    {
+     "title": "Lo que falta",
+     "text": "También va en la tabla."
+    }
+   ],
+   "keyTerms": [
+    "heuristica-de-disponibilidad",
+    "wysiati",
+    "ley-de-los-pequenos-numeros",
+    "efecto-halo",
+    "sesgo-cognitivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Causas que inventamos",
+   "lede": "La mente quiere historias con motivo. Por eso atribuye intención, exagera la coordinación ajena y supone que un gran efecto tuvo una gran causa.",
+   "centralIdea": "Buscamos orden y encontramos planes donde hubo casualidad, torpeza o circunstancias.",
+   "simple": [
+    "Se cayó el jarrón. «¡Fue a propósito!» O fue el gato."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Demasiado orden",
+     "simple": "Ver un patrón en el azar es fácil si solo se mira un tramo.",
+     "lesson": "Pregunta cómo se vería la casualidad.",
+     "life": "Antes de explicar tres fallos seguidos, calcula cuántas veces ocurriría por azar en un año."
+    },
+    {
+     "title": "Mano única",
+     "simple": "Creemos que el otro grupo actúa coordinado, y que el nuestro es un desorden.",
+     "lesson": "La incoherencia suele venir de la confusión interna.",
+     "life": "Si una empresa te manda mensajes contradictorios, pregunta primero si sus áreas se hablan."
+    },
+    {
+     "title": "Personalidad o situación",
+     "simple": "Explicamos la conducta ajena por su carácter y la propia por las circunstancias.",
+     "lesson": "Busca las presiones que no ves.",
+     "life": "Ante una mala respuesta, escribe dos causas de situación antes de una de carácter.",
+     "crossRef": "Es el error de atribución, vecino del sesgo de autoservicio."
+    },
+    {
+     "title": "Creernos el centro",
+     "simple": "Suponemos que lo que hace el otro es por nosotros. Si nos favorece, por nuestro mérito; si nos daña, por hostilidad.",
+     "lesson": "Muchas acciones no nos tienen en cuenta.",
+     "life": "Pregunta «¿qué estaría haciendo si yo no existiera?»."
+    },
+    {
+     "title": "Relación ilusoria",
+     "simple": "Recordamos las veces que dos cosas coincidieron y olvidamos las otras.",
+     "lesson": "Hacen falta las cuatro casillas.",
+     "life": "Dibuja una tabla de dos por dos: ocurre A o no, ocurre B o no. Llena las cuatro antes de afirmar que van juntas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cuatro casillas",
+     "text": "No una."
+    },
+    {
+     "title": "¿Y si yo no existiera?",
+     "text": "Buena pregunta."
+    }
+   ],
+   "keyTerms": [
+    "correlacion-y-causa",
+    "falacia-narrativa",
+    "sesgo-de-autoservicio",
+    "error-de-percepcion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Probabilidades y palabras vagas",
+   "lede": "Al estimar usamos lo que viene fácil a la memoria y nos quedamos cerca del primer número. Además olvidamos la frecuencia general y creemos más las historias detalladas.",
+   "centralIdea": "«Es posible» puede significar uno o noventa y nueve por ciento; ponle número.",
+   "simple": [
+    "«Quizá vaya». ¿Pongo plato o no?"
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo que se imagina fácil",
+     "simple": "Detallar un escenario lo vuelve más creíble, también para quien lo escribió.",
+     "lesson": "La facilidad no mide la frecuencia.",
+     "life": "Tras escribir un escenario, escribe otro contrario con el mismo detalle y vuelve a estimar."
+    },
+    {
+     "title": "Ancla",
+     "simple": "La estimación anterior arrastra la nueva.",
+     "lesson": "Calcula primero desde cero.",
+     "life": "Tapa el pronóstico del año pasado, haz el tuyo y solo entonces compara."
+    },
+    {
+     "title": "Número y margen",
+     "simple": "Una cifra aproximada comunica más que un adjetivo.",
+     "lesson": "Fija un vocabulario común.",
+     "life": "Acuerda con tu equipo qué porcentaje significa «probable», «dudoso» y «casi seguro»."
+    },
+    {
+     "title": "Encadenar",
+     "simple": "Un escenario con cinco pasos al 70 % cada uno, si son independientes, no llega al 17 %.",
+     "lesson": "Más detalle, menos probabilidad.",
+     "life": "Multiplica los pasos de tu plan antes de prometer la fecha.",
+     "crossRef": "Es la falacia de la conjunción."
+    },
+    {
+     "title": "Tasas base",
+     "simple": "Conocer un caso concreto hace olvidar lo que ocurre en general.",
+     "lesson": "Empieza por la clase y ajusta.",
+     "life": "Pregunta cuántos proyectos como este terminaron a tiempo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué porcentaje?",
+     "text": "En vez de «quizá»."
+    },
+    {
+     "title": "Multiplica los pasos",
+     "text": "Y respira."
+    }
+   ],
+   "keyTerms": [
+    "anclaje",
+    "tasa-base",
+    "falacia-de-la-conjuncion",
+    "calibracion",
+    "heuristica-de-disponibilidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "El ayer visto desde hoy",
+   "lede": "El que analizó exagera lo que acertó. El que recibió el informe cree que ya lo sabía. El que investiga el fallo cree que debió verse. Tres formas del mismo sesgo.",
+   "centralIdea": "Cuando ya sabes el final, crees que era evidente.",
+   "simple": [
+    "Con el truco explicado, todos dicen «claro»."
+   ],
+   "rules": [
+    {
+     "label": "Pregunta de lo contrario",
+     "text": "Si hubiera ocurrido lo opuesto, ¿me habría sorprendido?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Para quien estimó",
+     "simple": "La memoria mueve tu antiguo pronóstico hacia lo que pasó.",
+     "lesson": "Solo el registro escrito corrige.",
+     "life": "Guarda tus estimaciones con porcentaje y fecha donde no puedas cambiarlas."
+    },
+    {
+     "title": "Para quien recibe",
+     "simple": "Subestimamos lo que nos enseñó un informe.",
+     "lesson": "Antes de leer, apunta lo que crees.",
+     "life": "Escribe tu opinión en una línea antes de abrir un estudio y compárala después."
+    },
+    {
+     "title": "Para quien juzga",
+     "simple": "Las señales claras de hoy estaban mezcladas con mucho ruido.",
+     "lesson": "Reconstruye lo que se sabía ese día.",
+     "life": "En la revisión de un incidente, usa solo mensajes y datos anteriores a la hora del fallo."
+    },
+    {
+     "title": "Hábitos de cierre",
+     "simple": "Define la pregunta correcta, genera hipótesis, busca con propósito, evalúa refutando, comunica con incertidumbre y sigue vigilando.",
+     "lesson": "El análisis es un ciclo.",
+     "life": "Copia esos seis verbos en una tarjeta y revisa tu trabajo con ella."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Crea el ambiente",
+     "text": "Pide alternativas, protege a quien disiente, premia a quien cambia de opinión con razones y trae críticos de fuera antes de publicar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Me habría sorprendido?",
+     "text": "Lo contrario."
+    },
+    {
+     "title": "Con fecha",
+     "text": "Y sin borrar."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-retrospectivo",
+    "resultadismo",
+    "hipotesis-en-competencia",
+    "superpronosticador"
+   ],
+   "exercises": []
+  }
+ ]
+}

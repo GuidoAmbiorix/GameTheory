@@ -1,0 +1,584 @@
+{
+ "slug": "turn-the-ship-around",
+ "title": "Turn the Ship Around!",
+ "titleEs": "¡Cambia el rumbo del barco!",
+ "author": "L. David Marquet",
+ "year": 2012,
+ "level": 10,
+ "order": 58,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Marquet propone pasar del modelo líder y seguidores a uno de líderes en todos los niveles. Se logra entregando control poco a poco y sosteniéndolo con dos pilares: competencia técnica y claridad de propósito.",
+ "whyItMatters": "Si todo pasa por ti, tu equipo solo puede ser tan bueno como tu agenda. Repartir decisiones con método libera tiempo, desarrolla gente y evita errores que tú no verías.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "El costo de los seguidores",
+   "lede": "Funciona para tareas físicas sencillas. En trabajo complejo, quien ve el problema suele estar lejos de quien decide, y espera.",
+   "centralIdea": "Un sistema de jefes que mandan y gente que obedece desperdicia la mitad de las mentes.",
+   "simple": [
+    "Si solo piensa la cabeza, los pies pisan el charco."
+   ],
+   "rules": [
+    {
+     "label": "Dos modelos",
+     "text": "Líder-seguidor: el control sube. Líder-líder: el control baja hasta donde está la información."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pasividad aprendida",
+     "simple": "Quien solo recibe órdenes deja de mirar más allá.",
+     "lesson": "La falta de iniciativa puede ser un resultado del diseño, no un defecto de la gente.",
+     "life": "Cuenta cuántas decisiones de esta semana te consultaron pudiendo resolverse sin ti."
+    },
+    {
+     "title": "Dependencia del jefe",
+     "simple": "Un equipo que rinde solo mientras está su líder no fue bien dirigido.",
+     "lesson": "Se juzga lo que sigue funcionando cuando te vas.",
+     "life": "Imagina que faltas tres semanas. Lista qué se detendría y empieza por ahí."
+    },
+    {
+     "title": "Obedecer una orden mala",
+     "simple": "Si nadie cuestiona, un error del jefe viaja intacto hasta el final.",
+     "lesson": "El permiso de objetar es un equipo de seguridad.",
+     "life": "Pregunta en tu próxima instrucción: «¿Qué tendría de malo hacer esto?» y espera respuesta."
+    },
+    {
+     "title": "Delegar no es bajar tareas",
+     "simple": "Repartir trabajo sin repartir decisión deja todo igual.",
+     "lesson": "Cambia quién decide, no solo quién ejecuta.",
+     "life": "Elige una autorización que firmas siempre igual y pásala a quien prepara el documento."
+    },
+    {
+     "title": "El sueldo no compra la mente",
+     "simple": "La obediencia cumple lo escrito. La iniciativa ve lo que nadie escribió, y solo aparece si tiene sitio.",
+     "lesson": "Pedir ideas sin dar decisión frustra.",
+     "life": "Pregunta qué arregló alguien esta semana sin permiso y agradécelo en público."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién ve?",
+     "text": "Ese debería decidir."
+    },
+    {
+     "title": "Si me voy",
+     "text": "¿Qué se detiene?"
+    }
+   ],
+   "keyTerms": [
+    "lider-lider",
+    "mando-por-mision",
+    "delegacion",
+    "microgestion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Lleva la autoridad a la información",
+   "lede": "Subir información tarda, pierde matices y produce decisiones viejas. Mover la autoridad exige cambiar reglas escritas, no solo buenas palabras.",
+   "centralIdea": "En vez de subir los datos a quien manda, baja la decisión a quien tiene los datos.",
+   "simple": [
+    "No lleves la sopa al jefe para que la pruebe. Dale la cuchara al cocinero."
+   ],
+   "rules": [
+    {
+     "label": "Mecanismo de control",
+     "text": "Busca en las normas dónde está la autoridad y reescríbelas un nivel más abajo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Busca la regla",
+     "simple": "Muchas aprobaciones existen porque un documento viejo las pide.",
+     "lesson": "Un cambio de una línea vale más que un discurso sobre confianza.",
+     "life": "Toma un procedimiento y subraya cada «previa autorización de». Pregunta cuál puede bajar un escalón."
+    },
+    {
+     "title": "Pregunta a quien sabe",
+     "simple": "Reúne a los responsables y pregunta qué decisiones deberían ser suyas y qué les preocupa asumirlas.",
+     "lesson": "Los temores suelen ser de competencia o de claridad.",
+     "life": "Haz dos columnas: «me falta saber» y «no sé qué se espera». Cada una pide un remedio distinto."
+    },
+    {
+     "title": "Actúa y el pensamiento seguirá",
+     "simple": "Esperar a que cambie la cultura para cambiar conductas tarda años.",
+     "lesson": "Empieza por una conducta concreta.",
+     "life": "Acuerda que quien reciba a un visitante lo salude y explique su trabajo. Mira qué cambia en un mes."
+    },
+    {
+     "title": "Conversaciones tempranas",
+     "simple": "Revisar un trabajo cuando ya está terminado produce rechazo y desperdicio.",
+     "lesson": "Diez minutos al principio evitan semanas. No es permiso, es orientación.",
+     "life": "Pide ver un boceto feo al segundo día y no la versión bonita al décimo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Baja la firma",
+     "text": "No subas el papel."
+    },
+    {
+     "title": "Boceto temprano",
+     "text": "Aunque sea feo."
+    }
+   ],
+   "keyTerms": [
+    "mando-por-mision",
+    "racionalidad-limitada",
+    "diseno-organizacional",
+    "tipologia-de-westrum"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "«Tengo la intención de…»",
+   "lede": "Al pedir permiso, el peso de pensar queda en el jefe. Al anunciar intención, pasa a quien propone.",
+   "centralIdea": "Una frase cambia quién piensa: en vez de pedir permiso, la persona anuncia su plan y sus razones.",
+   "simple": [
+    "«¿Puedo salir?» obliga a mamá a pensar. «Voy a salir, ya hice la tarea y vuelvo a las seis» muestra que pensaste tú."
+   ],
+   "rules": [
+    {
+     "label": "Fórmula completa",
+     "text": "Tengo la intención de X, porque Y, y ya comprobé Z."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Del permiso a la intención",
+     "simple": "El jefe dice «muy bien» y solo frena si ve peligro.",
+     "lesson": "El hábito de quien propone cambia primero que el del jefe.",
+     "life": "Pide a una persona que durante una semana convierta sus preguntas en intenciones."
+    },
+    {
+     "title": "Explica lo que el jefe preguntaría",
+     "simple": "Si tras cada intención haces las mismas preguntas, pide que vengan contestadas.",
+     "lesson": "Quien se prepara para tus dudas aprende a pensar como tú.",
+     "life": "Responde a la próxima intención con «¿qué crees que me preocupa?»."
+    },
+    {
+     "title": "Escalera del lenguaje",
+     "simple": "«Dime qué hago», «creo que», «recomiendo», «me gustaría», «tengo la intención», «hice».",
+     "lesson": "Sube un escalón a la vez según la capacidad.",
+     "life": "Escucha en qué escalón habla cada colaborador e invítalo al siguiente."
+    },
+    {
+     "title": "No des la respuesta",
+     "simple": "Resolver rápido te hace sentir útil y entrena a que te esperen.",
+     "lesson": "Muérdete la lengua cuando haya tiempo.",
+     "life": "Si es urgente, decide y luego pide al equipo que evalúe tu decisión. Si no, pide opiniones primero."
+    },
+    {
+     "title": "Seguro y correcto",
+     "simple": "Antes de aceptar una intención hay dos preguntas: ¿puede dañar a alguien? y ¿ayuda a lo que buscamos?",
+     "lesson": "El permiso se cambia por criterio.",
+     "life": "Pide que cada «tengo la intención» llegue con una frase para cada pregunta."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Protege la fórmula",
+     "text": "La primera intención equivocada define todo. Corrige el razonamiento sin quitar el permiso de proponer."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Tengo la intención",
+     "text": "Porque, y ya revisé."
+    },
+    {
+     "title": "¿Qué me preocupa?",
+     "text": "Dímelo tú."
+    }
+   ],
+   "keyTerms": [
+    "tengo-la-intencion",
+    "delegacion",
+    "intencion-del-mando",
+    "apalancamiento-gerencial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Quita los controles que infantilizan",
+   "lede": "Listas de seguimiento, revisiones dobles y reportes para el jefe parecen prudentes. A menudo quitan dueño al trabajo.",
+   "centralIdea": "Vigilar desde arriba le dice a la gente que la responsabilidad no es suya.",
+   "simple": [
+    "Si mamá revisa siempre la mochila, el niño nunca la revisa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Elimina la vigilancia sobrante",
+     "simple": "Si un área debe cumplir fechas, que ella lleve su registro.",
+     "lesson": "El dueño del trabajo es dueño del seguimiento.",
+     "life": "Cancela durante un mes un informe que nadie usa y comprueba si alguien lo reclama."
+    },
+    {
+     "title": "Dueños de principio a fin",
+     "simple": "Quien autoriza las vacaciones de su gente también responde por cubrir turnos.",
+     "lesson": "Autoridad y consecuencia van juntas.",
+     "life": "Entrega a cada responsable una decisión con su costo a la vista."
+    },
+    {
+     "title": "Piensa en voz alta",
+     "simple": "Decir lo que ves, dudas y esperas da contexto y permite corregir.",
+     "lesson": "El silencio profesional parece seguro y esconde confusión.",
+     "life": "En una tarea delicada, di «espero que baje a diez; si no, paro»."
+    },
+    {
+     "title": "Acoge a quien inspecciona",
+     "simple": "Una auditoría puede ser fuente de aprendizaje.",
+     "lesson": "Muestra tus problemas y pide ayuda.",
+     "life": "Antes de la próxima revisión, lista tres fallas que quieres que te ayuden a resolver.",
+     "crossRef": "Es la cultura generativa de Accelerate."
+    },
+    {
+     "title": "Informes que nadie lee",
+     "simple": "Muchos reportes existen para tranquilizar al jefe. Quitan tiempo y dicen «no confío».",
+     "lesson": "Cada control tiene costo.",
+     "life": "Deja de enviar un informe durante un mes y mira si alguien lo reclama."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tu trabajo, tu registro",
+     "text": "Yo confío y miro."
+    },
+    {
+     "title": "Muestra la falla",
+     "text": "Pide ayuda."
+    }
+   ],
+   "keyTerms": [
+    "rendicion-de-cuentas",
+    "responsabilidad-interna",
+    "seguridad-psicologica",
+    "capacidades-accelerate"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Actuar con deliberación",
+   "lede": "Antes de actuar, detente, di qué vas a hacer y señálalo. La pausa engancha la mente y da oportunidad al compañero de avisar.",
+   "centralIdea": "Muchos errores no son ignorancia, sino manos que se mueven solas.",
+   "simple": [
+    "Mira, nombra y toca. Así no cierras la llave equivocada."
+   ],
+   "rules": [
+    {
+     "label": "Pausa, voz y gesto",
+     "text": "Úsalo donde una equivocación cueste caro."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Error automático",
+     "simple": "La experiencia hace veloz la mano y distrae la cabeza.",
+     "lesson": "Pedir «más atención» no es una solución.",
+     "life": "Identifica un paso repetido donde se hayan confundido dos cosas parecidas y añade ahí la pausa."
+    },
+    {
+     "title": "Es para ti",
+     "simple": "No es teatro para el supervisor.",
+     "lesson": "Si se hace para que te vean, pierde efecto.",
+     "life": "Hazlo también cuando estés solo, por ejemplo antes de borrar datos o enviar a mucha gente."
+    },
+    {
+     "title": "Trabajo en pareja",
+     "simple": "Al anunciar, otro puede detenerte.",
+     "lesson": "Un segundo de voz crea una segunda barrera.",
+     "life": "Acuerden que cualquiera diga «alto» sin explicar primero."
+    },
+    {
+     "title": "No para todo",
+     "simple": "Donde equivocarse es barato conviene velocidad.",
+     "lesson": "Guarda la ceremonia para lo irreversible.",
+     "life": "Separa tus tareas en reversibles e irreversibles."
+    },
+    {
+     "title": "Nombrar y pausar",
+     "simple": "Decir lo que vas a hacer, señalarlo y esperar un instante despierta la atención.",
+     "lesson": "Una pausa cuesta segundos.",
+     "life": "Aplícalo a la acción de tu trabajo que no tiene marcha atrás."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Pausa, di, toca",
+     "text": "Luego actúa."
+    },
+    {
+     "title": "Irreversible",
+     "text": "Más despacio."
+    }
+   ],
+   "keyTerms": [
+    "accion-deliberada",
+    "sistema-1-y-sistema-2",
+    "respuesta-automatica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Competencia: aprender siempre",
+   "lede": "A más decisión, más conocimiento técnico. Por eso todo trabajo se convierte en ocasión de aprender.",
+   "centralIdea": "Dar control sin capacidad produce caos.",
+   "simple": [
+    "No sueltes el volante a quien no conoce el freno. Enséñale y luego suéltalo."
+   ],
+   "rules": [
+    {
+     "label": "Primer pilar",
+     "text": "Cuando una entrega de control falle, pregunta qué faltaba saber antes de quitarla."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Aprendemos en todas partes",
+     "simple": "La operación diaria enseña si se mira como práctica.",
+     "lesson": "Trabajar y aprender no son horarios separados.",
+     "life": "Termina cada tarea importante con dos minutos: qué aprendimos y qué cambiamos."
+    },
+    {
+     "title": "Certifica, no recites",
+     "simple": "En una charla informativa el público asiente y no se prepara. En una certificación, contesta.",
+     "lesson": "La responsabilidad de estar listo pasa a cada uno.",
+     "life": "Antes de un cambio importante pregunta: «¿Cuál es tu primer paso y qué harás si falla?». Si no están listos, se pospone."
+    },
+    {
+     "title": "Repite el mensaje",
+     "simple": "Lo nuevo se confunde con lo viejo.",
+     "lesson": "Repite con constancia más allá del aburrimiento.",
+     "life": "Di la misma prioridad en cada reunión durante dos meses y pide que otros la expliquen."
+    },
+    {
+     "title": "Objetivos y no métodos",
+     "simple": "Si dices el resultado y los límites, la gente encuentra mejores caminos.",
+     "lesson": "El procedimiento es herramienta y no fin.",
+     "life": "Cambia una instrucción de cinco pasos por «debe quedar así, antes de tal hora, sin superar este costo»."
+    },
+    {
+     "title": "Estudiar antes de actuar",
+     "simple": "La libertad de decidir crea ganas de saber, porque ahora la respuesta es tuya.",
+     "lesson": "El control impulsa el aprendizaje.",
+     "life": "Entrega una decisión con fecha y pregunta qué necesita aprender esa persona antes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Pregunta, no recites",
+     "text": "¿Listo de verdad?"
+    },
+    {
+     "title": "Resultado y límites",
+     "text": "El camino es suyo."
+    }
+   ],
+   "keyTerms": [
+    "certificar-no-informar",
+    "practica-de-recuperacion",
+    "madurez-para-la-tarea",
+    "mando-por-mision"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Claridad: que todos sepan para qué",
+   "lede": "La claridad permite decidir sin preguntar. Incluye qué hacemos, por qué y qué valoramos cuando dos cosas chocan.",
+   "centralIdea": "Sin propósito compartido, cada decisión libre tira hacia un lado distinto.",
+   "simple": [
+    "Remar libre está bien si todos saben dónde está la orilla."
+   ],
+   "rules": [
+    {
+     "label": "Segundo pilar",
+     "text": "Cuando alguien decide distinto de lo que esperabas, pregunta si le diste el criterio."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Lograr y no solo evitar",
+     "simple": "Buscar únicamente no cometer errores vuelve tímido al equipo.",
+     "lesson": "Persigue la excelencia; menos errores será consecuencia.",
+     "life": "Cambia una meta negativa, «cero quejas», por una positiva, «cada paciente sale sabiendo su próximo paso»."
+    },
+    {
+     "title": "Confiar y cuidar",
+     "simple": "La gente acepta exigencia de quien se ocupa de ella.",
+     "lesson": "Cuidar es también ayudar en su carrera y en su vida fuera.",
+     "life": "Averigua qué necesita cada persona para su próximo ascenso y ayuda con una cosa."
+    },
+    {
+     "title": "Principios que deciden",
+     "simple": "Una lista en la pared no sirve si no resuelve dudas.",
+     "lesson": "Escríbelos para usarlos en una discusión.",
+     "life": "Toma un dilema reciente y comprueba si tus principios lo habrían resuelto."
+    },
+    {
+     "title": "Reconoce en el momento",
+     "simple": "Un premio meses después no enseña.",
+     "lesson": "Rápido y concreto.",
+     "life": "Reconoce hoy, delante de todos, una decisión tomada sin pedir permiso."
+    },
+    {
+     "title": "Legado",
+     "simple": "Recordar a quienes sirvieron antes une el trabajo diario con algo mayor.",
+     "lesson": "La historia da dirección.",
+     "life": "Muestra a cada persona nueva un problema difícil que el equipo resolvió y por qué importó."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Para qué?",
+     "text": "Que cualquiera conteste."
+    },
+    {
+     "title": "Hoy",
+     "text": "No en diciembre."
+    }
+   ],
+   "keyTerms": [
+    "intencion-del-mando",
+    "proposito-y-respeto-mutuo",
+    "metas-comunes",
+    "retroalimentacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Empieza por el final y cuestiona",
+   "lede": "Las metas largas orientan decisiones pequeñas. Y una cultura que pregunta evita seguir un error con disciplina.",
+   "centralIdea": "Pide a cada persona que imagine su éxito de aquí a unos años y trabaje hacia atrás.",
+   "simple": [
+    "Dibuja la casa antes de comprar ladrillos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Escribe la evaluación futura",
+     "simple": "Redactar hoy la evaluación que quisieras recibir obliga a concretar.",
+     "lesson": "Lo que no puede medirse o verse no guía.",
+     "life": "Pide a tu equipo que escriba su logro de dentro de un año, con evidencia. Revisen juntos cada trimestre."
+    },
+    {
+     "title": "De vago a comprobable",
+     "simple": "«Mejorar la comunicación» no dice nada.",
+     "lesson": "Pregunta «¿cómo lo sabríamos?» hasta llegar a algo observable.",
+     "life": "Convierte tres metas actuales en frases con número o hecho verificable."
+    },
+    {
+     "title": "Actitud de cuestionar",
+     "simple": "La obediencia ciega falla justo cuando más importa.",
+     "lesson": "Agradece la pregunta incómoda.",
+     "life": "Comete a propósito un error inofensivo en un ejercicio y mira si alguien lo dice."
+    },
+    {
+     "title": "Lo que queda",
+     "simple": "El éxito verdadero se ve en los líderes que formaste.",
+     "lesson": "Mide cuántos ya podrían hacer tu trabajo.",
+     "life": "Nombra a dos posibles sucesores y qué les falta."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Suelta en orden",
+     "text": "Control, competencia y claridad suben juntos. Si una persona falla, baja un escalón, enseña y vuelve a subir."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Escríbelo como logrado",
+     "text": "Y camina atrás."
+    },
+    {
+     "title": "¿Cómo lo sabríamos?",
+     "text": "Hasta que se vea."
+    }
+   ],
+   "keyTerms": [
+    "mapa-hacia-atras",
+    "objetivos-y-resultados-clave",
+    "mente-activamente-abierta",
+    "lider-lider"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Cómo empezar mañana",
+   "lede": "Repartir mando da miedo a ambos lados. El jefe teme el error; el equipo teme quedar expuesto. El avance pequeño y visible quita miedo.",
+   "centralIdea": "No anuncies una revolución: cambia una decisión, una frase y una regla.",
+   "simple": [
+    "Suelta la bicicleta en el parque, no en la autopista."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Elige el terreno",
+     "simple": "Empieza donde haya buena capacidad y consecuencias reversibles.",
+     "lesson": "Las primeras victorias convencen más que las explicaciones.",
+     "life": "Haz una lista de diez decisiones tuyas y marca las tres de menor riesgo."
+    },
+    {
+     "title": "Acuerda límites",
+     "simple": "Presupuesto, seguridad, ley y a quién avisar.",
+     "lesson": "Dentro, libertad; fuera, consulta.",
+     "life": "Escribe media página con esas cuatro fronteras y conversa cada una."
+    },
+    {
+     "title": "Aguanta el tropiezo",
+     "simple": "Volver a controlar tras el primer error enseña que todo era mentira.",
+     "lesson": "Pregunta qué faltó: saber o claridad.",
+     "life": "Prepara hoy la frase que dirás cuando algo salga mal: «¿Qué aprendimos y qué ajustamos?»."
+    },
+    {
+     "title": "Donde no aplica igual",
+     "simple": "En una emergencia o con personal muy nuevo hace falta más dirección.",
+     "lesson": "Es temporal y se explica.",
+     "life": "Di «ahora dirijo yo; al terminar, lo revisamos y vuelve a ser tuyo».",
+     "crossRef": "Coincide con la madurez para la tarea de High Output Management."
+    },
+    {
+     "title": "Control según capacidad",
+     "simple": "Aumenta la decisión al mismo ritmo que la competencia y la claridad. Si falta una, espera o refuérzala.",
+     "lesson": "Tres piezas y no una.",
+     "life": "Puntúa del uno al cinco a tu equipo en las tres y trabaja la más baja."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tres decisiones",
+     "text": "Esta semana."
+    },
+    {
+     "title": "Saber o claridad",
+     "text": "¿Cuál faltó?"
+    }
+   ],
+   "keyTerms": [
+    "lider-lider",
+    "delegacion",
+    "prueba-pequena",
+    "madurez-para-la-tarea"
+   ],
+   "exercises": []
+  }
+ ]
+}

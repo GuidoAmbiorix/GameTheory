@@ -1,0 +1,611 @@
+{
+ "slug": "7-powers",
+ "title": "7 Powers",
+ "titleEs": "Los siete poderes",
+ "author": "Hamilton Helmer",
+ "year": 2016,
+ "level": 12,
+ "order": 72,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Es material de estudio, no consejo de inversión.",
+ "intro": "Helmer pregunta por qué unos pocos negocios ganan dinero durante décadas mientras otros buenos desaparecen. Su respuesta: tienen un poder, es decir, un beneficio y una barrera a la vez. Describe siete y cuándo se pueden conseguir.",
+ "whyItMatters": "Trabajar bien no basta: lo que se puede copiar se copia. Esta lista sirve para analizar una empresa, un proyecto o tu propia carrera, y para admitir a tiempo que todavía no hay ventaja.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Qué es un poder",
+   "lede": "Un beneficio sin barrera dura poco, porque los rivales lo imitan y el cliente se queda con la ganancia. Una barrera sin beneficio protege algo que nadie quiere.",
+   "centralIdea": "Poder es beneficio más barrera: algo mejora tus cuentas y algo impide que otro haga lo mismo.",
+   "simple": [
+    "Un limonero muy bueno con cerca. Sin cerca, todos toman limones. Sin limones, ¿para qué la cerca?"
+   ],
+   "rules": [
+    {
+     "label": "Prueba doble",
+     "text": "¿Qué gano yo que otros no? ¿Por qué no pueden o no quieren copiarlo?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Excelencia operativa no es poder",
+     "simple": "Hacer las cosas mejor es imprescindible y casi siempre imitable. Consultores, empleados que cambian de empresa y buenos libros reparten el método.",
+     "lesson": "Trabaja bien para seguir vivo; busca otra cosa para ganar durante años.",
+     "life": "Toma una fortaleza de tu organización y pregunta cuánto tardaría un rival con dinero en igualarla."
+    },
+    {
+     "title": "El valor de un negocio",
+     "simple": "Depende del tamaño del mercado y de cuánto margen se conserva con el paso de los años. Un mercado enorme sin barreras no hace rico a nadie.",
+     "lesson": "Crecer no es lo mismo que capturar.",
+     "life": "Al leer una noticia sobre un sector en auge, busca quién se queda con el margen y por qué."
+    },
+    {
+     "title": "Se mide frente a rivales",
+     "simple": "El poder existe frente a competidores actuales y posibles, también los que hacen otra cosa parecida. Se puede tener ante uno y no ante otro.",
+     "lesson": "Haz el análisis uno por uno.",
+     "life": "Lista cinco rivales, incluidos sustitutos, y escribe qué los detiene a cada uno."
+    },
+    {
+     "title": "Duración",
+     "simple": "La estrategia útil busca ventajas que persistan. Una promoción brillante no lo es.",
+     "lesson": "Pregunta qué quedará dentro de cinco años.",
+     "life": "Revisa tus proyectos y marca cuáles construyen una barrera y cuáles solo compran tiempo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Beneficio y barrera",
+     "text": "Las dos."
+    },
+    {
+     "title": "¿Por qué no me copian?",
+     "text": "Contesta en serio."
+    }
+   ],
+   "keyTerms": [
+    "poder-de-negocio",
+    "ventaja-competitiva",
+    "mecanismo-de-aislamiento",
+    "competencia-perfecta"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Economías de escala",
+   "lede": "Un costo fijo repartido entre muchos clientes pesa poco en cada uno. El que tiene menos clientes carga con más. La barrera es que quitar clientes al líder cuesta más de lo que vale.",
+   "centralIdea": "Si crecer baja tu costo por unidad, el rival pequeño no puede igualar tu precio sin perder.",
+   "simple": [
+    "Un autobús lleno cobra menos por persona que uno con tres pasajeros."
+   ],
+   "rules": [
+    {
+     "label": "Beneficio y barrera",
+     "text": "Costo menor; y costo prohibitivo de ganar cuota."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "De dónde sale",
+     "simple": "Contenido, investigación, publicidad, redes de reparto, compras o densidad de una zona.",
+     "lesson": "Busca el costo fijo grande frente al tamaño del mercado.",
+     "life": "Calcula de un servicio qué costo no cambia si duplicas los usuarios."
+    },
+    {
+     "title": "Por qué no atacar",
+     "simple": "Si el pequeño baja precios, el líder puede igualarlo y seguir ganando. El ataque destruye a quien ataca.",
+     "lesson": "La barrera es una respuesta previsible.",
+     "life": "Antes de competir por precio, estima cuánto tiempo podría aguantar el otro."
+    },
+    {
+     "title": "Escala relativa",
+     "simple": "Importa ser mayor que el siguiente, no ser enorme. En un mercado pequeño basta poco.",
+     "lesson": "Elige un terreno donde puedas ser el mayor.",
+     "life": "Define tu mercado por zona o tipo de cliente y mira si cambia quién lidera."
+    },
+    {
+     "title": "Se puede perder",
+     "simple": "Una tecnología que reduce el costo fijo borra la ventaja.",
+     "lesson": "Vigila qué lo abarata.",
+     "life": "Pregunta qué parte de tu gasto fijo podrá alquilarse el año próximo por minutos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Costo fijo",
+     "text": "Entre muchos."
+    },
+    {
+     "title": "El mayor de la zona",
+     "text": "No del mundo."
+    }
+   ],
+   "keyTerms": [
+    "economias-de-escala",
+    "costos-fijos-crecientes",
+    "disuasion",
+    "respuesta-del-incumbente",
+    "escala-relativa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Economías de red",
+   "lede": "El valor para cada usuario depende de los demás. Quien toma ventaja atrae a los siguientes. La barrera es que un rival tendría que pagar muchísimo para compensar la falta de compañía.",
+   "centralIdea": "El producto vale más cuanta más gente lo usa, y por eso nadie quiere irse al vacío.",
+   "simple": [
+    "Un teléfono solo no sirve. Con todos tus amigos, no lo cambias."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Directas e indirectas",
+     "simple": "En un chat importan los contactos. En una plataforma importan los del otro lado: compradores y vendedores, jugadores y juegos.",
+     "lesson": "Identifica quién atrae a quién.",
+     "life": "Dibuja los dos lados de una plataforma y pregunta cuál es más difícil de conseguir."
+    },
+    {
+     "title": "Gana casi todo",
+     "simple": "Suele quedar uno grande por red, no por mercado. Los límites de la red marcan los límites del poder.",
+     "lesson": "Fuera de esa red, vuelve a empezar.",
+     "life": "Comprueba si los usuarios de una ciudad ayudan a los de otra. Si no, son redes separadas."
+    },
+    {
+     "title": "Importa el principio",
+     "simple": "Una pequeña diferencia temprana crece. Por eso el lanzamiento pide foco y rapidez.",
+     "lesson": "Llena un rincón antes de abarcar todo.",
+     "life": "Si creas una comunidad, empieza con un grupo que ya se conoce y logra que todos participen."
+    },
+    {
+     "title": "No todo lo popular tiene red",
+     "simple": "Tener muchos usuarios no significa que cada uno mejore la experiencia de otro.",
+     "lesson": "Quita usuarios con la imaginación.",
+     "life": "Pregunta si a ti te afectaría que la mitad se fuera. Si no, no hay efecto de red."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Me importa quién más está?",
+     "text": "Entonces hay red."
+    },
+    {
+     "title": "Llena un rincón",
+     "text": "Primero."
+    }
+   ],
+   "keyTerms": [
+    "efectos-de-red",
+    "masa-critica",
+    "efecto-umbral",
+    "estandar-de-facto"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Contraposicionamiento",
+   "lede": "El líder no es tonto. Ve lo nuevo, calcula y descubre que adoptarlo hundiría sus ventas actuales. Esa duda es la barrera.",
+   "centralIdea": "Un recién llegado gana con un modelo que el líder no puede copiar sin hacerse daño.",
+   "simple": [
+    "La tienda grande no quiere vender por internet porque se queda sin clientes en el pasillo."
+   ],
+   "rules": [
+    {
+     "label": "Tres motivos para no responder",
+     "text": "Calcula que perdería más, no lo cree por costumbre o sus jefes perderían su premio."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Mejor y distinto",
+     "simple": "El modelo nuevo ofrece menor costo o mayor precio posible. Ser solo diferente no alcanza.",
+     "lesson": "La diferencia debe doler al otro.",
+     "life": "Para tu idea escribe qué parte del negocio del líder se dañaría si la copiara."
+    },
+    {
+     "title": "Diagnóstico del líder",
+     "simple": "Primero niega, luego se burla, después se angustia y al final cede tarde.",
+     "lesson": "Los incentivos explican mejor que la torpeza.",
+     "life": "Busca en tu organización una propuesta rechazada porque «nos quitaría trabajo»."
+    },
+    {
+     "title": "Es parcial",
+     "simple": "Protege del líder y no de otro recién llegado con tu mismo modelo.",
+     "lesson": "Usa el tiempo para construir un segundo poder.",
+     "life": "Lista qué vas a tener en tres años que tu imitador nuevo no tendrá."
+    },
+    {
+     "title": "No confundir con tecnología",
+     "simple": "Una tecnología nueva puede ayudar al líder si encaja con lo que ya hace.",
+     "lesson": "Mira el daño colateral.",
+     "life": "Pregunta si el líder podría añadir la novedad sin tocar sus ingresos. Si puede, no tienes barrera."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Si me copia",
+     "text": "¿Qué pierde?"
+    },
+    {
+     "title": "Gana tiempo",
+     "text": "Y construye otro."
+    }
+   ],
+   "keyTerms": [
+    "contraposicionamiento",
+    "crecimiento-por-sustitucion",
+    "inercia-organizacional",
+    "respuesta-del-incumbente"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Costos de cambio",
+   "lede": "Cambiar supone dinero, aprender de nuevo, riesgo y romper relaciones. Quien ya tiene al cliente puede cobrar algo más; el rival tendría que compensar todo eso.",
+   "centralIdea": "El cliente se queda porque irse cuesta más que lo que ganaría.",
+   "simple": [
+    "No cambias de banco aunque te moleste. ¿Y los pagos automáticos?"
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres clases",
+     "simple": "Económica, de procedimiento y de relación.",
+     "lesson": "Cuanto más integrado, más pesa.",
+     "life": "Lista qué tendrías que rehacer si cambias tu sistema principal y ponle horas a cada cosa."
+    },
+    {
+     "title": "Solo protege lo que ya tienes",
+     "simple": "No atrae clientes nuevos y no sirve sin una segunda venta.",
+     "lesson": "El valor está en la relación larga.",
+     "life": "Pregunta qué más comprará ese cliente después del primer contrato."
+    },
+    {
+     "title": "La batalla está al inicio",
+     "simple": "Como todos lo saben, compiten fuerte por el primer contrato y regalan parte de la ganancia futura.",
+     "lesson": "No pagues por el cliente más de lo que dejará.",
+     "life": "Calcula lo que cuesta captar a uno y cuánto deja en total."
+    },
+    {
+     "title": "Visto como cliente",
+     "simple": "Antes de entrar, pregunta cómo se sale.",
+     "lesson": "La libertad se negocia al principio.",
+     "life": "Exige por escrito la exportación de tus datos en formato abierto y un plazo de transición.",
+     "crossRef": "Es el problema de retención."
+    },
+    {
+     "title": "Ética y riesgo",
+     "simple": "Retener por utilidad crea aprecio; retener por trabas crea rencor y leyes en contra.",
+     "lesson": "Gana por valor.",
+     "life": "Haz tu salida sencilla y mira cuántos se quedan de verdad."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cómo se sale?",
+     "text": "Antes de entrar."
+    },
+    {
+     "title": "Quédate por valor",
+     "text": "No por candado."
+    }
+   ],
+   "keyTerms": [
+    "costo-de-cambio",
+    "problema-de-retencion",
+    "lodo-administrativo",
+    "proveedor-cautivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Marca",
+   "lede": "No es ser conocido. Es que el cliente pague más por el mismo contenido. La barrera es el tiempo: décadas de coherencia no se compran con una campaña.",
+   "centralIdea": "Una marca con poder permite cobrar más por un objeto equivalente, por afecto o por menos duda.",
+   "simple": [
+    "Dos cajas iguales. Pagas más por la que sabes que no te va a fallar."
+   ],
+   "rules": [
+    {
+     "label": "Dos beneficios",
+     "text": "Buenos sentimientos al tenerla y menos incertidumbre al elegirla."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Conocida no es poderosa",
+     "simple": "Mucha gente reconoce logotipos por los que no pagaría un peso extra.",
+     "lesson": "Prueba el precio.",
+     "life": "Pregunta a diez clientes cuánto más pagarían por la tuya frente a una igual sin nombre."
+    },
+    {
+     "title": "Historia larga",
+     "simple": "Se forma repitiendo una promesa cumplida. Copiarla tarda y además es incierto.",
+     "lesson": "La constancia es el material.",
+     "life": "Escribe tu promesa en una frase y busca las tres últimas veces en que se rompió."
+    },
+    {
+     "title": "Riesgos",
+     "simple": "Diluirla en productos baratos, sufrir falsificaciones o cambios de gusto y límites entre países.",
+     "lesson": "Decir que no la protege.",
+     "life": "Antes de poner tu nombre a algo nuevo, pregunta si refuerza la promesa."
+    },
+    {
+     "title": "No todo tipo de compra la admite",
+     "simple": "Entre empresas manda más la prueba que el afecto. Funciona donde el error asusta o el objeto dice quién eres.",
+     "lesson": "Conoce tu caso.",
+     "life": "Decide si tu cliente compra tranquilidad, identidad o solo precio."
+    },
+    {
+     "title": "Marca personal",
+     "simple": "Tu nombre también reduce duda.",
+     "lesson": "Se construye con entregas y no con anuncios.",
+     "life": "Elige una cualidad y sosténla durante un año en todo lo que entregues."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Pagarían más?",
+     "text": "Esa es la prueba."
+    },
+    {
+     "title": "Promesa cumplida",
+     "text": "Mil veces."
+    }
+   ],
+   "keyTerms": [
+    "reputacion",
+    "credibilidad",
+    "discriminacion-de-precios",
+    "diferenciacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Recurso acaparado",
+   "lede": "Puede ser una patente, una licencia, un material o un grupo de personas que trabaja mejor junto. Pero ha de cumplir varias condiciones, o es solo suerte pasajera.",
+   "centralIdea": "Tener acceso preferente a algo valioso, en condiciones que otros no logran, da ventaja propia.",
+   "simple": [
+    "Eres el único con llave de la fuente. Mientras nadie abra otra."
+   ],
+   "rules": [
+    {
+     "label": "Cinco pruebas",
+     "text": "Único, no pagado a su precio completo, trasladable, duradero y suficiente por sí mismo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Precio",
+     "simple": "Si pagas todo lo que vale, el dueño se queda la ganancia. Una estrella cobra lo que aporta.",
+     "lesson": "La ventaja está en la diferencia.",
+     "life": "Pregunta si tu recurso especial está en un contrato que lo mantiene por debajo de su valor."
+    },
+    {
+     "title": "Único",
+     "simple": "Si otros pueden conseguir uno parecido, no hay barrera.",
+     "lesson": "Busca el sustituto.",
+     "life": "Lista tres maneras de lograr lo mismo sin tu recurso."
+    },
+    {
+     "title": "Suficiente",
+     "simple": "Debe producir el beneficio junto a una gestión normal. A veces el líder brillante no lo era: lo era el sistema.",
+     "lesson": "Separa persona y proceso.",
+     "life": "Pregunta qué ocurriría si esa persona trabajara en otro sitio."
+    },
+    {
+     "title": "Duración",
+     "simple": "Las patentes vencen y los equipos se separan.",
+     "lesson": "Planea el después.",
+     "life": "Pon en el calendario la fecha en que termina tu ventaja y qué la sustituirá."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Lo pago completo?",
+     "text": "Entonces no gano."
+    },
+    {
+     "title": "Vence tal día",
+     "text": "¿Y luego?"
+    }
+   ],
+   "keyTerms": [
+    "recurso-acaparado",
+    "recurso-estrategico",
+    "renta-economica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Poder de proceso",
+   "lede": "Es raro. Mejora a la vez el costo o el producto y nace de miles de ajustes que ni los propios empleados saben explicar del todo.",
+   "centralIdea": "Una organización puede hacer algo de un modo que otros ven y no logran repetir en muchos años.",
+   "simple": [
+    "Te da la receta de la abuela y no te sale. Faltan cuarenta años de manos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "No es solo eficiencia",
+     "simple": "La mayoría de mejoras se copian. Esta no, porque es compleja y poco visible.",
+     "lesson": "Es el límite lejano de la excelencia operativa.",
+     "life": "Pregunta si un rival con tu manual y tu gente nueva obtendría tu resultado. Si sí, no es poder."
+    },
+    {
+     "title": "Dos razones de lentitud",
+     "simple": "Hay demasiadas piezas entrelazadas y parte del saber no está escrito.",
+     "lesson": "Avanza con el tiempo y no con dinero.",
+     "life": "Mide cuánto tardó tu última mejora importante en volverse costumbre."
+    },
+    {
+     "title": "Cómo se cultiva",
+     "simple": "Pequeñas mejoras constantes, permiso para parar y revisar, y memoria de lo aprendido.",
+     "lesson": "Requiere paciencia.",
+     "life": "Al final de cada semana escribe una mejora y quién la mantiene.",
+     "crossRef": "The DevOps Handbook muestra un camino."
+    },
+    {
+     "title": "Cautela al presumir",
+     "simple": "Muchos dicen tenerlo por orgullo.",
+     "lesson": "Pide prueba durante años.",
+     "life": "Compara tu costo o calidad con el mejor rival en cinco años seguidos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Con mi manual",
+     "text": "¿Te saldría?"
+    },
+    {
+     "title": "Años",
+     "text": "No dinero."
+    }
+   ],
+   "keyTerms": [
+    "poder-de-proceso",
+    "inercia-de-rutina",
+    "capacidades-accelerate"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Cuándo nace cada poder",
+   "lede": "Lo primero es inventar algo que el cliente desee mucho. Sin eso no hay nada que defender. Después, la fase decide qué barreras están al alcance.",
+   "centralIdea": "Hay ventanas: unos poderes se obtienen al inicio, otros durante el gran crecimiento y otros solo con estabilidad.",
+   "simple": [
+    "Siembra en primavera. En invierno se construye el granero."
+   ],
+   "rules": [
+    {
+     "label": "Tres etapas",
+     "text": "Origen: contraposición y recurso acaparado. Despegue: escala, red y costos de cambio. Estabilidad: proceso y marca."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Inventar primero",
+     "simple": "El poder llega sobre un producto, proceso o modelo que entusiasma.",
+     "lesson": "Defender algo mediocre no tiene sentido.",
+     "life": "Comprueba si algún cliente se molestaría mucho si mañana quitas tu producto."
+    },
+    {
+     "title": "Despegue",
+     "simple": "Mientras el mercado crece rápido, los clientes aún no eligen y conseguirlos es más barato. Después cuesta.",
+     "lesson": "Esa etapa no vuelve.",
+     "life": "Pregunta si tu sector crece por encima del 30 o 40 % anual. Si es así, prioriza ganar posición."
+    },
+    {
+     "title": "Estabilidad",
+     "simple": "Al frenar el crecimiento se consolidan costumbre y nombre.",
+     "lesson": "Es trabajo de años.",
+     "life": "Elige una conducta de calidad que mantendrás aunque no dé resultado este trimestre."
+    },
+    {
+     "title": "Estrategia como brújula diaria",
+     "simple": "No es un plan de cien páginas. Es saber qué poder buscas para elegir hoy.",
+     "lesson": "Sencilla y no simplista.",
+     "life": "Escribe en una tarjeta: «Buscamos este poder, por este beneficio y esta barrera»."
+    },
+    {
+     "title": "Varios a la vez",
+     "simple": "Los grandes suelen sumar más de uno con el tiempo.",
+     "lesson": "Cada etapa siembra la siguiente.",
+     "life": "Dibuja una línea de cinco años con el poder que buscas en cada tramo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué fase?",
+     "text": "Decide qué se puede."
+    },
+    {
+     "title": "Primero que lo amen",
+     "text": "Luego la cerca."
+    }
+   ],
+   "keyTerms": [
+    "poder-de-negocio",
+    "crecimiento-sano",
+    "ola-de-cambio",
+    "coherencia-estrategica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Usarlo para analizar",
+   "lede": "Sirve para elegir empleador, analizar una empresa o cuidar un proyecto. También enseña humildad: muchas compañías famosas viven de una buena racha.",
+   "centralIdea": "Recorre los siete, exige pruebas y acepta la respuesta más común: ninguno.",
+   "simple": [
+    "Busca la cerca caminando el borde, no mirando la foto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tabla",
+     "simple": "Una fila por poder; columnas de beneficio, barrera, prueba y riesgo.",
+     "lesson": "Lo que no se puede escribir no existe.",
+     "life": "Hazla con una empresa pública usando solo informes oficiales."
+    },
+    {
+     "title": "Pruebas en las cuentas",
+     "simple": "Márgenes altos durante muchos años y clientes que siguen tras subir el precio.",
+     "lesson": "Un año no dice nada.",
+     "life": "Busca diez años de margen y compáralo con dos rivales."
+    },
+    {
+     "title": "Qué lo destruiría",
+     "simple": "Tecnología, ley, cambio de gusto o un modelo nuevo.",
+     "lesson": "Todo poder caduca.",
+     "life": "Escribe el titular de prensa que anunciaría su final."
+    },
+    {
+     "title": "Negocio bueno y precio malo",
+     "simple": "Que tenga poder no significa que convenga comprarlo a cualquier precio.",
+     "lesson": "Son dos preguntas.",
+     "life": "Analiza el poder primero y deja la valoración para otra hoja.",
+     "crossRef": "Lo trata The Intelligent Investor."
+    },
+    {
+     "title": "Tu carrera",
+     "simple": "Una combinación rara de habilidades, una red real y una reputación larga también son barreras.",
+     "lesson": "Lo que cualquiera aprende en un mes no protege.",
+     "life": "Marca qué dos habilidades tuyas casi nadie reúne y cultiva ese cruce."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Ninguno?",
+     "text": "Respuesta frecuente."
+    },
+    {
+     "title": "Buen negocio",
+     "text": "¿Buen precio?"
+    }
+   ],
+   "keyTerms": [
+    "poder-de-negocio",
+    "ventaja-competitiva",
+    "margen-de-seguridad",
+    "diagnostico"
+   ],
+   "exercises": []
+  }
+ ]
+}

@@ -1,0 +1,722 @@
+{
+ "slug": "introduction-to-probability",
+ "title": "Introduction to Probability",
+ "titleEs": "Introducción a la probabilidad",
+ "author": "Joseph K. Blitzstein y Jessica Hwang",
+ "year": 2014,
+ "level": 14,
+ "order": 84,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Los ejercicios del original no están aquí: hazlos en el libro.",
+ "intro": "Un curso universitario de probabilidad contado con historias. La primera mitad enseña a contar y a condicionar; la segunda, a describir el azar con variables, promedios y distribuciones.",
+ "whyItMatters": "La intuición falla mucho con el azar. Un puñado de ideas bien entendidas permite calcular riesgos, leer pruebas médicas, evaluar apuestas y programar simulaciones.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Contar",
+   "lede": "Suena infantil y es donde más errores se cometen. La clave es etiquetar los objetos y preguntar dos cosas: ¿importa el orden?, ¿se puede repetir?",
+   "centralIdea": "Si todos los resultados son igual de probables, la probabilidad es casos favorables entre casos totales.",
+   "simple": [
+    "Tres camisas y dos pantalones dan seis maneras de vestirte."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro herramientas",
+     "text": "Multiplicar etapas. Permutar: n!. Elegir k de n sin orden: n!/(k!(n−k)!). Restar o dividir lo contado de más."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Etiqueta",
+     "simple": "Dos dados parecen iguales, pero (1,2) y (2,1) son resultados distintos. La suma 3 sale de dos maneras y la suma 2 de una.",
+     "lesson": "Lo indistinguible a la vista no lo es para el azar.",
+     "life": "Escribe los 36 pares y calcula la probabilidad de cada suma."
+    },
+    {
+     "title": "Orden o no",
+     "simple": "Un podio de tres entre diez: 10·9·8 = 720. Un comité de tres entre diez: 720/6 = 120.",
+     "lesson": "Dividir quita los órdenes que no importan.",
+     "life": "Cuenta cuántos equipos de cuatro puedes formar con doce compañeros. Son 495."
+    },
+    {
+     "title": "Cumpleaños",
+     "simple": "Con 23 personas, la probabilidad de que dos coincidan supera el 50 %. Lo que importa no son las personas sino los pares: hay 253.",
+     "lesson": "Las coincidencias son más comunes de lo que parecen.",
+     "life": "Comprueba en tu grupo de trabajo o calcula primero que nadie coincida."
+    },
+    {
+     "title": "Pruebas con historia",
+     "simple": "Elegir k personas para ir equivale a elegir n−k para quedarse. Por eso ambos números son iguales.",
+     "lesson": "Una buena historia sustituye una página de álgebra.",
+     "life": "Explica con un equipo y su capitán por qué k·C(n,k) = n·C(n−1,k−1)."
+    },
+    {
+     "title": "No siempre es parejo",
+     "simple": "«O pasa o no pasa, 50 %» es falso.",
+     "lesson": "Dos resultados no significan dos resultados iguales.",
+     "life": "Busca una frase así esta semana y propón una estimación mejor."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Orden? ¿Repetición?",
+     "text": "Primero eso."
+    },
+    {
+     "title": "Cuenta pares",
+     "text": "No personas."
+    }
+   ],
+   "keyTerms": [
+    "espacio-muestral",
+    "estimacion-de-fermi"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Las reglas del juego",
+   "lede": "Un suceso es un conjunto de resultados. Con dibujos de conjuntos se ven las reglas: complemento, unión e intersección.",
+   "centralIdea": "Toda la probabilidad cabe en dos reglas: el total vale 1 y lo incompatible se suma.",
+   "simple": [
+    "O llueve o no llueve. Entre los dos se reparten todo el pastel."
+   ],
+   "rules": [
+    {
+     "label": "Tres consecuencias",
+     "text": "P(no A) = 1 − P(A). Si A está dentro de B, P(A) ≤ P(B). P(A o B) = P(A) + P(B) − P(A y B)."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Al menos uno",
+     "simple": "Casi siempre es más fácil calcular lo contrario: ninguno. Con cuatro dados, al menos un seis: 1 − (5/6)^4, cerca de 52 %.",
+     "lesson": "«Al menos» pide complemento.",
+     "life": "Un fallo ocurre un día de cada cien. ¿Qué probabilidad hay de verlo en un mes? 1 − 0,99^30, cerca de 26 %."
+    },
+    {
+     "title": "No sumes dos veces",
+     "simple": "Si 40 % habla inglés y 30 % francés, no sabes cuántos hablan alguno hasta conocer los que hablan ambos.",
+     "lesson": "La intersección se resta.",
+     "life": "Dibuja los círculos con datos de tu equipo."
+    },
+    {
+     "title": "Más detalle, menos probable",
+     "simple": "«Es cajera y activista» no puede ser más probable que «es cajera».",
+     "lesson": "Un relato rico engaña.",
+     "life": "Revisa un pronóstico con tres condiciones y simplifícalo.",
+     "crossRef": "Es la falacia de la conjunción."
+    },
+    {
+     "title": "Significado",
+     "simple": "Se puede leer como frecuencia a la larga o como grado de creencia. Las reglas son las mismas.",
+     "lesson": "Las cuentas no dependen de la filosofía.",
+     "life": "Di en las dos lecturas qué significa «70 % de lluvia»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "«Al menos»",
+     "text": "Resta de 1."
+    },
+    {
+     "title": "Resta lo doble",
+     "text": "Siempre."
+    }
+   ],
+   "keyTerms": [
+    "espacio-muestral",
+    "falacia-de-la-conjuncion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Condicionar",
+   "lede": "P(A dado B) es la parte de B en que también ocurre A: P(A y B)/P(B). Los autores dicen que condicionar es el alma de la estadística.",
+   "centralIdea": "Saber algo encoge el mundo posible; hay que recalcular dentro del que queda.",
+   "simple": [
+    "Sé que salió par. Ya no hay seis caras, hay tres."
+   ],
+   "rules": [
+    {
+     "label": "Definición",
+     "text": "P(A|B) = P(A y B) / P(B). De ahí, P(A y B) = P(B)·P(A|B)."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "No la gires",
+     "simple": "Probabilidad de fiebre si hay malaria no es probabilidad de malaria si hay fiebre.",
+     "lesson": "La barra tiene dirección.",
+     "life": "Escribe las dos versiones de una alarma de tu trabajo y estima cada una."
+    },
+    {
+     "title": "Usa toda la información",
+     "simple": "«Tiene dos hijos y uno es niña» y «el mayor es niña» no dan lo mismo: un tercio y un medio para dos niñas.",
+     "lesson": "Importa qué sabes exactamente y cómo lo supiste.",
+     "life": "Escribe los cuatro casos y tacha los imposibles en cada versión."
+    },
+    {
+     "title": "Encadenar",
+     "simple": "P(A, B y C) es P(A)·P(B|A)·P(C|A y B).",
+     "lesson": "Un paso cada vez.",
+     "life": "Calcula sacar tres ases seguidos sin devolver: 4/52·3/51·2/50."
+    },
+    {
+     "title": "Condicionar para simplificar",
+     "simple": "¿Qué te gustaría saber? Supón que lo sabes, resuelve y promedia.",
+     "lesson": "El deseo guía el método.",
+     "life": "Ante un cálculo difícil completa: «sería fácil si supiera…»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "El mundo encogió",
+     "text": "Recalcula."
+    },
+    {
+     "title": "¿Qué quisiera saber?",
+     "text": "Condiciona en eso."
+    }
+   ],
+   "keyTerms": [
+    "probabilidad-condicional",
+    "espacio-muestral",
+    "problema-auxiliar"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Bayes y la probabilidad total",
+   "lede": "La probabilidad total suma caminos. Bayes pregunta por cuál de ellos llegamos. Juntas resuelven pruebas médicas, filtros de correo y diagnósticos.",
+   "centralIdea": "Divide en casos, pesa cada uno y, cuando llegue la evidencia, invierte.",
+   "simple": [
+    "Oigo pasos. ¿Papá o el gato? Depende de quién suele estar y de cómo suena cada uno."
+   ],
+   "rules": [
+    {
+     "label": "Bayes",
+     "text": "P(A|B) = P(B|A)·P(A) / P(B), con P(B) sumada por casos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Prueba médica",
+     "simple": "Enfermedad en 1 % de la gente. Acierta el 95 % en enfermos y en sanos. Con positivo: 0,0095 entre 0,0095 más 0,0495. Cerca de 16 %.",
+     "lesson": "Los sanos son tantos que sus falsas alarmas mandan.",
+     "life": "Repite con 10 % de enfermos. Sube a 68 %."
+    },
+    {
+     "title": "Segunda prueba",
+     "simple": "El 16 % es ahora tu punto de partida. Otro positivo independiente lo sube a cerca de 78 %.",
+     "lesson": "Lo aprendido se vuelve lo previo.",
+     "life": "Calcula la tercera. Pregunta también si de verdad son independientes."
+    },
+    {
+     "title": "En apuestas",
+     "simple": "Multiplica las apuestas previas por cuánto más probable es la prueba en un caso que en otro. De 1 a 99, por 19, queda 19 a 99.",
+     "lesson": "Más rápido que la fórmula.",
+     "life": "Haz con esta forma un problema de tu trabajo en una servilleta."
+    },
+    {
+     "title": "El fiscal",
+     "simple": "Que la coincidencia sea una en un millón en un inocente no dice que haya una en un millón de que sea inocente. Pregunta cuántas personas podían coincidir.",
+     "lesson": "El punto de partida cuenta también en un juicio.",
+     "life": "Calcula en una ciudad de diez millones cuántos coincidirían por azar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Caminos",
+     "text": "Pesa y suma."
+    },
+    {
+     "title": "Lo previo",
+     "text": "Manda."
+    }
+   ],
+   "keyTerms": [
+    "regla-de-bayes",
+    "probabilidad-total",
+    "tasa-base",
+    "actualizacion-bayesiana"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Independencia y puertas",
+   "lede": "Si no pueden ocurrir juntas, saber que pasó una te dice todo de la otra. Eso es lo contrario de independencia.",
+   "centralIdea": "Dos cosas son independientes si saber una no cambia la otra; no es lo mismo que ser incompatibles.",
+   "simple": [
+    "Tu moneda no sabe qué sacó la mía."
+   ],
+   "rules": [
+    {
+     "label": "Prueba",
+     "text": "A y B independientes: P(A y B) = P(A)·P(B)."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Suposición peligrosa",
+     "simple": "Multiplicar da cifras diminutas y convincentes. Si los fallos comparten causa, la cuenta no vale.",
+     "lesson": "Pregunta qué los uniría.",
+     "life": "Revisa si tus dos copias de seguridad están en el mismo edificio."
+    },
+    {
+     "title": "Condicional",
+     "simple": "Dos cosas pueden ser independientes al conocer una tercera y no serlo antes, o al revés.",
+     "lesson": "Lo que sabes cambia las relaciones.",
+     "life": "Notas de matemáticas e historia se parecen; sabiendo las horas de estudio, quizá menos."
+    },
+    {
+     "title": "Tres puertas",
+     "simple": "Eliges una. El presentador, que sabe, abre otra sin premio y te ofrece cambiar. Cambiar gana dos de cada tres.",
+     "lesson": "Tu primera elección acertó un tercio; el resto pasó a la otra puerta.",
+     "life": "Juega treinta veces con cartas y un amigo. Cuenta."
+    },
+    {
+     "title": "Depende de cómo se supo",
+     "simple": "Si el presentador abre al azar y por suerte no hay premio, da igual cambiar.",
+     "lesson": "El procedimiento también es información.",
+     "life": "Al recibir un dato pregunta por qué te muestran ese y no otro."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Incompatible",
+     "text": "No es independiente."
+    },
+    {
+     "title": "Cambia de puerta",
+     "text": "Dos tercios."
+    }
+   ],
+   "keyTerms": [
+    "independencia",
+    "probabilidad-condicional",
+    "informacion-asimetrica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Pensar condicionando",
+   "lede": "Condicionar en lo primero que ocurre convierte un problema largo en una ecuación. También descubre paradojas al mirar por grupos.",
+   "centralIdea": "Los problemas que parecen imposibles se abren al mirar el primer paso.",
+   "simple": [
+    "Para saber si llegarás a la meta, pregunta qué pasa después del primer salto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ruina del jugador",
+     "simple": "Dos jugadores apuestan 1 cada vez. Si el juego es justo y tienes a de un total N, ganas todo con probabilidad a/N.",
+     "lesson": "La bolsa grande gana aunque el juego sea justo.",
+     "life": "Con 10 frente a 90, tu probabilidad es 10 %."
+    },
+    {
+     "title": "Un poco injusto",
+     "simple": "Con 49 % por jugada y 50 frente a 50, la probabilidad de quedarte con todo baja a cerca de 12 %.",
+     "lesson": "Una desventaja mínima, repetida, decide.",
+     "life": "Piensa en una comisión pequeña que se cobra muchas veces."
+    },
+    {
+     "title": "Simpson",
+     "simple": "Un médico puede ser mejor en operaciones fáciles y mejor en difíciles, y tener peor promedio, porque toma más difíciles.",
+     "lesson": "Compara grupos parecidos.",
+     "life": "Separa por gravedad antes de comparar dos sedes."
+    },
+    {
+     "title": "Primer paso",
+     "simple": "Escribe p como lo que pasa si ganas la primera y si la pierdes. Resuelve la ecuación.",
+     "lesson": "La recursión hace el trabajo.",
+     "life": "Calcula la probabilidad de sacar un seis antes que un uno: 1/2. Explícalo por simetría y también por el primer paso."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y después del primero?",
+     "text": "Ahí está la ecuación."
+    },
+    {
+     "title": "Bolsa grande",
+     "text": "Aguanta más."
+    }
+   ],
+   "keyTerms": [
+    "probabilidad-total",
+    "riesgo-de-ruina",
+    "variable-de-confusion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Variables aleatorias y sus familias",
+   "lede": "Aquí empieza la segunda mitad. No confundas la variable con su distribución: la casa no es el plano, y con el mismo plano se construyen muchas casas.",
+   "centralIdea": "Una variable convierte el azar en número; su distribución dice qué valores toma y con qué frecuencia.",
+   "simple": [
+    "Lanza diez monedas y apunta las caras. Ese número cambia cada vez, pero no de cualquier manera."
+   ],
+   "rules": [
+    {
+     "label": "Historias discretas",
+     "text": "Bernoulli: un sí o no. Binomial: éxitos en n intentos independientes. Hipergeométrica: éxitos al sacar sin devolver. Geométrica: fallos antes del primer éxito. Poisson: cuenta de sucesos raros."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Reconocer la historia",
+     "simple": "No memorices fórmulas; identifica el relato. ¿Número fijo de intentos? ¿Se devuelve? ¿Se espera a algo?",
+     "lesson": "La historia trae la fórmula.",
+     "life": "Asigna una familia a: errores en 100 formularios, llamadas por hora e intentos hasta conectar."
+    },
+    {
+     "title": "Binomial",
+     "simple": "P(k) = C(n,k)·p^k·(1−p)^(n−k). Diez monedas: exactamente cinco caras ocurre cerca del 25 %.",
+     "lesson": "Lo más probable puede ser poco probable.",
+     "life": "Calcula 0, 1 y 2 fallos entre 20 con probabilidad 5 %."
+    },
+    {
+     "title": "Poisson",
+     "simple": "Muchas ocasiones y poca probabilidad cada una. Con media 2, no ver ninguno ocurre 13,5 % de las veces.",
+     "lesson": "Un día sin incidentes puede ser azar.",
+     "life": "Con tu media diaria de llamadas, calcula e elevado a menos esa media."
+    },
+    {
+     "title": "Misma distribución, distinta variable",
+     "simple": "Caras y cruces en un lanzamiento tienen igual distribución y nunca son iguales.",
+     "lesson": "Parecerse no es ser.",
+     "life": "Explica la diferencia con las edades de dos grupos parecidos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué historia?",
+     "text": "Luego fórmula."
+    },
+    {
+     "title": "Plano y casa",
+     "text": "Distintos."
+    }
+   ],
+   "keyTerms": [
+    "variable-aleatoria",
+    "independencia",
+    "ley-de-los-pequenos-numeros"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Esperanza",
+   "lede": "La esperanza pesa cada valor con su probabilidad. Su gran virtud es ser lineal: permite romper lo complicado en trozos de sí o no.",
+   "centralIdea": "El promedio de una suma es la suma de los promedios, siempre, aunque las piezas dependan entre sí.",
+   "simple": [
+    "Cien niños mezclan sus gorras y toman una al azar. De promedio, uno recibe la suya."
+   ],
+   "rules": [
+    {
+     "label": "Puente",
+     "text": "La esperanza de una indicadora es la probabilidad de lo que indica."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Gorras",
+     "simple": "Para cada niño, la probabilidad de acertar es 1/100. Suma cien veces 1/100: da 1. No importa cuántos sean ni que dependan.",
+     "lesson": "Divide en indicadoras y suma.",
+     "life": "Repite con diez sobres mezclados en casa muchas veces y promedia."
+    },
+    {
+     "title": "Coleccionar",
+     "simple": "Para reunir seis cromos distintos comprando al azar necesitas de promedio 6·(1 + 1/2 + … + 1/6), cerca de 14,7.",
+     "lesson": "El último cuesta tanto como los primeros juntos.",
+     "life": "Estima cuánto falta para completar un registro cuando ya tienes el 90 %."
+    },
+    {
+     "title": "Función de un promedio",
+     "simple": "El promedio de los cuadrados no es el cuadrado del promedio. Planear con el valor medio puede fallar.",
+     "lesson": "Calcula con toda la distribución.",
+     "life": "Una sala para el paciente medio se desborda la mitad de los días."
+    },
+    {
+     "title": "Una esperanza infinita",
+     "simple": "Hay juegos cuyo premio medio no tiene límite y por los que nadie pagaría mucho.",
+     "lesson": "El promedio no es el único criterio.",
+     "life": "Pregunta cuántas veces podrás jugar antes de guiarte por la media.",
+     "crossRef": "Se une a la utilidad esperada."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Rompe en sí o no",
+     "text": "Y suma."
+    },
+    {
+     "title": "Planear con la media",
+     "text": "Cuidado."
+    }
+   ],
+   "keyTerms": [
+    "linealidad-de-la-esperanza",
+    "variable-indicadora",
+    "valor-esperado",
+    "utilidad-esperada"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Variación",
+   "lede": "Varianza es el promedio de las distancias al cuadrado. Su raíz, la desviación típica, vuelve a las unidades originales. Para sumar varianzas sí hace falta independencia, o descontar cómo se mueven juntas.",
+   "centralIdea": "El promedio dice dónde está el centro; la varianza, cuánto puedes alejarte.",
+   "simple": [
+    "Dos autobuses llegan de media a las ocho. Uno siempre. El otro, cuando quiere."
+   ],
+   "rules": [
+    {
+     "label": "Regla de suma",
+     "text": "Si son independientes, las varianzas se suman; las desviaciones típicas no."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Raíz de n",
+     "simple": "Al sumar 100 piezas independientes, el centro crece 100 veces y la desviación solo 10.",
+     "lesson": "Por eso juntar riesgos independientes estabiliza.",
+     "life": "Compara la variación diaria de una caja con la del total de diez sedes."
+    },
+    {
+     "title": "Escalar",
+     "simple": "Multiplicar por 2 la variable multiplica la varianza por 4.",
+     "lesson": "Doblar una apuesta no es hacer dos apuestas.",
+     "life": "Compara apostar 20 una vez con apostar 1 veinte veces."
+    },
+    {
+     "title": "Dato lejano",
+     "simple": "Al menos el 75 % de los casos cae a dos desviaciones o menos del centro, sea cual sea la forma.",
+     "lesson": "Es una garantía floja y universal.",
+     "life": "Comprueba con tus datos: probablemente será más."
+    },
+    {
+     "title": "Moverse juntas",
+     "simple": "La covarianza mide si dos cosas suben a la vez. Correlación cero no asegura independencia.",
+     "lesson": "Las curvas se esconden.",
+     "life": "Usa x del −3 al 3 y su cuadrado: hay relación total y correlación cero."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Independientes",
+     "text": "Suman varianzas."
+    },
+    {
+     "title": "Correlación cero",
+     "text": "No es «nada que ver»."
+    }
+   ],
+   "keyTerms": [
+    "independencia",
+    "diversificacion",
+    "variable-aleatoria"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "El azar continuo",
+   "lede": "La densidad no es probabilidad: hay que sumar un tramo. Tres familias bastan para empezar: uniforme, normal y exponencial.",
+   "centralIdea": "Con infinitos valores posibles, la probabilidad es área y un punto exacto vale cero.",
+   "simple": [
+    "Que llegue a las 8 y 0 segundos exactos es imposible de esperar. Entre 8:00 y 8:05, no."
+   ],
+   "rules": [
+    {
+     "label": "Tres",
+     "text": "Uniforme: todo tramo igual vale igual. Normal: campana. Exponencial: espera sin memoria."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Uniforme como fuente",
+     "simple": "Con un número al azar entre 0 y 1 se puede fabricar cualquier otra distribución.",
+     "lesson": "Es la base de las simulaciones.",
+     "life": "En una hoja usa ALEATORIO() y conviértelo en cara si es menor que 0,3."
+    },
+    {
+     "title": "Normal",
+     "simple": "Cerca de 68 % a una desviación, 95 % a dos y 99,7 % a tres.",
+     "lesson": "Útil donde se suman muchas causas pequeñas; peligrosa donde manda un extremo.",
+     "life": "No la uses para fortunas ni para catástrofes."
+    },
+    {
+     "title": "Estandarizar",
+     "simple": "Resta el centro y divide por la desviación. Obtienes a cuántos pasos está.",
+     "lesson": "Permite comparar cosas distintas.",
+     "life": "¿Es más rara una espera de 60 minutos o una factura de 400? Calcula sus pasos."
+    },
+    {
+     "title": "Sin memoria",
+     "simple": "Si la espera es exponencial, haber esperado diez minutos no acerca el autobús.",
+     "lesson": "Ni «ya toca» ni «ya no viene».",
+     "life": "Distingue eso de una pieza que se desgasta, donde el tiempo sí cuenta."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Área",
+     "text": "No altura."
+    },
+    {
+     "title": "¿Cuántos pasos?",
+     "text": "Resta y divide."
+    }
+   ],
+   "keyTerms": [
+    "distribucion-normal",
+    "variable-aleatoria",
+    "eventos-de-cola"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Juntas y condicionadas",
+   "lede": "Dos variables se describen juntas. De la tabla conjunta salen la de cada una sola y la de una sabiendo la otra. Promediar los promedios de cada caso devuelve el total.",
+   "centralIdea": "La mejor predicción con lo que sabes es el promedio dentro de ese caso.",
+   "simple": [
+    "¿Cuánto mide un niño? Dime la edad y te digo mejor."
+   ],
+   "rules": [
+    {
+     "label": "Promedio por etapas",
+     "text": "El promedio de los promedios condicionados, con sus pesos, es el promedio total."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Tabla",
+     "simple": "Pon una variable en filas y otra en columnas. Los márgenes son cada una sola.",
+     "lesson": "Los márgenes no dicen cómo se combinan.",
+     "life": "Haz la tabla de turno y tipo de queja, y mira una fila sola."
+    },
+    {
+     "title": "Por etapas",
+     "simple": "Número de clientes al azar y gasto al azar: el total esperado es clientes medios por gasto medio, si uno no afecta al otro.",
+     "lesson": "Divide el azar en dos pisos.",
+     "life": "Estima así tus ventas del sábado."
+    },
+    {
+     "title": "Dos fuentes de variación",
+     "simple": "La variación total suma la de dentro de los grupos y la que hay entre grupos.",
+     "lesson": "Saber cuál pesa dice dónde actuar.",
+     "life": "Compara la diferencia entre sedes con la diferencia dentro de cada sede."
+    },
+    {
+     "title": "Regresión a la media",
+     "simple": "Si un resultado es mezcla de habilidad y azar, el siguiente de un caso extremo se espera más cerca del centro.",
+     "lesson": "Sin causa misteriosa.",
+     "life": "No castigues al mejor del mes pasado por ser solo bueno este mes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Dime el caso",
+     "text": "Y promedio."
+    },
+    {
+     "title": "¿Dentro o entre?",
+     "text": "Ahí se actúa."
+    }
+   ],
+   "keyTerms": [
+    "probabilidad-condicional",
+    "probabilidad-total",
+    "regresion-a-la-media",
+    "ruido-de-nivel"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "A la larga: límites, simulación y cadenas",
+   "lede": "La ley de los grandes números dice a dónde va el promedio. El teorema central del límite dice con qué forma se acerca. Las cadenas de Markov describen procesos que solo recuerdan el presente.",
+   "centralIdea": "Los promedios se estabilizan, las sumas toman forma de campana y las simulaciones contestan lo que no sabes calcular.",
+   "simple": [
+    "Una moneda te sorprende. Mil monedas, casi nada."
+   ],
+   "rules": [
+    {
+     "label": "Dos leyes",
+     "text": "Grandes números: el promedio tiende a la esperanza. Límite central: el error se parece a una normal y baja con la raíz de n."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "No hay compensación",
+     "simple": "Las rachas no se corrigen, se diluyen. Tras diez caras, el futuro sigue siendo mitad y mitad.",
+     "lesson": "El azar no paga deudas.",
+     "life": "Simula mil lanzamientos y mira cómo el porcentaje se acerca mientras la diferencia en número puede crecer."
+    },
+    {
+     "title": "Condición",
+     "simple": "Si unos pocos valores enormes dominan, el promedio tarda muchísimo o no se estabiliza.",
+     "lesson": "Comprueba antes de confiar.",
+     "life": "Calcula tu gasto medio con y sin el mayor pago del año."
+    },
+    {
+     "title": "Simular",
+     "simple": "Genera muchas veces el experimento y cuenta. Con 10.000 repeticiones el error de una proporción suele quedar por debajo de un punto.",
+     "lesson": "Sirve para comprobar tus cuentas.",
+     "life": "Simula las tres puertas y los cumpleaños. Compara con 2/3 y 50,7 %."
+    },
+    {
+     "title": "Cadenas",
+     "simple": "Con las probabilidades de pasar de un estado a otro puedes saber la proporción de tiempo en cada uno a la larga.",
+     "lesson": "El principio se olvida.",
+     "life": "Dibuja estados «al día», «atrasado» y «abandonado» de un trámite y estima los saltos."
+    },
+    {
+     "title": "Cómo seguir",
+     "simple": "Lee un ejemplo, tápalo, resuélvelo y simúlalo.",
+     "lesson": "La comprensión se ve en el problema nuevo.",
+     "life": "Haz tres ejercicios del libro por semana durante dos meses."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Se diluye",
+     "text": "No se compensa."
+    },
+    {
+     "title": "¿Dudas?",
+     "text": "Simula."
+    }
+   ],
+   "keyTerms": [
+    "simulacion-monte-carlo",
+    "cadena-de-markov",
+    "distribucion-normal",
+    "practica-de-recuperacion"
+   ],
+   "exercises": []
+  }
+ ]
+}

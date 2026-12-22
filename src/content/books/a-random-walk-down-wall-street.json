@@ -1,0 +1,594 @@
+{
+ "slug": "a-random-walk-down-wall-street",
+ "title": "A Random Walk Down Wall Street",
+ "titleEs": "Un paseo aleatorio por Wall Street",
+ "author": "Burton G. Malkiel",
+ "year": 1973,
+ "level": 12,
+ "order": 74,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Es material de estudio, no consejo de inversión.",
+ "intro": "Malkiel sostiene que los precios incorporan la información tan rápido que casi nadie logra ganarle al mercado de forma constante. De ahí sale su propuesta: diversificar, pagar poco y tener paciencia.",
+ "whyItMatters": "Explica las burbujas, las promesas de los expertos y el efecto de los costos. Aunque nunca inviertas, enseña a dudar de quien vende predicciones.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Firmeza o castillos en el aire",
+   "lede": "La primera busca un valor firme calculado con ganancias futuras. La segunda estudia la psicología de la gente. Las dos aciertan a ratos y engañan a ratos.",
+   "centralIdea": "Hay dos maneras de explicar un precio: por lo que el activo producirá o por lo que otros pagarán.",
+   "simple": [
+    "Pagas el juguete porque te gusta o porque crees que tu primo te dará más."
+   ],
+   "rules": [
+    {
+     "label": "Paseo aleatorio",
+     "text": "Los movimientos de corto plazo no se pueden predecir a partir de los anteriores."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Valor firme",
+     "simple": "Suma lo que el activo dará y tráelo a hoy. El problema es que crecimiento, duración y tasa son estimaciones.",
+     "lesson": "La precisión del resultado oculta la duda de las entradas.",
+     "life": "Calcula un valor con crecimiento de 4 % y de 7 %. Mira cuánto cambia."
+    },
+    {
+     "title": "Castillos",
+     "simple": "Comprar barato no hace falta si alguien vendrá después. Funciona hasta que no viene nadie.",
+     "lesson": "El último paga la fiesta.",
+     "life": "Ante un activo en auge, pregunta quién será el siguiente comprador y por qué.",
+     "crossRef": "Es el concurso de belleza de Keynes, visto como juego de adivinar a los demás."
+    },
+    {
+     "title": "Qué es inversión",
+     "simple": "Para Malkiel, comprar por ingresos razonables y previsibles a largo plazo. El plazo y la expectativa la distinguen de la apuesta.",
+     "lesson": "Define tu tiempo antes.",
+     "life": "Anota para cuándo necesitas cada parte de tu dinero."
+    },
+    {
+     "title": "Aleatorio no es absurdo",
+     "simple": "Que los precios varíen de forma imprevisible indica que las noticias llegan rápido, no que carezcan de sentido.",
+     "lesson": "Lo previsible ya se usó.",
+     "life": "Lee una noticia económica de hoy y mira la hora en que el precio cambió."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Produce o revende?",
+     "text": "Pregunta."
+    },
+    {
+     "title": "Imprevisible",
+     "text": "No es loco."
+    }
+   ],
+   "keyTerms": [
+    "castillos-en-el-aire",
+    "paseo-aleatorio",
+    "valor-del-dinero-en-el-tiempo",
+    "mercado-eficiente"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "La locura de las multitudes",
+   "lede": "Flores, compañías de moda, tecnología, casas, monedas digitales. Se repite: una novedad verdadera, ganancias rápidas, relato de que esta vez es distinto, crédito y caída.",
+   "centralIdea": "Las burbujas cambian de objeto, no de mecanismo.",
+   "simple": [
+    "Todos corren hacia el helado gratis. Al final de la fila ya no hay."
+   ],
+   "rules": [
+    {
+     "label": "Señales",
+     "text": "Precios que suben porque suben, gente nueva que presume, crédito fácil y desprecio por quien duda."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Novedad real",
+     "simple": "Muchas burbujas nacen de algo importante. La tecnología puede transformar el mundo y arruinar a quien pagó de más.",
+     "lesson": "Utilidad del invento y ganancia del comprador son cosas distintas.",
+     "life": "Piensa en un invento que cambió la vida y busca cuántas de sus primeras empresas sobreviven."
+    },
+    {
+     "title": "Contagio",
+     "simple": "Ver al vecino enriquecerse duele más que perder solo.",
+     "lesson": "La envidia compra caro.",
+     "life": "Cuando sientas prisa por entrar, espera treinta días y escribe qué cambiaría."
+    },
+    {
+     "title": "Las casas también",
+     "simple": "Un bien útil puede tener precio de burbuja.",
+     "lesson": "El uso no elimina el riesgo.",
+     "life": "Compara el precio de una vivienda con el alquiler de veinte años de una igual."
+    },
+    {
+     "title": "Evitar perder",
+     "simple": "Es fácil ganar un tiempo; lo difícil es conservarlo.",
+     "lesson": "La regla de oro es no participar en la fiesta final.",
+     "life": "Lista tus condiciones para no entrar: no lo entiendo, me presionan, prometen ganancia segura."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Esta vez es distinto",
+     "text": "Alarma."
+    },
+    {
+     "title": "Treinta días",
+     "text": "Y luego pienso."
+    }
+   ],
+   "keyTerms": [
+    "burbuja-financiera",
+    "efecto-manada",
+    "prueba-social",
+    "castillos-en-el-aire",
+    "preferencias-relativas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Leer gráficos",
+   "lede": "El análisis técnico supone que la historia de precios anuncia la siguiente. Hay algo de inercia y algo de vuelta, pero pequeño, inestable y caro de aprovechar.",
+   "centralIdea": "Ver figuras en los precios pasados no ha demostrado ganar después de costos.",
+   "simple": [
+    "Ves un conejo en la nube. No predice la lluvia."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La moneda dibuja montañas",
+     "simple": "Una serie hecha al azar produce tendencias y figuras convincentes.",
+     "lesson": "El ojo encuentra orden donde no lo hay.",
+     "life": "Lanza una moneda cincuenta veces, suma y resta uno y dibuja el resultado. Verás «señales»."
+    },
+    {
+     "title": "Rachas",
+     "simple": "Creemos que quien acertó tres seguirá acertando. La mayoría de rachas cabe en el azar.",
+     "lesson": "Cuenta también los fallos.",
+     "life": "Registra durante un mes las predicciones de un comentarista y su resultado."
+    },
+    {
+     "title": "Reglas a prueba",
+     "simple": "Muchas fórmulas funcionan en el pasado donde se buscaron.",
+     "lesson": "Pide prueba fuera de esos datos.",
+     "life": "Pregunta cuántas reglas se probaron antes de encontrar esta.",
+     "crossRef": "Se explica en Fooled by Randomness."
+    },
+    {
+     "title": "Costos",
+     "simple": "Entrar y salir paga comisiones, diferencias de precio e impuestos.",
+     "lesson": "La actividad beneficia a quien cobra por ella.",
+     "life": "Calcula cuánto cuesta una ida y vuelta y multiplícalo por doce."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Moneda",
+     "text": "También hace montañas."
+    },
+    {
+     "title": "¿Después de costos?",
+     "text": "Siempre."
+    }
+   ],
+   "keyTerms": [
+    "ley-de-los-pequenos-numeros",
+    "paseo-aleatorio",
+    "sesgo-de-supervivencia",
+    "diferencial-compra-venta"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Predecir ganancias",
+   "lede": "Los analistas son inteligentes y trabajan duro. Justo por eso el precio ya contiene casi todo lo que descubren. Además intervienen azar, cuentas maquilladas, incentivos y simples errores.",
+   "centralIdea": "Analizar negocios es valioso, y aun así predecir mejor que el conjunto es rarísimo.",
+   "simple": [
+    "Mil personas buscan monedas en la misma plaza. Quedan pocas."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro factores del precio",
+     "text": "Crecimiento esperado, dividendos, riesgo y tasas de interés."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Por qué se equivocan",
+     "simple": "Sucesos imprevistos, informes engañosos, errores básicos, y quien vende también opina.",
+     "lesson": "Mira de quién vive el que recomienda.",
+     "life": "Lee un informe y busca al final los conflictos de interés declarados."
+    },
+    {
+     "title": "Fondos profesionales",
+     "simple": "A largo plazo, la mayoría queda por debajo de su índice después de gastos. Los ganadores cambian.",
+     "lesson": "El éxito pasado no se hereda.",
+     "life": "Consulta un informe público que compare fondos activos con índices a quince años y anota el porcentaje."
+    },
+    {
+     "title": "El billete en el suelo",
+     "simple": "La broma dice que no hay billetes tirados porque alguien los recogería. Alguno habrá, pero no tardes ni vivas de eso.",
+     "lesson": "Casi eficiente es suficiente para la mayoría.",
+     "life": "Piensa qué ventaja real tendrías frente a quien se dedica todo el día."
+    },
+    {
+     "title": "No es elogio del mercado",
+     "simple": "Los precios se equivocan a menudo, a veces mucho. La cuestión es que cuesta saber cuándo y en qué dirección.",
+     "lesson": "Errado no es previsible.",
+     "life": "Busca una burbuja que se advirtió años antes de caer y mira cuánto habría perdido quien se adelantó."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién vive de esto?",
+     "text": "Pregunta."
+    },
+    {
+     "title": "Se equivoca",
+     "text": "Pero no avisa."
+    }
+   ],
+   "keyTerms": [
+    "mercado-eficiente",
+    "principal-agente",
+    "regresion-a-la-media",
+    "calibracion-de-desempeno"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Riesgo y reparto",
+   "lede": "Es la única comida casi gratis en finanzas. No basta tener muchas cosas: deben responder distinto a los mismos golpes.",
+   "centralIdea": "Combinar cosas que no sufren a la vez baja el riesgo sin bajar igual el rendimiento.",
+   "simple": [
+    "Vende paraguas y helados. Llueva o haga sol, vendes algo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Riesgo",
+     "simple": "Es la posibilidad de obtener menos de lo esperado y se mide a menudo por cuánto varía.",
+     "lesson": "La variación no es todo; importa cuándo necesitas el dinero.",
+     "life": "Escribe qué te haría vender en mal momento. Ese es tu riesgo."
+    },
+    {
+     "title": "Correlación",
+     "simple": "Dos activos que suben y bajan juntos no protegen. En crisis muchos se parecen más.",
+     "lesson": "Cuenta causas y no nombres.",
+     "life": "Revisa si tu sueldo, tu casa y tus ahorros dependen de la misma ciudad o empresa."
+    },
+    {
+     "title": "Riesgo que se paga",
+     "simple": "El propio de una empresa se puede eliminar repartiendo; por eso no se premia. El del conjunto queda.",
+     "lesson": "No cargues riesgos que nadie te paga.",
+     "life": "Pregunta qué parte de tus ahorros caería si una sola compañía quebrara."
+    },
+    {
+     "title": "Modelos y límites",
+     "simple": "Fórmulas que resumen el riesgo en un número explican solo una parte.",
+     "lesson": "Son guía, no verdad.",
+     "life": "Pide junto a cualquier «riesgo bajo» el peor año observado."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Paraguas y helados",
+     "text": "Juntos."
+    },
+    {
+     "title": "¿Misma causa?",
+     "text": "No es reparto."
+    }
+   ],
+   "keyTerms": [
+    "diversificacion",
+    "reparto-del-riesgo",
+    "aversion-al-riesgo",
+    "eventos-de-cola"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "La mente del inversor",
+   "lede": "Exceso de confianza, juicios por apariencia, imitación y aversión a perder llevan a comprar caro y vender barato.",
+   "centralIdea": "Nuestras costumbres mentales cuestan más que nuestra ignorancia.",
+   "simple": [
+    "Corres a la tienda cuando subió el precio y huyes cuando hay rebaja."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Demasiada confianza",
+     "simple": "Quien más opera suele ganar menos.",
+     "lesson": "La acción da sensación de control.",
+     "life": "Antes de cambiar algo, escribe la razón y espera una semana."
+    },
+    {
+     "title": "Vender lo bueno, guardar lo malo",
+     "simple": "Cobramos la ganancia para sentirnos listos y aguantamos la pérdida para no admitirla.",
+     "lesson": "El precio de compra no le importa al futuro.",
+     "life": "Pregunta «¿lo compraría hoy?» para cada cosa."
+    },
+    {
+     "title": "Rebaño",
+     "simple": "Se entra tarde y se sale tarde.",
+     "lesson": "La compañía tranquiliza y no protege.",
+     "life": "Compara el rendimiento de un fondo con el que obtuvieron en promedio sus clientes, si se publica.",
+     "crossRef": "Es el efecto manada."
+    },
+    {
+     "title": "Reglas que ayudan",
+     "simple": "No compres por consejo de fiesta, desconfía de lo que nadie más puede tener, evita métodos infalibles y opera poco.",
+     "lesson": "Las reglas valen cuando la emoción manda.",
+     "life": "Copia esas cuatro en la carátula de tu libreta de dinero."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Una semana",
+     "text": "Antes de tocar."
+    },
+    {
+     "title": "¿Lo compraría hoy?",
+     "text": "Cada vez."
+    }
+   ],
+   "keyTerms": [
+    "exceso-de-confianza",
+    "aversion-a-la-perdida",
+    "costo-hundido",
+    "efecto-manada"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Ejercicios antes de caminar",
+   "lede": "Malkiel propone una preparación práctica. Lo seguro va primero, porque quien no tiene colchón vende en el peor momento.",
+   "centralIdea": "Antes de invertir hay que tener orden: fondo de emergencia, seguros, deudas caras fuera y metas con fecha.",
+   "simple": [
+    "Ponte los zapatos antes de correr."
+   ],
+   "rules": [
+    {
+     "label": "Orden",
+     "text": "Ahorrar, reserva, protección, impuestos y costos, y después el resto."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Empezar pronto",
+     "simple": "El tiempo multiplica más que el talento.",
+     "lesson": "Los primeros años valen el doble.",
+     "life": "Calcula con interés compuesto cuánto cambia empezar diez años antes con el mismo aporte."
+    },
+    {
+     "title": "Reserva",
+     "simple": "Varios meses de gastos en un lugar disponible.",
+     "lesson": "Su rendimiento es la tranquilidad.",
+     "life": "Suma tus gastos básicos y escribe cuántos meses cubres hoy."
+    },
+    {
+     "title": "Seguro",
+     "simple": "Cubre lo que no podrías pagar, no cada molestia.",
+     "lesson": "Mantén separados protección e inversión.",
+     "life": "Lista los tres golpes que te arruinarían y comprueba si están cubiertos."
+    },
+    {
+     "title": "Deuda cara",
+     "simple": "Pagar una tarjeta al 40 % es una ganancia segura del 40 %.",
+     "lesson": "Pocas inversiones lo igualan.",
+     "life": "Ordena tus deudas por tasa y dirige el dinero sobrante a la primera."
+    },
+    {
+     "title": "Costos e impuestos",
+     "simple": "Son lo más predecible de todo.",
+     "lesson": "Bájalos primero.",
+     "life": "Pregunta por cada producto cuánto cobra al año y al salir."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Zapatos",
+     "text": "Luego carrera."
+    },
+    {
+     "title": "La deuda cara",
+     "text": "Primero."
+    }
+   ],
+   "keyTerms": [
+    "interes-compuesto",
+    "margen-de-seguridad",
+    "valor-del-dinero-en-el-tiempo",
+    "riesgo-de-ruina"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Qué se puede esperar",
+   "lede": "A diez años se puede formar una idea aproximada. A diez meses domina el humor. Lo sensato es bajar expectativas cuando los precios son altos.",
+   "centralIdea": "El rendimiento futuro depende del precio de entrada, del crecimiento y del ánimo; solo los dos primeros se estiman algo.",
+   "simple": [
+    "Si pagas caro el árbol, la misma fruta te rinde menos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cuenta sencilla",
+     "simple": "Rendimiento por dividendo más crecimiento, y luego el cambio de humor.",
+     "lesson": "Separa hechos y esperanza.",
+     "life": "Haz la suma con cifras públicas de un índice y anota la fecha."
+    },
+    {
+     "title": "Épocas",
+     "simple": "Hubo décadas magníficas y otras perdidas.",
+     "lesson": "Tu suerte depende en parte de cuándo naciste.",
+     "life": "Compara dos periodos de diez años y pregunta qué precio tenía cada inicio."
+    },
+    {
+     "title": "Tramos y no punto",
+     "simple": "Una previsión útil trae un rango.",
+     "lesson": "El número exacto es un adorno.",
+     "life": "Escribe un caso malo, uno medio y uno bueno, y comprueba si tu plan resiste el malo."
+    },
+    {
+     "title": "No reaccionar de más",
+     "simple": "Precios altos no indican que la caída sea mañana.",
+     "lesson": "Ajusta expectativas y ahorro, no la vida entera.",
+     "life": "Si tu meta depende del caso bueno, aumenta el ahorro o el plazo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Caro hoy",
+     "text": "Menos mañana."
+    },
+    {
+     "title": "Tres casos",
+     "text": "Vive con el malo."
+    }
+   ],
+   "keyTerms": [
+    "regresion-a-la-media",
+    "sesgos-de-pronostico",
+    "vista-externa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Edad, plazo y capacidad",
+   "lede": "La edad importa porque el sueldo futuro es una especie de bono. Al acercarse el retiro queda menos tiempo y menos trabajo para reponerse.",
+   "centralIdea": "El reparto adecuado depende de cuándo necesitarás el dinero y de qué otros ingresos tienes.",
+   "simple": [
+    "No saltes de la cama alta con la rodilla vendada."
+   ],
+   "rules": [
+    {
+     "label": "Principios",
+     "text": "Riesgo y rendimiento van juntos; el riesgo depende del plazo; aportar regular ayuda; reequilibrar controla; distingue lo que toleras de lo que puedes soportar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Tolerar y poder",
+     "simple": "Puedes ser valiente y no tener margen, o temeroso y tener de sobra.",
+     "lesson": "Manda el menor de los dos.",
+     "life": "Contesta: si pierdo la mitad, ¿duermo? Y ¿como?"
+    },
+    {
+     "title": "Metas separadas",
+     "simple": "El dinero de la matrícula de septiembre no debe correr el riesgo del retiro.",
+     "lesson": "Cada meta con su plazo.",
+     "life": "Haz sobres con nombre, monto y fecha."
+    },
+    {
+     "title": "Reequilibrar",
+     "simple": "Volver a la proporción cada año frena el entusiasmo.",
+     "lesson": "Su fin es controlar riesgo, no adivinar.",
+     "life": "Practica en una hoja con dos activos inventados durante cinco años."
+    },
+    {
+     "title": "Cambio por etapas",
+     "simple": "Conforme se acerca la meta, menos variación.",
+     "lesson": "Hazlo gradual.",
+     "life": "Dibuja tu línea de vida con los gastos grandes que esperas y qué parte debe ser segura en cada punto. Para decidir cifras reales, consulta a un profesional registrado."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Duermo? ¿Como?",
+     "text": "Las dos."
+    },
+    {
+     "title": "Cada meta",
+     "text": "Su plazo."
+    }
+   ],
+   "keyTerms": [
+    "diversificacion",
+    "actitud-ante-el-riesgo",
+    "contabilidad-mental"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Tres maneras de pasear",
+   "lede": "Malkiel describe tres caminos: comprar el mercado entero, elegir uno mismo con reglas o contratar a quien elija. Defiende el primero como base y explica los riesgos de los otros.",
+   "centralIdea": "Para la mayoría, un fondo amplio y barato mantenido muchos años es difícil de mejorar.",
+   "simple": [
+    "Si no sabes qué caballo ganará, compra un pedazo del hipódromo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Índice",
+     "simple": "Ahorra comisiones, impuestos y decisiones. Te da el promedio antes de costos, que supera a la mayoría después de costos.",
+     "lesson": "Lo aburrido es la virtud.",
+     "life": "Aprende a distinguir índice amplio de índice estrecho leyendo de qué se compone."
+    },
+    {
+     "title": "Elegir por tu cuenta",
+     "simple": "Pide crecimiento sostenido, precio razonable, una historia que otros puedan creer y pocos cambios.",
+     "lesson": "Si lo haces, que sea sobre una base segura.",
+     "life": "Practica con dinero ficticio y mide frente al índice durante dos años."
+    },
+    {
+     "title": "Contratar",
+     "simple": "Exige que cueste poco y pregunta por conflictos.",
+     "lesson": "Pagas seguro por algo incierto.",
+     "life": "Pide el costo total en dinero y no solo en porcentaje."
+    },
+    {
+     "title": "Novedades",
+     "simple": "Productos con nombre técnico prometen superar al índice con una regla. A veces solo asumen otro riesgo.",
+     "lesson": "Pregunta de dónde sale la ganancia extra.",
+     "life": "Si la respuesta tarda más de un minuto, espera."
+    },
+    {
+     "title": "Paciencia",
+     "simple": "El plan sencillo falla sobre todo por abandonarlo.",
+     "lesson": "Permanecer es la habilidad.",
+     "life": "Escribe el nombre de quien te recordará el plan en la próxima caída."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "El hipódromo",
+     "text": "No el caballo."
+    },
+    {
+     "title": "Quédate",
+     "text": "Es lo difícil."
+    }
+   ],
+   "keyTerms": [
+    "fondo-indexado",
+    "diversificacion",
+    "mercado-eficiente",
+    "costo-de-oportunidad"
+   ],
+   "exercises": []
+  }
+ ]
+}

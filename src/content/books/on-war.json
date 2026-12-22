@@ -1,0 +1,761 @@
+{
+ "slug": "on-war",
+ "title": "On War",
+ "titleEs": "De la guerra",
+ "author": "Carl von Clausewitz",
+ "year": 1832,
+ "level": 15,
+ "order": 87,
+ "sourceNote": "Escrito siguiendo el índice de la edición inglesa de dominio público (traducción de J. J. Graham) y las ideas conocidas de la obra; no se cotejó página por página.",
+ "intro": "Clausewitz quiso entender qué es la guerra y no dar recetas. Dejó una obra sin terminar que explica su lazo con la política, el peso del azar y del miedo, y por qué los planes se rompen.",
+ "whyItMatters": "Es una lección sobre actuar con información mala, contra alguien que piensa y con gente cansada. Sirve para entender conflictos y también para desconfiar de quien promete control total.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Qué es la guerra",
+   "lede": "Empieza con la imagen de un duelo a gran escala. En ese concepto puro nada frena la escalada: cada parte teme quedarse corta. La guerra real, en cambio, tiene freno.",
+   "centralIdea": "Es un acto de fuerza para obligar a otro a cumplir nuestra voluntad.",
+   "simple": [
+    "Dos luchadores se agarran. Cada uno quiere que el otro diga «me rindo»."
+   ],
+   "rules": [
+    {
+     "label": "Tres partes",
+     "text": "Medio: la fuerza. Meta inmediata: dejar al otro sin defensa. Fin: que acepte nuestra voluntad."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Escalada",
+     "simple": "Uno sube, el otro responde y el primero vuelve a subir. En teoría no hay límite.",
+     "lesson": "La acción recíproca empuja más que la intención.",
+     "life": "En una discusión que crece, identifica quién respondió a qué y ofrece una pausa conjunta."
+    },
+    {
+     "title": "Por qué se frena",
+     "simple": "No es un acto aislado ni un solo golpe, y su resultado nunca es definitivo. Hay tiempo, dudas y vida después.",
+     "lesson": "Lo real modera lo abstracto.",
+     "life": "Pregunta qué parte de tu miedo viene del caso y cuál de la peor posibilidad imaginada."
+    },
+    {
+     "title": "Azar",
+     "simple": "De todas las actividades, se parece a un juego de cartas.",
+     "lesson": "Ningún cálculo elimina la suerte.",
+     "life": "Añade a tu plan una reserva para lo que no puedes nombrar."
+    },
+    {
+     "title": "Fuerza y voluntad",
+     "simple": "La resistencia es producto de medios y ánimo. Uno se cuenta; el otro se estima.",
+     "lesson": "Un rival pobre y decidido puede superar al rico que duda.",
+     "life": "Calcula ambos lados: recursos y cuánto le importa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué quiero que acepte?",
+     "text": "Ese es el fin."
+    },
+    {
+     "title": "Medios por ganas",
+     "text": "Multiplica."
+    }
+   ],
+   "keyTerms": [
+    "guerra-absoluta-y-real",
+    "escalada-gradual",
+    "agotamiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Política y fines",
+   "lede": "No es un permiso para pelear, es una correa. El fin político da origen a la guerra, mide el esfuerzo y debe acompañarla hasta el final.",
+   "centralIdea": "La guerra es la continuación de la política con otros medios.",
+   "simple": [
+    "No sales a correr porque te gusten los zapatos. Vas a algún sitio."
+   ],
+   "rules": [
+    {
+     "label": "Trinidad",
+     "text": "Pasión, sobre todo en el pueblo. Azar, sobre todo en mando y ejército. Razón, sobre todo en el gobierno. Ninguna puede faltar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Medir el esfuerzo",
+     "simple": "Cuánto vale el fin dice cuánto sacrificio aceptar y por cuánto tiempo. Si el costo lo supera, hay que renunciar.",
+     "lesson": "Lo ya gastado no aumenta el valor de la meta.",
+     "life": "Escribe hoy el precio máximo de tu conflicto y quién revisará si se pasó."
+    },
+    {
+     "title": "La primera pregunta",
+     "simple": "Antes de empezar hay que saber qué clase de guerra es, sin confundirla ni querer convertirla en otra.",
+     "lesson": "Casi todos los errores nacen aquí.",
+     "life": "Define en una frase si buscas ganar, proteger, retrasar o negociar."
+    },
+    {
+     "title": "Muchos caminos a la paz",
+     "simple": "Destruir la fuerza del otro no es el único: se puede ocupar, cansar, aislar o mostrar que ganar es improbable o caro.",
+     "lesson": "Elige el camino por el fin.",
+     "life": "Lista cuatro maneras de que la otra parte prefiera un acuerdo."
+    },
+    {
+     "title": "Equilibrio de los tres",
+     "simple": "Solo pasión enloquece, solo cálculo no moviliza y solo azar es temeridad.",
+     "lesson": "Mira cuál domina.",
+     "life": "En tu crisis puntúa ánimo, suerte y razón, y refuerza la más baja."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué fin?",
+     "text": "Y mide."
+    },
+    {
+     "title": "¿Qué clase de conflicto?",
+     "text": "Primero."
+    }
+   ],
+   "keyTerms": [
+    "trinidad-de-clausewitz",
+    "costo-hundido",
+    "guerra-limitada",
+    "salida-negociada"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El genio y el carácter",
+   "lede": "Genio no es para él un don misterioso, sino una mezcla de inteligencia y temperamento. Dos rasgos destacan: ver pronto lo verdadero y decidir aun con dudas.",
+   "centralIdea": "Mandar en la incertidumbre exige mirada clara y valor para sostenerla.",
+   "simple": [
+    "En el humo, alguien dice «por aquí» y no se detiene a cada paso."
+   ],
+   "rules": [
+    {
+     "label": "Dos virtudes",
+     "text": "Golpe de vista: una luz interior en la oscuridad. Resolución: valor para seguirla."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Golpe de vista",
+     "simple": "Nace de experiencia y reflexión. Permite actuar cuando no hay tiempo para demostrar.",
+     "lesson": "Se prepara mucho antes.",
+     "life": "Practica con casos: decide en dos minutos y compara luego con el análisis.",
+     "crossRef": "Es el reconocimiento que describe Klein."
+    },
+    {
+     "title": "Resolución",
+     "simple": "No es no dudar, es no quedar preso de la duda.",
+     "lesson": "Pensar mejor puede volver más lento si falta carácter.",
+     "life": "Fija la hora en que decidirás aunque falten datos."
+    },
+    {
+     "title": "Fortaleza",
+     "simple": "El jefe carga con el cansancio de todos cuando los demás flaquean.",
+     "lesson": "Su calma sostiene.",
+     "life": "En la próxima crisis habla más despacio y di qué se hará en la hora siguiente."
+    },
+    {
+     "title": "Carácter y terquedad",
+     "simple": "Mantener una convicción es carácter; rechazar mejores razones por orgullo es terquedad.",
+     "lesson": "La regla: ante la duda, mantén la primera opinión hasta que una convicción clara la cambie.",
+     "life": "Escribe qué hecho te haría cambiar. Si no hay ninguno, es terquedad."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Luz y valor",
+     "text": "Las dos."
+    },
+    {
+     "title": "¿Qué me cambiaría?",
+     "text": "Dilo."
+    }
+   ],
+   "keyTerms": [
+    "golpe-de-vista",
+    "decision-por-reconocimiento",
+    "humildad-intelectual",
+    "intuicion-experta"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Peligro, cansancio, niebla y fricción",
+   "lede": "La fricción separa la guerra del papel de la guerra real. Miles de cosas pequeñas se juntan: lluvia, orden mal leída, enfermo, miedo. No se puede eliminar.",
+   "centralIdea": "Todo en la guerra es simple, pero lo más simple es difícil.",
+   "simple": [
+    "Caminar es fácil. Camina ahora dentro del agua."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Peligro",
+     "simple": "Quien no lo ha vivido imagina claridad donde habrá confusión.",
+     "lesson": "El juicio cambia bajo miedo.",
+     "life": "Ensaya las decisiones difíciles con ruido, prisa y datos incompletos."
+    },
+    {
+     "title": "Esfuerzo físico",
+     "simple": "El cansancio debilita la razón antes de que se note.",
+     "lesson": "Mide fuerzas antes de pedir ingenio.",
+     "life": "Prohíbe decisiones irreversibles tras una jornada de doce horas."
+    },
+    {
+     "title": "Información",
+     "simple": "Muchas noticias son contradictorias, más son falsas y casi todas dudosas. El miedo aumenta lo malo.",
+     "lesson": "La primera alarma suele exagerar.",
+     "life": "Pide a cada informe: quién lo vio, cuándo y qué supone."
+    },
+    {
+     "title": "Aceite",
+     "simple": "Entrenamiento, costumbre y experiencia suavizan el roce.",
+     "lesson": "No esperes que la práctica nazca en la crisis.",
+     "life": "Haz un simulacro trimestral y anota tres roces para quitar."
+    },
+    {
+     "title": "Planea para el roce",
+     "simple": "Un plan ajustado al minuto se rompe por el primer retraso.",
+     "lesson": "Holgura, sencillez y reserva.",
+     "life": "Quita un paso de tu plan y añade 20 % de tiempo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "No regañes al roce",
+     "text": "Si algo simple falla, busca los obstáculos antes que la culpa. La gente ocultará problemas si nombrarlos se castiga."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Dentro del agua",
+     "text": "Así es."
+    },
+    {
+     "title": "¿Quién lo vio?",
+     "text": "Y cuándo."
+    }
+   ],
+   "keyTerms": [
+    "friccion",
+    "niebla-de-la-guerra",
+    "falacia-de-la-planificacion",
+    "analisis-de-incidentes-sin-culpa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Para qué sirve la teoría",
+   "lede": "Quienes buscaban leyes exactas dejaban fuera el ánimo, la respuesta del rival y la incertidumbre. Clausewitz propone estudiar para entender, y dejar los libros en casa al actuar.",
+   "centralIdea": "La teoría educa el juicio; no manda en el campo.",
+   "simple": [
+    "El maestro te enseña a caminar y no te lleva de la mano toda la vida."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "No es arte ni ciencia pura",
+     "simple": "Se parece más al comercio y a la política: choque de intereses entre personas vivas.",
+     "lesson": "El objeto responde.",
+     "life": "Pregunta en cada regla qué hará el otro al conocerla."
+    },
+    {
+     "title": "Estudio crítico",
+     "simple": "Tres pasos: averiguar qué pasó, unir efectos con causas y juzgar los medios comparando alternativas.",
+     "lesson": "Juzgar sin proponer otro camino es fácil.",
+     "life": "Al criticar una decisión escribe qué habrías hecho con lo que se sabía entonces."
+    },
+    {
+     "title": "No juzgar por el resultado",
+     "simple": "El éxito no prueba que se decidiera bien, aunque a veces revela algo que no vimos.",
+     "lesson": "Separa decisión y suerte.",
+     "life": "Revisa un acierto tuyo buscando riesgo afortunado."
+    },
+    {
+     "title": "Rutinas",
+     "simple": "El método fijo ayuda en lo repetido y en los niveles bajos. Arriba, donde cada caso es único, estorba.",
+     "lesson": "A más altura, más juicio.",
+     "life": "Clasifica tus protocolos: cuáles seguir siempre y cuáles son guía."
+    },
+    {
+     "title": "Lenguaje",
+     "simple": "La jerga sirve muchas veces para esconder vacío.",
+     "lesson": "Escribe para que un oficial cansado entienda.",
+     "life": "Reescribe un párrafo técnico sin términos especiales."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Entender",
+     "text": "No obedecer al libro."
+    },
+    {
+     "title": "¿Qué habrías hecho?",
+     "text": "Con aquello."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-resultado",
+    "reglas-y-estandares",
+    "contrafactual",
+    "rendicion-de-cuentas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Estrategia: fuerza donde decide",
+   "lede": "La mejor estrategia es ser muy fuerte: primero en general y después en el punto decisivo. Las fuerzas morales pesan tanto como las físicas.",
+   "centralIdea": "Tácticas usan tropas para vencer combates; la estrategia usa combates para el fin de la guerra.",
+   "simple": [
+    "El mango es de madera. El filo es el ánimo."
+   ],
+   "rules": [
+    {
+     "label": "Regla",
+     "text": "Concentra fuerzas en el punto decisivo. No dejes ninguna sin tarea."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Superioridad relativa",
+     "simple": "No siempre puedes tener más en total. Puedes tener más donde se decide.",
+     "lesson": "Elegir es dejar débil otra parte.",
+     "life": "Nombra el único punto donde tu proyecto se gana y mueve allí a tu mejor persona."
+    },
+    {
+     "title": "Moral",
+     "simple": "Talento del jefe, virtud del ejército y sentimiento del pueblo.",
+     "lesson": "No aparecen en la hoja y cambian el resultado.",
+     "life": "Añade a tu informe mensual una línea honesta sobre ánimo."
+    },
+    {
+     "title": "Audacia y constancia",
+     "simple": "La audacia pensada vale más que la prudencia temerosa; cuanto más arriba, más debe acompañarla la reflexión. Y sin perseverancia, cada noticia te mueve.",
+     "lesson": "Atrévete y sostén.",
+     "life": "Fija cuánto durará tu apuesta antes de revisarla."
+    },
+    {
+     "title": "Sorpresa y engaño",
+     "simple": "Tentadores y raros en gran escala. Preparar mucho reduce el secreto.",
+     "lesson": "No construyas el plan sobre ellos.",
+     "life": "Trátalos como premio y no como base."
+    },
+    {
+     "title": "Economía",
+     "simple": "Una fuerza sin tarea es una fuerza perdida; peor que usarla mal.",
+     "lesson": "Revisa quién espera.",
+     "life": "Pregunta cada semana qué equipo está detenido y por qué."
+    },
+    {
+     "title": "Pausas",
+     "simple": "Los dos bandos se detienen por miedo, mala información o ventaja de la defensa.",
+     "lesson": "La quietud no significa paz.",
+     "life": "Usa la pausa para reponer y preguntar qué hace el otro."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Dónde se decide?",
+     "text": "Ahí."
+    },
+    {
+     "title": "¿Quién espera?",
+     "text": "Dale tarea."
+    }
+   ],
+   "keyTerms": [
+    "concentracion-estrategica",
+    "coherencia-estrategica",
+    "objetivo-estrategico",
+    "ventaja-de-posicion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "El combate y la victoria",
+   "lede": "Desde aquí la obra pasa al choque y a sus consecuencias. El combate es el medio propio de la guerra, incluso cuando solo se amenaza con él: como el pago en efectivo en el comercio a crédito.",
+   "centralIdea": "Una victoria vale por lo que rompe en el ánimo del otro y por lo que haces después.",
+   "simple": [
+    "Ganaste el partido. Si no recoges el balón, siguen jugando."
+   ],
+   "rules": [
+    {
+     "label": "Tres señales",
+     "text": "Más pérdida física, más pérdida de ánimo y abandono de la intención."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Reserva",
+     "simple": "El combate es lento desgaste y se decide tarde. Quien conserva fuerzas frescas tiene la última palabra.",
+     "lesson": "No gastes todo al principio.",
+     "life": "En una negociación larga guarda una concesión y energía para la última hora."
+    },
+    {
+     "title": "Punto de no retorno",
+     "simple": "Hay un momento en que ya no conviene seguir. Pasarlo por orgullo convierte derrota en desastre.",
+     "lesson": "Retirarse a tiempo conserva el futuro.",
+     "life": "Define antes la señal de retirada y quién la dirá."
+    },
+    {
+     "title": "Aprovechar",
+     "simple": "La persecución da más frutos que el choque, y es cuando todos quieren descansar.",
+     "lesson": "El éxito se cobra.",
+     "life": "Tras un logro reserva la semana siguiente para firmar, comunicar y cerrar."
+    },
+    {
+     "title": "Retirada ordenada",
+     "simple": "Ceder poco a poco, mostrando firmeza, evita el derrumbe.",
+     "lesson": "La forma de perder importa.",
+     "life": "Si cierras un proyecto, conserva equipo, datos y crédito."
+    },
+    {
+     "title": "La amenaza también cuenta",
+     "simple": "Un combate posible que el otro evita tiene efectos reales.",
+     "lesson": "La capacidad creíble trabaja sin usarse.",
+     "life": "Pregunta qué hace tu rival solo porque sabe que podrías responder."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Última reserva",
+     "text": "Decide."
+    },
+    {
+     "title": "Cobra la victoria",
+     "text": "Ya."
+    }
+   ],
+   "keyTerms": [
+    "valor-de-opcion",
+    "amenaza",
+    "credibilidad",
+    "salida-negociada"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Defensa",
+   "lede": "Conservar es más fácil que ganar. El defensor espera, conoce el terreno y aprovecha el error. Pero defender no es quedarse quieto: es un escudo hecho de buenos golpes.",
+   "centralIdea": "La defensa es la forma más fuerte con fin negativo; el ataque, la más débil con fin positivo.",
+   "simple": [
+    "El que está en su casa conoce dónde cruje el piso."
+   ],
+   "rules": [
+    {
+     "label": "Dos momentos",
+     "text": "Esperar y devolver el golpe. Sin el segundo no hay defensa completa."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ventaja del tiempo",
+     "simple": "Todo lo que no ocurre favorece a quien quiere conservar.",
+     "lesson": "El atacante tiene prisa.",
+     "life": "Pregunta en tu conflicto a quién ayuda que no pase nada."
+    },
+    {
+     "title": "La espada brillante",
+     "simple": "El paso al contraataque es el momento más vivo de la defensa.",
+     "lesson": "Prepáralo desde el inicio.",
+     "life": "Decide qué harás exactamente cuando la presión del otro afloje."
+    },
+    {
+     "title": "Usarla mientras seas débil",
+     "simple": "Es preferible defender hasta tener fuerza para un fin positivo.",
+     "lesson": "Sin fin positivo se vuelve parálisis.",
+     "life": "Pon una condición y una fecha para pasar a la iniciativa."
+    },
+    {
+     "title": "Retroceder hacia dentro",
+     "simple": "Ceder espacio estira al atacante y agota sus suministros.",
+     "lesson": "Se paga con territorio y con ánimo.",
+     "life": "Mira qué puedes ceder sin romper la confianza de los tuyos."
+    },
+    {
+     "title": "No defenderlo todo",
+     "simple": "Un cordón fino es débil en cada punto.",
+     "lesson": "Elige qué proteger.",
+     "life": "Ordena tus activos y admite por escrito cuál quedará menos cubierto."
+    },
+    {
+     "title": "Pueblo en armas",
+     "simple": "La población dispersa hostiga y no debe chocar con el grueso.",
+     "lesson": "Es como humedad que gasta.",
+     "life": "En un movimiento amplio, reparte acciones pequeñas y evita la confrontación única."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Escudo que golpea",
+     "text": "No muro."
+    },
+    {
+     "title": "¿A quién ayuda esperar?",
+     "text": "Mira."
+    }
+   ],
+   "keyTerms": [
+    "costo-de-esperar",
+    "ventaja-de-posicion",
+    "guerra-de-desgaste"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Ataque y punto culminante",
+   "lede": "Avanzar exige guardar lo tomado, alargar suministros y perder gente. A veces el otro se derrumba antes. Si no, llega el giro, y la reacción suele ser más dura que el golpe.",
+   "centralIdea": "Casi todo ataque se debilita al avanzar; hay que parar antes de cruzar su punto culminante.",
+   "simple": [
+    "Estiras la goma. Un poco más. ¡Zas!"
+   ],
+   "rules": [
+    {
+     "label": "Cuenta",
+     "text": "Lo que gana el atacante contra lo que pierde a cada paso. Donde se cruzan, detente y defiende."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Causas del debilitamiento",
+     "simple": "Ocupación, distancia, enfermedad, cansancio y aliados del otro que despiertan.",
+     "lesson": "El éxito trae su carga.",
+     "life": "Lista qué costos fijos añade cada nuevo cliente, sede o país."
+    },
+    {
+     "title": "Adivinar el punto",
+     "simple": "No se ve con certeza; se siente con juicio. Por miedo muchos se quedan cortos y por entusiasmo otros se pasan.",
+     "lesson": "Define señales.",
+     "life": "Elige tres: por ejemplo, retrasos, rotación y quejas. Si dos suben, consolida."
+    },
+    {
+     "title": "Seguir por inercia",
+     "simple": "Quien sube arrastra el impulso más allá de lo sensato.",
+     "lesson": "La buena racha no es argumento.",
+     "life": "Tras tres éxitos seguidos haz una revisión con alguien que no participó."
+    },
+    {
+     "title": "Excepción",
+     "simple": "Si vencer al otro del todo está al alcance, parar puede salvarlo.",
+     "lesson": "El cálculo depende del fin.",
+     "life": "Pregunta si un paso más termina el asunto o solo lo alarga."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Se cruza ya?",
+     "text": "Consolida."
+    },
+    {
+     "title": "Tres éxitos",
+     "text": "Revisa."
+    }
+   ],
+   "keyTerms": [
+    "punto-culminante",
+    "arrogancia-del-poder",
+    "crecimiento-sano",
+    "cable-trampa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Centro de gravedad",
+   "lede": "Puede ser un ejército, una capital, una alianza o la opinión. No es un punto débil cualquiera: es el centro que mantiene unido al contrario.",
+   "centralIdea": "Busca aquello de lo que depende todo lo demás, y dirige allí el esfuerzo.",
+   "simple": [
+    "No tires de cada rama. Mira el tronco."
+   ],
+   "rules": [
+    {
+     "label": "Dos principios",
+     "text": "Reducir a pocos centros, si se puede a uno. Actuar con rapidez y sin desvíos innecesarios."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Encontrarlo",
+     "simple": "Pregunta qué sostiene la voluntad y la capacidad del otro. En coaliciones suele estar en el interés que las une.",
+     "lesson": "Cambia de un caso a otro.",
+     "life": "Dibuja qué depende de qué en tu problema y rodea el nodo con más flechas."
+    },
+    {
+     "title": "Resistir lo secundario",
+     "simple": "Las conquistas laterales consuelan y consumen.",
+     "lesson": "Solo valen si el beneficio es grande y no ponen en peligro lo principal.",
+     "life": "Suspende un frente que no toque el centro."
+    },
+    {
+     "title": "Cuida el tuyo",
+     "simple": "También tienes uno: una persona clave, una licencia, la confianza.",
+     "lesson": "Protégelo antes de atacar.",
+     "life": "Nombra el tuyo y qué harías si se perdiera mañana."
+    },
+    {
+     "title": "Límite del concepto",
+     "simple": "No siempre existe un solo centro, y creer que sí puede engañar.",
+     "lesson": "Es una lente.",
+     "life": "Si después de una hora no lo encuentras, trata el problema como varios."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿De qué depende todo?",
+     "text": "Ahí."
+    },
+    {
+     "title": "¿Y el mío?",
+     "text": "Cuídalo."
+    }
+   ],
+   "keyTerms": [
+    "centro-de-gravedad",
+    "concentracion-estrategica",
+    "factor-limitante",
+    "pensamiento-sistemico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Fines limitados",
+   "lede": "Muchas guerras reales no buscan aplastar. Se ocupa una parte para negociar o se resiste hasta que el otro se canse. Requieren tanta claridad como las totales.",
+   "centralIdea": "Si no puedes o no necesitas derribar al contrario, busca un fin limitado y ajusta el esfuerzo.",
+   "simple": [
+    "No quieres quitarle la casa. Quieres que baje la música."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ataque limitado",
+     "simple": "Tomar algo mejora tu mesa y te obliga a guardarlo.",
+     "lesson": "Pregunta si lo podrás conservar.",
+     "life": "Antes de ganar una concesión, calcula qué cuesta mantenerla."
+    },
+    {
+     "title": "Defensa que espera",
+     "simple": "Busca mejorar con el tiempo o que cambie la situación política.",
+     "lesson": "Esperar necesita una razón.",
+     "life": "Escribe qué crees que cambiará y cuándo."
+    },
+    {
+     "title": "Alianzas tibias",
+     "simple": "Cada aliado aporta poco y mira su interés.",
+     "lesson": "No planees como si fueran tú.",
+     "life": "Pide a cada socio un compromiso concreto y verificable."
+    },
+    {
+     "title": "Mando político",
+     "simple": "No hay consejo puramente militar para un fin político. La política debe pedir solo lo que el instrumento puede dar.",
+     "lesson": "Ambos lados tienen que conocerse.",
+     "life": "Junta a quien decide y a quien ejecuta antes de aprobar el alcance."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Bajar la música?",
+     "text": "No tomes la casa."
+    },
+    {
+     "title": "¿Podré guardarlo?",
+     "text": "Pregunta."
+    }
+   ],
+   "keyTerms": [
+    "guerra-limitada",
+    "alianza-estrategica",
+    "salida-negociada",
+    "compromiso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Plan de guerra y lectura prudente",
+   "lede": "El plan reúne todo: fin político, clase de guerra, centro del contrario, esfuerzo, límites y paz. Y como la obra quedó sin acabar, conviene leerla como pensamiento vivo.",
+   "centralIdea": "No se debe dar el primer paso sin pensar en el último.",
+   "simple": [
+    "Antes de abrir la puerta, mira cómo la cerrarás."
+   ],
+   "rules": [
+    {
+     "label": "Plan",
+     "text": "Fin, medida, centro, esfuerzo principal, frentes menores, reserva, señal de alto y acuerdo deseado."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Del fin al inicio",
+     "simple": "Dibuja la paz y vuelve hacia atrás.",
+     "lesson": "El primer paso debe servir al último.",
+     "life": "Escribe el comunicado del día del acuerdo y deduce qué hace falta antes."
+    },
+    {
+     "title": "Uno manda",
+     "simple": "El esfuerzo principal necesita una dirección clara; lo demás la apoya.",
+     "lesson": "Repartir por igual evita peleas internas y pierde fuera.",
+     "life": "Marca en tu plan cuál frente cede si faltan recursos."
+    },
+    {
+     "title": "No leer a medias",
+     "simple": "Se le ha usado para justificar la violencia total. Él describió ese extremo para explicar por qué la realidad lo limita.",
+     "lesson": "Una frase sola traiciona al autor.",
+     "life": "Cuando alguien cite la frase de la política, pregunta qué limita, no solo qué permite."
+    },
+    {
+     "title": "Lo que falta",
+     "simple": "Habla poco de economía, mar, derecho y sufrimiento civil.",
+     "lesson": "Complétalo con otros.",
+     "life": "Añade a tu análisis quién paga sin haber elegido y qué normas protegen.",
+     "crossRef": "Mira Ostrom, Axelrod y Diplomacy."
+    },
+    {
+     "title": "Fuera de la guerra",
+     "simple": "En una empresa no hay enemigo al que obligar, y convertir personas en enemigos hace daño. Sí viajan la fricción, la reserva y el juicio.",
+     "lesson": "Traslada ideas y no hostilidad.",
+     "life": "Elige una para esta semana."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "El último paso",
+     "text": "Antes del primero."
+    },
+    {
+     "title": "¿Qué limita?",
+     "text": "La política."
+    }
+   ],
+   "keyTerms": [
+    "trabajar-hacia-atras",
+    "guerra-absoluta-y-real",
+    "friccion",
+    "centro-de-gravedad"
+   ],
+   "exercises": []
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "slug": "financial-intelligence",
+ "title": "Financial Intelligence",
+ "titleEs": "Inteligencia financiera",
+ "author": "Karen Berman y Joe Knight",
+ "year": 2006,
+ "level": 12,
+ "order": 51,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Las cuentas de una empresa contienen reglas y también juicios. El libro enseña a leer el estado de resultados, el balance y el flujo de efectivo, a usar razones financieras y a evaluar inversiones.",
+ "whyItMatters": "Quien no entiende los números depende de quien se los cuenta. Leerlos te permite proponer, defender y decidir con el lenguaje de la dirección.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "El arte dentro de las finanzas",
+   "lede": "Entender dónde está el juicio te permite hacer mejores preguntas. No significa que haya trampa.",
+   "centralIdea": "Los números financieros no son puros hechos: contienen estimaciones y criterios.",
+   "simple": [
+    "Dos personas honestas pueden tasar la misma casa en precios distintos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Reglas, supuestos y estimaciones",
+     "simple": "Cuándo cuenta una venta o cuánto dura una máquina son decisiones.",
+     "lesson": "Pregunta por el supuesto.",
+     "life": "Ante una cifra que te sorprenda, pregunta: «¿Qué criterio usamos aquí y cambió este año?»."
+    },
+    {
+     "title": "Tres estados, una historia",
+     "simple": "Resultados muestra si ganas; balance, qué tienes y debes; efectivo, si entra dinero.",
+     "lesson": "Míralos juntos.",
+     "life": "Busca las cuentas públicas de una empresa y anota esos tres datos."
+    },
+    {
+     "title": "Inteligencia de todos",
+     "simple": "Cuando el equipo entiende los números, decide mejor sin esperar órdenes.",
+     "lesson": "Comparte y explica.",
+     "life": "Elige una cifra que tu equipo pueda mover y revísenla cada mes."
+    },
+    {
+     "title": "Sesgo no es fraude",
+     "simple": "Elegir una vida útil de cinco u ocho años puede ser honesto en ambos casos. Lo importante es saber que cambia la ganancia.",
+     "lesson": "Pregunta por el criterio.",
+     "life": "Pide al área financiera las tres estimaciones que más mueven el resultado del mes."
+    },
+    {
+     "title": "Preguntar no es ignorancia",
+     "simple": "Muchos gerentes asienten sin entender. Quien pregunta «¿qué incluye esta línea?» suele ayudar a otros cinco.",
+     "lesson": "La duda dicha cuesta menos.",
+     "life": "Lleva a la próxima reunión una sola pregunta sobre una cifra."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué supuesto hay?",
+     "text": "Tu primera pregunta."
+    },
+    {
+     "title": "Gana, tiene, cobra",
+     "text": "Tres preguntas distintas."
+    }
+   ],
+   "keyTerms": [
+    "devengo",
+    "estructura-del-sistema"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "El estado de resultados",
+   "lede": "Se lee de arriba abajo: ventas, costos directos, gastos y ganancia. El principio es emparejar cada costo con la venta que ayudó a lograr.",
+   "centralIdea": "Compara ingresos con los costos que los produjeron; la ganancia es un cálculo, no dinero en caja.",
+   "simple": [
+    "Vendes un pastel a crédito. Ya ganaste, según la hoja. En el bolsillo aún no hay nada."
+   ],
+   "rules": [
+    {
+     "label": "Tres ganancias",
+     "text": "Bruta: ventas menos costo de lo vendido. Operativa: menos gastos de operar. Neta: menos intereses e impuestos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cuándo hay ingreso",
+     "simple": "Se registra cuando se entrega lo prometido, no cuando se cobra ni cuando se firma.",
+     "lesson": "Una venta anunciada puede no contar.",
+     "life": "Pregunta cómo se registran los contratos de varios meses en tu empresa."
+    },
+    {
+     "title": "Costo o gasto",
+     "simple": "Lo directo de producir va arriba; lo de sostener el negocio, abajo. La frontera es criterio y cambia el margen bruto.",
+     "lesson": "Compara con la misma definición.",
+     "life": "Averigua en qué grupo está tu área."
+    },
+    {
+     "title": "Depreciación",
+     "simple": "Una compra grande se reparte en los años que se usa. No sale dinero cada año aunque aparezca gasto.",
+     "lesson": "Duración supuesta, ganancia supuesta.",
+     "life": "Calcula cuánto cambia el gasto anual si un equipo de 10 000 dura cinco años o diez."
+    },
+    {
+     "title": "Tres ganancias",
+     "simple": "Bruta: ventas menos costo directo. Operativa: menos los gastos de funcionar. Neta: después de intereses e impuestos.",
+     "lesson": "Cada una señala un lugar distinto.",
+     "life": "Con ventas de 100, costo directo de 60 y gastos de 25, quedan 40 y 15. Haz lo mismo con tu área."
+    },
+    {
+     "title": "Descuento con cuenta",
+     "simple": "Con margen bruto de 40 %, bajar el precio 10 % deja 30 por cada 90. Para ganar lo mismo hay que vender un tercio más.",
+     "lesson": "Un descuento pequeño come mucha ganancia.",
+     "life": "Calcula cuántas unidades extra necesitas antes de ofrecerlo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Ganancia no es caja",
+     "text": "Repítelo."
+    },
+    {
+     "title": "Bruta, operativa, neta",
+     "text": "De arriba abajo."
+    }
+   ],
+   "keyTerms": [
+    "devengo",
+    "costo-marginal"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El balance",
+   "lede": "Siempre cuadra porque cada cosa que tienes se pagó con deuda o con dinero propio.",
+   "centralIdea": "Muestra en un día concreto lo que la empresa tiene, lo que debe y lo que pertenece a los dueños.",
+   "simple": [
+    "Tu casa vale 100, debes 60 y 40 son tuyos."
+   ],
+   "rules": [
+    {
+     "label": "La igualdad",
+     "text": "Activos = pasivos + patrimonio."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Lado de lo que tienes",
+     "simple": "Efectivo, cobros pendientes, inventario, equipos e intangibles. Muchos se registran por costo y no por valor actual.",
+     "lesson": "El libro no dice todo lo que vale.",
+     "life": "Pregunta qué activo importante no aparece, como el conocimiento de la gente."
+    },
+    {
+     "title": "Lado de cómo se pagó",
+     "simple": "Deuda corta, deuda larga y patrimonio con ganancias acumuladas.",
+     "lesson": "Mira el plazo.",
+     "life": "Compara lo que se debe este año con lo que se puede convertir en dinero este año."
+    },
+    {
+     "title": "Unión con resultados",
+     "simple": "La ganancia que no se reparte aumenta el patrimonio.",
+     "lesson": "Un estado alimenta al otro.",
+     "life": "Sigue una venta a crédito: sube ingreso, sube ganancia y sube la cuenta por cobrar."
+    },
+    {
+     "title": "Siempre cuadra",
+     "simple": "Lo que tienes es igual a lo que debes más lo de los dueños. Si pides 1.000 prestados, suben a la vez la caja y la deuda.",
+     "lesson": "Cada operación tiene dos lados.",
+     "life": "Anota los dos lados de una compra a crédito y de un cobro."
+    },
+    {
+     "title": "Lo que no aparece",
+     "simple": "La reputación creada en casa y el saber del equipo casi nunca figuran.",
+     "lesson": "El balance no es el valor total.",
+     "life": "Escribe los tres activos más importantes de tu área que nadie ha contabilizado."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Foto, no película",
+     "text": "Es un día."
+    },
+    {
+     "title": "Tengo = debo + es mío",
+     "text": "Siempre."
+    }
+   ],
+   "keyTerms": [
+    "stock-y-flujo",
+    "apalancamiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "El efectivo manda",
+   "lede": "El flujo de efectivo es más difícil de adornar y muestra si el negocio se sostiene.",
+   "centralIdea": "Una empresa rentable puede quebrar si no cobra a tiempo.",
+   "simple": [
+    "Con muchas facturas y la nevera vacía no se cena."
+   ],
+   "rules": [
+    {
+     "label": "Tres flujos",
+     "text": "De operar, de invertir y de financiarse. Se espera que el primero sea positivo en un negocio maduro."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ganancia sin caja",
+     "simple": "Crecer obliga a pagar inventario y sueldos antes de cobrar.",
+     "lesson": "El crecimiento consume dinero.",
+     "life": "Dibuja los días entre pagar a tu proveedor y cobrar a tu cliente."
+    },
+    {
+     "title": "Caja sin ganancia",
+     "simple": "Cobrar por adelantado o vender un activo llena la caja y puede ocultar pérdidas.",
+     "lesson": "Mira de dónde viene.",
+     "life": "Pregunta qué parte del efectivo salió de operar y cuál de préstamos."
+    },
+    {
+     "title": "Todos influyen",
+     "simple": "Facturar tarde o comprar de más cuesta efectivo aunque nadie lo note.",
+     "lesson": "Tu trabajo toca la caja.",
+     "life": "Mide cuántos días tarda tu área en entregar lo que permite facturar."
+    },
+    {
+     "title": "Tres corrientes",
+     "simple": "Efectivo de operar, de invertir y de financiarse. Una empresa sana suele generar en la primera.",
+     "lesson": "De dónde viene el dinero importa tanto como cuánto hay.",
+     "life": "Mira un estado publicado y di si la caja creció por vender o por pedir prestado."
+    },
+    {
+     "title": "Calendario de caja",
+     "simple": "Una lista semanal de entradas y salidas avisa antes que el resultado mensual.",
+     "lesson": "La sorpresa suele ser una fecha.",
+     "life": "Haz la de las próximas ocho semanas y marca la más baja."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cobramos?",
+     "text": "No solo: ¿vendimos?"
+    },
+    {
+     "title": "Crecer cuesta caja",
+     "text": "Prepárala."
+    }
+   ],
+   "keyTerms": [
+    "flujo-de-efectivo",
+    "stock-y-flujo",
+    "riesgo-de-ruina"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Razones financieras",
+   "lede": "Se comparan en el tiempo, con lo planeado y con empresas parecidas.",
+   "centralIdea": "Una cifra sola dice poco; dividida por otra y comparada, cuenta una historia.",
+   "simple": [
+    "Ganar 100 es mucho con 200 invertidos y poco con 10 000."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro familias",
+     "text": "Rentabilidad, endeudamiento, liquidez y eficiencia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Rentabilidad",
+     "simple": "Margen dice cuánto queda por cada venta; rendimiento sobre activos o patrimonio, cuánto produce lo invertido.",
+     "lesson": "Usa ambos.",
+     "life": "Calcula margen y rendimiento de una empresa que conozcas."
+    },
+    {
+     "title": "Endeudamiento",
+     "simple": "La deuda aumenta la ganancia de los dueños en años buenos y el daño en los malos.",
+     "lesson": "Palanca con dos lados.",
+     "life": "Pregunta cuántas veces cubre la ganancia los intereses."
+    },
+    {
+     "title": "Liquidez y eficiencia",
+     "simple": "Una mide si puede pagar pronto; la otra, si usa bien inventario y cobros.",
+     "lesson": "La rapidez también es dinero.",
+     "life": "Averigua cuántos días tarda tu empresa en cobrar.",
+     "crossRef": "Usa indicadores en pares para no empeorar una mejorando otra."
+    },
+    {
+     "title": "Compara tres veces",
+     "simple": "Contra tu pasado, contra lo previsto y contra empresas parecidas.",
+     "lesson": "Un 8 % puede ser excelente o pobre según el sector.",
+     "life": "Toma una razón y búscale las tres comparaciones."
+    },
+    {
+     "title": "Días de cobro",
+     "simple": "Cuentas por cobrar entre ventas diarias. Con 90.000 pendientes y 2.000 de venta al día son 45 días.",
+     "lesson": "Traduce dinero en tiempo.",
+     "life": "Calcula el tuyo y compáralo con el plazo que figura en tus facturas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Compara tres veces",
+     "text": "Tiempo, plan, vecinos."
+    },
+    {
+     "title": "Sola no habla",
+     "text": "Divídela."
+    }
+   ],
+   "keyTerms": [
+    "indicadores-en-pares",
+    "apalancamiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Evaluar una inversión",
+   "lede": "El dinero de mañana vale menos por la espera, el riesgo y lo que podrías hacer con él ahora.",
+   "centralIdea": "Un proyecto vale la pena si el dinero futuro, traído a hoy, supera lo que cuesta.",
+   "simple": [
+    "¿Cien hoy o cien en tres años? Todos sabemos."
+   ],
+   "rules": [
+    {
+     "label": "Tres métodos",
+     "text": "Recuperación: cuándo vuelve el dinero. Valor presente neto: cuánto valor crea hoy. Tasa interna: qué rendimiento anual equivale."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Recuperación",
+     "simple": "Fácil y útil para descartar; ignora lo que pasa después y el valor del tiempo.",
+     "lesson": "Primer filtro, no juez.",
+     "life": "Úsala para explicar rápido y acompáñala del valor presente."
+    },
+    {
+     "title": "Valor presente neto",
+     "simple": "Descuenta cada flujo con la rentabilidad exigida y resta la inversión. Si es positivo, crea valor.",
+     "lesson": "Método preferido.",
+     "life": "En una hoja de cálculo prueba un proyecto de 1000 que devuelve 400 durante tres años, al 10 %. Da casi cero: −5."
+    },
+    {
+     "title": "Los supuestos deciden",
+     "simple": "Pequeños cambios en ventas o plazo cambian el resultado.",
+     "lesson": "Prueba el caso malo.",
+     "life": "Presenta siempre tres escenarios y di cuál supuesto pesa más.",
+     "crossRef": "Es el rango de Decisive."
+    },
+    {
+     "title": "Dinero en el tiempo",
+     "simple": "Con 10 % anual, 110 dentro de un año equivalen a 100 hoy.",
+     "lesson": "Esperar tiene precio.",
+     "life": "Trae a hoy 121 que recibirás en dos años: son 100."
+    },
+    {
+     "title": "No hacer nada también es opción",
+     "simple": "Compara el proyecto con seguir igual y con otra inversión posible.",
+     "lesson": "Un valor positivo puede no ser el mejor.",
+     "life": "Añade a tu propuesta una columna con la alternativa más barata."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tráelo a hoy",
+     "text": "Luego compara."
+    },
+    {
+     "title": "¿Qué supuesto manda?",
+     "text": "Dilo."
+    }
+   ],
+   "keyTerms": [
+    "valor-del-dinero-en-el-tiempo",
+    "factor-de-descuento",
+    "costo-de-oportunidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Capital de trabajo",
+   "lede": "Entre pagar y cobrar hay un hueco que alguien debe cubrir. Acortarlo mejora la caja sin vender más.",
+   "centralIdea": "Liberar dinero atrapado en cobros e inventario equivale a conseguir financiación barata.",
+   "simple": [
+    "El dinero en la bodega no paga la luz."
+   ],
+   "rules": [
+    {
+     "label": "Ciclo de efectivo",
+     "text": "Días de inventario + días de cobro − días de pago."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cobrar antes",
+     "simple": "Las demoras nacen a menudo de facturas con errores o clientes descontentos.",
+     "lesson": "Arregla la causa.",
+     "life": "Revisa diez facturas atrasadas y clasifica el motivo."
+    },
+    {
+     "title": "Inventario",
+     "simple": "Protege de faltas y ocupa dinero, espacio y riesgo.",
+     "lesson": "Busca el punto justo.",
+     "life": "Lista lo que no se mueve hace un año."
+    },
+    {
+     "title": "Pagar a tiempo, no antes",
+     "simple": "Usar el plazo acordado ayuda; abusar daña al proveedor y a tu reputación.",
+     "lesson": "Relación antes que truco.",
+     "life": "Negocia un plazo claro y cúmplelo.",
+     "crossRef": "Es la sombra del futuro."
+    },
+    {
+     "title": "Ciclo completo",
+     "simple": "Días en inventario más días por cobrar menos días por pagar. Con 40, 45 y 30, financias 55 días.",
+     "lesson": "Acortarlo libera dinero sin vender más.",
+     "life": "Elige cuál de los tres puedes bajar cinco días este trimestre."
+    },
+    {
+     "title": "Quién lo mueve",
+     "simple": "Ventas promete plazos, operaciones compra, administración factura.",
+     "lesson": "El capital de trabajo es de todos.",
+     "life": "Reúne a las tres áreas y dibujen el camino de una factura real."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Días",
+     "text": "Cada uno cuesta."
+    },
+    {
+     "title": "Cobra, mueve, cumple",
+     "text": "Tres palancas."
+    }
+   ],
+   "keyTerms": [
+    "capital-de-trabajo",
+    "sombra-del-futuro"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Hablar el idioma del negocio",
+   "lede": "No necesitas ser contador. Necesitas preguntar, relacionar tu trabajo con los números y mirar el contexto.",
+   "centralIdea": "La inteligencia financiera sirve cuando cambia conversaciones y decisiones.",
+   "simple": [
+    "Saber unas frases en otro idioma ya te consigue la cena."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Contexto",
+     "simple": "Economía, competencia y estrategia explican lo que las cifras muestran.",
+     "lesson": "El número pregunta; el contexto responde.",
+     "life": "Antes de juzgar una caída, mira qué le pasó al sector."
+    },
+    {
+     "title": "Traducir tu propuesta",
+     "simple": "Di cuánto cuesta, qué ahorra o gana, cuándo vuelve y qué riesgo tiene.",
+     "lesson": "Cuatro datos.",
+     "life": "Reescribe tu última idea técnica en esos cuatro renglones y llévala a tu jefe."
+    },
+    {
+     "title": "Señales de alerta",
+     "simple": "Ganancia que sube sin efectivo, cobros que crecen más que ventas o muchos gastos «únicos» cada año piden explicación.",
+     "lesson": "Pregunta sin acusar.",
+     "life": "«Ayúdame a entender por qué estos dos números se separan»."
+    },
+    {
+     "title": "Enseñar con cifras propias",
+     "simple": "La gente aprende antes con los números de su trabajo que con un curso general.",
+     "lesson": "Lo cercano se entiende.",
+     "life": "Dedica diez minutos al mes a explicar una sola línea y cómo la afecta cada puesto."
+    },
+    {
+     "title": "Límites",
+     "simple": "Una cifra puede subir mientras el servicio empeora.",
+     "lesson": "Acompaña el dinero con calidad y personas.",
+     "life": "Junto a cada indicador financiero pon uno de usuarios."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cuesta, da, cuándo, riesgo",
+     "text": "Tu propuesta."
+    },
+    {
+     "title": "Pregunta",
+     "text": "Sin acusar."
+    }
+   ],
+   "keyTerms": [
+    "flujo-de-efectivo",
+    "influencia-sin-autoridad",
+    "preguntas-calibradas"
+   ],
+   "exercises": []
+  }
+ ]
+}

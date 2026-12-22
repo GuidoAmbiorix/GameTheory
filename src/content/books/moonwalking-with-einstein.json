@@ -1,0 +1,576 @@
+{
+ "slug": "moonwalking-with-einstein",
+ "title": "Moonwalking with Einstein",
+ "titleEs": "Los desafíos de la memoria",
+ "author": "Joshua Foer",
+ "year": 2011,
+ "level": 13,
+ "order": 79,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Los campeones de memoria no nacen con un cerebro especial. Usan técnicas antiguas que convierten datos en imágenes y las colocan en lugares conocidos. El libro explica cómo funcionan, para qué sirven y qué perdimos al dejarlas.",
+ "whyItMatters": "Recordar nombres, ideas y discursos da soltura y confianza. Y al practicarlo descubres algo más valioso: para recordar hay que prestar atención.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Nadie nace con esa memoria",
+   "lede": "Al estudiarlos no se halló una inteligencia superior. Se vio que usaban más las zonas de orientación e imágenes: caminaban por sitios en su mente.",
+   "centralIdea": "Los mejores memorizadores tienen un cerebro corriente y un método extraordinario.",
+   "simple": [
+    "No corren más. Van en bicicleta."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Método por encima de don",
+     "simple": "Cualquiera puede aprender lo básico en una tarde y mejorar en semanas.",
+     "lesson": "Lo que parece magia es entrenamiento.",
+     "life": "Prueba hoy: intenta recordar quince palabras leyendo una vez. Anota el resultado para compararlo al final del libro."
+    },
+    {
+     "title": "Bueno para imágenes y lugares",
+     "simple": "Olvidamos teléfonos y no olvidamos la casa de la infancia.",
+     "lesson": "Traduce lo difícil a lo que tu mente ya hace bien.",
+     "life": "Cierra los ojos y recorre tu primera escuela. Observa cuánto aparece sin esfuerzo."
+    },
+    {
+     "title": "Límites honestos",
+     "simple": "Memorizar barajas no hace a nadie más listo ni evita olvidar las llaves.",
+     "lesson": "La técnica solo actúa cuando la usas.",
+     "life": "Decide qué dos cosas de tu vida merecen este esfuerzo."
+    },
+    {
+     "title": "Atención primero",
+     "simple": "Muchas veces no olvidamos: nunca llegó a entrar.",
+     "lesson": "Antes que la técnica está la presencia.",
+     "life": "Al dejar las llaves di en voz alta «las dejo en la mesa azul»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Bicicleta",
+     "text": "No piernas."
+    },
+    {
+     "title": "No entró",
+     "text": "Por eso no sale."
+    }
+   ],
+   "keyTerms": [
+    "palacio-de-la-memoria",
+    "codificacion-elaborada",
+    "enfoque",
+    "mentalidad-de-crecimiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Lo que saben los expertos",
+   "lede": "Un maestro de ajedrez recuerda partidas porque para él tienen sentido. Agrupar elementos en unidades con significado amplía lo que cabe en la mente.",
+   "centralIdea": "La memoria de un experto es su conocimiento organizado; no son dos cosas distintas.",
+   "simple": [
+    "1-4-9-2 son cuatro cifras. 1492 es una sola cosa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Agrupar",
+     "simple": "Letras en palabras, cifras en fechas.",
+     "lesson": "El significado comprime.",
+     "life": "Convierte un número que uses en dos fechas o edades conocidas."
+    },
+    {
+     "title": "Saber ayuda a saber",
+     "simple": "Cuanto más conoces de un tema, más fácil se pega lo nuevo.",
+     "lesson": "El conocimiento es una red que atrapa.",
+     "life": "Antes de un curso, lee un resumen general para tener dónde colgar los detalles."
+    },
+    {
+     "title": "Percibir distinto",
+     "simple": "El experto ve enseguida lo importante.",
+     "lesson": "Recordar y ver se alimentan.",
+     "life": "Mira durante cinco segundos una pantalla de tu trabajo, tápala y di qué era anormal. Compara con un colega veterano."
+    },
+    {
+     "title": "No es un músculo general",
+     "simple": "Practicar cifras no mejora tu memoria de nombres.",
+     "lesson": "Entrena lo que necesitas.",
+     "life": "Elige un tipo de dato y trabaja solo ese dos semanas.",
+     "crossRef": "Peak lo explica con sus experimentos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Agrupa",
+     "text": "Con sentido."
+    },
+    {
+     "title": "Red",
+     "text": "Primero la general."
+    }
+   ],
+   "keyTerms": [
+    "bloque-de-conocimiento",
+    "representacion-mental",
+    "conocimiento-previo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El tiempo y el olvido",
+   "lede": "La memoria no solo guarda; da sentido a quién somos y a cuánto creemos haber vivido. Los días iguales se juntan en uno.",
+   "centralIdea": "Una vida con recuerdos distintos se siente más larga.",
+   "simple": [
+    "Dos semanas de viaje ocupan más que dos meses de rutina."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Novedad",
+     "simple": "Lo nuevo deja marcas; lo repetido se borra.",
+     "lesson": "Mete cambios pequeños.",
+     "life": "Haz una cosa distinta cada semana y anótala en una línea."
+    },
+    {
+     "title": "Sin recuerdos nuevos",
+     "simple": "Hay personas que por una lesión no pueden formarlos y viven en un presente continuo. Aun así aprenden hábitos sin saberlo.",
+     "lesson": "Existen varias memorias.",
+     "life": "Distingue lo que sabes decir de lo que sabes hacer."
+    },
+    {
+     "title": "Recordar cambia el recuerdo",
+     "simple": "Al sacarlo lo reconstruyes.",
+     "lesson": "La seguridad no prueba exactitud.",
+     "life": "Compara tu versión de un hecho familiar con la de otra persona antes de discutir."
+    },
+    {
+     "title": "Repaso",
+     "simple": "Se olvida mucho al principio y cada vez menos.",
+     "lesson": "Volver a tiempo cambia la curva.",
+     "life": "Repasa hoy, mañana, en una semana y en un mes.",
+     "crossRef": "Es la práctica espaciada."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Algo distinto",
+     "text": "Cada semana."
+    },
+    {
+     "title": "Seguro",
+     "text": "No es exacto."
+    }
+   ],
+   "keyTerms": [
+    "practica-espaciada",
+    "practica-de-recuperacion",
+    "regla-del-pico-y-el-final"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "El palacio de la memoria",
+   "lede": "Es la técnica central, usada por oradores griegos y romanos. Aprovecha que somos excelentes recordando sitios.",
+   "centralIdea": "Coloca imágenes extrañas en un recorrido que conozcas y pasea para recogerlas.",
+   "simple": [
+    "Un pepinillo gigante en tu puerta, un pez en el sofá. ¿Qué había que comprar?"
+   ],
+   "rules": [
+    {
+     "label": "Cuatro pasos",
+     "text": "Elige un lugar real, fija un recorrido con paradas, pon una imagen en cada parada y camínalo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Elegir el lugar",
+     "simple": "Tu casa, la escuela, el camino al trabajo. Mejor si lo puedes recorrer con los ojos cerrados.",
+     "lesson": "La familiaridad sostiene.",
+     "life": "Escribe diez paradas de tu casa en orden de entrada. No cambies nunca el orden."
+    },
+    {
+     "title": "Fabricar la imagen",
+     "simple": "Grande, en movimiento, absurda, con olor o ruido. Lo normal se olvida.",
+     "lesson": "Cuanto más raro, mejor pega.",
+     "life": "Para recordar «presupuesto», pon a tu jefe nadando en monedas en la bañera."
+    },
+    {
+     "title": "Que haga algo con el lugar",
+     "simple": "La imagen debe tocar la parada: romper la puerta, manchar la mesa.",
+     "lesson": "Sin contacto se desprende.",
+     "life": "Revisa tus diez imágenes y añade una acción contra el mueble."
+    },
+    {
+     "title": "Pasear y repasar",
+     "simple": "Recorre al derecho y al revés. Al día siguiente, otra vez.",
+     "lesson": "El palacio también necesita visitas.",
+     "life": "Haz el paseo mientras te cepillas los dientes durante una semana."
+    },
+    {
+     "title": "Muchos palacios",
+     "simple": "Uno por tema evita mezclas. Para reutilizar, espera a que las imágenes viejas se borren.",
+     "lesson": "Colecciona edificios.",
+     "life": "Lista cinco lugares más: casa de los abuelos, clínica, parque, supermercado, primer empleo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Lugar, imagen, acción",
+     "text": "Y paseo."
+    },
+    {
+     "title": "Lo raro",
+     "text": "Se queda."
+    }
+   ],
+   "keyTerms": [
+    "palacio-de-la-memoria",
+    "codificacion-elaborada",
+    "practica-de-recuperacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Nombres, listas y números",
+   "lede": "Un nombre no dice nada; un panadero, sí. La clave es convertir lo que no tiene sentido en algo que lo tenga.",
+   "centralIdea": "Cada tipo de dato necesita una traducción a imagen antes de guardarse.",
+   "simple": [
+    "«Rosa Montero»: una rosa en la cabeza y un cazador en el monte."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Nombres",
+     "simple": "Escúchalo, repítelo, conviértelo en imagen y pégalo a un rasgo de la cara.",
+     "lesson": "La mayoría de olvidos es no haber escuchado.",
+     "life": "Hoy, con tres personas nuevas, haz los cuatro pasos y repásalos al anochecer."
+    },
+    {
+     "title": "Panadero y Panadero",
+     "simple": "Es más fácil recordar que alguien es panadero que recordar que se apellida así, porque el oficio trae olor y harina.",
+     "lesson": "Da al dato compañía.",
+     "life": "Añade a cada concepto un objeto, un sonido y un ejemplo."
+    },
+    {
+     "title": "Números con el sistema mayor",
+     "simple": "Cada cifra corresponde a una consonante y con ellas haces palabras.",
+     "lesson": "Aprender el código cuesta una tarde y sirve toda la vida.",
+     "life": "Aprende primero las diez equivalencias de una tabla en español y practica con una fecha importante."
+    },
+    {
+     "title": "Persona, acción y objeto",
+     "simple": "Los competidores asignan una imagen a cada número de dos cifras y combinan tres en una sola escena.",
+     "lesson": "Es potente y para especialistas.",
+     "life": "Pruébalo solo si te divierte; para la vida diaria basta el palacio."
+    },
+    {
+     "title": "Pendientes y códigos",
+     "simple": "Para lo importante usa además papel y un gestor de contraseñas.",
+     "lesson": "La técnica no sustituye a la seguridad.",
+     "life": "Guarda en la mente ideas; en la herramienta, claves."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cómo dijo?",
+     "text": "Repite el nombre."
+    },
+    {
+     "title": "Ponle harina",
+     "text": "A cada dato."
+    }
+   ],
+   "keyTerms": [
+    "codificacion-elaborada",
+    "sistema-mayor",
+    "carga-cognitiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Textos y discursos",
+   "lede": "Los antiguos distinguían memoria de cosas y memoria de palabras. La primera basta casi siempre. La palabra exacta pide mucho más esfuerzo.",
+   "centralIdea": "Para hablar sin papel recuerda la idea y su orden, no cada palabra.",
+   "simple": [
+    "Si sabes el camino, no necesitas contar los pasos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Discurso por estaciones",
+     "simple": "Una imagen por idea a lo largo de un recorrido.",
+     "lesson": "Si te pierdes, vuelves a la última sala.",
+     "life": "Prepara tu próxima charla con siete paradas y dila sin notas."
+    },
+    {
+     "title": "Poesía",
+     "simple": "El ritmo y la rima ayudan. Entender y sentir ayudan más.",
+     "lesson": "Junta oído, imagen y emoción.",
+     "life": "Aprende un poema de dominio público, dos versos al día."
+    },
+    {
+     "title": "Tópicos",
+     "simple": "«En primer lugar» viene de esa costumbre de poner temas en lugares.",
+     "lesson": "El orden espacial ordena el discurso.",
+     "life": "Cuando improvises, imagina tres habitaciones: problema, causa y propuesta."
+    },
+    {
+     "title": "Antes de la imprenta",
+     "simple": "Con pocos libros, memorizar era la forma de poseer un texto y transformarlo.",
+     "lesson": "Lo aprendido de memoria trabaja contigo.",
+     "life": "Elige una página que quieras tener siempre y hazla tuya este mes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Idea",
+     "text": "No palabra."
+    },
+    {
+     "title": "Tres habitaciones",
+     "text": "Y hablas."
+    }
+   ],
+   "keyTerms": [
+    "palacio-de-la-memoria",
+    "topicos",
+    "piramide",
+    "hilo-conductor"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "La memoria que dejamos fuera",
+   "lede": "Cada herramienta da algo y quita algo. No se trata de renunciar al teléfono, sino de decidir qué conviene llevar dentro.",
+   "centralIdea": "Escribir, imprimir y buscar nos liberan de recordar y cambian cómo pensamos.",
+   "simple": [
+    "Tienes la receta en el cajón. Pero no puedes inventar un plato con lo que no recuerdas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Leer mucho y retener poco",
+     "simple": "Pasamos por más páginas y nos quedan menos.",
+     "lesson": "Profundidad y no recuento.",
+     "life": "Al terminar un capítulo, cierra y escribe tres ideas y una pregunta."
+    },
+    {
+     "title": "Crear necesita material",
+     "simple": "Inventar es combinar, y solo combinas lo que tienes en la mente.",
+     "lesson": "La memoria alimenta la imaginación.",
+     "life": "Aprende de memoria los diez modelos que más usas y busca cruces."
+    },
+    {
+     "title": "Qué fuera y qué dentro",
+     "simple": "Teléfonos y citas, fuera. Principios, argumentos e historias propias, dentro.",
+     "lesson": "Decide a propósito.",
+     "life": "Haz dos listas y revisa si llevas dentro lo que define tu trabajo."
+    },
+    {
+     "title": "Externos con sentido",
+     "simple": "Una nota ayuda si vuelves a ella.",
+     "lesson": "Guardar no es saber.",
+     "life": "Borra este mes las notas que nunca abriste y resume las tres mejores."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Dentro o fuera?",
+     "text": "Elige."
+    },
+    {
+     "title": "Tres ideas y una pregunta",
+     "text": "Al cerrar."
+    }
+   ],
+   "keyTerms": [
+    "elaboracion",
+    "ilusion-de-saber",
+    "generacion",
+    "celosia-de-modelos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Salir de la meseta",
+   "lede": "Primero pensamos cada paso, luego lo pulimos y al final sale solo. En ese piloto automático se detiene la mejora.",
+   "centralIdea": "Mejoramos hasta que nos parece suficiente; para seguir hay que volver a hacerlo consciente.",
+   "simple": [
+    "Escribes en el teclado todos los días. ¿Eres más rápido que hace cinco años?"
+   ],
+   "rules": [
+    {
+     "label": "Tres hábitos de expertos",
+     "text": "Atienden a la técnica, trabajan con metas y reciben respuesta inmediata."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Estudia tus fallos",
+     "simple": "Fuerza un ritmo mayor y observa dónde se rompe.",
+     "lesson": "El fallo señala el ejercicio.",
+     "life": "Practica un 15 % más rápido durante cinco minutos y anota tus tres errores más frecuentes."
+    },
+    {
+     "title": "Trata la práctica como experimento",
+     "simple": "Registra, compara, cambia una cosa.",
+     "lesson": "Los datos dicen lo que el ánimo calla.",
+     "life": "Haz una tabla de dos semanas con tiempo, aciertos y nota."
+    },
+    {
+     "title": "Imita al que sabe más",
+     "simple": "Resuelve como crees que lo haría y comprueba.",
+     "lesson": "Conversar con un maestro ausente.",
+     "life": "Usa partidas, textos o casos resueltos: decide primero y mira después."
+    },
+    {
+     "title": "No todo merece más",
+     "simple": "En la mayoría de actividades «bien» está bien.",
+     "lesson": "Elige dónde salir del automático.",
+     "life": "Nombra una sola habilidad para este trimestre.",
+     "crossRef": "Es la práctica deliberada de Peak."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Más que hace cinco años?",
+     "text": "Mide."
+    },
+    {
+     "title": "15 % más rápido",
+     "text": "Y mira qué cae."
+    }
+   ],
+   "keyTerms": [
+    "meseta-de-lo-suficiente",
+    "practica-deliberada",
+    "retroalimentacion",
+    "sistema-1-y-sistema-2"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Aprender con técnicas en la escuela y la vida",
+   "lede": "Recordar fechas sin entenderlas es un truco de fiesta. Pero sin datos tampoco se piensa. Las dos cosas crecen juntas.",
+   "centralIdea": "Las técnicas de memoria sirven si acompañan a la comprensión, no si la reemplazan.",
+   "simple": [
+    "Los ladrillos no son la casa. Tampoco hay casa sin ladrillos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Mapas y dibujos",
+     "simple": "Un esquema con colores y ramas ayuda porque obliga a elegir y relacionar.",
+     "lesson": "Lo útil es hacerlo.",
+     "life": "Dibuja de memoria el mapa de este libro y complétalo después."
+    },
+    {
+     "title": "Comprender primero",
+     "simple": "Busca el sentido y después fija lo que cueste.",
+     "lesson": "La imagen va sobre la idea.",
+     "life": "Ante una lista de síntomas, entiende el mecanismo y luego usa el palacio para los que se escapan."
+    },
+    {
+     "title": "Dudar de los prodigios",
+     "simple": "Algunos dicen tener dones y ocultan técnica.",
+     "lesson": "Pregunta por el método.",
+     "life": "Ante una hazaña mental, busca cómo se entrena antes de admirarla."
+    },
+    {
+     "title": "Con niños",
+     "simple": "Una lista convertida en juego de imágenes divierte y da confianza.",
+     "lesson": "El éxito temprano anima.",
+     "life": "Juega a colocar diez animales por la casa y que los encuentre de memoria."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Entiende",
+     "text": "Luego pega."
+    },
+    {
+     "title": "¿Cómo lo entrenó?",
+     "text": "Pregunta."
+    }
+   ],
+   "keyTerms": [
+    "elaboracion",
+    "generacion",
+    "codificacion-elaborada",
+    "ilusion-de-saber"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Lo que queda después del campeonato",
+   "lede": "Tras un año de esfuerzo, Foer seguía olvidando cosas corrientes. Había ganado otra cosa: estar más atento, y saber que la mejora depende de la constancia.",
+   "centralIdea": "El mayor premio de entrenar la memoria es acostumbrarse a mirar.",
+   "simple": [
+    "No llevas mejor mochila. Ahora miras lo que metes en ella."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Atención como hábito",
+     "simple": "Recordar pide interés. Buscar algo memorable en una persona te obliga a verla.",
+     "lesson": "La técnica educa la mirada.",
+     "life": "En tu próxima conversación encuentra un detalle único y dilo después a otra persona."
+    },
+    {
+     "title": "Usarlo donde importa",
+     "simple": "Nombres de compañeros, ideas de una charla, principios de un libro.",
+     "lesson": "Pocas metas y uso real.",
+     "life": "Elige diez conceptos de esta guía y colócalos en tu casa. Recítalos mañana."
+    },
+    {
+     "title": "Somos lo que recordamos",
+     "simple": "Humor, ideas y relaciones salen de lo guardado.",
+     "lesson": "Cuidar la memoria es cuidar el carácter.",
+     "life": "Escribe cada noche una línea con lo que quieres conservar del día."
+    },
+    {
+     "title": "Comprueba tu avance",
+     "simple": "Repite la prueba de quince palabras del primer capítulo con un palacio.",
+     "lesson": "Verlo anima.",
+     "life": "Compara el número y decide si seguirás diez minutos diarios un mes más."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mira",
+     "text": "Y recordarás."
+    },
+    {
+     "title": "Quince palabras",
+     "text": "Otra vez."
+    }
+   ],
+   "keyTerms": [
+    "palacio-de-la-memoria",
+    "enfoque",
+    "practica-espaciada",
+    "meseta-de-lo-suficiente"
+   ],
+   "exercises": []
+  }
+ ]
+}

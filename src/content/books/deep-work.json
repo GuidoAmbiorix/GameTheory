@@ -1,0 +1,556 @@
+{
+ "slug": "deep-work",
+ "title": "Deep Work",
+ "titleEs": "Céntrate: las cuatro reglas para el éxito en la era de la distracción",
+ "author": "Cal Newport",
+ "year": 2016,
+ "level": 13,
+ "order": 80,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Newport llama trabajo profundo al que se hace sin distracción y al límite de la capacidad. Dice que es cada vez más valioso y más raro, y ofrece cuatro reglas para hacerle sitio.",
+ "whyItMatters": "Aprender algo difícil y producir algo bueno exige horas limpias. Si tu día está hecho de mensajes y reuniones, no es que te falte talento: te falta un espacio protegido.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Por qué es valioso",
+   "lede": "La tecnología premia a quien domina herramientas complejas, a quien es de los mejores y a quien tiene capital. Los dos primeros caminos dependen de poder concentrarse.",
+   "centralIdea": "Quien aprende rápido lo difícil y produce con calidad tiene ventaja; ambas cosas piden concentración.",
+   "simple": [
+    "Con la lupa quieta, el sol quema. Si la mueves, no pasa nada."
+   ],
+   "rules": [
+    {
+     "label": "Cuenta",
+     "text": "Trabajo de calidad = tiempo dedicado por intensidad del enfoque."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Aprender lo difícil",
+     "simple": "La práctica en el límite no tolera el teléfono.",
+     "lesson": "Lo distraído enseña a distraerse.",
+     "life": "Elige una habilidad complicada y dale cuatro bloques de cincuenta minutos esta semana sin nada más."
+    },
+    {
+     "title": "Residuo",
+     "simple": "Al cambiar de tarea, parte de la mente se queda en la anterior, sobre todo si no la terminaste.",
+     "lesson": "Un vistazo al correo cuesta más que el vistazo.",
+     "life": "Termina o anota el siguiente paso antes de cambiar y agrupa las consultas en momentos fijos."
+    },
+    {
+     "title": "Producir",
+     "simple": "Una hora intensa puede superar una mañana partida.",
+     "lesson": "Aumenta la intensidad antes que el horario.",
+     "life": "Compara lo que haces en noventa minutos limpios con lo de un día de interrupciones."
+    },
+    {
+     "title": "Excepciones",
+     "simple": "Hay cargos cuyo valor es estar disponible y decidir pronto.",
+     "lesson": "Comprueba si el tuyo lo es de verdad o solo lo parece.",
+     "life": "Pregunta a tu jefatura qué tres resultados tuyos importan más este año y si exigen respuesta inmediata."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Lupa quieta",
+     "text": "Quema."
+    },
+    {
+     "title": "Un vistazo",
+     "text": "Deja residuo."
+    }
+   ],
+   "keyTerms": [
+    "trabajo-profundo",
+    "residuo-de-atencion",
+    "practica-deliberada",
+    "enfoque"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Por qué es raro",
+   "lede": "Espacios abiertos, mensajería instantánea y presencia en redes empujan en contra. Nadie calcula lo que cuestan porque el daño no aparece en ninguna factura.",
+   "centralIdea": "Sin una medida clara, elegimos lo que se ve ocupado y es más fácil.",
+   "simple": [
+    "Mover papeles hace ruido. Pensar no."
+   ],
+   "rules": [
+    {
+     "label": "Dos tendencias",
+     "text": "Lo más fácil en el momento gana si no hay consecuencias a la vista. Estar ocupado se usa como prueba de productividad."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Agujero de medida",
+     "simple": "Es difícil mostrar qué se perdió por una reunión semanal.",
+     "lesson": "Lo que no se mide sigue.",
+     "life": "Suma los sueldos por hora de tu próxima reunión y pregunta si el resultado lo vale."
+    },
+    {
+     "title": "Ocupación visible",
+     "simple": "Contestar enseguida se nota. Una idea en marcha, no.",
+     "lesson": "Muestra resultados para que no te juzguen por presencia.",
+     "life": "Envía cada viernes qué terminaste y no cuántas horas estuviste conectado."
+    },
+    {
+     "title": "Lo nuevo por ser nuevo",
+     "simple": "Se adoptan herramientas porque existen.",
+     "lesson": "Pide una razón.",
+     "life": "Antes de sumar otro canal, escribe qué problema resuelve y cuál eliminarás."
+    },
+    {
+     "title": "Oportunidad",
+     "simple": "Si es raro y valioso, quien lo cultive destaca.",
+     "lesson": "Tu ventaja puede estar en lo que otros no protegen.",
+     "life": "Reserva una franja fija y observa durante un mes la diferencia."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Ruido",
+     "text": "No es avance."
+    },
+    {
+     "title": "¿Cuánto cuesta esta reunión?",
+     "text": "Suma."
+    }
+   ],
+   "keyTerms": [
+    "indicadores-en-pares",
+    "trabajo-superficial",
+    "costo-de-oportunidad",
+    "normas-emergentes"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Por qué tiene sentido",
+   "lede": "Tres argumentos: el cerebro arma la realidad con aquello a lo que atiende, el esfuerzo absorbente da satisfacción y el oficio bien hecho da sentido.",
+   "centralIdea": "Una vida centrada en lo que importa se siente mejor que una llena de pequeñas alarmas.",
+   "simple": [
+    "Al final del día recuerdas lo que hiciste con las manos, no los mensajes."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tu atención hace tu mundo",
+     "simple": "Si miras problemas menores todo el día, tu vida se siente llena de problemas menores.",
+     "lesson": "Escoge a qué miras.",
+     "life": "Esta noche escribe en qué pusiste tu atención y si volverías a elegirlo."
+    },
+    {
+     "title": "Flujo",
+     "simple": "Los mejores momentos suelen llegar en un reto elegido y no en el descanso vacío.",
+     "lesson": "El ocio también necesita forma.",
+     "life": "Planea para el sábado una actividad que te exija un poco."
+    },
+    {
+     "title": "Artesanía",
+     "simple": "El sentido no está solo en el tipo de trabajo, sino en el cuidado con que se hace.",
+     "lesson": "Cualquier oficio puede tratarse así.",
+     "life": "Elige una tarea repetida y hazla esta semana como si llevara tu firma."
+    },
+    {
+     "title": "Sin idealizar",
+     "simple": "También cansa y no todo empleo lo permite.",
+     "lesson": "Una hora ya cambia el día.",
+     "life": "Si no controlas tu horario, busca un solo bloque de treinta minutos y protégelo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿A qué miré hoy?",
+     "text": "Eso viví."
+    },
+    {
+     "title": "Con mi firma",
+     "text": "Una tarea."
+    }
+   ],
+   "keyTerms": [
+    "estado-de-flujo",
+    "trabajo-profundo",
+    "ilusion-de-concentracion",
+    "motivacion-intrinseca"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Regla 1: trabaja profundo",
+   "lede": "La voluntad se gasta resistiendo. Una rutina evita decidir cada vez. Escoge el modo que cabe en tu vida.",
+   "centralIdea": "No confíes en la voluntad; crea horario, lugar y rituales.",
+   "simple": [
+    "El tren sale a las siete. No preguntas si tienes ganas."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro modos",
+     "text": "Aislarse casi siempre, alternar temporadas, bloque diario fijo o entrar cuando aparezca hueco."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Elegir el modo",
+     "simple": "El bloque diario sirve a la mayoría. Entrar de repente exige mucha práctica.",
+     "lesson": "La regularidad gana a la inspiración.",
+     "life": "Marca en el calendario noventa minutos, cuatro días por semana, durante tres semanas."
+    },
+    {
+     "title": "Ritual",
+     "simple": "Dónde, cuánto tiempo, con qué reglas y qué necesitas cerca.",
+     "lesson": "Reduce fricción y negociación.",
+     "life": "Escribe tu ritual en cinco líneas: sala pequeña, 8:00 a 9:30, teléfono fuera, café y objetivo en papel."
+    },
+    {
+     "title": "Gesto grande",
+     "simple": "Un cambio de lugar o un esfuerzo visible aumenta la seriedad.",
+     "lesson": "El costo compromete.",
+     "life": "Reserva un día en una biblioteca para terminar esa pieza atrasada."
+    },
+    {
+     "title": "Acompañado y a solas",
+     "simple": "El encuentro con otros da ideas; el trabajo aislado las convierte en algo.",
+     "lesson": "Separa ambos momentos.",
+     "life": "Reúnanse una hora para discutir y sepárense dos para producir. La pizarra compartida también ayuda."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Hora, lugar, reglas",
+     "text": "Escritas."
+    },
+    {
+     "title": "7:00",
+     "text": "Sin preguntar."
+    }
+   ],
+   "keyTerms": [
+    "trabajo-profundo",
+    "intencion-de-implementacion",
+    "contrato-de-ulises",
+    "acumulacion-de-habitos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Ejecutar y terminar el día",
+   "lede": "Newport adapta un método de ejecución de empresas. Y añade algo que se olvida: la pereza bien puesta mejora el trabajo.",
+   "centralIdea": "Pon pocas metas, mide horas profundas, muéstralas y descansa del todo.",
+   "simple": [
+    "El arco siempre tenso se rompe."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro disciplinas",
+     "text": "Lo de verdad importante, medir lo que adelanta el resultado, tablero visible y revisión semanal."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Medir lo que controlas",
+     "simple": "El resultado llega tarde; las horas concentradas se saben hoy.",
+     "lesson": "Actúa sobre lo segundo.",
+     "life": "Pon una hoja en la pared y marca cada hora profunda. Rodea las que dieron un logro."
+    },
+    {
+     "title": "Revisión semanal",
+     "simple": "Mira qué funcionó y ajusta la siguiente.",
+     "lesson": "Sin revisión el tablero es adorno.",
+     "life": "Quince minutos cada viernes: horas, obstáculo y cambio."
+    },
+    {
+     "title": "Descansar ayuda",
+     "simple": "La mente sigue trabajando sin ti, la atención se recupera y lo de la noche rara vez es importante.",
+     "lesson": "Parar también produce.",
+     "life": "Elige una hora de fin y no abras el trabajo hasta mañana."
+    },
+    {
+     "title": "Ritual de cierre",
+     "simple": "Revisa pendientes, asegúrate de que cada uno tiene plan o fecha y di una frase de final.",
+     "lesson": "Lo anotado deja de perseguirte.",
+     "life": "Esta tarde haz tu lista, decide el primer paso de mañana y di «jornada terminada»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Una marca por hora",
+     "text": "En la pared."
+    },
+    {
+     "title": "Terminada",
+     "text": "Dilo."
+    }
+   ],
+   "keyTerms": [
+    "ritual-de-cierre",
+    "residuo-de-atencion",
+    "metricas-de-control",
+    "modo-difuso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Regla 2: acepta aburrirte",
+   "lede": "La concentración se entrena también fuera del trabajo. No basta un día sin pantalla; hay que cambiar qué es lo normal.",
+   "centralIdea": "Si huyes de cada segundo vacío, tu mente no podrá quedarse cuando la necesites.",
+   "simple": [
+    "No esperas correr un maratón si subes en ascensor un piso."
+   ],
+   "rules": [
+    {
+     "label": "Al revés",
+     "text": "No programes descansos de la distracción; programa la distracción."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Horas de conexión",
+     "simple": "Decide cuándo mirarás la red y no antes.",
+     "lesson": "Resistir unos minutos ya es ejercicio.",
+     "life": "Escribe en un papel la próxima hora de consulta. Si necesitas algo antes, espera cinco minutos y pregúntate si sigue haciendo falta."
+    },
+    {
+     "title": "En la fila",
+     "simple": "Los ratos muertos son pesas ligeras.",
+     "lesson": "Déjalos vacíos.",
+     "life": "Durante tres días no saques el teléfono en filas, baños ni ascensores."
+    },
+    {
+     "title": "Plazos intensos",
+     "simple": "Calcula cuánto debería tardar algo y proponte bastante menos, solo posible con foco total.",
+     "lesson": "Entrena la intensidad.",
+     "life": "Una vez por semana ponte un cronómetro a la vista y anuncia a alguien la hora de entrega."
+    },
+    {
+     "title": "Meditar en movimiento",
+     "simple": "Camina con un único problema profesional y vuelve a él cada vez que te vayas.",
+     "lesson": "Dos trampas: distraerse y repetir lo ya sabido.",
+     "life": "Define variables, formula la siguiente pregunta y resume al llegar. Tres caminatas esta semana."
+    },
+    {
+     "title": "Memorizar",
+     "simple": "Aprender una baraja o un poema entrena la atención.",
+     "lesson": "El beneficio está en el esfuerzo.",
+     "life": "Usa un palacio de memoria de diez paradas, como en Moonwalking with Einstein."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Programa la distracción",
+     "text": "No el foco."
+    },
+    {
+     "title": "La fila",
+     "text": "Vacía."
+    }
+   ],
+   "keyTerms": [
+    "trabajo-profundo",
+    "enfoque",
+    "palacio-de-la-memoria",
+    "modo-difuso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Regla 3: elige tus herramientas",
+   "lede": "Un artesano no usa una herramienta porque existe, sino porque ayuda más de lo que estorba. Las redes ofrecen beneficios pequeños y se llevan ratos grandes.",
+   "centralIdea": "Que algo tenga algún beneficio no basta para darle tu tiempo.",
+   "simple": [
+    "No metes en la caja cualquier martillo que regalen."
+   ],
+   "rules": [
+    {
+     "label": "Criterio del artesano",
+     "text": "Úsala si su efecto en lo que más te importa es claramente mayor que su daño."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dos o tres metas",
+     "simple": "Nombra lo que decide tu éxito profesional y tu vida personal, y las actividades que más lo empujan.",
+     "lesson": "Sin metas todo sirve para algo.",
+     "life": "Junto a cada aplicación escribe a qué actividad clave ayuda, estorba o no afecta."
+    },
+    {
+     "title": "Pocas cosas dan casi todo",
+     "simple": "Un par de actividades explican la mayor parte de cada meta.",
+     "lesson": "Quitar lo pequeño libera para lo grande.",
+     "life": "Pasa una hora de mensajes a una comida con un amigo y compara."
+    },
+    {
+     "title": "Treinta días fuera",
+     "simple": "Deja una red sin anunciarlo. Al volver pregunta si el mes habría sido mejor con ella y si alguien lo notó.",
+     "lesson": "La prueba vence la suposición.",
+     "life": "Hazlo con la que más usas y anota ambas respuestas. Si es tu canal de apoyo o trabajo, elige otra."
+    },
+    {
+     "title": "Ocio con plan",
+     "simple": "Sin plan gana la pantalla.",
+     "lesson": "La mente quiere cambio y no solo reposo.",
+     "life": "Decide antes de salir del trabajo qué harás esta noche: libro, ejercicio o cocina."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿A qué ayuda?",
+     "text": "Nómbralo."
+    },
+    {
+     "title": "Treinta días",
+     "text": "¿Lo notó alguien?"
+    }
+   ],
+   "keyTerms": [
+    "costo-de-oportunidad",
+    "prueba-pequena",
+    "prueba-del-statu-quo",
+    "ley-de-potencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Regla 4: seca lo superficial",
+   "lede": "Pocas personas aguantan más de cuatro horas profundas al día. El resto puede usarse en gestión, siempre que no se coma lo anterior.",
+   "centralIdea": "Lo superficial no desaparece, pero debe tener límite y horario.",
+   "simple": [
+    "El agua ocupa todo el vaso. Usa un vaso más pequeño."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Planea cada minuto",
+     "simple": "Divide el día en bloques de media hora. Cuando cambie, rehaz el plan.",
+     "lesson": "No es rigidez, es saber qué haces.",
+     "life": "Mañana dibuja tus bloques en papel y corrígelos al menos dos veces sin enojarte."
+    },
+    {
+     "title": "¿Cuánto tardaría un recién graduado?",
+     "simple": "Si alguien inteligente sin experiencia lo aprendería en pocas semanas, es superficial.",
+     "lesson": "Sirve para comparar.",
+     "life": "Clasifica diez tareas tuyas con esa pregunta."
+    },
+    {
+     "title": "Presupuesto de lo superficial",
+     "simple": "Acuerda con tu jefatura un porcentaje.",
+     "lesson": "Da permiso para decir que no.",
+     "life": "Propón «un 40 % en gestión» y revisa juntos qué sobra."
+    },
+    {
+     "title": "Terminar a las cinco y media",
+     "simple": "Una hora fija obliga a escoger.",
+     "lesson": "El límite ordena hacia atrás.",
+     "life": "Pon tu hora de salida dos semanas y mira qué dejas de aceptar.",
+     "crossRef": "Es una restricción útil, como en los problemas de estrategia."
+    },
+    {
+     "title": "Correo con trabajo",
+     "simple": "Haz que quien escribe explique más; responde cerrando el proceso completo; y no contestes lo ambiguo o sin interés cuando no sea tu deber.",
+     "lesson": "Un mensaje bien hecho evita seis.",
+     "life": "Sustituye «¿cuándo nos vemos?» por dos horarios, lugar, objetivo y qué pasa si no confirma."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Vaso pequeño",
+     "text": "Para el agua."
+    },
+    {
+     "title": "¿Unas semanas?",
+     "text": "Superficial."
+    }
+   ],
+   "keyTerms": [
+    "trabajo-superficial",
+    "limite-de-trabajo-en-curso",
+    "registro-de-tiempo",
+    "concentracion-estrategica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Hacerlo posible en un trabajo real",
+   "lede": "No todos controlan su agenda. En hospitales, soporte o atención hay que combinar turnos de respuesta y ratos de concentración repartidos en el equipo.",
+   "centralIdea": "Empieza por un bloque, negocia con otros y demuestra con resultados.",
+   "simple": [
+    "No todos pueden cerrar la tienda. Pero se turnan para atender."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Turnos",
+     "simple": "Uno responde y otro trabaja sin interrupción; luego cambian.",
+     "lesson": "Se protege a todos.",
+     "life": "Prueben una semana con mañanas alternas y una persona de guardia."
+    },
+    {
+     "title": "Señal común",
+     "simple": "Una luz, un letrero o un estado que signifique «solo urgencias», con «urgencia» definida.",
+     "lesson": "Sin acuerdo parece desprecio.",
+     "life": "Escriban juntos tres ejemplos de urgencia y tres que no."
+    },
+    {
+     "title": "Reuniones juntas",
+     "simple": "Agruparlas deja tramos limpios.",
+     "lesson": "La mañana partida no sirve.",
+     "life": "Propón dos medias jornadas sin reuniones para toda el área.",
+     "crossRef": "Es el horario de creador frente al de gerente."
+    },
+    {
+     "title": "Prueba con datos",
+     "simple": "Un mes, una meta y una comparación.",
+     "lesson": "Los resultados convencen a quien duda.",
+     "life": "Mide antes y después un entregable real y preséntalo a tu jefatura."
+    },
+    {
+     "title": "Cuidado con el orgullo",
+     "simple": "Aislarse mientras otros cargan lo urgente es injusto.",
+     "lesson": "La concentración se reparte.",
+     "life": "Pregunta quién paga tu silencio y compénsalo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diseña horas limpias",
+     "text": "Un jefe que escribe a toda hora destruye las de su equipo. Programa tus mensajes y di cuándo esperas respuesta."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Hoy tú atiendes",
+     "text": "Mañana yo."
+    },
+    {
+     "title": "¿Quién paga mi silencio?",
+     "text": "Compénsalo."
+    }
+   ],
+   "keyTerms": [
+    "horario-creador-vs-gerente",
+    "trabajo-profundo",
+    "normas-emergentes",
+    "limite-de-trabajo-en-curso"
+   ],
+   "exercises": []
+  }
+ ]
+}

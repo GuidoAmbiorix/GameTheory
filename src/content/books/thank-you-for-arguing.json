@@ -1,0 +1,719 @@
+{
+ "slug": "thank-you-for-arguing",
+ "title": "Thank You for Arguing",
+ "titleEs": "Gracias por discutir",
+ "author": "Jay Heinrichs",
+ "year": 2007,
+ "level": 11,
+ "order": 67,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Discutir bien no es pelear: es lograr que alguien quiera cambiar de ánimo, de idea o de conducta. Heinrichs lleva la retórica clásica a la cocina, la oficina y la política.",
+ "whyItMatters": "Todos argumentamos cada día, casi siempre sin saber qué queremos conseguir. Conocer los recursos te vuelve más convincente y, sobre todo, más difícil de engañar.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Discutir no es pelear",
+   "lede": "Vencer a tu pareja en una discusión puede costarte la noche. Un argumento con éxito termina en acuerdo, no en derrota.",
+   "centralIdea": "En una pelea quieres ganar; en un argumento quieres que el otro decida contigo.",
+   "simple": [
+    "Ganaste el debate y cenas solo. ¿Ganaste?"
+   ],
+   "rules": [
+    {
+     "label": "Consenso",
+     "text": "No es que los dos piensen igual, sino que ambos estén dispuestos a lo decidido."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pelear o argumentar",
+     "simple": "La pelea busca dominar; el argumento, persuadir. La prueba es cómo queda el otro.",
+     "lesson": "Decide cuál estás haciendo.",
+     "life": "En tu próximo choque pregúntate antes de hablar: «¿Quiero que se rinda o que acepte?»."
+    },
+    {
+     "title": "Deja que gane puntos",
+     "simple": "Aceptar lo pequeño permite conseguir lo que te importa.",
+     "lesson": "No necesitas la última palabra.",
+     "life": "Di «tienes razón en eso» una vez en la próxima discusión y mira cómo cambia el tono."
+    },
+    {
+     "title": "Todos persuaden",
+     "simple": "Un anuncio, un hijo con sueño o un silencio argumentan.",
+     "lesson": "Ver los recursos te da libertad.",
+     "life": "Durante un día anota diez intentos de persuadirte y qué querían que hicieras."
+    },
+    {
+     "title": "Acuerdo duradero",
+     "simple": "Algo decidido por presión se sabotea.",
+     "lesson": "El compromiso nace de haber participado.",
+     "life": "Al terminar una reunión pregunta a cada persona si puede defender lo decidido."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Que se rinda?",
+     "text": "¿O que acepte?"
+    },
+    {
+     "title": "Cede lo chico",
+     "text": "Gana lo grande."
+    }
+   ],
+   "keyTerms": [
+    "negociacion",
+    "conflicto-productivo",
+    "salvar-la-cara"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Define tu meta y su cambio",
+   "lede": "Son tres dificultades crecientes. Cambiar un humor es más fácil que cambiar una idea, y cambiar una idea es más fácil que levantar a alguien de la silla.",
+   "centralIdea": "Antes de hablar decide qué quieres mover: el ánimo, la opinión o la voluntad de actuar.",
+   "simple": [
+    "Primero que sonría. Luego que escuche. Después que venga."
+   ],
+   "rules": [
+    {
+     "label": "Tres metas",
+     "text": "Ánimo, mente, acción."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Meta propia y meta del público",
+     "simple": "La tuya dice qué quieres. La otra dice qué debe cambiar en ellos.",
+     "lesson": "Escribe las dos.",
+     "life": "«Quiero presupuesto» es tu meta. «Que finanzas crea que el riesgo de no hacerlo es mayor» es la del público."
+    },
+    {
+     "title": "Empieza por el ánimo",
+     "simple": "Alguien furioso no procesa razones.",
+     "lesson": "Lleva la emoción a un punto donde se pueda pensar.",
+     "life": "Si tu interlocutor llega alterado, dedica los primeros minutos a escuchar y no presentes datos todavía."
+    },
+    {
+     "title": "De la idea al acto",
+     "simple": "Entre estar convencido y actuar hay un hueco.",
+     "lesson": "Haz fácil el primer paso y dale deseo.",
+     "life": "Termina con una acción de dos minutos: «firma aquí y yo hago el resto»."
+    },
+    {
+     "title": "¿A quién?",
+     "simple": "A veces la persona que contesta no es la que decide.",
+     "lesson": "Habla para quien puede mover el resultado.",
+     "life": "En una discusión pública, recuerda que persuades a quienes miran, no a tu rival."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Ánimo, mente, acción",
+     "text": "¿Cuál hoy?"
+    },
+    {
+     "title": "¿Para quién hablo?",
+     "text": "Mira a los que miran."
+    }
+   ],
+   "keyTerms": [
+    "intencion-de-implementacion",
+    "momento-privilegiado",
+    "jugadores-detras-de-la-mesa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Controla el tiempo verbal",
+   "lede": "Muchas discusiones no avanzan porque están en el tiempo equivocado. Si quieres resolver, pasa al futuro.",
+   "centralIdea": "El pasado busca culpables, el presente reparte valores y el futuro decide.",
+   "simple": [
+    "«¿Quién lo rompió?» «Eres un descuidado.» «¿Cómo lo arreglamos?» Solo la última arregla."
+   ],
+   "rules": [
+    {
+     "label": "Tres asuntos",
+     "text": "Culpa: pasado. Valores: presente. Elección: futuro."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pasado",
+     "simple": "Sirve en un tribunal o para aprender de un fallo. En casa alarga la pelea.",
+     "lesson": "Úsalo solo si de verdad hay que establecer hechos.",
+     "life": "Cuando alguien diga «siempre haces lo mismo», contesta «¿qué hacemos para que mañana no pase?»."
+    },
+    {
+     "title": "Presente",
+     "simple": "Decir quién es bueno o malo une a los tuyos y enfrenta a los otros.",
+     "lesson": "Útil para celebrar, torpe para decidir.",
+     "life": "Observa si un debate habla de personas buenas y malas; propone una pregunta sobre qué hacer."
+    },
+    {
+     "title": "Futuro",
+     "simple": "Habla de lo ventajoso. Permite cambiar de idea sin confesar culpa.",
+     "lesson": "Es la retórica que decide.",
+     "life": "Formula tu propuesta con «conviene», y no con «es lo correcto y punto»."
+    },
+    {
+     "title": "Lo no negociable",
+     "simple": "Hay valores que no se deciden por conveniencia.",
+     "lesson": "Reconócelo y no finjas que hay debate.",
+     "life": "Si algo viola tu límite, di «esto no lo discuto» y pasa a lo que sí se puede acordar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué hacemos ahora?",
+     "text": "Futuro."
+    },
+    {
+     "title": "Culpa",
+     "text": "Solo para aprender."
+    }
+   ],
+   "keyTerms": [
+    "retorica-deliberativa",
+    "sistema-de-contribucion",
+    "valor-de-opcion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Carácter, emoción y razón",
+   "lede": "Aristóteles los llamó logos, etos y patos. Usar solo uno deja el argumento cojo. El más fuerte suele ser el carácter.",
+   "centralIdea": "La razón demuestra, el carácter abre la puerta y la emoción mueve los pies.",
+   "simple": [
+    "Le crees al que confías, escuchas al que explica y sigues al que te conmueve."
+   ],
+   "rules": [
+    {
+     "label": "Las tres apelaciones",
+     "text": "Etos: ¿me creen? Patos: ¿lo sienten? Logos: ¿se sostiene?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Logos con lo que ellos creen",
+     "simple": "La lógica persuasiva parte de lo que el público acepta.",
+     "lesson": "Tu premisa favorita no sirve si nadie la comparte.",
+     "life": "Escribe la creencia de tu público que mejor sostiene tu propuesta y empieza por ella."
+    },
+    {
+     "title": "Conceder",
+     "simple": "«Sí, es caro, y por eso conviene decidir bien» usa el golpe del otro.",
+     "lesson": "Aceptar desarma.",
+     "life": "Prepara una respuesta que empiece por «es cierto» para la objeción más probable."
+    },
+    {
+     "title": "Patos con medida",
+     "simple": "La emoción creíble aparece de menor a mayor.",
+     "lesson": "Contada con sencillez pega más.",
+     "life": "Relata un caso concreto en voz tranquila y deja que el público ponga la emoción."
+    },
+    {
+     "title": "Etos primero",
+     "simple": "Sin confianza, la prueba parece truco.",
+     "lesson": "Se construye antes de necesitarla.",
+     "life": "En una reunión nueva, muestra que entiendes el problema antes de vender la solución."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Me creen?",
+     "text": "Empieza ahí."
+    },
+    {
+     "title": "«Es cierto…»",
+     "text": "Y sigue."
+    }
+   ],
+   "keyTerms": [
+    "etos-patos-logos",
+    "concesion",
+    "credibilidad",
+    "heuristica-del-afecto"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Ser parte de su gente",
+   "lede": "El decoro es encajar, no portarse con elegancia. Y un buen carácter retórico tiene tres partes: virtud, juicio práctico y desinterés.",
+   "centralIdea": "El público te acepta cuando pareces de los suyos, comparte tu causa y cree que sabes qué hacer.",
+   "simple": [
+    "No vayas en traje de baño a la boda ni en traje a la playa."
+   ],
+   "rules": [
+    {
+     "label": "Tres rasgos",
+     "text": "Comparte mis valores, sabe resolver y no busca solo su provecho."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Decoro",
+     "simple": "Vestir, hablar y bromear según ellos esperan.",
+     "lesson": "No es disfrazarse: es respetar su lugar.",
+     "life": "Antes de una visita averigua cómo se saludan, qué palabras usan y qué les molesta."
+    },
+    {
+     "title": "Virtud percibida",
+     "simple": "Es encarnar los valores del grupo, aunque no sean todos los tuyos.",
+     "lesson": "Un valor ajeno presentado como superior los pierde.",
+     "life": "Une tu propuesta al valor que más repiten en sus documentos."
+    },
+    {
+     "title": "Juicio práctico",
+     "simple": "Muestra experiencia, adapta reglas y reconoce el camino intermedio.",
+     "lesson": "La gente confía en quien sabe qué hacer aquí.",
+     "life": "Cuenta brevemente cuándo resolviste algo parecido y qué cambió según el caso."
+    },
+    {
+     "title": "Desinterés",
+     "simple": "Que se vea lo que sacrificas o que llegaste a esa idea a tu pesar.",
+     "lesson": "Si pareces ganar, sospechan.",
+     "life": "Di abiertamente qué ganas tú y por qué aun así les conviene. No finjas desinterés."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Soy de los suyos?",
+     "text": "Aprende su costumbre."
+    },
+    {
+     "title": "Di qué ganas",
+     "text": "Antes de que lo descubran."
+    }
+   ],
+   "keyTerms": [
+    "decoro",
+    "etos-patos-logos",
+    "identidad-social",
+    "credibilidad",
+    "unidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Mover y calmar las emociones",
+   "lede": "Contar una experiencia con detalle la despierta. Bajar la voz, usar humor o dar tiempo la calma. Anunciarla la mata.",
+   "centralIdea": "La emoción sale de lo que alguien cree que pasó y de lo que espera.",
+   "simple": [
+    "No digas «esto te va a dar risa». Cuéntalo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Relato",
+     "simple": "Un caso vivido hace sentir lo que un adjetivo no logra.",
+     "lesson": "Detalles, no etiquetas.",
+     "life": "Cambia «fue terrible» por la hora, el lugar y lo que la persona dijo."
+    },
+    {
+     "title": "Emociones que mueven",
+     "simple": "El enojo empuja a actuar, el sentido de grupo sostiene y el ejemplo a imitar atrae. La tristeza suele inmovilizar.",
+     "lesson": "Elige según el acto que pides.",
+     "life": "Si buscas voluntarios, muestra a gente parecida haciéndolo y no solo la desgracia."
+    },
+    {
+     "title": "Enojo y desprecio",
+     "simple": "Sentirse ignorado enciende la ira más que la pérdida.",
+     "lesson": "Repara el respeto primero.",
+     "life": "Ante un usuario furioso di qué hiciste mal y qué harás, sin «lamentamos las molestias»."
+    },
+    {
+     "title": "Apagar",
+     "simple": "Voz pasiva, humor contra uno mismo y un «entiendo que esto importa» bajan la llama.",
+     "lesson": "Restar importancia al otro la aviva.",
+     "life": "Si alguien exagera, exagera tú un poco su preocupación con seriedad: a menudo la moderará él mismo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Detalle",
+     "text": "No adjetivo."
+    },
+    {
+     "title": "Respeto primero",
+     "text": "Luego solución."
+    }
+   ],
+   "keyTerms": [
+    "heuristica-del-afecto",
+    "idea-pegajosa",
+    "inteligencia-emocional",
+    "etos-patos-logos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Terreno favorable: lugares comunes y marcos",
+   "lede": "Un lugar común es un atajo que el público ya acepta. Una etiqueta decide desde dónde se mira. Acepta sus palabras o cámbialas, pero no las uses sin pensar.",
+   "centralIdea": "Quien define el tema tiene media discusión ganada.",
+   "simple": [
+    "«Ayuda» y «limosna» pueden ser la misma moneda."
+   ],
+   "rules": [
+    {
+     "label": "Escala de defensa",
+     "text": "Hechos. Si no te favorecen, definición. Si no, importancia. Si no, si este es el lugar para discutirlo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Encuentra el lugar común",
+     "simple": "Se oye en lo que repiten: «el cliente primero», «aquí somos familia».",
+     "lesson": "Empieza donde ya están.",
+     "life": "Toma tres frases repetidas de tu organización y escribe tu propuesta apoyada en una."
+    },
+    {
+     "title": "Detecta el rechazo",
+     "simple": "Si repiten siempre la misma frase para decir que no, ahí está su lugar común.",
+     "lesson": "Trabaja sobre esa frase y no contra ella.",
+     "life": "A «siempre se ha hecho así» responde con qué se protegía entonces y cómo tu cambio lo protege mejor."
+    },
+    {
+     "title": "Etiquetas",
+     "simple": "Un nombre carga juicio.",
+     "lesson": "Redefine con calma.",
+     "life": "Si dicen «gasto», pregunta «¿cómo llamarías a algo que evita tres reparaciones al año?»."
+    },
+    {
+     "title": "Marco",
+     "simple": "Elige el asunto más amplio y concreto que comparta más gente. Luego llévalo al futuro.",
+     "lesson": "El marco pequeño del rival te encierra.",
+     "life": "Pasa de «cuánto cuesta el curso» a «cuánto cuesta seguir sin saber hacerlo»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién puso el nombre?",
+     "text": "Cámbialo."
+    },
+    {
+     "title": "Su frase",
+     "text": "Tu apoyo."
+    }
+   ],
+   "keyTerms": [
+    "lugar-comun",
+    "efecto-de-encuadre",
+    "marco-estrecho",
+    "consistencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Lógica para gente ocupada",
+   "lede": "Puedes bajar de una idea compartida a un caso, o subir de ejemplos a una regla. El entimema es el atajo: conclusión y razón en una frase.",
+   "centralIdea": "Un argumento necesita una prueba y una conclusión unidas por un «porque» que el público acepte.",
+   "simple": [
+    "«Lleva paraguas, porque está negro el cielo.» No hizo falta un tratado."
+   ],
+   "rules": [
+    {
+     "label": "Entimema",
+     "text": "Debemos hacer X porque Y, y Y es algo que ellos ya creen."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Deducir",
+     "simple": "Parte de una creencia común y aplícala.",
+     "lesson": "Si la premisa no es de ellos, no hay argumento.",
+     "life": "Completa: «Como a todos nos importa…, conviene…»."
+    },
+    {
+     "title": "Inducir",
+     "simple": "Usa hechos, comparaciones o un relato cuando no comparten la premisa.",
+     "lesson": "El ejemplo construye el terreno.",
+     "life": "Reúne tres casos cercanos y recientes antes de proponer la regla."
+    },
+    {
+     "title": "Encontrar la prueba",
+     "simple": "Busca el «porque» o ponlo. Si no aparece, sospecha.",
+     "lesson": "Vale para tu texto y para el ajeno.",
+     "life": "Subraya en un discurso cada conclusión y escribe al lado su prueba. Cuenta cuántas quedan vacías."
+    },
+    {
+     "title": "Causa y efecto",
+     "simple": "Es la forma preferida para el futuro: si hacemos esto, ocurrirá aquello.",
+     "lesson": "Muestra el paso intermedio.",
+     "life": "Explica el mecanismo en una línea entre la acción y el resultado."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "…porque…",
+     "text": "¿Lo creen?"
+    },
+    {
+     "title": "Tres casos",
+     "text": "Si no comparten la regla."
+    }
+   ],
+   "keyTerms": [
+    "argumento",
+    "premisa",
+    "argumento-deductivo",
+    "argumento-inductivo",
+    "lugar-comun"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Detectar trampas",
+   "lede": "No hace falta memorizar latín. Tres preguntas bastan: ¿la prueba sirve?, ¿me dan las opciones correctas?, ¿la prueba lleva a la conclusión?",
+   "centralIdea": "Una falacia es una prueba mala, un número equivocado de opciones o una conclusión que no se sigue.",
+   "simple": [
+    "«Desayunas bien o serás un fracaso.» ¿Y el almuerzo?"
+   ],
+   "rules": [
+    {
+     "label": "Tres preguntas",
+     "text": "Prueba, opciones, salto."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Prueba mala",
+     "simple": "Un parecido falso, un caso único o una costumbre no demuestran.",
+     "lesson": "Pide un ejemplo del mismo tipo.",
+     "life": "A «mi abuelo fumó y vivió noventa años» responde «¿y cuántos fumadores no llegaron?».",
+     "crossRef": "Es el sesgo de supervivencia."
+    },
+    {
+     "title": "Opciones falsas",
+     "simple": "Dos salidas cuando hay cinco, o varias preguntas metidas en una.",
+     "lesson": "Separa y añade.",
+     "life": "Di «hay al menos otra posibilidad» y nómbrala."
+    },
+    {
+     "title": "Salto",
+     "simple": "Que algo ocurra después no significa que ocurra por eso.",
+     "lesson": "Busca otra causa.",
+     "life": "Pregunta qué más cambió en la misma fecha.",
+     "crossRef": "Rulebook for Arguments da la lista completa."
+    },
+    {
+     "title": "Lo que de verdad rompe el diálogo",
+     "simple": "Gritar, humillar, amenazar, insistir en el pasado o negarse a elegir. Una falacia pequeña puede tolerarse; esto no.",
+     "lesson": "Señala la regla rota.",
+     "life": "Di «quiero resolverlo; si seguimos con insultos, lo dejamos para mañana»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Sirve? ¿Falta? ¿Salta?",
+     "text": "Tres."
+    },
+    {
+     "title": "¿Qué más cambió?",
+     "text": "Pregunta de causas."
+    }
+   ],
+   "keyTerms": [
+    "falacia",
+    "falso-dilema",
+    "correlacion-y-causa",
+    "sesgo-de-supervivencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Medir la confianza que merece alguien",
+   "lede": "Son los tres rasgos del carácter vistos desde el otro lado. Sirven con vendedores, políticos, asesores y expertos.",
+   "centralIdea": "Antes de creer, mira qué gana, si vive lo que dice y si sabe adaptar su consejo.",
+   "simple": [
+    "Si el barbero dice que necesitas corte, sonríe."
+   ],
+   "rules": [
+    {
+     "label": "Detector",
+     "text": "Necesidad: ¿sus intereses coinciden con los míos? Extremos: ¿pinta lo contrario como locura? Ajuste: ¿pregunta por mi caso?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Interés",
+     "simple": "Si gana distinto que tú, escucha con cuidado.",
+     "lesson": "No es deshonesto, es información.",
+     "life": "Pregunta «¿cómo te pagan si elijo la otra opción?»."
+    },
+    {
+     "title": "Extremos",
+     "simple": "Quien llama radical a todo lo que no es suyo quiere mover el centro.",
+     "lesson": "Averigua dónde está el término medio.",
+     "life": "Pide que describa la mejor versión de la opción contraria."
+    },
+    {
+     "title": "Ajuste",
+     "simple": "La persona sabia dice «depende» y pregunta.",
+     "lesson": "Una receta idéntica para todos es venta.",
+     "life": "Cuenta cuántas preguntas te hizo antes de recomendar."
+    },
+    {
+     "title": "Tres cualidades",
+     "simple": "Conoce casos parecidos, descubre lo que falta y separa lo importante.",
+     "lesson": "Compruébalas con una pregunta concreta.",
+     "life": "«¿Cuándo recomendarías no comprarlo?». La respuesta dice mucho."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cuándo no?",
+     "text": "Pregúntalo siempre."
+    },
+    {
+     "title": "Depende",
+     "text": "Buena señal."
+    }
+   ],
+   "keyTerms": [
+    "principal-agente",
+    "credibilidad",
+    "informacion-asimetrica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "El momento, el medio y la salida de un error",
+   "lede": "El kairós es saber cuándo la mente ajena está abierta. Se combina con el canal: la voz lleva carácter, la imagen emoción y lo escrito razón.",
+   "centralIdea": "La misma frase convence hoy y estorba mañana.",
+   "simple": [
+    "No pidas permiso cuando papá busca las llaves."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ver la apertura",
+     "simple": "Una mala experiencia reciente, un cambio de jefe o una duda expresada abren un momento.",
+     "lesson": "Espera o créalo.",
+     "life": "Anota las señales de que tu jefatura está receptiva y guarda tu petición para entonces.",
+     "crossRef": "Pre-Suasion estudia ese instante previo."
+    },
+    {
+     "title": "Elegir el canal",
+     "simple": "Un correo no consuela y una llamada no documenta.",
+     "lesson": "Junta canal y propósito.",
+     "life": "Mala noticia en persona, acuerdo por escrito, idea compleja con dibujo."
+    },
+    {
+     "title": "Reparar",
+     "simple": "Tras un error, fija la meta, sé el primero en decirlo, pasa al futuro y muestra qué cambiará.",
+     "lesson": "Una disculpa que solo te rebaja pide consuelo; una corrección pide confianza.",
+     "life": "«Envié mal los datos. Ya corregí y desde hoy habrá doble revisión. Esto llega a las cuatro»."
+    },
+    {
+     "title": "No repitas el ataque",
+     "simple": "Negar una acusación con sus palabras la fija.",
+     "lesson": "Usa las tuyas.",
+     "life": "En vez de «no somos lentos», di «respondemos en dos días y aquí está el registro»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Está abierta?",
+     "text": "La mente, no la puerta."
+    },
+    {
+     "title": "Ya corregí",
+     "text": "Y así será."
+    }
+   ],
+   "keyTerms": [
+    "kairos",
+    "momento-privilegiado",
+    "reputacion",
+    "salvar-la-cara"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Recordar, decir y dar forma",
+   "lede": "Son cinco pasos clásicos. El orden útil es: carácter al principio, razón en medio y emoción al final. Las figuras hacen que una frase se quede.",
+   "centralIdea": "Un buen discurso inventa, ordena, elige palabras, se recuerda y se pronuncia.",
+   "simple": [
+    "Primero te conocen, luego te entienden, al final se levantan contigo."
+   ],
+   "rules": [
+    {
+     "label": "Orden",
+     "text": "Presentación, hechos, división de posturas, prueba, refutación y cierre."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Inventar",
+     "simple": "Decide la meta, el asunto, el público y las objeciones antes de escribir.",
+     "lesson": "El trabajo está antes de la primera frase.",
+     "life": "Usa media hoja con esas cuatro cosas para tu próxima charla."
+    },
+    {
+     "title": "Figuras",
+     "simple": "Repetir al inicio, contrastar o voltear una frase la hace memorable.",
+     "lesson": "Una sola bien puesta basta.",
+     "life": "Convierte tu idea central en un contraste: «No necesitamos más datos; necesitamos una decisión»."
+    },
+    {
+     "title": "Voz y cuerpo",
+     "simple": "Volumen suficiente, pausas y mirada.",
+     "lesson": "El silencio subraya.",
+     "life": "Ensaya de pie y calla dos segundos tras la frase principal."
+    },
+    {
+     "title": "Retórica con responsabilidad",
+     "simple": "Una comunidad que sabe discutir puede acordar sin violencia.",
+     "lesson": "Usa estas herramientas donde aceptarías que las usen contigo.",
+     "life": "Después de persuadir a alguien, pregúntate si seguiría agradecido al conocer tus recursos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Enseña a disentir",
+     "text": "Da a tu equipo las preguntas de este libro. Un grupo que detecta malos argumentos te protege también de los tuyos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Carácter, razón, emoción",
+     "text": "En ese orden."
+    },
+    {
+     "title": "Una figura",
+     "text": "Bien puesta."
+    }
+   ],
+   "keyTerms": [
+    "etos-patos-logos",
+    "idea-pegajosa",
+    "zona-de-posible-acuerdo",
+    "principio-de-caridad"
+   ],
+   "exercises": []
+  }
+ ]
+}

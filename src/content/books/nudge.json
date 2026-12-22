@@ -1,0 +1,604 @@
+{
+ "slug": "nudge",
+ "title": "Nudge",
+ "titleEs": "Un pequeño empujón",
+ "author": "Richard H. Thaler y Cass R. Sunstein",
+ "year": 2008,
+ "level": 8,
+ "order": 65,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "El modo en que se presentan las opciones cambia lo que elegimos, aunque nadie quite ninguna. Thaler y Sunstein llaman a esto arquitectura de decisiones y proponen usarla para ayudar sin obligar.",
+ "whyItMatters": "Si preparas un formulario, un menú o una reunión, ya estás influyendo. Hacerlo con cuidado mejora decisiones; hacerlo con mala intención las empeora. Conviene saber distinguirlo.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Todo diseño empuja",
+   "lede": "Quien acomoda la comida de una cafetería influye aunque no quiera. La pregunta no es si influir, sino cómo hacerlo de manera honesta y revisable.",
+   "centralIdea": "No existe una presentación neutral; alguien decide el orden, el tamaño y lo que pasa si no eliges.",
+   "simple": [
+    "Pon la fruta a la altura de los ojos y se irá primero la fruta."
+   ],
+   "rules": [
+    {
+     "label": "Definición",
+     "text": "Un empujoncito cambia la conducta de forma previsible, se puede evitar con facilidad y no prohíbe ni castiga."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Arquitecto sin saberlo",
+     "simple": "Médicos, maestros, padres y programadores ordenan opciones todos los días.",
+     "lesson": "Reconocerlo trae responsabilidad.",
+     "life": "Revisa el último formulario que hiciste y pregunta qué elige quien tiene prisa."
+    },
+    {
+     "title": "Humanos y seres de manual",
+     "simple": "La economía clásica imaginó gente que calcula siempre y nunca flaquea. Las personas reales olvidan, se cansan y procrastinan.",
+     "lesson": "Diseña para la gente que existe.",
+     "life": "Prueba tu proceso con alguien cansado y sin explicarle nada. Anota dónde se detiene."
+    },
+    {
+     "title": "Libertad fácil",
+     "simple": "Si salir de la opción exige cinco llamadas, ya no es un empujoncito.",
+     "lesson": "El costo de elegir otra cosa debe ser casi nulo.",
+     "life": "Comprueba cuántos pasos hay para darse de baja de tu servicio y redúcelos a los mismos que para darse de alta."
+    },
+    {
+     "title": "¿Mejor según quién?",
+     "simple": "La medida es lo que la propia persona consideraría mejor con calma.",
+     "lesson": "No lo que le conviene al diseñador.",
+     "life": "Pregunta a varios usuarios, un mes después, si están contentos con lo que eligieron."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Neutral no existe",
+     "text": "Hazlo bien."
+    },
+    {
+     "title": "¿Fácil salir?",
+     "text": "Entonces sí."
+    }
+   ],
+   "keyTerms": [
+    "arquitectura-de-decisiones",
+    "empujoncito",
+    "paternalismo-libertario",
+    "homo-economicus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Por qué necesitamos ayuda",
+   "lede": "Hay una parte rápida que responde y otra lenta que vigila. Cuando la lenta está ocupada, mandan el ancla, el ejemplo reciente y lo conocido.",
+   "centralIdea": "Usamos atajos que casi siempre sirven y a veces fallan de forma previsible.",
+   "simple": [
+    "Con la casa en llamas nadie lee las instrucciones."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Atajos y errores",
+     "simple": "Anclamos en cifras irrelevantes, juzgamos por lo fácil de recordar y vemos patrones en rachas.",
+     "lesson": "El error común se puede prever y, por tanto, prevenir.",
+     "life": "Si pides un donativo, piensa bien qué cifras sugieres: serán el punto de partida."
+    },
+    {
+     "title": "Demasiado optimismo",
+     "simple": "Casi todos creen que a ellos no les pasará.",
+     "lesson": "Recordar un caso o una cifra cercana ayuda.",
+     "life": "Antes de firmar un préstamo, escribe qué harías si perdieras tu ingreso tres meses."
+    },
+    {
+     "title": "Perder duele más",
+     "simple": "Preferimos no perder antes que ganar lo mismo. Eso y la pereza sostienen lo que ya tenemos.",
+     "lesson": "Presentar algo como pérdida mueve más. Úsalo con verdad.",
+     "life": "Prueba «perderás tu cita si no confirmas» frente a «confirma tu cita» y mide."
+    },
+    {
+     "title": "Marcos",
+     "simple": "«Noventa de cada cien viven» y «diez de cada cien mueren» dicen lo mismo y producen decisiones distintas.",
+     "lesson": "Muestra las dos formas cuando importe.",
+     "life": "Al explicar un riesgo, da ambas versiones con el mismo denominador.",
+     "crossRef": "Se estudia en Thinking, Fast and Slow."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mismo dato",
+     "text": "Dos marcos."
+    },
+    {
+     "title": "Error previsible",
+     "text": "Error prevenible."
+    }
+   ],
+   "keyTerms": [
+    "sistema-1-y-sistema-2",
+    "anclaje",
+    "aversion-a-la-perdida",
+    "efecto-de-encuadre",
+    "sesgo-optimista"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Tentación y piloto automático",
+   "lede": "Dentro de cada persona hay quien planea y quien actúa. El que planea puede ganar si cambia el entorno antes, no si riñe después.",
+   "centralIdea": "Queremos una cosa en frío y hacemos otra en caliente.",
+   "simple": [
+    "La mejor forma de no comer las galletas es que no estén en la mesa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Frío y caliente",
+     "simple": "Al decidir con hambre, enojo o prisa subestimamos cuánto nos cambia ese estado.",
+     "lesson": "Decide antes de llegar al momento.",
+     "life": "Haz la lista del supermercado después de comer y no añadas nada en la tienda."
+    },
+    {
+     "title": "Sin pensar",
+     "simple": "Muchas conductas se repiten sin decisión. Un plato grande hace servir más.",
+     "lesson": "Cambia el tamaño y cambia la conducta.",
+     "life": "Usa platos más pequeños o deja el teléfono en otra habitación durante una semana."
+    },
+    {
+     "title": "Compromisos",
+     "simple": "Poner dinero, testigos o barreras ayuda al planificador.",
+     "lesson": "Hazlo cuando estés sereno.",
+     "life": "Programa hoy un traslado automático de ahorro para el día del pago.",
+     "crossRef": "Es un contrato de Ulises."
+    },
+    {
+     "title": "Cuentas mentales",
+     "simple": "Separar el dinero en sobres va contra la lógica de que todo dinero vale igual, y aun así protege.",
+     "lesson": "Un truco imperfecto puede servir.",
+     "life": "Abre una cuenta aparte con el nombre de la meta.",
+     "crossRef": "Se detalla en la contabilidad mental."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Decide sin hambre",
+     "text": "En todo."
+    },
+    {
+     "title": "Fuera de la vista",
+     "text": "Medio ganado."
+    }
+   ],
+   "keyTerms": [
+    "contrato-de-ulises",
+    "contabilidad-mental",
+    "sistema-1-y-sistema-2",
+    "bucle-del-habito"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Seguir al rebaño",
+   "lede": "Los otros informan y también presionan. Por eso una frase sobre lo que la mayoría hace mueve más que un sermón.",
+   "centralIdea": "Hacemos lo que creemos que hacen los demás; decirlo bien puede ayudar o dañar.",
+   "simple": [
+    "Si todos miran al cielo, miras."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Norma verdadera",
+     "simple": "Decir «la mayoría paga a tiempo», si es cierto, anima a pagar.",
+     "lesson": "La gente quiere estar en lo normal.",
+     "life": "Escribe un recordatorio con el dato real de tu grupo más cercano: mismo edificio, misma área."
+    },
+    {
+     "title": "Efecto contrario",
+     "simple": "Lamentar que «muchos faltan a su cita» enseña que faltar es normal.",
+     "lesson": "No anuncies la mala conducta como común.",
+     "life": "Cambia «el 30 % no viene» por «siete de cada diez vienen o avisan»."
+    },
+    {
+     "title": "Los que ya iban bien",
+     "simple": "Saber que consumes menos que el promedio puede hacerte gastar más.",
+     "lesson": "Añade una señal de aprobación.",
+     "life": "Junto al dato, felicita a quien va por debajo."
+    },
+    {
+     "title": "Preguntar por la intención",
+     "simple": "Preguntar si alguien hará algo, y cuándo y cómo, aumenta que lo haga.",
+     "lesson": "Un plan concreto une deseo y acto.",
+     "life": "Sustituye «¿vendrás a vacunarte?» por «¿qué día y a qué hora vendrás?».",
+     "crossRef": "Son las intenciones de implementación."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Muestra lo bueno",
+     "text": "No lo malo."
+    },
+    {
+     "title": "¿Qué día?",
+     "text": "¿A qué hora?"
+    }
+   ],
+   "keyTerms": [
+    "prueba-social",
+    "influencia-social",
+    "intencion-de-implementacion",
+    "efecto-manada"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Cuándo hace falta un empujón",
+   "lede": "Aprendemos bien cuando repetimos y vemos el resultado pronto. Una hipoteca, una pensión o un tratamiento no dan esa oportunidad.",
+   "centralIdea": "Ayuda donde la decisión es rara, difícil, con efecto lejano o sin respuesta clara.",
+   "simple": [
+    "Aprendes a tirar al aro tirando cien veces. A elegir casa, casi nunca."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Beneficio hoy, costo mañana",
+     "simple": "El cigarrillo gusta ahora y daña después. El ejercicio cuesta ahora y sirve después.",
+     "lesson": "Esos dos grupos piden ayuda distinta: freno para uno y arranque para el otro.",
+     "life": "Clasifica tres hábitos tuyos y diseña un freno o un arranque."
+    },
+    {
+     "title": "Difícil y poco frecuente",
+     "simple": "Cuantas menos veces decidas algo, más útil es una guía.",
+     "lesson": "Concentra el diseño ahí.",
+     "life": "Prepara para empleados nuevos una recomendación clara de seguro o pensión con motivo y alternativa."
+    },
+    {
+     "title": "Sin respuesta",
+     "simple": "Si nunca sabrás qué habría pasado, no corriges.",
+     "lesson": "Crea retroalimentación.",
+     "life": "Envía a los tres meses un resumen simple de lo que la persona eligió y cuánto le cuesta."
+    },
+    {
+     "title": "Mercados que no protegen",
+     "simple": "Las empresas ganan ayudando a acertar o explotando el error.",
+     "lesson": "Competir no basta cuando el cliente no puede juzgar.",
+     "life": "Desconfía de garantías extendidas y servicios cuyo valor nadie sabe calcular."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Rara, difícil, lejana",
+     "text": "Ahí ayuda."
+    },
+    {
+     "title": "Dale respuesta",
+     "text": "Para que aprenda."
+    }
+   ],
+   "keyTerms": [
+    "arquitectura-de-decisiones",
+    "retroalimentacion",
+    "informacion-asimetrica",
+    "ilusion-de-concentracion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Las herramientas del arquitecto",
+   "lede": "Son seis piezas. Ninguna obliga. Todas parten de la misma pregunta: ¿qué hará una persona ocupada que no leyó nada?",
+   "centralIdea": "Defectos, errores previstos, respuesta, equivalencias, incentivos y opciones ordenadas.",
+   "simple": [
+    "Si la puerta tiene un asa, todos tiran. No pongas un letrero de «empuje»: cambia el asa."
+   ],
+   "rules": [
+    {
+     "label": "Hazlo fácil",
+     "text": "Si quieres que ocurra, quita pasos antes de añadir motivos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Opción por defecto",
+     "simple": "Lo que pasa sin hacer nada gana casi siempre. Elígelo con cuidado o pide una elección activa.",
+     "lesson": "Es la herramienta más fuerte.",
+     "life": "Inscribe al ahorro por defecto con salida en un clic y aviso claro. En temas muy personales, pregunta en vez de suponer."
+    },
+    {
+     "title": "Espera errores",
+     "simple": "La gente olvidará, invertirá y se confundirá.",
+     "lesson": "El buen diseño los hace imposibles o inofensivos.",
+     "life": "Haz que el sistema avise si el correo dice «adjunto» y no hay archivo."
+    },
+    {
+     "title": "Da respuesta",
+     "simple": "Una señal inmediata corrige.",
+     "lesson": "Demasiadas alarmas se ignoran.",
+     "life": "Muestra al usuario un color cuando el campo esté bien, no solo cuando falle."
+    },
+    {
+     "title": "Traduce",
+     "simple": "«Consumo en kilovatios» no dice nada; «dinero al mes», sí.",
+     "lesson": "Lleva la opción a lo que la persona vivirá.",
+     "life": "Convierte el costo de un plan en total anual y en horas de trabajo."
+    },
+    {
+     "title": "Ordena opciones",
+     "simple": "Con muchas, hace falta filtrar por lo que importa.",
+     "lesson": "Más alternativas sin guía paralizan.",
+     "life": "Ofrece tres recomendadas, un buscador y la lista completa detrás."
+    },
+    {
+     "title": "Incentivos visibles",
+     "simple": "¿Quién usa, quién elige, quién paga y quién gana?",
+     "lesson": "Si no se nota, no influye.",
+     "life": "Muestra el costo en el momento de usar y no solo en la factura."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y si no hace nada?",
+     "text": "Diseña eso."
+    },
+    {
+     "title": "Cambia el asa",
+     "text": "No el letrero."
+    }
+   ],
+   "keyTerms": [
+    "opcion-por-defecto",
+    "arquitectura-de-decisiones",
+    "retroalimentacion",
+    "incentivos",
+    "sesgo-del-statu-quo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Ahorrar y endeudarse",
+   "lede": "Inscribir por defecto sube la participación. Subir el ahorro junto con cada aumento de sueldo evita sentir la pérdida.",
+   "centralIdea": "Ahorrar es difícil porque exige calcular, resistir y hacer trámites; quita los tres obstáculos.",
+   "simple": [
+    "Guarda la mitad del aumento antes de verlo. No lo extrañarás."
+   ],
+   "rules": [
+    {
+     "label": "Ahorra más mañana",
+     "text": "Comprométete hoy a elevar tu ahorro cuando suba tu ingreso."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Inscripción automática",
+     "simple": "Mucha gente quiere ahorrar y nunca completa el formulario.",
+     "lesson": "El defecto convierte intención en hecho.",
+     "life": "Pide a tu banco o empresa un traslado fijo el día de cobro."
+    },
+    {
+     "title": "Cuidado con el nivel inicial",
+     "simple": "Un porcentaje bajo por defecto también se vuelve costumbre.",
+     "lesson": "Un mal defecto se queda años.",
+     "life": "Revisa si tu aporte sigue en la cifra que venía puesta y calcula si alcanza."
+    },
+    {
+     "title": "Repartir sin pensar",
+     "simple": "Ante cinco fondos ponemos una quinta parte en cada uno.",
+     "lesson": "El menú decide la mezcla.",
+     "life": "Antes de elegir, define cuánto riesgo toleras y solo después mira la lista."
+    },
+    {
+     "title": "Crédito",
+     "simple": "Las cuotas mínimas anclan el pago y ocultan el costo.",
+     "lesson": "Mira el total.",
+     "life": "Calcula cuánto pagarás si solo cubres el mínimo y programa una cifra mayor."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "El aumento",
+     "text": "La mitad, a ahorro."
+    },
+    {
+     "title": "¿Quién puso este número?",
+     "text": "Revísalo."
+    }
+   ],
+   "keyTerms": [
+    "opcion-por-defecto",
+    "aversion-a-la-perdida",
+    "interes-compuesto",
+    "anclaje"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Salud, ambiente y servicios",
+   "lede": "Funcionan mejor cuando atacan un obstáculo concreto. No sustituyen impuestos, leyes o inversión si el problema es grande.",
+   "centralIdea": "Un recordatorio, una señal o un formulario corto puede cambiar más que una campaña.",
+   "simple": [
+    "Un mensaje dice «mañana a las 9». Vas. Sin mensaje, se te pasa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Recordar a tiempo",
+     "simple": "Muchas citas se pierden por olvido y no por desinterés.",
+     "lesson": "Avisa cuando todavía se pueda actuar.",
+     "life": "Manda un mensaje dos días antes con hora, lugar y un enlace para cambiarla."
+    },
+    {
+     "title": "Decisiones médicas",
+     "simple": "Paciente y médico también usan atajos.",
+     "lesson": "Presenta opciones con frecuencias y pregunta por lo que valora la persona.",
+     "life": "Usa «de cada cien personas como usted…» y un dibujo de cien puntos."
+    },
+    {
+     "title": "Donación de órganos",
+     "simple": "El registro por defecto y la elección activa plantean dilemas distintos, y la familia influye.",
+     "lesson": "Lo eficaz no siempre es lo más legítimo.",
+     "life": "En temas delicados prefiere preguntar con claridad y facilitar el registro."
+    },
+    {
+     "title": "Clima y energía",
+     "simple": "Mostrar consumo ayuda, pero el precio de contaminar importa más.",
+     "lesson": "El empujoncito acompaña, no reemplaza.",
+     "life": "Combina información, tarifa y equipos eficientes.",
+     "crossRef": "Se une al impuesto pigouviano de The Undercover Economist."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué obstáculo?",
+     "text": "Quítalo."
+    },
+    {
+     "title": "Problema grande",
+     "text": "Herramienta grande también."
+    }
+   ],
+   "keyTerms": [
+    "externalidad",
+    "impuesto-pigouviano",
+    "arquitectura-de-decisiones",
+    "efecto-de-encuadre"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "El lodo",
+   "lede": "Formularios largos, esperas y bajas imposibles son empujones al revés. Limpiar lodo suele costar poco y ayudar mucho.",
+   "centralIdea": "Las trabas también son diseño, y muchas veces castigan a quien más ayuda necesita.",
+   "simple": [
+    "Entrar es una puerta. Salir, un laberinto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Auditoría de lodo",
+     "simple": "Cuenta pasos, minutos, documentos y viajes.",
+     "lesson": "Lo que no se mide no se siente.",
+     "life": "Haz tú mismo el trámite como usuario nuevo y cronométralo."
+    },
+    {
+     "title": "Asimetría sospechosa",
+     "simple": "Si inscribirse es un clic y cancelar una llamada, alguien gana con la traba.",
+     "lesson": "Exige simetría.",
+     "life": "Antes de una prueba gratuita, pon una alarma para cancelar dos días antes."
+    },
+    {
+     "title": "Trabas útiles",
+     "simple": "A veces una pausa protege, como confirmar antes de borrar o transferir.",
+     "lesson": "La fricción correcta está donde el error es irreversible.",
+     "life": "Añade confirmación solo a acciones que no se pueden deshacer."
+    },
+    {
+     "title": "Pedir lo que ya se sabe",
+     "simple": "Solicitar dos veces el mismo dato es lodo puro.",
+     "lesson": "Reutiliza información con permiso.",
+     "life": "Elimina tres campos de tu formulario principal esta semana."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cuenta los pasos",
+     "text": "Y quita."
+    },
+    {
+     "title": "Entrar igual que salir",
+     "text": "Es lo justo."
+    }
+   ],
+   "keyTerms": [
+    "lodo-administrativo",
+    "costo-de-cambio",
+    "limite-de-trabajo-en-curso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Objeciones y ética",
+   "lede": "La crítica más seria no es que influya, sino quién decide, con qué interés y si la persona puede notarlo. También hay evidencia desigual: algunos efectos grandes en estudios fueron menores al ampliarlos.",
+   "centralIdea": "Un buen empujoncito podría explicarse en público sin vergüenza.",
+   "simple": [
+    "Si te da pena contarlo, no lo hagas."
+   ],
+   "rules": [
+    {
+     "label": "Prueba de publicidad",
+     "text": "¿Lo defenderías delante de las personas a quienes empujas?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pendiente resbaladiza",
+     "simple": "Se teme pasar del consejo a la prohibición.",
+     "lesson": "Pon la salida fácil como frontera firme.",
+     "life": "Escribe junto a cada diseño cómo se rechaza y revísalo cada año."
+    },
+    {
+     "title": "Manipular",
+     "simple": "Ocultar información o explotar una debilidad para ganar tú no es ayudar.",
+     "lesson": "La intención y la transparencia importan.",
+     "life": "Pregunta si la persona, al entenderlo, daría las gracias o pediría su dinero."
+    },
+    {
+     "title": "Probar antes de extender",
+     "simple": "Lo que sirvió en un lugar puede fallar aquí.",
+     "lesson": "Mide con grupo de comparación.",
+     "life": "Envía dos versiones de un mensaje a grupos al azar y compara conducta, no opiniones."
+    },
+    {
+     "title": "No tapar causas",
+     "simple": "Pedir a la gente que elija mejor puede distraer de reglas injustas o salarios bajos.",
+     "lesson": "Revisa primero la estructura.",
+     "life": "Ante mala asistencia a citas, comprueba si el horario y el transporte lo permiten antes de mandar mensajes."
+    },
+    {
+     "title": "Defiéndete",
+     "simple": "Aprende a ver los empujones dirigidos a ti.",
+     "lesson": "Pregunta qué pasaría sin hacer nada y quién eligió eso.",
+     "life": "En tu próxima compra en línea, revisa casillas ya marcadas, relojes y «opción recomendada»."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diseña y rinde cuentas",
+     "text": "Lleva un registro de defectos y mensajes que usa tu área, con motivo, resultado y responsable."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Lo contarías?",
+     "text": "Entonces hazlo."
+    },
+    {
+     "title": "Casilla marcada",
+     "text": "¿Quién ganó?"
+    }
+   ],
+   "keyTerms": [
+    "paternalismo-libertario",
+    "pendiente-resbaladiza",
+    "empujoncito",
+    "armas-de-influencia"
+   ],
+   "exercises": []
+  }
+ ]
+}

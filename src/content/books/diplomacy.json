@@ -1,0 +1,742 @@
+{
+ "slug": "diplomacy",
+ "title": "Diplomacy",
+ "titleEs": "Diplomacia",
+ "author": "Henry Kissinger",
+ "year": 1994,
+ "level": 15,
+ "order": 90,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. El autor fue secretario de Estado y participó en hechos que narra: léelo como análisis y también como defensa.",
+ "intro": "Un repaso a cuatro siglos de relaciones entre potencias, desde Richelieu hasta el final de la Guerra Fría. Su pregunta es cómo se construye un orden estable entre Estados que no confían unos en otros.",
+ "whyItMatters": "Enseña a combinar fuerza, legitimidad y límites. Sirve para leer noticias y para manejar relaciones largas donde nadie puede mandar sobre todos.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Dos tradiciones: ideales e intereses",
+   "lede": "Kissinger compara a Theodore Roosevelt, que veía potencias en competencia, con Wilson, que veía un mundo unido por leyes y democracia. Según él, Estados Unidos habla casi siempre como Wilson.",
+   "centralIdea": "La política exterior oscila entre extender principios y equilibrar fuerzas; ninguna basta sola.",
+   "simple": [
+    "Uno pregunta «¿es justo?». Otro, «¿se puede sostener?». Haz las dos."
+   ],
+   "rules": [
+    {
+     "label": "Dos preguntas",
+     "text": "¿Qué valores servimos? ¿Qué equilibrio lo hace posible?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ideales",
+     "simple": "Dan apoyo, dirección y límites. Sin poder se quedan en discurso.",
+     "lesson": "Un principio necesita quien lo sostenga.",
+     "life": "Junto a tu valor más importante escribe con qué medios lo defenderás."
+    },
+    {
+     "title": "Intereses",
+     "simple": "Permiten medir y negociar. Sin valores pierden apoyo y rumbo.",
+     "lesson": "El cálculo solo no convence.",
+     "life": "Explica una decisión interesada en términos que la otra parte vea aceptables."
+    },
+    {
+     "title": "Excepción",
+     "simple": "Creerse distinto lleva a retirarse del mundo o a querer reformarlo.",
+     "lesson": "Las dos salidas evitan convivir.",
+     "life": "Pregunta qué regla aceptarías si te la aplicaran a ti."
+    },
+    {
+     "title": "Límites",
+     "simple": "Ningún país puede remediar todo ni desentenderse de todo.",
+     "lesson": "Elegir es parte de la moral.",
+     "life": "Divide tus causas en imprescindibles, deseables y ajenas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Justo? ¿Sostenible?",
+     "text": "Las dos."
+    },
+    {
+     "title": "Aplicada a mí",
+     "text": "¿La acepto?"
+    }
+   ],
+   "keyTerms": [
+    "legitimidad-internacional",
+    "realpolitik",
+    "poder",
+    "intereses-vs-posiciones"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Del interés al equilibrio",
+   "lede": "Richelieu, cardenal católico, apoyó a protestantes para debilitar a los Habsburgo. Puso el interés del Estado sobre la fe. Los demás copiaron, y de ese choque salió un equilibrio que nadie había diseñado.",
+   "centralIdea": "Cuando ya no hubo una autoridad por encima de todos, los Estados aprendieron a frenarse unos a otros.",
+   "simple": [
+    "Cinco niños y un balón. Si uno crece mucho, los otros se juntan."
+   ],
+   "rules": [
+    {
+     "label": "Equilibrio",
+     "text": "Limita la dominación. No promete paz ni justicia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Razón de Estado",
+     "simple": "Da libertad y no trae freno propio: siempre hay un motivo para un poco más.",
+     "lesson": "Sin límite, el interés se come a sí mismo.",
+     "life": "Define cuánto es suficiente antes de empezar a ganar."
+    },
+    {
+     "title": "El que equilibra",
+     "simple": "Inglaterra apoyaba al lado débil para que nadie dominara el continente.",
+     "lesson": "Quien puede inclinar la balanza pesa más que su tamaño.",
+     "life": "En tu grupo mira quién decide los empates y qué necesita."
+    },
+    {
+     "title": "Requisitos",
+     "simple": "Libertad para cambiar de aliado, varios actores y metas limitadas.",
+     "lesson": "Si las alianzas se vuelven rígidas, el mecanismo falla.",
+     "life": "Revisa si aún puedes apoyar a cada parte según el asunto."
+    },
+    {
+     "title": "Precio para otros",
+     "simple": "Los países pequeños fueron repartidos en nombre del equilibrio.",
+     "lesson": "Lo estable no es siempre justo.",
+     "life": "Pregunta quién paga la calma."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cuánto basta?",
+     "text": "Antes."
+    },
+    {
+     "title": "¿Quién paga la calma?",
+     "text": "Míralo."
+    }
+   ],
+   "keyTerms": [
+    "equilibrio-de-poder",
+    "razon-de-estado",
+    "votante-pivote",
+    "suficiencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El orden de Viena",
+   "lede": "En 1815 los vencedores reintegraron a Francia en lugar de humillarla. Metternich, Castlereagh y otros crearon reuniones entre potencias. No hubo guerra general en un siglo, aunque sí represión y guerras menores.",
+   "centralIdea": "Una paz dura más cuando hay equilibrio y también acuerdo sobre qué es legítimo.",
+   "simple": [
+    "Acabó la pelea. En vez de echarlo, le guardaron una silla."
+   ],
+   "rules": [
+    {
+     "label": "Dos pilares",
+     "text": "El equilibrio reduce la ocasión de usar la fuerza. Los valores compartidos reducen el deseo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Incluir al vencido",
+     "simple": "Quien no tiene lugar en el orden trabajará para romperlo.",
+     "lesson": "La generosidad puede ser cálculo.",
+     "life": "Tras una disputa ofrece al que perdió una tarea real en la nueva etapa."
+    },
+    {
+     "title": "Hablar con regularidad",
+     "simple": "Las reuniones evitaban que cada problema fuera una crisis.",
+     "lesson": "El canal se abre antes.",
+     "life": "Fija un encuentro mensual con el área con la que más chocas, aunque no haya problema."
+    },
+    {
+     "title": "Orden que no cambia",
+     "simple": "El sistema protegía a reyes frente a pueblos que pedían derechos.",
+     "lesson": "Sin vía de cambio, la presión se acumula.",
+     "life": "Añade a tu acuerdo una fórmula para modificarlo."
+    },
+    {
+     "title": "Aliado que se cansa",
+     "simple": "Inglaterra quería impedir dominación; Austria, evitar revoluciones. Cuando divergieron, el conjunto se debilitó.",
+     "lesson": "Comparte la meta y también la razón.",
+     "life": "Pregunta a cada socio qué lo haría salir."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Una silla",
+     "text": "Para el vencido."
+    },
+    {
+     "title": "¿Qué te haría salir?",
+     "text": "Pregunta."
+    }
+   ],
+   "keyTerms": [
+    "legitimidad-internacional",
+    "equilibrio-de-poder",
+    "sombra-del-futuro",
+    "procedimiento-justo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Bismarck y el peligro del maestro",
+   "lede": "Napoleón III buscó cambios y deshizo lo que lo protegía. Bismarck unificó Alemania con guerras cortas y luego tejió alianzas para que nadie se uniera contra ella. Sus sucesores no supieron sostenerlo.",
+   "centralIdea": "Un sistema demasiado hábil puede funcionar solo mientras vive quien lo entiende.",
+   "simple": [
+    "Hizo un nudo precioso. Nadie más sabía desatarlo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Parar a tiempo",
+     "simple": "Tras vencer a Austria evitó humillarla para poder contar con ella.",
+     "lesson": "El rival de hoy puede ser socio mañana.",
+     "life": "En tu victoria escribe qué dejarás sin tomar."
+    },
+    {
+     "title": "Agravio que queda",
+     "simple": "Tomar Alsacia y Lorena dejó a Francia sin motivo para reconciliarse.",
+     "lesson": "Una ganancia puede fijar un enemigo.",
+     "life": "Calcula cuánto cuesta vigilar para siempre lo que ganas."
+    },
+    {
+     "title": "Más opciones que los demás",
+     "simple": "Procuró estar más cerca de cada potencia de lo que ellas estaban entre sí.",
+     "lesson": "La posición vale más que un gesto.",
+     "life": "Dibuja el triángulo de tus relaciones y refuerza el lado más débil."
+    },
+    {
+     "title": "Dependencia de una mente",
+     "simple": "Compromisos secretos y cruzados exigían un talento raro.",
+     "lesson": "Construye para sucesores normales.",
+     "life": "Haz que otra persona dirija tu sistema una semana sin tu ayuda."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué dejo sin tomar?",
+     "text": "Elige."
+    },
+    {
+     "title": "Una semana sin mí",
+     "text": "Prueba."
+    }
+   ],
+   "keyTerms": [
+    "realpolitik",
+    "diplomacia-triangular",
+    "salvar-la-cara"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Cómo se armó 1914",
+   "lede": "Europa se dividió en dos bloques. Cada crisis terminó sin guerra y dejó más desconfianza. En la última, movilizarse era casi empezar, y los militares tenían más prisa que los políticos.",
+   "centralIdea": "Alianzas rígidas, planes con horario y prestigio quitaron espacio a la diplomacia.",
+   "simple": [
+    "Todos sacaron el pie del freno por miedo a llegar segundos."
+   ],
+   "rules": [
+    {
+     "label": "Máquina",
+     "text": "Aliado menor con problema grande, apoyo sin límite, plazo corto y nadie con autoridad para parar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cheque en blanco",
+     "simple": "Prometer apoyo total entrega tu decisión a otro.",
+     "lesson": "Todo respaldo lleva condiciones.",
+     "life": "Escribe qué conducta de tu aliado cancelaría tu ayuda."
+    },
+    {
+     "title": "Planes que mandan",
+     "simple": "Lo técnico fijó fechas y cerró opciones.",
+     "lesson": "Quien decide debe conocer los plazos ocultos.",
+     "life": "Pregunta en cada plan de emergencia qué paso no tiene marcha atrás."
+    },
+    {
+     "title": "Crisis resueltas a medias",
+     "simple": "Cada una enseñó que el otro cedería.",
+     "lesson": "La lección equivocada se acumula.",
+     "life": "Después de un arreglo aclara qué no volverás a aceptar."
+    },
+    {
+     "title": "Torpeza",
+     "simple": "Alemania buscó respeto presionando y unió a quienes temía ver unidos.",
+     "lesson": "La intimidación junta a los demás.",
+     "life": "Pide a un tercero que te diga cómo suena tu propuesta."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Apoyo, pero",
+     "text": "Di el pero."
+    },
+    {
+     "title": "¿Qué no tiene regreso?",
+     "text": "Búscalo."
+    }
+   ],
+   "keyTerms": [
+    "escalada-inadvertida",
+    "alianza-estrategica",
+    "trampa-de-tucidides",
+    "compromiso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Versalles: una paz sin pilares",
+   "lede": "El tratado culpó y cargó a Alemania, pero la dejó con capacidad de recuperarse y vecinos débiles. La Liga prometía que todos actuarían juntos y nadie estaba obligado de verdad.",
+   "centralIdea": "Un acuerdo demasiado duro para reconciliar y demasiado débil para contener es el peor de los dos mundos.",
+   "simple": [
+    "Lo castigaste mucho y no cerraste la puerta."
+   ],
+   "rules": [
+    {
+     "label": "Elección",
+     "text": "Integra o contiene. A medias no."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Castigo sin plan",
+     "simple": "La humillación alimenta a quien promete venganza.",
+     "lesson": "Decide qué relación quieres después.",
+     "life": "Antes de una sanción escribe el camino para recuperar la confianza."
+    },
+    {
+     "title": "Seguridad colectiva",
+     "simple": "Supone que todos ven igual cada amenaza y pagarán el costo. Rara vez pasa.",
+     "lesson": "«Todos» puede significar nadie.",
+     "life": "Pon nombre y tarea a cada responsable de una promesa común."
+    },
+    {
+     "title": "Garantía ausente",
+     "simple": "Francia pidió apoyo firme y no lo obtuvo. Su miedo la volvió más rígida.",
+     "lesson": "La inseguridad endurece.",
+     "life": "Pregunta qué garantía permitiría ceder a la parte más difícil."
+    },
+    {
+     "title": "Reglas sin fuerza",
+     "simple": "Tratados que declaran ilegal la guerra no frenan a quien no los acepta.",
+     "lesson": "Una norma necesita consecuencia.",
+     "life": "Revisa una regla que todos incumplen: aplícala, cámbiala o elimínala."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Integra o contiene",
+     "text": "Elige."
+    },
+    {
+     "title": "«Todos»",
+     "text": "¿Quién?"
+    }
+   ],
+   "keyTerms": [
+    "seguridad-colectiva",
+    "aprovechado",
+    "efecto-espectador",
+    "legitimidad-internacional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Entre dictadores: el error de leer mal",
+   "lede": "Desde aquí se entra en la segunda mitad. En los años treinta muchos vieron en Hitler a un negociador duro con reclamos razonables. Al mismo tiempo Stalin vendía su neutralidad al mejor postor.",
+   "centralIdea": "Ceder puede ser prudente con quien tiene quejas limitadas y desastroso con quien quiere romper el orden.",
+   "simple": [
+    "Le diste una galleta. ¿Tenía hambre o quería la panadería?"
+   ],
+   "rules": [
+    {
+     "label": "Pregunta",
+     "text": "¿Quiere un lugar mejor en el sistema o quiere otro sistema?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Probar intenciones",
+     "simple": "Una concesión pequeña y vigilada enseña. Una grande apuesta todo.",
+     "lesson": "Da por partes y mira la respuesta.",
+     "life": "Ante una demanda nueva pide algo a cambio y observa si cumple."
+    },
+    {
+     "title": "Certeza tardía",
+     "simple": "Cuando la amenaza es indudable, actuar cuesta más. Cuando es barato, nadie está seguro.",
+     "lesson": "Toda prevención se decide con dudas.",
+     "life": "Define ahora la señal que te hará actuar aunque falten pruebas."
+    },
+    {
+     "title": "Culpa y cansancio",
+     "simple": "El recuerdo de una guerra terrible llevó a esperar buena voluntad.",
+     "lesson": "El último trauma dirige la siguiente decisión.",
+     "life": "Di qué experiencia pasada influye en tu cautela y si se parece."
+    },
+    {
+     "title": "No todo es Munich",
+     "simple": "La comparación se usa para rechazar cualquier acuerdo.",
+     "lesson": "Negociar no es apaciguar.",
+     "life": "Antes de citar un caso, explica por qué el actor de hoy se comporta igual."
+    },
+    {
+     "title": "Pacto de enemigos",
+     "simple": "Ideologías opuestas firmaron porque a ambas les convenía por un tiempo.",
+     "lesson": "Mira intereses inmediatos.",
+     "life": "Imagina la alianza que creerías imposible y qué la haría útil."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Galleta o panadería?",
+     "text": "Averigua."
+    },
+    {
+     "title": "Por partes",
+     "text": "Y mira."
+    }
+   ],
+   "keyTerms": [
+    "error-de-percepcion",
+    "compromiso-aleatorio",
+    "cable-trampa",
+    "hipotesis-en-competencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Vencer y repartir",
+   "lede": "Churchill pensaba en equilibrio; Roosevelt, en cuatro potencias que cuidarían la paz; Stalin, en territorio que lo protegiera. Cada uno oyó sus propias palabras en los acuerdos.",
+   "centralIdea": "Lo que no se acuerda durante la alianza se disputa cuando desaparece el enemigo.",
+   "simple": [
+    "Los tres dijeron «paz». Cada uno pensó en otra cosa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Palabras ambiguas",
+     "simple": "«Elecciones libres» o «gobierno amigo» no significaban lo mismo.",
+     "lesson": "La ambigüedad permite firmar y luego pelear.",
+     "life": "Pide un ejemplo concreto de cada palabra clave antes de cerrar."
+    },
+    {
+     "title": "Posición sobre el terreno",
+     "simple": "Los ejércitos decidieron más que los comunicados.",
+     "lesson": "Quien está allí define el punto de partida.",
+     "life": "Pregunta qué hechos se están creando mientras negocias."
+    },
+    {
+     "title": "Preguntar tarde",
+     "simple": "Posponer diferencias protegió la alianza y redujo la influencia después.",
+     "lesson": "Hay un momento de máxima palanca.",
+     "life": "Plantea el tema incómodo mientras aún se necesitan."
+    },
+    {
+     "title": "Líder y relación personal",
+     "simple": "La simpatía ayuda y no sustituye intereses.",
+     "lesson": "No confundas trato y acuerdo.",
+     "life": "Tras una buena reunión escribe qué se comprometió cada quien, por escrito y con fecha."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Por ejemplo?",
+     "text": "Pregunta."
+    },
+    {
+     "title": "Mientras se necesitan",
+     "text": "Dilo."
+    }
+   ],
+   "keyTerms": [
+    "coalicion-ganadora",
+    "punto-de-referencia",
+    "palanca",
+    "conocimiento-comun"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Contención y Guerra Fría",
+   "lede": "Kennan propuso frenar la expansión soviética hasta que sus contradicciones la cambiaran. Funcionó a la larga, según Kissinger, con costos y con la duda de si convenía negociar antes.",
+   "centralIdea": "Resistir con paciencia puede ser mejor que ceder o atacar, si se sabe dónde y para qué.",
+   "simple": [
+    "No lo empujes. No lo dejes pasar. Aguanta."
+   ],
+   "rules": [
+    {
+     "label": "Tres decisiones",
+     "text": "Qué defender, con qué medios y qué se ofrecerá si el otro cambia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dejar la iniciativa",
+     "simple": "Responder en cada punto permite al rival elegir el lugar.",
+     "lesson": "Distingue vital de secundario.",
+     "life": "Ordena tus frentes y admite cuál no defenderás con todo."
+    },
+    {
+     "title": "Guerra limitada",
+     "simple": "Corea mostró lo difícil de explicar una guerra sin victoria total.",
+     "lesson": "El fin puede cambiar con el éxito.",
+     "life": "Escribe tu meta y pide permiso otra vez si la amplías."
+    },
+    {
+     "title": "Crisis y salida",
+     "simple": "En Berlín y Cuba la firmeza se combinó con espacio para retroceder.",
+     "lesson": "Presión y puerta.",
+     "life": "Diseña al mismo tiempo la consecuencia y la salida honrosa."
+    },
+    {
+     "title": "Suez",
+     "simple": "Aliados con intereses distintos descubrieron tarde sus límites.",
+     "lesson": "La lealtad no significa apoyo a todo.",
+     "life": "Consulta antes de actuar, no cuando ya necesitas ayuda."
+    },
+    {
+     "title": "Negociar desde fuerza",
+     "simple": "Esperar a estar perfecto puede hacer perder el mejor momento.",
+     "lesson": "La ventaja no siempre crece.",
+     "life": "Pregunta si tu posición será mejor o peor en seis meses."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "No empujes, no cedas",
+     "text": "Aguanta."
+    },
+    {
+     "title": "¿Mejor en seis meses?",
+     "text": "Decide."
+    }
+   ],
+   "keyTerms": [
+    "contencion",
+    "disuasion",
+    "salvar-la-cara",
+    "politica-al-borde-del-abismo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Vietnam: una meta sin límite",
+   "lede": "La idea de frenar en todas partes llevó a defender un lugar mal conocido con un aliado débil. Cada paso parecía pequeño. Kissinger participó en la etapa final y su relato debe contrastarse con otros, también por el sufrimiento que causó aquella política.",
+   "centralIdea": "Principios generales, compromisos graduales y un final sin definir forman una trampa.",
+   "simple": [
+    "Metiste un pie en el barro. Luego el otro para sacarlo."
+   ],
+   "rules": [
+    {
+     "label": "Antes de entrar",
+     "text": "Qué interés, qué resultado posible, qué apoyo local, qué costo máximo y cómo se sale."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dominó",
+     "simple": "Creer que una caída arrastra todas convierte cada sitio en vital.",
+     "lesson": "Comprueba la cadena.",
+     "life": "Si dices «esto llevará a aquello», escribe los pasos y duda de cada uno."
+    },
+    {
+     "title": "Escalada gradual",
+     "simple": "Subir poco a poco da al otro tiempo para adaptarse y a ti la sensación de que ya casi.",
+     "lesson": "Pasos pequeños también suman.",
+     "life": "Fija un total máximo, además del siguiente paso."
+    },
+    {
+     "title": "Medida falsa",
+     "simple": "Contar bajas no decía si el gobierno local tenía legitimidad.",
+     "lesson": "El número fácil reemplazó a la pregunta.",
+     "life": "Revisa si tu indicador podría subir mientras fracasas."
+    },
+    {
+     "title": "Credibilidad",
+     "simple": "Quedarse para no parecer débil puede dañar más el crédito que irse.",
+     "lesson": "El prestigio también se pierde insistiendo.",
+     "life": "Pregunta qué pensarán de ti en cinco años por cada opción."
+    },
+    {
+     "title": "División en casa",
+     "simple": "Sin apoyo no hay política larga.",
+     "lesson": "La confianza se gasta con cada verdad a medias.",
+     "life": "Di pronto lo que va mal y qué cambiará."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cómo se sale?",
+     "text": "Antes de entrar."
+    },
+    {
+     "title": "¿Podría subir y fracasar?",
+     "text": "Cambia de número."
+    }
+   ],
+   "keyTerms": [
+    "costo-hundido",
+    "escalada-gradual",
+    "sustitucion-de-atributos",
+    "credibilidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Triángulo y distensión",
+   "lede": "Acercarse a China cambió el cálculo de la Unión Soviética. La distensión buscó reglas y contactos sin fingir amistad. Sus críticos dijeron que aceptaba demasiado y olvidaba los derechos humanos.",
+   "centralIdea": "Cambiar la relación con un tercero puede desbloquear la que parecía inmóvil.",
+   "simple": [
+    "Dos no se hablan. Invitas a jugar a uno, y el otro se acerca."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Triángulo",
+     "simple": "Conviene tener mejor trato con cada uno que ellos entre sí, sin empujarlos a unirse contra ti.",
+     "lesson": "No es aliarse, es tener opciones.",
+     "life": "Mejora hoy la relación con alguien olvidado de tu red."
+    },
+    {
+     "title": "Enlazar temas",
+     "simple": "Unir comercio, armas y conducta crea incentivos, y puede atascarlo todo.",
+     "lesson": "Enlaza lo que de verdad se relaciona.",
+     "life": "Agrupa tres asuntos en un paquete y deja uno urgente fuera."
+    },
+    {
+     "title": "Secreto",
+     "simple": "Permitió avanzar y dejó sorprendidos a aliados y al propio gobierno.",
+     "lesson": "Lo que facilita el inicio complica el apoyo.",
+     "life": "Decide a quién informarás y cuándo antes de guardar silencio."
+    },
+    {
+     "title": "Paso a paso",
+     "simple": "Cuando el arreglo total es imposible, un acuerdo pequeño crea experiencia de cumplimiento.",
+     "lesson": "Lo pequeño debe apuntar a algún sitio.",
+     "life": "Propón un primer intercambio verificable esta semana."
+    },
+    {
+     "title": "Valores en la mesa",
+     "simple": "Callar sobre abusos tiene costo humano y político.",
+     "lesson": "Decide qué no se negocia.",
+     "life": "Escribe tu límite y dilo sin adornos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Invita al tercero",
+     "text": "Y mira."
+    },
+    {
+     "title": "Un paso verificable",
+     "text": "Ya."
+    }
+   ],
+   "keyTerms": [
+    "diplomacia-triangular",
+    "vinculacion-de-temas",
+    "ayuda-por-politicas",
+    "negociacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "El orden que viene",
+   "lede": "El final de la Guerra Fría no trajo una sola manera de vivir. El libro anticipó varias potencias con historias distintas. Escrito en 1994, no conoce lo ocurrido después; sus preguntas siguen sirviendo.",
+   "centralIdea": "En un mundo de varias potencias, nadie puede retirarse ni dominar; hay que combinar equilibrio, valores y prioridades.",
+   "simple": [
+    "Ya no hay dos equipos. Hay una mesa con muchos platos."
+   ],
+   "rules": [
+    {
+     "label": "Orden duradero",
+     "text": "Reparto de poder que nadie quiera romper, reglas que la mayoría acepte y manera de cambiar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Varios centros",
+     "simple": "Hay que pensar en relaciones entre todos y no en amigos y enemigos fijos.",
+     "lesson": "Cambia por asunto.",
+     "life": "Haz una matriz de temas y actores: con quién coincides en cada uno."
+    },
+    {
+     "title": "Prioridades",
+     "simple": "Quererlo todo desgasta.",
+     "lesson": "Vital, importante, deseable.",
+     "life": "Repasa tus compromisos y baja uno de categoría."
+    },
+    {
+     "title": "Elegir sin certeza",
+     "simple": "Quien gobierna decide con poca información y no puede repetir la prueba.",
+     "lesson": "La duda no excusa.",
+     "life": "Escribe tu razonamiento al decidir para juzgarte después con justicia."
+    },
+    {
+     "title": "Leer al autor",
+     "simple": "El realismo aclara y puede normalizar daños. Kissinger es admirado y muy criticado.",
+     "lesson": "Un buen lector mantiene las dos cosas.",
+     "life": "Busca un relato de quienes sufrieron una decisión del libro."
+    },
+    {
+     "title": "Tu diplomacia diaria",
+     "simple": "Entre departamentos o familias hay equilibrio, orgullo y reglas compartidas.",
+     "lesson": "La paz se cuida cuando no hay pelea.",
+     "life": "Elige una relación tensa y aplica tres cosas: canal fijo, límite claro y silla para el otro."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Construye un orden que te sobreviva",
+     "text": "Reparte poder, acuerda reglas y deja un modo de cambiarlas. Si solo tú puedes mantener la paz, todavía no la has construido."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Canal, límite, silla",
+     "text": "Tres."
+    },
+    {
+     "title": "¿Me sobrevive?",
+     "text": "Prueba."
+    }
+   ],
+   "keyTerms": [
+    "legitimidad-internacional",
+    "equilibrio-de-poder",
+    "gran-estrategia",
+    "pluralidad"
+   ],
+   "exercises": []
+  }
+ ]
+}

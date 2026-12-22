@@ -1,0 +1,598 @@
+{
+ "slug": "the-most-important-thing",
+ "title": "The Most Important Thing",
+ "titleEs": "Lo más importante para invertir con sentido común",
+ "author": "Howard Marks",
+ "year": 2011,
+ "level": 12,
+ "order": 75,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Es material de estudio, no consejo de inversión.",
+ "intro": "Marks reúne lo que considera más importante, y son muchas cosas a la vez: pensar un nivel más allá, entender el riesgo, reconocer en qué punto del ciclo estamos y defenderse antes de atacar.",
+ "whyItMatters": "Su manera de pensar sirve en cualquier terreno donde la opinión de los demás ya está incluida en el precio: contratar, negociar, elegir carrera o lanzar un producto.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Pensar un nivel más allá",
+   "lede": "El primer nivel dice: «es buena empresa, compremos». El segundo dice: «es buena, pero todos creen que es excelente, y el precio ya lo cobra».",
+   "centralIdea": "Para obtener un resultado mejor que la mayoría hay que pensar distinto y, además, tener razón.",
+   "simple": [
+    "Todos corren a la fila corta. Ya no es la corta."
+   ],
+   "rules": [
+    {
+     "label": "Preguntas",
+     "text": "¿Qué puede pasar? ¿Qué creo yo? ¿Con qué probabilidad? ¿Qué cree la mayoría? ¿En qué difiero? ¿Qué dice el precio?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Distinto y acertado",
+     "simple": "Coincidir con todos da el resultado de todos. Discrepar sin razón da uno peor.",
+     "lesson": "Las dos cosas a la vez son raras.",
+     "life": "Escribe una opinión tuya contraria a tu gremio y las tres pruebas que la sostienen."
+    },
+    {
+     "title": "Lo que ya está incluido",
+     "simple": "Una buena noticia esperada no mueve nada; una regular puede alegrar si se temía lo peor.",
+     "lesson": "Mide contra la expectativa.",
+     "life": "Antes de una entrega, averigua qué espera tu jefatura. El mismo resultado será éxito o decepción según eso."
+    },
+    {
+     "title": "Incomodidad",
+     "simple": "Pensar así es solitario y lento.",
+     "lesson": "Si es cómodo, probablemente es de primer nivel.",
+     "life": "En tu próxima decisión añade una línea: «La mayoría cree… porque…»."
+    },
+    {
+     "title": "No es llevar la contraria siempre",
+     "simple": "El que se opone por costumbre también es previsible.",
+     "lesson": "Primero entiende el consenso.",
+     "life": "Explica la postura mayoritaria tan bien que quien la tiene te diga que sí."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y qué creen los demás?",
+     "text": "Segundo nivel."
+    },
+    {
+     "title": "Distinto y cierto",
+     "text": "O nada."
+    }
+   ],
+   "keyTerms": [
+    "pensamiento-de-segundo-nivel",
+    "conocimiento-comun",
+    "mercado-eficiente",
+    "mentalidad-de-explorador"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Eficiencia, valor y precio",
+   "lede": "Los mercados son bastante eficientes, no del todo. Para encontrar un error hace falta una estimación propia de valor y la firmeza de sostenerla cuando el precio va en contra.",
+   "centralIdea": "No hay activo tan bueno que no pueda volverse mala compra por su precio.",
+   "simple": [
+    "Una casa hermosa al triple de lo que vale es una mala casa para comprar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Valor primero",
+     "simple": "Sin una idea de cuánto vale, caro y barato son sensaciones.",
+     "lesson": "Calcula antes de mirar el precio.",
+     "life": "Practica con algo que conozcas: di cuánto vale un carro usado, busca después la oferta."
+    },
+    {
+     "title": "Precio y valor",
+     "simple": "Comprar bien reduce el riesgo y aumenta la posible ganancia a la vez.",
+     "lesson": "Bueno no es lo mismo que buen trato.",
+     "life": "Haz dos notas: calidad del activo y calidad del precio."
+    },
+    {
+     "title": "La popularidad encarece",
+     "simple": "Cuando nadie puede imaginar un defecto, el precio tampoco lo incluye.",
+     "lesson": "Busca donde hay desagrado razonable.",
+     "life": "Pregunta qué cosa útil en tu sector es aburrida o mal vista."
+    },
+    {
+     "title": "Pronto parece equivocado",
+     "simple": "Tener razón demasiado antes se siente igual que fallar.",
+     "lesson": "Necesitas margen y paciencia.",
+     "life": "Antes de actuar, decide cuánto tiempo aguantarás sin confirmación."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Primero el valor",
+     "text": "Después el precio."
+    },
+    {
+     "title": "Buen activo",
+     "text": "¿Buen trato?"
+    }
+   ],
+   "keyTerms": [
+    "valor-intrinseco",
+    "margen-de-seguridad",
+    "mercado-eficiente"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Entender el riesgo",
+   "lede": "La variación diaria incomoda. La pérdida que no se recupera destruye. Más riesgo no trae más ganancia: trae un abanico más ancho de finales.",
+   "centralIdea": "El riesgo que importa es perder de forma permanente, y suele ser mayor cuando menos se percibe.",
+   "simple": [
+    "El hielo firme se ve igual que el delgado."
+   ],
+   "rules": [
+    {
+     "label": "Paradoja",
+     "text": "Cuando todos creen que no hay riesgo, suben los precios y el riesgo crece."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Abanico",
+     "simple": "Si más riesgo diera siempre más ganancia, no sería riesgo.",
+     "lesson": "Mira los extremos y no solo el centro.",
+     "life": "Para una decisión dibuja tres finales con su probabilidad y pregunta si puedes vivir con el peor."
+    },
+    {
+     "title": "No se mide después",
+     "simple": "Que no ocurriera no prueba que no existiera.",
+     "lesson": "Una sola historia no muestra las demás.",
+     "life": "Revisa un éxito tuyo y escribe qué tuvo que no salir mal.",
+     "crossRef": "Lo explica Fooled by Randomness."
+    },
+    {
+     "title": "Otras formas",
+     "simple": "Quedar mal ante los demás, no llegar a la meta o no poder salir cuando haga falta también son riesgos.",
+     "lesson": "Cada quien tiene el suyo.",
+     "life": "Pregunta a tu equipo qué temen de un proyecto. Las respuestas serán distintas."
+    },
+    {
+     "title": "Fuente del riesgo",
+     "simple": "A menudo no está en la cosa sino en el precio y en la confianza con que se compra.",
+     "lesson": "Lo «seguro» caro puede ser peor que lo dudoso barato.",
+     "life": "Busca en qué confía todo tu entorno sin comprobarlo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Me recupero?",
+     "text": "Esa es la pregunta."
+    },
+    {
+     "title": "Nadie ve riesgo",
+     "text": "Ahí está."
+    }
+   ],
+   "keyTerms": [
+    "perdida-permanente",
+    "historias-alternativas",
+    "riesgo-de-ruina",
+    "eventos-de-cola"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Reconocer y controlar el riesgo",
+   "lede": "Controlar no es evitar. Es aceptar riesgos conocidos, repartidos y bien pagados. Su mérito no se ve hasta que llega la tormenta.",
+   "centralIdea": "El trabajo excelente es ganar lo mismo que otros con menos riesgo, aunque nadie lo aplauda en los años buenos.",
+   "simple": [
+    "Nadie felicita los frenos en la recta."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Invisible",
+     "simple": "En el año tranquilo, el prudente parece torpe.",
+     "lesson": "Evalúa por ciclo completo.",
+     "life": "Pide cómo le fue a una estrategia en el peor año y no solo el promedio."
+    },
+    {
+     "title": "Cómo ocurre el daño",
+     "simple": "Confianza, crédito fácil, menos preguntas y contratos flojos.",
+     "lesson": "La comodidad construye el riesgo.",
+     "life": "Mira si en tu organización se saltan controles porque «nunca pasa nada»."
+    },
+    {
+     "title": "Riesgo que se paga",
+     "simple": "Pregunta qué recibes a cambio.",
+     "lesson": "Aceptar sin compensación es regalo.",
+     "life": "Junto a cada riesgo de un plan, escribe quién gana por asumirlo y cuánto."
+    },
+    {
+     "title": "Prepararse para lo que no sabes",
+     "simple": "No todo se puede prever, pero sí tener colchón.",
+     "lesson": "Preparar sustituye a predecir.",
+     "life": "Define qué recurso te salvaría en tres crisis distintas y refuérzalo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Frenos",
+     "text": "Revísalos en la recta."
+    },
+    {
+     "title": "¿Quién me paga por esto?",
+     "text": "Pregunta."
+    }
+   ],
+   "keyTerms": [
+    "margen-de-seguridad",
+    "perdida-permanente",
+    "diversificacion",
+    "rendicion-de-cuentas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Ciclos y péndulo",
+   "lede": "El éxito siembra exceso y el exceso trae caída; la caída limpia y prepara la recuperación. El ánimo se mueve como péndulo y pasa poco tiempo en el punto medio.",
+   "centralIdea": "Casi todo va y viene, y las mejores ocasiones aparecen cuando alguien olvida que va y viene.",
+   "simple": [
+    "Nadie compra paraguas con sol. Por eso ese día son baratos."
+   ],
+   "rules": [
+    {
+     "label": "Dos certezas",
+     "text": "Casi todo es cíclico. Las mayores ganancias y pérdidas ocurren cuando se olvida."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El crédito",
+     "simple": "Con prosperidad se presta a cualquiera; con miedo, a nadie.",
+     "lesson": "Es el ciclo más fuerte.",
+     "life": "Observa cuántas ofertas de préstamo recibes y con qué requisitos."
+    },
+    {
+     "title": "Extrapolar",
+     "simple": "Suponemos que la línea seguirá recta.",
+     "lesson": "La tendencia crea lo que la termina.",
+     "life": "Escribe qué provocaría que tu buena racha acabe por culpa de la propia racha."
+    },
+    {
+     "title": "Tres etapas",
+     "simple": "Unos pocos ven mejora; luego casi todos; al final todos creen que será eterna.",
+     "lesson": "El último paga.",
+     "life": "Clasifica una moda actual en una de las tres y explica por qué."
+    },
+    {
+     "title": "Péndulo",
+     "simple": "Entre euforia y desesperación, entre exigir y tolerarlo todo.",
+     "lesson": "No sabes cuándo gira, sí que está lejos del centro.",
+     "life": "Anota tres señales de ánimo de tu sector y revísalas cada seis meses."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Va y viene",
+     "text": "Recuérdalo hoy."
+    },
+    {
+     "title": "¿Etapa 1, 2 o 3?",
+     "text": "Ubícate."
+    }
+   ],
+   "keyTerms": [
+    "pendulo-del-mercado",
+    "ciclo-de-balance",
+    "ciclo-de-refuerzo",
+    "regresion-a-la-media"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Las influencias negativas",
+   "lede": "Todos leen los mismos datos. La diferencia está en quién se deja llevar. Nadie es inmune, y conviene tener defensas concretas.",
+   "centralIdea": "Más errores vienen de la codicia, el miedo y la comparación que de la falta de información.",
+   "simple": [
+    "Tienes la dieta escrita. El problema es el pastel de enfrente."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Codicia y miedo",
+     "simple": "La primera olvida el riesgo; el segundo olvida la oportunidad.",
+     "lesson": "Aparecen por turnos.",
+     "life": "Escribe en qué ocasión te movió cada uno y qué señal corporal sentiste."
+    },
+    {
+     "title": "Querer creer",
+     "simple": "Suspendemos la duda cuando la historia nos favorece.",
+     "lesson": "Lo demasiado bueno pide más preguntas.",
+     "life": "Ante una oferta magnífica, busca quién pierde. Si nadie, algo falta."
+    },
+    {
+     "title": "Ganar menos que el vecino",
+     "simple": "Duele más que ganar poco.",
+     "lesson": "La comparación empuja a riesgos ajenos.",
+     "life": "Define tu meta en función de tu vida y no del cuadro de otro.",
+     "crossRef": "Es la suficiencia de The Psychology of Money."
+    },
+    {
+     "title": "Rendirse",
+     "simple": "Tras resistir mucho, muchos ceden justo al final.",
+     "lesson": "El cansancio decide.",
+     "life": "Acuerda con alguien que te frenará cuando digas «ya no aguanto más verlo»."
+    },
+    {
+     "title": "Defensas",
+     "simple": "Sentido del valor, memoria del pasado, humildad y amigos que piensen igual de despacio.",
+     "lesson": "Construye antes de necesitarlas.",
+     "life": "Reúne a dos personas prudentes para revisar tus decisiones grandes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién pierde?",
+     "text": "Si es tan bueno."
+    },
+    {
+     "title": "Mi vida",
+     "text": "No el cuadro ajeno."
+    }
+   ],
+   "keyTerms": [
+    "aversion-a-la-perdida",
+    "preferencias-relativas",
+    "razonamiento-motivado",
+    "suficiencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Ir a contracorriente con criterio",
+   "lede": "Si algo está barato es porque muchos no lo quieren. Actuar contra ellos exige una razón más fuerte que el gusto de ser diferente.",
+   "centralIdea": "Las gangas aparecen donde hay desagrado, y comprarlas se siente mal.",
+   "simple": [
+    "La mejor fruta magullada está en la caja que nadie mira. Algunas sí están podridas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Origen de la ganga",
+     "simple": "Defecto exagerado, ventas obligadas, olvido o mala fama.",
+     "lesson": "Averigua cuál.",
+     "life": "Antes de aprovechar un «remate», pregunta por qué el dueño vende hoy."
+    },
+    {
+     "title": "Escéptico en ambos lados",
+     "simple": "Dudar del entusiasmo es fácil de entender. También hay que dudar del pesimismo total.",
+     "lesson": "«Demasiado malo para ser verdad» también existe.",
+     "life": "En una crisis busca qué exageración está dando todo el mundo por segura."
+    },
+    {
+     "title": "Vendedor forzado",
+     "simple": "Quien debe vender no discute el precio.",
+     "lesson": "Procura no serlo tú.",
+     "life": "Mantén deudas y plazos de modo que nadie te obligue en mal momento."
+    },
+    {
+     "title": "Se necesita razón",
+     "simple": "Contrario sin análisis es apostar.",
+     "lesson": "Escribe qué ves.",
+     "life": "Pide a alguien contrario que critique tu tesis antes de actuar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Por qué está barato?",
+     "text": "Averigua."
+    },
+    {
+     "title": "Nunca obligado",
+     "text": "A vender."
+    }
+   ],
+   "keyTerms": [
+    "pensamiento-de-segundo-nivel",
+    "margen-de-seguridad",
+    "efecto-manada",
+    "costo-de-esperar"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Paciencia y límites de lo que sabemos",
+   "lede": "En algunos momentos lo mejor es poco. Quien exige siempre mucho termina aceptando peores condiciones. Y nadie sabe tanto del futuro como cree.",
+   "centralIdea": "No puedes crear oportunidades que no existen; sí puedes no hacer tonterías mientras esperas.",
+   "simple": [
+    "El pescador no golpea el agua para que haya más peces."
+   ],
+   "rules": [
+    {
+     "label": "Escuela del «no sé»",
+     "text": "Reconoce lo que no puedes saber y trabaja en lo que sí."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Tomar lo que hay",
+     "simple": "Las oportunidades vienen a rachas.",
+     "lesson": "Adapta tu expectativa al momento.",
+     "life": "Cuando ninguna opción cumpla tus criterios, escribe «hoy no» y conserva recursos."
+    },
+    {
+     "title": "Predecir vale poco",
+     "simple": "La mayoría de pronósticos repite lo reciente y falla cuando más importa.",
+     "lesson": "Se puede conocer una parte pequeña con mucho trabajo.",
+     "life": "Guarda tres predicciones de expertos y revísalas dentro de un año."
+    },
+    {
+     "title": "Dónde estamos",
+     "simple": "No sabemos a dónde vamos, pero podemos mirar el ánimo presente.",
+     "lesson": "El termómetro sirve aunque no exista el calendario.",
+     "life": "Pregunta: ¿la gente está ansiosa o confiada?, ¿sobran o faltan compradores?, ¿las reglas se relajan?"
+    },
+    {
+     "title": "Actuar según la temperatura",
+     "simple": "Con euforia, más cuidado; con pánico, más disposición.",
+     "lesson": "Ajustar poco a poco y no de golpe.",
+     "life": "Escribe qué harías distinto en cada extremo dentro de tu propio trabajo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Hoy no",
+     "text": "Es una decisión."
+    },
+    {
+     "title": "Toma la temperatura",
+     "text": "No adivines el clima."
+    }
+   ],
+   "keyTerms": [
+    "ignorancia-objetiva",
+    "costo-de-esperar",
+    "superpronosticador",
+    "humildad-intelectual"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Suerte y defensa",
+   "lede": "El resultado de un año dice poco sobre la habilidad. Como el azar pesa, conviene jugar para no perder y dejar que las ganancias lleguen.",
+   "centralIdea": "En un juego de aficionados gana quien comete menos errores.",
+   "simple": [
+    "En el tenis del barrio no ganas con golpes geniales. Ganas pasando la pelota."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ofensiva o defensiva",
+     "simple": "Elige según tu capacidad y tu margen.",
+     "lesson": "La defensa sobrevive para jugar mañana.",
+     "life": "Mira tus últimas pérdidas de tiempo o dinero: ¿faltó genialidad o sobró un error evitable?"
+    },
+    {
+     "title": "Decisiones y suerte",
+     "simple": "Un acierto puede ser temerario y un fallo, sensato.",
+     "lesson": "Revisa el razonamiento.",
+     "life": "Conserva una nota de tus motivos y vuelve a leerla sin mirar el final."
+    },
+    {
+     "title": "Trampas frecuentes",
+     "simple": "No imaginar un caso extremo, creer que dos cosas se moverán por separado o depender del crédito.",
+     "lesson": "La falta de imaginación es un riesgo.",
+     "life": "Pregunta en cada plan: «¿Qué dos cosas podrían fallar juntas?»."
+    },
+    {
+     "title": "Crédito",
+     "simple": "Aumenta ganancias y pérdidas, y quita tiempo.",
+     "lesson": "Quien debe no decide cuándo salir.",
+     "life": "Simula tu plan con deuda y un año malo."
+    },
+    {
+     "title": "Demasiada defensa",
+     "simple": "También se pierde por no intentar nada.",
+     "lesson": "Busca equilibrio.",
+     "life": "Reserva una parte pequeña para apuestas con daño limitado."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Pasa la pelota",
+     "text": "Y espera."
+    },
+    {
+     "title": "¿Qué falla junto?",
+     "text": "Pregunta."
+    }
+   ],
+   "keyTerms": [
+    "resultadismo",
+    "asimetria-de-pagos",
+    "perdida-permanente",
+    "apalancamiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Añadir valor y juntarlo todo",
+   "lede": "Acompañar al mercado en las subidas es fácil. Proteger en las bajadas muestra criterio. Y ninguna idea aislada basta: todas son la más importante.",
+   "centralIdea": "La habilidad se ve en la asimetría: ganar bien cuando va bien y perder menos cuando va mal.",
+   "simple": [
+    "Buen paraguas: no estorba con sol y cubre con lluvia."
+   ],
+   "rules": [
+    {
+     "label": "Resumen",
+     "text": "Valor, precio, riesgo, ciclo, ánimo, paciencia y humildad, a la vez."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Medir bien",
+     "simple": "Compara con un punto de referencia y con el riesgo asumido, en años buenos y malos.",
+     "lesson": "Un solo número engaña.",
+     "life": "Evalúa un servicio tuyo en su mejor y su peor mes."
+    },
+    {
+     "title": "Expectativas razonables",
+     "simple": "Una promesa muy alta esconde riesgo o ingenuidad.",
+     "lesson": "Suficientemente bueno puede ser excelente.",
+     "life": "Escribe tu meta y pregunta qué tendría que ser cierto para lograrla cada año."
+    },
+    {
+     "title": "Lista antes de decidir",
+     "simple": "¿Cuánto vale? ¿Cuánto cuesta? ¿Qué ánimo hay? ¿Qué puede salir mal? ¿Me obligarán a salir?",
+     "lesson": "Repítela aunque aburra.",
+     "life": "Úsala en una decisión no financiera, como aceptar un puesto."
+    },
+    {
+     "title": "Hábito mental",
+     "simple": "No existe fórmula fija, porque una fórmula conocida deja de servir.",
+     "lesson": "El método es seguir pensando.",
+     "life": "Cada trimestre escribe un memorándum de una página: qué cambió, qué aprendí y qué no sé."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Protege al prudente",
+     "text": "En tiempos buenos, tu equipo escuchará al que promete más. Da voz y reconocimiento a quien señala el riesgo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Con sol y con lluvia",
+     "text": "Mira los dos."
+    },
+    {
+     "title": "Una página",
+     "text": "Cada trimestre."
+    }
+   ],
+   "keyTerms": [
+    "pensamiento-de-segundo-nivel",
+    "asimetria-de-pagos",
+    "pendulo-del-mercado",
+    "higiene-de-decisiones"
+   ],
+   "exercises": []
+  }
+ ]
+}

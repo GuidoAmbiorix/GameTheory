@@ -1,0 +1,712 @@
+{
+ "slug": "strategy-liddell-hart",
+ "title": "Strategy",
+ "titleEs": "Estrategia: la aproximación indirecta",
+ "author": "B. H. Liddell Hart",
+ "year": 1954,
+ "level": 15,
+ "order": 89,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Tras vivir la Primera Guerra Mundial, Liddell Hart buscó cómo decidir un conflicto sin choques frontales. Su respuesta es la aproximación indirecta: desequilibrar primero la mente y la posición del otro, y golpear después.",
+ "whyItMatters": "Empujar de frente suele endurecer a la otra persona. En negociación, cambio o competencia conviene bajar antes la resistencia, tener más de una meta y pensar en la paz que vendrá.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "La idea central",
+   "lede": "Al revisar muchas campañas, Liddell Hart sostuvo que las decisiones claras rara vez vinieron de un ataque frontal contra un enemigo firme. Primero se perdía el equilibrio y después la batalla.",
+   "centralIdea": "El camino más largo puede ser el más corto si evita el lugar donde te esperan.",
+   "simple": [
+    "No empujes la puerta cerrada. Mira la ventana."
+   ],
+   "rules": [
+    {
+     "label": "Dos tiempos",
+     "text": "Desequilibra. Luego aprovecha."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Por qué falla el frente",
+     "simple": "Empujar por la línea natural confirma lo que el otro espera, lo compacta y lo hace retroceder hacia sus apoyos.",
+     "lesson": "La presión directa puede fortalecer.",
+     "life": "Recuerda tu última discusión: ¿qué frase tuya hizo que el otro se cerrara?"
+    },
+    {
+     "title": "Indirecta no es solo rodear",
+     "simple": "Un rodeo previsto es directo en lo mental. Lo indirecto se mide en la mente del otro.",
+     "lesson": "Importa la sorpresa y no el mapa.",
+     "life": "Antes de tu jugada escribe qué espera la otra parte de ti. Descarta eso."
+    },
+    {
+     "title": "Desgaste mínimo",
+     "simple": "La perfección sería decidir sin combate serio.",
+     "lesson": "El mérito está en lo que no hizo falta gastar.",
+     "life": "Mide tu éxito también por el daño evitado."
+    },
+    {
+     "title": "Cuidado con la prueba",
+     "simple": "Él eligió ejemplos y llamó indirecto a casi todo lo que funcionó.",
+     "lesson": "Una idea fértil no es una ley.",
+     "life": "Busca un caso en que el camino directo fuera mejor y explica por qué."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué espera de mí?",
+     "text": "Otra cosa."
+    },
+    {
+     "title": "La ventana",
+     "text": "Primero mira."
+    }
+   ],
+   "keyTerms": [
+    "aproximacion-indirecta",
+    "dislocacion",
+    "sesgo-de-confirmacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Lecciones de la Antigüedad",
+   "lede": "Los griegos usaron el mar y los aliados. Fabio evitó a Aníbal. Escipión llevó la guerra a la casa de su rival en lugar de perseguirlo.",
+   "centralIdea": "Esperar, desgastar y elegir el sitio pueden vencer a quien es más fuerte en la batalla.",
+   "simple": [
+    "Si no puedes con el toro, no entres a su corral."
+   ],
+   "rules": [
+    {
+     "label": "Pregunta",
+     "text": "¿Qué obligaría al otro a dejar su mejor posición por sí mismo?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Evitar como estrategia",
+     "simple": "No combatir puede proteger la moral propia y gastar la ajena, si la gente entiende por qué.",
+     "lesson": "La espera sin explicación parece miedo.",
+     "life": "Al retrasar una respuesta, di a tu equipo qué ganas con ello y hasta cuándo."
+    },
+    {
+     "title": "Atacar la base",
+     "simple": "Amenazar lo que sostiene al otro lo hace volver.",
+     "lesson": "No persigas, llama.",
+     "life": "Pregunta qué activo haría regresar a tu competidor de su avance."
+    },
+    {
+     "title": "El tablero del aliado",
+     "simple": "A veces se debilita al fuerte separándolo de sus apoyos.",
+     "lesson": "Los socios son parte de la posición.",
+     "life": "Dibuja los apoyos de tu contrario y piensa qué interés legítimo tienen para acercarse a ti."
+    },
+    {
+     "title": "Dejar salida",
+     "simple": "Un ejército encerrado lucha con furia.",
+     "lesson": "Una puerta abierta reduce la resistencia.",
+     "life": "En tu próxima negociación deja una retirada digna y visible."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Que venga él",
+     "text": "Llámalo."
+    },
+    {
+     "title": "Deja puerta",
+     "text": "Siempre."
+    }
+   ],
+   "keyTerms": [
+    "costo-de-esperar",
+    "salvar-la-cara",
+    "centro-de-gravedad",
+    "iniciativa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Movilidad, sorpresa y tiempo",
+   "lede": "De los bizantinos a los mongoles, ejércitos menores compensaron con información, movimiento y paciencia. La sorpresa no es un susto: es dejar sin tiempo para responder.",
+   "centralIdea": "La velocidad sirve si llega donde rompe el equilibrio; ir rápido hacia lo previsto no cambia nada.",
+   "simple": [
+    "No gana el que corre más. Gana el que llega cuando te atas los zapatos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tiempo útil",
+     "simple": "Importa la diferencia entre tu paso y su reacción.",
+     "lesson": "Acorta lo tuyo o alarga lo suyo.",
+     "life": "Cronometra cuánto tarda tu grupo entre decidir y empezar. Quita una firma."
+    },
+    {
+     "title": "Dispersión y unión",
+     "simple": "Separarse para vivir y ocultar; juntarse para decidir.",
+     "lesson": "La forma cambia con el momento.",
+     "life": "Trabajen repartidos y fijen la hora exacta en que todos se concentran en una entrega."
+    },
+    {
+     "title": "Defensa que atrae",
+     "simple": "Un paso atrás puede llevar al otro a un terreno peor.",
+     "lesson": "Retroceder no siempre es ceder.",
+     "life": "Acepta un punto menor y observa si el otro se compromete más de la cuenta."
+    },
+    {
+     "title": "Conocer el terreno",
+     "simple": "Rutas, clima y costumbres importan tanto como la fuerza.",
+     "lesson": "Lo local decide.",
+     "life": "Pasa un día donde ocurre el problema antes de elegir el plan."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cuánto tarda en reaccionar?",
+     "text": "Ahí cabes."
+    },
+    {
+     "title": "Un día allí",
+     "text": "Antes del plan."
+    }
+   ],
+   "keyTerms": [
+    "linea-de-menor-expectativa",
+    "ataque-sorpresa",
+    "mando-por-mision"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Napoleón y el precio del éxito",
+   "lede": "El primer Napoleón se movía repartido y golpeaba la retaguardia. El último confiaba más en la masa. Sus rivales aprendieron, y el espacio y los pueblos lo agotaron.",
+   "centralIdea": "El método que asombra al principio se vuelve previsible, y la abundancia de fuerza invita a gastarla mal.",
+   "simple": [
+    "El truco de la moneda deja de servir cuando todos miran la manga."
+   ],
+   "rules": [
+    {
+     "label": "Aviso",
+     "text": "El éxito cambia al que gana y enseña al que pierde."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Avanzar repartido",
+     "simple": "Varias columnas capaces de unirse ocultan el destino y ofrecen opciones.",
+     "lesson": "Flexibilidad antes del golpe.",
+     "life": "Mantén dos soluciones en paralelo hasta la fecha en que tengas que elegir."
+    },
+    {
+     "title": "Abundancia",
+     "simple": "Quien tiene de más empuja en vez de pensar.",
+     "lesson": "La escasez afila.",
+     "life": "Resuelve un problema con la mitad del presupuesto, al menos sobre el papel."
+    },
+    {
+     "title": "Resistencia popular",
+     "simple": "Se derrota al ejército y sigue la población.",
+     "lesson": "La ocupación cuesta más que la entrada.",
+     "life": "Calcula el segundo año de tu cambio y quién seguirá en contra."
+    },
+    {
+     "title": "Leer mal a los maestros",
+     "simple": "De Clausewitz se quedó la batalla sangrienta y se olvidó el matiz. Así juzgaba Liddell Hart, y otros lo creen injusto.",
+     "lesson": "Una idea cambia al pasar de boca en boca.",
+     "life": "Vuelve a la fuente de una regla que tu área repite."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Sigue sorprendiendo?",
+     "text": "Cambia."
+    },
+    {
+     "title": "Media bolsa",
+     "text": "Y piensa."
+    }
+   ],
+   "keyTerms": [
+    "extension-excesiva",
+    "capacidad-en-exceso",
+    "valor-de-opcion",
+    "ventaja-competitiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "La guerra atascada",
+   "lede": "Trincheras, ametralladoras y alambradas favorecieron la defensa. Se respondió con ofensivas mayores. La salida llegó con infiltración, tanques, bloqueo y cansancio.",
+   "centralIdea": "Entre 1914 y 1918 se intentó romper paredes con más pared, hasta que nuevas formas buscaron grietas.",
+   "simple": [
+    "Se dio con la cabeza en el muro. Pidió una cabeza más grande."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Repetir más fuerte",
+     "simple": "Cuando algo falla se culpa a la cantidad y no al método.",
+     "lesson": "Más de lo mismo es una decisión.",
+     "life": "Tras dos intentos fallidos prohíbe aumentar recursos hasta cambiar algo del enfoque."
+    },
+    {
+     "title": "Grietas",
+     "simple": "Pasar por donde cede y dejar atrás los puntos duros.",
+     "lesson": "Sigue el agua.",
+     "life": "En tu cambio, empieza por el área que ya quiere y vuelve luego a la resistente."
+    },
+    {
+     "title": "Idea nueva, uso viejo",
+     "simple": "El tanque se usó primero poco y disperso.",
+     "lesson": "La herramienta necesita otra manera de trabajar.",
+     "life": "Ante una tecnología nueva pregunta qué rutina hay que eliminar."
+    },
+    {
+     "title": "Presión sobre la base",
+     "simple": "El bloqueo económico fue indirecto y dañó también a civiles.",
+     "lesson": "Lo indirecto no es siempre limpio.",
+     "life": "Pregunta quién sufre tu presión sin haber decidido."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Otra cabeza?",
+     "text": "Otra puerta."
+    },
+    {
+     "title": "Sigue el agua",
+     "text": "Por donde cede."
+    }
+   ],
+   "keyTerms": [
+    "costo-hundido",
+    "inercia-de-rutina",
+    "guerra-de-desgaste",
+    "externalidad-o-efecto-secundario"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Los comienzos fulminantes y sus límites",
+   "lede": "Aquí cambia el foco hacia la Segunda Guerra Mundial. En 1940, blindados y aviación cruzaron por donde no se los esperaba. En Rusia el espacio, el clima, los suministros y las metas divididas lo frenaron.",
+   "centralIdea": "Una serie de golpes que paralizan puede ganar una campaña y no decidir la guerra.",
+   "simple": [
+    "Entraste corriendo. ¿Y ahora cómo sales y qué comes?"
+   ],
+   "rules": [
+    {
+     "label": "Torrente",
+     "text": "Romper, ensanchar y seguir antes de que se cierre la brecha."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Parálisis",
+     "simple": "El mando pierde contacto con lo que ocurre y sus órdenes llegan tarde.",
+     "lesson": "Se vence a la decisión antes que a la fuerza.",
+     "life": "Protege tus canales de información con una alternativa sencilla."
+    },
+    {
+     "title": "Éxito que ciega",
+     "simple": "Se tomó una victoria especial por regla general.",
+     "lesson": "Pregunta qué tenía de único.",
+     "life": "Tras un triunfo escribe las tres condiciones que lo hicieron posible."
+    },
+    {
+     "title": "Metas divididas",
+     "simple": "Cambiar varias veces de objetivo consumió tiempo.",
+     "lesson": "Alternativas sí, indecisión no.",
+     "life": "Fija la fecha en que tus opciones se reducen a una."
+    },
+    {
+     "title": "Cansar al que avanza",
+     "simple": "Una defensa elástica cede y devuelve el golpe cuando el otro se estira.",
+     "lesson": "Es el punto culminante de Clausewitz.",
+     "life": "Observa si tu rival crece más rápido de lo que puede atender."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué comes?",
+     "text": "Suministros."
+    },
+    {
+     "title": "¿Qué tenía de único?",
+     "text": "Escríbelo."
+    }
+   ],
+   "keyTerms": [
+    "dislocacion",
+    "punto-culminante",
+    "efecto-halo",
+    "resiliencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Estrategia y gran estrategia",
+   "lede": "Para él, estrategia es distribuir y aplicar medios militares para cumplir fines políticos. Depende de calcular y ajustar fines a medios. La gran estrategia ve más lejos que la victoria.",
+   "centralIdea": "La estrategia mueve medios militares; la gran estrategia mira también economía, moral, alianzas y la paz.",
+   "simple": [
+    "No basta ganar el recreo. Mañana vuelven a clase juntos."
+   ],
+   "rules": [
+    {
+     "label": "Fin",
+     "text": "Conseguir una paz mejor, aunque solo sea desde tu punto de vista."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ajustar fines y medios",
+     "simple": "Querer más de lo que puedes es la fuente de muchos desastres.",
+     "lesson": "Empieza por la realidad y no por el deseo.",
+     "life": "Reduce una meta hasta que tus recursos alcancen con margen."
+    },
+    {
+     "title": "Poder que no dispara",
+     "simple": "Dinero, comercio, diplomacia y prestigio actúan sobre la voluntad.",
+     "lesson": "Usa la mezcla.",
+     "life": "Haz cuatro columnas y añade una acción en cada una."
+    },
+    {
+     "title": "Coordinación",
+     "simple": "Medios que se contradicen se anulan.",
+     "lesson": "Alguien debe mirar el conjunto.",
+     "life": "Comprueba si el mensaje de ventas, soporte y dirección dice lo mismo."
+    },
+    {
+     "title": "Conservar fuerzas",
+     "simple": "Ganar agotado deja al ganador débil ante el siguiente.",
+     "lesson": "La victoria se mide después.",
+     "life": "Pregunta en qué estado quedarás el día posterior."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mañana en clase",
+     "text": "Piensa."
+    },
+    {
+     "title": "Fin y medios",
+     "text": "Que alcancen."
+    }
+   ],
+   "keyTerms": [
+    "gran-estrategia",
+    "coherencia-estrategica",
+    "objetivo-estrategico",
+    "suficiencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Desequilibrar: mente y posición",
+   "lede": "Se consigue al amenazar la retirada, separar fuerzas, poner en peligro suministros o cambiar de frente de improviso. El efecto real es la sensación de estar atrapado.",
+   "centralIdea": "La dislocación física y la psicológica se producen juntas y se refuerzan.",
+   "simple": [
+    "No le tiraste. Le moviste la alfombra."
+   ],
+   "rules": [
+    {
+     "label": "Dos líneas",
+     "text": "En lo físico, la de menor resistencia. En lo mental, la de menor expectativa. Son dos caras de la misma moneda."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Distraer",
+     "simple": "Hay que ocupar la atención o los medios del otro para que no responda.",
+     "lesson": "Sin distracción, el rodeo se bloquea.",
+     "life": "Antes de una propuesta delicada, atiende la preocupación que hoy absorbe a la otra persona."
+    },
+    {
+     "title": "Objetivos alternativos",
+     "simple": "Amenazar dos cosas pone al otro ante un dilema: si protege una, abre la otra.",
+     "lesson": "La opción es tuya y la duda, suya.",
+     "life": "Diseña tu siguiente paso para que sirva a dos resultados buenos."
+    },
+    {
+     "title": "No atacar al que está en guardia",
+     "simple": "Mientras espera y está firme, el golpe se pierde.",
+     "lesson": "Primero cambia su estado.",
+     "life": "Si alguien llega a la reunión enojado, escucha antes de proponer."
+    },
+    {
+     "title": "En una conversación",
+     "simple": "Una idea contraria provoca defensa; una pregunta o un terreno común la bajan.",
+     "lesson": "Se convence mejor desde lo que el otro ya acepta.",
+     "life": "Empieza por la parte en que tiene razón y sigue desde ahí."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "La alfombra",
+     "text": "No la nariz."
+    },
+    {
+     "title": "Dos metas",
+     "text": "Un paso."
+    }
+   ],
+   "keyTerms": [
+    "dislocacion",
+    "objetivos-alternativos",
+    "linea-de-menor-expectativa",
+    "preguntas-calibradas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Las ocho reglas",
+   "lede": "Resume su doctrina en máximas. Él mismo reduce la principal a una: concentrar fuerza contra debilidad. Para lograrlo hay que hacer que el otro se disperse.",
+   "centralIdea": "Seis cosas que hacer y dos que evitar; todas giran alrededor de concentrar fuerza contra debilidad.",
+   "simple": [
+    "Todos tus dedos contra uno suyo."
+   ],
+   "rules": [
+    {
+     "label": "Ocho",
+     "text": "Ajusta fin a medios. Ten siempre presente el objetivo. Elige la línea menos esperada. Aprovecha la menor resistencia. Busca objetivos alternativos. Mantén plan y formación flexibles. No golpees a quien está en guardia. No repitas un ataque por la misma línea tras fallar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Objetivo y flexibilidad",
+     "simple": "El fin se mantiene y el camino cambia.",
+     "lesson": "Quien confunde ambos se pierde.",
+     "life": "Escribe tu objetivo en tinta y los caminos en lápiz."
+    },
+    {
+     "title": "Plan con ramas",
+     "simple": "Prevé éxito, fracaso y éxito parcial.",
+     "lesson": "El caso intermedio es el más común y el más olvidado.",
+     "life": "Añade a tu plan qué harás si logras la mitad."
+    },
+    {
+     "title": "No insistir igual",
+     "simple": "Un refuerzo no basta: el otro también se reforzó y el fracaso le dio ánimo.",
+     "lesson": "Cambia de línea.",
+     "life": "Antes de reenviar una propuesta rechazada, modifica interlocutor, momento o contenido."
+    },
+    {
+     "title": "Dispersar para concentrar",
+     "simple": "La fuerza se junta donde el otro no puede juntarla.",
+     "lesson": "Primero haz que tenga varias preocupaciones reales.",
+     "life": "Piensa qué atenderá el otro si avanzas por un segundo lado legítimo."
+    },
+    {
+     "title": "Usarlas como preguntas",
+     "simple": "No forman una fórmula automática.",
+     "lesson": "Conviértelas en lista de repaso.",
+     "life": "Pasa tu proyecto por las ocho y marca las dos más débiles."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tinta y lápiz",
+     "text": "Fin y camino."
+    },
+    {
+     "title": "¿Y si logro la mitad?",
+     "text": "Prevé."
+    }
+   ],
+   "keyTerms": [
+    "aproximacion-indirecta",
+    "objetivos-alternativos",
+    "concentracion-estrategica",
+    "objetivo-proximo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "El fin militar y el fin nacional",
+   "lede": "Critica la obsesión por destruir. La victoria completa puede sembrar el conflicto siguiente. Una paz negociada a tiempo vale a veces más que un triunfo agotador.",
+   "centralIdea": "Vencer al ejército contrario no es lo mismo que alcanzar lo que el país necesita.",
+   "simple": [
+    "Le ganaste tan fuerte que ya no quiere jugar contigo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Paz mejor",
+     "simple": "Si el resultado es peor que lo anterior, no hubo éxito.",
+     "lesson": "Piensa en cómo se vivirá.",
+     "life": "Escribe cómo quieres que sea la relación dentro de un año y ajusta tus golpes a eso."
+    },
+    {
+     "title": "Moderación útil",
+     "simple": "Quitar toda esperanza alarga la resistencia.",
+     "lesson": "Un trato aceptable acorta.",
+     "life": "Comunica pronto qué no buscas quitar."
+    },
+    {
+     "title": "Violencia que deja huella",
+     "simple": "Los métodos irregulares pueden acostumbrar a romper reglas y dañar la sociedad propia.",
+     "lesson": "El medio educa.",
+     "life": "Pregunta qué hábito quedará en tu equipo después de usar ese método."
+    },
+    {
+     "title": "Coalición después",
+     "simple": "Los aliados se unen por un contrario común y se separan al desaparecer.",
+     "lesson": "Prepara el siguiente acuerdo antes.",
+     "life": "Define con tus socios qué comparten además del rival."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Querrá jugar?",
+     "text": "Piensa."
+    },
+    {
+     "title": "El medio educa",
+     "text": "A los tuyos."
+    }
+   ],
+   "keyTerms": [
+    "gran-estrategia",
+    "salida-negociada",
+    "sombra-del-futuro",
+    "guerra-limitada"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Guerrilla y era nuclear",
+   "lede": "La bomba hizo absurda la guerra total entre quienes la tienen. No terminó los conflictos: los llevó a formas limitadas, irregulares y ambiguas.",
+   "centralIdea": "Cuanto mayor es el arma, más se busca pelear por debajo de ella.",
+   "simple": [
+    "Los dos tienen un martillo enorme. Se pelean con alfileres."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Disuasión con hueco",
+     "simple": "Amenazar con todo ante algo pequeño no es creíble.",
+     "lesson": "Hacen falta respuestas proporcionadas.",
+     "life": "Crea una escala de consecuencias para faltas leves, medias y graves."
+    },
+    {
+     "title": "Rebanadas",
+     "simple": "Avances pequeños que nunca justifican la gran respuesta.",
+     "lesson": "Se frenan pronto y con límites claros.",
+     "life": "Señala por escrito la primera rebanada, sin exagerarla."
+    },
+    {
+     "title": "Irregulares",
+     "simple": "Tiempo, dispersión y apoyo local invierten la regla: no concentran, se reparten.",
+     "lesson": "La respuesta también debe ser política.",
+     "life": "Busca qué queja real alimenta la resistencia y arregla parte."
+    },
+    {
+     "title": "Contenerse",
+     "simple": "Entender al otro y dejarle salida evita que la crisis suba.",
+     "lesson": "La calma es capacidad y no debilidad.",
+     "life": "En un choque, acuerda un canal directo antes de discutir el fondo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Alfileres",
+     "text": "Con límite."
+    },
+    {
+     "title": "Escala",
+     "text": "De consecuencias."
+    }
+   ],
+   "keyTerms": [
+    "disuasion",
+    "tacticas-de-salami",
+    "capacidad-de-segundo-golpe",
+    "costos-asimetricos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Usarla sin convertirla en truco",
+   "lede": "Fuera de la guerra no buscamos derribar personas. Se trata de quitar obstáculos, no de tender trampas. Y a veces la mejor vía es hablar claro.",
+   "centralIdea": "Lo indirecto exige respeto por la mente del otro; sin buena fe se vuelve manipulación.",
+   "simple": [
+    "Puedes rodear el charco. No hace falta esconder el agua."
+   ],
+   "rules": [
+    {
+     "label": "Prueba",
+     "text": "¿Podría contar mi método a la otra persona después sin perder su confianza?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cambio en una organización",
+     "simple": "Atacar una costumbre de frente une a quienes la defienden. Una prueba pequeña con voluntarios cambia la conversación.",
+     "lesson": "Resultados antes que discusión.",
+     "life": "Elige un grupo dispuesto, cuatro semanas y una medida."
+    },
+    {
+     "title": "Negociación",
+     "simple": "Añadir temas o cambiar el orden abre un bloqueo sobre el precio.",
+     "lesson": "Mueve la mesa.",
+     "life": "Prepara tres asuntos que valgan poco para ti y mucho para el otro."
+    },
+    {
+     "title": "Cuándo ir directo",
+     "simple": "Emergencias, límites morales y mensajes que necesitan claridad.",
+     "lesson": "El rodeo puede ser cobardía.",
+     "life": "Si llevas un mes insinuando algo, dilo esta semana en dos frases."
+    },
+    {
+     "title": "Tu punto débil",
+     "simple": "Pregunta dónde te desequilibrarían a ti.",
+     "lesson": "Quien se conoce aguanta mejor.",
+     "life": "Nombra tu rutina más previsible y la dependencia que nadie cuida."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Baja la resistencia antes del cambio",
+     "text": "Pregunta a tu equipo qué perdería con la propuesta y resuelve una de esas pérdidas antes de anunciarla."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Podría contarlo?",
+     "text": "Entonces sí."
+    },
+    {
+     "title": "Un mes insinuando",
+     "text": "Dilo."
+    }
+   ],
+   "keyTerms": [
+    "aproximacion-indirecta",
+    "principio-de-caridad",
+    "prueba-pequena",
+    "negociacion-por-principios"
+   ],
+   "exercises": []
+  }
+ ]
+}

@@ -106,7 +106,13 @@
    "books": [
     "getting-to-yes",
     "never-split-the-difference",
-    "influence"
+    "influence",
+    "pre-suasion",
+    "bargaining-for-advantage",
+    "difficult-conversations",
+    "3-d-negotiation",
+    "how-to-win-friends",
+    "the-laws-of-human-nature"
    ],
    "intro": "Llevas la teoría a la mesa. Fisher y Ury dan el método de la negociación por principios; Voss, las técnicas de un negociador de rehenes; Cialdini, los atajos mentales que hacen decir sí. Cada técnica se conecta con la información, el compromiso y las señales que ya dominas.",
    "outcomes": [
@@ -232,7 +238,13 @@
     "thinking-fast-and-slow",
     "noise",
     "thinking-in-systems",
-    "the-scout-mindset"
+    "the-scout-mindset",
+    "decisive",
+    "sources-of-power",
+    "psychology-of-intelligence-analysis",
+    "fooled-by-randomness",
+    "nudge",
+    "algorithms-to-live-by"
    ],
    "intro": "Un líder decide todo el día y lidera sistemas que se comportan de formas que nadie eligió. Este nivel te enseña cómo se equivoca tu propia mente (Kahneman), por qué personas distintas juzgan distinto el mismo caso y cómo reducir esa variabilidad (Noise), y cómo funcionan los sistemas con ciclos de retroalimentación, retrasos y puntos de palanca (Meadows).",
    "outcomes": [
@@ -296,7 +308,12 @@
     "high-output-management",
     "radical-candor",
     "crucial-conversations",
-    "the-effective-executive"
+    "the-effective-executive",
+    "the-culture-code",
+    "turn-the-ship-around",
+    "multipliers",
+    "drive",
+    "the-hard-thing-about-hard-things"
    ],
    "intro": "El último nivel trata de lo que más pesa cuando lideras: la gente. Aprendes a ver la gestión como un sistema de producción con apalancamiento (Grove), a dar retroalimentación directa sin destruir la relación (Scott) y a manejar las conversaciones donde hay mucho en juego, opiniones opuestas y emociones fuertes (Patterson y coautores). Aquí se cierra el círculo con la teoría de juegos: liderar es jugar un juego repetido con las mismas personas.",
    "outcomes": [
@@ -325,7 +342,13 @@
    "title": "La palabra",
    "subtitle": "Explicar, convencer y que se recuerde",
    "books": [
-    "made-to-stick"
+    "made-to-stick",
+    "the-pyramid-principle",
+    "thank-you-for-arguing",
+    "rhetoric",
+    "ted-talks",
+    "on-writing-well",
+    "the-sense-of-style"
    ],
    "intro": "Una buena idea mal contada no cambia nada. Este nivel enseña a encontrar el núcleo de un mensaje y a darle una forma que se entienda y se recuerde.",
    "outcomes": [
@@ -344,7 +367,14 @@
    "title": "El capital",
    "subtitle": "Pensar con calma sobre el dinero",
    "books": [
-    "psychology-of-money"
+    "psychology-of-money",
+    "financial-intelligence",
+    "7-powers",
+    "the-intelligent-investor",
+    "a-random-walk-down-wall-street",
+    "the-most-important-thing",
+    "poor-charlies-almanack",
+    "zero-to-one"
    ],
    "intro": "El dinero pone a prueba la paciencia y el ego más que la inteligencia. Este nivel trata el riesgo, el tiempo y la libertad. Es educación, no una recomendación de inversión.",
    "outcomes": [
@@ -364,7 +394,12 @@
    "subtitle": "Aprender de forma que dure",
    "books": [
     "make-it-stick",
-    "atomic-habits"
+    "atomic-habits",
+    "a-mind-for-numbers",
+    "peak",
+    "moonwalking-with-einstein",
+    "deep-work",
+    "attention-span"
    ],
    "intro": "Todo lo demás depende de cómo aprendes. Este nivel cambia hábitos cómodos, como releer, por otros que funcionan: recordar, espaciar y mezclar.",
    "outcomes": [
@@ -383,7 +418,12 @@
    "title": "La lógica",
    "subtitle": "Construir y revisar argumentos",
    "books": [
-    "rulebook-for-arguments"
+    "rulebook-for-arguments",
+    "how-to-solve-it",
+    "the-art-of-statistics",
+    "forall-x",
+    "introduction-to-probability",
+    "the-book-of-why"
    ],
    "intro": "Antes de convencer conviene tener razón. Este nivel da reglas para apoyar una conclusión y para encontrar el paso que falta en la de otros.",
    "outcomes": [
@@ -402,7 +442,13 @@
    "title": "La historia",
    "subtitle": "Estrategia bajo presión real",
    "books": [
-    "art-of-war"
+    "art-of-war",
+    "the-prince",
+    "strategy-a-history",
+    "on-war",
+    "peloponnesian-war",
+    "strategy-liddell-hart",
+    "diplomacy"
    ],
    "intro": "Las ideas estratégicas nacieron donde el error costaba vidas. Este nivel vuelve a los clásicos y los lee con teoría de juegos y con límites éticos claros.",
    "outcomes": [

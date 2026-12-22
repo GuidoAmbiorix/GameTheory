@@ -1,0 +1,528 @@
+{
+ "slug": "attention-span",
+ "title": "Attention Span",
+ "titleEs": "El poder de la atención",
+ "author": "Gloria Mark",
+ "year": 2023,
+ "level": 13,
+ "order": 81,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Gloria Mark ha medido durante años cómo atendemos frente a las pantallas. Encuentra que cambiamos de foco cada vez más rápido, que nos interrumpimos solos casi tanto como los demás y que no hace falta estar concentrado todo el día.",
+ "whyItMatters": "Exigirse foco continuo produce culpa y cansancio. Conocer tus ritmos permite poner lo difícil en tu mejor momento y descansar sin perder el día.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Recursos limitados",
+   "lede": "Mark usa la imagen de un tanque. Elegir a qué atender, resistir y cambiar de tarea lo vacían. Dormir, pausar y algunas actividades fáciles lo llenan.",
+   "centralIdea": "La atención gasta energía mental y se rellena con descanso; no es un grifo abierto.",
+   "simple": [
+    "El teléfono también se queda sin batería si no lo enchufas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Quién dirige",
+     "simple": "Hay una parte de la mente que elige, inhibe y sostiene. Cuando se cansa, manda lo primero que brilla.",
+     "lesson": "La distracción de la tarde no siempre es falta de carácter.",
+     "life": "Anota a qué hora empiezas a abrir pestañas sin motivo. Es tu aviso de tanque bajo."
+    },
+    {
+     "title": "Metas a la vista",
+     "simple": "La atención sigue a la meta activa. Si la meta se borra, la sigue cualquier otra cosa.",
+     "lesson": "Repite el objetivo durante el día.",
+     "life": "Escribe en una nota adhesiva qué quieres lograr esta mañana y cómo quieres sentirte."
+    },
+    {
+     "title": "Alguien dejó huellas",
+     "simple": "Lo recién visto o no terminado sigue ocupando sitio.",
+     "lesson": "Limpiar toma tiempo.",
+     "life": "Antes de cambiar, apunta dónde ibas en una línea.",
+     "crossRef": "Es el residuo de atención de Deep Work."
+    },
+    {
+     "title": "Gasto y recarga",
+     "simple": "Un día sin pausas parece productivo y hipoteca la tarde.",
+     "lesson": "Planea también la recarga.",
+     "life": "Pon dos descansos de diez minutos en el calendario con la misma seriedad que una reunión."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cuánta batería?",
+     "text": "Mira."
+    },
+    {
+     "title": "Dónde iba",
+     "text": "Una línea."
+    }
+   ],
+   "keyTerms": [
+    "carga-cognitiva",
+    "residuo-de-atencion",
+    "enfoque"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Cuatro maneras de atender",
+   "lede": "El cruce de dos preguntas los define: ¿me interesa? y ¿me exige? El foco une ambas. La rutina interesa y no exige. El aburrimiento no tiene ninguna. La frustración exige sin interesar.",
+   "centralIdea": "Estar atento puede ser estar enfocado, en rutina, aburrido o frustrado, y cada estado tiene su uso.",
+   "simple": [
+    "Resolver un acertijo, doblar ropa con música, esperar el autobús, pelear con un formulario."
+   ],
+   "rules": [
+    {
+     "label": "Cuadro",
+     "text": "Interés alto y reto alto: foco. Interés alto y reto bajo: rutina. Bajo y bajo: aburrimiento. Interés bajo y reto alto: frustración."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El foco no siempre es feliz",
+     "simple": "Produce mucho y también tensión.",
+     "lesson": "Alterna.",
+     "life": "Tras un bloque exigente elige algo ligero durante diez minutos."
+    },
+    {
+     "title": "La rutina descansa",
+     "simple": "Un juego sencillo, tejer o regar plantas ocupa la mente sin cansarla. En esos ratos la gente suele sentirse mejor.",
+     "lesson": "Lo fácil no es tiempo perdido si vuelves.",
+     "life": "Haz tu lista de tres actividades sencillas con final claro."
+    },
+    {
+     "title": "Frustración",
+     "simple": "Es la más cara y la menos útil.",
+     "lesson": "Divide, pide ayuda o cambia la hora.",
+     "life": "Cuando lleves veinte minutos peleando, escribe qué te falta y a quién preguntar."
+    },
+    {
+     "title": "Aburrimiento",
+     "simple": "Alarga el tiempo y empuja a mirar el teléfono.",
+     "lesson": "Añade interés o termina.",
+     "life": "Pon un pequeño reto a la tarea monótona, como mejorar el método."
+    },
+    {
+     "title": "Combinar",
+     "simple": "Un día sano mezcla estados según la energía.",
+     "lesson": "No persigas el foco de ocho horas.",
+     "life": "Marca cada hora de hoy con una de cuatro letras y mira tu mezcla."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Me interesa? ¿Me exige?",
+     "text": "Ubícate."
+    },
+    {
+     "title": "Doblar ropa",
+     "text": "También sirve."
+    }
+   ],
+   "keyTerms": [
+    "tipos-de-atencion",
+    "estado-de-flujo",
+    "modo-difuso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Cambiamos más rápido que antes",
+   "lede": "Sus mediciones pasan de cerca de 150 segundos en 2004 a unos 47 en años recientes. Son promedios de personas estudiadas, no una sentencia sobre tu cerebro.",
+   "centralIdea": "El tiempo medio en una pantalla bajó de unos dos minutos y medio a menos de uno en casi veinte años.",
+   "simple": [
+    "Tu ojo es una mosca en la cocina."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Qué cuesta",
+     "simple": "Más cambios se asocian con más estrés, más errores y más tiempo total.",
+     "lesson": "Hacer varias cosas es saltar, no sumar.",
+     "life": "Haz una tarea de diez minutos de corrido y otra igual interrumpida; compara tiempo y fallos."
+    },
+    {
+     "title": "Volver tarda",
+     "simple": "Tras una interrupción solemos pasar por otras tareas antes de regresar, y se nos va cerca de media hora.",
+     "lesson": "El daño está en el regreso.",
+     "life": "Cuando te interrumpan, marca la línea exacta y apunta el paso siguiente antes de contestar."
+    },
+    {
+     "title": "No siempre es malo",
+     "simple": "Cambiar a propósito, en un corte natural, refresca.",
+     "lesson": "La diferencia está en quién decide.",
+     "life": "Cambia al terminar una parte y no en medio de una frase."
+    },
+    {
+     "title": "Mide el tuyo",
+     "simple": "Lo que creemos y lo que ocurre difieren.",
+     "lesson": "Conocerlo quita drama.",
+     "life": "Usa durante tres días el informe de uso de tu teléfono o pide a alguien que cuente tus cambios en quince minutos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "47 segundos",
+     "text": "De promedio."
+    },
+    {
+     "title": "En el corte",
+     "text": "No a media frase."
+    }
+   ],
+   "keyTerms": [
+    "atencion-cinetica",
+    "residuo-de-atencion",
+    "hiperpaginacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Nos interrumpimos solos",
+   "lede": "Apagar avisos ayuda, y no basta. Un recuerdo, una duda o una tarea difícil bastan para salir. Incluso cuando las interrupciones de fuera bajan, algunas personas aumentan las propias.",
+   "centralIdea": "Casi la mitad de las interrupciones nacen de dentro.",
+   "simple": [
+    "Nadie tocó la puerta. Te levantaste tú."
+   ],
+   "rules": [
+    {
+     "label": "Preguntas antes de cambiar",
+     "text": "¿Por qué ahora? ¿Qué busco? ¿Todavía me aporta?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Causas",
+     "simple": "Dificultad, curiosidad, costumbre o malestar.",
+     "lesson": "La salida suele ser un alivio.",
+     "life": "Cada vez que salgas, escribe una palabra con el motivo. A los tres días verás tu patrón."
+    },
+    {
+     "title": "Lista de luego",
+     "simple": "Muchas ideas interrumpen porque temes perderlas.",
+     "lesson": "Apuntar libera.",
+     "life": "Deja un papel al lado y anota «buscar precio», «llamar a Ana» sin hacerlo."
+    },
+    {
+     "title": "Avisos de otros",
+     "simple": "Un mensaje llega cuando le conviene a quien escribe.",
+     "lesson": "Decide cuándo entras tú.",
+     "life": "Desactiva todos los avisos salvo personas y casos que hayas elegido."
+    },
+    {
+     "title": "Ritmo aprendido",
+     "simple": "Tras años de cortes externos, el cuerpo los reproduce.",
+     "lesson": "Se desaprende poco a poco.",
+     "life": "Alarga tu tramo actual cinco minutos por semana."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién tocó?",
+     "text": "Yo."
+    },
+    {
+     "title": "Luego",
+     "text": "En el papel."
+    }
+   ],
+   "keyTerms": [
+    "autointerrupcion",
+    "bucle-del-habito",
+    "metaconciencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Tu día tiene ritmo",
+   "lede": "Al medir, aparecen subidas y bajadas. Dependen del sueño, del reloj de cada cuerpo y de lo que se hizo antes. Pelear contra el ritmo sale caro.",
+   "centralIdea": "Muchas personas tienen dos cumbres de foco: a media mañana y a media tarde; conoce las tuyas.",
+   "simple": [
+    "No siembras a medianoche."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Encontrar la cumbre",
+     "simple": "Observa energía, no solo resultado.",
+     "lesson": "Cada quien tiene su hora.",
+     "life": "Durante cinco días puntúa tu energía del uno al cinco cada dos horas. Dibuja la curva."
+    },
+    {
+     "title": "Proteger la cumbre",
+     "simple": "Se suele regalar al correo y a reuniones.",
+     "lesson": "Pon ahí lo que exige más.",
+     "life": "Mueve tu tarea más difícil a esa hora y el correo a un valle."
+    },
+    {
+     "title": "Precio del sueño",
+     "simple": "Dormir poco varios días acumula deuda y nos lleva a lo fácil, como las redes.",
+     "lesson": "El foco de hoy empezó anoche.",
+     "life": "Prueba siete noches con la misma hora de acostarte y compara. Si duermes mal con frecuencia, consulta a un médico."
+    },
+    {
+     "title": "Empezar suave",
+     "simple": "Un rato de rutina puede preparar el foco.",
+     "lesson": "No todo arranque debe ser brutal.",
+     "life": "Haz diez minutos de tareas sencillas con final y pasa a la difícil."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cuál es mi hora?",
+     "text": "Guárdala."
+    },
+    {
+     "title": "Anoche",
+     "text": "Empezó hoy."
+    }
+   ],
+   "keyTerms": [
+    "tipos-de-atencion",
+    "registro-de-tiempo",
+    "trabajo-profundo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Internet, avisos y algoritmos",
+   "lede": "Un enlace lleva a otro como un pensamiento a otro. Encima, los sistemas aprenden qué te detiene y te muestran más. No es solo debilidad tuya, y tampoco es excusa completa.",
+   "centralIdea": "La red se parece a cómo asociamos ideas, y por eso es tan fácil perderse en ella.",
+   "simple": [
+    "Entraste por una receta y saliste viendo volcanes."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Pasear sin rumbo",
+     "simple": "La mente difusa encuentra cosas buenas y pierde horas.",
+     "lesson": "Pon entrada y salida.",
+     "life": "Antes de abrir el navegador escribe la pregunta. Al responderla, cierra."
+    },
+    {
+     "title": "Diseñado para ti",
+     "simple": "Tus emociones y rasgos ayudan a elegir lo que verás.",
+     "lesson": "Lo que indigna retiene.",
+     "life": "Cuando algo te altere, pregunta quién gana si sigues mirando."
+    },
+    {
+     "title": "Rápido, más rápido",
+     "simple": "Planos cortos en cine y videos acostumbran a cambios constantes. No está claro cuánto cambia nuestra capacidad fuera de ahí.",
+     "lesson": "Conviene prudencia al culpar.",
+     "life": "Alterna: por cada hora de videos cortos, una película o un capítulo largo."
+    },
+    {
+     "title": "Influencia social",
+     "simple": "Contestamos para no deber y para pertenecer.",
+     "lesson": "La norma del grupo manda más que la voluntad.",
+     "life": "Acuerda con tu equipo o familia un tiempo de respuesta normal, por ejemplo cuatro horas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿A qué entré?",
+     "text": "Escríbelo."
+    },
+    {
+     "title": "¿Quién gana?",
+     "text": "Si sigo."
+    }
+   ],
+   "keyTerms": [
+    "arquitectura-de-decisiones",
+    "reciprocidad",
+    "influencia-social",
+    "heuristica-del-afecto"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Personalidad y ánimo",
+   "lede": "La preocupación, la impulsividad y la dificultad para sostener esfuerzo se relacionan con el uso de pantallas. Son inclinaciones, no destino.",
+   "centralIdea": "Algunas personas se distraen más por su forma de ser; el plan debe ajustarse a cada una.",
+   "simple": [
+    "A unos les basta cerrar la puerta. Otros necesitan salir de la casa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Conocerte",
+     "simple": "Hay quien se beneficia de bloqueos estrictos y hay quien se angustia con ellos.",
+     "lesson": "Copiar el método ajeno puede empeorar.",
+     "life": "Prueba dos semanas con bloqueo y dos sin él. Compara trabajo y ánimo."
+    },
+    {
+     "title": "Ánimo y atención",
+     "simple": "El estado de ánimo mueve la atención y la atención mueve el ánimo.",
+     "lesson": "El bienestar es un fin y no solo un medio.",
+     "life": "Tras una tarea pesada busca algo que te alegre cinco minutos antes de la siguiente."
+    },
+    {
+     "title": "Emoción agradable, mente amplia",
+     "simple": "Sentirse bien ayuda a ver opciones; la presión estrecha.",
+     "lesson": "Para crear, calma.",
+     "life": "Programa la lluvia de ideas después de una pausa y no tras una discusión."
+    },
+    {
+     "title": "Cuando es más que distracción",
+     "simple": "Si la dificultad es fuerte, viene de años o daña tu vida, puede haber algo que tratar.",
+     "lesson": "Pedir evaluación es sensato.",
+     "life": "Consulta a un profesional en lugar de sumar trucos y culpa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mi método",
+     "text": "No el tuyo."
+    },
+    {
+     "title": "Cinco minutos buenos",
+     "text": "Entre dos duros."
+    }
+   ],
+   "keyTerms": [
+    "inteligencia-emocional",
+    "tipos-de-atencion",
+    "prueba-pequena"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Recuperar el mando",
+   "lede": "Mark propone hacerse agente: observar lo que haces mientras lo haces, imaginar el final del día y cambiar el entorno.",
+   "centralIdea": "No necesitas vencer a la tecnología, sino darte cuenta, prever y ajustar.",
+   "simple": [
+    "Primero ves que vas en automático. Luego tomas el volante."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro prácticas",
+     "text": "Darte cuenta, prever, corregir el rumbo y volver a tu meta."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Metaconciencia",
+     "simple": "Preguntarte qué estás haciendo despierta la elección.",
+     "lesson": "Un segundo basta.",
+     "life": "Pon tres alarmas suaves al día con la pregunta «¿es esto lo que quería hacer?»."
+    },
+    {
+     "title": "Previsión",
+     "simple": "Imagina las diez de la noche: ¿cómo quieres sentirte y qué habrás terminado?",
+     "lesson": "El futuro visto en detalle guía el presente.",
+     "life": "Antes de abrir una red, visualiza la noche con y sin esa media hora."
+    },
+    {
+     "title": "Autorregulación",
+     "simple": "Pon condiciones a lo que te atrapa: después de esta página, durante diez minutos, sin salir de la silla.",
+     "lesson": "Un final previsto ayuda.",
+     "life": "Abre las redes justo antes de una reunión: la reunión te sacará."
+    },
+    {
+     "title": "Metas con emoción",
+     "simple": "Añade a la tarea cómo te sentirás al terminar.",
+     "lesson": "El afecto da fuerza.",
+     "life": "Escribe «enviar el informe para cenar tranquilo»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Esto quería?",
+     "text": "Tres veces al día."
+    },
+    {
+     "title": "Las diez de la noche",
+     "text": "Imagínala."
+    }
+   ],
+   "keyTerms": [
+    "metaconciencia",
+    "intencion-de-implementacion",
+    "diez-diez-diez",
+    "contrato-de-ulises"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Un día con equilibrio",
+   "lede": "Se diseña el día alrededor de la energía: cumbre para lo difícil, valle para lo ligero, espacios vacíos y un final. También importa lo que hacen las empresas y las leyes.",
+   "centralIdea": "La meta es un ritmo que puedas repetir con bienestar, no exprimir cada minuto.",
+   "simple": [
+    "La música necesita silencios."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Diseñar",
+     "simple": "Pon primero las cumbres, después lo inevitable y luego la recarga.",
+     "lesson": "Deja aire entre bloques.",
+     "life": "Toma mañana tu curva y coloca una sola tarea difícil en cada cumbre."
+    },
+    {
+     "title": "Naturaleza y movimiento",
+     "simple": "Caminar, sobre todo entre verde, repone.",
+     "lesson": "Poco tiempo ya sirve.",
+     "life": "Sal veinte minutos sin audífonos después de comer."
+    },
+    {
+     "title": "Acuerdos colectivos",
+     "simple": "Si todos esperan respuesta inmediata, nadie puede desconectar solo.",
+     "lesson": "La solución es también del grupo.",
+     "life": "Propón horas sin mensajes y que la jefatura las cumpla primero."
+    },
+    {
+     "title": "Permiso para no rendir",
+     "simple": "Una mente que descansa no está fallando.",
+     "lesson": "El valor de una vida no se mide en foco.",
+     "life": "Elige cada semana una tarde sin meta."
+    },
+    {
+     "title": "Revisar",
+     "simple": "Tu ritmo cambia con la edad, la temporada y la carga.",
+     "lesson": "Vuelve a medir.",
+     "life": "Repite tu curva de energía cada tres meses y mueve los bloques."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuida el tanque del equipo",
+     "text": "Mira cuántas horas seguidas de reuniones acumula tu gente. Quita una antes de pedir más concentración."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cumbre, valle, silencio",
+     "text": "Ese es el día."
+    },
+    {
+     "title": "Una tarde sin meta",
+     "text": "A la semana."
+    }
+   ],
+   "keyTerms": [
+    "tipos-de-atencion",
+    "normas-emergentes",
+    "horario-creador-vs-gerente",
+    "suficiencia"
+   ],
+   "exercises": []
+  }
+ ]
+}

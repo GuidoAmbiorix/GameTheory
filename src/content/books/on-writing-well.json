@@ -1,0 +1,842 @@
+{
+ "slug": "on-writing-well",
+ "title": "On Writing Well",
+ "titleEs": "Escribir bien",
+ "author": "William Zinsser",
+ "year": 1976,
+ "level": 11,
+ "order": 70,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Zinsser escribe sobre el inglés; aquí sus consejos se adaptan al español.",
+ "intro": "Zinsser enseña a escribir textos de no ficción claros y humanos. Primero, los principios: sencillez, limpieza, voz propia y reescritura. Después, cómo aplicarlos a personas, lugares, ciencia, trabajo y recuerdos.",
+ "whyItMatters": "Escribir es pensar con las manos. Un correo, un informe o una propuesta claros ahorran reuniones y te hacen parecer más capaz, porque muestran que entendiste lo que dices.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Sencillez",
+   "lede": "Escribimos enredado para sonar importantes o porque no sabemos aún qué pensamos. El lector se cansa y se va. La culpa rara vez es suya.",
+   "centralIdea": "Quita de cada frase lo que no trabaja; lo que queda es lo que querías decir.",
+   "simple": [
+    "Una mochila ligera llega más lejos."
+   ],
+   "rules": [
+    {
+     "label": "Prueba de cada palabra",
+     "text": "Si la quitas y no se pierde nada, sobraba."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Claridad viene de pensar claro",
+     "simple": "Una frase confusa suele esconder una idea sin terminar.",
+     "lesson": "Antes de pulir, pregunta qué intentas decir.",
+     "life": "Cuando te atasques, dilo en voz alta a un colega y escribe justo lo que dijiste."
+    },
+    {
+     "title": "Frases que no necesitan",
+     "simple": "«A los efectos de proceder a la realización de» quiere decir «para hacer».",
+     "lesson": "Lo largo no suena más serio, solo más lejano.",
+     "life": "Toma tu último informe y cambia cinco expresiones de más de cuatro palabras por una sola."
+    },
+    {
+     "title": "El lector tiene poca paciencia",
+     "simple": "Compite contigo todo lo que hay en su teléfono.",
+     "lesson": "Cada frase debe ganarse la siguiente.",
+     "life": "Pide a alguien que marque el punto exacto donde dejó de leer con interés."
+    },
+    {
+     "title": "Escribir cuesta",
+     "simple": "A casi nadie le sale bien al primer intento.",
+     "lesson": "La dificultad no significa falta de talento.",
+     "life": "Reserva para corregir al menos el mismo tiempo que para redactar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué quiero decir?",
+     "text": "Escríbelo así."
+    },
+    {
+     "title": "Quítala",
+     "text": "¿Se pierde algo?"
+    }
+   ],
+   "keyTerms": [
+    "paja-verbal",
+    "maldicion-del-conocimiento",
+    "idea-pegajosa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Limpieza",
+   "lede": "Aparece en frases hechas, dobles palabras y eufemismos. Los eufemismos no solo aburren; pueden ocultar.",
+   "centralIdea": "La paja crece como la hierba: hay que arrancarla cada vez que vuelves al texto.",
+   "simple": [
+    "Barrer una vez no basta. Mañana hay polvo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dobles y muletillas",
+     "simple": "«Totalmente lleno», «sonrió feliz», «planes futuros». La segunda palabra ya estaba en la primera.",
+     "lesson": "Confía en el sustantivo y el verbo.",
+     "life": "Busca en tu texto «muy», «realmente» y «básicamente» y bórralos. Repón solo los que hagan falta."
+    },
+    {
+     "title": "Palabras que esconden",
+     "simple": "«Ajuste de personal» son despidos. Quien lee entiende y desconfía.",
+     "lesson": "Llama a las cosas por su nombre con respeto.",
+     "life": "Reescribe el aviso más incómodo de tu institución como se lo dirías a un amigo afectado."
+    },
+    {
+     "title": "Avisos inútiles",
+     "simple": "«Cabe destacar que», «es importante señalar». Si importa, dilo.",
+     "lesson": "Empieza por la idea.",
+     "life": "Elimina las primeras cinco palabras de cada párrafo y mira si mejora."
+    },
+    {
+     "title": "Paréntesis de trabajo",
+     "simple": "Zinsser ponía entre corchetes lo que sobraba para que el alumno viera el texto limpio.",
+     "lesson": "Verlo separado quita el miedo a borrar.",
+     "life": "Haz lo mismo con una página: corchetes en lo que sobra, léela sin ellos y decide."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Muy, realmente",
+     "text": "Fuera."
+    },
+    {
+     "title": "Llámalo por su nombre",
+     "text": "Con respeto."
+    }
+   ],
+   "keyTerms": [
+    "paja-verbal",
+    "facilidad-cognitiva",
+    "credibilidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Estilo propio",
+   "lede": "Antes de adornar hay que construir la mesa. Después, la voz sale de escribir como persona, con «yo» aunque luego lo quites.",
+   "centralIdea": "El estilo no se añade; aparece cuando dejas de disfrazarte.",
+   "simple": [
+    "Una peluca se nota aunque sea cara."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Relájate",
+     "simple": "Los primeros párrafos suelen salir rígidos porque queremos impresionar.",
+     "lesson": "El texto empieza de verdad cuando apareces tú.",
+     "life": "Escribe tu introducción y luego mira si el tercer párrafo funcionaría mejor como inicio."
+    },
+    {
+     "title": "Usa la primera persona",
+     "simple": "«Creo que» compromete y acerca. Donde no te dejen, piensa en «yo» y después cambia la forma.",
+     "lesson": "Esconderte detrás de «se considera» quita responsable.",
+     "life": "Escribe el borrador de un informe en primera persona y al final adapta lo necesario."
+    },
+    {
+     "title": "Cree en lo que dices",
+     "simple": "Los rodeos quitan fuerza: «quizás en cierto modo podría».",
+     "lesson": "Duda cuando haya duda y no por costumbre.",
+     "life": "Deja un solo matiz por frase y que diga exactamente qué no sabes."
+    },
+    {
+     "title": "Imitar para aprender",
+     "simple": "Copiar a buenos autores enseña ritmo. Luego se va.",
+     "lesson": "Leer con lápiz es entrenar.",
+     "life": "Copia a mano un párrafo que admires y anota qué hace en cada frase."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Sin peluca",
+     "text": "Mejor."
+    },
+    {
+     "title": "Un matiz",
+     "text": "No tres."
+    }
+   ],
+   "keyTerms": [
+    "autoridad",
+    "credibilidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Para quién escribes",
+   "lede": "Parece contradictorio y no lo es. En la actitud, no intentes adivinar qué le gustará. En la técnica, no tienes excusa para perderlo.",
+   "centralIdea": "Escribe para ti en el gusto y para el lector en el oficio.",
+   "simple": [
+    "Cocina lo que te gusta comer, pero sirve en platos limpios."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dos cosas distintas",
+     "simple": "Si se duerme por tu desorden, es tu culpa. Si no le gusta tu humor, tal vez no era tu lector.",
+     "lesson": "Exígete en oficio y sé libre en carácter.",
+     "life": "Antes de publicar pregunta «¿está claro?» y no «¿les caeré bien?»."
+    },
+    {
+     "title": "Palabras vivas",
+     "simple": "Cuida la elección: precisas, frescas y con buen sonido.",
+     "lesson": "Lo gastado no se ve.",
+     "life": "Sustituye un tópico de tu texto por lo que de verdad viste."
+    },
+    {
+     "title": "Oído",
+     "simple": "Se lee también con el oído.",
+     "lesson": "Alterna largos y cortos.",
+     "life": "Lee en voz alta y cambia el punto donde te falte aire."
+    },
+    {
+     "title": "Uso del idioma",
+     "simple": "La lengua cambia. Acepta lo nuevo que nombra algo útil y rechaza la jerga que solo adorna.",
+     "lesson": "Correcto y vivo a la vez.",
+     "life": "Ante una palabra de moda pregunta si existe otra que todos entiendan. Si no, úsala y explícala."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Está claro?",
+     "text": "Única pregunta de oficio."
+    },
+    {
+     "title": "Léelo en voz alta",
+     "text": "Siempre."
+    }
+   ],
+   "keyTerms": [
+    "paja-verbal",
+    "decoro",
+    "facilidad-cognitiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Unidad",
+   "lede": "Antes de empezar fija tres cosas: quién habla, en qué tiempo y con qué ánimo. Fija también una sola idea que quieras dejar.",
+   "centralIdea": "Decide desde dónde hablas y no te muevas sin avisar.",
+   "simple": [
+    "No cambies de camino a mitad de cruzar el río."
+   ],
+   "rules": [
+    {
+     "label": "Tres unidades",
+     "text": "Persona, tiempo y tono."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Persona y tiempo",
+     "simple": "Saltar de «usted» a «uno» y de presente a pasado marea.",
+     "lesson": "Elige el principal y vuelve siempre a él.",
+     "life": "Subraya los verbos de una página tuya y comprueba el tiempo dominante."
+    },
+    {
+     "title": "Tono",
+     "simple": "Puede ser serio, cercano o divertido, pero no todos a la vez.",
+     "lesson": "El cambio brusco rompe la confianza.",
+     "life": "Escribe tres adjetivos del tono que quieres y compara cada párrafo."
+    },
+    {
+     "title": "Piensa pequeño",
+     "simple": "No vas a decirlo todo sobre un tema.",
+     "lesson": "Un rincón bien contado vale más que un mapa vacío.",
+     "life": "Cambia «la salud en el país» por «una mañana en la sala de espera del centro»."
+    },
+    {
+     "title": "Una sola provocación",
+     "simple": "El lector debe quedarse con un pensamiento que no tenía.",
+     "lesson": "Uno, no cinco.",
+     "life": "Escríbelo en un papel y pégalo frente a ti mientras redactas."
+    },
+    {
+     "title": "Permite que cambie",
+     "simple": "Si el material te lleva por otro lado, síguelo y luego ajusta el comienzo.",
+     "lesson": "El plan sirve al texto.",
+     "life": "Al terminar, reescribe la primera página para que anuncie lo que de verdad hiciste."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Persona, tiempo, tono",
+     "text": "Fijos."
+    },
+    {
+     "title": "Una idea",
+     "text": "En un papel."
+    }
+   ],
+   "keyTerms": [
+    "unidad-de-texto",
+    "hilo-conductor",
+    "nucleo-de-la-estrategia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Empezar y terminar",
+   "lede": "La entradilla atrapa con algo fresco, útil o extraño y pronto explica por qué importa. El cierre no resume: resuena.",
+   "centralIdea": "La primera frase debe llevar a la segunda; la última debe llegar un poco antes de lo esperado.",
+   "simple": [
+    "Abre la puerta con algo rico en el horno. Despídelos antes de que miren el reloj."
+   ],
+   "rules": [
+    {
+     "label": "Cadena",
+     "text": "Cada párrafo tira del siguiente; cuida sobre todo su última frase."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Buscar el inicio",
+     "simple": "Reúne más material del que usarás. En un detalle, un letrero o una frase oída suele estar el comienzo.",
+     "lesson": "Mira fuera de lo evidente.",
+     "life": "Anota cinco cosas curiosas de tu tema antes de escribir y prueba a empezar por la tercera."
+    },
+    {
+     "title": "Decir pronto qué gana",
+     "simple": "Tras el gancho, explica para qué se escribió.",
+     "lesson": "Un gancho sin promesa cansa.",
+     "life": "En las primeras cien palabras incluye una frase que responda «¿y a mí qué?»."
+    },
+    {
+     "title": "Contar",
+     "simple": "Si dudas, narra. A la gente le gusta saber qué pasó.",
+     "lesson": "Un relato breve ordena solo.",
+     "life": "Empieza un informe con el caso real que lo motivó, en tres frases y sin identificar a nadie."
+    },
+    {
+     "title": "Parar",
+     "simple": "Cuando has dicho lo que querías, busca la salida más cercana.",
+     "lesson": "«En resumen» avisa de repetición.",
+     "life": "Borra tu último párrafo. Si el penúltimo cierra bien, déjalo."
+    },
+    {
+     "title": "Volver al principio",
+     "simple": "Un eco del comienzo da sensación de viaje completo.",
+     "lesson": "Si suena forzado, no.",
+     "life": "Lee juntas la primera y la última frase y haz que conversen."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "La segunda frase",
+     "text": "Ese es el fin de la primera."
+    },
+    {
+     "title": "Sal pronto",
+     "text": "Que quieran más."
+    }
+   ],
+   "keyTerms": [
+    "entradilla",
+    "brecha-de-curiosidad",
+    "regla-del-pico-y-el-final"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Verbos, adjetivos y otras herramientas",
+   "lede": "Zinsser reúne consejos de taller. Ninguno es ley, todos ahorran esfuerzo al lector.",
+   "centralIdea": "El verbo activo es el motor; casi todo lo demás puede aligerarse.",
+   "simple": [
+    "«El perro mordió» corre. «La mordida fue realizada por el perro» cojea."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Verbos con sujeto",
+     "simple": "La voz activa dice quién hizo qué.",
+     "lesson": "La pasiva esconde al responsable.",
+     "life": "Cambia «se cometieron errores» por «enviamos el archivo equivocado»."
+    },
+    {
+     "title": "Adverbios y adjetivos",
+     "simple": "Muchos repiten al verbo o al sustantivo.",
+     "lesson": "Deja el que añada un dato.",
+     "life": "«Gritó fuertemente» pierde una palabra. «Puerta amarilla» quizá la necesita."
+    },
+    {
+     "title": "Puntuación",
+     "simple": "El punto llega tarde en muchas frases. Los dos puntos anuncian, los guiones separan.",
+     "lesson": "Si una frase se te resiste, pártela o elimínala.",
+     "life": "Divide en dos toda frase de más de treinta palabras."
+    },
+    {
+     "title": "Conectores",
+     "simple": "«Pero», «sin embargo», «por eso» avisan del giro.",
+     "lesson": "Colócalos al inicio de la frase.",
+     "life": "Revisa si el lector sabe, en cada párrafo, si sigues, contradices o concluyes."
+    },
+    {
+     "title": "Párrafos",
+     "simple": "Cortos dan aire y largos agotan antes de leer.",
+     "lesson": "Cada uno es una unidad de pensamiento.",
+     "life": "Mira tu página de lejos. Si parece un muro, ábrele ventanas."
+    },
+    {
+     "title": "No exageres",
+     "simple": "Una mentira pequeña para adornar hace dudar de lo demás.",
+     "lesson": "La credibilidad se gasta una vez.",
+     "life": "Comprueba cada superlativo: ¿es de verdad «el peor»?"
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién hizo qué?",
+     "text": "Verbo activo."
+    },
+    {
+     "title": "Treinta palabras",
+     "text": "Parte en dos."
+    }
+   ],
+   "keyTerms": [
+    "paja-verbal",
+    "credibilidad",
+    "carga-cognitiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Reescribir",
+   "lede": "Reescribir no es escribir otro texto. Es ajustar orden, aclarar referencias, quitar repeticiones y cuidar el ritmo, puesto en lugar de quien lee por primera vez.",
+   "centralIdea": "Escribir bien es corregir; la primera versión solo es el barro.",
+   "simple": [
+    "La escultura ya estaba en la piedra. Hay que quitar lo que sobra."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ponte del otro lado",
+     "simple": "Lee como si no supieras nada. ¿Sabe dónde está, de quién hablas y por qué?",
+     "lesson": "El lector solo tiene lo que hay en la página.",
+     "life": "Deja el texto una noche y léelo impreso."
+    },
+    {
+     "title": "Orden",
+     "simple": "El lector procesa una frase tras otra. Cada una debe venir de la anterior.",
+     "lesson": "Pregunta en cada paso «¿qué necesita saber ahora?».",
+     "life": "Numera tus párrafos y prueba a mover el que más explicaciones pide."
+    },
+    {
+     "title": "Pasadas distintas",
+     "simple": "Una para orden, otra para sobras, otra para sonido.",
+     "lesson": "No corrijas todo a la vez.",
+     "life": "Haz tres lecturas de tu próximo documento con una sola tarea cada vez."
+    },
+    {
+     "title": "Aprende a disfrutarlo",
+     "simple": "Encontrar la palabra justa da gusto.",
+     "lesson": "La pantalla facilita mover y borrar sin castigo.",
+     "life": "Guarda la primera versión y compárala con la última. Verás tu oficio."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Una noche",
+     "text": "Y vuelve a leer."
+    },
+    {
+     "title": "Una tarea por pasada",
+     "text": "Tres pasadas."
+    }
+   ],
+   "keyTerms": [
+    "paja-verbal",
+    "unidad-de-texto",
+    "retroalimentacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "La no ficción y la entrevista",
+   "lede": "Con este capítulo empiezan las aplicaciones. La primera es la gente: preguntar qué hace que su trabajo o su vida sea interesante y dejar que lo diga con sus palabras.",
+   "centralIdea": "Los hechos bien contados tienen tanta fuerza como un cuento; el oficio es buscarlos.",
+   "simple": [
+    "Tu vecino guarda una historia mejor que la que inventarías."
+   ],
+   "rules": [
+    {
+     "label": "Antes de preguntar",
+     "text": "Aprende lo básico sobre la persona. No gastes su tiempo en lo que podías leer."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Buenas preguntas",
+     "simple": "Pide momentos concretos: la primera vez, el peor día, lo que nadie nota.",
+     "lesson": "Lo general trae frases de folleto.",
+     "life": "Pregunta «cuénteme cómo fue ayer» en lugar de «¿cómo es su trabajo?»."
+    },
+    {
+     "title": "Tomar notas",
+     "simple": "Escribir a mano obliga a escoger y te mantiene dentro de la charla. Grabar sirve para exactitud, con permiso.",
+     "lesson": "Escuchar es trabajo activo.",
+     "life": "Al terminar, completa tus notas en la primera hora."
+    },
+    {
+     "title": "Usar citas",
+     "simple": "Las palabras propias tienen vida. Ordena y recorta sin cambiar el sentido.",
+     "lesson": "Ser fiel es una obligación.",
+     "life": "Si dudas de haber entendido, llama y lee la frase a la persona."
+    },
+    {
+     "title": "Presentar la cita",
+     "simple": "Empieza por lo que dijo y luego quién. Usa «dijo» sin miedo.",
+     "lesson": "Los verbos rebuscados distraen.",
+     "life": "Cambia «aseveró» y «manifestó» por «dijo»."
+    },
+    {
+     "title": "Personas antes que datos",
+     "simple": "Una institución se entiende por quienes la hacen.",
+     "lesson": "Un rostro sostiene una cifra.",
+     "life": "En tu próximo informe añade a la estadística una voz real autorizada."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cuénteme ayer",
+     "text": "Y escuche."
+    },
+    {
+     "title": "Dijo",
+     "text": "Basta."
+    }
+   ],
+   "keyTerms": [
+    "preguntas-abiertas",
+    "escucha-activa",
+    "historias-personales"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Lugares, recuerdos y uno mismo",
+   "lede": "Los viajes y la memoria tientan a contarlo todo. Lo que te emocionó no emociona por sí mismo; hay que seleccionar.",
+   "centralIdea": "Elige el detalle que solo tú viste y que significa algo.",
+   "simple": [
+    "Nadie quiere ver las quinientas fotos. Muéstrame tres."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Sin postal",
+     "simple": "«Playas de ensueño» no dice nada.",
+     "lesson": "Busca lo que rompe la expectativa.",
+     "life": "Describe tu calle con tres datos que un turista no notaría."
+    },
+    {
+     "title": "Significado",
+     "simple": "Un lugar importa por lo que representa para alguien.",
+     "lesson": "Pregunta a su gente por qué está allí.",
+     "life": "Añade una frase sobre para qué sirve ese sitio en la vida de quienes lo usan."
+    },
+    {
+     "title": "Memoria con marco",
+     "simple": "No cuentes la vida entera: abre una ventana.",
+     "lesson": "Un verano, una casa, una abuela.",
+     "life": "Escribe hoy una página sobre un solo cuarto de tu infancia. Mañana otra. En un mes verás el hilo."
+    },
+    {
+     "title": "Honradez con la familia",
+     "simple": "Escribe para entender y no para ajustar cuentas.",
+     "lesson": "Tu versión es una de varias.",
+     "life": "Termina el borrador primero y después decide qué compartir y con quién hablar antes."
+    },
+    {
+     "title": "Escribir de ti sin aburrir",
+     "simple": "Todo detalle debe servir al relato.",
+     "lesson": "Tú eres el guía y no el monumento.",
+     "life": "Borra las anécdotas que solo importan a quien estuvo allí."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tres fotos",
+     "text": "No quinientas."
+    },
+    {
+     "title": "Un cuarto",
+     "text": "No la casa."
+    }
+   ],
+   "keyTerms": [
+    "entradilla",
+    "unidad-de-texto",
+    "historias-personales"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Ciencia y técnica",
+   "lede": "Imagina una pirámide al revés: abajo, un solo hecho que hay que saber antes que los demás. Sobre él, el segundo. Y así hasta el significado.",
+   "centralIdea": "Explica el proceso paso a paso, como si el lector no supiera nada, porque no sabe.",
+   "simple": [
+    "Para hacer un sándwich hay que decir primero que abras el pan."
+   ],
+   "rules": [
+    {
+     "label": "Pirámide invertida",
+     "text": "Un hecho sencillo primero; lo complejo, apoyado en él."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Describe cómo funciona",
+     "simple": "Contar un proceso obliga a entenderlo.",
+     "lesson": "El mejor examen de tu comprensión.",
+     "life": "Escribe cómo funciona una vacuna o un inicio de sesión para alguien de doce años."
+    },
+    {
+     "title": "Pasos sin huecos",
+     "simple": "Lo que das por sabido es donde se pierden.",
+     "lesson": "Anótalo aunque te parezca obvio.",
+     "life": "Pide a otra persona que siga tus instrucciones al pie de la letra y observa sin hablar."
+    },
+    {
+     "title": "Acerca con comparaciones",
+     "simple": "Usa tamaños, objetos y a ti mismo.",
+     "lesson": "Lo invisible necesita algo visible.",
+     "life": "Convierte una cantidad de tu informe en algo cotidiano: canchas, minutos o vasos."
+    },
+    {
+     "title": "Habla como persona",
+     "simple": "Que alguien descubra, dude o se equivoque.",
+     "lesson": "La ciencia la hace gente.",
+     "life": "Cuenta qué problema intentaba resolver quien creó tu herramienta."
+    },
+    {
+     "title": "No escribas para tu jefe técnico",
+     "simple": "El especialista entenderá lo sencillo; al revés no.",
+     "lesson": "La claridad no rebaja.",
+     "life": "Pide a un experto que revise exactitud y a un novato que revise comprensión."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Abre el pan",
+     "text": "Primero."
+    },
+    {
+     "title": "Experto y novato",
+     "text": "Los dos revisan."
+    }
+   ],
+   "keyTerms": [
+    "maldicion-del-conocimiento",
+    "piramide",
+    "conocimiento-previo",
+    "argumento-por-analogia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Escribir en el trabajo",
+   "lede": "Los mensajes de empresas, escuelas y hospitales se llenan de sustantivos abstractos y nadie que actúe. Devolver personas y verbos los arregla.",
+   "centralIdea": "Una institución que escribe como máquina hace que la gente se sienta tratada como número.",
+   "simple": [
+    "«La no presentación conllevará la cancelación.» O: «Si no viene, perderá su cita»."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Devuelve a la gente",
+     "simple": "Quién hace, quién recibe, qué debe hacer ahora.",
+     "lesson": "Un aviso es una conversación.",
+     "life": "Reescribe un cartel de tu oficina con «usted» y un verbo por frase."
+    },
+    {
+     "title": "Admitir y explicar",
+     "simple": "Un error reconocido en palabras sencillas conserva confianza.",
+     "lesson": "La niebla sugiere culpa.",
+     "life": "Di qué pasó, a quién afecta, qué hacemos y a quién llamar."
+    },
+    {
+     "title": "Los jefes temen lo sencillo",
+     "simple": "Creen que así parecerá poco profundo.",
+     "lesson": "Lo simple exige más trabajo.",
+     "life": "Presenta la versión original y la clara juntas y pregunta cuál entendería un paciente."
+    },
+    {
+     "title": "Correos",
+     "simple": "Un asunto claro, la petición primero y el contexto después.",
+     "lesson": "Ahorra vueltas.",
+     "life": "Pon la acción y la fecha en la primera línea."
+    },
+    {
+     "title": "Todos escriben",
+     "simple": "Un ingeniero o contador también se juzga por sus textos.",
+     "lesson": "Es parte del oficio y no adorno.",
+     "life": "Escoge a la persona que mejor escribe del equipo y pidan que revise los mensajes masivos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Si no viene, pierde su cita",
+     "text": "Así."
+    },
+    {
+     "title": "Petición primero",
+     "text": "Contexto después."
+    }
+   ],
+   "keyTerms": [
+    "paja-verbal",
+    "piramide",
+    "lodo-administrativo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 13,
+   "title": "Opinar, reseñar y hacer reír",
+   "lede": "Una reseña ayuda a decidir a quien no ha visto la obra. El humor exagera un poco algo cierto para que se note.",
+   "centralIdea": "Para criticar hay que conocer y querer el campo; para hacer reír hay que decir una verdad.",
+   "simple": [
+    "El espejo de la feria deforma y aun así eres tú."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Reseñar",
+     "simple": "Di qué intenta la obra, si lo logra y con qué pruebas.",
+     "lesson": "Un adjetivo no es un argumento.",
+     "life": "Reseña un libro en doscientas palabras con dos ejemplos concretos y sin contar el final."
+    },
+    {
+     "title": "Criticar con respeto",
+     "simple": "Cuida de no destruir por lucirte.",
+     "lesson": "La frase ingeniosa y falsa es fácil.",
+     "life": "Antes de publicar una crítica, pregúntate si la dirías en persona."
+    },
+    {
+     "title": "Opinión firme",
+     "simple": "Toma postura y sostenla hasta el fin.",
+     "lesson": "Terminar con «el tiempo dirá» defrauda.",
+     "life": "Cierra tu columna o comentario con una recomendación concreta."
+    },
+    {
+     "title": "Humor con control",
+     "simple": "Funciona contenido y serio en la cara.",
+     "lesson": "Explicar el chiste lo mata.",
+     "life": "Escribe una exageración de una regla absurda de tu trabajo y no añadas aclaración."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué intenta? ¿Lo logra?",
+     "text": "Prueba."
+    },
+    {
+     "title": "No lo expliques",
+     "text": "Se ríen solos."
+    }
+   ],
+   "keyTerms": [
+    "credibilidad",
+    "idea-pegajosa",
+    "franqueza-radical"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 14,
+   "title": "Actitud y oficio",
+   "lede": "El miedo a escribir se vence escribiendo. La confianza crece cuando eliges asuntos que te importan y cuidas cada detalle hasta el final.",
+   "centralIdea": "Tu mejor herramienta es el gusto por el tema y la terquedad de dejarlo bien.",
+   "simple": [
+    "El carpintero lija también lo que queda contra la pared."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Escribe sobre lo que te atrae",
+     "simple": "El entusiasmo mantiene vivo al lector.",
+     "lesson": "Si te aburre, se nota.",
+     "life": "Lista diez cosas que te gustan y busca cómo unir una con lo que debes escribir."
+    },
+    {
+     "title": "El placer se contagia",
+     "simple": "No esperes a la inspiración: preséntate a trabajar.",
+     "lesson": "El humor llega haciendo.",
+     "life": "Fija treinta minutos diarios a la misma hora durante dos semanas.",
+     "crossRef": "Funciona con las reglas de Atomic Habits."
+    },
+    {
+     "title": "No escribas para el resultado",
+     "simple": "Pensar en el producto antes que en el proceso paraliza.",
+     "lesson": "Resuelve cada parte y el conjunto aparecerá.",
+     "life": "Divide un texto grande en piezas de una página y trabaja solo la de hoy."
+    },
+    {
+     "title": "Defiende tu trabajo",
+     "simple": "Un editor puede mejorarte y también borrar tu voz.",
+     "lesson": "Acepta la corrección útil y discute la que cambia el sentido.",
+     "life": "Pregunta el motivo de cada cambio y responde con lo que necesita el lector."
+    },
+    {
+     "title": "Mejor que obligado",
+     "simple": "La diferencia se ve en lo que haces cuando nadie lo exigiría.",
+     "lesson": "Esa es la medida.",
+     "life": "Dale a tu próximo texto una revisión más de la que pensabas."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Haz de la claridad una norma",
+     "text": "Pide documentos de una página, devuelve los confusos con preguntas y agradece en público los claros."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Lija por detrás",
+     "text": "También."
+    },
+    {
+     "title": "La pieza de hoy",
+     "text": "Solo esa."
+    }
+   ],
+   "keyTerms": [
+    "motivacion-intrinseca",
+    "acumulacion-de-habitos",
+    "unidad-de-texto"
+   ],
+   "exercises": []
+  }
+ ]
+}

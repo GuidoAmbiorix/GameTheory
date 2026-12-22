@@ -1,0 +1,605 @@
+{
+ "slug": "the-hard-thing-about-hard-things",
+ "title": "The Hard Thing About Hard Things",
+ "titleEs": "Lo difícil de las cosas difíciles",
+ "author": "Ben Horowitz",
+ "year": 2014,
+ "level": 10,
+ "order": 61,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Los libros de gestión explican cómo hacer bien las cosas. Horowitz trata lo que viene cuando ya salieron mal: despedir, degradar a un amigo, dar malas noticias y dirigir con miedo.",
+ "whyItMatters": "No hay receta para lo más difícil, pero sí hábitos que evitan empeorarlo: decir la verdad pronto, cuidar a la gente en el peor momento y decidir aunque todas las opciones sean malas.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "La lucha",
+   "lede": "Se duerme mal, se duda y no se puede contar todo a todos. Horowitz no ofrece consuelo fácil, sino maneras de seguir pensando.",
+   "centralIdea": "Sentir que todo se cae no significa que no sirvas; forma parte de construir algo difícil.",
+   "simple": [
+    "En la tormenta no preguntas por qué llueve. Miras el timón."
+   ],
+   "rules": [
+    {
+     "label": "En la lucha",
+     "text": "No cargues solo, busca una jugada más y piensa en lo que sigue."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "No lo cargues solo",
+     "simple": "Repartir el problema con quien puede ayudar da ojos nuevos.",
+     "lesson": "El silencio aísla justo cuando faltan ideas.",
+     "life": "Escribe el problema en media página y muéstralo hoy a dos personas capaces."
+    },
+    {
+     "title": "Siempre hay otra jugada",
+     "simple": "Los juegos complejos ofrecen más movimientos de los que se ven al principio.",
+     "lesson": "Busca opciones antes de declararte vencido.",
+     "life": "Lista diez salidas, aunque ocho sean malas.",
+     "crossRef": "Es ampliar opciones, como en Decisive."
+    },
+    {
+     "title": "No te castigues",
+     "simple": "La diferencia entre un error y una condena está en cómo te hablas.",
+     "lesson": "La culpa consume la energía que necesitas para decidir.",
+     "life": "Separa en dos columnas lo que causaste y lo que harás. Si la angustia no te deja dormir ni comer varios días, busca apoyo profesional."
+    },
+    {
+     "title": "Enfócate en el camino",
+     "simple": "En una pista rápida se mira la curva, no el muro.",
+     "lesson": "La atención dirige las manos.",
+     "life": "Empieza cada mañana con una sola pregunta: «¿Cuál es la siguiente acción que ayuda?»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Otra jugada",
+     "text": "Busca una más."
+    },
+    {
+     "title": "Mira la curva",
+     "text": "No el muro."
+    }
+   ],
+   "keyTerms": [
+    "la-lucha",
+    "marco-estrecho",
+    "resiliencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Di las cosas como son",
+   "lede": "Quien dirige suele creer que debe ser el único preocupado. Los demás ya lo notan y llenan el hueco con rumores.",
+   "centralIdea": "Ocultar malas noticias para proteger al equipo le quita la oportunidad de ayudar.",
+   "simple": [
+    "Los niños saben que pasa algo. El silencio los asusta más."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Confianza y comunicación",
+     "simple": "Con mucha confianza hacen falta pocas explicaciones; sin ella, ninguna alcanza.",
+     "lesson": "La verdad repetida ahorra tiempo futuro.",
+     "life": "Cuenta este mes una cifra incómoda y qué significa."
+    },
+    {
+     "title": "Más cerebros",
+     "simple": "El problema que nadie conoce no lo resuelve nadie.",
+     "lesson": "Pon la dificultad donde esté la gente capaz.",
+     "life": "Presenta el reto con datos y pide propuestas en cuarenta y ocho horas."
+    },
+    {
+     "title": "Las malas noticias deben correr",
+     "simple": "En una cultura sana lo malo viaja rápido.",
+     "lesson": "Castigar al mensajero ralentiza todo.",
+     "life": "Agradece en público al próximo que avise de un fallo, aunque duela."
+    },
+    {
+     "title": "Verdad con dirección",
+     "simple": "Decirlo todo sin plan asusta.",
+     "lesson": "Junta hecho, sentido y siguiente paso.",
+     "life": "Usa tres frases: «Esto pasó. Significa esto. Haremos esto y necesito esto»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Hecho, sentido, paso",
+     "text": "Tres frases."
+    },
+    {
+     "title": "Lo malo",
+     "text": "Que corra."
+    }
+   ],
+   "keyTerms": [
+    "tipologia-de-westrum",
+    "credibilidad",
+    "seguridad-psicologica",
+    "conocimiento-comun"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Despedir a mucha gente",
+   "lede": "Un recorte es a menudo un fallo de la dirección, no de las personas. Decirlo así y hacerlo pronto conserva algo de confianza.",
+   "centralIdea": "Los que se quedan juzgarán la empresa por cómo trataste a los que se fueron.",
+   "simple": [
+    "Si hay que quitar la venda, limpia bien, avisa y no la dejes a medias."
+   ],
+   "rules": [
+    {
+     "label": "Orden",
+     "text": "Aclara tu mente, no tardes, di que la empresa falló, prepara a los jefes, habla a todos y quédate visible."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "No tardes",
+     "simple": "Entre la decisión y el anuncio crecen los rumores.",
+     "lesson": "La demora hiere dos veces.",
+     "life": "Prepara en días y no en meses, con apoyo legal y de personal."
+    },
+    {
+     "title": "Razón honesta",
+     "simple": "«Es una oportunidad de mejorar el rendimiento» insulta.",
+     "lesson": "Di que no se cumplió el plan y que por eso se pierden buenos compañeros.",
+     "life": "Escribe el motivo en una frase que un despedido consideraría cierta."
+    },
+    {
+     "title": "Que lo diga su jefe",
+     "simple": "Cada persona debe oírlo de quien la dirigía.",
+     "lesson": "No lo delegues en personal o en un correo.",
+     "life": "Ensaya con los responsables: qué pasó, que no es negociable y qué apoyo recibirán."
+    },
+    {
+     "title": "Estar presente",
+     "simple": "Después del anuncio, quédate, ayuda y saluda.",
+     "lesson": "Desaparecer confirma lo peor.",
+     "life": "Reserva todo ese día sin otras reuniones."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuida lo concreto",
+     "text": "Indemnización, seguro, referencias y equipo personal deben estar resueltos antes de la conversación."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Fallamos nosotros",
+     "text": "Dilo así."
+    },
+    {
+     "title": "Quédate",
+     "text": "Ese día."
+    }
+   ],
+   "keyTerms": [
+    "procedimiento-justo",
+    "salvar-la-cara",
+    "reputacion",
+    "norma-de-lealtad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Despedir a un directivo o degradar a un amigo",
+   "lede": "Lo difícil no es solo la charla, sino entender el error propio y no dejar a la persona en el aire.",
+   "centralIdea": "Un mal encaje suele empezar en la contratación; asúmelo y actúa con respeto.",
+   "simple": [
+    "No basta con decir que el zapato aprieta. Pregunta quién eligió la talla."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Busca la causa",
+     "simple": "¿Definiste mal el puesto, contrataste por falta de defectos o no integraste a tiempo?",
+     "lesson": "Si no lo entiendes, lo repetirás.",
+     "life": "Escribe dos páginas sobre por qué falló antes de buscar reemplazo."
+    },
+    {
+     "title": "Claridad en la charla",
+     "simple": "Explica las razones, usa palabras definitivas y lleva resuelta la salida.",
+     "lesson": "«Decidí» no abre negociación; «creo que» sí.",
+     "life": "Prepara la primera frase y dila en el primer minuto."
+    },
+    {
+     "title": "Conserva la reputación",
+     "simple": "Se puede quitar el puesto sin quitar la dignidad.",
+     "lesson": "Acordar cómo se contará ayuda.",
+     "life": "Pregúntale qué versión verdadera prefiere que se comunique."
+    },
+    {
+     "title": "El amigo leal",
+     "simple": "Alguien que ayudó desde el inicio puede no servir para la siguiente etapa.",
+     "lesson": "Reconoce su aporte y decide por lo que el equipo necesita.",
+     "life": "Di «lo que hiciste nos trajo hasta aquí, y este puesto ahora exige otra experiencia. Ya tomé la decisión»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "«Decidí»",
+     "text": "No «creo que»."
+    },
+    {
+     "title": "¿Qué hice mal al contratar?",
+     "text": "Escríbelo."
+    }
+   ],
+   "keyTerms": [
+    "costo-hundido",
+    "conversacion-crucial",
+    "salvar-la-cara",
+    "principio-de-peter"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Personas, producto y beneficio, en ese orden",
+   "lede": "Un buen lugar para trabajar importa sobre todo cuando las cosas van mal: entonces es lo único que retiene a alguien.",
+   "centralIdea": "Cuidar a la gente es lo más difícil de los tres y sostiene los otros dos.",
+   "simple": [
+    "La casa buena se nota cuando llueve."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Qué es un buen lugar",
+     "simple": "La gente puede enfocarse en su trabajo y confía en que hacerlo bien servirá.",
+     "lesson": "En un mal lugar gasta el día en límites y peleas.",
+     "life": "Pregunta a cinco personas qué porcentaje de su semana se va en política y trámites."
+    },
+    {
+     "title": "Entrena",
+     "simple": "Formar es de las actividades con más rendimiento de un jefe.",
+     "lesson": "Quien no entrena no puede exigir.",
+     "life": "Prepara una sesión de una hora sobre lo que más errores causa en tu área. Repítela con cada persona nueva.",
+     "crossRef": "High Output Management hace la misma cuenta."
+    },
+    {
+     "title": "Reuniones individuales",
+     "simple": "Son de la persona, no del jefe.",
+     "lesson": "Tú escuchas casi todo el tiempo.",
+     "life": "Pregunta: «Si pudieras mejorar algo de aquí, ¿qué sería?» y «¿qué no estoy viendo?»."
+    },
+    {
+     "title": "No robes a un amigo",
+     "simple": "Contratar gente de una empresa aliada puede costar la relación.",
+     "lesson": "Ganas un puesto y pierdes confianza.",
+     "life": "Habla antes con la otra parte y prepárate para renunciar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Gente primero",
+     "text": "Lo demás se apoya ahí."
+    },
+    {
+     "title": "¿Qué no veo?",
+     "text": "Pregunta cada semana."
+    }
+   ],
+   "keyTerms": [
+    "reuniones-uno-a-uno",
+    "apalancamiento-gerencial",
+    "seguridad-psicologica",
+    "retroalimentacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Contratar por fortalezas",
+   "lede": "El candidato que agrada a todos suele ser mediano en todo. Define primero qué fuerza buscas y qué debilidad toleras.",
+   "centralIdea": "Busca a alguien excelente en lo que necesitas, no a alguien sin defectos.",
+   "simple": [
+    "Si necesitas un portero, no elijas al que hace todo más o menos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Escribe la fuerza",
+     "simple": "Sin una definición propia contratas una imagen de ejecutivo.",
+     "lesson": "Conoce el trabajo antes de buscar quien lo haga.",
+     "life": "Haz el puesto tú mismo unas semanas o entrevista a tres personas excelentes en él."
+    },
+    {
+     "title": "Preguntas y prueba",
+     "simple": "Entrevista con criterios iguales y verifica con quienes trabajaron juntos.",
+     "lesson": "La impresión pesa demasiado si no la frenas.",
+     "life": "Puntúa cada fortaleza por separado antes de dar tu opinión global.",
+     "crossRef": "Es la higiene de decisiones de Noise."
+    },
+    {
+     "title": "Experiencia de empresa grande",
+     "simple": "Quien viene de ella espera que le llegue el trabajo; en una pequeña hay que crearlo.",
+     "lesson": "Comprueba ritmo e iniciativa.",
+     "life": "Pregunta «¿qué harías en tu primer mes?» y desconfía de quien solo habla de reunirse."
+    },
+    {
+     "title": "Decide una persona",
+     "simple": "El consenso elimina perfiles fuertes.",
+     "lesson": "Escucha a varios y que uno responda.",
+     "life": "Nombra quién decide antes de la primera entrevista."
+    },
+    {
+     "title": "Integra de inmediato",
+     "simple": "Un gran fichaje también se pierde sin contexto.",
+     "lesson": "Da tareas reales y pide resultados pronto.",
+     "life": "Prepara la lista de personas que debe conocer y qué aprender de cada una."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué fuerza?",
+     "text": "Una frase."
+    },
+    {
+     "title": "Decide uno",
+     "text": "Escucha a varios."
+    }
+   ],
+   "keyTerms": [
+    "higiene-de-decisiones",
+    "efecto-halo",
+    "regresion-a-la-media",
+    "ilusion-de-validez"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Política, cargos y deuda de gestión",
+   "lede": "Sin querer, un aumento concedido en privado enseña a todos a pedirlo. Las reglas claras protegen más que las buenas intenciones.",
+   "centralIdea": "La política crece cuando la dirección premia a quien presiona.",
+   "simple": [
+    "Si das un dulce al que llora, mañana lloran todos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Procesos contra política",
+     "simple": "Evalúa, paga y asciende en fechas y con criterios conocidos.",
+     "lesson": "La excepción secreta es el mensaje.",
+     "life": "Cuando te pidan un aumento fuera de tiempo, explica el proceso y escucha el motivo."
+    },
+    {
+     "title": "Ambición correcta",
+     "simple": "Hay quien quiere que gane el equipo y gana con él; hay quien solo busca su nombre.",
+     "lesson": "Escucha si dice «yo» en los logros y «ellos» en las fallas.",
+     "life": "Pregunta por un fracaso en la entrevista y cuenta los pronombres."
+    },
+    {
+     "title": "Deuda de gestión",
+     "simple": "Poner a dos personas en un mismo puesto o pagar de más para retener a uno resuelve hoy y daña mañana.",
+     "lesson": "Toda salida cómoda tiene interés.",
+     "life": "Lista tus arreglos temporales y paga uno este mes.",
+     "crossRef": "Es como la deuda técnica."
+    },
+    {
+     "title": "Cargos",
+     "simple": "Un título generoso sube la vara de todos los que se comparan con él.",
+     "lesson": "Define niveles antes de repartirlos.",
+     "life": "Escribe qué distingue cada nivel con ejemplos observables."
+    },
+    {
+     "title": "Quejas de un jefe contra otro",
+     "simple": "Oír sin actuar parece aprobar.",
+     "lesson": "Si es conducta, junta a ambos. Si es capacidad, investiga antes.",
+     "life": "Pregunta «¿se lo dijiste?» y ayuda a que ocurra esa charla."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Regla conocida",
+     "text": "Mejor que favor secreto."
+    },
+    {
+     "title": "Cómodo hoy",
+     "text": "¿Cuánto mañana?"
+    }
+   ],
+   "keyTerms": [
+    "deuda-de-gestion",
+    "incentivos",
+    "deuda-tecnica",
+    "escalera-de-carrera"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Cultura y crecimiento",
+   "lede": "Regalos y perros en la oficina son ventajas, no cultura. Al crecer hacen falta especialistas, estructura y procesos, añadidos a tiempo.",
+   "centralIdea": "La cultura es cómo se decide cuando no estás; se diseña con pocas reglas que sorprenden.",
+   "simple": [
+    "En casa la regla no es el cartel. Es lo que todos hacen sin mirar."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Regla que hace preguntar",
+     "simple": "Una norma llamativa obliga a preguntar por qué existe, y la respuesta enseña el valor.",
+     "lesson": "Elige una sola.",
+     "life": "Si valoras el tiempo ajeno, haz que toda reunión empiece en punto aunque falte la jefatura."
+    },
+    {
+     "title": "Conducta sobre cartel",
+     "simple": "Lo que toleras a los mejores es tu cultura real.",
+     "lesson": "Una excepción brillante cuesta más que un proyecto.",
+     "life": "Pregúntate qué conducta permites a tu persona estrella que no permitirías a otra."
+    },
+    {
+     "title": "Diseño de la organización",
+     "simple": "Toda estructura facilita unas conversaciones y dificulta otras.",
+     "lesson": "Elige qué comunicación importa más.",
+     "life": "Dibuja quién necesita hablar a diario y acerca esas personas.",
+     "crossRef": "Es la ley de Conway."
+    },
+    {
+     "title": "Proceso a su tiempo",
+     "simple": "Demasiado pronto pesa; demasiado tarde rompe.",
+     "lesson": "Empieza por el resultado que quieres y cómo sabrás si ocurre en cada paso.",
+     "life": "Escribe un proceso de contratación en una página con dueño y medida."
+    },
+    {
+     "title": "Prever la escala",
+     "simple": "Que alguien sirva hoy no dice si servirá con el triple de gente.",
+     "lesson": "Evalúa por el presente y no condenes por adelantado.",
+     "life": "Pregunta qué necesita aprender cada jefe para los próximos seis meses."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Regla rara",
+     "text": "Que explique el valor."
+    },
+    {
+     "title": "Lo que toleras",
+     "text": "Eso eres."
+    }
+   ],
+   "keyTerms": [
+    "normas-emergentes",
+    "ley-de-conway",
+    "diseno-organizacional",
+    "brillante-toxico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Dirigir sin saber la respuesta",
+   "lede": "Unos disfrutan elegir el rumbo y otros hacer funcionar la máquina. Hace falta desarrollar ambas partes o rodearse de quien complete.",
+   "centralIdea": "El trabajo de quien dirige es decidir bien con poca información y sostenerlo.",
+   "simple": [
+    "Encrucijada con niebla. Quedarse también es elegir."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Rumbo y ejecución",
+     "simple": "Saber qué hacer y lograr que se haga son capacidades distintas.",
+     "lesson": "Descubre cuál te cuesta.",
+     "life": "Pregunta a tu equipo qué falta más: dirección clara o seguimiento."
+    },
+    {
+     "title": "Paz y guerra",
+     "simple": "Con margen se amplía, se escucha y se experimenta. Con la existencia en juego se concentra todo en una bala.",
+     "lesson": "El modo equivocado hunde.",
+     "life": "Decide en cuál estás y dilo al equipo, con lo que eso cambia. No uses la guerra como excusa para maltratar."
+    },
+    {
+     "title": "Valor",
+     "simple": "A veces la mayoría opina una cosa y los datos que tú conoces dicen otra.",
+     "lesson": "Escucha a todos y responde tú.",
+     "life": "Antes de una decisión impopular, escribe el argumento contrario con honestidad y por qué aun así eliges."
+    },
+    {
+     "title": "Conversar contigo",
+     "simple": "Escribir separa los hechos de la voz del miedo.",
+     "lesson": "Lo que escribes se puede discutir.",
+     "life": "Pon una página con opciones, riesgos y decisión, y vuelve a leerla mañana."
+    },
+    {
+     "title": "Que te digan la verdad",
+     "simple": "El cargo distorsiona.",
+     "lesson": "Dar opinión constante y pedirla vuelve normal el desacuerdo.",
+     "life": "Da cada día una observación pequeña y concreta, y pide una sobre ti cada semana.",
+     "crossRef": "Radical Candor desarrolla el método."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Paz o guerra?",
+     "text": "Dilo."
+    },
+    {
+     "title": "Escríbelo",
+     "text": "Y decide."
+    }
+   ],
+   "keyTerms": [
+    "director-de-paz-y-de-guerra",
+    "compromiso",
+    "franqueza-radical",
+    "costo-de-esperar"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Balas de plomo y la decisión de vender",
+   "lede": "Las balas de plata son planes brillantes para evitar el trabajo. Y vender la empresa es una decisión de razones y emociones mezcladas, que conviene separar.",
+   "centralIdea": "Cuando tu producto pierde por malo, no hay atajo: hay que mejorarlo.",
+   "simple": [
+    "Si pierdes la carrera por lento, cambiar de camiseta no ayuda."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Balas de plomo",
+     "simple": "Asociarse, comprar o cambiar de mercado puede ser huida.",
+     "lesson": "Pregunta si el cliente te rechaza por la calidad de lo esencial.",
+     "life": "Lista las cinco razones por las que pierdes y trabaja en la primera hasta resolverla."
+    },
+    {
+     "title": "Pregunta que duele",
+     "simple": "«Si no podemos ganar aquí, ¿para qué existimos?».",
+     "lesson": "Aclara si toca pelear o cambiar.",
+     "life": "Respóndela por escrito con tu grupo y acepten las consecuencias."
+    },
+    {
+     "title": "Vender o seguir",
+     "simple": "Mira si el mercado será mucho mayor y si puedes ser el primero.",
+     "lesson": "Si ambas son ciertas, conviene seguir; si no, escuchar.",
+     "life": "Haz una tabla con esas dos preguntas y evidencia a favor y en contra."
+    },
+    {
+     "title": "Lo emocional",
+     "simple": "El fundador puede aferrarse o huir por cansancio.",
+     "lesson": "Nómbralo y busca opinión de quien no gana con la respuesta.",
+     "life": "Pregunta a un consejero sin comisión qué haría y por qué."
+    },
+    {
+     "title": "Lo que nadie te puede dar",
+     "simple": "Los consejos orientan; la situación exacta es nueva.",
+     "lesson": "Aprende a decidir incómodo.",
+     "life": "Guarda un diario de tus decisiones difíciles y revísalo cada trimestre."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Plomo",
+     "text": "No plata."
+    },
+    {
+     "title": "¿Pelear o huir?",
+     "text": "Sé honesto."
+    }
+   ],
+   "keyTerms": [
+    "ventaja-competitiva",
+    "mala-estrategia",
+    "costo-hundido",
+    "principal-agente"
+   ],
+   "exercises": []
+  }
+ ]
+}

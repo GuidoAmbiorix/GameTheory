@@ -1,0 +1,559 @@
+{
+ "slug": "a-mind-for-numbers",
+ "title": "A Mind for Numbers",
+ "titleEs": "Abre tu mente a los números",
+ "author": "Barbara Oakley",
+ "year": 2014,
+ "level": 13,
+ "order": 50,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "El cerebro aprende alternando dos modos, uno enfocado y otro difuso. El libro muestra cómo usarlos, cómo formar bloques de conocimiento y cómo vencer la procrastinación.",
+ "whyItMatters": "Creer que no sirves para algo suele ser un problema de método. Con estas técnicas se puede aprender lo difícil a cualquier edad.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Dos modos de pensar",
+   "lede": "El modo enfocado trabaja con detalle en lo conocido. El difuso mira desde lejos y relaciona. No funcionan a la vez.",
+   "centralIdea": "Para aprender lo difícil hay que alternar concentración y descanso.",
+   "simple": [
+    "Una linterna de luz estrecha ve lejos en un punto. Una de luz ancha ve el cuarto entero."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Por qué te atascas",
+     "simple": "Concentrarte en una idea equivocada impide ver otra mejor.",
+     "lesson": "Si no avanza, suelta.",
+     "life": "Tras 25 minutos sin progreso, cambia de tarea o camina."
+    },
+    {
+     "title": "El difuso necesita material",
+     "simple": "Descansar sin haber trabajado no produce nada.",
+     "lesson": "Primero carga, luego relaja.",
+     "life": "Lee el problema difícil antes de almorzar, no después.",
+     "crossRef": "Coincide con el consejo de Pólya."
+    },
+    {
+     "title": "Entradas al modo difuso",
+     "simple": "Caminar, ducharse, dibujar o dormir ayudan. Mirar el teléfono no: ocupa la atención.",
+     "lesson": "Descansa de verdad.",
+     "life": "Haz una pausa diaria de diez minutos sin pantalla."
+    },
+    {
+     "title": "Efecto de lo conocido",
+     "simple": "La primera idea que viene, por haber funcionado antes, puede tapar una mejor. Cambiar de actividad la afloja.",
+     "lesson": "La experiencia también estorba.",
+     "life": "Si llevas quince minutos igual, escribe el problema de otra manera y sal a caminar diez."
+    },
+    {
+     "title": "Duración de cada modo",
+     "simple": "El enfoque cansa en menos de una hora; el modo difuso necesita ratos sin pantalla.",
+     "lesson": "Alterna antes de agotarte.",
+     "life": "Programa bloques de veinticinco a cincuenta minutos y descansos en los que no leas nada."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Enfoca y suelta",
+     "text": "Las dos."
+    },
+    {
+     "title": "Pausa sin pantalla",
+     "text": "O no es pausa."
+    }
+   ],
+   "keyTerms": [
+    "modo-enfocado",
+    "modo-difuso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Aprender necesita tiempo",
+   "lede": "Cada sesión deja una huella y el descanso la fija. Una maratón la noche anterior deja poco.",
+   "centralIdea": "El cerebro consolida entre sesiones; poco y repetido gana a mucho de golpe.",
+   "simple": [
+    "El muro necesita que seque una fila antes de poner la siguiente."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Empezar pronto",
+     "simple": "Comenzar días antes da varias vueltas de enfoque y descanso.",
+     "lesson": "Gana noches, no horas.",
+     "life": "Divide un tema en cinco sesiones cortas repartidas en la semana."
+    },
+    {
+     "title": "Dormir",
+     "simple": "El sueño limpia y repasa. Quitarlo para estudiar es mal negocio.",
+     "lesson": "Es parte del estudio.",
+     "life": "Repasa lo más difícil justo antes de acostarte y duerme tus horas."
+    },
+    {
+     "title": "Memoria de trabajo",
+     "simple": "Solo mantenemos unas pocas cosas a la vez. Lo demás debe estar en la memoria larga o en el papel.",
+     "lesson": "Descarga.",
+     "life": "Anota pendientes antes de concentrarte."
+    },
+    {
+     "title": "El muro necesita secar",
+     "simple": "Ladrillo tras ladrillo sin pausa produce un muro torcido. Las conexiones nuevas se asientan entre sesiones.",
+     "lesson": "El descanso es parte del trabajo.",
+     "life": "Divide cuatro horas de estudio en cuatro días y compara lo que recuerdas el lunes."
+    },
+    {
+     "title": "Ejercicio",
+     "simple": "Moverse con frecuencia ayuda a la memoria y al ánimo.",
+     "lesson": "El cuerpo también estudia.",
+     "life": "Camina veinte minutos antes de la sesión más difícil."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Poco y repetido",
+     "text": "Vence a mucho y tarde."
+    },
+    {
+     "title": "Dormir es estudiar",
+     "text": "También."
+    }
+   ],
+   "keyTerms": [
+    "practica-espaciada",
+    "carga-cognitiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Formar bloques",
+   "lede": "Los expertos no piensan más rápido con más piezas; piensan con piezas más grandes.",
+   "centralIdea": "Entender, practicar y saber cuándo usar algo lo convierte en un bloque que cabe en la mente.",
+   "simple": [
+    "Al principio atarse los zapatos son diez pasos. Después es uno."
+   ],
+   "rules": [
+    {
+     "label": "Tres pasos",
+     "text": "Concéntrate en la idea, entiéndela y practícala en contexto para saber cuándo sirve y cuándo no."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Hazlo tú",
+     "simple": "Ver la solución no crea el bloque. Resolverla sin mirar, sí.",
+     "lesson": "Mano propia.",
+     "life": "Tras leer un ejemplo, tápalo y rehazlo entero."
+    },
+    {
+     "title": "Arriba y abajo",
+     "simple": "La práctica construye desde abajo; la vista general muestra dónde encaja.",
+     "lesson": "Une las dos.",
+     "life": "Ojea los títulos y las figuras de un capítulo antes de leerlo."
+    },
+    {
+     "title": "Biblioteca de bloques",
+     "simple": "Cuantos más tienes, más fácil resulta aprender algo nuevo, incluso de otro campo.",
+     "lesson": "Colecciona.",
+     "life": "Escribe una ficha por bloque con su nombre, su uso y un ejemplo."
+    },
+    {
+     "title": "Contexto",
+     "simple": "Saber hacer algo no basta si no sabes cuándo. Practica también con problemas en los que ese método no sirve.",
+     "lesson": "El error habitual es elegir mal la herramienta.",
+     "life": "Haz una lista de cinco problemas y di solo qué método usarías, sin resolverlos."
+    },
+    {
+     "title": "Transferir",
+     "simple": "Un patrón de física puede ayudarte en economía. Para pasarlo hay que verlo desnudo, sin su ejemplo.",
+     "lesson": "Lo abstracto viaja.",
+     "life": "Explica una idea de tu carrera con un ejemplo de cocina."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tápalo y hazlo",
+     "text": "Así se forma."
+    },
+    {
+     "title": "¿Cuándo sirve?",
+     "text": "Y cuándo no."
+    }
+   ],
+   "keyTerms": [
+    "bloque-de-conocimiento",
+    "intuicion-experta"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Ilusiones de competencia",
+   "lede": "La familiaridad engaña. La prueba honesta es reconstruir la idea desde cero.",
+   "centralIdea": "Releer y subrayar dan sensación de saber; recordar sin mirar lo demuestra.",
+   "simple": [
+    "Conocer la cara de alguien no es saber su nombre."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Recordar",
+     "simple": "Cierra el libro y di las ideas principales.",
+     "lesson": "Si no sale, no está.",
+     "life": "Después de cada página difícil, mira a otro lado y explícala.",
+     "crossRef": "Es la práctica de recuperación."
+    },
+    {
+     "title": "Mezclar",
+     "simple": "Alternar tipos de problemas enseña a elegir el método. Repetir uno solo ya dominado engaña.",
+     "lesson": "Baraja.",
+     "life": "Haz una hoja con ejercicios de tres temas en desorden."
+    },
+    {
+     "title": "Equivocarse a tiempo",
+     "simple": "Un error en la práctica es información barata.",
+     "lesson": "Búscalo antes del examen.",
+     "life": "Hazte una prueba corta el primer día para saber qué ignoras."
+    },
+    {
+     "title": "Subrayar poco",
+     "simple": "Marcar da movimiento a la mano y no a la mente. Una frase por párrafo, y después de pensarla.",
+     "lesson": "Lo útil es decidir qué importa.",
+     "life": "En tu próxima lectura sustituye el resaltador por una nota de siete palabras al margen."
+    },
+    {
+     "title": "Probarse en otro sitio",
+     "simple": "Recordar en un lugar distinto al de estudio separa el conocimiento de las pistas de tu mesa.",
+     "lesson": "El examen será en otra silla.",
+     "life": "Repasa las ideas mientras esperas el autobús, sin apuntes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cierra y explica",
+     "text": "Esa es la prueba."
+    },
+    {
+     "title": "Baraja",
+     "text": "No repitas igual."
+    }
+   ],
+   "keyTerms": [
+    "practica-de-recuperacion",
+    "practica-intercalada",
+    "ilusion-de-saber"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Entender la procrastinación",
+   "lede": "Pensar en la tarea incomoda; hacerla, casi nunca tanto. El hábito cambia la molestia por un alivio inmediato y crece.",
+   "centralIdea": "Aplazar evita una molestia breve que desaparece poco después de empezar.",
+   "simple": [
+    "El agua fría duele al pensarlo. Dentro, a los dos minutos, no."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Señal, rutina, recompensa, creencia",
+     "simple": "Es un hábito y se cambia tocando la reacción a la señal.",
+     "lesson": "No luches con todo; cambia un punto.",
+     "life": "Identifica qué te dispara: hora, lugar, emoción o mensaje. Quita uno."
+    },
+    {
+     "title": "Proceso y no producto",
+     "simple": "«Terminar el informe» asusta. «Trabajar 25 minutos» no.",
+     "lesson": "Comprométete con el tiempo.",
+     "life": "Escribe en la agenda minutos y no resultados."
+    },
+    {
+     "title": "Reservar la voluntad",
+     "simple": "Es escasa; úsala solo para vencer la primera reacción.",
+     "lesson": "Prepara el entorno.",
+     "life": "Deja abierto el archivo que tocarás primero mañana.",
+     "crossRef": "Es la fricción de Atomic Habits."
+    },
+    {
+     "title": "Dolor breve",
+     "simple": "La incomodidad de empezar se apaga a los pocos minutos. Casi nunca es la tarea: es pensar en ella.",
+     "lesson": "Empieza antes de juzgar.",
+     "life": "Pon cinco minutos en el reloj con permiso para parar al terminar."
+    },
+    {
+     "title": "Señales tuyas",
+     "simple": "Lugar, hora, ánimo o una notificación encienden la huida.",
+     "lesson": "Cambia la señal y no luches con ella.",
+     "life": "Anota tres días qué ocurría justo antes de aplazar y elimina la más frecuente."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Solo empieza",
+     "text": "El dolor pasa."
+    },
+    {
+     "title": "Minutos",
+     "text": "No metas."
+    }
+   ],
+   "keyTerms": [
+    "bucle-del-habito",
+    "regla-de-los-dos-minutos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Herramientas contra el aplazamiento",
+   "lede": "El plan de la víspera deja a la mente trabajando de noche y evita decidir por la mañana.",
+   "centralIdea": "Un temporizador, una lista corta y una hora de cierre rinden más que las buenas intenciones.",
+   "simple": [
+    "Con la mochila lista, sales a tiempo."
+   ],
+   "rules": [
+    {
+     "label": "Pomodoro",
+     "text": "25 minutos sin interrupciones, un descanso breve y vuelta a empezar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Lista de la víspera",
+     "simple": "Pocas tareas, mezclando mentales y físicas, y la más difícil primero.",
+     "lesson": "Decide de noche.",
+     "life": "Escribe hoy cuatro tareas para mañana y marca la que harás antes de abrir el correo."
+    },
+    {
+     "title": "Hora de salida",
+     "simple": "Fijar el final del día concentra y protege el descanso.",
+     "lesson": "El límite ayuda.",
+     "life": "Pon una alarma de cierre y cúmplela tres días."
+    },
+    {
+     "title": "Diario breve",
+     "simple": "Anotar qué funcionó mejora el sistema.",
+     "lesson": "Observa tus patrones.",
+     "life": "Cada noche escribe una línea: qué me distrajo."
+    },
+    {
+     "title": "Comer primero la rana",
+     "simple": "Lo más molesto por la mañana quita peso a todo el día.",
+     "lesson": "La energía se gasta pensando en ello.",
+     "life": "Decide esta noche cuál es y deja abierto el material."
+    },
+    {
+     "title": "Premio",
+     "simple": "El cerebro aprende por lo que recibe al final.",
+     "lesson": "Sin recompensa no hay hábito.",
+     "life": "Une cada bloque a algo pequeño que te guste y que no sea la pantalla."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "25 y descanso",
+     "text": "Hoy mismo."
+    },
+    {
+     "title": "Lo difícil primero",
+     "text": "Sin correo."
+    }
+   ],
+   "keyTerms": [
+    "pomodoro",
+    "intencion-de-implementacion",
+    "registro-de-tiempo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Memoria con imágenes",
+   "lede": "La memoria para lugares e imágenes es enorme. Convertir un dato en escena le da un sitio.",
+   "centralIdea": "Recordamos mejor lo visual, lo espacial y lo raro; úsalo para lo abstracto.",
+   "simple": [
+    "Olvidas el número de la casa y no la puerta roja."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Imagen y metáfora",
+     "simple": "Una comparación visual ayuda a entender y a recordar.",
+     "lesson": "Exagera.",
+     "life": "Para una fórmula, inventa una escena donde cada parte haga algo."
+    },
+    {
+     "title": "Palacio de la memoria",
+     "simple": "Coloca los elementos en un lugar conocido y recórrelo.",
+     "lesson": "Usa tu casa.",
+     "life": "Memoriza los cinco puntos de una exposición poniéndolos en cinco sitios de tu sala."
+    },
+    {
+     "title": "Repasar espaciado",
+     "simple": "La imagen se borra si no vuelves.",
+     "lesson": "Vuelve justo antes de olvidar.",
+     "life": "Revisa tus fichas a uno, tres, siete y treinta días."
+    },
+    {
+     "title": "Historias y siglas",
+     "simple": "Una frase absurda con las iniciales sujeta una lista. Un cuento sujeta un proceso.",
+     "lesson": "El sentido pega.",
+     "life": "Inventa una frase para los pasos de un procedimiento de tu trabajo."
+    },
+    {
+     "title": "Escribir a mano",
+     "simple": "Escribir y decir en voz alta suma caminos al recuerdo.",
+     "lesson": "Más sentidos, más entradas.",
+     "life": "Copia a mano la fórmula, tápala y dila con palabras normales."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Hazlo raro",
+     "text": "Y se queda."
+    },
+    {
+     "title": "Ponlo en tu casa",
+     "text": "Y recórrela."
+    }
+   ],
+   "keyTerms": [
+    "practica-espaciada",
+    "elaboracion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Cambiar lo que crees de ti",
+   "lede": "Quien no retiene mucho debe simplificar, y al simplificar entiende. Compararse con el rápido confunde velocidad y profundidad.",
+   "centralIdea": "La capacidad se forma con práctica; ser lento o no tener buena memoria puede incluso ayudar.",
+   "simple": [
+    "La moto llega antes. El caminante ve el sendero."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Miedo a no pertenecer",
+     "simple": "Muchos capaces sienten que los descubrirán. Es común y no es prueba.",
+     "lesson": "No decidas por esa sensación.",
+     "life": "Escribe tres pruebas concretas de lo que ya aprendiste."
+    },
+    {
+     "title": "Perseverar con flexibilidad",
+     "simple": "Insistir es útil si cambias de enfoque al fallar.",
+     "lesson": "Terco en la meta, flexible en el camino.",
+     "life": "Tras dos intentos iguales, obliga un tercero distinto."
+    },
+    {
+     "title": "Responsabilidad propia",
+     "simple": "Busca otra explicación, otro libro u otro maestro cuando uno no funciona.",
+     "lesson": "Tu aprendizaje es tuyo.",
+     "life": "Encuentra hoy una segunda explicación de lo que más te cuesta."
+    },
+    {
+     "title": "Lento y profundo",
+     "simple": "Quien tarda puede ver detalles que el rápido pasa por alto.",
+     "lesson": "Velocidad no es comprensión.",
+     "life": "Date el doble de tiempo en un tema y busca una pregunta que nadie haya hecho."
+    },
+    {
+     "title": "Memoria pequeña, idea nueva",
+     "simple": "Si no puedes sostener muchas piezas, tiendes a simplificar y a mezclar.",
+     "lesson": "Una limitación puede dar otra ventaja.",
+     "life": "Lleva papel siempre y descarga las piezas para poder combinarlas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Lento también llega",
+     "text": "Y ve más."
+    },
+    {
+     "title": "Cambia de camino",
+     "text": "No de meta."
+    }
+   ],
+   "keyTerms": [
+    "mentalidad-de-crecimiento",
+    "autopercepcion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Trabajar con otros y rendir en pruebas",
+   "lede": "En modo enfocado defendemos lo hecho. Otra persona ve el error enseguida.",
+   "centralIdea": "Un buen grupo detecta tus puntos ciegos; una buena preparación calma los nervios.",
+   "simple": [
+    "Tu propia errata es invisible para ti."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Grupo serio",
+     "simple": "Sirve si todos llegan preparados y se discute con respeto.",
+     "lesson": "Reunión sin preparación es charla.",
+     "life": "Empieza cada sesión con cada uno explicando un punto sin notas."
+    },
+    {
+     "title": "Lista antes del examen",
+     "simple": "¿Entendiste, practicaste, pediste ayuda, dormiste?",
+     "lesson": "Prepara, no reces.",
+     "life": "Usa esa lista dos días antes de cualquier presentación."
+    },
+    {
+     "title": "Empezar por lo difícil y saltar",
+     "simple": "Mira primero el problema duro, trabaja un par de minutos y pasa a uno fácil si te atascas. La mente difusa sigue con el primero.",
+     "lesson": "Suelta a tiempo.",
+     "life": "Pruébalo en tu próxima mañana de trabajo."
+    },
+    {
+     "title": "Nervios",
+     "simple": "La misma activación puede leerse como miedo o como preparación.",
+     "lesson": "Cámbiale el nombre y respira.",
+     "life": "Di «estoy listo para esto» y exhala despacio tres veces."
+    },
+    {
+     "title": "Explicar a otros",
+     "simple": "Al enseñar aparecen los huecos que la lectura tapaba.",
+     "lesson": "Si no puedes decirlo simple, vuelve.",
+     "life": "Explica el tema a un compañero durante tres minutos y pide que repita."
+    },
+    {
+     "title": "Comprobar con aire",
+     "simple": "Al terminar una prueba levanta la vista, respira y revisa de atrás hacia delante preguntando si el resultado tiene sentido.",
+     "lesson": "El modo enfocado defiende sus errores.",
+     "life": "Reserva los últimos diez minutos solo para eso."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Otro par de ojos",
+     "text": "Siempre."
+    },
+    {
+     "title": "Difícil, fácil, difícil",
+     "text": "Salta."
+    }
+   ],
+   "keyTerms": [
+    "modo-difuso",
+    "modo-enfocado",
+    "trabajo-en-equipo"
+   ],
+   "exercises": []
+  }
+ ]
+}

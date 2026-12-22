@@ -1,0 +1,657 @@
+{
+ "slug": "difficult-conversations",
+ "title": "Difficult Conversations",
+ "titleEs": "Conversaciones difíciles",
+ "author": "Douglas Stone, Bruce Patton y Sheila Heen",
+ "year": 1999,
+ "level": 4,
+ "order": 54,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Cada conversación difícil contiene tres: qué pasó, qué sentimos y qué dice esto de mí. El libro enseña a pasar de lanzar un mensaje a aprender juntos, sin renunciar a lo que piensas.",
+ "whyItMatters": "Lo que evitas decir no desaparece: sale en el tono, en la distancia o en una explosión. Saber abrir el tema protege la relación y también tu tranquilidad.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Hay tres conversaciones en una",
+   "lede": "Callar cuesta y hablar también. La salida no es lanzar el mensaje con más tacto, porque una granada con lazo sigue siendo una granada. Es cambiar el propósito.",
+   "centralIdea": "Debajo de lo que se dice hay una discusión sobre hechos, otra sobre sentimientos y otra sobre identidad.",
+   "simple": [
+    "Ves discutir por los platos. En realidad preguntan: «¿te importo?»."
+   ],
+   "rules": [
+    {
+     "label": "Cambio de propósito",
+     "text": "De demostrar que tengo razón a entender qué ha pasado aquí y qué hacemos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Qué pasó",
+     "simple": "Discutimos sobre quién tiene razón, qué quiso hacer el otro y quién tiene la culpa. En las tres solemos equivocarnos.",
+     "lesson": "Los hechos rara vez son el desacuerdo; lo es su significado.",
+     "life": "Escribe un conflicto actual y separa lo que grabaría una cámara de lo que tú concluyes."
+    },
+    {
+     "title": "Sentimientos",
+     "simple": "Aunque nadie los nombre, dirigen el tono y las palabras.",
+     "lesson": "Un problema de sentimientos tratado como problema técnico no se resuelve.",
+     "life": "Antes de hablar, completa «me siento…» tres veces con palabras distintas de «bien» o «mal»."
+    },
+    {
+     "title": "Identidad",
+     "simple": "Nos preguntamos si somos competentes, buenas personas o dignos de cariño.",
+     "lesson": "Cuando algo te sacude más de lo normal, tocó tu imagen.",
+     "life": "Anota qué temes que demuestre sobre ti esa conversación.",
+     "crossRef": "Supercommunicators habla también de conversaciones prácticas, emocionales y sociales."
+    },
+    {
+     "title": "Conversación de aprendizaje",
+     "simple": "Cambia la certeza por curiosidad: cada uno tiene información que el otro no.",
+     "lesson": "Entra con una pregunta que de verdad quieras responder.",
+     "life": "Antes de empezar, escribe dos cosas que no sabes sobre la situación."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tres en una",
+     "text": "Hechos, sentir, ser."
+    },
+    {
+     "title": "Entra a aprender",
+     "text": "No a lanzar."
+    }
+   ],
+   "keyTerms": [
+    "tres-conversaciones",
+    "conversacion-de-aprendizaje",
+    "conversacion-de-identidad",
+    "conversacion-crucial"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "No discutas quién tiene razón",
+   "lede": "Llegamos a conclusiones distintas porque vemos información distinta, la interpretamos con experiencias distintas y nos conviene algo distinto.",
+   "centralIdea": "Los dos relatos pueden tener sentido a la vez.",
+   "simple": [
+    "Uno ve el 6 y otro el 9. Ambos leen bien desde su lado."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cómo nace una historia",
+     "simple": "Elegimos unos datos, los interpretamos y sacamos una conclusión que parece un hecho.",
+     "lesson": "Recorre el camino hacia atrás.",
+     "life": "Pregunta «¿qué viste que te llevó a pensar eso?» y cuenta también qué viste tú."
+    },
+    {
+     "title": "De la certeza a la curiosidad",
+     "simple": "«¿Cómo puede pensar eso?» suele ser un reproche. Dicho con interés, abre la puerta.",
+     "lesson": "La misma pregunta cambia según la intención.",
+     "life": "Busca qué tendría que ser cierto para que la postura del otro fuera razonable.",
+     "crossRef": "Es el principio de caridad."
+    },
+    {
+     "title": "La postura del «y»",
+     "simple": "No tienes que elegir entre su historia y la tuya.",
+     "lesson": "Entender no es aceptar.",
+     "life": "Di «entiendo que trabajaste el fin de semana, y a la vez el informe llegó sin los datos que acordamos»."
+    },
+    {
+     "title": "Excepciones aparentes",
+     "simple": "Aun si tienes razón en los hechos, demostrarlo no cambia la conducta.",
+     "lesson": "Pregúntate qué quieres lograr.",
+     "life": "Si alguien fuma y tú tienes los datos, habla de tu miedo a perderlo en lugar de repetir los datos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué viste tú?",
+     "text": "Y yo vi esto."
+    },
+    {
+     "title": "Y",
+     "text": "En lugar de «pero»."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-confirmacion",
+    "principio-de-caridad",
+    "bucle-de-comprension",
+    "vision-desde-dentro"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Intención e impacto",
+   "lede": "Juzgamos a otros por el daño y a nosotros por la intención. Así cada lado se siente víctima y acusado.",
+   "centralIdea": "Sabes cómo te afectó; no sabes qué quiso hacer.",
+   "simple": [
+    "Te pisó y dolió. Puede que no te haya visto."
+   ],
+   "rules": [
+    {
+     "label": "Dos separaciones",
+     "text": "Separa el efecto que sentiste de la intención que supones. Separa tu buena intención del daño que causaste."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Error de quien recibe",
+     "simple": "Del dolor deducimos maldad. Al acusar, el otro se defiende y nadie habla del daño.",
+     "lesson": "Trata la intención como hipótesis.",
+     "life": "Di «cuando corregiste mi cifra ante el cliente me sentí expuesto; no sé si era tu intención, ¿qué pasó?»."
+    },
+    {
+     "title": "Error de quien causa",
+     "simple": "Responder «no fue mi intención» intenta cerrar el tema y deja fuera el efecto.",
+     "lesson": "Reconoce primero el impacto y explica después.",
+     "life": "«Veo que te dolió. Lo siento. Déjame contarte qué estaba pensando»."
+    },
+    {
+     "title": "Intenciones mezcladas",
+     "simple": "A veces hubo un poco de enojo y no lo admitimos.",
+     "lesson": "Examinar tu propia mezcla vuelve creíble tu disculpa.",
+     "life": "Pregúntate si había algo de fastidio en esa broma. Si lo había, reconócelo."
+    },
+    {
+     "title": "Escuchar la acusación",
+     "simple": "Debajo de «lo hiciste a propósito» hay una herida que quiere ser vista.",
+     "lesson": "Atiende el sentimiento antes que el cargo.",
+     "life": "Contesta primero a la emoción y deja la aclaración para la segunda frase."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Me dolió",
+     "text": "No sé si querías."
+    },
+    {
+     "title": "Primero el impacto",
+     "text": "Luego la intención."
+    }
+   ],
+   "keyTerms": [
+    "error-de-percepcion",
+    "mensajes-en-primera-persona",
+    "sesgo-de-autoservicio",
+    "escucha-activa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "De la culpa a la contribución",
+   "lede": "Preguntar quién tiene la culpa esconde lo que cada uno hizo o dejó de hacer. Casi todo problema repetido tiene más de una mano.",
+   "centralIdea": "La culpa mira atrás y castiga; la contribución mira el sistema y permite cambiarlo.",
+   "simple": [
+    "Para bailar mal hacen falta dos."
+   ],
+   "rules": [
+    {
+     "label": "Pregunta útil",
+     "text": "«¿Qué hicimos cada uno para llegar aquí y qué cambiamos?»."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Culpa y contribución",
+     "simple": "La culpa busca un responsable único. La contribución describe piezas que encajaron mal.",
+     "lesson": "Contribuir no significa merecerlo ni repartir por mitades.",
+     "life": "En el próximo error de equipo escribe tres contribuciones de personas o procesos distintos.",
+     "crossRef": "Es el análisis sin culpa de The DevOps Handbook."
+    },
+    {
+     "title": "Cuatro aportes que no se ven",
+     "simple": "Evitar el tema, ser difícil de abordar, chocar por estilos distintos y dar por hecho los papeles.",
+     "lesson": "El silencio también contribuye.",
+     "life": "Pregúntate si has mencionado el problema antes con claridad. Si no, empieza admitiéndolo."
+    },
+    {
+     "title": "Confiesa pronto la tuya",
+     "simple": "Nombrar tu parte baja la defensa y evita que el otro la use como escudo.",
+     "lesson": "Ser el primero da libertad para hablar de lo demás.",
+     "life": "«Yo tardé en avisarte que me preocupaba. También necesito que hablemos de las entregas»."
+    },
+    {
+     "title": "Dibuja el mapa",
+     "simple": "Pon qué hizo cada uno, qué reacción provocó y cómo se repite.",
+     "lesson": "Un ciclo se rompe por cualquiera de sus puntos.",
+     "life": "Si controlas mucho porque el otro avisa poco, y avisa poco porque controlas mucho, cambia tú un paso esta semana.",
+     "crossRef": "Se parece a los ciclos de refuerzo de Thinking in Systems."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Pregunta por el proceso",
+     "text": "Ante un fallo, pregunta qué lo hizo posible antes que quién lo hizo. Después trata la responsabilidad de cada persona por separado y en privado."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Qué puse yo?",
+     "text": "Dilo primero."
+    },
+    {
+     "title": "Callar",
+     "text": "También aporta."
+    }
+   ],
+   "keyTerms": [
+    "sistema-de-contribucion",
+    "analisis-de-incidentes-sin-culpa",
+    "ciclo-de-refuerzo",
+    "rendicion-de-cuentas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Los sentimientos son parte del asunto",
+   "lede": "Creemos que nombrar emociones descontrola. Suele pasar lo contrario: lo no dicho gotea en ironías, silencios y gritos.",
+   "centralIdea": "Si no hablas de lo que sientes, saldrá por otro lado.",
+   "simple": [
+    "Tapar la olla no apaga el fuego."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Busca el conjunto",
+     "simple": "Detrás del enojo puede haber miedo, vergüenza, cariño o cansancio.",
+     "lesson": "Una sola emoción rara vez cuenta todo.",
+     "life": "Haz una lista de cinco sentimientos sobre la situación, aunque se contradigan."
+    },
+    {
+     "title": "Negocia contigo antes",
+     "simple": "Los sentimientos nacen de lo que piensas. Si cambia tu historia, cambian.",
+     "lesson": "Revisa hechos, intención y contribución antes de hablar.",
+     "life": "Vuelve a leer tu versión y busca un dato que no encaje. Observa si baja el enojo."
+    },
+    {
+     "title": "Describe, no acuses",
+     "simple": "«Eres desconsiderado» es un juicio. «Me sentí solo con esto» es un sentimiento.",
+     "lesson": "Lo segundo no se puede discutir.",
+     "life": "Revisa tus frases y elimina las que digan «siento que tú…», porque suelen esconder un juicio."
+    },
+    {
+     "title": "Reconocer",
+     "simple": "Antes de resolver, cada lado necesita saber que lo suyo llegó.",
+     "lesson": "Reconocer no es ceder.",
+     "life": "Di «parece que esto te ha pesado mucho tiempo» y espera. No añadas la solución todavía.",
+     "crossRef": "Son las etiquetas de Never Split the Difference."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Nómbralo",
+     "text": "Antes de que salga solo."
+    },
+    {
+     "title": "Reconoce",
+     "text": "Luego resuelve."
+    }
+   ],
+   "keyTerms": [
+    "etiquetado",
+    "inteligencia-emocional",
+    "mensajes-en-primera-persona",
+    "heuristica-del-afecto"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Mantén firme tu identidad",
+   "lede": "«Soy competente o soy un fracaso» no deja espacio para un error. Una imagen con matices aguanta la crítica.",
+   "centralIdea": "Pierdes el equilibrio cuando te ves como todo o nada.",
+   "simple": [
+    "Un árbol que se dobla no se parte."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres miedos",
+     "simple": "¿Soy competente? ¿Soy buena persona? ¿Merezco cariño?",
+     "lesson": "Reconocer cuál te mueve te prepara.",
+     "life": "Recuerda la última crítica que te desveló y marca cuál de las tres preguntas tocó."
+    },
+    {
+     "title": "Añade el «y» a ti mismo",
+     "simple": "Eres capaz y te equivocaste. Quieres a tu familia y dijiste que no.",
+     "lesson": "La complejidad te hace estable.",
+     "life": "Escribe tres frases sobre ti con «y» que incluyan un defecto real."
+    },
+    {
+     "title": "Acepta tres cosas",
+     "simple": "Cometerás errores, tus intenciones son mixtas y has contribuido al problema.",
+     "lesson": "Quien ya lo admitió no se derrumba al oírlo.",
+     "life": "Antes de una evaluación, escribe la crítica más dura y verdadera que podrían hacerte.",
+     "crossRef": "Conecta con la mentalidad de explorador."
+    },
+    {
+     "title": "Pausa",
+     "simple": "Perder el equilibrio es normal; no hay que terminar la conversación en ese estado.",
+     "lesson": "Pedir tiempo es una habilidad.",
+     "life": "«Lo que dices me sorprende y quiero pensarlo. ¿Seguimos mañana a las diez?»."
+    },
+    {
+     "title": "No controles su reacción",
+     "simple": "Quieres que no se enoje ni llore. No depende de ti.",
+     "lesson": "Imagina su reacción y cómo la acompañarás.",
+     "life": "Si das una mala noticia, prepara el silencio posterior en lugar de una defensa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Capaz y equivocado",
+     "text": "Las dos."
+    },
+    {
+     "title": "Pide pausa",
+     "text": "Y vuelve."
+    }
+   ],
+   "keyTerms": [
+    "conversacion-de-identidad",
+    "mentalidad-de-crecimiento",
+    "mentalidad-de-explorador",
+    "humildad-intelectual"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "¿Hablar o soltar?",
+   "lede": "No toda conversación difícil merece ocurrir. A veces el conflicto es interno, a veces basta cambiar tu conducta y a veces no hay propósito alcanzable.",
+   "centralIdea": "Habla cuando puedas aprender, compartir y resolver; suelta cuando solo quieras castigar.",
+   "simple": [
+    "Antes de tocar la puerta, decide a qué vas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres preguntas",
+     "simple": "¿El problema está dentro de mí? ¿Puedo cambiar algo de mi parte? ¿Tengo un propósito que tenga sentido?",
+     "lesson": "Si fallan las tres, no abras el tema todavía.",
+     "life": "Contesta por escrito antes de enviar ese mensaje largo."
+    },
+    {
+     "title": "Propósitos que sirven",
+     "simple": "Conocer su historia, contar la tuya y decidir juntos.",
+     "lesson": "Cambiar a la persona no está en tus manos.",
+     "life": "Sustituye «voy a hacer que entienda» por «voy a contarle cómo lo veo y a preguntarle»."
+    },
+    {
+     "title": "Golpe rápido",
+     "simple": "Un comentario irónico al pasar es peor que hablar o callar.",
+     "lesson": "Si no tienes tiempo de escuchar, no empieces.",
+     "life": "Cambia la indirecta por «hay algo que quiero conversar; ¿cuándo tienes media hora?»."
+    },
+    {
+     "title": "Soltar de verdad",
+     "simple": "Dejar ir exige aceptar que no te toca arreglarlo todo y que el otro tiene límites.",
+     "lesson": "Soltar no es guardar la cuenta.",
+     "life": "Si decides callar, decide también no mencionarlo en la próxima discusión."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿A qué voy?",
+     "text": "Si es a castigar, no voy."
+    },
+    {
+     "title": "O hablar o soltar",
+     "text": "Indirectas, no."
+    }
+   ],
+   "keyTerms": [
+    "conversacion-crucial",
+    "conflicto-productivo",
+    "temor-al-conflicto"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Empieza por la tercera historia",
+   "lede": "Si empiezas desde tu versión, el otro oye un juicio. La tercera historia describe la distancia sin señalar culpable.",
+   "centralIdea": "Abre como lo contaría alguien neutral: hay una diferencia y ambos la ven a su modo.",
+   "simple": [
+    "El árbitro no dice quién es mejor. Dice qué pasó."
+   ],
+   "rules": [
+    {
+     "label": "Apertura",
+     "text": "Describe la diferencia, di tu propósito e invita a resolverla juntos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Construirla",
+     "simple": "Quita adjetivos y atribuciones hasta que ambos puedan asentir.",
+     "lesson": "Si el otro diría «sí, eso es lo que ocurre», está lista.",
+     "life": "«Tú y yo entendemos distinto cuándo hay que avisar un atraso. Quiero saber cómo lo ves y contarte cómo me afecta»."
+    },
+    {
+     "title": "Invitar",
+     "simple": "Propón y no impongas; el otro es socio en la solución.",
+     "lesson": "Una invitación admite ajustes.",
+     "life": "Añade «¿te parece bien si empezamos por ahí o prefieres otro punto?»."
+    },
+    {
+     "title": "Malas noticias",
+     "simple": "Si el mensaje es una decisión tomada, dilo pronto y claro. Preguntar como si estuviera abierto es cruel.",
+     "lesson": "Primero la noticia, después la escucha.",
+     "life": "«Decidimos no continuar el contrato. Sé que es duro. Te explico por qué y respondo lo que necesites»."
+    },
+    {
+     "title": "Pedir ayuda",
+     "simple": "A veces la mejor entrada es un consejo sincero.",
+     "lesson": "Quien aconseja se vuelve aliado.",
+     "life": "«Quiero que trabajemos mejor. ¿Qué podría hacer yo distinto?»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Hay una diferencia",
+     "text": "Veámosla juntos."
+    },
+    {
+     "title": "Decidido",
+     "text": "Dilo primero."
+    }
+   ],
+   "keyTerms": [
+    "tercera-historia",
+    "proposito-y-respeto-mutuo",
+    "fondo-comun-de-significado",
+    "preguntas-abiertas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Escuchar de dentro hacia fuera",
+   "lede": "Escuchar no es una técnica de caras y asentimientos. Es querer saber. Cuando la curiosidad es falsa, se nota.",
+   "centralIdea": "La gente empieza a escuchar cuando siente que ya fue escuchada.",
+   "simple": [
+    "El vaso lleno no recibe agua. Deja que lo vacíe."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Preguntar para aprender",
+     "simple": "Una pregunta con respuesta escondida es una afirmación disfrazada.",
+     "lesson": "Si quieres afirmar, afirma.",
+     "life": "Cambia «¿no crees que fue irresponsable?» por «¿qué estaba pasando ese día?»."
+    },
+    {
+     "title": "Parafrasear",
+     "simple": "Repetir con tus palabras comprueba que entendiste y lo demuestra.",
+     "lesson": "Sirve sobre todo cuando no estás de acuerdo.",
+     "life": "No des tu punto hasta que el otro diga «sí, eso es»."
+    },
+    {
+     "title": "Reconocer sentimientos",
+     "simple": "Una pregunta invisible flota: ¿te importa lo que siento?",
+     "lesson": "Respóndela antes que el contenido.",
+     "life": "Si alguien repite lo mismo tres veces, no lo has reconocido. Prueba «esto te ha hecho sentir ignorado»."
+    },
+    {
+     "title": "Tu voz interior",
+     "simple": "Mientras escuchas, tu cabeza replica.",
+     "lesson": "No la calles: conviértela en curiosidad.",
+     "life": "Si piensas «eso es falso», pregúntate «¿qué ve que yo no veo?». Si no puedes escuchar, dilo y pide un momento."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Que diga «eso es»",
+     "text": "Entonces habla."
+    },
+    {
+     "title": "Pregunta de verdad",
+     "text": "O afirma."
+    }
+   ],
+   "keyTerms": [
+    "escucha-activa",
+    "bucle-de-comprension",
+    "preguntas-abiertas",
+    "eso-es",
+    "resumen-tactico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Decir lo tuyo con claridad",
+   "lede": "Las indirectas y las preguntas retóricas hacen adivinar. Hablar claro ahorra trabajo a los dos.",
+   "centralIdea": "Tienes derecho a tu punto de vista, no a presentarlo como la verdad.",
+   "simple": [
+    "Si quieres sal, pide la sal."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Empieza por el centro",
+     "simple": "Di primero lo que más te importa.",
+     "lesson": "Lo esencial al final suele no llegar.",
+     "life": "Pregúntate «si solo pudiera decir una frase, ¿cuál sería?» y empieza por ella."
+    },
+    {
+     "title": "Conclusión con camino",
+     "simple": "Presenta tu conclusión como tuya y explica qué viste y qué experiencia te lleva a ella.",
+     "lesson": "Da al otro la oportunidad de completar.",
+     "life": "«Mi impresión es que el proyecto está en riesgo, por estos dos retrasos. ¿Qué me falta?»."
+    },
+    {
+     "title": "Sin «siempre» ni «nunca»",
+     "simple": "Exagerar invita a discutir la excepción.",
+     "lesson": "Un caso concreto permite cambiar.",
+     "life": "Sustituye «nunca me avisas» por «el martes y el jueves me enteré por el cliente»."
+    },
+    {
+     "title": "Ayuda a que te entienda",
+     "simple": "Pídele que diga cómo lo oyó o por qué lo ve distinto.",
+     "lesson": "El mensaje recibido es el que cuenta.",
+     "life": "Termina con «¿cómo te suena esto?»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Lo principal primero",
+     "text": "Sin rodeos."
+    },
+    {
+     "title": "Martes y jueves",
+     "text": "No «siempre»."
+    }
+   ],
+   "keyTerms": [
+    "mensajes-en-primera-persona",
+    "franqueza-radical",
+    "piramide"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Llevar la conversación y resolver",
+   "lede": "Reencuadra, escucha y nombra lo que ocurre. Después inventen opciones y usen criterios justos.",
+   "centralIdea": "Puedes conducir hacia el diálogo aunque el otro no conozca el método.",
+   "simple": [
+    "Cuando el otro rema al revés, no le pegues con el remo. Gira el bote."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Reencuadrar",
+     "simple": "Traduce culpa a contribución, verdad a perspectiva y acusación a sentimiento.",
+     "lesson": "Tú eliges qué parte de la frase contestar.",
+     "life": "Si oyes «todo es culpa tuya», responde «yo tuve parte; veamos qué hizo cada uno para que no se repita»."
+    },
+    {
+     "title": "Nombrar la dinámica",
+     "simple": "Si se repite un patrón, ponlo sobre la mesa sin insultar.",
+     "lesson": "Hablar de cómo hablamos desatasca.",
+     "life": "«Noto que cuando menciono la fecha cambiamos de tema. ¿Qué pasa ahí?»."
+    },
+    {
+     "title": "Resolver juntos",
+     "simple": "Identifiquen qué necesita cada uno y propongan varias salidas antes de elegir.",
+     "lesson": "Un buen acuerdo exige que ambos se dejen persuadir.",
+     "life": "Pregunta «¿qué tendrías que ver para cambiar de opinión?» y responde tú también.",
+     "crossRef": "Usa los criterios de Getting to Yes."
+    },
+    {
+     "title": "Si no hay acuerdo",
+     "simple": "Puedes decir que no y explicar qué harás.",
+     "lesson": "La claridad sin amenaza conserva el respeto.",
+     "life": "«Lo intentamos. No puedo seguir cubriendo ese turno. Desde el lunes no lo haré»."
+    },
+    {
+     "title": "Una vez no basta",
+     "simple": "Los temas grandes se resuelven en varias conversaciones.",
+     "lesson": "Deja puesta la siguiente.",
+     "life": "Acuerda una revisión en dos semanas y qué señal mirarán."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Enséñalo con el ejemplo",
+     "text": "Usa la tercera historia y admite tu contribución delante del equipo. Lo imitarán antes de que lo expliques."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Reencuadra",
+     "text": "Culpa en contribución."
+    },
+    {
+     "title": "Pon fecha",
+     "text": "Y vuelve a hablar."
+    }
+   ],
+   "keyTerms": [
+    "opciones-de-beneficio-mutuo",
+    "criterios-objetivos",
+    "salvar-la-cara",
+    "conversacion-de-aprendizaje"
+   ],
+   "exercises": []
+  }
+ ]
+}

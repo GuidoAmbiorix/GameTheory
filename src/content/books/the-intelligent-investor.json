@@ -1,0 +1,649 @@
+{
+ "slug": "the-intelligent-investor",
+ "title": "The Intelligent Investor",
+ "titleEs": "El inversor inteligente",
+ "author": "Benjamin Graham",
+ "year": 1949,
+ "level": 12,
+ "order": 73,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Es material de estudio, no consejo de inversión.",
+ "intro": "Graham separa invertir de especular y enseña a protegerse de uno mismo. Dos ideas sostienen el libro: el mercado está para servirte, no para guiarte, y todo cálculo necesita un margen de seguridad.",
+ "whyItMatters": "Se puede perder dinero en una empresa excelente si se paga demasiado o si se vende con miedo. Las cifras concretas de Graham son de otra época; su manera de pensar sigue siendo útil.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Invertir y especular",
+   "lede": "Las tres condiciones van juntas. Especular no es ilegal ni siempre malo. Lo peligroso es hacerlo creyendo que inviertes, con dinero que no puedes perder o sin saber del asunto.",
+   "centralIdea": "Invierte quien analiza, protege su capital y espera un resultado adecuado; lo demás es especular.",
+   "simple": [
+    "Comprar un árbol por sus frutas o porque mañana alguien pagará más por él."
+   ],
+   "rules": [
+    {
+     "label": "Definición",
+     "text": "Análisis a fondo, seguridad del capital y rendimiento suficiente."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Mira qué te haría vender",
+     "simple": "Si dependes de que otro pague más, especulas. Si dependes de lo que el negocio produce, te acercas a invertir.",
+     "lesson": "La razón de compra dice qué eres.",
+     "life": "Escribe por qué tienes cada activo. Si la frase habla solo del precio, márcala."
+    },
+    {
+     "title": "Una caja aparte",
+     "simple": "Si quieres jugar, que sea con poco dinero, en una cuenta separada y sin añadir más cuando ganes.",
+     "lesson": "La mezcla es lo que destruye.",
+     "life": "Define una cantidad que podrías perder sin cambiar tu vida y ponla fuera de tus ahorros. O ponla en cero."
+    },
+    {
+     "title": "Seguridad no es certeza",
+     "simple": "Protege ante circunstancias razonables, no ante todo.",
+     "lesson": "Promesas de rendimiento seguro y alto son una alarma.",
+     "life": "Pregunta en qué situación se pierde y cuánto. Si te dicen que en ninguna, retírate."
+    },
+    {
+     "title": "Rendimiento adecuado",
+     "simple": "El suficiente para tus metas, aunque sea modesto.",
+     "lesson": "Perseguir el máximo aumenta el riesgo sin decirlo.",
+     "life": "Calcula cuánto necesitas y para cuándo antes de mirar cualquier producto."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Fruta o reventa?",
+     "text": "Dilo."
+    },
+    {
+     "title": "Seguro y alto",
+     "text": "Desconfía."
+    }
+   ],
+   "keyTerms": [
+    "valor-intrinseco",
+    "margen-de-seguridad",
+    "suficiencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Inflación e historia",
+   "lede": "La inflación quita poder de compra sin avisar. Las acciones han ayudado en periodos largos, pero no siempre ni de inmediato. El pasado orienta y no promete.",
+   "centralIdea": "No perder en números puede ser perder en compras; mira lo que tu dinero alcanza.",
+   "simple": [
+    "Guardaste cien monedas para una bicicleta. Al abrir la caja, cuesta ciento cincuenta."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Valor real",
+     "simple": "Resta la inflación a lo que ganas.",
+     "lesson": "Un 5 % con precios subiendo 6 % es perder.",
+     "life": "Compara el interés de tu cuenta de ahorro con la inflación oficial de tu país."
+    },
+    {
+     "title": "Mezclar",
+     "simple": "Ningún activo protege de todo.",
+     "lesson": "Repartir reduce el daño de equivocarse.",
+     "life": "Haz una lista de qué parte de tus ahorros sufriría con inflación, con desempleo y con una caída de bolsa."
+    },
+    {
+     "title": "Leer la historia con prudencia",
+     "simple": "Largos periodos buenos invitan a creer que siempre será así justo cuando los precios ya son altos.",
+     "lesson": "Pregunta desde qué precio empezó la buena racha.",
+     "life": "Al ver un gráfico, tapa la fecha inicial y prueba otra diez años antes."
+    },
+    {
+     "title": "Humildad ante el pronóstico",
+     "simple": "Graham acertó en no anunciar fechas.",
+     "lesson": "Prepárate para varios futuros.",
+     "life": "Escribe qué harías si los precios bajan a la mitad y qué si no crecen en diez años."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué compra?",
+     "text": "No cuánto suma."
+    },
+    {
+     "title": "Pasado",
+     "text": "No es promesa."
+    }
+   ],
+   "keyTerms": [
+    "valor-del-dinero-en-el-tiempo",
+    "eventos-de-cola",
+    "sesgos-de-pronostico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El inversor defensivo",
+   "lede": "Lo que decide tu grupo no es la edad ni el valor, sino cuánto trabajo inteligente puedes y quieres hacer. Quedarse a mitad de camino suele salir peor que lo sencillo.",
+   "centralIdea": "Si no quieres dedicar tiempo, busca sencillez, reparto y constancia, y acepta el promedio.",
+   "simple": [
+    "O cocinas de verdad o compras comida sana lista. No quemes la cena por orgullo."
+   ],
+   "rules": [
+    {
+     "label": "Regla de reparto de Graham",
+     "text": "Entre un 25 % y un 75 % en acciones y el resto en renta fija, con la mitad como punto de partida, y reequilibrar al desviarse."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Regla mecánica",
+     "simple": "Una proporción fija obliga a vender algo de lo que subió y comprar de lo que bajó, sin adivinar.",
+     "lesson": "El método te protege de tu ánimo.",
+     "life": "Entiende cómo funciona con un ejemplo en papel: 50 y 50, uno sube un 20 %, ¿qué mueves?"
+    },
+    {
+     "title": "Compras iguales y periódicas",
+     "simple": "Aportar lo mismo cada mes compra más cuando está barato.",
+     "lesson": "Quita la decisión del momento.",
+     "life": "Simula doce meses con precios inventados y calcula el costo medio."
+    },
+    {
+     "title": "Fondos amplios",
+     "simple": "Años después, Graham reconoció que un fondo que sigue todo el mercado sirve a la mayoría.",
+     "lesson": "El bajo costo es una ventaja segura.",
+     "life": "Aprende a encontrar el gasto anual de un fondo en su folleto oficial.",
+     "crossRef": "Se desarrolla en A Random Walk."
+    },
+    {
+     "title": "Criterios de selección",
+     "simple": "Pedía empresas grandes, sólidas, con años de ganancias y dividendos y precio moderado.",
+     "lesson": "La idea vigente es exigir historia y no pagar de más.",
+     "life": "Estudia una empresa pública con esas cinco preguntas sin comprar nada."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Sencillo y constante",
+     "text": "Cumple."
+    },
+    {
+     "title": "Medio camino",
+     "text": "Es el peor."
+    }
+   ],
+   "keyTerms": [
+    "inversor-defensivo",
+    "costo-de-oportunidad",
+    "contrato-de-ulises"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "El inversor emprendedor",
+   "lede": "Graham empieza por la lista de lo que conviene evitar. Después señala zonas donde puede haber precio bajo: lo impopular, lo olvidado y las situaciones especiales.",
+   "centralIdea": "Buscar más que el promedio exige trabajo de profesional, ideas propias y saber qué no hacer.",
+   "simple": [
+    "El tesoro no está donde todos cavan."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Empieza por lo negativo",
+     "simple": "Emisiones recién salidas con mucho ruido, bonos dudosos a precio de buenos y favoritas caras.",
+     "lesson": "Evitar errores rinde sin aplausos.",
+     "life": "Haz tu lista de tres cosas en las que nunca pondrías dinero y el motivo."
+    },
+    {
+     "title": "Lo impopular",
+     "simple": "Una gran empresa con un mal año puede quedar barata; puede también merecerlo.",
+     "lesson": "Barato no basta: pregunta por qué.",
+     "life": "Analiza una compañía criticada y separa problema pasajero de daño permanente."
+    },
+    {
+     "title": "Necesita ventaja",
+     "simple": "Debes ser sólido y también distinto a la mayoría.",
+     "lesson": "Lo que todos ven ya está en el precio.",
+     "life": "Escribe qué sabes tú que el mercado no, y por qué crees que no lo sabe. Si no puedes, eres defensivo."
+    },
+    {
+     "title": "Costo de tu tiempo",
+     "simple": "Muchas horas para ganar una décima no compensan.",
+     "lesson": "Cuenta el esfuerzo.",
+     "life": "Estima cuánto rendiría esa misma dedicación en tu oficio."
+    },
+    {
+     "title": "Prueba en papel",
+     "simple": "Un año de decisiones registradas sin dinero enseña mucho.",
+     "lesson": "Compara con un índice.",
+     "life": "Anota fecha, precio, motivo y resultado de cada elección simulada."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Primero, qué no",
+     "text": "Luego, qué."
+    },
+    {
+     "title": "¿Qué sé que no saben?",
+     "text": "O nada."
+    }
+   ],
+   "keyTerms": [
+    "inversor-emprendedor",
+    "exceso-de-confianza",
+    "senal-de-precios",
+    "vista-externa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "El Señor Mercado",
+   "lede": "Imagina un socio que cada mañana te dice un precio. Unos días está eufórico y otros hundido. No se ofende si no contestas. Úsalo cuando te convenga y olvídalo el resto del tiempo.",
+   "centralIdea": "Las variaciones de precio son una oferta y no una orden.",
+   "simple": [
+    "El vecino grita cuánto vale tu casa cada día. Tú sigues viviendo en ella."
+   ],
+   "rules": [
+    {
+     "label": "Quién sirve a quién",
+     "text": "El mercado está para atenderte, no para enseñarte."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Precio y negocio",
+     "simple": "Puedes ser dueño de una parte de una empresa o apostador de una cotización. Los precios importan sobre todo al comprar y vender.",
+     "lesson": "Lo que ocurre dentro del negocio cuenta más.",
+     "life": "Lee el informe anual de una empresa sin mirar antes su precio. Después, compara tu impresión."
+    },
+    {
+     "title": "El miedo propio",
+     "simple": "El mayor problema del inversor suele ser él mismo.",
+     "lesson": "Prepara tu conducta antes de la caída.",
+     "life": "Escribe una carta para el día en que todo baje: por qué invertiste, qué no harás y a quién llamarás."
+    },
+    {
+     "title": "Acertar el momento",
+     "simple": "Intentar salir antes de la baja y entrar antes de la subida casi nunca se logra dos veces seguidas.",
+     "lesson": "Fijarse en el precio respecto al valor es más manejable.",
+     "life": "Pregunta a quien presume de adivinar qué falló la última vez."
+    },
+    {
+     "title": "Mirar menos",
+     "simple": "Cada consulta es una invitación a actuar.",
+     "lesson": "Reduce las invitaciones.",
+     "life": "Fija dos fechas al año para revisar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Es una oferta",
+     "text": "Puedes decir que no."
+    },
+    {
+     "title": "Carta para la caída",
+     "text": "Hoy."
+    }
+   ],
+   "keyTerms": [
+    "senor-mercado",
+    "aversion-a-la-perdida",
+    "heuristica-del-afecto",
+    "contrato-de-ulises"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Fondos y consejeros",
+   "lede": "La mayoría de fondos no supera al mercado después de gastos, y quien lo logra un tiempo suele crecer hasta dejar de hacerlo. Un asesor útil calma y ordena; uno malo vende.",
+   "centralIdea": "Pide ayuda si la necesitas, pero entiende cómo cobra quien te ayuda.",
+   "simple": [
+    "Pregunta al mesero qué recomienda y también qué quiere terminar hoy la cocina."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Rendimiento pasado",
+     "simple": "Un gran año dice poco. Las modas suben juntas y caen juntas.",
+     "lesson": "Mira costos y estabilidad.",
+     "life": "Compara la lista de mejores fondos de hace cinco años con la de hoy."
+    },
+    {
+     "title": "Costos",
+     "simple": "Se pagan siempre, ganes o pierdas.",
+     "lesson": "Pequeños porcentajes se comen años.",
+     "life": "Calcula cuánto queda de mil unidades a 6 % durante treinta años con 0,2 % y con 2 % de gasto."
+    },
+    {
+     "title": "Elegir asesor",
+     "simple": "Pregunta por formación, registro oficial, conflictos de interés y cómo maneja las caídas.",
+     "lesson": "La confianza se comprueba.",
+     "life": "Verifica su licencia en la web del regulador y pide por escrito todo lo que cobra."
+    },
+    {
+     "title": "Tu parte",
+     "simple": "Nadie cuidará tu dinero más que tú. Delegar no es ignorar.",
+     "lesson": "Entiende lo que firmas.",
+     "life": "Si no puedes explicar un producto en tres frases a un familiar, no lo firmes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cómo cobra?",
+     "text": "Primero."
+    },
+    {
+     "title": "Tres frases",
+     "text": "O no firmo."
+    }
+   ],
+   "keyTerms": [
+    "principal-agente",
+    "informacion-asimetrica",
+    "interes-compuesto",
+    "regresion-a-la-media"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Analizar un negocio",
+   "lede": "Empieza aquí la parte de análisis. Graham desconfía de las proyecciones largas y prefiere hechos que resistan un mal año.",
+   "centralIdea": "Una estimación prudente se apoya en varios años, deudas, dirección y precio pagado.",
+   "simple": [
+    "No juzgues la cosecha por una mañana de sol."
+   ],
+   "rules": [
+    {
+     "label": "Cinco preguntas",
+     "text": "Perspectiva general, dirección, solidez financiera, dividendos y precio."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ganancias de muchos años",
+     "simple": "Un solo ejercicio se infla con facilidad.",
+     "lesson": "Promedia siete o diez.",
+     "life": "Copia diez años de ganancias por acción de un informe público y mira cuántos fueron malos."
+    },
+    {
+     "title": "Deuda",
+     "simple": "La empresa endeudada tiene menos vidas.",
+     "lesson": "La supervivencia es la primera calidad.",
+     "life": "Divide las ganancias antes de intereses entre los intereses que paga. Cerca de uno es peligroso."
+    },
+    {
+     "title": "Crecimiento caro",
+     "simple": "Cuanto mayor la promesa, más se paga y más duele la decepción.",
+     "lesson": "Un gran futuro puede estar ya cobrado.",
+     "life": "Calcula cuántos años de ganancias actuales cuesta y qué crecimiento supone."
+    },
+    {
+     "title": "Cuentas creativas",
+     "simple": "Partidas «especiales» cada año, cambios de criterio y notas largas piden atención.",
+     "lesson": "Lee el final del informe.",
+     "life": "Busca las notas y compara ganancia declarada con efectivo generado.",
+     "crossRef": "Financial Intelligence enseña a leerlo."
+    },
+    {
+     "title": "Método en dos partes",
+     "simple": "Primero calcula con lo ocurrido; después ajusta por el futuro.",
+     "lesson": "Así ves cuánto de tu cifra es esperanza.",
+     "life": "Escribe dos números y la explicación de su diferencia."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Diez años",
+     "text": "No uno."
+    },
+    {
+     "title": "¿Cuánto es esperanza?",
+     "text": "Sepáralo."
+    }
+   ],
+   "keyTerms": [
+    "valor-intrinseco",
+    "devengo",
+    "flujo-de-efectivo",
+    "regresion-a-la-media"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Comparar empresas y aprender de casos",
+   "lede": "Graham enseñaba poniendo parejas juntas: la querida y la aburrida. Comparar hace visible lo que una sola no muestra.",
+   "centralIdea": "Dos compañías parecidas en fama pueden ser opuestas en solidez y precio.",
+   "simple": [
+    "Un vaso solo parece grande. Junto a otro, ya sabes."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "En parejas",
+     "simple": "Ventas, ganancias, deuda, historia y precio lado a lado.",
+     "lesson": "La popularidad salta a la vista.",
+     "life": "Elige dos empresas del mismo sector y rellena una tabla con sus informes oficiales."
+    },
+    {
+     "title": "Señales antes de la caída",
+     "simple": "Crecer comprando sin parar, deuda creciente y beneficio sin efectivo.",
+     "lesson": "Suelen estar publicadas.",
+     "life": "Busca una quiebra conocida y lee el informe de dos años antes. ¿Qué se veía?"
+    },
+    {
+     "title": "Romance y precio",
+     "simple": "Una historia emocionante permite cobrar cualquier cifra.",
+     "lesson": "Cuanto mejor el relato, más despacio.",
+     "life": "Reescribe la presentación de una empresa sin adjetivos y mira qué queda."
+    },
+    {
+     "title": "No todo lo barato es ganga",
+     "simple": "Hay negocios que valen poco porque lo merecen.",
+     "lesson": "Pide un motivo para que mejore.",
+     "life": "Escribe qué debe cambiar y quién lo hará."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Una junto a otra",
+     "text": "Se ve."
+    },
+    {
+     "title": "Sin adjetivos",
+     "text": "¿Qué queda?"
+    }
+   ],
+   "keyTerms": [
+    "efecto-halo",
+    "falacia-narrativa",
+    "valor-intrinseco"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Ser dueño",
+   "lede": "Graham lamentaba la pasividad de los accionistas. La dirección trabaja para ellos, y conviene preguntar por resultados, sueldos y uso del dinero sobrante.",
+   "centralIdea": "Una acción es un pedazo de empresa con derechos; actúa como socio.",
+   "simple": [
+    "Si tienes una silla del cine, puedes preguntar cómo va la película."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Juzgar a la dirección",
+     "simple": "Compara con empresas semejantes, no con la suerte del sector.",
+     "lesson": "Un viento a favor no es mérito.",
+     "life": "Mira si su rendimiento sobre el capital supera al de sus rivales durante varios años."
+    },
+    {
+     "title": "Dividendos y dinero retenido",
+     "simple": "Guardarlo se justifica si produce más de lo que tú obtendrías.",
+     "lesson": "Pide cuentas.",
+     "life": "Suma lo retenido en diez años y compara con cuánto crecieron las ganancias."
+    },
+    {
+     "title": "Sueldos y opciones",
+     "simple": "Diluir a los socios es un gasto aunque no parezca.",
+     "lesson": "Léelo.",
+     "life": "Encuentra en el informe cuánto creció el número de acciones."
+    },
+    {
+     "title": "Votar informado",
+     "simple": "La mayoría firma sin leer.",
+     "lesson": "Un voto pensado mejora el conjunto.",
+     "life": "Lee una convocatoria de junta y anota qué votarías y por qué.",
+     "crossRef": "Es el problema principal-agente."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Soy socio",
+     "text": "Pregunto."
+    },
+    {
+     "title": "¿Creció más que lo guardado?",
+     "text": "Haz la cuenta."
+    }
+   ],
+   "keyTerms": [
+    "principal-agente",
+    "rendicion-de-cuentas",
+    "costo-de-oportunidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Margen de seguridad",
+   "lede": "Es la frase que resume todo. No hace falta acertar el futuro con exactitud si pagaste bastante menos de lo que vale en una estimación prudente.",
+   "centralIdea": "Compra con tanta diferencia entre valor y precio que tu error quepa dentro.",
+   "simple": [
+    "Para un camión de diez toneladas, construye un puente de quince."
+   ],
+   "rules": [
+    {
+     "label": "Lema",
+     "text": "Margen de seguridad."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Para qué sirve",
+     "simple": "Absorbe mala suerte, mal cálculo y cambios.",
+     "lesson": "Reconoce que te equivocarás.",
+     "life": "Añade a tus planes de dinero un 20 o 30 % de colchón y mira cuáles siguen siendo posibles."
+    },
+    {
+     "title": "Depende del precio",
+     "simple": "El mismo activo puede ser prudente a un precio y temerario a otro.",
+     "lesson": "No existen buenas compras a cualquier costo.",
+     "life": "Di «a este precio» cada vez que digas «es buena inversión»."
+    },
+    {
+     "title": "Con reparto funciona mejor",
+     "simple": "Un caso puede fallar aun con margen. Muchos casos con margen, juntos, se compensan.",
+     "lesson": "Las dos protecciones se necesitan.",
+     "life": "Explica en un dibujo por qué un casino no apuesta todo en una mesa."
+    },
+    {
+     "title": "Fuera de la bolsa",
+     "simple": "Tiempo extra, salud, deuda baja y otra fuente de ingreso son márgenes.",
+     "lesson": "La vida también los necesita.",
+     "life": "Elige tu punto más ajustado, horas, dinero o sueño, y dale aire este mes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Quince toneladas",
+     "text": "Para diez."
+    },
+    {
+     "title": "A este precio",
+     "text": "Siempre la coletilla."
+    }
+   ],
+   "keyTerms": [
+    "margen-de-seguridad",
+    "riesgo-de-ruina",
+    "valor-intrinseco",
+    "exceso-de-confianza"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Carácter de negocio",
+   "lede": "Graham concluye con cuatro principios. Lo que más pesa no es la inteligencia, sino el temperamento.",
+   "centralIdea": "Trata tu inversión como un negocio: conocimiento, cuentas claras, protección y criterio propio.",
+   "simple": [
+    "No importa si llevas brújula cara. Importa si la miras cuando te asustas."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro principios",
+     "text": "Conoce tu negocio. No lo dejes en manos de otro sin vigilar. No entres sin un cálculo fiable. Ten valor si tus datos y tu razonamiento son buenos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ni con ni contra la gente",
+     "simple": "No tienes razón porque muchos estén de acuerdo ni porque estén en contra.",
+     "lesson": "La tienes por tus datos y tu razonamiento.",
+     "life": "Escribe tu tesis en cinco líneas con sus fuentes antes de leer opiniones."
+    },
+    {
+     "title": "Proceso",
+     "simple": "Una política escrita evita improvisar.",
+     "lesson": "Decide en calma.",
+     "life": "Redacta media página: objetivo, reparto, cuándo reviso y qué me haría cambiar."
+    },
+    {
+     "title": "Conformarse no es rendirse",
+     "simple": "El resultado satisfactorio es más fácil de lo que se cree; el superior, más difícil de lo que parece.",
+     "lesson": "Elige con honestidad.",
+     "life": "Decide qué clase de inversor eres por horas disponibles y no por deseo."
+    },
+    {
+     "title": "Aplicación personal",
+     "simple": "Leer esto no equivale a recibir una recomendación.",
+     "lesson": "Tu situación necesita un análisis propio.",
+     "life": "Lleva tus preguntas a un profesional registrado antes de decidir con sumas importantes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Datos y razonamiento",
+     "text": "No aplausos."
+    },
+    {
+     "title": "Media página",
+     "text": "Mi política."
+    }
+   ],
+   "keyTerms": [
+    "inversor-defensivo",
+    "mentalidad-de-explorador",
+    "suficiencia",
+    "higiene-de-decisiones"
+   ],
+   "exercises": []
+  }
+ ]
+}

@@ -1,0 +1,599 @@
+{
+ "slug": "zero-to-one",
+ "title": "Zero to One",
+ "titleEs": "De cero a uno",
+ "author": "Peter Thiel y Blake Masters",
+ "year": 2014,
+ "level": 12,
+ "order": 77,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Es material de estudio, no consejo de inversión.",
+ "intro": "Thiel distingue copiar lo que funciona de crear algo nuevo. Sostiene que las mejores empresas encuentran un secreto, empiezan por un mercado pequeño y escapan de la competencia. Son ideas provocadoras; conviene discutirlas.",
+ "whyItMatters": "Ayuda a preguntarse si tu proyecto aporta algo distinto o solo pelea por lo mismo. También enseña a leer con criterio a un autor que afirma fuerte.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "La pregunta contraria",
+   "lede": "Es difícil de contestar porque lo aprendido es, por definición, acuerdo. Una respuesta buena dice: «la mayoría cree esto, pero la verdad es lo contrario».",
+   "centralIdea": "¿Qué verdad importante ves tú en la que casi nadie coincide contigo?",
+   "simple": [
+    "Todos miran el mapa. Tú miras la ventana."
+   ],
+   "rules": [
+    {
+     "label": "Dos progresos",
+     "text": "Horizontal: llevar lo que existe a más sitios. Vertical: hacer algo nuevo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Futuro distinto",
+     "simple": "El futuro no es solo más tiempo; es un tiempo que se ve diferente.",
+     "lesson": "Pregunta qué debe cambiar para que sea mejor.",
+     "life": "Escribe tres cosas de tu trabajo que en diez años parecerán absurdas."
+    },
+    {
+     "title": "Copiar y crear",
+     "simple": "Copiar extiende bienestar y es valioso. Sin inventar, choca con los límites.",
+     "lesson": "Los dos hacen falta; no los confundas.",
+     "life": "Clasifica tus proyectos en copia o creación y decide si la mezcla te gusta."
+    },
+    {
+     "title": "Grupo pequeño",
+     "simple": "Solo es difícil crear; una organización enorme se mueve lento.",
+     "lesson": "Un equipo unido puede pensar distinto.",
+     "life": "Reúne a tres personas con una idea común y una tarde sin otros temas."
+    },
+    {
+     "title": "Provocar no es demostrar",
+     "simple": "Una idea contraria puede ser falsa.",
+     "lesson": "Exígele más pruebas y no menos.",
+     "life": "Tras tu respuesta escribe qué observarías si estuvieras equivocado."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "La mayoría cree…",
+     "text": "Pero la verdad es…"
+    },
+    {
+     "title": "¿Más o nuevo?",
+     "text": "Decide."
+    }
+   ],
+   "keyTerms": [
+    "de-cero-a-uno",
+    "secreto-de-negocio",
+    "mentalidad-de-explorador",
+    "contraejemplo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Lecciones de una burbuja",
+   "lede": "Después de una gran caída, muchos concluyeron: avanza poco a poco, no planees, mejora lo que existe, no gastes en vender. Thiel cree que lo opuesto suele ser más cierto.",
+   "centralIdea": "Tras un golpe aprendemos reglas exageradas; revisa si todavía sirven.",
+   "simple": [
+    "Te quemaste con la sopa y ahora soplas el yogur."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Reglas heredadas",
+     "simple": "«Siempre pequeño», «siempre flexible». Nacen del miedo a la última crisis.",
+     "lesson": "Pregunta de qué herida viene una regla.",
+     "life": "Busca una norma de tu organización y averigua qué incidente la creó."
+    },
+    {
+     "title": "Plan malo o ningún plan",
+     "simple": "Un plan imperfecto permite aprender en una dirección.",
+     "lesson": "Moverse al azar no es agilidad.",
+     "life": "Escribe una meta a dos años y qué señales te harían cambiarla."
+    },
+    {
+     "title": "El otro extremo",
+     "simple": "Volver a la grandiosidad sin control repetiría el error.",
+     "lesson": "La lección contraria también se pasa.",
+     "life": "Junto a cada idea ambiciosa pon una comprobación barata."
+    },
+    {
+     "title": "Pensar por cuenta propia",
+     "simple": "Oponerse a la multitud por sistema es seguirla al revés.",
+     "lesson": "El fin es pensar y no discrepar.",
+     "life": "Responde a un tema de moda sin decir si estás a favor o en contra: di qué sabes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿De qué susto viene?",
+     "text": "Esa regla."
+    },
+    {
+     "title": "Soplas el yogur",
+     "text": "Revisa."
+    }
+   ],
+   "keyTerms": [
+    "burbuja-financiera",
+    "inercia-cultural",
+    "prueba-pequena",
+    "estrategia-como-hipotesis"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Competencia y monopolio",
+   "lede": "Thiel llama monopolio al negocio tan bueno que nadie ofrece un sustituto cercano. Lo defiende porque da margen para pensar a largo plazo. Hay que añadir lo que él minimiza: el poder sin rivales también puede abusar.",
+   "centralIdea": "Crear mucho valor no basta; hay que conservar una parte, y la competencia perfecta la borra.",
+   "simple": [
+    "Diez puestos de limonada iguales. Todos ganan para el limón."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cada uno miente",
+     "simple": "El que domina dice que compite con todo el mundo. El que compite dice que es único por mezclar tres adjetivos.",
+     "lesson": "Mira la frontera que elige cada cual.",
+     "life": "Define tu mercado de dos formas, estrecha y ancha, y mira qué oculta cada una."
+    },
+    {
+     "title": "Dinero o supervivencia",
+     "simple": "Sin margen, solo se piensa en llegar a fin de mes.",
+     "lesson": "El margen permite cuidar gente y productos.",
+     "life": "Calcula cuántos meses podría pensar tu organización sin ingresos nuevos."
+    },
+    {
+     "title": "Competir como ideología",
+     "simple": "Desde la escuela nos ordenan por puestos y acabamos peleando por lo que no queremos.",
+     "lesson": "Los rivales se parecen cada vez más.",
+     "life": "Pregunta si deseas ese puesto o solo ganarle a alguien."
+    },
+    {
+     "title": "Cuándo pelear",
+     "simple": "A veces no hay alternativa. Entonces rápido y fuerte, o unirse.",
+     "lesson": "La pelea por orgullo es la más cara.",
+     "life": "Busca un conflicto en que sumarse saldría mejor."
+    },
+    {
+     "title": "La crítica",
+     "simple": "Leyes de competencia, precios abusivos y barreras injustas son problemas reales.",
+     "lesson": "Que convenga al dueño no significa que convenga a todos.",
+     "life": "Haz la lista de ganadores y perdedores de un dominio que conozcas.",
+     "crossRef": "Compáralo con 7 Powers."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Lo quiero?",
+     "text": "¿O quiero ganarle?"
+    },
+    {
+     "title": "Margen",
+     "text": "Para pensar."
+    }
+   ],
+   "keyTerms": [
+    "competencia-perfecta",
+    "poder-de-negocio",
+    "diferenciacion",
+    "carrera-de-ratas",
+    "externalidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Empezar pequeño y llegar al final",
+   "lede": "Un gran futuro necesita durar. Lo que perdura suele reunir tecnología propia, red, escala y marca. Y es mejor ser el último gran desarrollo que el primero en llegar.",
+   "centralIdea": "Domina un mercado diminuto y después ensancha con orden.",
+   "simple": [
+    "Primero reina en tu cuadra. Luego, el barrio."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro rasgos",
+     "text": "Tecnología muy superior, efectos de red, economías de escala y marca."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Diez veces",
+     "simple": "Una mejora pequeña no vence la costumbre.",
+     "lesson": "Busca lo que sea mucho mejor en una dimensión.",
+     "life": "Pregunta en qué aspecto tu propuesta es diez veces más rápida, barata o sencilla."
+    },
+    {
+     "title": "Mercado pequeño y concentrado",
+     "simple": "Pocas personas con el mismo problema y mal atendidas.",
+     "lesson": "«El 1 % de un mercado gigante» suele ser una fantasía.",
+     "life": "Nombra a veinte clientes concretos por nombre y apellido."
+    },
+    {
+     "title": "Ampliar en círculos",
+     "simple": "De un nicho al vecino, en orden previsto.",
+     "lesson": "La secuencia es estrategia.",
+     "life": "Dibuja tres círculos y escribe qué enseñará cada uno para el siguiente."
+    },
+    {
+     "title": "No provocar sin necesidad",
+     "simple": "Presumir de destruir a los grandes atrae pelea.",
+     "lesson": "Crear espacio nuevo molesta menos.",
+     "life": "Presenta tu proyecto por el problema que resuelve y no por a quién vencerá."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Veinte nombres",
+     "text": "No un porcentaje."
+    },
+    {
+     "title": "Diez veces",
+     "text": "En algo."
+    }
+   ],
+   "keyTerms": [
+    "ventaja-del-ultimo",
+    "efectos-de-red",
+    "economias-de-escala",
+    "concentracion-estrategica",
+    "masa-critica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Un futuro con diseño",
+   "lede": "Combina dos preguntas: ¿será mejor o peor?, ¿se puede dirigir o no? El optimismo sin plan se conforma con guardar opciones. Thiel pide elegir una cosa y hacerla muy bien.",
+   "centralIdea": "Puedes tratar el futuro como suerte o como algo que se construye; la segunda actitud hace planes.",
+   "simple": [
+    "Esperar que la casa aparezca o dibujar los planos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cuatro miradas",
+     "simple": "Mejor y planeado, mejor y a la espera, peor y planeado, peor y sin rumbo.",
+     "lesson": "Descubre la tuya.",
+     "life": "Marca dónde estás en salud, trabajo y dinero. Puede ser distinto."
+    },
+    {
+     "title": "Opciones sin fin",
+     "simple": "Acumular títulos y contactos «por si acaso» puede ser no decidir.",
+     "lesson": "Una opción que nunca usas es un gasto.",
+     "life": "Elige una habilidad y descarta dos este semestre.",
+     "crossRef": "El otro lado del debate está en Algorithms to Live By."
+    },
+    {
+     "title": "La suerte existe",
+     "simple": "Negarla es vanidad; usarla de excusa es rendirse.",
+     "lesson": "Actúa como si el esfuerzo contara y juzga sabiendo que el azar pesa.",
+     "life": "Tras un éxito separa plan, trabajo y fortuna."
+    },
+    {
+     "title": "Plan largo",
+     "simple": "Las grandes obras tardan años.",
+     "lesson": "Trabaja hacia atrás desde la imagen final.",
+     "life": "Escribe cómo se verá tu proyecto terminado y los tres hitos anteriores."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Planos",
+     "text": "No espera."
+    },
+    {
+     "title": "Elige una",
+     "text": "Descarta dos."
+    }
+   ],
+   "keyTerms": [
+    "mapa-hacia-atras",
+    "valor-de-opcion",
+    "fortuna",
+    "virtu",
+    "enfoque"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "La ley de potencia",
+   "lede": "En inversiones de riesgo, una empresa puede devolver más que el resto junto. Thiel lleva la idea a la vida: no todo merece el mismo esfuerzo.",
+   "centralIdea": "Unos pocos resultados valen más que todos los demás; tu atención también debe repartirse así.",
+   "simple": [
+    "De cien semillas, una da un árbol gigante."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "No es promedio",
+     "simple": "Casi todos pensamos en curvas normales y repartimos por igual.",
+     "lesson": "Pregunta si tu terreno tiene extremos.",
+     "life": "Suma qué clientes, canales o tareas produjeron la mitad de tu resultado del año."
+    },
+    {
+     "title": "Se ve tarde",
+     "simple": "Al principio la ganadora y las demás parecen iguales.",
+     "lesson": "Hace falta paciencia y seguir de cerca.",
+     "life": "Revisa cada trimestre qué intento crece solo y pásale recursos."
+    },
+    {
+     "title": "Tu vida no es una cartera",
+     "simple": "No puedes tener cincuenta carreras.",
+     "lesson": "La elección pesa más que en un fondo.",
+     "life": "Antes de dispersarte, dedica seis meses a la opción con mayor techo, con reservas que te sostengan."
+    },
+    {
+     "title": "Peligro",
+     "simple": "Buscar el gran premio puede hacer que se abandone lo digno y suficiente.",
+     "lesson": "No todo valor es exponencial.",
+     "life": "Decide en qué áreas basta «bien» y en cuál quieres «enorme»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué dio la mitad?",
+     "text": "Cuídalo."
+    },
+    {
+     "title": "Bien basta",
+     "text": "En casi todo."
+    }
+   ],
+   "keyTerms": [
+    "ley-de-potencia",
+    "factor-limitante",
+    "asimetria-de-pagos",
+    "sesgo-de-supervivencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Buscar secretos",
+   "lede": "Entre lo evidente y lo imposible está lo difícil. Hay secretos de la naturaleza y secretos de las personas: lo que no saben de sí mismas o no se atreven a decir.",
+   "centralIdea": "Queda mucho por descubrir, y solo lo encuentra quien cree que existe.",
+   "simple": [
+    "Si crees que no hay monedas en el sofá, no levantas el cojín."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Por qué dejamos de buscar",
+     "simple": "Pasos pequeños premiados, miedo a equivocarse, comodidad y creer que otro ya lo habría encontrado.",
+     "lesson": "Son excusas razonables y paralizantes.",
+     "life": "Anota cuál te frena y una acción que la contradiga."
+    },
+    {
+     "title": "Secretos de personas",
+     "simple": "Pregunta qué está prohibido decir o qué todos hacen a escondidas.",
+     "lesson": "Suele haber una necesidad detrás.",
+     "life": "Observa qué hojas de cálculo clandestinas usa la gente en lugar del sistema oficial."
+    },
+    {
+     "title": "Dónde mirar",
+     "simple": "En lo que importa y nadie estudia.",
+     "lesson": "La falta de prestigio deja terreno libre.",
+     "life": "Lista tres problemas de tu área que nadie quiere porque son aburridos."
+    },
+    {
+     "title": "A quién contarlo",
+     "simple": "A quien haga falta y a nadie más; ese grupo es la empresa.",
+     "lesson": "Ni gritar ni enterrar.",
+     "life": "Cuenta tu idea a dos personas capaces de mejorarla."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Levanta el cojín",
+     "text": "Mira."
+    },
+    {
+     "title": "La hoja escondida",
+     "text": "Ahí hay algo."
+    }
+   ],
+   "keyTerms": [
+    "secreto-de-negocio",
+    "informacion-asimetrica",
+    "anomalia",
+    "brecha-de-curiosidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Fundamentos y equipo",
+   "lede": "Una sociedad es como un matrimonio. Quién posee, quién maneja y quién controla deben estar alineados. Y la gente debe querer trabajar junta, no solo cobrar.",
+   "centralIdea": "Los errores del inicio casi no se arreglan; elige bien socios, reglas y primeras personas.",
+   "simple": [
+    "Si los cimientos están torcidos, el piso diez también."
+   ],
+   "rules": [
+    {
+     "label": "Tres papeles",
+     "text": "Propiedad, posesión y control: dueños, quienes operan, consejo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Historia previa",
+     "simple": "Haber trabajado juntos antes revela cómo discuten.",
+     "lesson": "No te asocies por entusiasmo.",
+     "life": "Hagan un proyecto de un mes y acuerden por escrito salidas y reparto."
+    },
+    {
+     "title": "Interés a largo plazo",
+     "simple": "Un sueldo alto de director invita a defender el presente; una parte del futuro invita a construirlo.",
+     "lesson": "Alinea el premio.",
+     "life": "Revisa qué gana cada socio si el proyecto tarda cinco años."
+    },
+    {
+     "title": "Por qué unirse",
+     "simple": "Una buena respuesta habla de la misión y de las personas, no de comidas gratis.",
+     "lesson": "Debe ser específica.",
+     "life": "Completa: «Alguien muy bueno vendría aquí porque en ningún otro lugar podría…»."
+    },
+    {
+     "title": "Una responsabilidad por persona",
+     "simple": "Reduce peleas internas y aclara.",
+     "lesson": "La mayoría de conflictos nacen de papeles repetidos.",
+     "life": "Escribe junto a cada nombre una sola tarea principal."
+    },
+    {
+     "title": "Unido sin ser secta",
+     "simple": "La devoción sin crítica es peligrosa.",
+     "lesson": "Pide lealtad a la verdad.",
+     "life": "Asegura que alguien pueda decir «esto está mal» sin perder su lugar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Un mes juntos",
+     "text": "Antes del contrato."
+    },
+    {
+     "title": "¿Por qué aquí?",
+     "text": "Sin la palabra «increíble»."
+    }
+   ],
+   "keyTerms": [
+    "compatibilidad-de-incentivos",
+    "principal-agente",
+    "metas-comunes",
+    "pensamiento-de-grupo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Vender y trabajar con máquinas",
+   "lede": "Los técnicos creen que lo bueno se vende solo. La venta mejor hecha no se nota. Y la tecnología rinde más cuando completa a las personas que cuando intenta borrarlas.",
+   "centralIdea": "Un gran producto sin forma de llegar al cliente es un mal negocio.",
+   "simple": [
+    "Hiciste el mejor pan y no le dijiste a nadie."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Canal según precio",
+     "simple": "Venta personal para tratos grandes, equipos de venta para medianos, publicidad o difusión para pequeños.",
+     "lesson": "Hay una zona intermedia muy difícil.",
+     "life": "Calcula cuánto deja un cliente en total y qué forma de venta cabe en esa cifra."
+    },
+    {
+     "title": "Un canal basta",
+     "simple": "Suele funcionar uno y muy bien.",
+     "lesson": "Probar un poco de todos dispersa.",
+     "life": "Prueba dos canales con presupuesto pequeño y elige según datos."
+    },
+    {
+     "title": "Todos venden",
+     "simple": "También se convence a empleados, socios y medios.",
+     "lesson": "Mira a tu alrededor: si no ves al vendedor, eres tú.",
+     "life": "Practica explicar tu trabajo en treinta segundos a alguien ajeno."
+    },
+    {
+     "title": "Personas y computadoras",
+     "simple": "Unas comprenden contexto y otras procesan montañas de datos.",
+     "lesson": "Pregunta cómo ayudar al experto.",
+     "life": "Elige una tarea repetitiva y otra de criterio; automatiza la primera para dar tiempo a la segunda."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién se entera?",
+     "text": "Diseña eso."
+    },
+    {
+     "title": "Completa",
+     "text": "No borres."
+    }
+   ],
+   "keyTerms": [
+    "tareas-sustitutas-y-complementarias",
+    "ventaja-comparativa",
+    "generacion",
+    "crecimiento-sano"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Siete preguntas antes de empezar",
+   "lede": "Thiel las usa para explicar por qué cayeron muchas empresas de una misma ola. Sirven para cualquier proyecto.",
+   "centralIdea": "Un negocio que contesta bien siete preguntas tiene suerte casi hecha; si falla en cinco, no la tendrá.",
+   "simple": [
+    "Antes de zarpar: ¿barco?, ¿viento?, ¿tripulación?, ¿puerto?"
+   ],
+   "rules": [
+    {
+     "label": "Las siete",
+     "text": "Ingeniería, momento, dominio, gente, distribución, duración y secreto."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Las tres de fuera",
+     "simple": "¿Es el momento? ¿Hay un mercado pequeño que dominar? ¿Se podrá defender en veinte años?",
+     "lesson": "El mundo también decide.",
+     "life": "Contesta con una frase y una prueba cada una."
+    },
+    {
+     "title": "Las cuatro de dentro",
+     "simple": "¿Es mucho mejor? ¿Tenemos el equipo? ¿Cómo llegará? ¿Qué vemos que otros no?",
+     "lesson": "Un «más o menos» es un no.",
+     "life": "Puntúa del cero al dos y pide a otra persona que puntúe por separado."
+    },
+    {
+     "title": "El fundador fuera de lo común",
+     "simple": "Los rasgos extremos pueden crear y también destruir.",
+     "lesson": "El culto a una persona es un riesgo.",
+     "life": "Define qué controles tendría incluso el mejor líder."
+    },
+    {
+     "title": "Estancarse o construir",
+     "simple": "El futuro no llega solo.",
+     "lesson": "Pequeñas creaciones también cuentan.",
+     "life": "Elige una cosa que no existe en tu oficina y hazla antes de fin de mes."
+    },
+    {
+     "title": "Balance del libro",
+     "simple": "Es útil como generador de preguntas y débil como prueba: elige casos que le dan la razón.",
+     "lesson": "Aprende y discute.",
+     "life": "Escribe dos ideas que adoptas y dos que rechazas con motivo.",
+     "crossRef": "Aplica lo de Fooled by Randomness sobre supervivientes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Siete",
+     "text": "Con prueba."
+    },
+    {
+     "title": "Dos sí, dos no",
+     "text": "Lee así."
+    }
+   ],
+   "keyTerms": [
+    "de-cero-a-uno",
+    "secreto-de-negocio",
+    "diagnostico-estrategico",
+    "sesgo-de-supervivencia"
+   ],
+   "exercises": []
+  }
+ ]
+}

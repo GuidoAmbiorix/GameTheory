@@ -1,0 +1,667 @@
+{
+ "slug": "ted-talks",
+ "title": "TED Talks",
+ "titleEs": "Charlas TED: la guía oficial para hablar en público",
+ "author": "Chris Anderson",
+ "year": 2016,
+ "level": 11,
+ "order": 69,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Anderson, responsable de TED, sostiene que una buena charla no es una actuación: es construir una idea en la mente de otras personas. El libro recorre la idea, las herramientas para explicarla, la preparación y el escenario.",
+ "whyItMatters": "Hablar bien ante otros abre puertas en cualquier oficio y se aprende. No hace falta carisma, sino algo que valga la pena decir y el trabajo de hacerlo comprensible.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Construir una idea en otra mente",
+   "lede": "Una idea es cualquier cosa que cambie cómo se ve el mundo. Solo puedes construirla con piezas que el público ya tiene: sus palabras, imágenes y experiencias.",
+   "centralIdea": "Tu tarea es lograr que un patrón que está en tu cabeza aparezca en la de quienes te escuchan.",
+   "simple": [
+    "Quieres pasarles tu castillo. Solo puedes usar sus bloques."
+   ],
+   "rules": [
+    {
+     "label": "Punto de partida",
+     "text": "Contenido antes que estilo. Sin idea, la técnica es humo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "¿Tienes algo que decir?",
+     "simple": "Muchas personas saben más de lo que creen. Un trabajo, un error o una observación repetida puede ser útil a otros.",
+     "lesson": "Mira tu vida como lo haría un extraño curioso.",
+     "life": "Pregunta a tres personas qué les gustaría aprender de ti y busca lo que se repite."
+    },
+    {
+     "title": "Nervios",
+     "simple": "El miedo a hablar es común y muestra que te importa.",
+     "lesson": "Úsalo para prepararte y no para huir.",
+     "life": "Acepta una ocasión pequeña esta semana: explicar algo durante dos minutos en una reunión."
+    },
+    {
+     "title": "Muchas formas",
+     "simple": "No hay un estilo correcto. Imitar a otro suena falso.",
+     "lesson": "Aprende herramientas y conserva tu voz.",
+     "life": "Grábate contando algo a un amigo. Esa es la voz que debes llevar al escenario."
+    },
+    {
+     "title": "Lenguaje común",
+     "simple": "Si usas palabras que solo entiende tu grupo, el resto queda fuera.",
+     "lesson": "Empieza donde están.",
+     "life": "Tacha tres términos técnicos y explica cada uno con algo de la cocina o la calle."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Sus bloques",
+     "text": "Mi castillo."
+    },
+    {
+     "title": "Idea primero",
+     "text": "Estilo después."
+    }
+   ],
+   "keyTerms": [
+    "maldicion-del-conocimiento",
+    "idea-pegajosa",
+    "conocimiento-previo",
+    "sincronizacion-neural"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Trampas comunes",
+   "lede": "Cuatro errores vacían una charla: vender, divagar, hablar de tu organización y actuar para que te admiren.",
+   "centralIdea": "El público perdona nervios; no perdona que lo uses.",
+   "simple": [
+    "Fuiste a cenar y te quisieron vender el plato."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Vender",
+     "simple": "Quien siente una venta se cierra.",
+     "lesson": "Da algo valioso sin condiciones. La reputación llegará sola.",
+     "life": "Revisa tu presentación y elimina las menciones que solo te benefician a ti.",
+     "crossRef": "Es la reciprocidad bien usada."
+    },
+    {
+     "title": "Divagar",
+     "simple": "Improvisar sin preparar dice «mi tiempo vale más que el tuyo».",
+     "lesson": "Respetar empieza antes.",
+     "life": "Calcula el tiempo total del público: cuarenta personas por quince minutos son diez horas. Prepárate como si las pagaras."
+    },
+    {
+     "title": "Aburrir con el organigrama",
+     "simple": "La estructura de tu institución interesa a quien trabaja en ella.",
+     "lesson": "Habla del problema y de lo que descubriste.",
+     "life": "Cambia «nuestra área tiene cuatro unidades» por «así logramos que nadie espere dos horas»."
+    },
+    {
+     "title": "Buscar aplausos",
+     "simple": "La inspiración fingida produce rechazo.",
+     "lesson": "Se consigue como efecto de un trabajo verdadero.",
+     "life": "Quita la frase que pusiste para que te admiren y cuenta el dato que te cambió a ti."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Da",
+     "text": "No tomes."
+    },
+    {
+     "title": "¿Cuántas horas suman?",
+     "text": "Merécelas."
+    }
+   ],
+   "keyTerms": [
+    "regalo-de-una-idea",
+    "reciprocidad",
+    "autopromocion",
+    "credibilidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El hilo conductor",
+   "lede": "El hilo une todo. Con él puedes decidir qué sale. Sin él tienes una lista de cosas interesantes que nadie recordará.",
+   "centralIdea": "Una charla debe caber en una frase de menos de quince palabras.",
+   "simple": [
+    "Las perlas sin hilo ruedan por el suelo."
+   ],
+   "rules": [
+    {
+     "label": "Prueba del hilo",
+     "text": "Dilo en quince palabras, que sorprenda un poco y que todo lo demás le sirva."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Menos temas, más profundidad",
+     "simple": "Querer cubrir mucho obliga a decir poco de cada cosa.",
+     "lesson": "Recorta la extensión y no la explicación.",
+     "life": "Haz una lista de tus puntos y elimina la mitad. Usa el tiempo ganado en un ejemplo."
+    },
+    {
+     "title": "Pregúntate para quién",
+     "simple": "Imagina a una persona concreta que respetas y que no conoce tu tema.",
+     "lesson": "Hablar a uno alcanza a muchos.",
+     "life": "Escribe su nombre arriba de tu guion."
+    },
+    {
+     "title": "De asunto a idea",
+     "simple": "«La gestión de citas» es un tema. «Un mensaje dos días antes llena más consultas que otra enfermera» es una idea.",
+     "lesson": "La idea afirma algo.",
+     "life": "Completa: «Quiero que se vayan sabiendo que…»."
+    },
+    {
+     "title": "Lista de comprobación",
+     "simple": "¿Me importa? ¿Es nuevo para ellos? ¿Les sirve? ¿Puedo explicarlo en este tiempo? ¿Tengo autoridad para contarlo?",
+     "lesson": "Si falla una, ajusta.",
+     "life": "Pasa tu idea por las cinco preguntas con un colega."
+    },
+    {
+     "title": "Estructura",
+     "simple": "Introducción, por qué importa, concepto principal, aplicación y cierre es un esqueleto que sirve casi siempre.",
+     "lesson": "La forma puede variar si el hilo se ve.",
+     "life": "Pon una frase por cada parte y léelas seguidas. Deben sonar como un pequeño relato."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Quince palabras",
+     "text": "Prueba."
+    },
+    {
+     "title": "Quiero que se vayan sabiendo…",
+     "text": "Complétalo."
+    }
+   ],
+   "keyTerms": [
+    "hilo-conductor",
+    "piramide",
+    "idea-pegajosa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Conectar",
+   "lede": "Mirada, vulnerabilidad medida, humor propio y una historia verdadera abren la puerta. La identidad de grupo y la política pueden cerrarla.",
+   "centralIdea": "Antes de recibir una idea, la gente decide si baja la guardia contigo.",
+   "simple": [
+    "Saluda antes de entrar a la cocina."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Mirar a los ojos",
+     "simple": "Elige cuatro o cinco personas en distintas zonas y háblales.",
+     "lesson": "La conexión es de uno a uno.",
+     "life": "Sube, respira, sonríe a alguien y solo entonces empieza."
+    },
+    {
+     "title": "Mostrarte humano",
+     "simple": "Admitir un miedo o error verdadero acerca.",
+     "lesson": "No cuentes una herida que todavía te rompe; hazlo cuando pueda servirles.",
+     "life": "Pregunta a un amigo si esa confesión ayuda a la idea o pide consuelo."
+    },
+    {
+     "title": "Reír, si es natural",
+     "simple": "El humor crea confianza; un chiste ajeno y torpe la gasta.",
+     "lesson": "Mejor una anécdota tuya con gracia que una broma aprendida.",
+     "life": "Prueba tu frase graciosa con dos personas. Si dudas, quítala."
+    },
+    {
+     "title": "Dejar el ego",
+     "simple": "Presumir de contactos o logros crea distancia.",
+     "lesson": "Que la historia muestre el valor.",
+     "life": "Cambia «cuando dirigí el proyecto premiado» por lo que el equipo hizo."
+    },
+    {
+     "title": "Tribus",
+     "simple": "Un comentario partidista pierde a la mitad antes de empezar.",
+     "lesson": "Entra por un valor compartido.",
+     "life": "Revisa si alguna frase haría que alguien contrario dejara de oír, y busca otra vía."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Uno a uno",
+     "text": "Con los ojos."
+    },
+    {
+     "title": "Humano",
+     "text": "No víctima."
+    }
+   ],
+   "keyTerms": [
+    "conexion-social",
+    "confianza-basada-en-vulnerabilidad",
+    "identidad-social",
+    "simpatia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Contar con sentido",
+   "lede": "Las buenas historias tienen un personaje cercano, tensión, detalle suficiente y un final que resuelve o enseña.",
+   "centralIdea": "Una historia sirve si lleva a alguna parte y el público puede ponerse en el lugar de alguien.",
+   "simple": [
+    "«Se cayó el puente» informa. «Rosa tenía que cruzarlo a las seis» atrapa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Qué necesita",
+     "simple": "Alguien que nos importe, un obstáculo, un cambio y un cierre con significado.",
+     "lesson": "Sin sentido, es solo algo que pasó.",
+     "life": "Toma un caso de trabajo y escribe esas cuatro líneas."
+    },
+    {
+     "title": "Detalle justo",
+     "simple": "Pocos detalles vivos bastan. Demasiados detienen.",
+     "lesson": "Elige uno que se vea.",
+     "life": "Quita fechas y nombres que no se usarán después y deja una imagen."
+    },
+    {
+     "title": "Verdad",
+     "simple": "Adornar destruye la confianza cuando se descubre.",
+     "lesson": "Di si cambiaste algo.",
+     "life": "Pide permiso a las personas reales y oculta datos que las identifiquen."
+    },
+    {
+     "title": "Parábola",
+     "simple": "Un relato puede llevar una idea abstracta. No siempre hace falta explicar la moraleja, pero comprueba que se entendió.",
+     "lesson": "Confía en el público y verifica.",
+     "life": "Cuenta tu historia a alguien y pregunta qué le quedó."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Alguien, obstáculo, cambio",
+     "text": "Y para qué."
+    },
+    {
+     "title": "¿Qué te quedó?",
+     "text": "Pregunta."
+    }
+   ],
+   "keyTerms": [
+    "historias-personales",
+    "idea-pegajosa",
+    "brecha-de-curiosidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Explicar lo difícil",
+   "lede": "Anderson describe cinco pasos: empezar donde está el público, encender la curiosidad, traer los conceptos uno a uno, usar metáforas y dar ejemplos.",
+   "centralIdea": "Explicar bien es poner cada pieza nueva sobre una que ya está firme.",
+   "simple": [
+    "No pones el techo antes que las paredes."
+   ],
+   "rules": [
+    {
+     "label": "Cinco pasos",
+     "text": "Punto de partida, curiosidad, piezas en orden, metáfora, ejemplo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Olvidas que lo aprendiste",
+     "simple": "Lo que sabes te parece obvio.",
+     "lesson": "Pide a un principiante que te detenga.",
+     "life": "Ensaya con alguien de fuera y marca cada momento en que frunza el ceño."
+    },
+    {
+     "title": "Curiosidad antes que respuesta",
+     "simple": "Una pregunta o un hecho extraño crea hueco.",
+     "lesson": "Haz que quieran saber.",
+     "life": "Abre con el dato que a ti te sorprendió y tarda un poco en explicarlo."
+    },
+    {
+     "title": "Decir lo que no es",
+     "simple": "Aclarar el malentendido frecuente evita que construyan mal.",
+     "lesson": "Quita la pieza equivocada.",
+     "life": "Incluye «esto no significa que…» en el punto que más se confunde."
+    },
+    {
+     "title": "Ordenar dependencias",
+     "simple": "Dibuja qué concepto necesita a cuál.",
+     "lesson": "Un salto pierde a todos.",
+     "life": "Escribe tus conceptos en papeles y muévelos hasta que ninguno use algo que venga después."
+    },
+    {
+     "title": "Una razón para el conector",
+     "simple": "«Pero», «porque» y «por eso» muestran cómo encajan las ideas.",
+     "lesson": "Sin ellos hay una lista.",
+     "life": "Marca los enlaces entre tus párrafos y añade el que falte."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Pieza sobre pieza",
+     "text": "Sin saltos."
+    },
+    {
+     "title": "Esto no significa…",
+     "text": "Ayuda mucho."
+    }
+   ],
+   "keyTerms": [
+    "maldicion-del-conocimiento",
+    "brecha-de-curiosidad",
+    "conocimiento-previo",
+    "argumento-por-analogia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Persuadir y mostrar",
+   "lede": "Persuadir es demostrar que la manera actual de ver algo no cuadra y ofrecer otra que explica mejor. Mostrar es otra vía: enseñar algo que asombra y deja imaginar.",
+   "centralIdea": "Para cambiar una idea hay que desmontar con cuidado la que ya estaba.",
+   "simple": [
+    "No puedes poner un sillón nuevo donde no has sacado el viejo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Preparar la intuición",
+     "simple": "Antes de demostrar, usa un ejemplo que haga plausible la conclusión.",
+     "lesson": "Lo creíble abre camino a lo probado.",
+     "life": "Si dirás que menos reuniones producen más, cuenta primero cómo trabaja un cirujano sin interrupciones."
+    },
+    {
+     "title": "Razonar paso a paso",
+     "simple": "«Si esto es cierto, entonces…» y también reducir al absurdo la postura contraria.",
+     "lesson": "La lógica mueve más lento y más hondo.",
+     "life": "Escribe tu argumento en cuatro frases encadenadas y ataca la segunda."
+    },
+    {
+     "title": "Hazlo un misterio",
+     "simple": "Presenta el problema y descarta soluciones hasta que quede la tuya.",
+     "lesson": "El público descubre contigo.",
+     "life": "Cuenta las dos ideas que probaste y fallaron antes de la que funcionó."
+    },
+    {
+     "title": "Enseñar maravillas",
+     "simple": "Una imagen, un invento o un lugar pueden decirlo todo.",
+     "lesson": "No expliques lo que se está viendo.",
+     "life": "Muestra el prototipo funcionando antes de nombrar sus características."
+    },
+    {
+     "title": "Imaginar juntos",
+     "simple": "Pintar un futuro posible y concreto mueve a trabajarlo.",
+     "lesson": "Posible, no fantasía.",
+     "life": "Describe una mañana normal de aquí a tres años si tu propuesta funciona."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Saca lo viejo",
+     "text": "Luego pon lo nuevo."
+    },
+    {
+     "title": "Descarta en público",
+     "text": "Y queda una."
+    }
+   ],
+   "keyTerms": [
+    "cebar-la-intuicion",
+    "argumento",
+    "falacia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Visuales y guion",
+   "lede": "Muchas charlas excelentes no usan ninguna. Si las usas, una idea por pantalla y nada de leer. Decide además si memorizas o hablas con puntos.",
+   "centralIdea": "Una imagen debe añadir algo que las palabras no dan; si no, distrae.",
+   "simple": [
+    "Si leen la pantalla, no te oyen."
+   ],
+   "rules": [
+    {
+     "label": "Una idea por lámina",
+     "text": "Tres láminas sencillas ganan a una llena."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Revelar, explicar, deleitar",
+     "simple": "Son los tres trabajos de una imagen.",
+     "lesson": "Si no cumple ninguno, fuera.",
+     "life": "Pasa cada lámina por esas tres preguntas y borra la que falle."
+    },
+    {
+     "title": "Limpieza",
+     "simple": "Una letra, buen contraste, poco texto y sin viñetas.",
+     "lesson": "La sencillez se nota desde la última fila.",
+     "life": "Mira tus láminas en miniatura; si no se leen, simplifica."
+    },
+    {
+     "title": "Memorizar o no",
+     "simple": "Aprendido a medias suena robot. Aprendido del todo, vuelve la libertad.",
+     "lesson": "Elige y ensaya hasta el final.",
+     "life": "Si memorizas, recita mientras cocinas. Si lo logras, ya es tuyo."
+    },
+    {
+     "title": "Hablar con puntos",
+     "simple": "Da frescura y riesgo de alargarse.",
+     "lesson": "Fija bien la apertura, las transiciones y el cierre.",
+     "life": "Lleva una tarjeta con cinco palabras y el tiempo de cada bloque."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Revela, explica o deleita?",
+     "text": "Si no, fuera."
+    },
+    {
+     "title": "Hasta recitarlo cocinando",
+     "text": "Entonces está."
+    }
+   ],
+   "keyTerms": [
+    "carga-cognitiva",
+    "practica-de-recuperacion",
+    "principio-kiss"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Ensayar, abrir y cerrar",
+   "lede": "Ensayar delante de gente muestra lo que en tu cabeza no se ve. Termina dentro del tiempo: es la forma más barata de respeto.",
+   "centralIdea": "El primer minuto gana la atención y el último decide qué se recuerda.",
+   "simple": [
+    "La foto que guardas del viaje suele ser la última."
+   ],
+   "rules": [
+    {
+     "label": "Tiempo",
+     "text": "Ensaya para usar el noventa por ciento del que te dieron."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Abrir",
+     "simple": "Sorpresa, pregunta, imagen o una pizca de misterio. Nada de agradecimientos largos.",
+     "lesson": "Primero atención, después cortesía.",
+     "life": "Escribe tu primera frase y prueba si alguien pediría la segunda."
+    },
+    {
+     "title": "No lo reveles todo",
+     "simple": "Cuenta hacia dónde van sin gastar el final.",
+     "lesson": "Una duda sostiene el viaje.",
+     "life": "Guarda el dato más fuerte y anuncia que llegará."
+    },
+    {
+     "title": "Cerrar",
+     "simple": "Ampliar la mirada, pedir una acción, hacer un compromiso o volver al inicio.",
+     "lesson": "El final pinta todo lo anterior.",
+     "life": "Evita «bueno, eso es todo». Memoriza las dos últimas frases.",
+     "crossRef": "Es la regla del pico y el final."
+    },
+    {
+     "title": "Ensayo útil",
+     "simple": "Pide respuestas concretas: ¿dónde te perdiste?, ¿qué sobró?, ¿qué recuerdas?",
+     "lesson": "Un «estuvo bien» no ayuda.",
+     "life": "Haz tres ensayos con personas distintas y corrige una cosa en cada uno."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Primera y última",
+     "text": "De memoria."
+    },
+    {
+     "title": "90 %",
+     "text": "Y sobra aire."
+    }
+   ],
+   "keyTerms": [
+    "regla-del-pico-y-el-final",
+    "brecha-de-curiosidad",
+    "retroalimentacion",
+    "hilo-conductor"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "En el escenario",
+   "lede": "Una charla escrita se leería más rápido. Lo que añade una persona presente es entusiasmo, énfasis y confianza. Eso se practica.",
+   "centralIdea": "La voz, el cuerpo y la calma dan al público lo que el texto no puede.",
+   "simple": [
+    "La misma canción, tarareada o cantada con ganas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Voz viva",
+     "simple": "Cambia ritmo, volumen y pausas según el sentido.",
+     "lesson": "El tono uniforme duerme.",
+     "life": "En tu guion subraya una palabra por frase, marca dónde parar y dónde ir más despacio."
+    },
+    {
+     "title": "Velocidad",
+     "simple": "Habla a ritmo de conversación. Despacio en lo nuevo, ligero en lo fácil.",
+     "lesson": "No declames.",
+     "life": "Imagina que lo cuentas en la mesa a amigos que hace tiempo no ves."
+    },
+    {
+     "title": "Nervios a favor",
+     "simple": "Respira hondo, bebe agua, muévete antes y busca caras amables.",
+     "lesson": "Decir «estoy algo nervioso» suele ganar apoyo.",
+     "life": "Prepara un plan por si te quedas en blanco: beber agua y mirar la tarjeta."
+    },
+    {
+     "title": "Ropa, atril y luces",
+     "simple": "Lo cómodo y adecuado al sitio. Acércate; un atril separa.",
+     "lesson": "Que nada te preocupe.",
+     "life": "Visita el lugar antes, prueba el sonido y camina por el escenario."
+    },
+    {
+     "title": "Preguntas y grabación",
+     "simple": "Repite la pregunta, contesta corto y admite lo que no sabes.",
+     "lesson": "La charla puede servir a quien no estuvo.",
+     "life": "Graba tus presentaciones y mira solo una cosa cada vez."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Como en la mesa",
+     "text": "Con amigos."
+    },
+    {
+     "title": "Agua y pausa",
+     "text": "Si te pierdes."
+    }
+   ],
+   "keyTerms": [
+    "decoro",
+    "senales-no-verbales",
+    "inteligencia-emocional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Por qué vale la pena",
+   "lede": "El conocimiento está cada vez más conectado, y hace falta gente que lo cuente a quien está fuera de su especialidad. Hablar también te obliga a entender.",
+   "centralIdea": "Saber explicar lo que sabes multiplica lo que sabes.",
+   "simple": [
+    "Una vela enciende otra y no se apaga."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Aprender para explicar",
+     "simple": "Preparar una charla descubre huecos propios.",
+     "lesson": "Enseñar es una prueba.",
+     "life": "Elige un libro de esta guía y explícalo en cinco minutos a tu familia.",
+     "crossRef": "Es la elaboración de Make It Stick."
+    },
+    {
+     "title": "Unir campos",
+     "simple": "Las mejores ideas suelen nacer entre dos especialidades.",
+     "lesson": "Lleva algo de un lado a otro.",
+     "life": "Invita a alguien de otra profesión a contar cómo resuelve un problema parecido al tuyo."
+    },
+    {
+     "title": "Practicar poco y seguido",
+     "simple": "Un grupo pequeño que se escucha mejora rápido.",
+     "lesson": "No esperes el gran escenario.",
+     "life": "Organiza una vez al mes dos charlas de seis minutos con una única idea."
+    },
+    {
+     "title": "Actitud generosa",
+     "simple": "Da más de lo que pides y el miedo baja, porque dejas de ser el centro.",
+     "lesson": "El público es a quien ayudas.",
+     "life": "Antes de empezar, piensa en una persona de la sala a la que esto le servirá."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Da voz a los demás",
+     "text": "Haz que presente quien hizo el trabajo. Ayúdale a encontrar su hilo y ensaya con esa persona."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Explícalo",
+     "text": "Y lo sabrás."
+    },
+    {
+     "title": "¿A quién ayuda?",
+     "text": "Piensa en esa persona."
+    }
+   ],
+   "keyTerms": [
+    "elaboracion",
+    "generacion",
+    "regalo-de-una-idea",
+    "hilo-conductor"
+   ],
+   "exercises": []
+  }
+ ]
+}

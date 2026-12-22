@@ -1,0 +1,686 @@
+{
+ "slug": "the-laws-of-human-nature",
+ "title": "The Laws of Human Nature",
+ "titleEs": "Las leyes de la naturaleza humana",
+ "author": "Robert Greene",
+ "year": 2018,
+ "level": 4,
+ "order": 57,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Greene escribe como ensayista: muchas ideas son interpretaciones y no resultados científicos.",
+ "intro": "Greene describe fuerzas que mueven a las personas (emoción, vanidad, envidia, grupo, muerte) y pide mirarlas primero en uno mismo. Esta guía junta sus dieciocho leyes en doce capítulos.",
+ "whyItMatters": "Muchos conflictos sorprenden porque creemos que los demás actúan por lo que dicen. Aprender a leer patrones te hace menos manipulable y, si eres honesto, también más comprensivo.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Dominar la emoción",
+   "lede": "La razón no es ausencia de emoción. Es notar la emoción, buscar de dónde viene y no decidir hasta que baje.",
+   "centralIdea": "Creemos razonar y después descubrimos que solo justificamos lo que sentíamos.",
+   "simple": [
+    "El caballo es fuerte. El jinete debe saber hacia dónde tira."
+   ],
+   "rules": [
+    {
+     "label": "Primera ley",
+     "text": "Aumenta el tiempo entre lo que sientes y lo que haces."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Sesgos cotidianos",
+     "simple": "Buscamos lo que confirma, creemos en apariencias, seguimos al grupo y culpamos a otros.",
+     "lesson": "Reconocerlos no los borra; permite poner frenos.",
+     "life": "Elige el que más te atrapa y escribe una pregunta fija para cuando aparezca.",
+     "crossRef": "Se estudian con pruebas en Thinking, Fast and Slow."
+    },
+    {
+     "title": "Detonantes",
+     "simple": "Viejas heridas, presión, multitudes y personas muy intensas encienden reacciones exageradas.",
+     "lesson": "Si la reacción es mayor que el hecho, algo antiguo participa.",
+     "life": "Lleva una semana de notas: qué pasó, qué sentiste del uno al diez y qué te recordó."
+    },
+    {
+     "title": "Aumentar la pausa",
+     "simple": "Dormir, caminar o escribir devuelven perspectiva.",
+     "lesson": "Lo urgente casi siempre aguanta una noche.",
+     "life": "No respondas mensajes que te enojen antes de una hora."
+    },
+    {
+     "title": "Aceptar a la gente como es",
+     "simple": "Enfurecerse porque alguien no cambia gasta energía.",
+     "lesson": "Míralo como un hecho y decide tu parte.",
+     "life": "Escribe cómo actúa esa persona casi siempre y planea contando con ello."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Siento o pienso?",
+     "text": "Pregunta antes."
+    },
+    {
+     "title": "Una hora",
+     "text": "Y luego respondo."
+    }
+   ],
+   "keyTerms": [
+    "sistema-1-y-sistema-2",
+    "razonamiento-motivado",
+    "sesgo-de-confirmacion",
+    "inteligencia-emocional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Del amor propio a la empatía",
+   "lede": "En un extremo está quien solo se ve a sí mismo. En el otro, quien se absorbe en entender a los demás. Todos nos movemos en esa línea.",
+   "centralIdea": "Todos necesitamos atención; madurar es dirigir parte de ella hacia fuera.",
+   "simple": [
+    "Una lámpara puede alumbrar tu cara o el camino."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Reconocer el extremo",
+     "simple": "Quien convierte todo en asunto suyo, no soporta críticas y usa a la gente como extensión propia agota a los demás.",
+     "lesson": "Un rasgo aislado no es diagnóstico; mira el patrón.",
+     "life": "Con alguien así, pide acuerdos por escrito, no busques su aprobación y toma distancia si puedes."
+    },
+    {
+     "title": "Empatía como actitud",
+     "simple": "Empieza admitiendo que no conoces al otro.",
+     "lesson": "La curiosidad va antes que la opinión.",
+     "life": "En una charla, suelta tu interpretación tres veces y pregunta."
+    },
+    {
+     "title": "Empatía que siente y que analiza",
+     "simple": "Una capta el ánimo; la otra reúne datos sobre su historia y valores.",
+     "lesson": "Juntas aciertan más.",
+     "life": "Pregunta por los inicios de la persona en su oficio. Ayuda a entender sus miedos."
+    },
+    {
+     "title": "Comprobar",
+     "simple": "Creer que lees mentes es otra forma de vanidad.",
+     "lesson": "Confirma lo que supones.",
+     "life": "Di «me da la impresión de que esto te preocupa; ¿es así?»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Ilumina hacia fuera",
+     "text": "Un rato cada día."
+    },
+    {
+     "title": "No leo mentes",
+     "text": "Pregunto."
+    }
+   ],
+   "keyTerms": [
+    "narcisismo-funcional",
+    "empatia-tactica",
+    "bucle-de-comprension",
+    "consideracion-positiva-incondicional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Ver detrás de la máscara",
+   "lede": "Todos representamos un papel, y eso es normal. La tarea es observar sin volverse paranoico.",
+   "centralIdea": "Las palabras se controlan; el cuerpo y las rutinas, menos.",
+   "simple": [
+    "Dice «estoy bien» con la puerta cerrada de un golpe."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Línea base",
+     "simple": "Una señal solo significa algo comparada con lo habitual en esa persona.",
+     "lesson": "Primero aprende cómo es en calma.",
+     "life": "Observa a un colega en varios días normales antes de interpretar un gesto."
+    },
+    {
+     "title": "Señales mezcladas",
+     "simple": "Halago con tono frío o sonrisa que no llega a los ojos sugieren reserva.",
+     "lesson": "Mira conjuntos y no un gesto aislado.",
+     "life": "Si algo no encaja, no acuses: haz otra pregunta y vuelve a observar."
+    },
+    {
+     "title": "Cuidado con acertar demasiado",
+     "simple": "Detectar mentiras por la cara es mucho más difícil de lo que se cree.",
+     "lesson": "El nervioso puede ser sincero y el tranquilo, mentir.",
+     "life": "Para temas serios pide datos y documentos, no impresiones.",
+     "crossRef": "Es la ilusión de validez de Kahneman."
+    },
+    {
+     "title": "Tu propia imagen",
+     "simple": "También tú comunicas. Elegir cómo te presentas no es mentir si concuerda con lo que eres.",
+     "lesson": "Adapta el tono al lugar.",
+     "life": "Pide a alguien de confianza que te diga qué transmite tu cara en reuniones."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Compara con su normal",
+     "text": "No con tu idea."
+    },
+    {
+     "title": "Gesto no es prueba",
+     "text": "Busca datos."
+    }
+   ],
+   "keyTerms": [
+    "senales-no-verbales",
+    "senal",
+    "ilusion-de-validez",
+    "efecto-halo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "El carácter se repite",
+   "lede": "El carácter se forma temprano y deja surcos. La gente puede cambiar, pero bajo presión vuelve a lo conocido.",
+   "centralIdea": "Mira lo que alguien hizo varias veces, no lo que promete una vez.",
+   "simple": [
+    "Quien llega tarde tres veces te está diciendo su hora."
+   ],
+   "rules": [
+    {
+     "label": "Regla de lectura",
+     "text": "La conducta pasada, bajo tensión y con poder, predice más que el encanto."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Fuerza de carácter",
+     "simple": "Se nota al recibir críticas, cumplir en lo pequeño y resistir la adversidad.",
+     "lesson": "El talento sin esto sale caro.",
+     "life": "Al contratar, pregunta por un fracaso y llama a quien trabajó con esa persona en un momento difícil."
+    },
+    {
+     "title": "Señales de advertencia",
+     "simple": "Perfeccionismo que controla todo, drama constante, promesas grandes sin entrega o rebeldía contra cualquier norma.",
+     "lesson": "Son pistas y no etiquetas.",
+     "life": "Antes de asociarte, haz juntos un proyecto pequeño de un mes."
+    },
+    {
+     "title": "Tu patrón",
+     "simple": "Repites errores parecidos con personas distintas.",
+     "lesson": "El factor común merece revisión.",
+     "life": "Escribe tus tres peores decisiones laborales y busca qué tienen en común."
+    },
+    {
+     "title": "Convertir el defecto",
+     "simple": "La terquedad puede ser constancia y la sensibilidad, atención.",
+     "lesson": "Úsalo donde sirva.",
+     "life": "Elige una tarea donde tu rasgo incómodo sea ventaja."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tres veces",
+     "text": "Es un patrón."
+    },
+    {
+     "title": "Un mes de prueba",
+     "text": "Antes de unirte."
+    }
+   ],
+   "keyTerms": [
+    "tipo-de-jugador",
+    "reputacion",
+    "tasa-base",
+    "prueba-pequena"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Deseo y visión corta",
+   "lede": "Dos leyes se unen aquí: lo lejano parece mejor, y lo inmediato parece más grave. Ambas nos sacan del camino.",
+   "centralIdea": "Queremos lo que no tenemos y reaccionamos a lo que tenemos encima.",
+   "simple": [
+    "El dulce de la otra mesa siempre se ve más grande."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El objeto lejano",
+     "simple": "Misterio, escasez y lo prohibido encienden el deseo.",
+     "lesson": "Al conseguirlo, la imaginación salta a otra cosa.",
+     "life": "Antes de una compra grande, espera un mes y escribe si aún la quieres y para qué.",
+     "crossRef": "Es la escasez de Influence."
+    },
+    {
+     "title": "Uso honesto",
+     "simple": "Dejar algo por descubrir despierta interés; inventar rareza engaña.",
+     "lesson": "Muestra un avance y cumple.",
+     "life": "En tu presentación enseña el problema y una parte de la solución antes del detalle."
+    },
+    {
+     "title": "Perspectiva larga",
+     "simple": "Quien solo ve el día confunde ruido con señal.",
+     "lesson": "Pregunta qué consecuencias tendrá la consecuencia.",
+     "life": "Ante una crisis, escribe cómo se verá en un mes, un año y cinco."
+    },
+    {
+     "title": "Trampas del corto plazo",
+     "simple": "Consecuencias no previstas, guerra por orgullo, fiebre por la noticia y perderse en detalles.",
+     "lesson": "Aléjate cuando todos corran.",
+     "life": "Revisa tu meta anual cada viernes antes de planear la semana siguiente."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Espera un mes",
+     "text": "¿Todavía?"
+    },
+    {
+     "title": "¿Y después?",
+     "text": "Dos veces."
+    }
+   ],
+   "keyTerms": [
+    "escasez",
+    "efectos-de-segundo-orden",
+    "diez-diez-diez",
+    "arrepentimiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Bajar las defensas",
+   "lede": "Cada quien quiere verse autónomo, inteligente y bueno. Contradecir eso levanta el muro.",
+   "centralIdea": "La gente se abre cuando confirmas la buena opinión que tiene de sí misma.",
+   "simple": [
+    "Nadie abre la puerta a quien la patea."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres creencias",
+     "simple": "«Decido yo», «soy inteligente» y «soy buena persona».",
+     "lesson": "Respétalas y te escuchan.",
+     "life": "Formula tu petición de modo que elegir libremente, saber del tema y ser justo queden intactos."
+    },
+    {
+     "title": "Escucha y pide consejo",
+     "simple": "Pedir ayuda real honra al otro.",
+     "lesson": "Agradece y usa lo que te den.",
+     "life": "Pide a quien se te opone que te señale el mayor riesgo de tu propuesta.",
+     "crossRef": "Coincide con Carnegie."
+    },
+    {
+     "title": "Transmitir calma",
+     "simple": "El ánimo se contagia.",
+     "lesson": "Llega como quieres que esté el otro.",
+     "life": "Antes de una charla tensa respira despacio dos minutos y baja la voz."
+    },
+    {
+     "title": "Tu propia rigidez",
+     "simple": "Tus defensas también te cierran.",
+     "lesson": "Cambiar de idea con razones es fuerza.",
+     "life": "Cada mes escribe una opinión que hayas modificado. Si no hay ninguna, busca críticas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Libre, listo, bueno",
+     "text": "No lo contradigas."
+    },
+    {
+     "title": "Pide consejo",
+     "text": "Y úsalo."
+    }
+   ],
+   "keyTerms": [
+    "deseo-de-importancia",
+    "reactancia-psicologica",
+    "sincronizacion-neural",
+    "mente-activamente-abierta"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Actitud y sombra",
+   "lede": "Quien espera hostilidad la provoca. Quien presume de no sentir envidia ni enojo suele mostrarlos sin saberlo.",
+   "centralIdea": "Tu actitud fabrica parte de lo que te ocurre, y lo que niegas de ti sale por la ventana.",
+   "simple": [
+    "Escondes la pelota bajo el agua y te salta a la cara."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Actitud que cierra",
+     "simple": "Ansiosa, hostil, evasiva, deprimida o resentida: cada una filtra el mundo.",
+     "lesson": "El filtro se confunde con la realidad.",
+     "life": "Durante tres días cuenta cuántas veces supusiste mala intención sin comprobarla."
+    },
+    {
+     "title": "Actitud que abre",
+     "simple": "Tomar la adversidad como información cambia lo que intentas.",
+     "lesson": "No se trata de pensar bonito, sino de actuar.",
+     "life": "Ante un rechazo, escribe una cosa que puedas probar distinta en siete días.",
+     "crossRef": "Es la mentalidad de crecimiento."
+    },
+    {
+     "title": "Reconocer la sombra",
+     "simple": "Mira lo que te irrita sin medida en otros, tus bromas hirientes y tus estallidos.",
+     "lesson": "Suele señalar algo tuyo.",
+     "life": "Pregunta a una persona cercana qué defecto tuyo cree que no ves. Solo agradece."
+    },
+    {
+     "title": "Integrarla",
+     "simple": "Admitir ambición o enojo permite usarlos con medida.",
+     "lesson": "Lo reconocido se gobierna.",
+     "life": "Convierte un enojo reciente en una petición clara a la persona correcta."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Mi filtro o el hecho?",
+     "text": "Revisa."
+    },
+    {
+     "title": "Lo que me irrita",
+     "text": "Me habla de mí."
+    }
+   ],
+   "keyTerms": [
+    "sombra-personal",
+    "profecia-autocumplida",
+    "mentalidad-de-crecimiento",
+    "auditoria-de-acusaciones"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Envidia y grandeza",
+   "lede": "La envidia casi nunca se confiesa. El aire de grandeza aparece después de un éxito, cuando olvidamos la suerte y la ayuda.",
+   "centralIdea": "La envidia se esconde y la grandeza se disfraza; ambas nacen de compararse.",
+   "simple": [
+    "Subes un escalón y crees que mides más."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Señales de envidia",
+     "simple": "Elogio que pincha, alegría ante tu tropiezo o críticas a tu espalda.",
+     "lesson": "No la supongas en toda crítica, porque te quedarías sin quien te corrija.",
+     "life": "Cuando tengas un logro, comparte el crédito y cuenta también lo que costó."
+    },
+    {
+     "title": "La tuya",
+     "simple": "Compararte con el de arriba duele y enseña qué deseas.",
+     "lesson": "Conviértela en meta o en admiración.",
+     "life": "Escribe a quién envidias y qué parte exacta quieres. Da un paso hacia eso esta semana."
+    },
+    {
+     "title": "Grandeza",
+     "simple": "Tras ganar, se ignoran consejos y límites.",
+     "lesson": "El éxito infla el juicio.",
+     "life": "Después de un triunfo anota qué parte fue suerte, qué parte otros y qué parte tú.",
+     "crossRef": "Lo desarrolla Fooled by Randomness."
+    },
+    {
+     "title": "Grandeza práctica",
+     "simple": "La ambición sirve atada a tareas concretas y crítica sincera.",
+     "lesson": "Un reto apenas por encima de tu nivel.",
+     "life": "Pide a dos personas que revisen tu plan más ambicioso buscando fallas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Comparte el crédito",
+     "text": "Y el costo."
+    },
+    {
+     "title": "Gané",
+     "text": "¿Cuánto fue suerte?"
+    }
+   ],
+   "keyTerms": [
+    "exceso-de-confianza",
+    "preferencias-relativas",
+    "resultadismo",
+    "autopromocion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Propósito y rigidez de papeles",
+   "lede": "Greene llama vocación a lo que ya te atraía temprano y pide además no quedar preso de ideas estrechas sobre cómo debe ser un hombre o una mujer.",
+   "centralIdea": "Una dirección propia ordena la energía; un papel copiado la gasta.",
+   "simple": [
+    "Un río con cauce llega. Un charco se seca."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Buscar la inclinación",
+     "simple": "Mira qué te absorbía de niño, qué te cuesta poco y qué te da rabia ver mal hecho.",
+     "lesson": "Son pistas y no destino.",
+     "life": "Haz una lista de diez actividades que te hacen olvidar la hora y busca la parte común."
+    },
+    {
+     "title": "Construirla",
+     "simple": "El interés crece con habilidad.",
+     "lesson": "No esperes una revelación.",
+     "life": "Dedica cuatro horas semanales durante tres meses a una sola dirección y evalúa.",
+     "crossRef": "Peak explica la práctica que sostiene ese camino."
+    },
+    {
+     "title": "Falsos propósitos",
+     "simple": "Placer, causas ciegas, dinero o fama como único fin dejan vacío.",
+     "lesson": "Pregunta si lo harías sin público.",
+     "life": "Revisa una meta actual y escribe qué quedaría si nadie se enterara."
+    },
+    {
+     "title": "Ampliar tu manera",
+     "simple": "Rasgos llamados masculinos o femeninos son capacidades de todos: firmeza y cuidado, análisis y sensibilidad.",
+     "lesson": "Desarrolla el lado que menos usas.",
+     "life": "Si siempre propones, practica preguntar. Si siempre cedes, practica pedir."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Lo haría sin público?",
+     "text": "Entonces va en serio."
+    },
+    {
+     "title": "Usa el otro lado",
+     "text": "También es tuyo."
+    }
+   ],
+   "keyTerms": [
+    "motivacion-intrinseca",
+    "enfoque",
+    "mentalidad-de-crecimiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "La presión del grupo",
+   "lede": "El grupo da fuerza y también pide conformidad. Conviene poder participar sin perder el juicio.",
+   "centralIdea": "En grupo sentimos, pensamos y actuamos distinto, y creemos que seguimos siendo los mismos.",
+   "simple": [
+    "Todos aplauden y tus manos ya están aplaudiendo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Imitar",
+     "simple": "Adoptamos opiniones para pertenecer y luego las llamamos nuestras.",
+     "lesson": "Pregúntate dónde nació tu idea.",
+     "life": "Antes de una reunión escribe tu opinión. Compárala al salir.",
+     "crossRef": "Es la influencia social y el pensamiento de grupo."
+    },
+    {
+     "title": "Tribus",
+     "simple": "Dividir el mundo en nosotros y ellos simplifica y ciega.",
+     "lesson": "Busca lo bueno del otro bando y lo malo del propio.",
+     "life": "Nombra un acierto real del área con la que siempre chocan."
+    },
+    {
+     "title": "Corte alrededor del poder",
+     "simple": "Quien manda recibe noticias filtradas.",
+     "lesson": "Cuanto más subes, menos te dicen.",
+     "life": "Establece un canal donde contar malas noticias sea seguro y agradécelas."
+    },
+    {
+     "title": "Grupo sano",
+     "simple": "Propósito claro, verdad permitida y tareas reales.",
+     "lesson": "La unidad útil resiste el desacuerdo.",
+     "life": "Pide que cada persona escriba su postura antes de discutir.",
+     "crossRef": "Se parece a la seguridad psicológica de The Culture Code."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Escríbelo antes",
+     "text": "De entrar al grupo."
+    },
+    {
+     "title": "Agradece la mala noticia",
+     "text": "O no volverá."
+    }
+   ],
+   "keyTerms": [
+    "influencia-social",
+    "pensamiento-de-grupo",
+    "identidad-social",
+    "seguridad-psicologica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Autoridad y agresión",
+   "lede": "También hay agresión en todos, abierta o escondida. Negarla te deja sin defensa y sin energía.",
+   "centralIdea": "La gente quiere guía y a la vez duda de quien guía; la autoridad se gana cada día.",
+   "simple": [
+    "El capitán que rema es más fácil de seguir."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Autoridad ganada",
+     "simple": "Se construye con visión, ejemplo, justicia y resultados.",
+     "lesson": "El cargo abre la puerta y la conducta la mantiene.",
+     "life": "Cumple esta semana la norma que más exiges y hazlo donde se vea sin anunciarlo."
+    },
+    {
+     "title": "Agresión pasiva",
+     "simple": "Olvidos convenientes, silencios, víctimas perpetuas y dudas sembradas.",
+     "lesson": "Responde al hecho sin entrar al drama.",
+     "life": "«Quedamos en el lunes y no llegó. ¿Qué pasó y cuál es la nueva fecha?»."
+    },
+    {
+     "title": "Agresor abierto",
+     "simple": "Busca que reacciones por miedo o ira.",
+     "lesson": "Mantén la calma, documenta y busca aliados.",
+     "life": "Escribe fechas y hechos, y no lo enfrentes a solas si hay riesgo. En maltrato grave busca protección y ayuda formal."
+    },
+    {
+     "title": "Tu energía",
+     "simple": "El enojo puede sostener una causa justa y persistente.",
+     "lesson": "Dirígelo a la tarea.",
+     "life": "Convierte una injusticia que te indigne en un plan de tres pasos legales y concretos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Tu influencia pesa el doble",
+     "text": "Lo que para ti es un comentario, para tu equipo es una orden. Aclara cuándo piensas en voz alta y cuándo decides."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cargo abre",
+     "text": "Conducta mantiene."
+    },
+    {
+     "title": "Hecho y fecha",
+     "text": "Sin drama."
+    }
+   ],
+   "keyTerms": [
+    "autoridad",
+    "poder",
+    "rendicion-de-cuentas",
+    "costos-del-poder"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Tu generación y tu final",
+   "lede": "Cada generación reacciona contra la anterior y cree inventar el mundo. Y casi todos evitamos pensar en la muerte, que es lo que da urgencia y ternura a la vida.",
+   "centralIdea": "Recordar que eres de una época y que tu tiempo termina aclara lo que importa.",
+   "simple": [
+    "El helado sabe mejor porque se acaba."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Mirar tu generación",
+     "simple": "Compartes miedos y gustos con quienes crecieron contigo.",
+     "lesson": "Lo que parece natural es de tu tiempo.",
+     "life": "Conversa con alguien veinte años mayor y otra persona veinte años menor sobre qué consideran éxito."
+    },
+    {
+     "title": "Usar el momento",
+     "simple": "Las ideas llegan cuando la época está lista.",
+     "lesson": "Observa qué cansa a los más jóvenes.",
+     "life": "Anota tres costumbres de tu organización que nadie sabría justificar hoy."
+    },
+    {
+     "title": "Meditar sobre el final",
+     "simple": "Imaginar que queda poco tiempo ordena prioridades y perdona pequeñeces.",
+     "lesson": "No es tristeza, es medida.",
+     "life": "Escribe a quién llamarías hoy si supieras que es tu último mes. Llama a una de esas personas. Si estos pensamientos te pesan demasiado, háblalo con alguien de confianza o un profesional."
+    },
+    {
+     "title": "Igualdad ante lo mismo",
+     "simple": "Todos los que ves morirán.",
+     "lesson": "Eso vuelve más fácil la compasión.",
+     "life": "Úsalo la próxima vez que alguien te saque de quicio en una fila."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Soy de mi época",
+     "text": "Pregunta a otra."
+    },
+    {
+     "title": "Se acaba",
+     "text": "Elige bien."
+    }
+   ],
+   "keyTerms": [
+    "identidad-social",
+    "sesgo-del-statu-quo",
+    "arrepentimiento",
+    "diez-diez-diez"
+   ],
+   "exercises": []
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "slug": "the-book-of-why",
+ "title": "The Book of Why",
+ "titleEs": "El libro del porqué",
+ "author": "Judea Pearl y Dana Mackenzie",
+ "year": 2018,
+ "level": 14,
+ "order": 85,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Durante un siglo la estadística evitó hablar de causas. Pearl ofrece un lenguaje para hacerlo: diagramas con flechas, una escalera de tres peldaños y reglas para saber cuándo los datos pueden contestar «¿qué pasaría si…?».",
+ "whyItMatters": "Las decisiones dependen de causas y no de coincidencias. Dibujar lo que crees que causa qué evita controlar lo que no debes y muestra qué te falta por medir.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "La escalera",
+   "lede": "En el primero se observan regularidades. En el segundo se cambia algo. En el tercero se piensa en lo que habría pasado. Subir exige conocimiento sobre causas, no más datos.",
+   "centralIdea": "Ver, hacer e imaginar son tres preguntas distintas, y los datos del peldaño de abajo no contestan solos las de arriba.",
+   "simple": [
+    "El gallo canta y sale el sol. Calla al gallo. ¿Sale el sol?"
+   ],
+   "rules": [
+    {
+     "label": "Tres peldaños",
+     "text": "Ver: ¿qué me dice X sobre Y? Hacer: ¿qué ocurre con Y si hago X? Imaginar: ¿fue X lo que causó Y?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ver",
+     "simple": "«Los clientes que compran pasta dental, ¿compran hilo?» Basta observar. Sirve para predecir mientras nada cambie.",
+     "lesson": "Predecir no es saber intervenir.",
+     "life": "Clasifica tres informes de tu área: ¿ven, hacen o imaginan?"
+    },
+    {
+     "title": "Hacer",
+     "simple": "«Si doblo el precio, ¿cuánto venderé?» Los datos de días con precio alto no contestan: ese precio subió por algún motivo.",
+     "lesson": "Imponer rompe la relación con las causas de antes.",
+     "life": "Antes de decidir, pregunta por qué variaba ese factor en el pasado."
+    },
+    {
+     "title": "Imaginar",
+     "simple": "«¿Se habría curado sin la medicina?» Nadie puede observarlo en la misma persona.",
+     "lesson": "La culpa, el mérito y el aprendizaje viven aquí.",
+     "life": "Tras un éxito escribe qué crees que habría pasado sin tu intervención y con qué fundamento."
+    },
+    {
+     "title": "Máquinas",
+     "simple": "Muchos sistemas aprenden asociaciones con enorme habilidad y, sin un modelo de causas, se quedan en el primer peldaño, según Pearl.",
+     "lesson": "Pregunta qué clase de respuesta te dan.",
+     "life": "Pide a una herramienta de predicción qué ocurriría al cambiar una regla y revisa con qué base contesta."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Ver, hacer, imaginar",
+     "text": "¿Cuál preguntas?"
+    },
+    {
+     "title": "Calla al gallo",
+     "text": "Y mira."
+    }
+   ],
+   "keyTerms": [
+    "escalera-de-la-causalidad",
+    "correlacion-y-causa",
+    "contrafactual",
+    "operador-hacer"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Por qué se olvidaron las causas",
+   "lede": "La regresión a la media mostró que un patrón puede existir sin causa particular. De ahí se pasó a decir que la causa era un concepto vago. Algunos, como Sewall Wright, dibujaron flechas y fueron ignorados.",
+   "centralIdea": "La correlación desplazó a la causa porque se podía calcular; el precio fue no poder preguntar por qué.",
+   "simple": [
+    "Perdiste la llave en lo oscuro y buscas bajo el farol porque ahí hay luz."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Herencia y regresión",
+     "simple": "Padres muy altos tienen hijos altos, algo menos. Hijos muy altos tienen padres algo menos altos. No hay fuerza que empuje al centro en los dos sentidos: es azar más parecido.",
+     "lesson": "No inventes causa para un efecto estadístico.",
+     "life": "Busca un «efecto» de tu área que pueda ser solo vuelta a lo normal."
+    },
+    {
+     "title": "Datos sin teoría",
+     "simple": "Resumir no es explicar.",
+     "lesson": "Las suposiciones causales vienen de lo que sabes del mundo.",
+     "life": "Escribe qué crees que causa el ausentismo antes de abrir la hoja."
+    },
+    {
+     "title": "Flechas",
+     "simple": "Un diagrama declara tus creencias y permite que otro las discuta.",
+     "lesson": "La subjetividad a la vista es mejor que escondida.",
+     "life": "Pide a dos colegas que dibujen por separado las causas del mismo problema y compárenlas."
+    },
+    {
+     "title": "Sin fórmula para «porque»",
+     "simple": "El signo igual no dice qué lado produce el otro: el barómetro y la presión están en la misma ecuación.",
+     "lesson": "La flecha añade lo que falta.",
+     "life": "Dibuja la flecha entre termómetro y calor y explica por qué no va al revés."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Flecha",
+     "text": "No signo igual."
+    },
+    {
+     "title": "¿Bajo el farol?",
+     "text": "Busca donde se perdió."
+    }
+   ],
+   "keyTerms": [
+    "regresion-a-la-media",
+    "diagrama-causal",
+    "correlacion-y-causa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Tres piezas de todo diagrama",
+   "lede": "Una cadena transmite, un tenedor crea parecido por una causa común y un colisionador no deja pasar nada hasta que lo tocas.",
+   "centralIdea": "Cadena, tenedor y colisionador: con esas tres formas se entiende cualquier red de causas.",
+   "simple": [
+    "Ficha que tumba a otra. Una mano que tumba a dos. Dos manos sobre una ficha."
+   ],
+   "rules": [
+    {
+     "label": "Las tres",
+     "text": "Cadena A→B→C: fijar B corta. Tenedor A←B→C: fijar B corta. Colisionador A→B←C: fijar B abre."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cadena",
+     "simple": "Fuego, humo, alarma. Si ya sabes que hay humo, el fuego no añade nada sobre la alarma.",
+     "lesson": "Controlar el intermedio borra el efecto.",
+     "life": "Encuentra el intermediario entre capacitación y menos errores."
+    },
+    {
+     "title": "Tenedor",
+     "simple": "Edad causa talla de zapato y nivel de lectura. Entre niños de la misma edad, zapato y lectura no se relacionan.",
+     "lesson": "Causa común: compara dentro de ella.",
+     "life": "Busca la causa compartida entre «usa la aplicación» y «está satisfecho»."
+    },
+    {
+     "title": "Colisionador",
+     "simple": "Talento y belleza ayudan a ser famoso. Entre famosos, quien no es guapo suele tener talento. En la población no hay relación.",
+     "lesson": "Seleccionar crea relaciones falsas.",
+     "life": "Pregunta en cada estudio cómo entraron las personas en la muestra."
+    },
+    {
+     "title": "Efecto de los padres de un colisionador",
+     "simple": "También se abre al fijar algo que venga después de él.",
+     "lesson": "Un filtro posterior también selecciona.",
+     "life": "Si solo encuestas a clientes que se quedaron, revisa qué dos causas los retienen."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cadena, tenedor, choque",
+     "text": "Tres."
+    },
+    {
+     "title": "Fijar el choque",
+     "text": "Abre."
+    }
+   ],
+   "keyTerms": [
+    "diagrama-causal",
+    "colisionador",
+    "mediador",
+    "variable-de-confusion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Bayes y las redes",
+   "lede": "Bayes ya invertía una sola flecha. Las redes bayesianas unen muchas y reparten la información por el dibujo. Son útiles y todavía no bastan para intervenir.",
+   "centralIdea": "Una red de causas permite razonar de efecto a causa con números.",
+   "simple": [
+    "Césped mojado. ¿Lluvia o regador? El camino mojado lo aclara."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Hacia atrás",
+     "simple": "Del síntoma a la enfermedad hace falta saber cuán común es y cuánto la produce.",
+     "lesson": "Los dos números.",
+     "life": "Repite el cálculo de una prueba positiva con tu propia estimación de casos."
+    },
+    {
+     "title": "Explicar y descartar",
+     "simple": "Dos causas independientes compiten al ver el efecto: si sabes que llovió, el regador pierde sospecha.",
+     "lesson": "Es el colisionador en acción.",
+     "life": "Ante un fallo con causa encontrada, no dejes de comprobar si había otra."
+    },
+    {
+     "title": "Mensajes locales",
+     "simple": "Cada nodo solo habla con sus vecinos y la creencia se ajusta en toda la red.",
+     "lesson": "Lo complejo se arma con pasos simples.",
+     "life": "Dibuja una red de cinco nodos de un problema frecuente."
+    },
+    {
+     "title": "Falta una pieza",
+     "simple": "La misma red de probabilidades puede salir de flechas distintas.",
+     "lesson": "Los datos solos no eligen la dirección.",
+     "life": "Intercambia dos flechas y pregunta qué experimento distinguiría ambos dibujos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué más lo causa?",
+     "text": "Compite."
+    },
+    {
+     "title": "Misma cifra",
+     "text": "Otra flecha."
+    }
+   ],
+   "keyTerms": [
+    "regla-de-bayes",
+    "actualizacion-bayesiana",
+    "diagrama-causal"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Qué controlar y qué no",
+   "lede": "Confundir viene de caminos que entran por detrás de la causa. Ciérralos y lo que queda es el efecto. Meter «todo lo que haya» en el análisis puede estropearlo.",
+   "centralIdea": "Controla lo que abre un camino trasero entre causa y efecto; no controles lo que está en medio ni un colisionador.",
+   "simple": [
+    "Para saber si la llave abre, cierra las ventanas por donde también entra gente."
+   ],
+   "rules": [
+    {
+     "label": "Puerta trasera",
+     "text": "Elige variables que corten todo camino que entra a X por detrás, sin tocar lo que X causa."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Hacer frente a ver",
+     "simple": "P(Y dado X) mezcla el efecto con las razones de que X ocurriera. P(Y dado hacer X) borra las flechas que llegan a X.",
+     "lesson": "El dibujo muestra la cirugía.",
+     "life": "Dibuja tu problema y tacha las flechas que entran en la acción que piensas tomar."
+    },
+    {
+     "title": "Por qué funciona sortear",
+     "simple": "El azar decide X y ninguna otra cosa lo influye: se cierran todas las puertas traseras, también las desconocidas.",
+     "lesson": "El sorteo es una borradora de flechas.",
+     "life": "Asigna al azar qué sedes prueban primero tu cambio."
+    },
+    {
+     "title": "Error de controlar de más",
+     "simple": "Si quieres saber cuánto ayuda el ejercicio, no compares personas de igual peso: parte del efecto va por ahí.",
+     "lesson": "El intermedio no se toca.",
+     "life": "Revisa los «ajustado por» de un estudio y busca uno que sea consecuencia."
+    },
+    {
+     "title": "Error de seleccionar",
+     "simple": "Estudiar solo hospitalizados puede unir enfermedades que no se relacionan.",
+     "lesson": "La muestra ya es un control.",
+     "life": "Pregunta qué dos cosas llevan a estar en tu base de datos."
+    },
+    {
+     "title": "Decir lo que falta",
+     "simple": "A veces ninguna combinación de lo medido basta.",
+     "lesson": "Saberlo también es resultado.",
+     "life": "Escribe qué variable tendrías que medir el año próximo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Entra por detrás",
+     "text": "Ciérralo."
+    },
+    {
+     "title": "No toques el medio",
+     "text": "Ni el choque."
+    }
+   ],
+   "keyTerms": [
+    "criterio-de-la-puerta-trasera",
+    "variable-de-confusion",
+    "operador-hacer",
+    "ensayo-aleatorizado"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "El caso del tabaco",
+   "lede": "Nadie podía sortear quién fumaría. Los escépticos hablaban de un gen que diera gusto por fumar y cáncer. Para que ese gen lo explicara todo debía ser enormemente más común en fumadores.",
+   "centralIdea": "Se puede concluir que algo causa daño sin un experimento, si se reúnen pruebas y se examinan las alternativas.",
+   "simple": [
+    "No vi al gato romperlo. Pero hay huellas, pelo y leche en el suelo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Preguntar cuánto",
+     "simple": "¿Qué tan fuerte tendría que ser el factor oculto para borrar el efecto?",
+     "lesson": "Una duda sin tamaño no refuta.",
+     "life": "Ante «quizá sea otra cosa», pide qué cosa y de qué magnitud."
+    },
+    {
+     "title": "Muchas miradas",
+     "simple": "Estudios distintos, dosis y respuesta, orden en el tiempo y mecanismo biológico.",
+     "lesson": "La convergencia pesa.",
+     "life": "Reúne tres pruebas de clase diferente antes de cambiar una política."
+    },
+    {
+     "title": "Duda fabricada",
+     "simple": "Sembrar incertidumbre fue una estrategia.",
+     "lesson": "Pregunta quién gana con «falta más estudio».",
+     "life": "Mira la financiación de una fuente antes de aceptar su cautela."
+    },
+    {
+     "title": "Actuar a tiempo",
+     "simple": "Esperar certeza completa también causa daño.",
+     "lesson": "Pesa los dos errores.",
+     "life": "Escribe qué costaría actuar y estar equivocado, y qué costaría no actuar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué tan fuerte?",
+     "text": "Tu duda."
+    },
+    {
+     "title": "Huellas distintas",
+     "text": "Juntas."
+    }
+   ],
+   "keyTerms": [
+    "variable-de-confusion",
+    "hipotesis-en-competencia",
+    "errores-tipo-i-y-tipo-ii",
+    "principal-agente"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Paradojas",
+   "lede": "Monty Hall, Berkson y Simpson asombran porque leemos causas en los números. Con las mismas cifras, la respuesta correcta puede depender del diagrama.",
+   "centralIdea": "Una paradoja aparece cuando la intuición causal y la tabla dicen cosas distintas; el dibujo decide.",
+   "simple": [
+    "La medicina es mala para hombres, mala para mujeres y ¿buena para personas? No puede ser."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Simpson",
+     "simple": "Si el grupo influye en quién toma el tratamiento, mira por grupos. Si el tratamiento cambia el grupo, mira el total.",
+     "lesson": "La tabla no te lo dice.",
+     "life": "Si separas por presión arterial y la medicina actúa bajándola, no separes."
+    },
+    {
+     "title": "Berkson",
+     "simple": "Dos cosas sin relación aparecen unidas entre quienes pasaron un filtro.",
+     "lesson": "El filtro es un colisionador.",
+     "life": "Busca en tu contratación: ¿los de poca experiencia que entran son más simpáticos?"
+    },
+    {
+     "title": "Monty",
+     "simple": "La puerta que abre el presentador depende de tu elección y del lugar del premio. Es un colisionador, y verlo te informa.",
+     "lesson": "El proceso que genera el dato importa.",
+     "life": "Repite la pregunta: ¿por qué me muestran esto?"
+    },
+    {
+     "title": "Lección",
+     "simple": "Antes de sumar o separar, dibuja.",
+     "lesson": "No existe regla ciega.",
+     "life": "Haz el diagrama de una comparación que siempre provoque discusión en tu equipo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Sumo o separo?",
+     "text": "Mira las flechas."
+    },
+    {
+     "title": "¿Qué filtro pasaron?",
+     "text": "Pregunta."
+    }
+   ],
+   "keyTerms": [
+    "colisionador",
+    "variable-de-confusion",
+    "diagrama-causal",
+    "probabilidad-condicional"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Más allá de ajustar",
+   "lede": "Pearl muestra caminos adicionales: seguir el efecto por su mecanismo, usar un empujón externo o aplicar reglas generales que transforman una pregunta de «hacer» en una de «ver».",
+   "centralIdea": "Aunque no midas al culpable oculto, a veces puedes llegar por otra puerta.",
+   "simple": [
+    "La puerta de atrás está cerrada. Entra por delante, paso a paso."
+   ],
+   "rules": [
+    {
+     "label": "Dos rutas",
+     "text": "Puerta delantera: por el mediador. Instrumento: algo que mueve la causa y no toca el resultado por otra vía."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Puerta delantera",
+     "simple": "Si fumar actúa por el alquitrán y nada oculto afecta al alquitrán, mide fumar→alquitrán y alquitrán→cáncer, y combina.",
+     "lesson": "Se rodea lo desconocido.",
+     "life": "Busca el paso intermedio medible entre tu programa y su resultado."
+    },
+    {
+     "title": "Instrumento",
+     "simple": "Una empresa de agua que cambió su toma repartió agua limpia y sucia sin mirar a quién. Eso permitió ver que el agua llevaba el cólera.",
+     "lesson": "Los accidentes administrativos son experimentos.",
+     "life": "Busca en tu historia un cambio de regla que afectara a unos sí y a otros no por azar."
+    },
+    {
+     "title": "Comprobar el instrumento",
+     "simple": "Debe influir en la causa y en el resultado solo a través de ella.",
+     "lesson": "La segunda condición no se prueba con datos: se argumenta.",
+     "life": "Escribe tres vías alternativas y descártalas."
+    },
+    {
+     "title": "Cálculo de «hacer»",
+     "simple": "Tres reglas permiten saber si una pregunta causal puede responderse con lo observado, dado el dibujo.",
+     "lesson": "A veces la respuesta es que no.",
+     "life": "Antes de encargar un análisis pide el diagrama y pregunta si es respondible."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Por delante",
+     "text": "O con empujón."
+    },
+    {
+     "title": "¿Otra vía?",
+     "text": "Descarta."
+    }
+   ],
+   "keyTerms": [
+    "mediador",
+    "operador-hacer",
+    "criterio-de-la-puerta-trasera",
+    "diagrama-causal"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Lo que habría pasado",
+   "lede": "Es el tercer peldaño. Usa lo que sabes del caso para completar el modelo, cambia un hecho y vuelve a calcular. Así razonan los jueces, los médicos y quien se arrepiente.",
+   "centralIdea": "Decir que A causó B en este caso es decir que, sin A, B no habría ocurrido.",
+   "simple": [
+    "Si no hubieras corrido, no se habría caído el vaso."
+   ],
+   "rules": [
+    {
+     "label": "Tres pasos",
+     "text": "Deduce las condiciones del caso real. Cambia la acción. Predice con el modelo cambiado."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Necesaria y suficiente",
+     "simple": "El fósforo y el oxígeno son necesarios para el fuego. Culpamos al fósforo porque suele bastar donde ya hay oxígeno.",
+     "lesson": "Distinguirlas ordena la responsabilidad.",
+     "life": "En un incidente lista causas necesarias y pregunta cuál era lo inusual."
+    },
+    {
+     "title": "Culpa",
+     "simple": "«Más probable que no» que el daño no hubiera ocurrido sin el acto es un criterio jurídico habitual.",
+     "lesson": "Se puede estimar en vez de gritar.",
+     "life": "Antes de culpar, estima con qué frecuencia ocurre igual sin esa persona."
+    },
+    {
+     "title": "Clima",
+     "simple": "Puede preguntarse cuánto más probable volvió el calentamiento una ola de calor.",
+     "lesson": "«No se puede atribuir» a veces se responde con números.",
+     "life": "Cambia «¿lo causó?» por «¿cuánto lo hizo más probable?»."
+    },
+    {
+     "title": "Aprender",
+     "simple": "Los contrafactuales permiten corregir sin repetir el desastre.",
+     "lesson": "Son imaginación con reglas.",
+     "life": "Escribe tras un proyecto un cambio pequeño y su efecto probable.",
+     "crossRef": "Compáralo con las historias alternativas de Taleb."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y sin eso?",
+     "text": "Tercer peldaño."
+    },
+    {
+     "title": "Necesaria o suficiente",
+     "text": "Di cuál."
+    }
+   ],
+   "keyTerms": [
+    "contrafactual",
+    "historias-alternativas",
+    "rendicion-de-cuentas",
+    "analisis-de-incidentes-sin-culpa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Mecanismos y preguntas grandes",
+   "lede": "La mediación separa efecto directo e indirecto. Es crucial en medicina, educación y justicia: no es lo mismo que algo dañe por sí mismo o a través de otra cosa.",
+   "centralIdea": "Saber por dónde actúa una causa permite mejorarla, sustituirla o evitar su daño.",
+   "simple": [
+    "No era el limón, era la vitamina del limón. Quien no lo supo hirvió el jugo y la perdió."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Directo e indirecto",
+     "simple": "Pregunta qué pasaría si cambias la causa y mantienes el mediador como estaba.",
+     "lesson": "El dibujo hace posible la pregunta.",
+     "life": "Si una capacitación mejora notas porque da confianza, ¿servirá repartir confianza sin capacitación?"
+    },
+    {
+     "title": "Discriminación",
+     "simple": "Puede existir trato injusto directo y también por caminos anteriores. Controlar por uno esconde el otro.",
+     "lesson": "Decide qué camino juzgas.",
+     "life": "En un análisis de sueldos dibuja cargo, antigüedad y género antes de «ajustar»."
+    },
+    {
+     "title": "Grandes datos",
+     "simple": "Más filas no dan flechas. Combinadas con un modelo, permiten trasladar lo aprendido a otro lugar.",
+     "lesson": "Datos y teoría se necesitan.",
+     "life": "Antes de copiar un programa de otra ciudad, marca qué parte del diagrama es distinta allí."
+    },
+    {
+     "title": "Máquinas que preguntan por qué",
+     "simple": "Pearl cree que harán falta modelos causales para que una máquina explique, planee y asuma responsabilidad. Es su postura, y se debate.",
+     "lesson": "Exige explicaciones, no solo aciertos.",
+     "life": "Pide a tu sistema de decisiones una razón que un afectado pueda discutir."
+    },
+    {
+     "title": "Tu práctica",
+     "simple": "Pregunta, dibujo, puertas, datos y conclusión con sus supuestos.",
+     "lesson": "En ese orden.",
+     "life": "Elige un problema del trabajo y completa los cinco esta semana."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Exige el dibujo",
+     "text": "Cuando alguien proponga una medida, pide las flechas que la justifican. La reunión pasará de opinar a comprobar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Por dónde actúa?",
+     "text": "No hiervas el jugo."
+    },
+    {
+     "title": "Primero flechas",
+     "text": "Luego datos."
+    }
+   ],
+   "keyTerms": [
+    "mediador",
+    "contrafactual",
+    "escalera-de-la-causalidad",
+    "diagrama-causal"
+   ],
+   "exercises": []
+  }
+ ]
+}

@@ -1,0 +1,535 @@
+{
+ "slug": "the-culture-code",
+ "title": "The Culture Code",
+ "titleEs": "Cuando las arañas tejen juntas pueden atar a un león",
+ "author": "Daniel Coyle",
+ "year": 2018,
+ "level": 10,
+ "order": 46,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Los grupos excelentes no se explican por el talento sumado, sino por cómo se tratan. Tres habilidades los sostienen: crear seguridad, compartir vulnerabilidad y establecer propósito.",
+ "whyItMatters": "La cultura parece algo vago hasta que se reduce a conductas. Este libro da gestos concretos que cualquier persona puede empezar hoy, tenga o no cargo.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "El grupo es más que la suma",
+   "lede": "En los grupos débiles la gente gasta energía en cuidar su posición. En los fuertes la usa en el problema.",
+   "centralIdea": "Importa menos lo listos que son los miembros que la calidad de su interacción.",
+   "simple": [
+    "Cinco buenos músicos mirándose de reojo suenan peor que cinco normales que se escuchan."
+   ],
+   "rules": [
+    {
+     "label": "Tres habilidades",
+     "text": "Crear seguridad, compartir vulnerabilidad y establecer propósito. Cada una sostiene a la siguiente."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Gestión del estatus",
+     "simple": "Preguntarse quién manda, qué se puede decir y qué pensarán de mí frena la cooperación.",
+     "lesson": "Quita motivos para protegerse.",
+     "life": "En tu próxima reunión, haz que la persona más nueva hable antes que la de mayor cargo."
+    },
+    {
+     "title": "Una persona puede dañar o proteger",
+     "simple": "Un miembro agresivo, perezoso o pesimista contagia al resto; otro puede neutralizarlo con calidez y preguntas.",
+     "lesson": "Cuida el tono, no solo el contenido.",
+     "life": "Cuando alguien ataque una idea, responde: «¿Qué parte te preocupa? ¿Y tú cómo lo ves?».",
+     "crossRef": "Es una versión diaria de la seguridad psicológica."
+    },
+    {
+     "title": "Cultura es conducta",
+     "simple": "No es lo que un grupo es, sino lo que hace una y otra vez.",
+     "lesson": "Mide gestos.",
+     "life": "Observa una reunión y cuenta interrupciones, preguntas y silencios."
+    },
+    {
+     "title": "Sin defenderse se piensa mejor",
+     "simple": "Los grupos de niños suelen superar a los de adultos en retos de construcción porque prueban juntos y no negocian posición.",
+     "lesson": "La energía que se va en cuidar la imagen no llega a la tarea.",
+     "life": "Empieza la próxima actividad construyendo una versión mala en cinco minutos, sin nombrar jefe."
+    },
+    {
+     "title": "El efecto es de conjunto",
+     "simple": "Una sola cena no crea cultura. La crea la repetición de señales coherentes en los mismos momentos.",
+     "lesson": "Frecuencia antes que intensidad.",
+     "life": "Elige una conducta de dos minutos y repítela todos los días durante un mes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Lo que haces",
+     "text": "No lo que eres."
+    },
+    {
+     "title": "Energía al problema",
+     "text": "No al estatus."
+    }
+   ],
+   "keyTerms": [
+    "seguridad-psicologica",
+    "trabajo-en-equipo",
+    "contribucion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Señales de pertenencia",
+   "lede": "El cerebro vigila si está a salvo en el grupo. Una señal no basta: debe repetirse.",
+   "centralIdea": "La seguridad se construye con señales pequeñas y constantes de que hay conexión y futuro.",
+   "simple": [
+    "Un saludo no hace amistad. Mil saludos, sí."
+   ],
+   "rules": [
+    {
+     "label": "Tres mensajes",
+     "text": "Aquí hay energía puesta en ti, te vemos como persona y esto continuará."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cómo se ve",
+     "simple": "Contacto visual, turnos breves, preguntas, escucha atenta, humor y mezcla entre todos.",
+     "lesson": "La forma dice más que el discurso.",
+     "life": "Cierra el portátil cuando alguien te hable y resume lo que entendiste."
+    },
+    {
+     "title": "Alta exigencia con apoyo",
+     "simple": "El comentario que mejora une tres partes: perteneces a este grupo, aquí el nivel es alto y creo que puedes alcanzarlo.",
+     "lesson": "Une vínculo y exigencia.",
+     "life": "Empieza una crítica así: «Te lo digo porque el nivel aquí es alto y sé que puedes llegar». Luego sé concreto."
+    },
+    {
+     "title": "Entrada cuidada",
+     "simple": "Las primeras horas marcan si alguien se siente visto o un número.",
+     "lesson": "Invierte en la llegada.",
+     "life": "Al recibir a alguien, pregúntale qué hace bien y cómo prefiere trabajar antes de explicarle las normas."
+    },
+    {
+     "title": "Tres mensajes",
+     "simple": "Las señales eficaces dicen lo mismo de tres maneras: hay energía en este intercambio, te trato como persona única y esto va a continuar.",
+     "lesson": "La mente pregunta sin parar si está a salvo.",
+     "life": "Escribe a alguien de tu equipo una nota con esos tres mensajes y un hecho concreto."
+    },
+    {
+     "title": "Se gana despacio y se pierde pronto",
+     "simple": "Años de confianza pueden dañarse con una burla pública. Las señales de amenaza pesan más.",
+     "lesson": "Repara el mismo día.",
+     "life": "Si ayer cortaste a alguien, búscalo hoy y di qué debiste hacer."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Presencia",
+     "text": "Conoce la vida de tu gente. Preguntar y recordar es parte del trabajo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Seguro, visto, con futuro",
+     "text": "Tres mensajes."
+    },
+    {
+     "title": "Repite",
+     "text": "Una vez no cuenta."
+    }
+   ],
+   "keyTerms": [
+    "senales-de-pertenencia",
+    "proposito-y-respeto-mutuo",
+    "franqueza-radical"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Diseñar la seguridad",
+   "lede": "La confianza no depende solo del carácter. El espacio y las normas la facilitan o la impiden.",
+   "centralIdea": "La cercanía física, los rituales y las respuestas a las malas noticias pueden diseñarse.",
+   "simple": [
+    "La cocina une más que el organigrama."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Distancia",
+     "simple": "Cuanto más lejos se sienta la gente, menos se comunica, incluso por medios digitales.",
+     "lesson": "Crea encuentros.",
+     "life": "Junta un día por semana a las dos áreas que más dependen entre sí, o abre una llamada fija si son remotas."
+    },
+    {
+     "title": "Agradecer las malas noticias",
+     "simple": "Si castigas al mensajero, dejarás de saber.",
+     "lesson": "Haz valiosa la alarma.",
+     "life": "Cuando te cuenten un fallo, di primero «gracias por avisar» y después pregunta.",
+     "crossRef": "Es la cultura generativa de Westrum."
+    },
+    {
+     "title": "Exceso de gratitud",
+     "simple": "Agradecer de forma concreta confirma la relación y anima a seguir.",
+     "lesson": "Nombra el acto.",
+     "life": "Cada viernes agradece a alguien una acción precisa y su efecto."
+    },
+    {
+     "title": "Tolerancia cero al desprecio",
+     "simple": "Un miembro brillante que humilla cuesta más de lo que produce.",
+     "lesson": "Protege al grupo.",
+     "life": "Define por escrito las conductas que no se aceptan aunque haya resultados."
+    },
+    {
+     "title": "Mostrar que escuchas",
+     "simple": "La cabeza inclinada, las pequeñas afirmaciones y no interrumpir importan más que la respuesta brillante.",
+     "lesson": "Se nota con el cuerpo.",
+     "life": "En tu próxima conversación cuenta tus interrupciones. La meta es cero durante diez minutos."
+    },
+    {
+     "title": "Todos recogen",
+     "simple": "Cuando quien manda hace tareas humildes, dice sin palabras que nadie está por encima del trabajo.",
+     "lesson": "El ejemplo pequeño se copia.",
+     "life": "Elige una tarea poco vistosa y hazla cada semana sin anunciarla."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Gracias por avisar",
+     "text": "Antes que «¿por qué?»."
+    },
+    {
+     "title": "Cerca",
+     "text": "Física o frecuente."
+    }
+   ],
+   "keyTerms": [
+    "tipologia-de-westrum",
+    "brillante-toxico",
+    "senales-de-pertenencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "La vulnerabilidad va primero",
+   "lede": "Admitir una duda invita al otro a hacer lo mismo. Si responde, nace la cooperación.",
+   "centralIdea": "No se confía para después arriesgarse: arriesgarse juntos crea la confianza.",
+   "simple": [
+    "Para que te lancen una cuerda, hay que decir que estás en el hoyo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "El bucle",
+     "simple": "Uno muestra una debilidad, el otro la reconoce y muestra la suya, y ambos suben la confianza. La respuesta importa tanto como el primer gesto.",
+     "lesson": "Cuida cómo recibes.",
+     "life": "Cuando alguien diga «no lo entiendo», responde «a mí también me costó esta parte»."
+    },
+    {
+     "title": "Empieza quien manda",
+     "simple": "Si el líder no admite errores, nadie lo hará.",
+     "lesson": "Abre tú.",
+     "life": "Di esta semana: «Creo que me equivoqué en esto. ¿Qué no estoy viendo?»."
+    },
+    {
+     "title": "Útil y no exhibición",
+     "simple": "No se trata de contar intimidades, sino de señalar límites que afectan al trabajo.",
+     "lesson": "Comparte lo que ayuda a cooperar.",
+     "life": "Antes de un proyecto, cada uno dice en qué necesitará ayuda.",
+     "crossRef": "Es la confianza de Lencioni."
+    },
+    {
+     "title": "Dos personas, no una",
+     "simple": "La vulnerabilidad de uno solo no basta. El momento decisivo es la respuesta del segundo: acoger, ignorar o usar.",
+     "lesson": "Cuida cómo recibes.",
+     "life": "Cuando alguien admita una duda, contesta con una tuya antes de aconsejar."
+    },
+    {
+     "title": "Dificultad compartida",
+     "simple": "Los equipos que atraviesan juntos algo exigente aprenden a leerse. No sirve el sufrimiento inútil: sirve depender unos de otros.",
+     "lesson": "La cooperación se entrena.",
+     "life": "Diseña una tarea que nadie pueda terminar solo y revisa después cómo se pidieron ayuda."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Tres preguntas",
+     "text": "¿Qué debería seguir haciendo? ¿Qué debería hacer más? ¿Qué puedo hacer para que seas más eficaz?"
+    }
+   ],
+   "morals": [
+    {
+     "title": "Me equivoqué",
+     "text": "Frase de líder."
+    },
+    {
+     "title": "Riesgo compartido",
+     "text": "Luego confianza."
+    }
+   ],
+   "keyTerms": [
+    "bucle-de-vulnerabilidad",
+    "confianza-basada-en-vulnerabilidad",
+    "humildad-intelectual"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Hábitos de cooperación",
+   "lede": "Los equipos que mejoran se miran con honestidad sin atacar a la persona.",
+   "centralIdea": "Las revisiones francas y la escucha activa convierten la vulnerabilidad en rutina.",
+   "simple": [
+    "El equipo ve el video del partido para ganar el siguiente, no para humillar al portero."
+   ],
+   "rules": [
+    {
+     "label": "Revisión tras la acción",
+     "text": "¿Qué queríamos lograr? ¿Qué pasó? ¿Por qué? ¿Qué repetimos? ¿Qué cambiamos?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Revisar siempre",
+     "simple": "Tras aciertos y errores, con el líder hablando al final.",
+     "lesson": "Busca la verdad del grupo.",
+     "life": "Haz una revisión de quince minutos al cerrar tu próxima entrega."
+    },
+    {
+     "title": "Escuchar para añadir",
+     "simple": "Quien escucha bien da seguridad, coopera, pregunta los supuestos y no salta a la solución.",
+     "lesson": "Aguanta la respuesta.",
+     "life": "Antes de aconsejar, di «cuéntame más» dos veces."
+    },
+    {
+     "title": "Franqueza sin crueldad",
+     "simple": "Un comentario pequeño, concreto y a tiempo sirve más que una sentencia.",
+     "lesson": "Apunta al trabajo.",
+     "life": "Cambia «esto está mal» por «en este paso me perdí; ¿qué pasaría si…?»."
+    },
+    {
+     "title": "Separar evaluación y desarrollo",
+     "simple": "Mezclar sueldo y mejora hace que la gente se defienda.",
+     "lesson": "Dos conversaciones.",
+     "life": "Pon la charla de crecimiento en otra fecha que la revisión salarial."
+    },
+    {
+     "title": "Tres preguntas al cerrar",
+     "simple": "¿Qué queríamos que pasara? ¿Qué pasó? ¿Qué haremos igual o distinto? La estructura baja la defensa porque mira el trabajo y no a la persona.",
+     "lesson": "La repetición la vuelve normal.",
+     "life": "Hazlo en quince minutos al terminar la próxima entrega y guarda una sola mejora."
+    },
+    {
+     "title": "Un equipo que busca fallos",
+     "simple": "Dar a unas personas el encargo de atacar el plan hace legítimo el desacuerdo.",
+     "lesson": "El conflicto con papel asignado hiere menos.",
+     "life": "Nombra a dos colegas para encontrar tres maneras en que tu propuesta fracasaría."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cuéntame más",
+     "text": "Dos veces."
+    },
+    {
+     "title": "Qué, por qué, qué cambia",
+     "text": "Al terminar."
+    }
+   ],
+   "keyTerms": [
+    "retrospectiva",
+    "escucha-activa",
+    "retroalimentacion",
+    "analisis-de-incidentes-sin-culpa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Propósito visible",
+   "lede": "Dicen: aquí estamos y allá vamos. Funcionan cuando guían decisiones pequeñas.",
+   "centralIdea": "El propósito no es una frase en la pared, sino muchas señales que enlazan el presente con la meta.",
+   "simple": [
+    "Un faro no se explica. Se ve desde lejos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Meta y obstáculo",
+     "simple": "Imaginar lo que se quiere junto a lo que lo impide mueve más que soñar solo con el resultado.",
+     "lesson": "Une deseo y realidad.",
+     "life": "Escribe tu meta del trimestre y, debajo, el obstáculo más probable y qué harás cuando aparezca."
+    },
+    {
+     "title": "Prioridades en orden",
+     "simple": "Cuando dos valores chocan, la gente necesita saber cuál va primero. Las relaciones del grupo suelen estar arriba.",
+     "lesson": "Ordena, no enumeres.",
+     "life": "Haz que tu equipo ponga cinco prioridades en orden y compara respuestas."
+    },
+    {
+     "title": "Frases que guían",
+     "simple": "Las expresiones simples parecen tontas y funcionan porque se recuerdan al decidir.",
+     "lesson": "Claridad antes que elegancia.",
+     "life": "Crea una regla corta para el problema más repetido: «si dudas, pregunta antes de borrar».",
+     "crossRef": "Es la intención del mando."
+    },
+    {
+     "title": "Cerca y lejos",
+     "simple": "Un ambiente con propósito une dos puntos: aquí estamos, allí queremos ir. Las historias recorren esa distancia.",
+     "lesson": "Repite las que muestren el valor en acción.",
+     "life": "Cuenta esta semana un caso real en que un usuario fue bien atendido y di qué principio ilustra."
+    },
+    {
+     "title": "Mucho más de lo que crees",
+     "simple": "Los directivos suelen pensar que las prioridades están claras; al preguntar, pocos las repiten igual.",
+     "lesson": "Lo que te cansa decir empieza a escucharse.",
+     "life": "Pide a cinco personas las tres prioridades del trimestre y compara respuestas."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Comunica de más",
+     "text": "Repite las prioridades muchas más veces de lo que te parece necesario."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Aquí y allá",
+     "text": "Una línea entre ambos."
+    },
+    {
+     "title": "En orden",
+     "text": "O no son prioridades."
+    }
+   ],
+   "keyTerms": [
+    "entorno-de-alto-proposito",
+    "intencion-del-mando",
+    "idea-pegajosa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Pericia o creatividad",
+   "lede": "Hay trabajo donde se busca hacer lo mismo muy bien y otro donde se busca lo nuevo. Confundirlos daña a los dos.",
+   "centralIdea": "Un propósito de ejecución se dirige con reglas claras; uno creativo, dando apoyo y autonomía.",
+   "simple": [
+    "Al piloto le das una lista. Al pintor, luz y tiempo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Para la pericia",
+     "simple": "Muestra modelos de excelencia, entrena mucho, crea reglas del tipo «si pasa esto, haz aquello» y honra lo básico.",
+     "lesson": "Haz visible lo correcto.",
+     "life": "Escribe los tres pasos fijos para atender una incidencia y practícalos."
+    },
+    {
+     "title": "Para la creatividad",
+     "simple": "Cuida la composición del equipo, protege su autonomía, haz seguro el fallo y celebra la iniciativa.",
+     "lesson": "El líder prepara el proceso, no la respuesta.",
+     "life": "Deja que el equipo elija el camino y pide ver una versión fea pronto."
+    },
+    {
+     "title": "Todo proyecto empieza mal",
+     "simple": "Lo nuevo es torpe al inicio. El sistema de revisión lo mejora.",
+     "lesson": "No juzgues la primera versión como final.",
+     "life": "Agenda tres revisiones cortas en vez de una presentación perfecta."
+    },
+    {
+     "title": "Mezcla dentro del mismo grupo",
+     "simple": "Una clínica necesita precisión al dar medicinas y creatividad al mejorar la espera. Aplicar un solo estilo daña una de las dos.",
+     "lesson": "Distingue por tarea y no por departamento.",
+     "life": "Marca tus procesos con P o C y revisa si los diriges de acuerdo."
+    },
+    {
+     "title": "Preguntar en vez de arreglar",
+     "simple": "En lo creativo, quien dirige ayuda más señalando el problema que dando la solución.",
+     "lesson": "La propiedad se queda en el equipo.",
+     "life": "Cambia tus próximas tres correcciones por «aquí me pierdo; ¿qué quieres que sienta el usuario?»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Repetir o inventar?",
+     "text": "Dirige según eso."
+    },
+    {
+     "title": "Primero feo",
+     "text": "Luego bueno."
+    }
+   ],
+   "keyTerms": [
+    "ruido",
+    "reglas-y-estandares",
+    "pensamiento-exploratorio"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Construir tu cultura",
+   "lede": "No llega con un taller. Se forma cada vez que alguien arriesga una verdad y ve qué ocurre.",
+   "centralIdea": "La cultura se cambia con actos pequeños, frecuentes y sostenidos, sobre todo en los momentos difíciles.",
+   "simple": [
+    "El camino se hace pasando muchas veces."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Aprovechar la crisis",
+     "simple": "Un problema serio revela y aclara el propósito.",
+     "lesson": "Usa el golpe para definir.",
+     "life": "Tras un fallo grave, pregunta: «¿Qué queremos que diga de nosotros cómo respondimos?»."
+    },
+    {
+     "title": "Medir lo que importa",
+     "simple": "Una medida sencilla ligada a la meta orienta. Cuida que no reemplace al sentido.",
+     "lesson": "Pocas y pareadas.",
+     "life": "Mide tiempo de respuesta y satisfacción juntos.",
+     "crossRef": "Son los indicadores en pares de Grove."
+    },
+    {
+     "title": "Empezar sin cargo",
+     "simple": "Saludar, preguntar, agradecer y admitir no requiere permiso.",
+     "lesson": "La cultura empieza donde estás.",
+     "life": "Elige uno de esos gestos y repítelo cada día durante un mes."
+    },
+    {
+     "title": "Diez señales y no cien",
+     "simple": "Una lista larga de valores no guía. Pocas conductas visibles sí.",
+     "lesson": "Lo observable se puede corregir.",
+     "life": "Escribe tres frases «aquí hacemos…» que un visitante pudiera comprobar en un día."
+    },
+    {
+     "title": "Cuidado con copiar",
+     "simple": "Los grupos del libro tenían historia, selección y circunstancias propias. Y se eligieron porque triunfaron.",
+     "lesson": "Toma la hipótesis y pruébala.",
+     "life": "Adopta una sola práctica durante seis semanas y pregunta de forma anónima si cambió algo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Pequeño y diario",
+     "text": "Así se hace."
+    },
+    {
+     "title": "Tú también eres cultura",
+     "text": "Desde hoy."
+    }
+   ],
+   "keyTerms": [
+    "normas-emergentes",
+    "indicadores-en-pares",
+    "influencia-sin-autoridad"
+   ],
+   "exercises": []
+  }
+ ]
+}

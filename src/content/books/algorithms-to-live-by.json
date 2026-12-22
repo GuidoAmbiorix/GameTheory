@@ -1,0 +1,670 @@
+{
+ "slug": "algorithms-to-live-by",
+ "title": "Algorithms to Live By",
+ "titleEs": "Algoritmos para la vida cotidiana",
+ "author": "Brian Christian y Tom Griffiths",
+ "year": 2016,
+ "level": 8,
+ "order": 66,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Muchos problemas de cada día son versiones de problemas de computación: cuándo dejar de buscar, qué guardar, qué hacer primero. Los autores explican la mejor solución conocida y, sobre todo, cuándo basta una aproximación.",
+ "whyItMatters": "Da alivio saber que algunos problemas son difíciles de verdad. Entonces la meta cambia: no la respuesta perfecta, sino un buen procedimiento con poco esfuerzo.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Cuándo dejar de buscar",
+   "lede": "Es el problema de la secretaria. Si paras pronto, no conoces el nivel. Si paras tarde, la mejor ya se fue. La regla equilibra ambos errores.",
+   "centralIdea": "Si las opciones pasan una sola vez, dedica cerca del 37 % a mirar y luego toma la primera que supere a todas las vistas.",
+   "simple": [
+    "Prueba tres helados para saber qué es bueno. Luego quédate con el primero que les gane."
+   ],
+   "rules": [
+    {
+     "label": "Regla del 37 %",
+     "text": "Observa sin comprometerte durante el primer 37 % del tiempo o de los candidatos; después salta con el primero que mejore al mejor visto."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Mirar primero",
+     "simple": "La primera fase no busca elegir, busca calibrar. Quien elige en ella lo hace a ciegas.",
+     "lesson": "Decide de antemano cuánto durará.",
+     "life": "Si buscarás apartamento durante treinta días y no puedes volver atrás, mira once días y después decide rápido."
+    },
+    {
+     "title": "Aun así falla",
+     "simple": "Con la mejor estrategia se acierta con el mejor candidato alrededor de una vez de cada tres.",
+     "lesson": "Una buena regla no promete un buen final.",
+     "life": "Si seguiste el proceso y no salió, no cambies la regla por un solo resultado.",
+     "crossRef": "Es separar decisión y resultado, como en Thinking in Bets."
+    },
+    {
+     "title": "Las condiciones cambian la regla",
+     "simple": "Si puedes volver a una opción anterior, mira más tiempo. Si conoces la distribución, usa un umbral que baja con el tiempo.",
+     "lesson": "Primero mira qué permite tu caso.",
+     "life": "Al vender algo, fija un precio mínimo según lo que cuesta esperar, no según el recuerdo de una oferta pasada."
+    },
+    {
+     "title": "Costo de seguir",
+     "simple": "Buscar gasta tiempo, dinero y ánimo. En la vida casi todos paran antes de lo óptimo porque la búsqueda cansa.",
+     "lesson": "Incluye ese costo.",
+     "life": "Para un hotel de una noche, mira diez minutos y reserva el primero que cumpla tus tres requisitos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mira, luego salta",
+     "text": "37 %."
+    },
+    {
+     "title": "¿Puedo volver atrás?",
+     "text": "Cambia todo."
+    }
+   ],
+   "keyTerms": [
+    "parada-optima",
+    "satisfacer",
+    "costo-de-esperar",
+    "resultadismo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Probar lo nuevo o disfrutar lo conocido",
+   "lede": "Una fila de máquinas tragamonedas desconocidas plantea la duda. Cada prueba da información y cuesta una jugada en la mejor conocida. El valor de aprender depende de cuánto podrás usar lo aprendido.",
+   "centralIdea": "Explora cuando te queda mucho tiempo; aprovecha cuando te queda poco.",
+   "simple": [
+    "Al llegar a una ciudad nueva pruebas restaurantes. La última noche vas a tu favorito."
+   ],
+   "rules": [
+    {
+     "label": "Optimismo ante la duda",
+     "text": "Entre dos opciones, prueba la que podría ser mejor en su mejor caso razonable."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El horizonte manda",
+     "simple": "Con años por delante, una mala prueba se paga sola. Al final del camino ya no.",
+     "lesson": "Pregunta cuántas veces más harás esto.",
+     "life": "Al empezar un trabajo, conoce cada semana a alguien de otra área. En tu último mes, dedica el tiempo a quien ya valoras."
+    },
+    {
+     "title": "Ganar y quedarse, perder y cambiar",
+     "simple": "Repetir lo que funcionó y soltar lo que no es mejor que el azar, pero castiga demasiado un solo fallo.",
+     "lesson": "Un tropiezo no borra diez aciertos.",
+     "life": "No abandones a un buen proveedor por un error; mira su historial.",
+     "crossRef": "Es parecido a la estrategia Pavlov."
+    },
+    {
+     "title": "Minimizar arrepentimiento",
+     "simple": "Los mejores métodos aceptan arrepentirse algo, cada vez menos.",
+     "lesson": "No aspires a cero errores.",
+     "life": "Ante una oportunidad, pregúntate qué lamentará más tu yo de ochenta años."
+    },
+    {
+     "title": "Pruebas A/B y ética",
+     "simple": "Dividir gente al azar enseña qué funciona, y también deja a algunos en la opción peor.",
+     "lesson": "Se puede ir moviendo gente hacia la que gana.",
+     "life": "En una prueba de servicio, define antes cuándo la detendrás si una opción resulta claramente mejor."
+    },
+    {
+     "title": "Infancia y vejez",
+     "simple": "Los niños parecen dispersos porque exploran. Los mayores eligen pocas relaciones y son más felices con ellas.",
+     "lesson": "Cada etapa tiene su mezcla.",
+     "life": "Decide tu proporción de este año, por ejemplo una de cada cinco horas libres para cosas nuevas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cuánto me queda?",
+     "text": "Decide."
+    },
+    {
+     "title": "Un fallo",
+     "text": "No es el historial."
+    }
+   ],
+   "keyTerms": [
+    "explorar-explotar",
+    "valor-de-la-informacion",
+    "estrategia-pavlov",
+    "arrepentimiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Ordenar cuesta",
+   "lede": "Buscar en desorden cuesta un poco cada vez. Ordenar cuesta mucho una vez. La computación enseña que ordenar mucho cuesta más que el doble de ordenar la mitad.",
+   "centralIdea": "Ordena solo si buscarás tantas veces que el esfuerzo se devuelva.",
+   "simple": [
+    "No alfabetices las medias. Tíralas a la gaveta."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Escala",
+     "simple": "Ordenar cien cosas no cuesta diez veces ordenar diez; cuesta más.",
+     "lesson": "Trabaja en montones pequeños.",
+     "life": "Separa los papeles en cinco pilas y ordena solo la que consultas."
+    },
+    {
+     "title": "Buscar primero",
+     "simple": "El correo tiene buscador. Clasificarlo en carpetas suele ser trabajo perdido.",
+     "lesson": "Paga orden solo donde no haya búsqueda.",
+     "life": "Prueba un mes sin mover correos a carpetas y mide si perdiste algo."
+    },
+    {
+     "title": "Torneos",
+     "simple": "Una eliminación directa encuentra a un buen ganador y dice poco de los demás puestos.",
+     "lesson": "El formato define qué puedes concluir.",
+     "life": "Si comparas propuestas, haz que cada una compita con varias antes de ordenar la lista."
+    },
+    {
+     "title": "Orden que evita peleas",
+     "simple": "Una carrera ordena sin que todos se enfrenten entre sí. Un número común, como el tiempo, permite comparar a muchos.",
+     "lesson": "Una medida compartida reduce conflicto.",
+     "life": "Acuerda con tu equipo un criterio visible de prioridad en vez de discutir cada par de tareas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cuántas veces buscaré?",
+     "text": "Entonces ordeno."
+    },
+    {
+     "title": "Montones",
+     "text": "No montañas."
+    }
+   ],
+   "keyTerms": [
+    "carga-cognitiva",
+    "costo-de-oportunidad",
+    "torneo-de-incentivos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Qué guardar cerca",
+   "lede": "Una memoria rápida es pequeña. Al llenarse hay que sacar algo. La mejor regla práctica saca lo que lleva más tiempo sin tocarse.",
+   "centralIdea": "Lo que usaste hace poco es lo que más probablemente usarás pronto.",
+   "simple": [
+    "El vaso que usas cada día vive delante. El de Navidad, atrás."
+   ],
+   "rules": [
+    {
+     "label": "Regla",
+     "text": "Al devolver algo, ponlo delante. El fondo se vuelve solo la zona de lo que sobra."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Una pila no es desorden",
+     "simple": "Un montón donde lo último queda arriba se organiza solo por uso reciente.",
+     "lesson": "El aspecto engaña.",
+     "life": "Usa una caja donde cada carpeta usada vuelva al frente. En seis meses archiva lo del fondo."
+    },
+    {
+     "title": "Capas",
+     "simple": "Junto a ti, lo diario; en otra habitación, lo mensual; en depósito, lo anual.",
+     "lesson": "Acerca según frecuencia.",
+     "life": "Pon el botiquín donde ocurren los golpes y no donde queda bonito."
+    },
+    {
+     "title": "La memoria hace lo mismo",
+     "simple": "Olvidar puede ser el resultado de una mente que da prioridad a lo que suele hacer falta.",
+     "lesson": "Lo que quieras retener debe volver a aparecer.",
+     "life": "Repasa a los dos días, a la semana y al mes lo que no quieras perder.",
+     "crossRef": "Es la práctica espaciada."
+    },
+    {
+     "title": "Con la edad",
+     "simple": "Saber más implica más donde buscar. Tardar no siempre es perder.",
+     "lesson": "Da tiempo antes de alarmarte.",
+     "life": "Ante un nombre que no llega, describe a la persona y deja que aparezca. Si hay cambios que afectan la vida diaria, consulta a un médico."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Delante lo reciente",
+     "text": "Lo demás se hunde."
+    },
+    {
+     "title": "Cerca del uso",
+     "text": "No de lo bonito."
+    }
+   ],
+   "keyTerms": [
+    "menos-usado-recientemente",
+    "practica-espaciada",
+    "heuristica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Qué hacer primero",
+   "lede": "Cada meta tiene su regla. Mezclarlas produce angustia: quieres a la vez cumplir fechas, terminar muchas cosas y atender lo importante.",
+   "centralIdea": "Antes de ordenar tus tareas, decide qué quieres mejorar.",
+   "simple": [
+    "¿Quieres que la fila avance rápido o que nadie llegue tarde? No siempre se puede todo."
+   ],
+   "rules": [
+    {
+     "label": "Según la meta",
+     "text": "Para reducir el retraso máximo, por fecha de entrega. Para tener menos pendientes, la más corta primero. Para importancia, valor dividido por tiempo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Fecha más próxima",
+     "simple": "Sirve cuando te importa el peor retraso.",
+     "lesson": "Si ya no llegas a todo, avisa y suelta algo pronto.",
+     "life": "Ordena la semana por fecha y calcula hoy si alcanza el tiempo."
+    },
+    {
+     "title": "La más corta",
+     "simple": "Reduce la espera total de todos los que dependen de ti.",
+     "lesson": "Ayuda sobre todo cuando otros esperan.",
+     "life": "Contesta primero tres peticiones de cinco minutos que tienen a gente detenida."
+    },
+    {
+     "title": "Valor por hora",
+     "simple": "Una tarea del doble de larga debe valer al menos el doble para ir antes.",
+     "lesson": "Convierte importancia en proporción.",
+     "life": "Puntúa cinco pendientes del uno al diez, divide por horas y empieza por el mayor."
+    },
+    {
+     "title": "Prioridad invertida",
+     "simple": "Una tarea menor puede bloquear a una importante.",
+     "lesson": "Hereda la importancia de lo que detiene.",
+     "life": "Busca qué permiso o respuesta pequeña frena tu proyecto principal y hazlo hoy."
+    },
+    {
+     "title": "Cambiar cuesta",
+     "simple": "Cada interrupción exige recordar dónde ibas. En exceso, solo cambias.",
+     "lesson": "Agrupa y pon un mínimo de tiempo por tarea.",
+     "life": "Revisa mensajes en tres momentos fijos. Si estás desbordado, haz cualquier cosa completa.",
+     "crossRef": "Se une a Deep Work."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué mejoro?",
+     "text": "Decide primero."
+    },
+    {
+     "title": "Agrupa",
+     "text": "Y termina."
+    }
+   ],
+   "keyTerms": [
+    "hiperpaginacion",
+    "limite-de-trabajo-en-curso",
+    "matriz-de-eisenhower",
+    "enfoque"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Predecir con lo que ya sabes",
+   "lede": "La regla de Bayes dice cómo. Con un solo dato se puede decir algo útil si se elige bien el tipo de fenómeno.",
+   "centralIdea": "Una buena predicción mezcla el dato que tienes con lo que ya sabías de casos parecidos.",
+   "simple": [
+    "Ves a alguien de noventa años y a un niño de seis. No calculas igual cuánto vivirán."
+   ],
+   "rules": [
+    {
+     "label": "Tres formas de extrapolar",
+     "text": "Lo que no tiene escala típica: multiplica. Lo que gira en torno a un promedio: usa el promedio. Lo que no envejece: suma siempre lo mismo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Sin escala",
+     "simple": "Fortunas, ventas de libros o popularidad varían muchísimo. Lo que ya duró mucho probablemente dure bastante más.",
+     "lesson": "Multiplica por un factor.",
+     "life": "Una costumbre de cien años seguramente durará más que la moda de este mes. No lo uses como certeza."
+    },
+    {
+     "title": "Con promedio",
+     "simple": "Vida humana, duración de una película o tiempo de una consulta tienden a un valor típico.",
+     "lesson": "Predice cerca del promedio y, si ya lo pasó, un poco más.",
+     "life": "Para saber cuánto falta en la sala de espera, pregunta el tiempo típico por paciente."
+    },
+    {
+     "title": "Sin memoria",
+     "simple": "En algunos procesos lo ya esperado no acerca el final.",
+     "lesson": "La espera no da derecho.",
+     "life": "Si buscas un error raro, calcula siempre «un rato más» y pon una hora de corte."
+    },
+    {
+     "title": "Cuida lo que alimenta tu juicio",
+     "simple": "Tus supuestos vienen de lo que ves. Las noticias muestran lo extraño y deforman la frecuencia.",
+     "lesson": "Protege tu muestra.",
+     "life": "Antes de temer un peligro, busca cuántas veces ocurre por cada cien mil personas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Promedio o sin escala?",
+     "text": "Elige."
+    },
+    {
+     "title": "Lo raro",
+     "text": "Sale en las noticias."
+    }
+   ],
+   "keyTerms": [
+    "regla-de-bayes",
+    "tasa-base",
+    "heuristica-de-disponibilidad",
+    "actualizacion-bayesiana"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Pensar menos para acertar más",
+   "lede": "Añadir detalles siempre explica mejor el pasado. Puede empeorar el futuro porque aprende también las casualidades.",
+   "centralIdea": "Con datos escasos o ruidosos, un modelo sencillo predice mejor que uno complicado.",
+   "simple": [
+    "Si haces el traje marcando hasta la arruga de hoy, mañana no te queda."
+   ],
+   "rules": [
+    {
+     "label": "Freno",
+     "text": "Cuanto más incierto y menos datos, menos factores."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Sobreajuste",
+     "simple": "Sigue cada curva de los datos y falla en el siguiente.",
+     "lesson": "Prueba con casos que no usaste para construir.",
+     "life": "Guarda tres meses de datos aparte y comprueba con ellos tu regla."
+    },
+    {
+     "title": "Lo que se mide se deforma",
+     "simple": "Optimizar una medida imperfecta aleja de lo que importaba.",
+     "lesson": "Una señal no es el fin.",
+     "life": "Junto a la meta de llamadas atendidas mide problemas resueltos."
+    },
+    {
+     "title": "Penaliza lo complejo",
+     "simple": "Cobra un precio a cada factor nuevo.",
+     "lesson": "Que se gane el puesto.",
+     "life": "Al escribir una propuesta, usa un marcador grueso: solo cabrá lo principal."
+    },
+    {
+     "title": "Parar temprano",
+     "simple": "La primera idea suele contener lo esencial; las horas siguientes añaden ruido.",
+     "lesson": "Pon límite de análisis.",
+     "life": "Limita a una hora la decisión sobre qué curso tomar y no reabras."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Pocos datos",
+     "text": "Pocos factores."
+    },
+    {
+     "title": "¿Prueba con otros?",
+     "text": "Antes de creer."
+    }
+   ],
+   "keyTerms": [
+    "sobreajuste",
+    "medibilidad-de-eleccion",
+    "heuristica",
+    "satisfacer"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Aflojar el problema",
+   "lede": "Algunos problemas no tienen método rápido conocido. Seguir buscando la perfección no es virtud; es no haber reconocido la clase de problema.",
+   "centralIdea": "Si el problema exacto es imposible, resuelve uno más fácil y vuelve con esa pista.",
+   "simple": [
+    "¿Qué harías si el dinero no importara? La respuesta señala hacia dónde ir, aunque el dinero importe."
+   ],
+   "rules": [
+    {
+     "label": "Tres relajaciones",
+     "text": "Quita una restricción, permite soluciones a medias o convierte la prohibición en un costo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Quita una regla",
+     "simple": "Sin esa regla aparece una solución que sirve de límite: nada real será mejor.",
+     "lesson": "Te dice cuánto te falta.",
+     "life": "Planea el horario ideal sin horarios de los demás y luego muévelo lo mínimo."
+    },
+    {
+     "title": "Convierte el no en un precio",
+     "simple": "«No se puede llegar tarde» pasa a «llegar tarde cuesta tanto».",
+     "lesson": "Algunas normas son más caras que romperlas.",
+     "life": "Pregunta qué costaría incumplir cada requisito y elimina el que nadie echaría de menos."
+    },
+    {
+     "title": "Azar que ayuda",
+     "simple": "Empezar desde un punto al azar evita quedarse en la primera colina.",
+     "lesson": "Un cambio aleatorio revela opciones.",
+     "life": "Cuando tu plan ya no mejora con ajustes, cambia una pieza grande al azar y vuelve a pulir."
+    },
+    {
+     "title": "Enfriar poco a poco",
+     "simple": "Al inicio permite cambios bruscos; luego acepta solo mejoras.",
+     "lesson": "Explora al principio y pule al final.",
+     "life": "En un proyecto, reserva la primera semana a ideas opuestas y prohíbe rediseños en la última."
+    },
+    {
+     "title": "Estimar por muestra",
+     "simple": "Unas cuantas pruebas al azar dan una respuesta aproximada enorme en poco tiempo.",
+     "lesson": "Aproximado y pronto suele bastar.",
+     "life": "Revisa treinta expedientes escogidos al azar en lugar de los tres mil y anota el margen."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y sin esa regla?",
+     "text": "Pista."
+    },
+    {
+     "title": "Aproximado hoy",
+     "text": "Vale."
+    }
+   ],
+   "keyTerms": [
+    "relajacion-del-problema",
+    "problema-auxiliar",
+    "explorar-explotar",
+    "simulacion-monte-carlo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Hablar en red",
+   "lede": "Las redes suponen que los mensajes se pierden. Por eso confirman, repiten con espera creciente y ajustan la velocidad.",
+   "centralIdea": "Una buena conversación confirma lo recibido y baja el ritmo cuando hay congestión.",
+   "simple": [
+    "«¿Me oyes?» «Te oigo.» Ahora sí, cuéntame."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Confirmar",
+     "simple": "Sin acuse no sabes si llegó. En persona, un «ajá» cumple esa función.",
+     "lesson": "El que escucha también construye el relato.",
+     "life": "En mensajes importantes pide respuesta con una palabra concreta."
+    },
+    {
+     "title": "Esperar cada vez más",
+     "simple": "Si alguien no responde, insistir al mismo ritmo satura. Duplicar la espera conserva la puerta abierta sin agotarte.",
+     "lesson": "Paciencia finita con esperanza.",
+     "life": "Escribe al día, a los dos, a la semana y al mes; luego deja una puerta abierta."
+    },
+    {
+     "title": "Subir despacio, bajar rápido",
+     "simple": "Se aumenta la carga poco a poco hasta que algo falla y entonces se reduce fuerte.",
+     "lesson": "Descubre el límite sin quedarse en él.",
+     "life": "Añade un proyecto cada vez; al primer atraso, corta la mitad de los pendientes nuevos."
+    },
+    {
+     "title": "Colas demasiado largas",
+     "simple": "Aceptar todo parece amable y vuelve lento todo.",
+     "lesson": "Rechazar a tiempo es cortesía.",
+     "life": "Pon un aviso: «esta semana no puedo tomar más; escríbeme el lunes»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Llegó?",
+     "text": "Confirma."
+    },
+    {
+     "title": "Sube lento",
+     "text": "Baja rápido."
+    }
+   ],
+   "keyTerms": [
+    "conocimiento-comun",
+    "retroalimentacion",
+    "limite-de-trabajo-en-curso",
+    "escucha-activa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Las mentes de los demás",
+   "lede": "Pensar en lo que piensa que pienso no tiene fin. Cambiar las reglas suele ahorrar más que jugar bien.",
+   "centralIdea": "En vez de adivinar qué piensa el otro, busca o crea juegos en los que ser honesto sea lo mejor.",
+   "simple": [
+    "Si quien parte el pastel elige el último, partirá parejo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Equilibrio malo",
+     "simple": "A veces todos hacen lo mejor para sí y todos quedan peor.",
+     "lesson": "La culpa es del juego.",
+     "life": "Si nadie toma vacaciones por temor a quedar mal, pon un mínimo obligatorio.",
+     "crossRef": "Es el dilema del prisionero."
+    },
+    {
+     "title": "Cascadas",
+     "simple": "Seguir a otros parece prudente hasta que nadie usa información propia.",
+     "lesson": "Distingue acciones de conocimientos.",
+     "life": "Pregunta «¿qué sabes tú, aparte de que los demás lo hacen?»."
+    },
+    {
+     "title": "Reglas que piden la verdad",
+     "simple": "En una subasta de segundo precio conviene ofrecer lo que de verdad vale para ti.",
+     "lesson": "Un buen mecanismo quita el cálculo.",
+     "life": "Pide a cada persona su preferencia con una regla en la que no gane por exagerar."
+    },
+    {
+     "title": "Amabilidad computacional",
+     "simple": "Dar opciones concretas ahorra trabajo al otro. «Lo que quieras» se lo carga.",
+     "lesson": "Reduce lo que otros deben calcular.",
+     "life": "Cambia «¿cuándo puedes?» por «¿martes a las tres o jueves a las diez?»."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Diseña fácil",
+     "text": "Cuenta cuánto deben pensar los demás para cumplir lo que pides. Ese costo también es tuyo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Cambia el juego",
+     "text": "No solo la jugada."
+    },
+    {
+     "title": "¿Martes o jueves?",
+     "text": "Gracias."
+    }
+   ],
+   "keyTerms": [
+    "diseno-de-mecanismos",
+    "subasta-de-segundo-precio",
+    "dilema-del-prisionero",
+    "cascada-de-informacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Racional con poco",
+   "lede": "La vida no da memoria ni tiempo infinitos. Un método que casi siempre acierta y cuesta poco puede ser la mejor decisión posible.",
+   "centralIdea": "Buen proceso con tiempo limitado: eso es ser racional.",
+   "simple": [
+    "No midas la sala con láser para poner una alfombra."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Perdonarse",
+     "simple": "Si usaste un buen método y salió mal, no hay error que castigar.",
+     "lesson": "La culpa sin error es ruido.",
+     "life": "Al revisar, pregunta solo por el procedimiento y corrige si cambió la información."
+    },
+    {
+     "title": "Elegir el esfuerzo",
+     "simple": "Más cálculo cuesta. Gástalo en lo caro e irreversible.",
+     "lesson": "Presupuesta la reflexión.",
+     "life": "Asigna a tus decisiones de la semana cinco minutos, una hora o un día."
+    },
+    {
+     "title": "Preferir problemas fáciles",
+     "simple": "Puedes escoger situaciones que pidan menos cálculo.",
+     "lesson": "La sencillez es una ventaja.",
+     "life": "Elige el estacionamiento algo más lejano con sitio seguro si buscar te arruina la llegada."
+    },
+    {
+     "title": "Tu tabla de reglas",
+     "simple": "Parar, explorar, ordenar, guardar, priorizar, simplificar, aflojar.",
+     "lesson": "Reconocer la clase de problema es media solución.",
+     "life": "Escribe un ejemplo tuyo de cada una y la regla que usarás."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Buen método",
+     "text": "Sin garantía."
+    },
+    {
+     "title": "¿Qué clase es?",
+     "text": "Y aplica."
+    }
+   ],
+   "keyTerms": [
+    "racionalidad-limitada",
+    "satisfacer",
+    "resultadismo",
+    "heuristica"
+   ],
+   "exercises": []
+  }
+ ]
+}

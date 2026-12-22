@@ -1,0 +1,633 @@
+{
+ "slug": "peak",
+ "title": "Peak",
+ "titleEs": "Número uno: secretos para ser el mejor en lo que nos propongamos",
+ "author": "Anders Ericsson y Robert Pool",
+ "year": 2016,
+ "level": 13,
+ "order": 78,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Ericsson dedicó su carrera a estudiar a los mejores. Encontró que su diferencia principal es una clase especial de práctica: con meta precisa, esfuerzo en el límite, respuesta inmediata y, si se puede, un maestro.",
+ "whyItMatters": "Hacer algo muchos años no te vuelve experto; te vuelve cómodo. Saber practicar permite seguir mejorando a cualquier edad en lo que de verdad te importa.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Repetir no es practicar",
+   "lede": "Aprendemos a conducir y nos quedamos ahí treinta años. La automatización da comodidad y detiene el progreso. Mejorar exige salir de ella a propósito.",
+   "centralIdea": "Después de lograr un nivel aceptable, repetir lo mismo casi no mejora nada.",
+   "simple": [
+    "Cantar mil veces la misma canción mal la graba mal."
+   ],
+   "rules": [
+    {
+     "label": "Práctica con propósito",
+     "text": "Meta concreta, concentración, respuesta y salir de lo cómodo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Meta concreta",
+     "simple": "«Tocar mejor» no guía. «Tocar este pasaje tres veces sin error a esta velocidad» sí. La precisión permite saber si hoy avanzaste.",
+     "lesson": "Divide hasta que puedas comprobarlo hoy.",
+     "life": "Escribe para tu habilidad una meta de una sola sesión que otra persona pudiera verificar."
+    },
+    {
+     "title": "Atención entera",
+     "simple": "Media hora concentrada supera a dos horas distraídas. Si puedes pensar en otra cosa, estás repitiendo.",
+     "lesson": "Menos tiempo y más presencia.",
+     "life": "Practica veinticinco minutos sin teléfono y para en cuanto pierdas el foco."
+    },
+    {
+     "title": "Respuesta",
+     "simple": "Sin saber qué falló no puedes corregirlo. Puede venir de un maestro, una grabación o una prueba.",
+     "lesson": "Busca la señal rápida y específica.",
+     "life": "Grábate una vez por semana y anota un solo error para la siguiente sesión."
+    },
+    {
+     "title": "Fuera de lo cómodo",
+     "simple": "Si no cuesta, no cambia. Tampoco debe ser imposible.",
+     "lesson": "Un poco más allá de lo que ya te sale.",
+     "life": "Sube la dificultad cuando aciertes ocho de cada diez y bájala si aciertas menos de la mitad."
+    },
+    {
+     "title": "Romper la meseta",
+     "simple": "Empujar más fuerte no suele bastar. Hay que probar un ángulo nuevo y encontrar qué pieza concreta te detiene.",
+     "lesson": "El límite casi nunca es general.",
+     "life": "Haz la tarea algo más rápido de lo que puedes y observa qué parte se rompe primero. Entrena esa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué meta tiene hoy?",
+     "text": "Una."
+    },
+    {
+     "title": "¿Qué se rompe primero?",
+     "text": "Eso practica."
+    }
+   ],
+   "keyTerms": [
+    "practica-con-proposito",
+    "meseta-de-aprendizaje",
+    "dificultad-deseable",
+    "retroalimentacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Un cuerpo y un cerebro que se adaptan",
+   "lede": "El cuerpo busca equilibrio. Si lo obligas a salir de él de forma repetida, cambia hasta que la nueva exigencia se vuelva normal. Con el cerebro ocurre algo parecido.",
+   "centralIdea": "El entrenamiento no revela una capacidad fija; la construye.",
+   "simple": [
+    "La mano que rema hace callo. La que no, no."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Desequilibrio útil",
+     "simple": "Un reto mantenido provoca adaptación. Uno demasiado grande lesiona o agota.",
+     "lesson": "Empuja, descansa, sube.",
+     "life": "Planea tres semanas de aumento suave y una de descarga."
+    },
+    {
+     "title": "El cerebro se moldea",
+     "simple": "Quien memoriza muchas rutas o practica un instrumento muestra cambios en las zonas que usa. Es más rápido en jóvenes y sigue siendo posible en adultos.",
+     "lesson": "La edad ajusta el método y no cierra la puerta.",
+     "life": "Si aprendes algo pasados los cuarenta, da más espacio al descanso y más sesiones cortas."
+    },
+    {
+     "title": "Tiene costo",
+     "simple": "Especializar una zona puede quitar recursos a otra, y lo que no se usa retrocede.",
+     "lesson": "Toda mejora pide mantenimiento.",
+     "life": "Decide qué dos habilidades quieres conservar y dales una sesión mensual."
+    },
+    {
+     "title": "Potencial",
+     "simple": "No es un recipiente que se llena, es algo que se fabrica en parte.",
+     "lesson": "Eso no significa que todo sea posible para todos.",
+     "life": "Sustituye «¿tengo talento?» por «¿qué practicaría alguien en mi lugar durante seis meses?»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Empuja y descansa",
+     "text": "Las dos."
+    },
+    {
+     "title": "Se fabrica",
+     "text": "Con tiempo."
+    }
+   ],
+   "keyTerms": [
+    "mentalidad-de-crecimiento",
+    "practica-espaciada",
+    "dificultad-deseable"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Representaciones mentales",
+   "lede": "Es la idea central del libro. La práctica buena construye mapas internos: el ajedrecista ve posiciones con sentido, la enfermera ve un cuadro clínico. Con ellos se recuerda, se prevé y se corrige.",
+   "centralIdea": "El experto ve estructuras donde el novato ve piezas sueltas.",
+   "simple": [
+    "Tú ves letras. Un chino ve palabras. Mira tú estas: también ves palabras."
+   ],
+   "rules": [
+    {
+     "label": "Círculo",
+     "text": "Mejor representación, mejor ejecución; mejor ejecución, mejor representación."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "No es memoria general",
+     "simple": "Con posiciones reales, un maestro recuerda todo. Con piezas al azar, poco más que tú. Su memoria vive en el significado.",
+     "lesson": "Lo específico no se traslada solo.",
+     "life": "No busques «mejorar la memoria». Aprende la estructura de tu tema."
+    },
+    {
+     "title": "Prever",
+     "simple": "La representación permite adivinar lo siguiente. Un buen portero lee el cuerpo antes del disparo.",
+     "lesson": "Anticipar es una señal de pericia.",
+     "life": "Detén un video de tu oficio y di qué ocurrirá. Compara."
+    },
+    {
+     "title": "Corregirse solo",
+     "simple": "Quien sabe cómo debe sonar detecta el error sin maestro.",
+     "lesson": "Primero construye el modelo de lo bueno.",
+     "life": "Reúne tres ejemplos excelentes y escribe qué comparten antes de producir el tuyo."
+    },
+    {
+     "title": "Planear",
+     "simple": "Los buenos escritores no vuelcan lo que saben: imaginan al lector y ajustan.",
+     "lesson": "El mapa dirige el trabajo.",
+     "life": "Antes de empezar, dibuja el resultado final y sus partes."
+    },
+    {
+     "title": "Medirla",
+     "simple": "Puedes comprobar la tuya explicando sin mirar o reconstruyendo de memoria.",
+     "lesson": "Los huecos aparecen.",
+     "life": "Cierra este capítulo y dibuja el círculo de la regla con un ejemplo propio.",
+     "crossRef": "Son los bloques de A Mind for Numbers."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cómo suena bien?",
+     "text": "Primero eso."
+    },
+    {
+     "title": "¿Qué viene ahora?",
+     "text": "Adivina y mira."
+    }
+   ],
+   "keyTerms": [
+    "representacion-mental",
+    "bloque-de-conocimiento",
+    "intuicion-experta",
+    "practica-de-recuperacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "La regla de oro",
+   "lede": "Se distingue de la práctica con propósito en que el campo está desarrollado: hay criterios claros, técnicas de enseñanza y ejercicios para cada debilidad.",
+   "centralIdea": "La práctica deliberada usa métodos que ya formaron expertos y un maestro que los conoce.",
+   "simple": [
+    "No solo escalas con ganas. Escalas con guía y mapa."
+   ],
+   "rules": [
+    {
+     "label": "Rasgos",
+     "text": "Técnicas probadas, fuera de lo cómodo, metas definidas, acción consciente, respuesta, buenas representaciones y mejora sobre fundamentos correctos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Violines",
+     "simple": "Al comparar estudiantes de música, los mejores habían acumulado más práctica a solas. No encontró a nadie que llegara arriba con poca.",
+     "lesson": "La diferencia estuvo sobre todo en horas de esa clase de práctica.",
+     "life": "Cuenta cuántas de tus horas de la semana pasada fueron de ejercicio en tu límite, no de uso."
+    },
+    {
+     "title": "El error de las diez mil horas",
+     "simple": "El número famoso es un promedio a cierta edad en un campo y no una frontera. Además olvida que importa el tipo de práctica.",
+     "lesson": "Las horas no son magia.",
+     "life": "Sustituye «llevo cinco años» por «he trabajado estas cuatro debilidades»."
+    },
+    {
+     "title": "Bases bien puestas",
+     "simple": "Un defecto temprano estorba después.",
+     "lesson": "Vuelve al fundamento cuando te atasques.",
+     "life": "Pide a un maestro que revise solo tu técnica básica una vez al semestre."
+    },
+    {
+     "title": "Donde no hay campo",
+     "simple": "Si no existen expertos claros ni maestros, acércate: encuentra a los mejores por resultados, averigua qué hacen distinto y diseña ejercicios.",
+     "lesson": "La fama no es buena medida.",
+     "life": "Pregunta a varios colegas a quién llamarían en una emergencia. Estudia a quien se repita."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿En mi límite?",
+     "text": "Cuenta esas horas."
+    },
+    {
+     "title": "¿A quién llamarían?",
+     "text": "Estudia a esa persona."
+    }
+   ],
+   "keyTerms": [
+    "practica-deliberada",
+    "practica-con-proposito",
+    "mentoria",
+    "regresion-a-la-media"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Practicar en el trabajo",
+   "lede": "Los cursos donde solo se escucha cambian poco la práctica. Se mejora haciendo, fallando sin peligro y volviendo a intentar.",
+   "centralIdea": "Convierte tareas reales en ocasiones de entrenar, con respuesta y sin esperar a un curso.",
+   "simple": [
+    "No aprendes a nadar oyendo una charla de agua."
+   ],
+   "rules": [
+    {
+     "label": "Preguntar",
+     "text": "No «¿qué sabrá la gente?», sino «¿qué podrá hacer?»."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Tres mitos",
+     "simple": "Que las capacidades están fijas, que hacerlo mucho basta y que solo falta esforzarse.",
+     "lesson": "Los tres excusan de diseñar la práctica.",
+     "life": "Escucha cuál dice tu equipo y contéstalo con un ejemplo."
+    },
+    {
+     "title": "Trabajar aprendiendo",
+     "simple": "Una presentación puede ser ejercicio si alguien observa un punto concreto y se comenta al terminar.",
+     "lesson": "No añade horas.",
+     "life": "Antes de tu próxima exposición, pide a dos colegas que vigilen solo tus transiciones."
+    },
+    {
+     "title": "Simular con respuesta",
+     "simple": "Un banco de casos con solución conocida permite cientos de intentos en una tarde.",
+     "lesson": "El juicio también se entrena.",
+     "life": "Reúne veinte casos resueltos, tápales el final y haz que el equipo decida. Discutan los fallados."
+    },
+    {
+     "title": "Años y calidad",
+     "simple": "La experiencia sin corrección puede empeorar el desempeño.",
+     "lesson": "Antigüedad no garantiza actualización.",
+     "life": "Escoge una práctica que haces desde hace años y compárala con la recomendación actual."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Protege el ensayo",
+     "text": "Reserva tiempo donde equivocarse no cueste. Si solo hay función y nunca ensayo, nadie mejorará."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Qué podrá hacer?",
+     "text": "Pregunta de curso."
+    },
+    {
+     "title": "Veinte casos",
+     "text": "Una tarde."
+    }
+   ],
+   "keyTerms": [
+    "practica-deliberada",
+    "retroalimentacion",
+    "practica-de-recuperacion",
+    "decision-naturalista"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Practicar en la vida diaria",
+   "lede": "Aquí comienza la parte del camino largo. Casi todo lo del laboratorio se puede usar en casa, con un presupuesto pequeño.",
+   "centralIdea": "Busca un maestro adecuado, concéntrate de verdad y vence las mesetas atacando su punto débil.",
+   "simple": [
+    "Un buen guía te ahorra diez años de vueltas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Elegir maestro",
+     "simple": "No tiene que ser famoso: debe haber llevado a otros más allá de tu nivel y saber explicar por qué.",
+     "lesson": "Pregunta por sus alumnos.",
+     "life": "Pide una clase de prueba y fíjate si te da un ejercicio para tu error concreto."
+    },
+    {
+     "title": "Cambiar de maestro",
+     "simple": "Uno sirve hasta cierto punto.",
+     "lesson": "Agradecer y avanzar es normal.",
+     "life": "Si en seis meses no hay ejercicios nuevos, conversa o busca otro."
+    },
+    {
+     "title": "Sin maestro",
+     "simple": "Divide, copia un modelo, compara y corrige.",
+     "lesson": "Enfoca, recibe respuesta y arregla.",
+     "life": "Toma un texto que admires, anota ideas, reescríbelo de memoria y compara. Franklin lo hacía."
+    },
+    {
+     "title": "Sesiones cortas",
+     "simple": "La concentración total cansa. Más de una hora seguida es difícil para casi todos, y pocas veces se pasa de cuatro al día.",
+     "lesson": "Calidad y sueño.",
+     "life": "Programa bloques de cuarenta minutos a la hora en que más despierto estás."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y sus alumnos?",
+     "text": "Pregunta."
+    },
+    {
+     "title": "Copia, tapa, compara",
+     "text": "Repite."
+    }
+   ],
+   "keyTerms": [
+    "practica-deliberada",
+    "mentoria",
+    "practica-de-recuperacion",
+    "registro-de-tiempo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Mantener el ánimo",
+   "lede": "Quienes persisten también se cansan. Han organizado su vida para que practicar sea más fácil que no hacerlo y han creado motivos que pesan.",
+   "centralIdea": "No existe una fuerza de voluntad general; hay razones para seguir y razones para dejarlo.",
+   "simple": [
+    "Deja los zapatos junto a la cama y el amigo en la puerta."
+   ],
+   "rules": [
+    {
+     "label": "Dos palancas",
+     "text": "Debilita las razones para parar. Refuerza las razones para continuar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Menos razones para parar",
+     "simple": "Horario fijo, sueño suficiente, teléfono lejos y permiso para sesiones breves.",
+     "lesson": "El entorno decide muchas mañanas.",
+     "life": "Pon tu práctica antes de lo que más te distrae."
+    },
+    {
+     "title": "Más razones para seguir",
+     "simple": "Verte como alguien que hace esto, disfrutar el avance y compartirlo.",
+     "lesson": "La identidad sostiene.",
+     "life": "Di «estoy aprendiendo a dibujar» y muestra una pieza por semana.",
+     "crossRef": "Es lo que propone Atomic Habits."
+    },
+    {
+     "title": "Creer que se puede",
+     "simple": "Quien no cree no insiste. Conocer a alguien parecido que lo logró ayuda.",
+     "lesson": "Busca ejemplos cercanos.",
+     "life": "Habla con una persona que empezó tarde y pregunta por su segundo año."
+    },
+    {
+     "title": "Grupo",
+     "simple": "Un pequeño círculo de personas con la misma meta corrige y acompaña.",
+     "lesson": "Elige la compañía a propósito.",
+     "life": "Forma un grupo de tres con reunión quincenal y una tarea para cada uno."
+    },
+    {
+     "title": "No dejarlo en la caída",
+     "simple": "Acuerda contigo volver al nivel anterior antes de decidir abandonar.",
+     "lesson": "Muchas veces, al volver, ya no quieres irte.",
+     "life": "Escribe hoy esa promesa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué me haría parar?",
+     "text": "Quítalo."
+    },
+    {
+     "title": "Primero vuelvo",
+     "text": "Luego decido."
+    }
+   ],
+   "keyTerms": [
+    "bucle-del-habito",
+    "motivacion-intrinseca",
+    "intencion-de-implementacion",
+    "conexion-social"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "El camino hacia lo extraordinario",
+   "lede": "Los expertos no nacieron practicando ocho horas. Hubo curiosidad, apoyo, un maestro amable, otro exigente y años de dedicación elegida.",
+   "centralIdea": "Se empieza jugando, se sigue en serio, se entrega uno por completo y algunos abren camino nuevo.",
+   "simple": [
+    "Primero patea la pelota por gusto. Después pide entrenador."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro etapas",
+     "text": "Interés, seriedad, compromiso e innovación."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Interés",
+     "simple": "El juego y la atención de adultos prenden la chispa.",
+     "lesson": "No lo conviertas pronto en obligación.",
+     "life": "Si acompañas a un niño, pregunta qué descubrió y no cuánto practicó."
+    },
+    {
+     "title": "Seriedad",
+     "simple": "Llegan lecciones, rutina y pequeños triunfos.",
+     "lesson": "La motivación externa ayuda hasta que nace la propia.",
+     "life": "Celebra un avance concreto cada mes y deja que elija parte de lo que practica."
+    },
+    {
+     "title": "Compromiso",
+     "simple": "La persona toma la decisión y busca los mejores maestros.",
+     "lesson": "Cuesta tiempo, dinero y vida social.",
+     "life": "Antes de entrar en esta etapa escribe a qué renunciarás y durante cuánto."
+    },
+    {
+     "title": "Ventanas de edad",
+     "simple": "Algunas capacidades del cuerpo o del oído se desarrollan mejor temprano. La mayoría admite mejora adulta.",
+     "lesson": "Averigua cuál es tu caso.",
+     "life": "Pregunta a un profesional qué límites reales existen y qué parte queda abierta."
+    },
+    {
+     "title": "Crear algo nuevo",
+     "simple": "Los innovadores dominaron antes lo conocido.",
+     "lesson": "La inspiración llega sobre una base.",
+     "life": "Copia bien a tres maestros antes de buscar tu estilo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Primero gusto",
+     "text": "Luego rigor."
+    },
+    {
+     "title": "¿A qué renuncio?",
+     "text": "Escríbelo."
+    }
+   ],
+   "keyTerms": [
+    "motivacion-intrinseca",
+    "practica-deliberada",
+    "mentalidad-de-crecimiento",
+    "generacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "¿Y el talento?",
+   "lede": "Ericsson no encontró casos claros de maestría sin entrenamiento. Otros investigadores estiman que la práctica explica una parte importante, pero no toda. Conviene conocer las dos posturas.",
+   "centralIdea": "Detrás de los prodigios suele aparecer mucha práctica temprana; el talento explica menos de lo que se cree, aunque el debate sigue.",
+   "simple": [
+    "Viste la flor. No viste a quien la regó tres años."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Mirar la historia completa",
+     "simple": "Los relatos de genio omiten horas, familia y maestros.",
+     "lesson": "Pregunta qué hubo antes.",
+     "life": "Lee sobre un prodigio y calcula a qué edad empezó y cuántas horas semanales dedicaba."
+    },
+    {
+     "title": "Lo innato indirecto",
+     "simple": "Estatura en ciertos deportes es una ventaja evidente. En otros campos pueden influir interés, atención o gusto por practicar.",
+     "lesson": "No es lo mismo ventaja inicial que techo.",
+     "life": "Diferencia en ti lo que es límite físico y lo que es falta de método."
+    },
+    {
+     "title": "Inteligencia al inicio",
+     "simple": "Puede ayudar al comenzar; entre expertos pesa menos porque la representación específica toma el relevo.",
+     "lesson": "El arranque no decide la llegada.",
+     "life": "No abandones por ser el más lento del primer mes."
+    },
+    {
+     "title": "Etiquetas que se cumplen",
+     "simple": "Decir a un niño que no sirve para números le quita práctica y luego parece cierto.",
+     "lesson": "La creencia crea la prueba.",
+     "life": "Cambia «no es lo tuyo» por «te falta esta pieza».",
+     "crossRef": "Es la profecía autocumplida."
+    },
+    {
+     "title": "Cautela con la promesa",
+     "simple": "«Cualquiera puede ser el mejor» es falso y cruel. «Casi cualquiera puede mejorar mucho» está bien apoyado.",
+     "lesson": "Espera progreso y no milagros.",
+     "life": "Fija tu meta respecto a ti mismo en un año."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién la regó?",
+     "text": "Pregunta."
+    },
+    {
+     "title": "Mejorar mucho",
+     "text": "Sí. El mejor, tal vez no."
+    }
+   ],
+   "keyTerms": [
+    "profecia-autocumplida",
+    "sesgo-de-supervivencia",
+    "mentalidad-de-crecimiento",
+    "practica-deliberada"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Diseñar tu propio plan",
+   "lede": "La mejor herencia del libro es una pregunta: ¿cómo se entrenaría esto si lo tomáramos en serio? Vale para medicina, enseñanza, liderazgo o cocina.",
+   "centralIdea": "Escoge una habilidad, encuentra tu punto débil y construye seis meses de práctica comprobable.",
+   "simple": [
+    "No digas «quiero cantar». Di «martes, jueves y sábado, esta nota»."
+   ],
+   "rules": [
+    {
+     "label": "Plan",
+     "text": "Modelo, partes, debilidad, ejercicio, respuesta, medida y revisión."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Descompón",
+     "simple": "Una habilidad grande son varias pequeñas.",
+     "lesson": "Entrena una cada vez.",
+     "life": "Divide «hablar en público» en abrir, pausar, explicar, responder y cerrar. Puntúate en cada parte."
+    },
+    {
+     "title": "Ejercicio propio",
+     "simple": "Crea una tarea breve que castigue justo tu debilidad.",
+     "lesson": "Si acierta siempre, cámbialo.",
+     "life": "Para mejorar tus pausas, cuenta una historia de un minuto con cinco silencios marcados."
+    },
+    {
+     "title": "Medida",
+     "simple": "Elige una señal cada dos semanas.",
+     "lesson": "Lo que no se mide se imagina.",
+     "life": "Guarda una muestra fechada y compárala con la anterior a ciegas, si puedes."
+    },
+    {
+     "title": "Uso y práctica",
+     "simple": "Tocar por placer también importa, pero no lo cuentes como entrenamiento.",
+     "lesson": "Reserva sitio para ambas cosas.",
+     "life": "Divide tu semana en tres partes de ejercicio y una de disfrute."
+    },
+    {
+     "title": "Enseñar así",
+     "simple": "Un buen curso empieza por lo que el alumno debe lograr y le da intentos con respuesta.",
+     "lesson": "Menos exposición y más acción.",
+     "life": "Rediseña una clase tuya con diez minutos de explicación y treinta de práctica corregida."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y si fuera en serio?",
+     "text": "Entrena así."
+    },
+    {
+     "title": "Muestra con fecha",
+     "text": "Cada dos semanas."
+    }
+   ],
+   "keyTerms": [
+    "practica-deliberada",
+    "representacion-mental",
+    "retroalimentacion",
+    "objetivo-proximo"
+   ],
+   "exercises": []
+  }
+ ]
+}

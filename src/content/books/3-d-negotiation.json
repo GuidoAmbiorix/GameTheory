@@ -1,0 +1,651 @@
+{
+ "slug": "3-d-negotiation",
+ "title": "3-D Negotiation",
+ "titleEs": "Negociación en tres dimensiones",
+ "author": "David A. Lax y James K. Sebenius",
+ "year": 2006,
+ "level": 4,
+ "order": 55,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "La mayoría negocia solo en la mesa. Lax y Sebenius añaden dos dimensiones: el diseño del trato, que crea valor, y la preparación del escenario, que decide quién se sienta, sobre qué y en qué orden.",
+ "whyItMatters": "Cuando una negociación se atasca, mejorar tus frases suele ayudar poco. Cambiar las partes, los temas o las alternativas puede desatascarla sin una sola discusión.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Tres dimensiones a la vez",
+   "lede": "La primera dimensión son las tácticas. La segunda, el diseño del trato. La tercera, el escenario. Quien trabaja solo la primera juega una partida que otro acomodó.",
+   "centralIdea": "Lo que ocurre en la mesa depende de lo que hiciste fuera de ella.",
+   "simple": [
+    "Un buen jugador patea bien. Uno mejor elige la cancha."
+   ],
+   "rules": [
+    {
+     "label": "Las tres",
+     "text": "Tácticas: personas y proceso en la mesa. Diseño: valor y sustancia. Escenario: partes, temas, alternativas y secuencia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Primera dimensión",
+     "simple": "Escuchar, proponer, conceder y cerrar. Es la visible y la que más se enseña.",
+     "lesson": "Necesaria, pero limitada por lo que ya está puesto.",
+     "life": "Cuando te atasques, pregúntate si el problema es cómo hablas o con quién estás hablando."
+    },
+    {
+     "title": "Segunda dimensión",
+     "simple": "Buscar acuerdos que valgan más para todos y se sostengan.",
+     "lesson": "Dibuja el trato antes de discutir el precio.",
+     "life": "Lista qué valora cada lado de manera distinta y busca un cambio entre esas diferencias."
+    },
+    {
+     "title": "Tercera dimensión",
+     "simple": "Actuar antes y lejos de la mesa para que el sí sea la opción más atractiva.",
+     "lesson": "El escenario pesa más que la elocuencia.",
+     "life": "Antes de pedir un presupuesto, averigua a quién consulta quien lo aprueba y habla con esa persona.",
+     "crossRef": "Es poder de agenda, visto también en teoría de juegos."
+    },
+    {
+     "title": "Ganarse el acuerdo o cambiar el juego",
+     "simple": "A veces la mejor respuesta a una oferta mala es traer otro comprador, no mejorar el argumento.",
+     "lesson": "Trabaja sobre las opciones, no solo sobre las opiniones.",
+     "life": "Escribe tres movimientos fuera de la mesa que mejorarían tu próxima negociación."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mesa, trato, escenario",
+     "text": "Trabaja los tres."
+    },
+    {
+     "title": "¿Me atasqué?",
+     "text": "Sal de la mesa."
+    }
+   ],
+   "keyTerms": [
+    "preparacion-del-escenario",
+    "diseno-del-trato",
+    "poder-de-agenda",
+    "negociacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Diagnostica las barreras",
+   "lede": "Las barreras viven en las tres dimensiones: trato personal malo, un acuerdo sin valor suficiente o un escenario equivocado. El remedio depende del diagnóstico.",
+   "centralIdea": "Antes de elegir táctica, averigua qué impide el acuerdo.",
+   "simple": [
+    "Si el carro no arranca, no siempre es la gasolina."
+   ],
+   "rules": [
+    {
+     "label": "Auditoría de barreras",
+     "text": "Revisa escenario, luego trato, luego tácticas. Así no confundes un síntoma con la causa."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Barreras personales",
+     "simple": "Desconfianza, estilos que chocan o mala comunicación.",
+     "lesson": "Se arreglan con proceso, presentación y paciencia.",
+     "life": "Si el tema avanza por escrito y se rompe en persona, cambia a los interlocutores o el formato."
+    },
+    {
+     "title": "Barreras de trato",
+     "simple": "La propuesta no supera lo que alguna parte tiene sin acuerdo.",
+     "lesson": "Ninguna sonrisa salva una mala propuesta.",
+     "life": "Calcula con honestidad si tu oferta le conviene más que quedarse como está. Si no, rediséñala."
+    },
+    {
+     "title": "Barreras de escenario",
+     "simple": "Falta quien decide, sobra quien bloquea o el orden está mal.",
+     "lesson": "Es la causa que menos se mira.",
+     "life": "Pregunta desde la primera reunión qué pasos internos faltan después de un sí."
+    },
+    {
+     "title": "Una estrategia que combine",
+     "simple": "La respuesta suele mezclar las tres dimensiones.",
+     "lesson": "No apuestes todo a una sola palanca.",
+     "life": "Para tu caso más atascado escribe una acción por dimensión y ponle fecha."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué estorba?",
+     "text": "Antes de empujar."
+    },
+    {
+     "title": "Mala oferta",
+     "text": "No se arregla con simpatía."
+    }
+   ],
+   "keyTerms": [
+    "diagnostico",
+    "preparacion-del-escenario",
+    "batna",
+    "zona-de-posible-acuerdo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Las partes correctas",
+   "lede": "Muchos acuerdos fracasan por alguien que nunca se sentó. El mapa incluye a quienes están y a quienes deberían estar.",
+   "centralIdea": "Dibuja a todos los que pueden decidir, influir, bloquear o ejecutar.",
+   "simple": [
+    "Invitaste al novio y olvidaste a la familia."
+   ],
+   "rules": [
+    {
+     "label": "Mapa de partes",
+     "text": "Quién decide, quién aconseja, quién puede vetar, quién lo ejecutará y quién pagará el costo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Los que faltan",
+     "simple": "Una parte de alto valor puede querer más que nadie tu oferta y no saber que existes.",
+     "lesson": "Busca a quien más gana.",
+     "life": "Antes de rebajar tu precio, pregunta quién valoraría más lo que vendes y visítalo."
+    },
+    {
+     "title": "Bloqueos internos",
+     "simple": "Dentro de cada organización hay otra negociación. Área legal, finanzas y sindicato pueden frenar un sí.",
+     "lesson": "Ayuda al otro a ganar su negociación de casa.",
+     "life": "Ofrece a tu interlocutor un resumen de una página que pueda enseñar a su jefatura."
+    },
+    {
+     "title": "Agentes con intereses propios",
+     "simple": "Un intermediario puede ganar con cerrar rápido o con alargar.",
+     "lesson": "Mira cómo cobra.",
+     "life": "Pregunta a tu agente cómo cambia su ganancia si esperas tres meses.",
+     "crossRef": "Es el problema principal-agente."
+    },
+    {
+     "title": "Demasiada gente",
+     "simple": "Añadir partes añade apoyo y también complicación.",
+     "lesson": "Incluye a quien cambia el resultado, no a todos.",
+     "life": "Separa en dos listas: quién debe estar en la mesa y a quién basta con informar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién falta?",
+     "text": "Y ¿quién veta?"
+    },
+    {
+     "title": "¿Cómo cobra?",
+     "text": "Pregunta del agente."
+    }
+   ],
+   "keyTerms": [
+    "agente-con-mandato",
+    "principal-agente",
+    "jugadores-detras-de-la-mesa",
+    "votante-pivote"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Los intereses completos",
+   "lede": "También pesan la relación, el proceso, la imagen, el futuro y la justicia. Tres errores repetidos: creer que todo es precio, confundir postura con interés y proyectar lo tuyo en el otro.",
+   "centralIdea": "El precio es un interés entre muchos y rara vez el único que decide.",
+   "simple": [
+    "Pide agua. Quizás tiene calor y le basta una ventana."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Intereses ocultos a plena vista",
+     "simple": "Las preguntas directas ayudan, y también mirar decisiones pasadas y hablar con quienes lo conocen.",
+     "lesson": "Escuchar es investigar.",
+     "life": "Pregunta «de todo esto, ¿qué es lo que más te complicaría la vida?»."
+    },
+    {
+     "title": "El trato social",
+     "simple": "Las personas aceptan menos dinero por un proceso que sienten digno y rechazan ganancias que humillan.",
+     "lesson": "Cuida cómo llega la propuesta.",
+     "life": "Consulta antes de decidir a quien vaya a cargar con el cambio.",
+     "crossRef": "Lo muestra el juego del ultimátum."
+    },
+    {
+     "title": "Preguntar por prioridades",
+     "simple": "Saber qué vale más para el otro permite cambiar poco por mucho.",
+     "lesson": "Ordenar es más útil que enumerar.",
+     "life": "Pide que reparta cien puntos entre plazo, precio, calidad y servicio. Haz tú lo mismo."
+    },
+    {
+     "title": "Evitar la proyección",
+     "simple": "Suponemos que valora lo mismo que nosotros o justo lo contrario.",
+     "lesson": "Comprueba.",
+     "life": "Escribe tus tres suposiciones sobre la otra parte y conviértelas en preguntas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "No todo es precio",
+     "text": "Pregunta por el resto."
+    },
+    {
+     "title": "Cien puntos",
+     "text": "¿Dónde los pone?"
+    }
+   ],
+   "keyTerms": [
+    "intereses-vs-posiciones",
+    "juego-del-ultimatum",
+    "procedimiento-justo",
+    "criterio-intuitivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "La alternativa sin acuerdo",
+   "lede": "Por eso la alternativa propia se mejora y la del otro se estudia. Moverla puede valer más que cualquier concesión.",
+   "centralIdea": "El acuerdo compite contra lo que cada lado haría sin él.",
+   "simple": [
+    "Si tienes otra casa donde dormir, no aceptas la cama rota."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La tuya",
+     "simple": "Una buena alternativa permite pedir con calma y levantarse a tiempo.",
+     "lesson": "Constrúyela antes de necesitarla.",
+     "life": "Consigue una segunda oferta mientras la primera va bien, no cuando se cae."
+    },
+    {
+     "title": "La de ellos",
+     "simple": "Si el otro cree que estar sin ti le sale bien, no hay argumento que baste.",
+     "lesson": "Averigua qué piensa que pasará sin acuerdo.",
+     "life": "Pregunta «si esto no saliera, ¿qué harían?» y verifica si es tan bueno como suena."
+    },
+    {
+     "title": "Cambiar la percepción",
+     "simple": "Se puede mostrar con respeto que esperar también cuesta.",
+     "lesson": "Muestra consecuencias, no amenazas.",
+     "life": "Presenta una tabla sencilla con el costo mensual de mantener el problema."
+    },
+    {
+     "title": "Interdependencia de las dos",
+     "simple": "Mejorar la tuya puede empeorar la de ellos, y ellos pueden hacer lo mismo contigo.",
+     "lesson": "Protege tu alternativa mientras negocias.",
+     "life": "Revisa si has cerrado sin querer otras puertas, por ejemplo al anunciar que ya elegiste."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Su plan sin mí",
+     "text": "¿Es tan bueno?"
+    },
+    {
+     "title": "Segunda oferta",
+     "text": "Mientras todo va bien."
+    }
+   ],
+   "keyTerms": [
+    "batna",
+    "mejor-alternativa-maan",
+    "poder-de-negociacion",
+    "costo-de-esperar"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "La secuencia correcta",
+   "lede": "Se parte del final: imagina el acuerdo hecho y pregunta quién tuvo que decir que sí justo antes, y antes de esa persona, quién.",
+   "centralIdea": "El orden en que hablas con cada quien puede volver inevitable el acuerdo o imposible.",
+   "simple": [
+    "Primero convences a la abuela. Después, todos comen lo que ella coma."
+   ],
+   "rules": [
+    {
+     "label": "Mapa hacia atrás",
+     "text": "Destino, última persona difícil, quién la influye, quién influye a esa, y así hasta alguien a quien puedas llamar hoy."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Empezar por los aliados",
+     "simple": "Un apoyo respetado facilita el siguiente. Cada sí cambia lo que cuesta decir que no.",
+     "lesson": "Busca la primera ficha que mueva otras.",
+     "life": "Antes de presentar tu idea, consigue el apoyo de la persona cuya opinión pesa más para quien duda."
+    },
+    {
+     "title": "Cuándo no ir por el fácil",
+     "simple": "A veces reunir solo a los fáciles alarma al difícil y lo une con otros.",
+     "lesson": "Piensa en cómo leerá cada uno el orden.",
+     "life": "Pregúntate qué concluirá la persona difícil cuando se entere de que habló última."
+    },
+    {
+     "title": "Público o privado",
+     "simple": "Hablar en secreto evita coaliciones en contra; hacerlo abierto genera impulso.",
+     "lesson": "Elige según el riesgo de bloqueo.",
+     "life": "Para un cambio delicado, conversa uno a uno antes de la reunión general."
+    },
+    {
+     "title": "Prudencia",
+     "simple": "La secuencia no debe engañar. Decir a cada uno que los demás ya aceptaron destruye tu nombre.",
+     "lesson": "Usa hechos.",
+     "life": "Di exactamente quién apoya y con qué condiciones.",
+     "crossRef": "Es razonar hacia atrás, como en los juegos secuenciales."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Empieza por el final",
+     "text": "Y camina hacia hoy."
+    },
+    {
+     "title": "Orden honesto",
+     "text": "Nunca un sí inventado."
+    }
+   ],
+   "keyTerms": [
+    "mapa-hacia-atras",
+    "razonar-hacia-atras",
+    "efecto-de-arrastre",
+    "coalicion-ganadora"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "El proceso correcto",
+   "lede": "Subasta o trato directo, uno a uno o en grupo, con mediador o sin él. Cada formato favorece a alguien.",
+   "centralIdea": "Elegir cómo se negocia es ya negociar.",
+   "simple": [
+    "Escribir las reglas del juego vale más que una buena mano."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Subasta o negociación",
+     "simple": "La subasta ayuda cuando hay muchos compradores comparables. La conversación ayuda cuando el valor está en los detalles.",
+     "lesson": "Competencia y creatividad tiran en sentidos distintos.",
+     "life": "Si compras papel, pide cotizaciones. Si compras un servicio complejo, conversa con dos finalistas."
+    },
+    {
+     "title": "Un solo texto",
+     "simple": "Un borrador común que todos critican evita que cada parte defienda el suyo.",
+     "lesson": "Quien escribe orienta.",
+     "life": "Ofrécete a redactar el primer borrador y pide críticas, no aprobación.",
+     "crossRef": "Viene de Getting to Yes."
+    },
+    {
+     "title": "Terceros",
+     "simple": "Un mediador ayuda cuando nadie confía en lo que el otro revela.",
+     "lesson": "La persona correcta puede oír lo que tú no puedes preguntar.",
+     "life": "Si llevan tres reuniones repitiendo lo mismo, propongan un facilitador que ambos respeten."
+    },
+    {
+     "title": "Etapas",
+     "simple": "Acordar primero principios, luego detalles o al revés cambia el riesgo.",
+     "lesson": "Empieza por lo que genere avance real.",
+     "life": "Define en la primera reunión qué se decidirá en cada sesión y quién debe estar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Con qué formato?",
+     "text": "Decídelo tú primero."
+    },
+    {
+     "title": "Borrador común",
+     "text": "Pide críticas."
+    }
+   ],
+   "keyTerms": [
+    "diseno-de-mecanismos",
+    "subasta",
+    "procedimiento-de-un-solo-texto",
+    "agenda-binaria"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Crear valor con las diferencias",
+   "lede": "Buscar solo lo común deja valor en la mesa. Diferencias de costo, plazo, riesgo, pronóstico o prioridades permiten cambios en que ambos ganan.",
+   "centralIdea": "Lo que nos hace distintos es materia prima para el acuerdo.",
+   "simple": [
+    "Yo tengo pan y hambre de queso. Tú, al revés."
+   ],
+   "rules": [
+    {
+     "label": "Moverse al noreste",
+     "text": "En una gráfica con el valor de cada parte en un eje, avanza hacia donde suben los dos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Costo y valor",
+     "simple": "Da lo que te cuesta poco y al otro le vale mucho.",
+     "lesson": "Haz el cambio explícito.",
+     "life": "Ofrece capacitación que ya tienes grabada a cambio de un pago más rápido."
+    },
+    {
+     "title": "Plazos y riesgo",
+     "simple": "Quien puede esperar o soportar variación puede asumirla a cambio de algo.",
+     "lesson": "Pon el riesgo donde menos pese.",
+     "life": "Si tu cliente teme el costo variable, ofrécele tarifa fija con un margen que te cubra."
+    },
+    {
+     "title": "Pronósticos distintos",
+     "simple": "Si tú crees que venderás mucho y el otro lo duda, un pago ligado a resultados sirve a los dos.",
+     "lesson": "Conviertan la discusión en apuesta medible.",
+     "life": "Propón una parte fija y otra según ventas verificadas. Definan quién mide y cómo."
+    },
+    {
+     "title": "Capacidades que se completan",
+     "simple": "Uno sabe producir y otro llegar al cliente.",
+     "lesson": "Compara lo que cada uno hace mejor.",
+     "life": "Dibuja una tabla con tus fuerzas y las suyas y busca el cruce.",
+     "crossRef": "Es la ventaja comparativa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Diferencias",
+     "text": "Úsalas, no las borres."
+    },
+    {
+     "title": "¿No coincidimos?",
+     "text": "Apostemos con reglas."
+    }
+   ],
+   "keyTerms": [
+    "diseno-del-trato",
+    "ventaja-comparativa",
+    "opciones-de-beneficio-mutuo",
+    "reparto-del-riesgo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Acuerdos que duran",
+   "lede": "Conviene prever incentivos, cambios y tentaciones. El papel económico necesita además un entendimiento humano sobre cómo se trabajará.",
+   "centralIdea": "Un trato bueno el día de la firma puede romperse cuando cambia el mundo.",
+   "simple": [
+    "La boda es un día. El matrimonio, todos los demás."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Anticipar el cambio",
+     "simple": "Pregunta qué puede variar y a quién le convendrá incumplir entonces.",
+     "lesson": "Lo inestable se arregla antes de firmar.",
+     "life": "Haz un premortem del contrato: «Estamos en dos años y se rompió. ¿Por qué?»."
+    },
+    {
+     "title": "Proteger al vulnerable",
+     "simple": "Quien invierte primero queda expuesto.",
+     "lesson": "Reparte riesgos con garantías, pagos por etapas o salidas ordenadas.",
+     "life": "Si vas a comprar equipo para un solo cliente, pide compromiso mínimo o indemnización.",
+     "crossRef": "Es el problema de retención."
+    },
+    {
+     "title": "El espíritu del trato",
+     "simple": "Las partes firman el mismo papel con ideas distintas: ¿es una alianza o una compraventa?",
+     "lesson": "Hablen de lo no escrito.",
+     "life": "Conversen cómo decidirán, qué se avisarán y qué harán con un desacuerdo."
+    },
+    {
+     "title": "Que papel y espíritu coincidan",
+     "simple": "Un contrato lleno de sospecha destruye una alianza que pide confianza, y un abrazo sin contrato deja huecos.",
+     "lesson": "Revisa si se contradicen.",
+     "life": "Lee el contrato y pregúntate qué relación describiría a quien no los conoce."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Lleva a los que ejecutan",
+     "text": "Quien negocia se va y quien opera se queda. Súmalos antes de la firma."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Y si cambia?",
+     "text": "Escríbelo ya."
+    },
+    {
+     "title": "Letra y espíritu",
+     "text": "Que digan lo mismo."
+    }
+   ],
+   "keyTerms": [
+    "contrato-social-del-trato",
+    "problema-de-retencion",
+    "premortem",
+    "renegociacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "En la mesa",
+   "lede": "Crear y reclamar conviven. Si solo creas, te quitan. Si solo reclamas, nadie comparte lo que permitiría crear.",
+   "centralIdea": "Con el escenario y el trato preparados, las tácticas sirven para aprender, repartir y conservar el valor.",
+   "simple": [
+    "Hornear juntos y repartir con cuidado."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Moldear la percepción",
+     "simple": "El rango posible se define pronto: ancla con razones o neutraliza la del otro.",
+     "lesson": "Ante un ancla extrema, no contestes con números alrededor de ella.",
+     "life": "Di «esa cifra no sirve de base; veamos los datos del mercado» y presenta los tuyos."
+    },
+    {
+     "title": "Compartir de forma gradual",
+     "simple": "Revelar todo te expone; no revelar nada mata el valor.",
+     "lesson": "Da un dato y espera otro.",
+     "life": "Cuenta una prioridad tuya y pregunta por una suya. Continúa solo si responde."
+    },
+    {
+     "title": "Persuadir con su historia",
+     "simple": "Tu propuesta debe poder contarse como éxito en su casa.",
+     "lesson": "Escribe el discurso de victoria del otro.",
+     "life": "Redacta tres frases que tu contraparte podría decir a su gente al aceptar. Si no puedes, falta algo en la oferta."
+    },
+    {
+     "title": "Separar crear de repartir",
+     "simple": "Presenta paquetes que valgan lo mismo para ti y pregunta cuál prefiere.",
+     "lesson": "La elección revela prioridades sin interrogatorio.",
+     "life": "Lleva tres paquetes preparados y no ofrezcas descuentos sueltos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Un dato por otro",
+     "text": "Paso a paso."
+    },
+    {
+     "title": "Su discurso de victoria",
+     "text": "Escríbelo tú."
+    }
+   ],
+   "keyTerms": [
+    "anclaje",
+    "crear-destruir",
+    "salvar-la-cara",
+    "dilema-del-prisionero"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Una estrategia completa",
+   "lede": "Revisa el escenario, diseña el valor, prepara las tácticas y corrige según lo que aprendas. Es un ciclo, no una lista de una sola pasada.",
+   "centralIdea": "Une las tres dimensiones en un plan que empiece por el acuerdo final y vuelva hasta hoy.",
+   "simple": [
+    "Primero el plano, luego los ladrillos, después la pintura."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Preguntas de escenario",
+     "simple": "¿Partes, intereses, alternativas, secuencia y proceso son los mejores posibles?",
+     "lesson": "Si no, muévelos antes de sentarte.",
+     "life": "Dedica a esto la mitad del tiempo de preparación."
+    },
+    {
+     "title": "Preguntas de trato",
+     "simple": "¿Qué diferencia estamos desaprovechando? ¿Resiste un cambio?",
+     "lesson": "El valor primero, la división después.",
+     "life": "Pide a alguien ajeno que busque un cambio que no hayan visto."
+    },
+    {
+     "title": "Preguntas de mesa",
+     "simple": "¿Qué necesito aprender? ¿Qué ancla usaré? ¿Qué daré a cambio de qué?",
+     "lesson": "Prepara preguntas, no solo argumentos.",
+     "life": "Lleva cinco preguntas escritas y marca las respuestas."
+    },
+    {
+     "title": "Adaptarse",
+     "simple": "Cada respuesta corrige el mapa.",
+     "lesson": "Un plan firme con pasos flexibles.",
+     "life": "Después de cada reunión anota qué supuesto cayó y qué harás distinto."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Dirige varias negociaciones",
+     "text": "Tu papel no es estar en todas las mesas, sino acomodar partes, mandatos y secuencia para que tu gente pueda acordar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Escenario, trato, mesa",
+     "text": "En ese orden."
+    },
+    {
+     "title": "Corrige",
+     "text": "Después de cada reunión."
+    }
+   ],
+   "keyTerms": [
+    "preparacion-del-escenario",
+    "mapa-hacia-atras",
+    "diseno-del-trato",
+    "pensamiento-estrategico"
+   ],
+   "exercises": []
+  }
+ ]
+}

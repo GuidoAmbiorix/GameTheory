@@ -1,0 +1,647 @@
+{
+ "slug": "fooled-by-randomness",
+ "title": "Fooled by Randomness",
+ "titleEs": "¿Existe la suerte?",
+ "author": "Nassim Nicholas Taleb",
+ "year": 2001,
+ "level": 8,
+ "order": 64,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Vemos habilidad donde hubo suerte y causas donde hubo azar. Taleb muestra por qué ocurre, sobre todo en los mercados, y propone vivir de modo que el azar pueda ayudarte sin poder destruirte.",
+ "whyItMatters": "Admiramos y copiamos a los que ganaron sin preguntar cuántos perdieron haciendo lo mismo. Distinguir suerte de mérito evita arrogancia, malos maestros y riesgos que no se ven hasta el final.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Suerte disfrazada de talento",
+   "lede": "En algunas profesiones la habilidad se ve pronto. En otras, el azar manda y un afortunado puede parecer genio durante años.",
+   "centralIdea": "Un gran resultado no demuestra una gran decisión; hay que mirar cuánto azar tiene el terreno.",
+   "simple": [
+    "Mil personas lanzan una moneda. Alguien sacará diez caras y escribirá un libro sobre cómo lanzarla."
+   ],
+   "rules": [
+    {
+     "label": "Primera pregunta",
+     "text": "¿Cuánto cambiaría el resultado si repitiéramos todo con la misma persona y otra suerte?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dos clases de oficio",
+     "simple": "Un dentista repite su trabajo miles de veces y su éxito depende poco de la fortuna. Un especulador puede hacerse rico con una sola racha.",
+     "lesson": "El mismo elogio no significa lo mismo en los dos.",
+     "life": "Coloca tu profesión en una línea del cero al diez según cuánto pesa el azar. Ajusta a eso cuánto crees tus éxitos y tus fracasos."
+    },
+    {
+     "title": "Éxito moderado y éxito enorme",
+     "simple": "Trabajo y constancia explican bastante bien una vida cómoda. Las fortunas descomunales suelen necesitar además mucha suerte.",
+     "lesson": "Lo extremo dice más del azar que lo normal.",
+     "life": "Cuando estudies a alguien famosísimo, busca también a diez personas con hábitos parecidos y resultados corrientes."
+    },
+    {
+     "title": "La historia posterior",
+     "simple": "Al ganar, contamos un relato en que todo estaba previsto. Al perder, culpamos a la mala suerte.",
+     "lesson": "Esa contabilidad impide aprender.",
+     "life": "Escribe la parte de suerte de tu último logro con la misma generosidad que usas para tus fracasos.",
+     "crossRef": "Es el sesgo de autoservicio."
+    },
+    {
+     "title": "No es negar el mérito",
+     "simple": "Prepararse aumenta las oportunidades de que la suerte te encuentre listo. Lo que no hace es garantizar.",
+     "lesson": "Esfuerzo necesario no significa esfuerzo suficiente.",
+     "life": "Mide lo que controlas: horas de práctica, intentos y calidad del proceso."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y con otra suerte?",
+     "text": "Pregunta."
+    },
+    {
+     "title": "Prepárate",
+     "text": "No presumas."
+    }
+   ],
+   "keyTerms": [
+    "resultadismo",
+    "regresion-a-la-media",
+    "sesgo-de-autoservicio",
+    "falacia-narrativa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Las historias que no ocurrieron",
+   "lede": "Dos personas pueden acabar con el mismo dinero habiendo corrido riesgos muy distintos. Una de ellas pudo perderlo todo y no lo sabemos.",
+   "centralIdea": "Juzga una decisión por todos los finales que podía tener, no solo por el que tuvo.",
+   "simple": [
+    "Cruzó la autopista con los ojos cerrados y llegó. No lo imites."
+   ],
+   "rules": [
+    {
+     "label": "Contabilidad completa",
+     "text": "Valor de una decisión = resultados posibles, cada uno con su probabilidad y su daño."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La ruleta rusa",
+     "simple": "Un premio enorme con una probabilidad de morir parece dinero ganado cuando sale bien. El cheque no cuenta el riesgo.",
+     "lesson": "Dos fortunas iguales pueden no valer lo mismo.",
+     "life": "Cuando compares rendimientos, pregunta qué habría pasado en un año malo y no solo en este."
+    },
+    {
+     "title": "El revólver real tiene más cámaras",
+     "simple": "En la vida el peligro aparece una vez entre cientos y se olvida. Por eso muchos creen que no existe.",
+     "lesson": "Que nunca haya pasado no es prueba de seguridad.",
+     "life": "Haz una lista de tres cosas que «nunca han fallado» y calcula qué costaría que fallaran mañana."
+    },
+    {
+     "title": "Defender a quien decidió bien",
+     "simple": "A veces la mejor elección termina mal. Castigarla enseña a buscar apariencias.",
+     "lesson": "Pide las razones que había antes.",
+     "life": "Guarda las decisiones con fecha, alternativas y motivos. Evalúa contra esa hoja."
+    },
+    {
+     "title": "Seguro que no se usó",
+     "simple": "Pagar una protección y no necesitarla parece tirar dinero. En las historias donde hizo falta, salvó todo.",
+     "lesson": "El costo de una protección se juzga entre todas las historias.",
+     "life": "Revisa un seguro o respaldo que pensabas quitar y escribe el caso en que sería lo único importante.",
+     "crossRef": "Thinking in Bets desarrolla la idea."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Todos los finales",
+     "text": "No solo este."
+    },
+    {
+     "title": "Nunca ha fallado",
+     "text": "Todavía."
+    }
+   ],
+   "keyTerms": [
+    "historias-alternativas",
+    "resultadismo",
+    "valor-esperado",
+    "riesgo-de-ruina"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Pensar con simulaciones",
+   "lede": "Una simulación pone a muchos personajes a vivir con las mismas reglas y distinta suerte. Entonces se ve qué parte del resultado era del azar.",
+   "centralIdea": "Generar miles de futuros enseña más que mirar el único pasado.",
+   "simple": [
+    "Juega la partida mil veces en tu cabeza. ¿Ganaste por bueno o por esa vez?"
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Un mundo inventado",
+     "simple": "Con reglas sencillas creas inversionistas sin habilidad. Algunos ganan muchos años seguidos.",
+     "lesson": "Una racha larga puede nacer de nada.",
+     "life": "En una hoja de cálculo crea cien filas y cinco columnas de cara o cruz. Cuenta cuántas filas ganan las cinco."
+    },
+    {
+     "title": "La historia es una muestra",
+     "simple": "Lo sucedido es uno de los caminos posibles. Aprender de la historia exige imaginar los otros.",
+     "lesson": "Una sola repetición enseña poco.",
+     "life": "Al leer un caso histórico, anota dos momentos donde pudo ir distinto con un cambio pequeño."
+    },
+    {
+     "title": "Lo que duró",
+     "simple": "Entre ideas, las que han sobrevivido mucho tiempo pasaron más pruebas que la novedad de esta mañana.",
+     "lesson": "Lo viejo filtrado suele tener más señal.",
+     "life": "Por cada artículo del día, lee una página de un libro que tenga más de veinte años."
+    },
+    {
+     "title": "Cautela",
+     "simple": "Una simulación contiene las suposiciones de quien la hizo. Si olvidas los desastres, no aparecerán.",
+     "lesson": "Desconfía de la precisión.",
+     "life": "Repite el cálculo con una suposición mucho peor y mira si tu plan sobrevive."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mil veces",
+     "text": "Luego opina."
+    },
+    {
+     "title": "¿Y peor?",
+     "text": "Cambia el supuesto."
+    }
+   ],
+   "keyTerms": [
+    "simulacion-monte-carlo",
+    "cisne-negro",
+    "modelo",
+    "eventos-de-cola"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Ruido y señal",
+   "lede": "En periodos cortos domina la variación. En periodos largos aparece la tendencia. Mirar a cada rato multiplica los disgustos sin añadir información.",
+   "centralIdea": "Cuanto más seguido miras, más ruido ves y peor decides.",
+   "simple": [
+    "Pésate cada hora y te volverás loco. Pésate cada mes y sabrás algo."
+   ],
+   "rules": [
+    {
+     "label": "Escala",
+     "text": "La misma cartera puede parecer desgracia cada minuto y buena inversión cada año."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dolor desigual",
+     "simple": "Una pérdida duele más que lo que alegra una ganancia igual. Si miras cien veces, acumulas dolor aunque termines ganando.",
+     "lesson": "Reduce la frecuencia, no solo los nervios.",
+     "life": "Decide hoy cada cuánto revisarás tus ahorros a largo plazo y quita la aplicación de la pantalla principal.",
+     "crossRef": "Es la aversión a la pérdida."
+    },
+    {
+     "title": "La noticia explica todo",
+     "simple": "Siempre habrá un motivo para la subida y otro para la bajada. Muchas veces es una variación sin causa particular.",
+     "lesson": "Explicar no es predecir.",
+     "life": "Lee las noticias económicas de hace un mes y mira cuántas todavía importan."
+    },
+    {
+     "title": "Tamaño del cambio",
+     "simple": "Un movimiento pequeño casi nunca dice nada. Uno grande respecto a lo normal merece atención.",
+     "lesson": "Compara con la variación habitual.",
+     "life": "Junto a cada indicador, pon el rango normal de los últimos doce meses. Actúa solo al salir de él."
+    },
+    {
+     "title": "Reaccionar demasiado",
+     "simple": "Corregir ante cada oscilación añade desorden.",
+     "lesson": "Espera a juntar datos suficientes.",
+     "life": "Acuerda con tu equipo que un solo mes malo se observa y tres seguidos se investigan."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mira menos",
+     "text": "Entiende más."
+    },
+    {
+     "title": "¿Fuera de lo normal?",
+     "text": "Entonces actúa."
+    }
+   ],
+   "keyTerms": [
+    "ruido",
+    "aversion-a-la-perdida",
+    "retraso-del-sistema",
+    "senal"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Frecuencia no es ganancia",
+   "lede": "Lo que importa es probabilidad por tamaño. Una posibilidad pequeña con daño enorme pesa más que muchas ganancias menudas.",
+   "centralIdea": "Puedes acertar casi siempre y arruinarte, o fallar casi siempre y ganar.",
+   "simple": [
+    "Ganas una moneda cada día y un día te quitan la casa. No ibas ganando."
+   ],
+   "rules": [
+    {
+     "label": "Esperanza",
+     "text": "Multiplica cada resultado por su probabilidad y suma. La frecuencia sola engaña."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Recoger monedas ante la aplanadora",
+     "simple": "Hay estrategias que dan ganancias pequeñas y constantes hasta que un día lo devuelven todo. Mientras tanto parecen talento.",
+     "lesson": "La tranquilidad puede ser riesgo sin mostrar.",
+     "life": "Ante un rendimiento demasiado regular, pregunta: «¿En qué caso pierde y cuánto?». Si nadie sabe, no entres."
+    },
+    {
+     "title": "Opinar y apostar",
+     "simple": "Alguien puede creer que algo subirá con alta probabilidad y aun así apostar a la baja, porque si baja será mucho.",
+     "lesson": "Una predicción no basta para decidir.",
+     "life": "Sustituye «creo que pasará» por «si pasa gano esto; si no, pierdo esto»."
+    },
+    {
+     "title": "El lado bueno del extremo",
+     "simple": "Pérdidas pequeñas y limitadas con posible ganancia grande también son asimetría, pero a tu favor.",
+     "lesson": "Busca intentos baratos con techo alto.",
+     "life": "Escribe a una persona que admiras, propone un proyecto o publica un trabajo. Lo peor cuesta poco."
+    },
+    {
+     "title": "Asimetría en el trabajo",
+     "simple": "Evitar una catástrofe rara no da aplausos porque nadie la ve.",
+     "lesson": "Alguien debe reconocer esa labor.",
+     "life": "Agradece a quien mantiene respaldos y revisa seguridad, justo cuando no pasa nada."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cuánto?",
+     "text": "No solo ¿cuántas veces?"
+    },
+    {
+     "title": "Barato si falla",
+     "text": "Grande si sale."
+    }
+   ],
+   "keyTerms": [
+    "asimetria-de-pagos",
+    "valor-esperado",
+    "valor-de-opcion",
+    "riesgo-de-ruina"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "El problema de la inducción",
+   "lede": "Los datos pasados pueden refutar una regla; no pueden garantizarla. Conviene usarlos para desmentir y no para confiarse.",
+   "centralIdea": "Ninguna cantidad de cisnes blancos demuestra que no exista uno negro.",
+   "simple": [
+    "El pavo come rico cada día y cree que lo quieren. Hasta la víspera de la fiesta."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Refutar es más fuerte",
+     "simple": "Mil casos a favor dan una confianza que un solo caso en contra destruye.",
+     "lesson": "Busca el que rompe.",
+     "life": "Para tu creencia principal sobre un proyecto, escribe qué hecho la desmentiría y revísalo cada mes."
+    },
+    {
+     "title": "Lo raro en datos cortos",
+     "simple": "Una serie que no incluye el desastre no dice que sea imposible.",
+     "lesson": "Falta de prueba no es prueba de falta.",
+     "life": "Pregunta cuántos años cubren tus datos y si incluyen alguna crisis."
+    },
+    {
+     "title": "Usar estadística sin creerle",
+     "simple": "Puede servir para decidir una apuesta favorable y, a la vez, no servir para medir el riesgo máximo.",
+     "lesson": "Usa los datos para atacar y la prudencia para protegerte.",
+     "life": "Pon límites de pérdida que no dependan de tu modelo."
+    },
+    {
+     "title": "Saber que es conjetura",
+     "simple": "Una teoría es valiosa si dice qué la haría falsa.",
+     "lesson": "Si explica todo, no explica nada.",
+     "life": "Pide a quien defiende una estrategia que diga qué resultado lo haría abandonarla.",
+     "crossRef": "Conecta con la mentalidad de explorador."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué lo desmiente?",
+     "text": "Escríbelo."
+    },
+    {
+     "title": "No ha pasado",
+     "text": "No es «no puede»."
+    }
+   ],
+   "keyTerms": [
+    "cisne-negro",
+    "induccion-cientifica",
+    "contraejemplo",
+    "empirismo-cientifico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Los muertos no hablan",
+   "lede": "Al estudiar solo ganadores, cualquier rasgo común parece secreto del éxito. Puede que los perdedores también lo tuvieran.",
+   "centralIdea": "Vemos a los que quedaron; los que hicieron lo mismo y cayeron no salen en la foto.",
+   "simple": [
+    "Preguntas a los que cruzaron el río si había cocodrilos. Los otros no contestan."
+   ],
+   "rules": [
+    {
+     "label": "Pregunta clave",
+     "text": "¿De cuántos salió este ganador?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El tamaño del grupo inicial",
+     "simple": "Una racha de cinco años asombra si empezaron diez y no dice nada si empezaron diez mil.",
+     "lesson": "El denominador cambia la interpretación.",
+     "life": "Cuando te muestren un fondo o un método exitoso, pregunta cuántos se probaron y cuántos cerraron."
+    },
+    {
+     "title": "Tres errores juntos",
+     "simple": "No vemos a los perdedores, olvidamos que un buen periodo ayudó a todos y comparamos con los mejores.",
+     "lesson": "Así cualquiera se siente fracasado o genio.",
+     "life": "Compárate con el promedio real de tu gremio y no con quien aparece en portada."
+    },
+    {
+     "title": "Buscar hasta encontrar",
+     "simple": "Si pruebas mil combinaciones, alguna funcionará en el pasado por casualidad.",
+     "lesson": "Lo hallado buscando mucho necesita prueba nueva.",
+     "life": "Separa los datos: encuentra la regla en una mitad y compruébala en la otra.",
+     "crossRef": "The Art of Statistics lo llama pesca de resultados."
+    },
+    {
+     "title": "Coincidencias",
+     "simple": "Que alguien gane dos veces la lotería asombra; que a alguna persona del mundo le pase es casi esperable.",
+     "lesson": "Pregunta «¿a alguien?» y no «¿a este?».",
+     "life": "Ante una coincidencia, estima cuántas ocasiones hubo de que ocurriera algo igual de curioso."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿De cuántos?",
+     "text": "Siempre."
+    },
+    {
+     "title": "Prueba nueva",
+     "text": "O fue pesca."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-supervivencia",
+    "tasa-base",
+    "ley-de-los-pequenos-numeros",
+    "efecto-halo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Pequeñas causas, grandes ganadores",
+   "lede": "Los efectos no siempre son proporcionales. Un grano más derrumba el castillo, y una primera venta afortunada atrae a las siguientes.",
+   "centralIdea": "Una ventaja mínima y casual puede crecer hasta parecer destino.",
+   "simple": [
+    "El primer niño con el juguete hace que todos lo quieran."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dependencia del camino",
+     "simple": "Un producto domina porque llegó antes a muchas manos, no siempre porque fuera mejor.",
+     "lesson": "El ganador no prueba su calidad.",
+     "life": "Pregunta si tu organización usa una herramienta por buena o por costumbre.",
+     "crossRef": "Se estudia en Networks, Crowds, and Markets."
+    },
+    {
+     "title": "Se mueve y no pasa nada",
+     "simple": "Con esfuerzo no lineal puedes trabajar meses sin resultado y luego ver un salto.",
+     "lesson": "La falta de avance visible desanima antes de tiempo.",
+     "life": "Define medidas de proceso para no abandonar en la meseta."
+    },
+    {
+     "title": "Un empujón al azar",
+     "simple": "Cuando dos opciones te atan, una moneda sirve: quedarse inmóvil tiene costo.",
+     "lesson": "El azar puede liberar.",
+     "life": "Para decisiones menores empatadas, lanza la moneda y sigue."
+    },
+    {
+     "title": "Fama que alimenta fama",
+     "simple": "Ser conocido trae ocasiones que traen más fama.",
+     "lesson": "Ayuda a otros a tener su primera ocasión.",
+     "life": "Da visibilidad a una persona capaz que nadie menciona."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Llegó antes",
+     "text": "No siempre mejor."
+    },
+    {
+     "title": "Meseta",
+     "text": "No es fracaso."
+    }
+   ],
+   "keyTerms": [
+    "dependencia-de-la-trayectoria",
+    "efectos-de-red",
+    "efecto-manada",
+    "ciclo-de-refuerzo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Una mente hecha para otra cosa",
+   "lede": "La emoción decide pronto y la razón redacta la explicación. Taleb admite que él cae igual y por eso prefiere trucos a sermones.",
+   "centralIdea": "Somos malos con la probabilidad y buenos inventando motivos; saberlo no nos cura.",
+   "simple": [
+    "Si no puedes dejar de comer galletas, no las compres."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Atajos",
+     "simple": "Juzgamos por ejemplos vívidos, por el orden de los datos y por el punto de partida.",
+     "lesson": "Un número sin contexto manda demasiado.",
+     "life": "Antes de reaccionar a un porcentaje, pregunta «¿respecto a qué y desde cuándo?»."
+    },
+    {
+     "title": "Falta de probabilidad en lo cotidiano",
+     "simple": "Una prueba médica positiva no significa enfermedad segura. Depende de cuánta gente la tiene.",
+     "lesson": "Empieza por la tasa base.",
+     "life": "Convierte el porcentaje en personas: de cada mil, cuántas enfermas y cuántas falsas alarmas.",
+     "crossRef": "Se calcula paso a paso en The Art of Statistics."
+    },
+    {
+     "title": "Trucos en vez de voluntad",
+     "simple": "Si un aviso te altera, apártalo. Si una regla te protege, ponla antes de la tentación.",
+     "lesson": "Diseña el entorno para tu yo débil.",
+     "life": "Escribe hoy el límite en que saldrás de una inversión y dáselo a alguien de confianza.",
+     "crossRef": "Es un contrato de Ulises."
+    },
+    {
+     "title": "Supersticiones propias",
+     "simple": "Asociamos un gesto con un buen día y lo repetimos.",
+     "lesson": "Descubrirlas da humildad.",
+     "life": "Observa una costumbre tuya que «trae suerte» y sáltala una vez."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Trucos",
+     "text": "No fuerza de voluntad."
+    },
+    {
+     "title": "¿Respecto a qué?",
+     "text": "Pregunta de números."
+    }
+   ],
+   "keyTerms": [
+    "heuristica-de-disponibilidad",
+    "anclaje",
+    "tasa-base",
+    "contrato-de-ulises"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "No casarse con las ideas",
+   "lede": "Quien ha defendido algo en público tiende a seguir defendiéndolo. El buen apostador puede decir hoy lo contrario de ayer si cambió la información.",
+   "centralIdea": "La libertad de cambiar de opinión sin vergüenza es una ventaja enorme.",
+   "simple": [
+    "No sigas por el camino equivocado porque ya caminaste mucho."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "¿Lo comprarías hoy?",
+     "simple": "Si no comprarías lo que tienes al precio actual, tal vez lo conservas por costumbre.",
+     "lesson": "El pasado no es una razón.",
+     "life": "Aplica la pregunta a una inversión, un proyecto y una suscripción."
+    },
+    {
+     "title": "Lealtad a las opiniones",
+     "simple": "Las ideas no son familia.",
+     "lesson": "Defender lo dicho por orgullo cuesta caro.",
+     "life": "Publica o comparte una corrección a algo que afirmaste hace poco. Nota que no ocurre nada terrible."
+    },
+    {
+     "title": "Límite puesto antes",
+     "simple": "En caliente siempre hay una razón para aguantar.",
+     "lesson": "Fija la salida al entrar.",
+     "life": "Escribe tres datos: por qué entro, qué me haría salir y cuándo lo revisaré."
+    },
+    {
+     "title": "Ni terco ni veleta",
+     "simple": "Cambiar por ruido es otro error.",
+     "lesson": "Cambia por información, no por ánimo.",
+     "life": "Pregunta qué dato nuevo hay desde tu última decisión. Si no hay, mantén."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Hoy lo elegiría?",
+     "text": "Si no, suelta."
+    },
+    {
+     "title": "Dato nuevo",
+     "text": "No humor nuevo."
+    }
+   ],
+   "keyTerms": [
+    "costo-hundido",
+    "prueba-del-statu-quo",
+    "consistencia",
+    "actualizacion-bayesiana"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Dignidad frente a la suerte",
+   "lede": "Taleb termina con una actitud antigua: ser correcto y sereno cuando la fortuna ayuda y cuando golpea.",
+   "centralIdea": "No controlas el resultado; sí controlas cómo te comportas ante él.",
+   "simple": [
+    "Llueve sobre todos. Tú decides cómo caminas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Conducta como última palabra",
+     "simple": "El azar puede quitarte dinero o cargo, no tu forma de tratar a la gente.",
+     "lesson": "La elegancia no depende de ganar.",
+     "life": "Decide cómo te portarás el día que pierdas: a quién agradecerás y qué no dirás."
+    },
+    {
+     "title": "No culpar",
+     "simple": "Señalar a otros por la mala suerte añade daño.",
+     "lesson": "Tampoco te castigues por lo imprevisible.",
+     "life": "Tras un golpe, escribe qué dependía de ti y repara solo eso."
+    },
+    {
+     "title": "Vivir expuesto a lo bueno",
+     "simple": "Mantén margen, evita lo que pueda destruirte y prueba muchas cosas pequeñas.",
+     "lesson": "Primero sobrevivir, luego aprovechar.",
+     "life": "Divide tus recursos: una gran parte segura y una pequeña para intentos con posible gran resultado."
+    },
+    {
+     "title": "Horario sin prisa",
+     "simple": "No atar la vida a optimizar cada minuto deja espacio para la casualidad.",
+     "lesson": "Un poco de desorden amable trae encuentros.",
+     "life": "Deja una tarde al mes sin plan."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Evalúa el proceso de tu gente",
+     "text": "Premiar solo resultados enseña a esconder riesgos. Pide razones, riesgos asumidos y alternativas consideradas."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Sobrevive primero",
+     "text": "Luego gana."
+    },
+    {
+     "title": "Con gracia",
+     "text": "Ganes o pierdas."
+    }
+   ],
+   "keyTerms": [
+    "margen-de-seguridad",
+    "riesgo-de-ruina",
+    "asimetria-de-pagos",
+    "suficiencia"
+   ],
+   "exercises": []
+  }
+ ]
+}

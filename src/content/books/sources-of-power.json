@@ -1,0 +1,602 @@
+{
+ "slug": "sources-of-power",
+ "title": "Sources of Power",
+ "titleEs": "Fuentes de poder: cómo decide la gente",
+ "author": "Gary Klein",
+ "year": 1998,
+ "level": 8,
+ "order": 62,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Klein estudió a bomberos, enfermeras, pilotos y mandos en su trabajo real. Descubrió que los expertos rara vez comparan opciones: reconocen la situación, imaginan una acción y la prueban en su cabeza.",
+ "whyItMatters": "No siempre hay tiempo para listas de pros y contras. Entender de dónde sale la buena intuición te dice cuándo confiar en ella, cómo entrenarla y cuándo desconfiar.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Decidir en el mundo real",
+   "lede": "El método clásico enumera opciones, les da peso y suma. Sirve con tiempo y datos. Klein quiso saber qué hacen quienes no tienen ni lo uno ni lo otro y aun así aciertan.",
+   "centralIdea": "Fuera del laboratorio hay prisa, metas borrosas y consecuencias; los expertos no deciden como dicen los manuales.",
+   "simple": [
+    "El portero no hace una tabla. Ve venir la pelota y se lanza."
+   ],
+   "rules": [
+    {
+     "label": "Condiciones naturales",
+     "text": "Tiempo escaso, mucho en juego, información incompleta, metas poco claras, cambio continuo, equipo y experiencia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "No comparan",
+     "simple": "Al preguntarles cómo eligieron, muchos expertos responden que no eligieron: supieron qué hacer. No es presunción. La opción apareció junto con la comprensión de la escena.",
+     "lesson": "La pericia se nota más en ver que en escoger.",
+     "life": "Recuerda una decisión rápida y buena de tu oficio. Escribe qué viste que un novato habría pasado por alto."
+    },
+    {
+     "title": "Fuentes de poder",
+     "simple": "Klein llama así a capacidades que usamos sin darnos cuenta: intuición, simulación mental, metáforas e historias. El análisis también es una, pero no la única.",
+     "lesson": "Entrena todas. Quien solo sabe analizar se queda mudo cuando falta tiempo.",
+     "life": "Marca cuál de las cuatro usas menos y busca una ocasión semanal para practicarla."
+    },
+    {
+     "title": "Estudiar a quien hace",
+     "simple": "Las reglas escritas olvidan lo que el experto ni siquiera sabe que sabe. Observarlo y preguntarle por casos concretos lo saca a la luz.",
+     "lesson": "Pregunta por un día difícil, no por el procedimiento.",
+     "life": "Pide a tu persona más hábil que te cuente su caso más complicado y detente en cada «me di cuenta de que…»."
+    },
+    {
+     "title": "Dónde vale esta idea",
+     "simple": "Los casos de Klein vienen de oficios con respuesta frecuente y clara. En mercados o política la señal es peor.",
+     "lesson": "La intuición no es buena ni mala en general; depende del entorno donde se formó.",
+     "life": "Antes de seguir una corazonada, pregunta cuántas veces has visto casos así y cuántas supiste cómo terminaron.",
+     "crossRef": "Es el acuerdo al que Klein llegó con Kahneman en Thinking, Fast and Slow."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Ver",
+     "text": "Antes que escoger."
+    },
+    {
+     "title": "Cuéntame un caso",
+     "text": "No el manual."
+    }
+   ],
+   "keyTerms": [
+    "decision-naturalista",
+    "intuicion-experta",
+    "racionalidad-limitada",
+    "modelo-de-decision-en-tres-etapas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Reconocer y actuar",
+   "lede": "El modelo tiene dos piezas: reconocer y simular. Primero aparece una acción típica. Luego se imagina si funcionará aquí. Si sirve, se hace; si no, se ajusta o se busca otra.",
+   "centralIdea": "El experto identifica el tipo de situación y, con él, qué esperar, qué mirar, qué lograr y qué hacer.",
+   "simple": [
+    "Reconoces a tu primo de lejos por cómo camina. No revisas su cédula."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro productos de reconocer",
+     "text": "Metas posibles, señales importantes, qué debería pasar después y una acción habitual."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Una opción a la vez",
+     "simple": "En lugar de poner tres caminos uno junto a otro, el experto examina el primero que le viene y lo adopta si aguanta. Busca algo que funcione, no lo óptimo.",
+     "lesson": "Con el reloj corriendo, suficiente hoy gana a perfecto tarde.",
+     "life": "En decisiones diarias de poco costo, toma la primera opción que cumpla tus dos requisitos y sigue."
+    },
+    {
+     "title": "Tres variantes",
+     "simple": "Caso sencillo: reconozco y actúo. Caso raro: primero averiguo qué está pasando. Caso conocido con acción dudosa: la pruebo en la imaginación.",
+     "lesson": "El esfuerzo va donde está la duda, en la situación o en la acción.",
+     "life": "Cuando te atasques, pregunta: «¿No sé qué ocurre o no sé qué hacer?». Cada respuesta pide un trabajo distinto."
+    },
+    {
+     "title": "Las expectativas avisan",
+     "simple": "Al reconocer una escena esperas ciertos sucesos. Si no llegan, tal vez te equivocaste de escena. Esa sorpresa vale más que muchos datos.",
+     "lesson": "Haz explícito lo que debería ocurrir.",
+     "life": "Después de decidir, escribe una señal que deberías ver en dos días. Si no aparece, revisa el diagnóstico antes que el plan."
+    },
+    {
+     "title": "La primera opción de un novato",
+     "simple": "Este método necesita un repertorio. Sin él, lo primero que se ocurre puede ser malo y sonar igual de seguro.",
+     "lesson": "La confianza no mide la experiencia.",
+     "life": "Si eres nuevo en algo, compara opciones de forma explícita y consulta a quien ya vio muchas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué debería pasar?",
+     "text": "Vigílalo."
+    },
+    {
+     "title": "¿Escena o acción?",
+     "text": "¿Dónde está la duda?"
+    }
+   ],
+   "keyTerms": [
+    "decision-por-reconocimiento",
+    "satisfacer",
+    "sistema-1-y-sistema-2",
+    "heuristica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El poder de la intuición",
+   "lede": "No hace falta misterio. Muchas experiencias dejan una huella de lo normal. Cuando algo rompe esa huella, sentimos alarma antes de tener razones.",
+   "centralIdea": "La intuición experta es reconocimiento sin palabras: ves un patrón y no sabes explicarlo.",
+   "simple": [
+    "Entras a casa y algo está raro. Luego ves la silla movida."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "De dónde nace",
+     "simple": "Cada caso visto añade una pieza a la biblioteca. Con suficientes, el presente se parece a algo y ese parecido trae una respuesta.",
+     "lesson": "La intuición se construye; no se tiene de nacimiento.",
+     "life": "Lleva un cuaderno de casos con señal, decisión y resultado. En seis meses tendrás tu propia biblioteca."
+    },
+    {
+     "title": "Escuchar la incomodidad",
+     "simple": "La sensación de que algo no cuadra es información pobre en detalle y rica en aviso. No dice qué hacer, dice «mira otra vez».",
+     "lesson": "Trátala como alarma, no como veredicto.",
+     "life": "Si algo te inquieta, detén el paso irreversible y busca qué esperabas ver y no está."
+    },
+    {
+     "title": "Lo que no ocurrió",
+     "simple": "El experto nota la ausencia: la fiebre que debía bajar, el cliente que siempre llama y hoy no. El novato mira solo lo presente.",
+     "lesson": "Pregunta también por lo que falta.",
+     "life": "En tu próximo informe añade una línea: «Esperábamos ver esto y no aparece»."
+    },
+    {
+     "title": "Contarlo a otros",
+     "simple": "Decir «me late» no convence ni permite corregir.",
+     "lesson": "Traduce la sensación a señales.",
+     "life": "Completa la frase: «Me preocupa porque en casos parecidos ocurre X, y aquí veo Y». Si no puedes, pide a otro experto que mire sin decirle tu sospecha."
+    },
+    {
+     "title": "Cuándo falla",
+     "simple": "Un parecido engañoso trae una respuesta equivocada con la misma rapidez. El cansancio, el orgullo y un entorno que cambió lo empeoran.",
+     "lesson": "Desconfía más cuando el terreno sea nuevo.",
+     "life": "Antes de aplicar «lo de siempre», nombra una diferencia importante con las veces anteriores."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Alarma",
+     "text": "No veredicto."
+    },
+    {
+     "title": "¿Qué falta aquí?",
+     "text": "Mira el hueco."
+    }
+   ],
+   "keyTerms": [
+    "intuicion-experta",
+    "ilusion-de-validez",
+    "calibracion",
+    "bloque-de-conocimiento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Simular en la mente",
+   "lede": "La misma herramienta sirve hacia atrás, para explicar cómo se llegó aquí, y hacia delante, para probar un plan. Suele tener pocas piezas y pocos pasos.",
+   "centralIdea": "Antes de actuar, el experto pone en marcha una película corta y mira dónde se rompe.",
+   "simple": [
+    "Mueves el sofá en tu cabeza antes de cargar con él. ¿Pasa por la puerta?"
+   ],
+   "rules": [
+    {
+     "label": "Límite práctico",
+     "text": "Unas tres partes que se mueven y unos seis pasos. Más que eso, usa papel."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Hacia delante",
+     "simple": "Imagina la acción en este lugar, con esta gente y a esta hora. Los tropiezos aparecen en los detalles.",
+     "lesson": "Un plan general siempre funciona; el concreto revela fallas.",
+     "life": "Antes de una reunión difícil, recorre los primeros tres minutos: quién habla, qué contestará y qué harás si dice que no."
+    },
+    {
+     "title": "Hacia atrás",
+     "simple": "Para entender un hecho extraño, arma una historia de causas que lleve hasta él. Si necesita demasiadas casualidades, busca otra.",
+     "lesson": "Una explicación forzada es señal de error.",
+     "life": "Cuando un dato no encaje, cuenta cuántas suposiciones añadiste para salvar tu versión. A la tercera, empieza de nuevo."
+    },
+    {
+     "title": "Peligro de la buena película",
+     "simple": "Una simulación fluida convence aunque sea falsa. Y cuando aparecen pruebas en contra, tendemos a explicarlas una por una.",
+     "lesson": "Coherencia no es verdad.",
+     "life": "Pregunta: «¿Qué tendría que ver para abandonar esta historia?» y ve a buscarlo.",
+     "crossRef": "Es la falacia narrativa."
+    },
+    {
+     "title": "Premortem",
+     "simple": "Klein propuso imaginar que el plan ya fracasó y escribir por qué. Dar el fracaso por hecho quita vergüenza a quien duda.",
+     "lesson": "Es más fácil explicar algo ocurrido que criticar una idea del jefe.",
+     "life": "Al terminar un plan, da a cada persona tres minutos para escribir causas del desastre. Lean una por turno y corrijan las dos más probables."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Dónde se rompe?",
+     "text": "Mira la película."
+    },
+    {
+     "title": "Ya fracasó",
+     "text": "¿Por qué?"
+    }
+   ],
+   "keyTerms": [
+    "simulacion-mental",
+    "premortem",
+    "falacia-narrativa",
+    "historias-personales"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Los puntos de apoyo",
+   "lede": "El experto no solo reconoce lo típico. También construye opciones nuevas al ver un apoyo que otros no ven, o el nudo que tranca todo.",
+   "centralIdea": "En casi todo problema hay un lugar pequeño donde un esfuerzo cambia mucho.",
+   "simple": [
+    "No empujes toda la puerta. Busca la manija."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Encontrar el apoyo",
+     "simple": "Suele ser una posibilidad a medias, una persona, un permiso o un recurso ocioso. Al principio no parece solución, solo un sitio por donde empezar.",
+     "lesson": "Persigue lo prometedor antes de que esté claro.",
+     "life": "Pregunta al equipo: «¿Qué parte de esto podría moverse con poco?» y dedica una hora a la mejor respuesta."
+    },
+    {
+     "title": "Los puntos de estrangulamiento",
+     "simple": "También existe el apoyo en contra: aquello que, si falla, lo detiene todo.",
+     "lesson": "Ver tus propios nudos es proteger el plan.",
+     "life": "Marca en tu proyecto el paso que nadie más sabe hacer y prepara un segundo camino."
+    },
+    {
+     "title": "Conocer hasta dónde llega",
+     "simple": "El apoyo se descubre con experiencia concreta y no con consejos generales.",
+     "lesson": "Lo que sirvió en otro lugar pide comprobación.",
+     "life": "Ante una táctica que admiras, pregunta qué condiciones la hicieron funcionar allí y cuáles tienes tú."
+    },
+    {
+     "title": "Resolver sin meta fija",
+     "simple": "En problemas abiertos la meta se aclara mientras se trabaja. Encontrar un apoyo puede cambiar lo que quieres lograr.",
+     "lesson": "Meta y solución evolucionan juntas.",
+     "life": "Cada dos semanas pregunta: «Con lo que ya sabemos, ¿seguiríamos queriendo esto?»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "La manija",
+     "text": "No toda la puerta."
+    },
+    {
+     "title": "¿Qué nos detiene?",
+     "text": "Protégelo."
+    }
+   ],
+   "keyTerms": [
+    "puntos-de-palanca",
+    "factor-limitante",
+    "objetivo-proximo",
+    "heuristica-de-polya"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Ver lo invisible",
+   "lede": "La experiencia no consiste en saber más datos. Consiste en percibir distinciones, notar lo que falta y ver el pasado y el futuro de una escena.",
+   "centralIdea": "El experto y el novato miran lo mismo y no ven lo mismo.",
+   "simple": [
+    "Para ti son nubes. Para el pescador, son las tres de la tarde con lluvia."
+   ],
+   "rules": [
+    {
+     "label": "Lo que ve un experto",
+     "text": "Patrones, anomalías, el panorama completo, cómo funcionan las cosas, oportunidades, el antes y el después, diferencias finas y sus propios límites."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Distinciones finas",
+     "simple": "Lo que parece igual tiene grados. Aprender un oficio es aprender a separar.",
+     "lesson": "Pide comparar, no solo describir.",
+     "life": "Pon dos trabajos parecidos frente a un aprendiz y pregunta cuál es mejor y en qué se nota."
+    },
+    {
+     "title": "Antes y después",
+     "simple": "Un experto ve la foto y lee la película: cómo se llegó y a dónde va.",
+     "lesson": "El estado actual dice poco sin su dirección.",
+     "life": "Junto a cada cifra importante anota la anterior y la que esperas."
+    },
+    {
+     "title": "Saber lo que no sabe",
+     "simple": "Notar que uno se está perdiendo es parte de la pericia.",
+     "lesson": "Reconocerlo a tiempo evita daños.",
+     "life": "Define tus señales de pérdida: releer lo mismo, contestar con prisa o dejar de preguntar. Cuando aparezcan, detente."
+    },
+    {
+     "title": "Entrenar la mirada",
+     "simple": "La práctica necesita casos variados, respuesta rápida y revisión. Repetir sin saber el resultado solo da confianza.",
+     "lesson": "Años no equivale a experiencia.",
+     "life": "Tras cada decisión importante, vuelve a comprobar cómo terminó y compáralo con tu predicción.",
+     "crossRef": "Peak llama a esto práctica deliberada."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Aprovecha a tus veteranos",
+     "text": "Antes de que se vayan, siéntalos con aprendices ante casos reales y graba qué miran primero."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿En qué se nota?",
+     "text": "Pregunta de aprendiz."
+    },
+    {
+     "title": "Me perdí",
+     "text": "Es información."
+    }
+   ],
+   "keyTerms": [
+    "intuicion-experta",
+    "bloque-de-conocimiento",
+    "retroalimentacion",
+    "practica-de-recuperacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Historias, metáforas y análogos",
+   "lede": "Pensamos comparando con algo ya vivido. Las historias amplían esa memoria con experiencias ajenas.",
+   "centralIdea": "Un caso bien contado guarda causas, señales y consecuencias; por eso enseña lo que una regla no puede.",
+   "simple": [
+    "No hace falta quemarse. Basta que te cuenten bien cómo se quemó otro."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Qué hace útil una historia",
+     "simple": "Tiene una situación, una dificultad, una decisión y un efecto. Sin decisión, es una anécdota.",
+     "lesson": "Cuenta qué se veía en ese momento, no lo que se supo después.",
+     "life": "En la reunión mensual pide un caso de diez minutos con esa estructura y una pregunta final."
+    },
+    {
+     "title": "Usar analogías con cuidado",
+     "simple": "Un caso parecido ayuda a predecir y a proponer. También arrastra diferencias ocultas.",
+     "lesson": "Nombra parecidos y diferencias antes de copiar.",
+     "life": "Haz dos columnas y decide qué diferencia podría cambiar el resultado.",
+     "crossRef": "Se trata también en Rulebook for Arguments."
+    },
+    {
+     "title": "Predecir por casos",
+     "simple": "Recordar cuánto tardó un trabajo similar suele acertar más que sumar etapas imaginadas.",
+     "lesson": "Busca el pariente más cercano y ajusta.",
+     "life": "Para tu próximo plazo elige dos proyectos parecidos, usa su duración real y añade lo que hoy es distinto."
+    },
+    {
+     "title": "Preguntar para extraer",
+     "simple": "«¿Por qué lo hiciste?» invita a justificar. «¿Qué viste entonces?» invita a recordar.",
+     "lesson": "La pregunta decide qué conocimiento sale.",
+     "life": "Usa cuatro preguntas: qué notaste, qué esperabas, qué más pensaste hacer y qué habría hecho un novato."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué viste entonces?",
+     "text": "No «¿por qué?»."
+    },
+    {
+     "title": "Parecidos y diferencias",
+     "text": "Los dos."
+    }
+   ],
+   "keyTerms": [
+    "argumento-por-analogia",
+    "vista-externa",
+    "idea-pegajosa",
+    "tasa-base"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Leer la intención y trabajar en equipo",
+   "lede": "Las órdenes detalladas se rompen con la primera sorpresa. Si todos conocen la intención, cada uno ajusta su parte y sigue apuntando al mismo sitio.",
+   "centralIdea": "Un equipo experto comparte el para qué, y así puede improvisar sin preguntar.",
+   "simple": [
+    "Dices «haz sopa de pollo». No hay pollo. Si sabes que es para el enfermo, haces caldo de verduras."
+   ],
+   "rules": [
+    {
+     "label": "Contenido de una intención",
+     "text": "Qué ocurre, qué haremos, por qué, qué vigilar y pregúntame si algo no se entiende."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Transmitir la intención",
+     "simple": "Di el propósito, lo que temes y lo que no quieres que ocurra. El paso a paso cabe después.",
+     "lesson": "El motivo permite corregir el plan sin traicionarlo.",
+     "life": "Al delegar, usa cinco frases, una por cada punto de la regla, y pide que te las repitan con sus palabras."
+    },
+    {
+     "title": "La mente del equipo",
+     "simple": "Un grupo también percibe, recuerda y se distrae. Tiene un límite de atención.",
+     "lesson": "Si solo uno ve el panorama, el equipo depende de su suerte.",
+     "life": "Detén la reunión a la mitad y pide a cada persona escribir cuál cree que es el objetivo. Compara."
+    },
+    {
+     "title": "De novato a experto",
+     "simple": "Un equipo nuevo se ocupa de su tarea. Uno maduro conoce la de los demás, prevé y se corrige.",
+     "lesson": "La madurez se ve en cómo se cubren.",
+     "life": "Haz que dos personas intercambien funciones un día y comenten qué les sorprendió."
+    },
+    {
+     "title": "Pensar en voz alta",
+     "simple": "Decir qué ves y qué esperas permite que otro detecte el error.",
+     "lesson": "El silencio esconde diferencias.",
+     "life": "En trabajo delicado, narra tu siguiente paso y su propósito."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Para qué?",
+     "text": "Antes del cómo."
+    },
+    {
+     "title": "Escriban el objetivo",
+     "text": "¿Coincide?"
+    }
+   ],
+   "keyTerms": [
+    "intencion-del-mando",
+    "mando-por-mision",
+    "conocimiento-comun",
+    "sincronizacion-neural"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Los límites del análisis y los errores",
+   "lede": "Klein no pide abandonar la razón. Pide no reducir todo a números y no llamar «error de juicio» a cada mal resultado.",
+   "centralIdea": "El cálculo ayuda cuando el problema se puede dividir y medir; en lo demás, da una precisión falsa.",
+   "simple": [
+    "Medir el pastel con regla no dice si sabe bien."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cuándo analizar",
+     "simple": "Hay tiempo, opciones comparables, datos fiables, necesidad de justificar o desacuerdo entre personas.",
+     "lesson": "Entonces compara por escrito.",
+     "life": "Usa tabla para elegir proveedor. Usa reconocimiento para decidir qué hacer durante una caída del servicio."
+    },
+    {
+     "title": "Cuándo no",
+     "simple": "Prisa, situación cambiante y experiencia abundante favorecen reconocer y probar mentalmente.",
+     "lesson": "Forzar una tabla puede apagar lo que el experto ve.",
+     "life": "Si la tabla contradice tu experiencia, no la tires ni la obedezcas: averigua qué factor falta."
+    },
+    {
+     "title": "Por qué falla la gente",
+     "simple": "Muchas malas decisiones nacen de poca experiencia, información que no llegó o una simulación que se conformó demasiado pronto.",
+     "lesson": "Busca la causa y no solo el sesgo.",
+     "life": "Tras un error, pregunta cuál de las tres ocurrió. La corrección cambia: entrenar, informar o cuestionar."
+    },
+    {
+     "title": "Incertidumbre",
+     "simple": "Más datos no siempre la reducen; a veces solo retrasan.",
+     "lesson": "Puedes esperar, averiguar, suponer con aviso o preparar un plan que sirva para varios casos.",
+     "life": "Escribe qué dato cambiaría tu decisión. Si ninguno, decide."
+    },
+    {
+     "title": "Diseñar para expertos",
+     "simple": "Las herramientas deben mostrar lo que el experto busca y no todo lo que se puede medir.",
+     "lesson": "Un tablero con cincuenta cifras oculta las tres importantes.",
+     "life": "Pregunta a quien opera qué mira primero y pon eso arriba."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué dato lo cambia?",
+     "text": "Si ninguno, actúa."
+    },
+    {
+     "title": "Entrenar, informar, cuestionar",
+     "text": "Elige bien el remedio."
+    }
+   ],
+   "keyTerms": [
+    "decision-naturalista",
+    "valor-de-la-informacion",
+    "resultadismo",
+    "sesgo-retrospectivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Entrenar tu propia intuición",
+   "lede": "La experiencia puede acelerarse: practicar decisiones cortas, anticipar, comparar con expertos y revisar.",
+   "centralIdea": "No se enseña a decidir con teoría general, sino acumulando casos con respuesta.",
+   "simple": [
+    "Para cocinar bien hay que probar la sopa muchas veces, no leer sobre sal."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Juegos de decisión",
+     "simple": "Un caso escrito, poco tiempo y una respuesta concreta. Luego se discute qué vio cada uno.",
+     "lesson": "Se practica el juicio sin pagar el error.",
+     "life": "Una vez por semana presenta a tu equipo un dilema de una página y da cinco minutos para decidir por escrito."
+    },
+    {
+     "title": "Diario de decisiones",
+     "simple": "Anota situación, señales, elección, expectativa y confianza. Revísalo cuando sepas el resultado.",
+     "lesson": "Sin registro, la memoria se da la razón.",
+     "life": "Empieza con una decisión por semana y revísalas cada trimestre.",
+     "crossRef": "Superforecasting usa la misma disciplina."
+    },
+    {
+     "title": "Aprender de quien sabe",
+     "simple": "Resuelve primero, y compara después con el experto.",
+     "lesson": "La diferencia entre las dos miradas es la lección.",
+     "life": "Pide a tu mentor que responda el mismo caso sin ver tu respuesta. Hablen solo de lo que él notó y tú no."
+    },
+    {
+     "title": "Críticas sin cacería",
+     "simple": "Revisar una decisión sirve para ver qué se percibía, no para buscar culpable.",
+     "lesson": "Si la revisión asusta, la gente dejará de contar la verdad.",
+     "life": "Pregunta qué información habría ayudado y cómo hacerla llegar la próxima vez."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Decide, espera, compara",
+     "text": "Repite."
+    },
+    {
+     "title": "Una página, cinco minutos",
+     "text": "Cada semana."
+    }
+   ],
+   "keyTerms": [
+    "decision-por-reconocimiento",
+    "practica-espaciada",
+    "calibracion",
+    "analisis-de-incidentes-sin-culpa"
+   ],
+   "exercises": []
+  }
+ ]
+}

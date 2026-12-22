@@ -1,0 +1,666 @@
+{
+ "slug": "decisive",
+ "title": "Decisive",
+ "titleEs": "Decídete",
+ "author": "Chip Heath y Dan Heath",
+ "year": 2013,
+ "level": 8,
+ "order": 47,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Decidir bien depende más del proceso que del análisis. Cuatro enemigos nos desvían y cuatro pasos los contrarrestan: ampliar opciones, probar supuestos, tomar distancia y prepararse para el error.",
+ "whyItMatters": "Saber que tienes sesgos no los corrige. Un método corto y repetible sí ayuda, también cuando decides en grupo y con prisa.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Los cuatro enemigos",
+   "lede": "La lista de pros y contras no toca ninguno. El proceso WRAP asigna un remedio a cada uno.",
+   "centralIdea": "Una decisión falla en cuatro puntos: el marco, el análisis, el momento de elegir y lo que viene después.",
+   "simple": [
+    "Una linterna alumbra un trozo y parece que eso es el cuarto entero."
+   ],
+   "rules": [
+    {
+     "label": "WRAP",
+     "text": "Ampliar opciones, someter supuestos a la realidad, tomar distancia antes de decidir y prepararse para equivocarse."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Enemigos y remedios",
+     "simple": "Marco estrecho: amplía. Sesgo de confirmación: prueba en la realidad. Emoción pasajera: toma distancia. Exceso de confianza: prepárate para fallar.",
+     "lesson": "Diagnostica cuál te amenaza.",
+     "life": "Ante tu próxima decisión, marca cuál de los cuatro es más probable."
+    },
+    {
+     "title": "Proceso por encima de análisis",
+     "simple": "Un buen análisis mal discutido pierde. Un buen proceso detecta un análisis flojo.",
+     "lesson": "Pregunta cómo se decidió.",
+     "life": "Al revisar una propuesta, pregunta qué opciones se descartaron y quién pensaba distinto.",
+     "crossRef": "Coincide con la higiene de decisiones de Noise."
+    },
+    {
+     "title": "Proporción",
+     "simple": "No todo merece el proceso completo.",
+     "lesson": "Usa más método cuanto más caro sea deshacerlo.",
+     "life": "Reserva los cuatro pasos para lo que te afectará más de un año."
+    },
+    {
+     "title": "El foco de la linterna",
+     "simple": "Decidimos con lo que tenemos iluminado y olvidamos lo que queda fuera. El proceso obliga a mover la luz.",
+     "lesson": "Lo que falta no avisa.",
+     "life": "Ante tu próxima elección escribe qué información no tienes y cuál podrías conseguir en un día."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Amplía, prueba, distánciate, prepárate",
+     "text": "Los cuatro."
+    },
+    {
+     "title": "El proceso",
+     "text": "Antes que el análisis."
+    }
+   ],
+   "keyTerms": [
+    "marco-estrecho",
+    "sesgo-de-confirmacion",
+    "exceso-de-confianza",
+    "higiene-de-decisiones",
+    "wysiati"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Evita el marco estrecho",
+   "lede": "Los adolescentes deciden a menudo sin alternativas, y muchas empresas también. Añadir una sola mejora el resultado.",
+   "centralIdea": "Si la pregunta es «¿lo hago o no?», casi seguro falta una opción.",
+   "simple": [
+    "«¿Voy a la fiesta o no?» olvida el cine, la visita y la cama."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Señal de alarma",
+     "simple": "Las palabras «sí o no» avisan de que miras un solo punto.",
+     "lesson": "Busca el «o».",
+     "life": "Reescribe «¿compro este sistema?» como «¿cuál es la mejor manera de resolver este problema con este dinero?»."
+    },
+    {
+     "title": "Costo de oportunidad",
+     "simple": "Recordar qué más podrías hacer con el dinero o el tiempo cambia la elección.",
+     "lesson": "Nombra lo que dejas.",
+     "life": "Junto al precio escribe dos usos alternativos."
+    },
+    {
+     "title": "Opciones que desaparecen",
+     "simple": "Imagina que no puedes elegir ninguna de las que tienes. ¿Qué harías?",
+     "lesson": "La restricción despierta ideas.",
+     "life": "Úsalo cuando tu equipo esté atascado entre dos caminos malos."
+    },
+    {
+     "title": "«Y» en lugar de «o»",
+     "simple": "A veces las dos opciones caben, en parte o en orden. Pensar en combinación rompe la pelea.",
+     "lesson": "Comprueba que la exclusión sea real.",
+     "life": "Toma un dilema actual y escribe una versión que conserve la mitad de cada lado."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Sí o no?",
+     "text": "Falta una opción."
+    },
+    {
+     "title": "Si desaparece",
+     "text": "¿Qué harías?"
+    }
+   ],
+   "keyTerms": [
+    "marco-estrecho",
+    "costo-de-oportunidad",
+    "encuadre-amplio",
+    "falsa-eleccion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Avanza por varios caminos",
+   "lede": "Con una sola idea, la crítica parece ataque. Con varias, el ego se reparte y se comparan rasgos.",
+   "centralIdea": "Trabajar dos o tres opciones a la vez enseña más y baja la defensa.",
+   "simple": [
+    "Probar tres zapatos te enseña cuál es tu talla."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Opciones reales",
+     "simple": "Añadir una alternativa mala para que gane la tuya no cuenta.",
+     "lesson": "Si nadie la defendería, no es opción.",
+     "life": "Pregunta en la mesa quién elegiría cada una. Si una queda sin voz, busca otra."
+    },
+    {
+     "title": "Pocas",
+     "simple": "Más de tres o cuatro cansan.",
+     "lesson": "Dos buenas ya ayudan.",
+     "life": "Pide a tu diseñador dos caminos distintos y breves antes de pulir uno."
+    },
+    {
+     "title": "Evitar y buscar",
+     "simple": "Alterna la mente que evita daños y la que busca ganancias.",
+     "lesson": "Combínalas.",
+     "life": "En una crisis pregunta qué recortar y qué oportunidad se abre.",
+     "crossRef": "Es el equipo que mira ambos lados."
+    },
+    {
+     "title": "Comparar enseña el terreno",
+     "simple": "Al desarrollar varias propuestas se descubren criterios que con una sola no se veían. Y nadie pone todo su orgullo en la suya.",
+     "lesson": "La variedad baja el ego.",
+     "life": "Pide a cada persona dos bocetos distintos, nunca uno."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Dos o tres",
+     "text": "Ni una ni diez."
+    },
+    {
+     "title": "¿Quién la defiende?",
+     "text": "Si nadie, fuera."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-confirmacion",
+    "encuadre-amplio"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Busca a quien ya lo resolvió",
+   "lede": "Hay tres lugares donde mirar: fuera, dentro en los puntos que brillan y en problemas parecidos de otros campos.",
+   "centralIdea": "Alguien ha enfrentado tu problema, dentro o fuera de tu casa.",
+   "simple": [
+    "No inventes la rueda. Pregunta al vecino que ya tiene carro."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Mira dentro",
+     "simple": "Encuentra dónde el problema es menor y averigua qué hacen distinto.",
+     "lesson": "Copia tus excepciones.",
+     "life": "Busca la sucursal con menos quejas y pasa allí una mañana."
+    },
+    {
+     "title": "Lista de jugadas",
+     "simple": "Convierte lo aprendido en preguntas reutilizables.",
+     "lesson": "Guarda el método.",
+     "life": "Crea una lista de diez preguntas para decidir recortes y otra para contratar."
+    },
+    {
+     "title": "Subir la escalera",
+     "simple": "Si no hay ejemplos iguales, describe el problema de forma más general y busca analogías.",
+     "lesson": "Abstrae y compara.",
+     "life": "«Reducir espera en urgencias» pasa a «ordenar una cola con prioridades». Mira cómo lo hacen los aeropuertos."
+    },
+    {
+     "title": "Lo que otros ya fallaron",
+     "simple": "También sirve buscar a quien lo intentó y no lo logró. Suele hablar con más detalle que el que triunfó.",
+     "lesson": "El fracaso ajeno es barato.",
+     "life": "Llama a alguien que abandonó un proyecto parecido y pregunta qué señal ignoró."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién ya pudo?",
+     "text": "Pregunta."
+    },
+    {
+     "title": "Sube un escalón",
+     "text": "Y verás parientes."
+    }
+   ],
+   "keyTerms": [
+    "argumento-por-analogia",
+    "vista-externa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Considera lo contrario",
+   "lede": "Discutir ideas enfrenta personas. Preguntar qué tendría que ser cierto las pone a investigar juntas.",
+   "centralIdea": "Buscamos pruebas a favor; hay que organizar la búsqueda en contra.",
+   "simple": [
+    "Antes de comprar la casa, visítala de noche y con lluvia."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "¿Qué tendría que ser cierto?",
+     "simple": "Para cada opción, enumera las condiciones que la harían la mejor. Luego comprueba.",
+     "lesson": "Cambia debate por prueba.",
+     "life": "Úsalo cuando dos personas defiendan opciones opuestas."
+    },
+    {
+     "title": "Preguntas que incomodan",
+     "simple": "Pregunta por problemas y no por virtudes.",
+     "lesson": "Supón que hay un defecto.",
+     "life": "En una compra pregunta: «¿Qué fallas ha tenido y cuánto tardaron en arreglarlas?»."
+    },
+    {
+     "title": "Buena intención",
+     "simple": "En una relación tensa, busca pruebas de que el otro actúa bien.",
+     "lesson": "Cambia el filtro.",
+     "life": "Durante un mes anota lo que un compañero difícil hizo bien.",
+     "crossRef": "Es el principio de caridad en la práctica."
+    },
+    {
+     "title": "Un error pequeño a propósito",
+     "simple": "A veces conviene probar una suposición muy asentada, si el costo es bajo: tratar con el cliente que siempre descartas, por ejemplo.",
+     "lesson": "Las creencias no probadas se vuelven leyes.",
+     "life": "Elige una regla que nadie ha comprobado y prueba lo contrario una sola vez y sin daño."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué tendría que ser cierto?",
+     "text": "Para que gane."
+    },
+    {
+     "title": "Pregunta por el fallo",
+     "text": "No por la virtud."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-confirmacion",
+    "equipo-rojo",
+    "principio-de-caridad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Aléjate y acércate",
+   "lede": "Creemos que nuestro caso es especial. Los promedios de casos parecidos corrigen; el detalle humano completa.",
+   "centralIdea": "La vista general da la probabilidad; la vista cercana, la textura. Necesitas las dos.",
+   "simple": [
+    "El mapa te dice la distancia. Caminar te dice si hay barro."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tasas base",
+     "simple": "Pregunta qué suele pasar a quienes están en tu situación.",
+     "lesson": "Empieza por el promedio.",
+     "life": "Antes de estimar un proyecto, mira cuánto tardaron los tres últimos.",
+     "crossRef": "Es la vista externa."
+    },
+    {
+     "title": "Preguntar bien al experto",
+     "simple": "Los expertos son buenos con promedios y peores al predecir tu caso.",
+     "lesson": "Pídeles la base.",
+     "life": "Di «¿qué porcentaje termina así?» en lugar de «¿qué me pasará?»."
+    },
+    {
+     "title": "Acercarse",
+     "simple": "Una visita o una conversación revela lo que el informe calla.",
+     "lesson": "Ve al lugar.",
+     "life": "Usa tu propio servicio como cliente una vez al mes."
+    },
+    {
+     "title": "Precio de la vista única",
+     "simple": "Un promedio convence y no emociona; un caso emociona y puede ser raro. Juntos se corrigen.",
+     "lesson": "Número y persona.",
+     "life": "Para tu decisión lleva a la mesa una tasa y una conversación con alguien afectado."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Promedio primero",
+     "text": "Detalle después."
+    },
+    {
+     "title": "Ve a ver",
+     "text": "Siempre."
+    }
+   ],
+   "keyTerms": [
+    "tasa-base",
+    "vista-externa",
+    "falacia-de-la-planificacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Prueba en pequeño",
+   "lede": "Una prueba pequeña sustituye opiniones por datos. No sirve cuando el compromiso total es lo que hace falta.",
+   "centralIdea": "Para qué predecir si puedes ensayar.",
+   "simple": [
+    "Mete el pie antes de saltar a la piscina."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ensayar",
+     "simple": "Reduce la opción a una versión barata y observable.",
+     "lesson": "Compra información.",
+     "life": "Antes de cambiar de carrera, trabaja unos días junto a alguien de ese oficio."
+    },
+    {
+     "title": "Contratar con muestra",
+     "simple": "Una entrevista mide simpatía; una tarea mide trabajo.",
+     "lesson": "Observa la labor.",
+     "life": "Pide un ejercicio breve y pagado parecido al puesto.",
+     "crossRef": "Confirma lo que dice Noise sobre las entrevistas."
+    },
+    {
+     "title": "Cuándo no",
+     "simple": "Ensayar por miedo puede ser aplazar.",
+     "lesson": "Si ya sabes qué hacer, hazlo.",
+     "life": "Pregunta qué aprenderás con la prueba. Si nada, decide."
+    },
+    {
+     "title": "Diseña la prueba para poder perder",
+     "simple": "Un ensayo que solo puede salir bien no informa. Hay que decir antes qué resultado te haría abandonar.",
+     "lesson": "El criterio va primero.",
+     "life": "Escribe «dejaremos esto si…» con número y fecha antes de empezar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Puedo probarlo?",
+     "text": "Entonces no lo adivines."
+    },
+    {
+     "title": "Prueba o excusa",
+     "text": "Distínguelas."
+    }
+   ],
+   "keyTerms": [
+    "prueba-pequena",
+    "valor-de-la-informacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Vence la emoción del momento",
+   "lede": "La emoción inmediata grita. No es la única que cuenta y se apaga pronto.",
+   "centralIdea": "La distancia en el tiempo o en la persona aclara lo que importa.",
+   "simple": [
+    "Al amigo le das buen consejo porque no te duele a ti."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "10/10/10",
+     "simple": "Mira la decisión en diez minutos, diez meses y diez años.",
+     "lesson": "Iguala el futuro al presente.",
+     "life": "Aplícalo a esa conversación que evitas."
+    },
+    {
+     "title": "¿Qué le dirías a tu mejor amigo?",
+     "simple": "Al aconsejar vemos lo esencial.",
+     "lesson": "Cambia de silla.",
+     "life": "Escribe el consejo como si la situación fuera de otra persona y síguelo."
+    },
+    {
+     "title": "Lo conocido y las pérdidas",
+     "simple": "Preferimos lo familiar y tememos perder más de lo que deseamos ganar.",
+     "lesson": "Reconoce esa inclinación.",
+     "life": "Pregunta si elegirías hoy tu situación actual.",
+     "crossRef": "Es la aversión a la pérdida."
+    },
+    {
+     "title": "Emoción que sí informa",
+     "simple": "No se trata de apagar lo que sientes. El cansancio duradero o la alegría constante dicen algo; la euforia de hoy, menos.",
+     "lesson": "Mira lo que permanece.",
+     "life": "Anota durante diez días cómo te sientes ante la opción y observa el patrón."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Diez, diez, diez",
+     "text": "Y respira."
+    },
+    {
+     "title": "Consejo a un amigo",
+     "text": "Para ti."
+    }
+   ],
+   "keyTerms": [
+    "diez-diez-diez",
+    "aversion-a-la-perdida",
+    "efecto-de-mera-exposicion",
+    "prueba-del-statu-quo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Honra tus prioridades",
+   "lede": "Quitar la emoción corta no basta. Hay que saber qué emoción larga quieres cuidar.",
+   "centralIdea": "Las decisiones que duelen suelen ser choques entre prioridades que nunca ordenaste.",
+   "simple": [
+    "Dos caminos buenos. ¿A cuál pueblo querías llegar?"
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Declararlas",
+     "simple": "Un orden escrito hace consistentes las decisiones de muchos.",
+     "lesson": "Ordena antes del conflicto.",
+     "life": "Escribe para tu equipo: «Entre rapidez y seguridad de los datos, gana la seguridad»."
+    },
+    {
+     "title": "Lista de no hacer",
+     "simple": "Lo urgente ocupa el lugar de lo importante.",
+     "lesson": "Quita para poder poner.",
+     "life": "Compara tu última semana con tus tres prioridades y elimina una hora que no sirva a ninguna."
+    },
+    {
+     "title": "Alarma",
+     "simple": "Una señal cada hora para preguntar si haces lo que más importa.",
+     "lesson": "Interrumpe la inercia.",
+     "life": "Prueba un día y anota las respuestas.",
+     "crossRef": "Se une al registro de tiempo de Drucker."
+    },
+    {
+     "title": "Prioridad es renuncia",
+     "simple": "Si al subir algo no baja otra cosa, no has elegido.",
+     "lesson": "El calendario dice la verdad.",
+     "life": "Compara tus tres prioridades con las horas de la semana pasada y quita dos compromisos que no toquen ninguna."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Ordena antes",
+     "text": "Decide fácil."
+    },
+    {
+     "title": "Agenda dice la verdad",
+     "text": "Mírala."
+    }
+   ],
+   "keyTerms": [
+    "matriz-de-eisenhower",
+    "registro-de-tiempo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Prepárate para equivocarte",
+   "lede": "La confianza excesiva fija un solo pronóstico. Pensar en lo mejor y lo peor abre planes.",
+   "centralIdea": "El futuro no es un punto, sino un rango; prepárate para ambos extremos.",
+   "simple": [
+    "Lleva paraguas y lentes de sol."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Rango",
+     "simple": "Define un caso malo y uno bueno creíbles y decide si aceptarías ambos.",
+     "lesson": "Piensa en bandas.",
+     "life": "Antes de invertir, escribe el peor resultado razonable y pregunta si lo soportas."
+    },
+    {
+     "title": "Imaginar el fracaso y el éxito",
+     "simple": "Supón que dentro de un año salió muy mal: ¿por qué? Luego supón que salió demasiado bien: ¿estás listo?",
+     "lesson": "Prepara los dos lados.",
+     "life": "Haz ambos ejercicios en veinte minutos con tu equipo.",
+     "crossRef": "Es el premortem."
+    },
+    {
+     "title": "Margen",
+     "simple": "Añadir un colchón corrige la confianza.",
+     "lesson": "Presupone el error.",
+     "life": "Suma a tus plazos el retraso promedio de los anteriores."
+    },
+    {
+     "title": "Vista previa realista",
+     "simple": "Contar pronto lo difícil de un puesto o de un cambio reduce abandonos, porque la persona prepara respuestas.",
+     "lesson": "La sorpresa hiere más que la dificultad.",
+     "life": "Haz una lista de los cinco momentos más duros del cargo y muéstrala antes de contratar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Un rango",
+     "text": "No un número."
+    },
+    {
+     "title": "¿Y si sale muy bien?",
+     "text": "También prepárate."
+    }
+   ],
+   "keyTerms": [
+    "premortem",
+    "margen-de-seguridad",
+    "exceso-de-confianza"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Pon un cable trampa",
+   "lede": "En piloto automático seguimos por costumbre. Una fecha, un monto o un hecho nos despierta.",
+   "centralIdea": "Fija hoy la señal que te hará decidir de nuevo mañana.",
+   "simple": [
+    "La luz de la gasolina no conduce por ti. Te avisa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Límites",
+     "simple": "Pon plazo o presupuesto máximo antes de empezar.",
+     "lesson": "Decide en frío.",
+     "life": "«Si en junio no hay diez clientes, cerramos o cambiamos».",
+     "crossRef": "Es un contrato de Ulises."
+    },
+    {
+     "title": "Partir en tramos",
+     "simple": "Dividir recursos obliga a elegir de nuevo en cada parte.",
+     "lesson": "Crea pausas.",
+     "life": "Entrega el presupuesto en tres tramos con una revisión entre ellos."
+    },
+    {
+     "title": "Dar nombre a la señal",
+     "simple": "Una etiqueta para lo raro permite que cualquiera avise.",
+     "lesson": "Autoriza la alarma.",
+     "life": "Acuerden una palabra que detenga el proceso sin pedir permiso."
+    },
+    {
+     "title": "El piloto automático",
+     "simple": "Seguir igual también es una decisión, aunque nadie la tomó.",
+     "lesson": "Lo que no se revisa se renueva solo.",
+     "life": "Pon fecha de revisión a tres suscripciones, comités o acuerdos que continúan por costumbre."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Si pasa X",
+     "text": "Volvemos a decidir."
+    },
+    {
+     "title": "Por tramos",
+     "text": "No todo de una vez."
+    }
+   ],
+   "keyTerms": [
+    "cable-trampa",
+    "contrato-de-ulises",
+    "costo-hundido"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Confía en el proceso",
+   "lede": "Las decisiones de grupo exigen negociar. Tarda más al principio y ahorra resistencia después.",
+   "centralIdea": "Un proceso que la gente considera justo permite avanzar aunque no todos ganen.",
+   "simple": [
+    "Aceptas mejor perder si viste contar los votos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Justicia del procedimiento",
+     "simple": "Dar voz, escuchar, usar información correcta y explicar razones hace aceptable un resultado adverso.",
+     "lesson": "Cuida el cómo.",
+     "life": "Repite la postura contraria mejor que quien la sostiene antes de decidir."
+    },
+    {
+     "title": "Admitir los defectos",
+     "simple": "Defender una decisión reconociendo sus riesgos da más confianza que venderla perfecta.",
+     "lesson": "Di qué puede fallar.",
+     "life": "«Elegimos esto. Lo que más me preocupa es esto y lo vigilaremos así»."
+    },
+    {
+     "title": "Valentía",
+     "simple": "El proceso no garantiza acertar; permite actuar con menos miedo.",
+     "lesson": "Juzga la decisión por cómo se tomó.",
+     "life": "Guarda una nota de tus razones para no reescribirlas cuando sepas el final.",
+     "crossRef": "Evita el resultadismo."
+    },
+    {
+     "title": "Decidir y sostener",
+     "simple": "Reabrir cada semana lo acordado gasta más que un resultado imperfecto. Solo la señal prevista lo reabre.",
+     "lesson": "El compromiso también forma parte del proceso.",
+     "life": "Escribe al pie de cada decisión quién la tomó, por qué y qué hecho permitiría revisarla."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Voz, razones, revisión",
+     "text": "Eso es justo."
+    },
+    {
+     "title": "No garantiza",
+     "text": "Pero ayuda siempre."
+    }
+   ],
+   "keyTerms": [
+    "procedimiento-justo",
+    "resultadismo",
+    "sesgo-retrospectivo"
+   ],
+   "exercises": []
+  }
+ ]
+}

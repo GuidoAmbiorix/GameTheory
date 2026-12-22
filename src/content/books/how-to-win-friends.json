@@ -1,0 +1,644 @@
+{
+ "slug": "how-to-win-friends",
+ "title": "How to Win Friends and Influence People",
+ "titleEs": "Cómo ganar amigos e influir sobre las personas",
+ "author": "Dale Carnegie",
+ "year": 1936,
+ "level": 4,
+ "order": 56,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Carnegie reúne reglas sencillas para tratar a la gente: no humillar, apreciar con sinceridad, interesarse de verdad y dejar que el otro conserve su dignidad cuando cambia.",
+ "whyItMatters": "Son consejos que parecen obvios y casi nadie practica bajo presión. También conviene leerlos con cuidado: sin sinceridad se vuelven adulación, y no sustituyen a decir verdades difíciles.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "No critiques, no condenes, no te quejes",
+   "lede": "Casi nadie se considera culpable. Quien se siente atacado busca razones para justificarse y recuerda la ofensa más que el error.",
+   "centralIdea": "La crítica que hiere provoca defensa, no cambio.",
+   "simple": [
+    "Si golpeas el panal, no recoges miel."
+   ],
+   "rules": [
+    {
+     "label": "Primera regla",
+     "text": "Antes de juzgar, intenta entender por qué hizo lo que hizo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La defensa automática",
+     "simple": "Todos tenemos una explicación que nos deja bien.",
+     "lesson": "Atacar la imagen de alguien fortalece esa explicación.",
+     "life": "Escribe el mensaje enojado, no lo envíes y vuelve a leerlo al día siguiente.",
+     "crossRef": "Es el sesgo de autoservicio."
+    },
+    {
+     "title": "Entender antes de corregir",
+     "simple": "Con su historia, sus datos y su presión tal vez habrías hecho algo parecido.",
+     "lesson": "Comprender no es aprobar.",
+     "life": "Antes de reclamar un atraso, pregunta qué pasó esa semana."
+    },
+    {
+     "title": "Empieza por ti",
+     "simple": "Corregirte a ti mismo es más útil y menos riesgoso.",
+     "lesson": "Tu ejemplo enseña sin discurso.",
+     "life": "Elige un defecto que críticas en otros y revisa durante una semana cuándo lo haces tú."
+    },
+    {
+     "title": "El límite de la regla",
+     "simple": "Callar siempre también daña. Un problema de seguridad o de trato debe decirse.",
+     "lesson": "No condenar a la persona no impide hablar de la conducta.",
+     "life": "Cambia «eres irresponsable» por «el reporte llegó sin revisar y el cliente lo notó».",
+     "crossRef": "Se completa con Radical Candor."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Entiende primero",
+     "text": "Corrige después."
+    },
+    {
+     "title": "Conducta",
+     "text": "No persona."
+    }
+   ],
+   "keyTerms": [
+    "sesgo-de-autoservicio",
+    "principio-de-caridad",
+    "reactancia-psicologica",
+    "franqueza-radical"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Aprecia con sinceridad",
+   "lede": "El aprecio verdadero nombra algo concreto. La adulación es barata, general y se nota.",
+   "centralIdea": "La gente tiene hambre de sentirse valiosa, y pocas veces la alimentamos.",
+   "simple": [
+    "«Qué lindo todo» pasa volando. «Tu dibujo del árbol me dio calma» se queda."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Sentirse importante",
+     "simple": "Gran parte de lo que hacemos busca reconocimiento.",
+     "lesson": "Quien lo da con honestidad se vuelve una compañía deseada.",
+     "life": "Pregúntate de qué se siente orgullosa cada persona de tu equipo. Si no lo sabes, averígualo."
+    },
+    {
+     "title": "Concreto y pronto",
+     "simple": "Decir qué hizo y qué efecto tuvo enseña qué repetir.",
+     "lesson": "El elogio vago se olvida.",
+     "life": "Hoy agradece una acción precisa: «tu lista evitó que olvidáramos el permiso»."
+    },
+    {
+     "title": "Diferencia con la adulación",
+     "simple": "La adulación dice lo que el otro piensa de sí mismo para obtener algo. El aprecio sale de haber mirado.",
+     "lesson": "Si no lo crees, no lo digas.",
+     "life": "Antes de elogiar, busca la prueba que darías si te preguntaran por qué."
+    },
+    {
+     "title": "No esperes al final",
+     "simple": "Muchos agradecimientos llegan en la despedida.",
+     "lesson": "Reconocer a tiempo cambia el camino.",
+     "life": "Pon un recordatorio semanal para escribir una nota de dos líneas a alguien."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mira y nombra",
+     "text": "Algo verdadero."
+    },
+    {
+     "title": "Si no lo crees",
+     "text": "No lo digas."
+    }
+   ],
+   "keyTerms": [
+    "aprecio-sincero",
+    "deseo-de-importancia",
+    "motivacion-intrinseca",
+    "retroalimentacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Despierta un deseo genuino",
+   "lede": "Hablar de lo que quieres tú interesa poco. Conectar con lo que el otro quiere abre la puerta.",
+   "centralIdea": "La gente actúa por sus razones, no por las tuyas.",
+   "simple": [
+    "A ti te gustan las fresas. Al pez, los gusanos."
+   ],
+   "rules": [
+    {
+     "label": "Pregunta previa",
+     "text": "«¿Qué hace que esta persona quiera hacerlo?»."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cambia el sujeto",
+     "simple": "Revisa tus mensajes: muchos empiezan por «necesito» y «queremos».",
+     "lesson": "Empieza por el beneficio del otro.",
+     "life": "Reescribe una petición de modo que la primera frase hable de quien la recibe."
+    },
+    {
+     "title": "Ver desde su lado",
+     "simple": "Combinar tu ángulo con el suyo es una de las habilidades más rentables.",
+     "lesson": "No es truco si de verdad gana.",
+     "life": "Antes de pedir un permiso, enumera qué riesgo corre quien lo firma y cómo lo reduces."
+    },
+    {
+     "title": "Dejar que sea suyo",
+     "simple": "Una idea propuesta por la persona se sostiene mejor que una impuesta.",
+     "lesson": "Dale participación real.",
+     "life": "Muestra el problema y pregunta «¿cómo lo resolverías?» antes de enseñar tu plan."
+    },
+    {
+     "title": "Honestidad",
+     "simple": "Despertar un deseo no es inventar una necesidad.",
+     "lesson": "Si después se arrepentirá, no era influencia buena.",
+     "life": "Comprueba si dirías lo mismo con todos los datos a la vista."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Su razón",
+     "text": "No la mía."
+    },
+    {
+     "title": "¿Qué gana?",
+     "text": "Primera línea."
+    }
+   ],
+   "keyTerms": [
+    "intereses-vs-posiciones",
+    "incentivos",
+    "motivacion-intrinseca"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Interésate de verdad",
+   "lede": "Las personas pasan el día pensando en sí mismas. Quien les pone atención destaca enseguida.",
+   "centralIdea": "Haces más amigos interesándote por los demás que tratando de que se interesen por ti.",
+   "simple": [
+    "El perro no vende nada. Se alegra de verte y ya."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Curiosidad real",
+     "simple": "Preguntar por la vida del otro sin prisa crea vínculo.",
+     "lesson": "El interés falso cansa a los dos.",
+     "life": "En la próxima conversación haz tres preguntas seguidas antes de hablar de ti."
+    },
+    {
+     "title": "Recordar",
+     "simple": "Un detalle recordado dice «me importas».",
+     "lesson": "La memoria se ayuda con notas.",
+     "life": "Después de conocer a alguien, anota su nombre, un interés y algo pendiente que le preocupe. Úsalo para acompañar, no para manipular."
+    },
+    {
+     "title": "Tiempo y esfuerzo",
+     "simple": "Los gestos valen cuando cuestan un poco: una visita, una llamada, un favor sin testigos.",
+     "lesson": "Hazlo sin pasar factura.",
+     "life": "Llama a alguien de tu pasado laboral solo para saber cómo está."
+    },
+    {
+     "title": "Con todos",
+     "simple": "El trato al personal de limpieza dice más de ti que el trato a la dirección.",
+     "lesson": "El respeto no se reparte por cargo.",
+     "life": "Aprende esta semana el nombre de dos personas que ves cada día y no conoces."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tres preguntas",
+     "text": "Antes de «yo»."
+    },
+    {
+     "title": "Con todos",
+     "text": "Sin mirar cargo."
+    }
+   ],
+   "keyTerms": [
+    "conexion-social",
+    "escucha-activa",
+    "procedimiento-de-amigos-rapidos",
+    "simpatia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Sonrisa, nombre y escucha",
+   "lede": "Una cara amable, el nombre correcto y una escucha completa. Ninguno requiere talento.",
+   "centralIdea": "Tres gestos baratos dicen «me alegra que estés aquí».",
+   "simple": [
+    "Tu nombre es el sonido que siempre oyes, aunque haya ruido."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Sonreír con motivo",
+     "simple": "La expresión comunica antes que las palabras.",
+     "lesson": "No se trata de fingir, sino de recordar algo que agradeces.",
+     "life": "Antes de contestar el teléfono, respira y afloja la cara. Se oye."
+    },
+    {
+     "title": "El nombre",
+     "simple": "Olvidarlo o decirlo mal hiere un poco.",
+     "lesson": "Repítelo, relaciónalo y escríbelo.",
+     "life": "Al conocer a alguien, usa su nombre una vez en la charla y otra al despedirte.",
+     "crossRef": "Se memoriza mejor con imágenes, como en Moonwalking with Einstein."
+    },
+    {
+     "title": "Escuchar",
+     "simple": "Quien habla de lo suyo con un buen oyente se va diciendo que fue una gran conversación.",
+     "lesson": "Anima a que siga.",
+     "life": "Usa «cuéntame más» y deja el teléfono lejos."
+    },
+    {
+     "title": "Escuchar quejas",
+     "simple": "Un cliente furioso a menudo solo quiere que alguien oiga todo.",
+     "lesson": "Interrumpir reinicia el enojo.",
+     "life": "Deja terminar, resume y luego pregunta qué solución le parecería justa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cara, nombre, oído",
+     "text": "Gratis los tres."
+    },
+    {
+     "title": "«Cuéntame más»",
+     "text": "Y calla."
+    }
+   ],
+   "keyTerms": [
+    "escucha-activa",
+    "simpatia",
+    "bucle-de-comprension"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Habla de lo que le importa",
+   "lede": "Prepararse antes de un encuentro muestra respeto. Haz sentir importante al otro, y hazlo de verdad.",
+   "centralIdea": "El camino más corto hacia alguien pasa por lo que más valora.",
+   "simple": [
+    "Pregúntale a un niño por su dinosaurio favorito y no tendrás que hablar más."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Prepararse",
+     "simple": "Lee o pregunta antes sobre el trabajo y los intereses de la persona.",
+     "lesson": "La preparación se siente como cortesía.",
+     "life": "Antes de una reunión, busca un logro reciente de esa persona o de su equipo."
+    },
+    {
+     "title": "Trátalo como te gustaría",
+     "simple": "Un «disculpa la molestia», un «gracias» y un «¿podrías?» aceitan el día.",
+     "lesson": "La cortesía es poder tranquilo.",
+     "life": "Revisa tus últimos diez mensajes y cuenta cuántos no llevan saludo ni gracias."
+    },
+    {
+     "title": "Todos te superan en algo",
+     "simple": "Cada persona sabe algo que tú no.",
+     "lesson": "Búscalo y aprende.",
+     "life": "En cada charla intenta salir con una cosa nueva y agradécela."
+    },
+    {
+     "title": "Sin exagerar",
+     "simple": "Cuando el interés se usa solo para pedir, la gente lo detecta.",
+     "lesson": "Conecta también cuando no necesitas nada.",
+     "life": "Haz dos contactos esta semana sin petición alguna."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué sabe él?",
+     "text": "Aprende algo."
+    },
+    {
+     "title": "Sin pedir nada",
+     "text": "También."
+    }
+   ],
+   "keyTerms": [
+    "conexion-social",
+    "deseo-de-importancia",
+    "preguntas-profundas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Gana evitando la discusión",
+   "lede": "Si pierdes, pierdes. Si ganas, el otro queda herido y sigue pensando igual. Discrepar es útil; pelear por el orgullo, no.",
+   "centralIdea": "Una discusión ganada suele costar la voluntad del otro.",
+   "simple": [
+    "Le quitas el juguete y te quedas sin compañero."
+   ],
+   "rules": [
+    {
+     "label": "Tres hábitos",
+     "text": "Evita la pelea, no digas «te equivocas» y admite pronto tus errores."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Recibe la diferencia",
+     "simple": "Si dos personas piensan siempre igual, una sobra. Una objeción puede salvarte.",
+     "lesson": "Desconfía de tu primera reacción.",
+     "life": "Ante un desacuerdo, di «quizá se me escapa algo; veamos los datos»."
+    },
+    {
+     "title": "No digas «te equivocas»",
+     "simple": "La frase ataca la inteligencia y el orgullo a la vez.",
+     "lesson": "Presenta tu dato como algo por revisar juntos.",
+     "life": "Usa «yo lo entendí distinto, y puedo estar mal. ¿Lo revisamos?»."
+    },
+    {
+     "title": "Admite tu error enseguida",
+     "simple": "Decirlo antes que el otro baja el tono y abre su generosidad.",
+     "lesson": "La defensa alarga el castigo.",
+     "life": "«Tienes razón, lo envié tarde y te causó trabajo. Hoy lo corrijo».",
+     "crossRef": "Coincide con la confianza basada en vulnerabilidad de Lencioni."
+    },
+    {
+     "title": "Conflicto bueno",
+     "simple": "Evitar la pelea no es evitar los temas. Un equipo que no discrepa decide mal.",
+     "lesson": "Debate ideas con las personas a salvo.",
+     "life": "En la reunión pide una objeción por persona antes de votar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Quizá me equivoco",
+     "text": "Veamos."
+    },
+    {
+     "title": "Tu error",
+     "text": "Dilo primero."
+    }
+   ],
+   "keyTerms": [
+    "conflicto-productivo",
+    "confianza-basada-en-vulnerabilidad",
+    "efecto-eco",
+    "humildad-intelectual"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Lleva al otro hacia el acuerdo",
+   "lede": "Una vez que alguien dijo que no, su orgullo lo defiende. Conviene avanzar por lo que ambos aceptan, y hacer que hable más que tú.",
+   "centralIdea": "Empieza con amabilidad y con puntos en común; el no temprano cierra.",
+   "simple": [
+    "Para mover un burro, camina a su lado."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tono amigable",
+     "simple": "La dureza cierra oídos.",
+     "lesson": "El sol consigue más que el viento.",
+     "life": "Si vas a reclamar a un proveedor, empieza por lo que hizo bien y por tu deseo de seguir trabajando juntos."
+    },
+    {
+     "title": "Acuerdos pequeños",
+     "simple": "Preguntas a las que puede decir que sí muestran el terreno común.",
+     "lesson": "Útil para aclarar; tramposo si oculta el destino.",
+     "life": "Pregunta «¿coincidimos en que el tiempo de espera es el problema?» y luego explica a dónde vas.",
+     "crossRef": "Never Split the Difference prefiere el «no» que da seguridad; las dos ideas conviven."
+    },
+    {
+     "title": "Que hable",
+     "simple": "La gente se convence con sus propias palabras.",
+     "lesson": "Resiste llenar los silencios.",
+     "life": "Haz una pregunta abierta y cuenta hasta cinco antes de añadir algo."
+    },
+    {
+     "title": "Que sienta suya la idea",
+     "simple": "Sugerir y dejar que complete produce compromiso.",
+     "lesson": "Renuncia al crédito para ganar el resultado.",
+     "life": "Presenta dos opciones y pide que la mejore. Nómbrala después con su aporte."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Sol, no viento",
+     "text": "Se quita el abrigo solo."
+    },
+    {
+     "title": "Cuenta hasta cinco",
+     "text": "Deja hablar."
+    }
+   ],
+   "keyTerms": [
+    "consistencia",
+    "pie-en-la-puerta",
+    "pregunta-orientada-al-no",
+    "preguntas-abiertas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Simpatía, motivos nobles y reto",
+   "lede": "La mayoría quiere verse honesta y capaz. Tratarla así suele invitarla a serlo.",
+   "centralIdea": "Reconoce el sentimiento, apela a lo mejor de la persona y dale algo digno que lograr.",
+   "simple": [
+    "Dile «sé que puedes con esto» y se para más derecho."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ver desde su lugar",
+     "simple": "«En tu situación yo sentiría lo mismo» desarma más que diez argumentos.",
+     "lesson": "Dilo solo si es cierto.",
+     "life": "Empieza una respuesta difícil reconociendo el motivo razonable del otro."
+    },
+    {
+     "title": "Motivos nobles",
+     "simple": "Tenemos un motivo que suena bien y otro real. Apelar al primero da oportunidad de actuar conforme a él.",
+     "lesson": "Funciona con quien se importa su palabra.",
+     "life": "«Sé que te importa dejar bien el trabajo antes de irte; ¿podemos acordar la entrega?»."
+    },
+    {
+     "title": "Dramatizar la idea",
+     "simple": "Mostrar convence más que decir.",
+     "lesson": "Busca una imagen u objeto.",
+     "life": "Lleva a la reunión el montón de formularios que hoy llena un paciente.",
+     "crossRef": "Es lo concreto de Made to Stick."
+    },
+    {
+     "title": "Lanzar un reto",
+     "simple": "El gusto por superarse mueve cuando el dinero ya no alcanza.",
+     "lesson": "El reto debe ser posible y elegido.",
+     "life": "Propón una meta visible y deja que el equipo decida cómo medirla."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Yo sentiría lo mismo",
+     "text": "Si es verdad."
+    },
+    {
+     "title": "Muéstralo",
+     "text": "No lo cuentes."
+    }
+   ],
+   "keyTerms": [
+    "idea-pegajosa",
+    "profecia-autocumplida",
+    "anticipacion",
+    "motivacion-intrinseca"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Corregir sin humillar",
+   "lede": "Reconoce lo que está bien, habla del error sin rodeos crueles, cuenta los tuyos y pregunta en lugar de ordenar.",
+   "centralIdea": "Se puede señalar un error y dejar a la persona de pie.",
+   "simple": [
+    "Limpia la rodilla antes de hablar de por qué se cayó."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Reconoce antes",
+     "simple": "Un aprecio verdadero prepara para oír.",
+     "lesson": "Si siempre viene un golpe después, el elogio pierde valor.",
+     "life": "Da reconocimientos también los días en que no hay corrección."
+    },
+    {
+     "title": "Quita el «pero»",
+     "simple": "«Vas bien, pero…» borra la primera mitad.",
+     "lesson": "Usa «y» para unir reconocimiento y petición.",
+     "life": "«Tus notas son claras, y si añades la fecha las podremos buscar»."
+    },
+    {
+     "title": "Tus errores primero",
+     "simple": "Contar una falla propia parecida iguala el terreno.",
+     "lesson": "Una frase basta; no te robes la escena.",
+     "life": "«A mí también se me pasó ese control el primer año. Te muestro cómo lo evito»."
+    },
+    {
+     "title": "Preguntar en vez de ordenar",
+     "simple": "«¿Crees que alcanzaría si…?» conserva orgullo y despierta ideas.",
+     "lesson": "Una orden clara sigue siendo mejor en una emergencia.",
+     "life": "Sustituye tres órdenes de hoy por preguntas reales."
+    },
+    {
+     "title": "Salvar la cara",
+     "simple": "Tener razón no da derecho a destruir.",
+     "lesson": "Corrige en privado.",
+     "life": "Si alguien falló ante todos, busca que también repare ante todos."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Claridad ante todo",
+     "text": "La suavidad no debe esconder el mensaje. Al terminar, pide que te diga qué entendió que debe cambiar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "«Y», no «pero»",
+     "text": "Prueba hoy."
+    },
+    {
+     "title": "En privado",
+     "text": "Siempre."
+    }
+   ],
+   "keyTerms": [
+    "salvar-la-cara",
+    "retroalimentacion",
+    "franqueza-radical",
+    "autorrealizacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Ayudar a cambiar",
+   "lede": "Celebrar lo pequeño, dar un buen nombre que cuidar y hacer que el error parezca fácil de corregir.",
+   "centralIdea": "La gente mejora cuando ve avance, tiene una reputación que honrar y cree que puede.",
+   "simple": [
+    "Aplaudes el primer paso del bebé, no esperas a que corra."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Elogia cada avance",
+     "simple": "El progreso visible alimenta el siguiente.",
+     "lesson": "Nombra el cambio, por pequeño que sea.",
+     "life": "Compara el trabajo de alguien con el suyo de hace un mes, no con el del mejor.",
+     "crossRef": "Se une al refuerzo de hábitos de Atomic Habits."
+    },
+    {
+     "title": "Una reputación que cuidar",
+     "simple": "Tratar a alguien como cuidadoso lo invita a serlo.",
+     "lesson": "Debe apoyarse en algo real.",
+     "life": "«Te pido esto porque eres de quienes revisan dos veces»."
+    },
+    {
+     "title": "Error alcanzable",
+     "simple": "Si parece enorme, se rinde.",
+     "lesson": "Divide y muestra que se aprende.",
+     "life": "Enseña primero la parte que ya domina y añade una sola dificultad."
+    },
+    {
+     "title": "Que quiera hacerlo",
+     "simple": "Explica el beneficio, encaja la tarea con sus metas y cumple lo que prometes.",
+     "lesson": "Un buen ánimo sin condiciones justas no dura.",
+     "life": "Al delegar, di qué aprenderá y qué autoridad tendrá."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Revisa tus incentivos",
+     "text": "Ninguna frase amable compensa un trato injusto. Arregla sueldo, carga y reglas antes de pedir entusiasmo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Mejor que ayer",
+     "text": "Dilo."
+    },
+    {
+     "title": "Un paso",
+     "text": "No diez."
+    }
+   ],
+   "keyTerms": [
+    "mentalidad-de-crecimiento",
+    "profecia-autocumplida",
+    "retroalimentacion",
+    "aprecio-sincero"
+   ],
+   "exercises": []
+  }
+ ]
+}

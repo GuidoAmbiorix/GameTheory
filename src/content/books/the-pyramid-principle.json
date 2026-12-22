@@ -1,0 +1,561 @@
+{
+ "slug": "the-pyramid-principle",
+ "title": "The Pyramid Principle",
+ "titleEs": "El principio de la pirámide",
+ "author": "Barbara Minto",
+ "year": 1987,
+ "level": 11,
+ "order": 48,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Un texto se entiende mejor si empieza por la idea principal y la sostiene con grupos ordenados. El libro enseña a construir esa pirámide, a escribir introducciones y a pensar con ella.",
+ "whyItMatters": "Quien decide tiene poco tiempo. Presentar la respuesta primero y las razones después hace que te lean, te sigan y descubran a tiempo si tu argumento falla.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Por qué una pirámide",
+   "lede": "El lector recibe frases una a una e intenta relacionarlas. Decir antes la idea que las une le ahorra ese esfuerzo.",
+   "centralIdea": "La mente agrupa; si no le das los grupos, inventará otros.",
+   "simple": [
+    "Es más fácil armar un rompecabezas mirando la tapa."
+   ],
+   "rules": [
+    {
+     "label": "Tres reglas",
+     "text": "Cada idea resume las que tiene debajo; las de un grupo son del mismo tipo; y siguen un orden lógico."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "De arriba abajo",
+     "simple": "Presenta primero la conclusión y luego el apoyo, aunque la hayas descubierto al revés.",
+     "lesson": "Pensar sube; presentar baja.",
+     "life": "Mueve la última frase de tu próximo correo al principio."
+    },
+    {
+     "title": "Pocos elementos",
+     "simple": "Manejamos bien unos pocos grupos a la vez.",
+     "lesson": "Agrupa si hay más de cinco.",
+     "life": "Convierte una lista de doce tareas en tres familias con nombre."
+    },
+    {
+     "title": "Cuándo suavizar",
+     "simple": "Con malas noticias o un público hostil conviene preparar antes la situación, sin ocultar la respuesta.",
+     "lesson": "Adapta la entrada, no la estructura.",
+     "life": "Da una frase de contexto y luego la conclusión."
+    },
+    {
+     "title": "Ahorra memoria al lector",
+     "simple": "Quien recibe detalles sueltos tiene que guardarlos hasta saber para qué sirven. Con la conclusión delante, cada dato encuentra sitio.",
+     "lesson": "El esfuerzo lo pone quien escribe.",
+     "life": "Toma tu último correo largo y sube la última frase al primer lugar. Casi siempre era la importante."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Respuesta primero",
+     "text": "Razones después."
+    },
+    {
+     "title": "Un techo para cada grupo",
+     "text": "Siempre."
+    }
+   ],
+   "keyTerms": [
+    "piramide",
+    "carga-cognitiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Las relaciones dentro de la pirámide",
+   "lede": "En vertical hay un diálogo con el lector. En horizontal, las ideas del grupo forman un argumento.",
+   "centralIdea": "Cada afirmación despierta una pregunta y el nivel de abajo la responde.",
+   "simple": [
+    "Dices «debemos mudarnos» y el otro dice «¿por qué?». Ahí empieza el segundo piso."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Diálogo vertical",
+     "simple": "Una idea nueva provoca «¿por qué?», «¿cómo?» o «¿qué?». Responde a esa y no a otra.",
+     "lesson": "Escucha la pregunta que creas.",
+     "life": "Escribe junto a cada título la pregunta que provoca y mira si el texto la contesta."
+    },
+    {
+     "title": "Lógica horizontal",
+     "simple": "Un grupo se une por deducción, donde cada paso depende del anterior, o por inducción, donde son casos de lo mismo.",
+     "lesson": "Elige una por grupo.",
+     "life": "Comprueba que puedes nombrar tu grupo con un sustantivo plural: razones, pasos, riesgos.",
+     "crossRef": "Usa los tipos de argumento de A Rulebook for Arguments."
+    },
+    {
+     "title": "No adelantar preguntas",
+     "simple": "Si das datos que aún nadie pidió, confunden.",
+     "lesson": "Un nivel cada vez.",
+     "life": "Quita del primer párrafo los detalles que responden a preguntas posteriores."
+    },
+    {
+     "title": "Comprueba con «por qué» y «entonces»",
+     "simple": "Al bajar pregunta «¿por qué lo dices?». Al subir, «¿y entonces qué?». Si alguna respuesta no encaja, la caja está mal puesta.",
+     "lesson": "Dos preguntas revisan toda la estructura.",
+     "life": "Hazlo en voz alta con un colega que represente al lector."
+    },
+    {
+     "title": "Un grupo, una clase",
+     "simple": "Bajo una misma idea solo caben razones con razones, pasos con pasos o causas con causas.",
+     "lesson": "Mezclar clases confunde.",
+     "life": "Ponle a cada grupo un nombre en plural. Si no encuentras uno exacto, divídelo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué preguntaría ahora?",
+     "text": "Contéstalo."
+    },
+    {
+     "title": "Un plural",
+     "text": "Nombra el grupo."
+    }
+   ],
+   "keyTerms": [
+    "piramide",
+    "argumento-deductivo",
+    "argumento-inductivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Construir la pirámide",
+   "lede": "Se puede construir desde arriba, si ya sabes qué piensas, o desde abajo, si solo tienes notas.",
+   "centralIdea": "Empieza por el tema, la pregunta del lector y tu respuesta; después busca el apoyo.",
+   "simple": [
+    "Con plano, empiezas por el techo del dibujo. Sin plano, juntas ladrillos por tipo."
+   ],
+   "rules": [
+    {
+     "label": "Desde arriba",
+     "text": "Escribe el tema, la pregunta, la respuesta, comprueba la situación y la complicación, y define las razones."
+    },
+    {
+     "label": "Desde abajo",
+     "text": "Lista los puntos, busca relaciones, agrúpalos y saca la conclusión."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Una sola pregunta",
+     "simple": "Un documento responde a una pregunta principal. Si hay dos, relaciónalas o sepáralas.",
+     "lesson": "Encuéntrala antes de escribir.",
+     "life": "Completa: «Al terminar, quien lea sabrá si…»."
+    },
+    {
+     "title": "Dudar de la introducción",
+     "simple": "Lo que pones como contexto debe ser aceptado por el lector. Si lo discutiría, pertenece al argumento.",
+     "lesson": "Contexto sin pelea.",
+     "life": "Marca en tu inicio cada frase que alguien podría negar y muévela abajo."
+    },
+    {
+     "title": "Dibujar antes",
+     "simple": "Ver las cajas revela huecos.",
+     "lesson": "Diez minutos de esquema ahorran una hora.",
+     "life": "Haz la pirámide en papel antes de abrir el procesador."
+    },
+    {
+     "title": "De abajo arriba",
+     "simple": "Si solo tienes notas, agrúpalas por parecido, escribe qué dice cada grupo y sube hasta una frase.",
+     "lesson": "Pensar y presentar van en sentidos contrarios.",
+     "life": "Pon tus notas en papelitos, forma tres montones y escribe la conclusión de cada uno."
+    },
+    {
+     "title": "La respuesta puede cambiar",
+     "simple": "Al construir el apoyo descubres a veces que la conclusión no se sostiene. Es una buena noticia temprana.",
+     "lesson": "La pirámide también sirve para pensar.",
+     "life": "Intenta apoyar tu conclusión contraria durante diez minutos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Una pregunta",
+     "text": "Un documento."
+    },
+    {
+     "title": "Dibuja",
+     "text": "Luego redacta."
+    }
+   ],
+   "keyTerms": [
+    "piramide",
+    "situacion-complicacion-pregunta"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Introducciones que orientan",
+   "lede": "Situación, complicación, pregunta y respuesta. No informa de lo nuevo: recuerda y sitúa.",
+   "centralIdea": "Una introducción cuenta lo que el lector ya sabe hasta llevarlo a la pregunta que quieres responder.",
+   "simple": [
+    "«Íbamos bien. Se rompió el puente. ¿Por dónde cruzamos? Por el norte.»"
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Las cuatro partes",
+     "simple": "Situación estable, cambio que crea tensión, pregunta que surge y respuesta.",
+     "lesson": "Que la pregunta sea inevitable.",
+     "life": "«Atendemos 200 solicitudes al mes. Desde enero llegan 350. ¿Cómo respondemos sin contratar? Automatizando dos tipos»."
+    },
+    {
+     "title": "Cambiar el orden",
+     "simple": "Empezar por la respuesta suena directo; por la complicación, preocupado.",
+     "lesson": "El orden marca el tono.",
+     "life": "Prueba dos inicios y elige según la confianza de quien lee."
+    },
+    {
+     "title": "Longitud justa",
+     "simple": "Solo lo necesario para que ambos estén en el mismo punto.",
+     "lesson": "Si ya lo sabe, una línea basta.",
+     "life": "Recorta tu contexto a tres frases y pide a alguien que diga cuál es la pregunta."
+    },
+    {
+     "title": "La historia que ya aceptan",
+     "simple": "Si pones como situación algo discutible, el lector empieza a pelear en la primera línea.",
+     "lesson": "Contexto es acuerdo.",
+     "life": "Lee tu introducción a alguien contrario y borra lo que no admita sin pruebas."
+    },
+    {
+     "title": "Preguntas habituales",
+     "simple": "¿Qué debemos hacer? ¿Funcionará? ¿Cómo lo hacemos? ¿Por qué falló? Casi todo documento responde a una.",
+     "lesson": "Nombrarla evita desviarse.",
+     "life": "Escribe la pregunta en la cabecera de tu borrador y quita los párrafos que no la contesten."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Bien, pero, entonces",
+     "text": "La introducción."
+    },
+    {
+     "title": "Recuerda, no enseñes",
+     "text": "Todavía."
+    }
+   ],
+   "keyTerms": [
+    "situacion-complicacion-pregunta",
+    "brecha-de-curiosidad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Deducción e inducción",
+   "lede": "La deducción obliga a recordar toda la cadena. La inducción deja que, si una razón cae, las otras sigan.",
+   "centralIdea": "En el nivel principal suele convenir la inducción: razones paralelas que se entienden por separado.",
+   "simple": [
+    "Una cadena se rompe por un eslabón. Una mesa aguanta con tres patas de cuatro."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Deducción",
+     "simple": "Afirma algo, comenta sobre ello y concluye. Úsala abajo, en tramos cortos, o si el lector se resistirá.",
+     "lesson": "Corta la cadena.",
+     "life": "Limita tus deducciones a tres pasos."
+    },
+    {
+     "title": "Inducción",
+     "simple": "Reúne ideas del mismo tipo y saca una conclusión que diga más que cada una.",
+     "lesson": "Comprueba el paralelismo.",
+     "life": "Empieza todas tus razones con la misma forma gramatical."
+    },
+    {
+     "title": "Acción antes que explicación",
+     "simple": "Quien decide quiere saber qué hacer; después, por qué.",
+     "lesson": "Recomienda primero.",
+     "life": "Titula «Cerremos la bodega norte» y no «Análisis de bodegas»."
+    },
+    {
+     "title": "Cadena frágil",
+     "simple": "En una deducción, si cae un paso cae todo. En una inducción, una razón débil deja en pie a las demás.",
+     "lesson": "Elige según lo discutible.",
+     "life": "Si tu público duda de un paso, preséntalo como una razón entre varias."
+    },
+    {
+     "title": "Generalizar lo justo",
+     "simple": "«Tres sedes mejoraron» no autoriza «mejorará siempre».",
+     "lesson": "La conclusión no debe pesar más que las pruebas.",
+     "life": "Añade a tu frase principal en qué casos vale."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Arriba, paralelas",
+     "text": "Abajo, cadena corta."
+    },
+    {
+     "title": "Qué hacer",
+     "text": "Y luego por qué."
+    }
+   ],
+   "keyTerms": [
+    "argumento-deductivo",
+    "argumento-inductivo",
+    "premisa",
+    "conclusion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Un orden con sentido",
+   "lede": "Si no sabes por qué una idea va antes, quizá el grupo no está pensado.",
+   "centralIdea": "El orden de un grupo muestra de dónde salió: tiempo, estructura o importancia.",
+   "simple": [
+    "Los ingredientes van por orden de uso, por estante o por cantidad. Nunca porque sí."
+   ],
+   "rules": [
+    {
+     "label": "Tres órdenes",
+     "text": "Por tiempo si son pasos, por estructura si son partes y por grado si son de una clase."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pasos",
+     "simple": "Define el resultado de cada uno para saber si está completo.",
+     "lesson": "Acción con producto final.",
+     "life": "Cambia «mejorar la comunicación» por «enviar el resumen cada viernes»."
+    },
+    {
+     "title": "Partes",
+     "simple": "Divide sin repetir ni olvidar.",
+     "lesson": "Busca solapes y huecos.",
+     "life": "Separa clientes por un solo criterio cada vez: tamaño o región, no ambos mezclados."
+    },
+    {
+     "title": "Grado",
+     "simple": "Pon primero lo que más pesa.",
+     "lesson": "Lo importante arriba.",
+     "life": "Ordena los riesgos por daño probable y no por el orden en que surgieron."
+    },
+    {
+     "title": "¿Qué falta?",
+     "simple": "Un orden visible permite notar el hueco: el paso ausente, la parte olvidada.",
+     "lesson": "El desorden esconde omisiones.",
+     "life": "Ordena tu lista por tiempo y pregunta qué ocurre entre cada par."
+    },
+    {
+     "title": "Un solo criterio",
+     "simple": "Dividir por región y a la vez por producto crea casillas que se pisan.",
+     "lesson": "Una división, una regla.",
+     "life": "Di en voz alta «lo dividí por…». Si necesitas dos palabras, haz dos niveles."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tiempo, partes, peso",
+     "text": "Elige uno."
+    },
+    {
+     "title": "Sin repetir, sin huecos",
+     "text": "MECE."
+    }
+   ],
+   "keyTerms": [
+    "mece",
+    "analisis-ecologico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Resumir de verdad",
+   "lede": "Las frases vacías ocultan que falta pensar. Un resumen debe afirmar algo que se pueda discutir.",
+   "centralIdea": "«Hay tres problemas» no es una idea; di qué significan juntos.",
+   "simple": [
+    "«Tengo noticias» no es una noticia."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ideas vacías",
+     "simple": "Son títulos que anuncian una clase sin decir nada sobre ella.",
+     "lesson": "Exige una afirmación.",
+     "life": "Sustituye «Factores de costo» por «El transporte explica la mitad del aumento»."
+    },
+    {
+     "title": "Efecto de las acciones",
+     "simple": "El resumen de varias acciones es el resultado que producen juntas.",
+     "lesson": "Di para qué.",
+     "life": "Sobre cinco tareas escribe el estado que lograrán."
+    },
+    {
+     "title": "Semejanza de las conclusiones",
+     "simple": "Si varias ideas comparten sujeto, acción o juicio, la conclusión nace de ese parecido.",
+     "lesson": "Busca lo común.",
+     "life": "Pregunta: «¿Y qué?» hasta llegar a algo que cambie la decisión."
+    },
+    {
+     "title": "Verbos comprobables",
+     "simple": "«Mejorar», «fortalecer» y «optimizar» no dejan ver cuándo se terminó.",
+     "lesson": "Un resultado se puede fotografiar.",
+     "life": "Cambia tres verbos de tu plan por algo que alguien pudiera comprobar con sí o no."
+    },
+    {
+     "title": "Prueba del titular",
+     "simple": "La idea resumen debe poder decirse sin leer lo demás y seguir siendo útil.",
+     "lesson": "Informa y no anuncia.",
+     "life": "Envía solo tus títulos a un colega y pídele la conclusión."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y qué?",
+     "text": "Hasta que duela."
+    },
+    {
+     "title": "Afirma",
+     "text": "No anuncies."
+    }
+   ],
+   "keyTerms": [
+    "conclusion",
+    "argumento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Pensar el problema",
+   "lede": "Recoger información sin hipótesis llena carpetas. Definir el hueco y sus causas posibles dirige la búsqueda.",
+   "centralIdea": "Un problema es la distancia entre lo que tienes y lo que quieres; defínelo antes de reunir datos.",
+   "simple": [
+    "Si no sabes qué perdiste, vaciar la casa no ayuda."
+   ],
+   "rules": [
+    {
+     "label": "Preguntas en orden",
+     "text": "¿Hay un problema? ¿Dónde está? ¿Por qué existe? ¿Qué podríamos hacer? ¿Qué deberíamos hacer?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Definir el hueco",
+     "simple": "Describe la situación, lo que la alteró, el resultado actual y el deseado.",
+     "lesson": "Dos estados y una distancia.",
+     "life": "Escribe «hoy tardamos 9 días; queremos 4»."
+    },
+    {
+     "title": "Árbol de causas",
+     "simple": "Divide las causas posibles en ramas que puedas descartar con datos.",
+     "lesson": "Pregunta para eliminar.",
+     "life": "Dibuja el proceso y marca dónde podría perderse el tiempo; mide solo esos puntos."
+    },
+    {
+     "title": "Hipótesis rivales",
+     "simple": "Ten varias explicaciones y busca la prueba que las separe.",
+     "lesson": "No te enamores de la primera.",
+     "life": "Antes de medir, escribe qué dato haría falsa cada una.",
+     "crossRef": "Es el empirismo aplicado al trabajo."
+    },
+    {
+     "title": "Antes de medir",
+     "simple": "Reunir todo «por si acaso» cansa y no aclara. Primero se decide qué dato cambiaría la respuesta.",
+     "lesson": "La pregunta elige los datos.",
+     "life": "Junto a cada análisis escribe qué harías si sale alto y si sale bajo. Si es lo mismo, no lo hagas."
+    },
+    {
+     "title": "Síntoma y causa",
+     "simple": "«Vendemos menos» describe. Hay que bajar a clientes, precio, frecuencia y producto.",
+     "lesson": "Baja hasta donde puedas actuar.",
+     "life": "Dibuja el árbol y marca qué ramas ya puedes tachar con datos de hoy."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "De 9 a 4",
+     "text": "Ese es el problema."
+    },
+    {
+     "title": "Ramas y pruebas",
+     "text": "No carpetas."
+    }
+   ],
+   "keyTerms": [
+    "diagnostico",
+    "arbol-de-decision",
+    "empirismo-cientifico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Que la estructura se vea",
+   "lede": "La forma no sustituye al pensamiento; lo hace visible.",
+   "centralIdea": "Títulos, párrafos y láminas deben mostrar la pirámide sin que el lector la busque.",
+   "simple": [
+    "Un edificio con buenas señales no necesita guía."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Títulos que dicen algo",
+     "simple": "Leídos solos, deben contar el argumento completo.",
+     "lesson": "Prueba el índice.",
+     "life": "Lee solo los títulos de tu informe. Si no se entiende, cámbialos."
+    },
+    {
+     "title": "Una lámina, una idea",
+     "simple": "El título afirma y la imagen prueba.",
+     "lesson": "Si hay dos ideas, dos láminas.",
+     "life": "Escribe el título como frase con verbo antes de hacer el gráfico."
+    },
+    {
+     "title": "Transiciones",
+     "simple": "Al cambiar de sección, recuerda qué quedó claro y qué sigue.",
+     "lesson": "Une los pisos.",
+     "life": "Empieza la sección nueva con una palabra clave de la anterior."
+    },
+    {
+     "title": "Texto leído, texto oído",
+     "simple": "Un informe permite volver atrás; una charla no. Al hablar repite el esqueleto y pon menos ramas.",
+     "lesson": "El canal cambia la pirámide.",
+     "life": "Reduce tu informe a una frase y tres apoyos para decirlo en un minuto."
+    },
+    {
+     "title": "Última revisión",
+     "simple": "Lee solo principio de cada párrafo. Si no se entiende el argumento, el problema es de estructura y no de estilo.",
+     "lesson": "Arregla el árbol antes que las hojas.",
+     "life": "Hazlo hoy con un documento ya enviado."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Solo títulos",
+     "text": "Y se entiende."
+    },
+    {
+     "title": "Título con verbo",
+     "text": "Gráfico que lo prueba."
+    }
+   ],
+   "keyTerms": [
+    "piramide",
+    "idea-pegajosa"
+   ],
+   "exercises": []
+  }
+ ]
+}

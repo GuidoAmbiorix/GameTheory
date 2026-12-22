@@ -1,0 +1,651 @@
+{
+ "slug": "bargaining-for-advantage",
+ "title": "Bargaining for Advantage",
+ "titleEs": "Negociar con ventaja",
+ "author": "G. Richard Shell",
+ "year": 1999,
+ "level": 4,
+ "order": 53,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Negociar bien depende más de prepararse que de tener labia. Shell propone seis cimientos (estilo, metas, normas, relaciones, intereses y palanca) y cuatro etapas que toda negociación recorre.",
+ "whyItMatters": "No necesitas volverte otra persona para negociar mejor. Necesitas conocer tu forma natural, saber qué quieres y entender quién pierde más si no hay acuerdo.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Conoce tu estilo",
+   "lede": "Hay cinco inclinaciones: competir, colaborar, buscar el punto medio, evitar y complacer. Casi todos tenemos una o dos fuertes. Ninguna es la correcta para todo.",
+   "centralIdea": "Negocias con la personalidad que tienes; conocerla te dice qué cuidar y qué aprovechar.",
+   "simple": [
+    "Un zurdo no juega mejor imitando a un diestro. Juega mejor sabiendo que es zurdo."
+   ],
+   "rules": [
+    {
+     "label": "Primer cimiento",
+     "text": "Averigua qué haces cuando hay tensión, no qué te gustaría hacer."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cinco inclinaciones",
+     "simple": "Quien compite quiere ganar. Quien colabora quiere resolver todo. Quien busca el medio quiere cerrar con justicia rápida. Quien evita quiere no tener el choque. Quien complace quiere cuidar la relación.",
+     "lesson": "Cada virtud trae su defecto: el que compite daña vínculos, el que complace regala.",
+     "life": "Recuerda tus tres últimos desacuerdos y escribe qué hiciste primero en cada uno. La repetición es tu estilo."
+    },
+    {
+     "title": "Personas cooperativas",
+     "simple": "Suponen que los demás comparten su deseo de ser justos. Eso funciona entre iguales y las expone ante quien solo quiere ganar.",
+     "lesson": "Ser cooperativo no obliga a ser ingenuo.",
+     "life": "Si eres amable, lleva una meta escrita y a alguien a quien rendir cuentas. Decir «tengo que responder ante mi equipo» te ayuda a sostenerla."
+    },
+    {
+     "title": "Personas competitivas",
+     "simple": "Ven un marcador en cada trato. Consiguen mucho en encuentros únicos y a menudo pagan después en confianza.",
+     "lesson": "Pregunta si volverás a ver a esa persona.",
+     "life": "Si eres competitivo, obligate a hacer tres preguntas sobre las necesidades del otro antes de discutir cifras."
+    },
+    {
+     "title": "Eficacia por encima de estilo",
+     "simple": "Cuatro hábitos sirven a todos: prepararse, esperar mucho, escuchar con paciencia y cumplir la palabra.",
+     "lesson": "Los hábitos se entrenan; el temperamento se acepta.",
+     "life": "Elige el hábito que más te falte y practícalo en una compra pequeña esta semana.",
+     "crossRef": "La escucha se trabaja a fondo en Never Split the Difference."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Conoce tu mano",
+     "text": "Zurda o diestra."
+    },
+    {
+     "title": "Cuatro hábitos",
+     "text": "Preparar, aspirar, escuchar, cumplir."
+    }
+   ],
+   "keyTerms": [
+    "estilo-de-negociacion",
+    "negociacion",
+    "reputacion",
+    "escucha-activa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Metas y expectativas",
+   "lede": "Tu límite dice cuándo levantarte. Tu meta dice hacia dónde ir. La atención solo sostiene una de las dos, y suele quedarse con el límite.",
+   "centralIdea": "Quien no fija una meta alta acaba midiendo el resultado contra su mínimo.",
+   "simple": [
+    "Si apuntas a no caerte, no corres. Si apuntas a la meta, corres."
+   ],
+   "rules": [
+    {
+     "label": "Segundo cimiento",
+     "text": "Pon la meta más alta que puedas justificar y escríbela."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Meta frente a límite",
+     "simple": "El límite es el peor trato que aceptarías. Si solo piensas en él, te relajas apenas lo superas.",
+     "lesson": "Entra pensando en la meta y guarda el límite en el bolsillo.",
+     "life": "Escribe dos cifras antes de hablar de tu salario. Lleva a la vista solo la alta."
+    },
+    {
+     "title": "Alta y con razones",
+     "simple": "Una meta que no puedes defender sin sonrojarte se derrumba a la primera objeción.",
+     "lesson": "El techo es la cifra más alta que tenga un argumento presentable.",
+     "life": "Para cada meta escribe la frase «es razonable porque…». Si no puedes terminarla, baja la meta o busca más datos."
+    },
+    {
+     "title": "De meta a expectativa",
+     "simple": "Un deseo se abandona fácil. Una expectativa duele perderla. La diferencia está en las razones, el detalle y el compromiso.",
+     "lesson": "Haz concreta la meta y cuéntasela a alguien.",
+     "life": "Di a un colega qué resultado buscas y promete contarle cómo terminó.",
+     "crossRef": "Funciona como las intenciones de implementación de los hábitos."
+    },
+    {
+     "title": "Cuidado al ganar",
+     "simple": "La meta no es solo dinero. Obsesionarse con una cifra puede dejar fuera plazos, trato y futuro.",
+     "lesson": "Define qué significa que el trato salga bien.",
+     "life": "Añade a la cifra dos condiciones que te importen, por ejemplo fecha de revisión y forma de pago."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Meta arriba",
+     "text": "Límite en el bolsillo."
+    },
+    {
+     "title": "Porque…",
+     "text": "Termina la frase."
+    }
+   ],
+   "keyTerms": [
+    "aspiracion-optimista",
+    "precio-de-reserva",
+    "anclaje",
+    "punto-de-referencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Normas y principios",
+   "lede": "Un precio de mercado, una política o un precedente pesan más que tu deseo. Pesan todavía más si son del otro.",
+   "centralIdea": "La gente quiere verse coherente; apóyate en reglas que ya defiende.",
+   "simple": [
+    "Es difícil decir que no a tu propia regla."
+   ],
+   "rules": [
+    {
+     "label": "Tercer cimiento",
+     "text": "Encuentra la norma que la otra parte considera legítima y habla dentro de ella."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Usar sus normas",
+     "simple": "Tus principios convencen a quien ya piensa como tú. Los suyos lo comprometen.",
+     "lesson": "Investiga qué reglas ha usado antes para decidir.",
+     "life": "Si tu jefatura repite que premia los resultados medibles, presenta tu petición con resultados medidos y no con antigüedad."
+    },
+    {
+     "title": "La trampa de la coherencia",
+     "simple": "A veces te piden aceptar una frase general inocente para después usarla contra ti.",
+     "lesson": "Antes de decir que sí a un principio, pregunta a dónde lleva.",
+     "life": "Cuando oigas «¿verdad que quieres lo mejor para tu familia?», responde «depende de qué estemos hablando» y pide el resto.",
+     "crossRef": "Es el principio de consistencia de Influence."
+    },
+    {
+     "title": "Un público que simpatiza",
+     "simple": "Si la otra parte rechaza toda norma, puede servir alguien ante quien quiera quedar bien.",
+     "lesson": "Un tercero que comparte la norma da fuerza a quien no la tiene.",
+     "life": "Ante un cobro injusto, pide que lo revise el área de calidad y no solo quien te atiende."
+    },
+    {
+     "title": "Autoridad y formularios",
+     "simple": "Un contrato impreso o un «es la política» parece ley. Muchas veces es una propuesta.",
+     "lesson": "Pregunta quién puede hacer excepciones.",
+     "life": "Ante «no se puede», di: «¿Quién tendría facultad para autorizarlo?»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Su regla",
+     "text": "Tu palanca."
+    },
+    {
+     "title": "¿A dónde lleva?",
+     "text": "Antes de decir que sí."
+    }
+   ],
+   "keyTerms": [
+    "palanca-normativa",
+    "consistencia",
+    "criterios-objetivos",
+    "autoridad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Relaciones",
+   "lede": "Una relación de trabajo tiene regla sencilla: sé confiable, responde a la justicia con justicia y avisa cuando te traten mal.",
+   "centralIdea": "La confianza se construye con reciprocidad y se pierde con una sola ventaja mal tomada.",
+   "simple": [
+    "Tú prestas el lápiz. Mañana te prestan el sacapuntas."
+   ],
+   "rules": [
+    {
+     "label": "Cuarto cimiento",
+     "text": "Da el primer paso, espera respuesta y ajusta."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Los tres pasos",
+     "simple": "Sé siempre digno de confianza. Sé justo con quien es justo. Si te tratan mal, dilo y no lo premies.",
+     "lesson": "La generosidad sin memoria invita al abuso.",
+     "life": "Tras hacer un favor importante, observa si vuelve algo antes de hacer el siguiente.",
+     "crossRef": "Es ojo por ojo, como en La evolución de la cooperación."
+    },
+    {
+     "title": "Relación de trabajo y amistad",
+     "simple": "Entre amigos íntimos discutir dinero se siente feo y se acaba dividiendo por la mitad. En negocios eso deja valor sin descubrir.",
+     "lesson": "Cuando importe la relación y también la cifra, usa un representante.",
+     "life": "Si vas a hacer negocios con un familiar, pide que un tercero redacte las condiciones."
+    },
+    {
+     "title": "Señales pequeñas",
+     "simple": "Un regalo sencillo, un dato útil o una presentación abren reciprocidad sin comprar a nadie.",
+     "lesson": "El gesto muestra intención; no debe crear deuda oculta.",
+     "life": "Comparte antes de la reunión un dato que ayude a la otra parte aunque no te lo hayan pedido."
+    },
+    {
+     "title": "Trampas de confianza",
+     "simple": "Confiar demasiado pronto, sentir culpa por un favor mínimo o cargar solo con el riesgo.",
+     "lesson": "Avanza en pasos: riesgo pequeño, respuesta, riesgo mayor.",
+     "life": "Con un proveedor nuevo, divide el primer pedido en dos entregas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Un paso y mira",
+     "text": "Luego otro."
+    },
+    {
+     "title": "Avisa",
+     "text": "No premies el maltrato."
+    }
+   ],
+   "keyTerms": [
+    "reciprocidad",
+    "ojo-por-ojo",
+    "reputacion",
+    "deuda-no-solicitada"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Los intereses del otro",
+   "lede": "Pensamos que la otra parte quiere exactamente lo que nosotros no queremos dar. A menudo quiere otra cosa que nos cuesta poco.",
+   "centralIdea": "El acuerdo se vuelve posible cuando sabes por qué al otro le convendría decir que sí y por qué podría decir que no.",
+   "simple": [
+    "Él quería la cáscara. Tú, el jugo."
+   ],
+   "rules": [
+    {
+     "label": "Quinto cimiento",
+     "text": "Averigua quién decide, qué necesita y qué le estorba."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Encuentra a quien decide",
+     "simple": "Las empresas no negocian; negocian personas con miedos y metas propias.",
+     "lesson": "Lo que ayuda a la persona sentada enfrente mueve el trato.",
+     "life": "Antes de la reunión escribe qué ganará esa persona ante su jefatura si firma contigo."
+    },
+    {
+     "title": "Busca terreno común",
+     "simple": "Los intereses compartidos sostienen la conversación cuando aparecen los que chocan.",
+     "lesson": "Empieza por lo que ambos quieren.",
+     "life": "Abre con una frase como «los dos queremos que esto quede funcionando en marzo»."
+    },
+    {
+     "title": "¿Por qué diría que no?",
+     "simple": "Las objeciones más fuertes suelen ser de costo bajo para ti: fechas, imagen, papeleo.",
+     "lesson": "Anticipa el no y tráelo resuelto.",
+     "life": "Haz una lista de cinco motivos de rechazo y prepara una respuesta barata para tres."
+    },
+    {
+     "title": "Opciones de bajo costo",
+     "simple": "Lo que vale poco para ti y mucho para el otro es la mejor moneda.",
+     "lesson": "Haz inventario de lo que puedes dar sin dolor.",
+     "life": "Anota diez cosas no monetarias que puedes ofrecer: prontitud, referencia, visibilidad, flexibilidad.",
+     "crossRef": "Es crear valor antes de repartirlo, como en Getting to Yes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién decide?",
+     "text": "¿Y qué le duele?"
+    },
+    {
+     "title": "Barato para mí",
+     "text": "Valioso para él."
+    }
+   ],
+   "keyTerms": [
+    "intereses-vs-posiciones",
+    "opciones-de-beneficio-mutuo",
+    "metas-comunes",
+    "negociacion-por-principios"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "La palanca",
+   "lede": "La palanca no es tamaño ni cargo. Cambia con el tiempo, depende de lo que cada uno cree y puede moverse.",
+   "centralIdea": "Tiene más palanca quien pierde menos si no hay acuerdo.",
+   "simple": [
+    "En el sube y baja manda quien puede bajarse sin golpearse."
+   ],
+   "rules": [
+    {
+     "label": "Sexto cimiento",
+     "text": "Pregunta: «Si esto se cae ahora, ¿quién pierde más?»."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Tres tipos",
+     "simple": "La positiva viene de que el otro quiere algo que tienes. La negativa, de que puedes quitarle algo. La normativa, de que su propia regla te apoya.",
+     "lesson": "La positiva es la más segura; la negativa enciende resentimiento.",
+     "life": "Clasifica lo que tienes en una negociación actual. Si solo hay amenaza, busca primero deseo o regla."
+    },
+    {
+     "title": "Es percepción",
+     "simple": "Cuenta lo que el otro cree sobre tus alternativas.",
+     "lesson": "Muestra opciones reales con calma y sin alardes.",
+     "life": "Di «tengo otra propuesta que debo contestar el viernes» solo si es cierto. Una mentira descubierta destruye las demás palancas."
+    },
+    {
+     "title": "Cómo mejorarla",
+     "simple": "Consigue otra alternativa, averigua qué necesita el otro, forma alianzas o haz que ya haya invertido tiempo.",
+     "lesson": "La palanca se fabrica antes de sentarse.",
+     "life": "Antes de renovar un contrato, pide dos cotizaciones aunque pienses quedarte.",
+     "crossRef": "La mejor alternativa se explica en Getting to Yes."
+    },
+    {
+     "title": "Cuando no tienes",
+     "simple": "Con poca palanca, resalta lo incierto del futuro, pide por principios o apela con sinceridad.",
+     "lesson": "Reconocer la debilidad en persona y con respeto suele funcionar mejor que fingir fuerza.",
+     "life": "Si dependes de un solo proveedor, habla de la relación a largo plazo y empieza hoy a buscar el segundo."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Mide antes de exigir",
+     "text": "Responde quién controla el estado actual, a quién favorece el tiempo y qué pierde cada lado sin acuerdo. Después decide el tono."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Quién pierde más?",
+     "text": "Ese cede."
+    },
+    {
+     "title": "Se fabrica antes",
+     "text": "No en la mesa."
+    }
+   ],
+   "keyTerms": [
+    "palanca",
+    "batna",
+    "poder-de-negociacion",
+    "palanca-normativa",
+    "aversion-a-la-perdida"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Prepara la estrategia",
+   "lede": "Cruzar esas dos preguntas da cuatro escenarios. Usar el estilo de uno en otro sale caro.",
+   "centralIdea": "La situación decide la táctica: mira cuánto importa la relación y cuánto lo que se reparte.",
+   "simple": [
+    "No gritas en la biblioteca ni susurras en el estadio."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cuatro situaciones",
+     "simple": "Si ambas importan mucho, resuelvan problemas juntos. Si solo importa la relación, cede. Si solo importa lo repartido, compite dentro de la ética. Si ninguna importa, coordina o evita.",
+     "lesson": "Diagnostica antes de elegir.",
+     "life": "Coloca tus negociaciones del mes en esa tabla y mira en cuál usas el estilo equivocado."
+    },
+    {
+     "title": "Mira por los ojos del otro",
+     "simple": "Tal vez para ti es una relación y para él una compra.",
+     "lesson": "La estrategia responde a las dos percepciones.",
+     "life": "Escribe cómo describiría esa persona la situación. Si difiere de la tuya, aclara primero el tipo de conversación."
+    },
+    {
+     "title": "Medio de comunicación",
+     "simple": "En persona se ven matices. Por correo se malinterpreta el tono y se endurecen posturas.",
+     "lesson": "Lo delicado, cara a cara o al menos con voz.",
+     "life": "Si un hilo lleva cuatro mensajes tensos, llama."
+    },
+    {
+     "title": "Plan en una hoja",
+     "simple": "Reúne problema, metas, normas, intereses, palanca y posibles propuestas.",
+     "lesson": "Escribir descubre huecos.",
+     "life": "Dedica veinte minutos a esa hoja antes de cualquier trato que dure más de un mes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Relación y reparto",
+     "text": "Dos preguntas, cuatro caminos."
+    },
+    {
+     "title": "Una hoja",
+     "text": "Antes de una silla."
+    }
+   ],
+   "keyTerms": [
+    "estilo-de-negociacion",
+    "estrategia",
+    "negociacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Intercambiar información",
+   "lede": "Se crean tres cosas: ambiente, datos sobre intereses y señales de palanca. Quien pregunta más llega mejor informado.",
+   "centralIdea": "La primera parte de la conversación sirve para aprender, no para convencer.",
+   "simple": [
+    "Tienes dos oídos y una boca. Úsalos en esa proporción."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Preguntar y comprobar",
+     "simple": "Los buenos negociadores preguntan más, resumen y confirman que entendieron.",
+     "lesson": "Una duda aclarada evita un pleito.",
+     "life": "Cierra cada tema con «si entendí bien, para ti lo principal es…»."
+    },
+    {
+     "title": "Ambiente",
+     "simple": "Un parecido auténtico facilita escuchar. Uno fingido se nota.",
+     "lesson": "Busca algo real en común y no más de lo necesario.",
+     "life": "Antes de reunirte, encuentra un interés o conocido compartido y menciónalo con naturalidad.",
+     "crossRef": "Coincide con la simpatía de Influence."
+    },
+    {
+     "title": "Señales de palanca",
+     "simple": "Aquí se avisa con tacto si uno puede esperar, tiene otras opciones o necesita cerrar.",
+     "lesson": "Di la verdad que te fortalece y cuida la que te debilita sin mentir.",
+     "life": "Prepara una frase para la pregunta incómoda: «Prefiero no hablar de nuestro presupuesto todavía; cuéntame cómo calculan el precio»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Primero aprende",
+     "text": "Luego propone."
+    },
+    {
+     "title": "«Si entendí bien»",
+     "text": "Úsala siempre."
+    }
+   ],
+   "keyTerms": [
+    "escucha-activa",
+    "bucle-de-comprension",
+    "simpatia",
+    "senal"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Abrir y conceder",
+   "lede": "La primera cifra orienta todo lo que sigue. Las concesiones comunican tanto como las palabras.",
+   "centralIdea": "Abre si conoces el terreno; concede despacio y siempre a cambio de algo.",
+   "simple": [
+    "Si das todo el pan al inicio, luego nadie agradece las migas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "¿Quién abre?",
+     "simple": "Si sabes más o igual que el otro, abrir fija el ancla. Si sabes menos, deja que hable y no aceptes su cifra como centro.",
+     "lesson": "La información decide, no la costumbre.",
+     "life": "Antes de vender algo, busca cinco precios parecidos. Con eso puedes abrir."
+    },
+    {
+     "title": "Con qué fuerza",
+     "simple": "En tratos únicos conviene la cifra más alta que puedas defender. Cuando importa la relación, una cifra justa con poco margen protege la confianza.",
+     "lesson": "La apertura se adapta al escenario.",
+     "life": "Con un cliente de años, explica cómo llegaste al precio en lugar de inflarlo."
+    },
+    {
+     "title": "Conceder con «si… entonces»",
+     "simple": "Una concesión gratis enseña a pedir otra.",
+     "lesson": "Ata cada paso a algo recibido.",
+     "life": "«Si me confirmas hoy, entonces puedo incluir la instalación»."
+    },
+    {
+     "title": "Mover varias piezas",
+     "simple": "Discutir punto por punto convierte cada uno en pelea. Paquetes completos permiten cambiar lo poco valioso por lo muy valioso.",
+     "lesson": "Nada queda cerrado hasta que cierre todo.",
+     "life": "Presenta dos paquetes distintos que te sirvan igual y mira cuál prefiere."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Si… entonces",
+     "text": "Nunca gratis."
+    },
+    {
+     "title": "Dos paquetes",
+     "text": "Y observa."
+    }
+   ],
+   "keyTerms": [
+    "anclaje",
+    "concesiones-reciprocas",
+    "rechazo-y-retirada",
+    "vinculacion-de-temas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Cerrar y comprometer",
+   "lede": "Al final aprietan la escasez, el cansancio y el tiempo invertido. También ahí se olvidan los detalles que después rompen el trato.",
+   "centralIdea": "Un acuerdo no termina con un sí, sino cuando cumplir es más fácil que faltar.",
+   "simple": [
+    "El apretón de manos no carga los muebles."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Escasez y prisa",
+     "simple": "Un plazo real aclara; uno inventado presiona.",
+     "lesson": "Pregunta qué pasa si el plazo se cumple.",
+     "life": "Ante «solo hoy», di «entiendo; si mañana ya no está disponible, lo lamentaré» y mira si cambia.",
+     "crossRef": "Es la escasez de Influence."
+    },
+    {
+     "title": "Costo ya invertido",
+     "simple": "Tras muchas horas queremos cerrar como sea, y aparece el pedido de última hora.",
+     "lesson": "El tiempo gastado no hace bueno el trato.",
+     "life": "Si piden un extra al final, ofrece reabrir otro punto a cambio."
+    },
+    {
+     "title": "Partir la diferencia",
+     "simple": "Dividir por la mitad parece justo, pero depende de dónde empezó cada uno.",
+     "lesson": "Acepta el medio solo si el medio es razonable.",
+     "life": "Compara la cifra media con tu meta y con el mercado, no con la distancia recorrida."
+    },
+    {
+     "title": "Compromiso verdadero",
+     "simple": "Un anuncio público, un depósito, una fecha y un responsable hacen que cumplir importe.",
+     "lesson": "Da al otro motivos para sostener su palabra.",
+     "life": "Termina con un correo que diga quién hace qué, cuándo y qué ocurre si no."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y si vence?",
+     "text": "Pregunta."
+    },
+    {
+     "title": "Quién, qué, cuándo",
+     "text": "Por escrito."
+    }
+   ],
+   "keyTerms": [
+    "escasez",
+    "costo-hundido",
+    "compromiso",
+    "deposito-en-garantia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Negociar con el diablo sin vender el alma",
+   "lede": "Hay tres maneras de verlo: es un juego con reglas propias, hay que ser honesto aunque cueste o se hace lo que devuelve el entorno. Elige una y conoce el costo.",
+   "centralIdea": "Decide tus límites éticos antes de necesitarlos.",
+   "simple": [
+    "Tu nombre viaja más que tú."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres escuelas",
+     "simple": "La del póker acepta engañar dentro de la ley. La idealista no engaña en la mesa ni fuera de ella. La pragmática evita mentir porque daña reputación.",
+     "lesson": "Saber cuál usa el otro explica su conducta.",
+     "life": "Escribe dos cosas que nunca dirás en una negociación, aunque te cuesten dinero."
+    },
+    {
+     "title": "Lo legal es el piso",
+     "simple": "Mentir sobre un hecho importante puede ser fraude, y callar a veces también lo es.",
+     "lesson": "Si te avergonzaría verlo publicado, no lo digas.",
+     "life": "Ante una pregunta que no quieres responder, di que no la responderás. No inventes."
+    },
+    {
+     "title": "Defenderse",
+     "simple": "Contra el engaño sirven preguntar lo que ya sabes, pedir documentos y poner garantías.",
+     "lesson": "Confía y comprueba.",
+     "life": "Incluye en el contrato por escrito las afirmaciones que te hicieron de palabra."
+    },
+    {
+     "title": "Alternativas a la mentira",
+     "simple": "Casi toda mentira tapa una debilidad que se puede atender de otra forma.",
+     "lesson": "Cambia el hecho o cambia el tema.",
+     "life": "En vez de inventar otra oferta, consigue una. En vez de fingir desinterés, di que el precio no te funciona."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Fija la norma del equipo",
+     "text": "Quien negocia en tu nombre te representa. Dile de antemano qué no puede prometer ni ocultar."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Publicable?",
+     "text": "Entonces dilo."
+    },
+    {
+     "title": "No responder",
+     "text": "Es mejor que mentir."
+    }
+   ],
+   "keyTerms": [
+    "reputacion",
+    "credibilidad",
+    "advertencia-y-garantia",
+    "codigo-de-honor"
+   ],
+   "exercises": []
+  }
+ ]
+}

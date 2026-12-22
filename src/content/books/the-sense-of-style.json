@@ -1,0 +1,571 @@
+{
+ "slug": "the-sense-of-style",
+ "title": "The Sense of Style",
+ "titleEs": "El sentido del estilo",
+ "author": "Steven Pinker",
+ "year": 2014,
+ "level": 11,
+ "order": 71,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Pinker trata la gramática inglesa; aquí los ejemplos se adaptan al español.",
+ "intro": "Pinker, lingüista, explica por qué unos textos se entienden y otros no. Propone un modelo, el estilo clásico, y usa lo que se sabe de la mente para ordenar frases, párrafos e ideas.",
+ "whyItMatters": "Los consejos de estilo suelen decir qué hacer sin explicar por qué. Al entender cómo lee una mente, puedes resolver casos que ninguna regla previó.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Leer como escritor",
+   "lede": "Los buenos autores rara vez aprendieron con un manual. Leyeron mucho y se detuvieron en lo que les gustó. Las quejas de que el idioma se pierde son muy antiguas; casi siempre exageran.",
+   "centralIdea": "Se aprende a escribir desarmando la buena prosa ajena para ver cómo funciona.",
+   "simple": [
+    "El niño abre el juguete para ver por qué suena."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Detenerse",
+     "simple": "Cuando una frase te guste, pregunta qué hizo: orden, imagen, ritmo o sorpresa.",
+     "lesson": "El placer es un dato.",
+     "life": "Guarda diez frases y escribe junto a cada una su recurso."
+    },
+    {
+     "title": "Detalle fresco",
+     "simple": "Lo concreto y preciso ocupa el lugar del tópico.",
+     "lesson": "Cada palabra debe traer algo.",
+     "life": "Cambia «hubo consecuencias negativas» por la consecuencia que viste."
+    },
+    {
+     "title": "Buen estilo sirve para tres cosas",
+     "simple": "Ahorra esfuerzo al lector, da confianza porque muestra cuidado y añade belleza.",
+     "lesson": "No es adorno.",
+     "life": "Mira un correo descuidado que recibiste y anota qué pensaste de quien lo envió."
+    },
+    {
+     "title": "Contra el alarmismo",
+     "simple": "El idioma cambia y los jóvenes no lo destruyen.",
+     "lesson": "Aprender normas y aceptar cambios es compatible.",
+     "life": "Antes de corregir a alguien, comprueba si la regla existe y qué dice hoy la Academia."
+    },
+    {
+     "title": "Prestar atención al comienzo",
+     "simple": "Una apertura buena no se aclara la garganta: presenta una escena, una pregunta o una afirmación.",
+     "lesson": "El primer párrafo decide si hay segundo.",
+     "life": "Borra las dos primeras frases de tu texto y comprueba si mejora."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Por qué me gustó?",
+     "text": "Desármalo."
+    },
+    {
+     "title": "Cuida",
+     "text": "Y confiarán."
+    }
+   ],
+   "keyTerms": [
+    "credibilidad",
+    "retroalimentacion",
+    "generacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Una ventana al mundo",
+   "lede": "El escritor vio algo, el lector aún no. No le habla desde arriba ni se disculpa. Señala. La claridad parece fácil aunque haya costado.",
+   "centralIdea": "El estilo clásico muestra algo al lector como si los dos miraran por la misma ventana.",
+   "simple": [
+    "«Mira, ahí, detrás del árbol.» Y el otro lo ve."
+   ],
+   "rules": [
+    {
+     "label": "Actitud",
+     "text": "De igual a igual, con un propósito: que vea lo que yo vi."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Señalar cosas",
+     "simple": "Habla del mundo y no de tu trabajo de hablar sobre él.",
+     "lesson": "Mete al lector en la escena.",
+     "life": "Cambia «este apartado abordará los factores de la espera» por «los pacientes esperan por tres razones»."
+    },
+    {
+     "title": "Pocas señales de tráfico",
+     "simple": "Anunciar lo que dirás ocupa el sitio de decirlo.",
+     "lesson": "Usa una pregunta o un avance breve si el texto es largo.",
+     "life": "Borra las frases «a continuación se expondrá» y deja que el orden hable."
+    },
+    {
+     "title": "Sin disculpas ni comillas miedosas",
+     "simple": "Los «quizás», «relativamente» y las comillas para distanciarse muestran temor.",
+     "lesson": "Matiza donde haga falta y con contenido.",
+     "life": "Sustituye «suele tender a» por cuándo ocurre y cuándo no."
+    },
+    {
+     "title": "Personas haciendo cosas",
+     "simple": "«La implementación de la mejora de la comunicación» no tiene protagonista.",
+     "lesson": "Devuelve verbos a los verbos.",
+     "life": "Busca palabras terminadas en «-ción» y «-miento» y convierte la mitad en acciones con sujeto."
+    },
+    {
+     "title": "La pasiva tiene su lugar",
+     "simple": "Ayuda si importa más el que recibe la acción o si mantiene el tema.",
+     "lesson": "No es pecado, es una herramienta.",
+     "life": "Usa «el paciente fue operado» si hablas del paciente. Evítala para ocultar quién falló."
+    },
+    {
+     "title": "El lector es un igual",
+     "simple": "El estilo clásico supone que la otra persona es inteligente y solo le falta ver desde donde estás tú.",
+     "lesson": "Ni explicar de más ni presumir.",
+     "life": "Escribe un párrafo como si acompañaras a una colega de otro oficio a la ventana."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mira ahí",
+     "text": "Señala."
+    },
+    {
+     "title": "-ción, -miento",
+     "text": "Despiértalos."
+    }
+   ],
+   "keyTerms": [
+    "estilo-clasico",
+    "nominalizacion",
+    "paja-verbal",
+    "efecto-de-encuadre"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "La maldición del conocimiento",
+   "lede": "Lo que aprendiste se volvió invisible. Abrevias, saltas pasos y usas etiquetas de tu grupo sin darte cuenta. Quererlo evitar no basta: hay que comprobar.",
+   "centralIdea": "La causa principal de la mala prosa no es la maldad, sino no imaginar que otro no sabe lo que tú sabes.",
+   "simple": [
+    "Al armar el mueble, el que lo diseñó olvidó poner el tornillo en el dibujo."
+   ],
+   "rules": [
+    {
+     "label": "Remedio",
+     "text": "Muéstraselo a alguien parecido al lector y mira dónde tropieza."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Jerga y siglas",
+     "simple": "Ahorran segundos al autor y minutos a cada lector.",
+     "lesson": "Escribe el nombre completo y define la primera vez.",
+     "life": "Cuenta las siglas de tu informe y elimina las que aparezcan menos de cinco veces."
+    },
+    {
+     "title": "Agrupar en paquetes",
+     "simple": "El experto une piezas y les pone nombre. El novato aún tiene piezas sueltas.",
+     "lesson": "Desempaca.",
+     "life": "Al usar un término añade una explicación breve y un ejemplo."
+    },
+    {
+     "title": "Fijarse en la función",
+     "simple": "Con el tiempo pensamos en abstracto: «el estímulo», no «la foto del conejo».",
+     "lesson": "Vuelve al objeto.",
+     "life": "Sustituye «el recurso» por lo que es: camilla, impresora, enfermera."
+    },
+    {
+     "title": "Volver a leer con tiempo",
+     "simple": "Tu propio texto, días después, parece de otra persona.",
+     "lesson": "La distancia imita al lector.",
+     "life": "Programa la revisión para mañana y léelo en otro formato."
+    },
+    {
+     "title": "Lector real",
+     "simple": "Imaginarlo ayuda poco; preguntarle ayuda mucho.",
+     "lesson": "Un tropiezo suyo es tu tarea, no su falla.",
+     "life": "Dale tu página a alguien de recepción y pídele que te la explique."
+    },
+    {
+     "title": "Ejemplos como puente",
+     "simple": "Una definición sola obliga a adivinar; un ejemplo solo parece un caso suelto. Juntos se aclaran.",
+     "lesson": "Pon ambos.",
+     "life": "Añade «por ejemplo» a los tres conceptos más abstractos de tu informe."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Dónde tropieza?",
+     "text": "Ahí corrijo."
+    },
+    {
+     "title": "Desempaca",
+     "text": "Cada término."
+    }
+   ],
+   "keyTerms": [
+    "maldicion-del-conocimiento",
+    "bloque-de-conocimiento",
+    "ilusion-de-saber",
+    "conocimiento-previo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "La red, el árbol y la cadena",
+   "lede": "La gramática no es una lista de prohibiciones. Es la forma de convertir pensamientos conectados en una fila que otro pueda volver a conectar.",
+   "centralIdea": "Tienes una red de ideas y debes enviarla palabra por palabra; la sintaxis es el árbol que lo permite.",
+   "simple": [
+    "Desarmas la bicicleta para pasarla por la puerta. El otro necesita saber qué va con qué."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Junta lo que va junto",
+     "simple": "Si entre el sujeto y el verbo hay veinte palabras, el lector carga peso.",
+     "lesson": "Acércalos.",
+     "life": "Localiza en tu texto sujeto y verbo principales. Si están lejos, parte la frase."
+    },
+    {
+     "title": "Lo pesado al final",
+     "simple": "Primero lo corto y conocido; después lo largo y nuevo.",
+     "lesson": "La memoria descansa.",
+     "life": "Cambia «una propuesta que incluye cinco áreas y tres fases fue presentada» por «presentamos una propuesta que…»."
+    },
+    {
+     "title": "Un modificador suelto",
+     "simple": "«Llegando a casa, llovía» deja sin dueño al que llega.",
+     "lesson": "Aclara quién hace qué.",
+     "life": "Revisa cada gerundio inicial y comprueba que su sujeto sea el de la frase."
+    },
+    {
+     "title": "Lee en voz alta",
+     "simple": "El tropiezo de la lengua descubre el nudo de la estructura.",
+     "lesson": "El oído analiza gratis.",
+     "life": "Lee tu párrafo más difícil a otra persona y marca donde respires mal."
+    },
+    {
+     "title": "Concordancia",
+     "simple": "Los errores aparecen cuando el sustantivo cercano engaña: «la lista de pacientes están».",
+     "lesson": "Busca el núcleo.",
+     "life": "Tacha mentalmente lo que va entre sujeto y verbo y vuelve a leer."
+    },
+    {
+     "title": "Ramas paralelas",
+     "simple": "Una enumeración se lee bien si todos sus miembros tienen la misma forma: verbos con verbos, nombres con nombres.",
+     "lesson": "La simetría ahorra esfuerzo.",
+     "life": "Revisa tus listas y haz que cada punto empiece igual."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Sujeto y verbo",
+     "text": "Cerca."
+    },
+    {
+     "title": "Corto, luego largo",
+     "text": "Conocido, luego nuevo."
+    }
+   ],
+   "keyTerms": [
+    "carga-cognitiva",
+    "piramide",
+    "arco-de-coherencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Frases que engañan",
+   "lede": "Muchas frases correctas toman primero un camino falso. La solución suele ser una coma, un orden distinto o una palabra más.",
+   "centralIdea": "El lector interpreta cada palabra al llegar; no le hagas volver atrás.",
+   "simple": [
+    "«Vi al hombre con el telescopio.» ¿Quién lo tenía?"
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Doble sentido",
+     "simple": "Quien escribe ve solo el que quería.",
+     "lesson": "Pide otros ojos.",
+     "life": "Lee el titular de tu correo buscando a propósito una lectura equivocada."
+    },
+    {
+     "title": "Conserva palabras pequeñas útiles",
+     "simple": "Eliminar «que», «de» o un artículo para ahorrar puede confundir.",
+     "lesson": "Corto no siempre es fácil.",
+     "life": "Si un amigo relee la frase, devuelve la palabrita."
+    },
+    {
+     "title": "Cadenas de «de»",
+     "simple": "«El informe de la revisión del proceso de compra de insumos» agota.",
+     "lesson": "Usa verbos.",
+     "life": "«Revisamos cómo se compran los insumos. Este es el informe»."
+    },
+    {
+     "title": "Negaciones",
+     "simple": "«No es improbable que no» exige cuentas.",
+     "lesson": "Di lo positivo.",
+     "life": "Cambia «no olvide no dejar vacío» por «llene»."
+    },
+    {
+     "title": "Orden que ayuda",
+     "simple": "Coloca antes lo que decide el sentido.",
+     "lesson": "Dar contexto a tiempo evita errores.",
+     "life": "Empieza una instrucción por la condición: «Si tiene fiebre, llame hoy»."
+    },
+    {
+     "title": "Cortar no siempre es la cura",
+     "simple": "Dos frases breves sin relación visible pueden costar más que una larga bien armada.",
+     "lesson": "Claridad es estructura y no solo longitud.",
+     "life": "Une con «porque», «aunque» o «después» dos frases que hayas dejado sueltas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Se lee de otro modo?",
+     "text": "Búscalo."
+    },
+    {
+     "title": "Dilo en positivo",
+     "text": "Llene."
+    }
+   ],
+   "keyTerms": [
+    "frase-jardin",
+    "facilidad-cognitiva",
+    "carga-cognitiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Arcos de coherencia",
+   "lede": "Puede haber frases perfectas y un párrafo incomprensible. La coherencia no está en cada oración, sino en los enlaces.",
+   "centralIdea": "Un texto se entiende cuando el lector sabe de qué trata, para qué y cómo se une cada frase con la anterior.",
+   "simple": [
+    "Las cuentas son bonitas. El collar lo hace el hilo."
+   ],
+   "rules": [
+    {
+     "label": "Dos preguntas del lector",
+     "text": "¿De qué hablamos? ¿A dónde vamos?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Tema y propósito pronto",
+     "simple": "Sin saber el asunto, el lector no sabe qué guardar.",
+     "lesson": "No juegues a esconderlo.",
+     "life": "Di en las primeras líneas de qué trata y qué quieres lograr."
+    },
+    {
+     "title": "Mantén el mismo protagonista",
+     "simple": "Si el tema es la clínica, que siga siendo sujeto en frases seguidas.",
+     "lesson": "Cambiar de sujeto sin motivo desorienta.",
+     "life": "Subraya los sujetos de un párrafo. Si cambian en cada frase, reordénalas."
+    },
+    {
+     "title": "Llama igual a lo mismo",
+     "simple": "La variación elegante hace creer que hablas de otra cosa.",
+     "lesson": "Repite el nombre o usa un pronombre claro.",
+     "life": "No alternes «usuario», «paciente» y «cliente» si es la misma persona."
+    },
+    {
+     "title": "Relaciones",
+     "simple": "Semejanza, contraste, ejemplo, causa, secuencia, concesión.",
+     "lesson": "Si no son evidentes, pon el conector.",
+     "life": "Pregunta entre frase y frase «¿por eso?, ¿pero?, ¿por ejemplo?». Escríbelo si dudas."
+    },
+    {
+     "title": "Peso proporcional",
+     "simple": "Dar mucho espacio a un matiz hace pensar que era el centro.",
+     "lesson": "El tamaño comunica importancia.",
+     "life": "Compara cuántas líneas ocupa cada idea con lo que importa."
+    },
+    {
+     "title": "Negar algo tiene efecto",
+     "simple": "Decir «no hubo fraude» introduce el fraude.",
+     "lesson": "Niega solo lo que el lector ya podía creer.",
+     "life": "Si nadie lo pensaba, no lo menciones."
+    },
+    {
+     "title": "Orden del tiempo",
+     "simple": "Contar los hechos como ocurrieron evita que el lector los recoloque.",
+     "lesson": "Rompe el orden solo con motivo.",
+     "life": "Reescribe un párrafo de incidentes de lo primero a lo último."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Mismo nombre",
+     "text": "Misma cosa."
+    },
+    {
+     "title": "¿Pero? ¿Por eso?",
+     "text": "Únelas."
+    }
+   ],
+   "keyTerms": [
+    "arco-de-coherencia",
+    "hilo-conductor",
+    "mece",
+    "unidad-de-texto"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Reglas buenas y manías",
+   "lede": "Las normas son acuerdos, como conducir por un lado. Algunas supuestas reglas son inventos escolares. Consultar una buena obra vale más que pelear de memoria.",
+   "centralIdea": "Una norma vale si ayuda a entender o si la siguen lectores cuidadosos; no por ser antigua.",
+   "simple": [
+    "No es pecado. Es saber en qué calle estás."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Juicio y no guerra",
+     "simple": "Ni todo vale ni todo se prohíbe.",
+     "lesson": "Pregunta qué gana el lector.",
+     "life": "Ante una duda busca la norma en una fuente reconocida y mira también buenos ejemplos."
+    },
+    {
+     "title": "Registro",
+     "simple": "El mismo error molesta en un contrato y no en un chat.",
+     "lesson": "La formalidad depende del sitio.",
+     "life": "Define para tu área cómo escribir a pacientes, a dirección y entre colegas."
+    },
+    {
+     "title": "Precisión de palabras",
+     "simple": "Confundir términos parecidos cambia el sentido: «infligir» e «infringir».",
+     "lesson": "La imprecisión cuesta confianza.",
+     "life": "Haz tu lista de diez parejas que sueles confundir."
+    },
+    {
+     "title": "Puntuación",
+     "simple": "La coma marca estructura y no solo respiración.",
+     "lesson": "No separes sujeto y verbo con una coma.",
+     "life": "Revisa las frases largas buscando ese error."
+    },
+    {
+     "title": "Lo que pesa más",
+     "simple": "Argumentar bien, comprobar datos y no insultar importan más que una coma.",
+     "lesson": "No confundas pulcritud con verdad.",
+     "life": "En tu revisión final, dedica más tiempo a los hechos que a los adornos."
+    },
+    {
+     "title": "Consulta antes de corregir",
+     "simple": "Muchas supuestas faltas no lo son en español actual, y otras sí. Un diccionario o la gramática académica resuelve más que la memoria.",
+     "lesson": "La autoridad se verifica.",
+     "life": "Busca hoy una regla que siempre repites y comprueba si existe."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Ayuda al lector?",
+     "text": "Ese es el juez."
+    },
+    {
+     "title": "Hechos",
+     "text": "Luego comas."
+    }
+   ],
+   "keyTerms": [
+    "reglas-y-estandares",
+    "decoro",
+    "criterios-objetivos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Un método para revisar",
+   "lede": "Nadie aplica todo mientras redacta. Se escribe con libertad y se revisa por capas: lector, estructura, frases y datos.",
+   "centralIdea": "Convierte los principios en pasadas breves que puedas repetir.",
+   "simple": [
+    "Primero la masa. Luego el horno. Al final, el azúcar."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro capas",
+     "text": "¿Para quién? ¿Se ve el hilo? ¿Se lee sin volver atrás? ¿Es cierto?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Capa del lector",
+     "simple": "Escribe qué sabe, qué cree y qué necesita hacer.",
+     "lesson": "Sin eso revisas a ciegas.",
+     "life": "Ponlo en tres líneas al inicio de tu borrador y bórralo al enviar."
+    },
+    {
+     "title": "Capa de estructura",
+     "simple": "Resume cada párrafo en una frase.",
+     "lesson": "Si el resumen salta, el texto salta.",
+     "life": "Haz ese esquema inverso con tu próximo informe.",
+     "crossRef": "Encaja con la pirámide de Minto."
+    },
+    {
+     "title": "Capa de frases",
+     "simple": "Sujeto y verbo cerca, sustantivos zombis, siglas, negaciones.",
+     "lesson": "Busca de uno en uno.",
+     "life": "Usa el buscador para localizar «-ción», «no» y siglas."
+    },
+    {
+     "title": "Capa de verdad",
+     "simple": "Fuentes, cifras y citas.",
+     "lesson": "Un dato falso arruina cien frases buenas.",
+     "life": "Vuelve a la fuente original de cada número."
+    },
+    {
+     "title": "Pedir una lectura",
+     "simple": "Haz preguntas concretas: ¿qué entendiste que debo hacer?, ¿dónde dudaste?",
+     "lesson": "«¿Te gusta?» no sirve.",
+     "life": "Agradece cada tropiezo señalado y corrige el texto, no al lector."
+    },
+    {
+     "title": "Una pasada cada vez",
+     "simple": "Revisar todo junto cansa y deja escapar lo grande.",
+     "lesson": "De lo general a lo pequeño.",
+     "life": "Haz cuatro lecturas de cinco minutos con una sola pregunta en cada una."
+    },
+    {
+     "title": "Terminar",
+     "simple": "La revisión sin fin también es una forma de miedo.",
+     "lesson": "Decide el nivel que pide el texto.",
+     "life": "Fija hora de envío antes de empezar a corregir."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Paga la claridad una vez",
+     "text": "Una hora tuya puede ahorrar cinco minutos a cientos de lectores. Haz esa cuenta antes de enviar un mensaje masivo."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Lector, hilo, frase, dato",
+     "text": "Cuatro capas."
+    },
+    {
+     "title": "¿Qué entendiste?",
+     "text": "No «¿te gusta?»."
+    }
+   ],
+   "keyTerms": [
+    "estilo-clasico",
+    "maldicion-del-conocimiento",
+    "retroalimentacion",
+    "arco-de-coherencia"
+   ],
+   "exercises": []
+  }
+ ]
+}

@@ -1,0 +1,528 @@
+{
+ "slug": "how-to-solve-it",
+ "title": "How to Solve It",
+ "titleEs": "Cómo plantear y resolver problemas",
+ "author": "George Pólya",
+ "year": 1945,
+ "level": 14,
+ "order": 49,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Resolver problemas es una habilidad que se practica con buenas preguntas. Pólya propone cuatro fases, comprender, planear, ejecutar y revisar, y un repertorio de estrategias para cuando te atascas.",
+ "whyItMatters": "El método nació en las matemáticas y sirve para cualquier problema difícil. Enseña qué hacer cuando no sabes qué hacer.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Las cuatro fases",
+   "lede": "El error más común es calcular antes de entender. El segundo es cerrar el cuaderno en cuanto sale un resultado.",
+   "centralIdea": "Un problema se resuelve mejor si separas comprender, planear, ejecutar y revisar.",
+   "simple": [
+    "Antes de manejar miras a dónde vas, eliges la ruta, conduces y al llegar compruebas la dirección."
+   ],
+   "rules": [
+    {
+     "label": "Las cuatro fases",
+     "text": "Comprende el problema. Traza un plan. Llévalo a cabo. Mira hacia atrás."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Preguntas que se vuelven propias",
+     "simple": "Quien enseña pregunta lo que el alumno podría haberse preguntado solo. Con la práctica, la voz pasa adentro.",
+     "lesson": "Aprende preguntas, no respuestas.",
+     "life": "Pega junto a tu mesa cuatro preguntas: ¿qué busco?, ¿qué tengo?, ¿qué se parece?, ¿cómo lo compruebo?"
+    },
+    {
+     "title": "Ayudar lo justo",
+     "simple": "Si ayudas demasiado, no queda trabajo para el otro; si no ayudas, se rinde.",
+     "lesson": "Da la pista más general que funcione.",
+     "life": "Cuando alguien te pida la solución, pregunta primero: «¿Qué es exactamente lo que quieres conseguir?».",
+     "crossRef": "Sirve igual para dirigir personas."
+    },
+    {
+     "title": "No es una línea recta",
+     "simple": "A mitad del plan puedes descubrir que no entendiste el enunciado. Volver es parte del método.",
+     "lesson": "Retroceder no es fracasar.",
+     "life": "Pon un límite: tras veinte minutos sin avance, vuelve a la fase uno."
+    },
+    {
+     "title": "Preguntas generales",
+     "simple": "«¿Cuál es la incógnita?» sirve para álgebra, para un viaje y para un conflicto. Su valor está en que no dan la respuesta.",
+     "lesson": "La buena ayuda deja pensar.",
+     "life": "Copia las cuatro fases en una tarjeta y úsala con un problema que no sea de números."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Entiende, planea, haz, revisa",
+     "text": "Las cuatro."
+    },
+    {
+     "title": "¿En qué fase estoy?",
+     "text": "Pregúntatelo."
+    }
+   ],
+   "keyTerms": [
+    "heuristica-de-polya",
+    "preguntas-calibradas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Comprender el problema",
+   "lede": "Comprender es identificar qué se busca, qué datos hay y qué condición los une.",
+   "centralIdea": "No puedes resolver lo que no puedes explicar con tus palabras.",
+   "simple": [
+    "Si pides «algo de la tienda», cualquiera vuelve con las manos vacías."
+   ],
+   "rules": [
+    {
+     "label": "Tres preguntas",
+     "text": "¿Cuál es la incógnita? ¿Cuáles son los datos? ¿Cuál es la condición?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Decirlo de otra forma",
+     "simple": "Reformular muestra si entendiste o si solo repites.",
+     "lesson": "Explícalo sin mirar.",
+     "life": "Antes de empezar un encargo, escríbelo en una frase y pide a quien lo dio que lo confirme."
+    },
+    {
+     "title": "Dibujar y nombrar",
+     "simple": "Una figura y unos símbolos claros descargan la memoria y revelan relaciones.",
+     "lesson": "Saca el problema de la cabeza.",
+     "life": "Dibuja el proceso que falla con cajas y flechas, y pon nombre a cada parte."
+    },
+    {
+     "title": "¿Se puede cumplir la condición?",
+     "simple": "Comprueba si los datos bastan, si sobran o si se contradicen.",
+     "lesson": "Un problema mal planteado no tiene buena solución.",
+     "life": "Ante un plazo imposible, muestra qué condición habría que soltar: fecha, alcance o calidad."
+    },
+    {
+     "title": "Incógnita, datos y condición",
+     "simple": "Separar las tres piezas ordena casi cualquier enunciado: qué busco, qué tengo y qué debe cumplirse.",
+     "lesson": "La confusión suele estar entre las dos últimas.",
+     "life": "Haz tres columnas con el problema que hoy te preocupa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué busco?",
+     "text": "Sin esto, nada."
+    },
+    {
+     "title": "Dibújalo",
+     "text": "Y verás."
+    }
+   ],
+   "keyTerms": [
+    "heuristica-de-polya",
+    "situacion-complicacion-pregunta"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Trazar un plan",
+   "lede": "La buena idea no se ordena, pero se la puede llamar repasando problemas parecidos.",
+   "centralIdea": "El plan nace al unir lo que tienes con lo que buscas, casi siempre a través de algo conocido.",
+   "simple": [
+    "Nadie abre una puerta nueva sin probar primero las llaves que ya tiene."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "¿Conoces uno relacionado?",
+     "simple": "Busca un problema con la misma incógnita o la misma forma. Puedes usar su resultado o su método.",
+     "lesson": "Parte de la meta para recordar.",
+     "life": "Ante un retraso en entregas, piensa en otro caso donde también había una cola y qué la redujo."
+    },
+    {
+     "title": "Un elemento auxiliar",
+     "simple": "A veces hay que añadir algo que no estaba, una línea o un paso intermedio, para que lo conocido encaje.",
+     "lesson": "Crea el puente.",
+     "life": "Si dos sistemas no se entienden, prueba con una tabla intermedia antes de rehacerlos."
+    },
+    {
+     "title": "Si no puedes con este",
+     "simple": "Busca uno más fácil, más general, más particular o parte de la condición.",
+     "lesson": "Muévete; no te quedes mirando.",
+     "life": "Resuelve el caso con un solo usuario y sin excepciones. Luego añade una."
+    },
+    {
+     "title": "¿Usaste todos los datos?",
+     "simple": "Un dato sin usar suele ser la pista que falta.",
+     "lesson": "Repasa la lista.",
+     "life": "Relee el informe y subraya lo que tu explicación no aprovecha.",
+     "crossRef": "Es seguir la confusión, de Galef."
+    },
+    {
+     "title": "Repasar lo que sabes hacer",
+     "simple": "A veces no falta talento sino conocimiento. Sin recursos previos, ninguna pregunta ayuda.",
+     "lesson": "Conviene llenar la despensa.",
+     "life": "Haz una lista de diez problemas que ya resolviste y el método de cada uno."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué se parece?",
+     "text": "Empieza por ahí."
+    },
+    {
+     "title": "Hazlo más fácil",
+     "text": "Y vuelve."
+    }
+   ],
+   "keyTerms": [
+    "problema-auxiliar",
+    "argumento-por-analogia",
+    "anomalia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Ejecutar el plan",
+   "lede": "Idear pide imaginación; ejecutar pide cuidado. Muchas soluciones correctas se pierden por un signo.",
+   "centralIdea": "Con el plan listo hace falta paciencia: comprueba cada paso.",
+   "simple": [
+    "La receta es buena. Ahora mide la sal."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ver y demostrar",
+     "simple": "Puedes ver que un paso es correcto o poder demostrarlo. Lo mejor es tener ambas cosas.",
+     "lesson": "Pregunta cómo lo sabes.",
+     "life": "En cada paso importante de un cambio, anota la prueba de que quedó bien."
+    },
+    {
+     "title": "Grandes pasos primero",
+     "simple": "Verifica el esqueleto antes que los detalles.",
+     "lesson": "Lo grueso antes que lo fino.",
+     "life": "Comprueba que las etapas encajan antes de pulir la primera."
+    },
+    {
+     "title": "No perder el plan",
+     "simple": "Quien recibe el plan de otro lo olvida; quien lo construyó lo conserva.",
+     "lesson": "Hazlo tuyo.",
+     "life": "Explica en voz alta por qué cada paso sigue al anterior. Si no puedes, para."
+    },
+    {
+     "title": "Paso dudoso, alto",
+     "simple": "Seguir con una duda la multiplica. Márcala y resuélvela antes.",
+     "lesson": "Un error temprano sale caro.",
+     "life": "Escribe al margen por qué vale cada paso. Donde no puedas, detente."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cómo sé que está bien?",
+     "text": "En cada paso."
+    },
+    {
+     "title": "Paciencia",
+     "text": "Aquí gana."
+    }
+   ],
+   "keyTerms": [
+    "heuristica-de-polya"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Mirar hacia atrás",
+   "lede": "Casi todos la saltan, y es donde más se aprende.",
+   "centralIdea": "La revisión convierte un problema resuelto en una herramienta para los siguientes.",
+   "simple": [
+    "Al llegar a la cima, mira el sendero. Mañana lo necesitarás."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Comprobar el resultado",
+     "simple": "Prueba con casos extremos, unidades y órdenes de tamaño.",
+     "lesson": "Una segunda vía da confianza.",
+     "life": "Si calculas un ahorro, revisa qué pasa con cero usuarios y con el doble."
+    },
+    {
+     "title": "Otro camino",
+     "simple": "Buscar una solución distinta aclara qué era lo esencial.",
+     "lesson": "Dos pruebas valen más que una.",
+     "life": "Dedica diez minutos a preguntar si había una manera más corta."
+    },
+    {
+     "title": "¿Dónde más sirve?",
+     "simple": "Pregunta a qué problemas se aplica el método o el resultado.",
+     "lesson": "Cosecha.",
+     "life": "Al cerrar una incidencia, escribe una línea: «Esto también vale para…».",
+     "crossRef": "Es la práctica de elaborar, de Make It Stick."
+    },
+    {
+     "title": "¿Se ve de un vistazo?",
+     "simple": "Una buena revisión busca acortar hasta que la solución parezca evidente.",
+     "lesson": "Entender es comprimir.",
+     "life": "Explica tu solución en tres frases a alguien que no vio el proceso."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Comprueba",
+     "text": "De otra manera."
+    },
+    {
+     "title": "¿Dónde más?",
+     "text": "Guárdalo."
+    }
+   ],
+   "keyTerms": [
+    "elaboracion",
+    "retrospectiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Descomponer, variar y generalizar",
+   "lede": "Separar y volver a combinar, mirar un caso particular o uno más amplio abre entradas distintas.",
+   "centralIdea": "Cambiar el problema es una forma de avanzar en él.",
+   "simple": [
+    "Un nudo se afloja tirando de otro lado."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Descomponer",
+     "simple": "Separa las partes de la condición y trata una por una; después recombina.",
+     "lesson": "No cargues con todo.",
+     "life": "Divide «mejorar el servicio» en espera, trato y solución, y mide cada parte."
+    },
+    {
+     "title": "Particularizar",
+     "simple": "Un ejemplo concreto muestra la forma del problema y puede derribar una suposición.",
+     "lesson": "Prueba números.",
+     "life": "Antes de aprobar una regla de turnos, aplícala a la semana más difícil del año."
+    },
+    {
+     "title": "Generalizar",
+     "simple": "A veces el problema más amplio es más fácil porque deja ver la estructura.",
+     "lesson": "Sube un nivel.",
+     "life": "En vez de arreglar tres formularios, define cómo debe funcionar cualquiera."
+    },
+    {
+     "title": "Soltar una condición",
+     "simple": "Quita un requisito, mira qué soluciones aparecen y recupéralo después.",
+     "lesson": "Reduce para ver.",
+     "life": "Imagina el proyecto sin límite de presupuesto y luego busca la versión barata."
+    },
+    {
+     "title": "Analogía con cuidado",
+     "simple": "Un caso parecido sugiere método o respuesta. Hay que comprobar qué parte del parecido importa.",
+     "lesson": "La semejanza propone y no decide.",
+     "life": "Escribe qué corresponde a qué entre tu problema y el que ya conoces."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Parte, prueba, amplía",
+     "text": "Tres giros."
+    },
+    {
+     "title": "Cambia el problema",
+     "text": "Si no cede."
+    }
+   ],
+   "keyTerms": [
+    "problema-auxiliar",
+    "contraejemplo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Trabajar hacia atrás",
+   "lede": "Desde los datos salen mil caminos; desde la meta, pocos. Al llegar a algo que ya tienes, inviertes el orden.",
+   "centralIdea": "Empieza por el final y pregunta qué tendría que ocurrir justo antes.",
+   "simple": [
+    "Para llegar a las ocho, sales a las siete y te levantas a las seis."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Suponer lo resuelto",
+     "simple": "Imagina que ya tienes lo que buscas y examina de qué depende.",
+     "lesson": "La meta guía.",
+     "life": "Escribe «el sistema ya funciona» y enumera qué debió pasar la semana anterior, y la otra."
+    },
+    {
+     "title": "Volver hacia delante",
+     "simple": "El camino descubierto al revés se comprueba al derecho.",
+     "lesson": "Pensar atrás, ejecutar adelante.",
+     "life": "Convierte tu lista invertida en un calendario y revisa cada paso."
+    },
+    {
+     "title": "Resistencia",
+     "simple": "Alejarse de la meta para alcanzarla incomoda, y por eso pocos lo hacen.",
+     "lesson": "Acepta el rodeo.",
+     "life": "Si llevas tiempo empujando hacia delante, prueba diez minutos desde el final.",
+     "crossRef": "Es razonar hacia atrás, de The Art of Strategy."
+    },
+    {
+     "title": "Medir con dos cubos",
+     "simple": "Para obtener seis litros con cubos de cuatro y nueve, mira el final: seis en el de nueve. Eso pide quitar tres, y para eso debe haber uno en el pequeño.",
+     "lesson": "Cada paso atrás simplifica la pregunta.",
+     "life": "Resuélvelo por completo en papel, primero hacia atrás y luego hacia delante."
+    },
+    {
+     "title": "Plazos al revés",
+     "simple": "Desde la fecha de entrega se descubre cuándo hay que empezar de verdad.",
+     "lesson": "El final ordena el inicio.",
+     "life": "Escribe los cinco hitos anteriores a tu próxima entrega, del último al primero."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Y justo antes?",
+     "text": "Repite hasta hoy."
+    },
+    {
+     "title": "Atrás piensas",
+     "text": "Adelante haces."
+    }
+   ],
+   "keyTerms": [
+    "trabajar-hacia-atras",
+    "razonar-hacia-atras"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Conjeturar sin engañarse",
+   "lede": "El descubrimiento usa analogías, patrones y razonamientos provisionales. La demostración llega luego y es otra tarea.",
+   "centralIdea": "Adivinar es legítimo si después pones a prueba lo adivinado.",
+   "simple": [
+    "El andamio ayuda a construir. No es la casa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Razonar de forma provisional",
+     "simple": "Una conjetura vale por lo que permite comprobar.",
+     "lesson": "Trátala como borrador.",
+     "life": "Escribe tu hipótesis con lápiz y al lado la prueba más barata que podría tumbarla."
+    },
+    {
+     "title": "Demostrar por lo absurdo",
+     "simple": "Supón lo contrario y busca una contradicción.",
+     "lesson": "Lo imposible informa.",
+     "life": "Si crees que un fallo viene de la red, pregunta qué verías si no fuera así."
+    },
+    {
+     "title": "Seguir un patrón con prudencia",
+     "simple": "Tres casos iguales sugieren; no prueban.",
+     "lesson": "Busca el caso que rompe.",
+     "life": "Antes de afirmar «siempre», intenta encontrar una excepción."
+    },
+    {
+     "title": "Buscar el caso que rompe",
+     "simple": "En lugar de sumar ejemplos favorables, intenta el extremo: cero, muy grande, igual, vacío.",
+     "lesson": "Los bordes delatan.",
+     "life": "Prueba tu regla de trabajo con el caso más raro que hayas visto."
+    },
+    {
+     "title": "Buena conjetura",
+     "simple": "Es sencilla, encaja con lo sabido y dice algo que se puede comprobar.",
+     "lesson": "Una idea que no arriesga nada no ayuda.",
+     "life": "Formula la tuya como «si es cierta, entonces mañana veremos…»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Adivina",
+     "text": "Y comprueba."
+    },
+    {
+     "title": "Andamio fuera",
+     "text": "Al final."
+    }
+   ],
+   "keyTerms": [
+    "argumento-inductivo",
+    "contraejemplo",
+    "metodo-directo-e-indirecto"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Voluntad y descanso",
+   "lede": "Los problemas difíciles prueban la esperanza. Persistir no es repetir lo mismo.",
+   "centralIdea": "Resolver es también un asunto de ánimo: hace falta desear la solución y saber parar.",
+   "simple": [
+    "La llave aparece a veces cuando dejas de buscarla, pero solo si antes la buscaste."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Trabajo inconsciente",
+     "simple": "Tras un esfuerzo serio, descansar puede traer la idea. Sin esfuerzo previo, no llega nada.",
+     "lesson": "Trabaja y luego suelta.",
+     "life": "Deja escrita la pregunta exacta antes de dormir y revísala por la mañana."
+    },
+    {
+     "title": "Señales de avance",
+     "simple": "Aprende a notar si te acercas: un dato que encaja, una condición menos.",
+     "lesson": "Alimenta el ánimo con avances reales.",
+     "life": "Al final del día anota qué sabes hoy que ayer no."
+    },
+    {
+     "title": "Práctica e imitación",
+     "simple": "Se aprende a resolver viendo a otros y resolviendo.",
+     "lesson": "Hazlo a menudo.",
+     "life": "Elige un problema por semana un poco por encima de tu nivel."
+    },
+    {
+     "title": "Cambiar antes de rendirse",
+     "simple": "Parar tres días no es abandonar si sabes qué probarás al volver.",
+     "lesson": "Deja una puerta abierta.",
+     "life": "Al cortar una sesión escribe la siguiente pregunta que intentarás."
+    },
+    {
+     "title": "El gusto de encontrar",
+     "simple": "Un problema modesto resuelto por ti anima más que uno grande explicado.",
+     "lesson": "La motivación nace de descubrir.",
+     "life": "Regálate uno por semana que esté apenas por encima de tu nivel."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Esfuerzo y pausa",
+     "text": "En ese orden."
+    },
+    {
+     "title": "Uno por semana",
+     "text": "Un poco difícil."
+    }
+   ],
+   "keyTerms": [
+    "dificultad-deseable",
+    "mentalidad-de-crecimiento"
+   ],
+   "exercises": []
+  }
+ ]
+}

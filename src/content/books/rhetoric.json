@@ -1,0 +1,745 @@
+{
+ "slug": "rhetoric",
+ "title": "Rhetoric",
+ "titleEs": "Retórica",
+ "author": "Aristóteles",
+ "level": 11,
+ "order": 68,
+ "sourceNote": "Escrito siguiendo el orden de la traducción inglesa de W. Rhys Roberts; agrupa sus tres libros por temas y no se cotejó línea por línea.",
+ "intro": "Aristóteles define la retórica como la capacidad de ver, en cada caso, qué puede persuadir. Ordena los argumentos, estudia las emociones y el carácter de cada público, y termina con el estilo y la organización del discurso.",
+ "whyItMatters": "Casi todo lo que se enseña hoy sobre persuadir sale de aquí. Leer la fuente te da el mapa completo y permite reconocer los mismos recursos en un anuncio, un juicio o una reunión.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Qué es la retórica",
+   "lede": "Aristóteles la presenta como pareja de la dialéctica: ambas tratan asuntos que todos discuten y ninguna pertenece a una ciencia particular. Todos la usan; unos al azar y otros con método.",
+   "centralIdea": "Es el arte de descubrir los medios de persuasión de cada caso, no el de garantizar la victoria.",
+   "simple": [
+    "El médico no promete salud. Hace lo mejor que permite el caso."
+   ],
+   "rules": [
+    {
+     "label": "Definición",
+     "text": "Ver en cada situación lo que puede resultar convincente."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Por qué estudiarla",
+     "simple": "Lo verdadero y lo justo pueden perder si se defienden mal. Además permite hablar a quien no seguiría una demostración técnica, ver los dos lados y defenderse.",
+     "lesson": "Usarla bien es una responsabilidad.",
+     "life": "Antes de una discusión importante, escribe también el mejor argumento contrario para poder responderlo."
+    },
+    {
+     "title": "Se puede abusar",
+     "simple": "Lo mismo ocurre con la fuerza o la salud. El defecto está en la intención de quien la usa.",
+     "lesson": "La herramienta no absuelve al usuario.",
+     "life": "Pregúntate si defenderías tu argumento con la misma información delante de quien puede perder."
+    },
+    {
+     "title": "Lo esencial es la prueba",
+     "simple": "Los manuales de su tiempo enseñaban a conmover al juez y olvidaban el razonamiento. Para él, el centro es la demostración persuasiva.",
+     "lesson": "La emoción acompaña y no reemplaza.",
+     "life": "Quita los adjetivos de tu texto y mira qué prueba queda."
+    },
+    {
+     "title": "Opuestos",
+     "simple": "Hay que poder argumentar en las dos direcciones, no para hacer las dos cosas, sino para entender el asunto y descubrir trampas.",
+     "lesson": "Quien solo conoce su lado apenas conoce su lado.",
+     "life": "Practica cinco minutos defendiendo la postura contraria ante un colega."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Ver qué persuade",
+     "text": "En este caso."
+    },
+    {
+     "title": "Los dos lados",
+     "text": "Para entender."
+    }
+   ],
+   "keyTerms": [
+    "argumento",
+    "principio-de-caridad",
+    "etos-patos-logos",
+    "falacia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Los medios de persuadir",
+   "lede": "Hay además pruebas que no inventamos, como testigos, contratos y leyes; solo las usamos. Las otras hay que construirlas.",
+   "centralIdea": "Persuadimos por el carácter de quien habla, por la disposición del que oye y por lo que el discurso demuestra.",
+   "simple": [
+    "Le creo a mi abuela, me conmueve su historia y además tiene la foto."
+   ],
+   "rules": [
+    {
+     "label": "Tres pruebas propias del arte",
+     "text": "Carácter, emoción y razonamiento."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Carácter",
+     "simple": "Creemos más y antes a la gente honrada, sobre todo cuando no hay certeza. Esa confianza debe nacer de lo que se dice y no solo de la fama anterior.",
+     "lesson": "Tu discurso te retrata.",
+     "life": "Revisa si tu presentación reconoce un límite o un dato incómodo. Eso comunica honradez."
+    },
+    {
+     "title": "Emoción",
+     "simple": "No juzgamos igual con alegría que con dolor, ni con amistad que con odio.",
+     "lesson": "Conoce el estado de quien decide.",
+     "life": "Antes de presentar, averigua qué ocurrió ese día en la oficina y ajusta la apertura."
+    },
+    {
+     "title": "Razonamiento",
+     "simple": "Se muestra lo verdadero o lo que parece verdadero con ejemplos y entimemas.",
+     "lesson": "Son las formas retóricas de inducir y deducir.",
+     "life": "Para tu idea principal prepara un ejemplo y una razón general, y elige según el público."
+    },
+    {
+     "title": "Probable, no seguro",
+     "simple": "Se delibera sobre lo que puede ser de otra manera. Nadie discute lo inevitable.",
+     "lesson": "Pedir certeza en asuntos humanos es un error.",
+     "life": "Usa «lo más probable» y explica de qué depende."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Quién, cómo oye, qué prueba",
+     "text": "Tres."
+    },
+    {
+     "title": "Se discute lo incierto",
+     "text": "Dilo así."
+    }
+   ],
+   "keyTerms": [
+    "etos-patos-logos",
+    "entimema",
+    "credibilidad",
+    "argumento-inductivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Tres clases de discurso",
+   "lede": "El deliberativo aconseja o desaconseja. El judicial acusa o defiende. El de elogio alaba o censura. Cada uno mira a un fin distinto.",
+   "centralIdea": "Quien oye decide sobre el futuro, juzga el pasado o contempla el presente; de ahí salen tres géneros.",
+   "simple": [
+    "«¿Vamos?», «¿quién fue?» y «¡qué bien lo hizo!»."
+   ],
+   "rules": [
+    {
+     "label": "Géneros y fines",
+     "text": "Deliberativo: lo conveniente. Judicial: lo justo. Elogio: lo noble."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Deliberar",
+     "simple": "Se habla de lo que depende de nosotros: recursos, seguridad, comercio y leyes.",
+     "lesson": "Hay que conocer los hechos del asunto.",
+     "life": "Antes de proponer un gasto, sabe ingresos, costo y qué han hecho otros en situación parecida."
+    },
+    {
+     "title": "Conveniente y otras razones",
+     "simple": "Quien aconseja puede admitir que algo no es perfecto, pero no que es dañino.",
+     "lesson": "Pon el beneficio en el centro y lo demás en apoyo.",
+     "life": "En tu propuesta escribe primero a quién beneficia y luego por qué es justa."
+    },
+    {
+     "title": "Mezclas",
+     "simple": "Un discurso de elogio puede acabar aconsejando: lo que alabas es lo que pides que se haga.",
+     "lesson": "Elogiar también dirige.",
+     "life": "Reconoce en público la conducta que quieres ver repetida."
+    },
+    {
+     "title": "Posible y grande",
+     "simple": "En los tres hay que mostrar si algo pudo o podrá ocurrir y si importa.",
+     "lesson": "Son argumentos comunes.",
+     "life": "Añade a tu plan una prueba de que ya se hizo en algún sitio y una cifra de su tamaño."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Futuro, pasado o elogio?",
+     "text": "Ubícate."
+    },
+    {
+     "title": "Lo que alabas",
+     "text": "Lo pides."
+    }
+   ],
+   "keyTerms": [
+    "retorica-deliberativa",
+    "retorica-forense",
+    "retorica-epidictica",
+    "lugar-comun"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Lo que la gente desea",
+   "lede": "Aristóteles enumera lo que casi todos cuentan como vida buena: seguridad, salud, amigos, honor, bienes y virtud. Lo que lleva a eso se considera bueno.",
+   "centralIdea": "Todos deliberan pensando en la felicidad y en sus partes; conocerlas es saber qué ofrecer.",
+   "simple": [
+    "Nadie compra un colchón. Compra dormir."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Partes de la vida buena",
+     "simple": "Unas son internas, como salud y carácter; otras externas, como amistad, recursos y buen nombre.",
+     "lesson": "Una propuesta persuade cuando toca una de ellas de forma clara.",
+     "life": "Escribe junto a tu idea qué parte de la vida del otro mejora."
+    },
+    {
+     "title": "Bienes admitidos y discutidos",
+     "simple": "Algunos nadie los niega. Otros se defienden: su contrario es malo, los enemigos se alegran de que falte o cuesta mucho perderlo.",
+     "lesson": "Un bien dudoso necesita argumento.",
+     "life": "Si alguien no valora la capacitación, muestra qué ocurre donde no la hay."
+    },
+    {
+     "title": "Mayor y menor",
+     "simple": "Al comparar dos bienes pesa más lo duradero, lo raro, lo que es fin y no medio, lo que elegirían los prudentes.",
+     "lesson": "Comparar exige criterio.",
+     "life": "Haz una tabla de dos opciones con cuatro filas: duración, dificultad, fin o medio y quién lo recomienda."
+    },
+    {
+     "title": "Dividir agranda",
+     "simple": "Lo mismo repartido en partes parece mayor.",
+     "lesson": "Úsalo con honestidad y detéctalo.",
+     "life": "En vez de «mejora el servicio», enumera tres mejoras. Si te lo hacen a ti, suma de nuevo."
+    },
+    {
+     "title": "Conocer el régimen",
+     "simple": "Cada comunidad tiene costumbres e intereses según cómo se gobierna.",
+     "lesson": "Persuade quien conoce qué fin persigue cada una.",
+     "life": "Antes de proponer, pregunta qué cuida más esa organización: orden, ganancia, libertad o prestigio."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué parte de su vida?",
+     "text": "Tócala."
+    },
+    {
+     "title": "En partes",
+     "text": "Parece más."
+    }
+   ],
+   "keyTerms": [
+    "necesidades-humanas-basicas",
+    "intereses-vs-posiciones",
+    "efecto-de-encuadre",
+    "topicos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Elogiar y censurar",
+   "lede": "Las virtudes son, entre otras, justicia, valor, templanza, generosidad y prudencia. Quien elogia destaca lo que la persona eligió y no lo que le tocó.",
+   "centralIdea": "Al elogiar mostramos lo noble: lo valioso por sí mismo y lo que beneficia a otros.",
+   "simple": [
+    "No alabes que nació alto. Alaba que ayudó a bajar el gato."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Acto escogido",
+     "simple": "Se elogia lo hecho a propósito y repetido. Una casualidad no es mérito.",
+     "lesson": "Señala la decisión.",
+     "life": "Al reconocer a alguien di qué pudo haber hecho y no hizo."
+    },
+    {
+     "title": "Vecindades",
+     "simple": "Se puede llamar cauto al frío o valiente al temerario. Cada defecto tiene una virtud vecina.",
+     "lesson": "El nombre orienta el juicio.",
+     "life": "Cuando oigas un elogio o insulto, prueba el nombre vecino y mira qué cambia."
+    },
+    {
+     "title": "Ampliar",
+     "simple": "Fue el primero, el único, con pocos medios o en mal momento.",
+     "lesson": "La circunstancia mide el valor.",
+     "life": "Escribe una carta de recomendación con dos circunstancias comprobables y sin adjetivos."
+    },
+    {
+     "title": "Según el lugar",
+     "simple": "Se elogia ante cada público lo que ese público aprecia.",
+     "lesson": "Conocerlo no obliga a mentir.",
+     "life": "Elige, de los méritos verdaderos, los que importan a quien leerá."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Lo que eligió",
+     "text": "No lo que tenía."
+    },
+    {
+     "title": "Prueba el nombre vecino",
+     "text": "¿Cauto o frío?"
+    }
+   ],
+   "keyTerms": [
+    "retorica-epidictica",
+    "decoro",
+    "efecto-de-encuadre",
+    "aprecio-sincero"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Acusar y defender",
+   "lede": "Las acciones nacen del azar, la naturaleza, la fuerza, la costumbre, el cálculo, la ira o el deseo. Quien daña suele creer que puede, que no lo verán o que ganará más de lo que perderá.",
+   "centralIdea": "Para juzgar una falta hay que saber por qué se comete, en qué estado y contra quién.",
+   "simple": [
+    "¿Tomó el pan por hambre, por costumbre o por fastidiar? No es lo mismo."
+   ],
+   "rules": [
+    {
+     "label": "Siete causas",
+     "text": "Azar, naturaleza, obligación, hábito, cálculo, enojo y apetito."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Condiciones de la falta",
+     "simple": "Oportunidad, poca vigilancia y víctima confiada.",
+     "lesson": "Prevenir es cerrar condiciones y no solo castigar.",
+     "life": "Revisa dónde en tu área alguien podría dañar sin ser visto y añade una segunda firma."
+    },
+    {
+     "title": "Ley escrita y ley común",
+     "simple": "Hay normas de cada pueblo y otras que parecen válidas para todos. Una puede invocarse frente a otra.",
+     "lesson": "Distingue letra e intención.",
+     "life": "Ante una regla que produce un absurdo, pregunta qué quería evitar quien la escribió."
+    },
+    {
+     "title": "Equidad",
+     "simple": "Es la justicia que completa la ley general cuando el caso es especial. Mira la intención, el conjunto y la historia de la persona.",
+     "lesson": "No es capricho, es atender lo que la regla no previó.",
+     "life": "Antes de sancionar, considera si fue error, desgracia o maldad."
+    },
+    {
+     "title": "Pruebas ajenas",
+     "simple": "Leyes, testigos, contratos y juramentos se usan o se cuestionan según convenga.",
+     "lesson": "Conocer ambas maneras te protege.",
+     "life": "Ante un contrato, prepara cómo lo leería la parte contraria."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué quería evitar?",
+     "text": "La ley."
+    },
+    {
+     "title": "Error, desgracia o maldad",
+     "text": "Distingue."
+    }
+   ],
+   "keyTerms": [
+    "retorica-forense",
+    "incentivos",
+    "reglas-y-estandares",
+    "procedimiento-justo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Ganarse la confianza",
+   "lede": "Si falta el juicio, opina mal. Si falta el carácter, sabe y calla. Si falta la buena voluntad, aconseja lo que no conviene. Con las tres, persuade.",
+   "centralIdea": "Creemos a quien parece tener buen juicio, buen carácter y buena voluntad hacia nosotros.",
+   "simple": [
+    "Buen doctor: sabe, es honesto y quiere que te cures."
+   ],
+   "rules": [
+    {
+     "label": "Tres fuentes",
+     "text": "Prudencia, virtud y benevolencia."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Prudencia",
+     "simple": "Muestra que comprendes el caso y sus límites.",
+     "lesson": "Sabiduría práctica y no exhibición.",
+     "life": "Empieza un consejo repitiendo el problema con las palabras del otro y nombrando su mayor dificultad."
+    },
+    {
+     "title": "Virtud",
+     "simple": "Se percibe en lo que reconoces, prometes y rechazas.",
+     "lesson": "Un dato contrario dicho por ti da crédito a todos los demás.",
+     "life": "Incluye en tu propuesta su punto más débil y cómo lo manejarás."
+    },
+    {
+     "title": "Benevolencia",
+     "simple": "El otro debe ver que te importa su bien.",
+     "lesson": "Se demuestra con costo.",
+     "life": "Recomienda una opción de otro proveedor cuando de verdad le sirva mejor."
+    },
+    {
+     "title": "Usarlo para evaluar",
+     "simple": "Las mismas tres preguntas sirven al oír.",
+     "lesson": "Quien falla en una puede engañarte con las otras.",
+     "life": "Puntúa a tu asesor en las tres antes de seguirlo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Sabe, es honesto, me quiere bien",
+     "text": "Las tres."
+    },
+    {
+     "title": "Di tu punto débil",
+     "text": "Antes que otro."
+    }
+   ],
+   "keyTerms": [
+    "etos-patos-logos",
+    "credibilidad",
+    "principal-agente",
+    "advertencia-y-garantia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Las emociones y sus causas",
+   "lede": "Las trata en parejas: ira y calma, amistad y odio, temor y confianza, vergüenza, favor, compasión, indignación, envidia y emulación. No son ruido, contienen un juicio sobre lo ocurrido.",
+   "centralIdea": "Para mover una emoción hay que saber tres cosas: en qué estado se siente, hacia quién y por qué motivos.",
+   "simple": [
+    "Te enojas porque crees que te ignoraron. Si no lo crees, no te enojas."
+   ],
+   "rules": [
+    {
+     "label": "Análisis",
+     "text": "Estado de la persona, objeto y motivo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Ira",
+     "simple": "Es deseo doloroso de desquite por un desprecio que se siente injusto. Desprecio, molestia por gusto e insolencia la encienden.",
+     "lesson": "Mira la ofensa al respeto.",
+     "life": "Al atender una queja, pregunta qué parte lo hizo sentir menospreciado."
+    },
+    {
+     "title": "Calma",
+     "simple": "Llega cuando quien ofendió lo reconoce, no quiso hacerlo o nos trata con seriedad.",
+     "lesson": "La admisión apaga más que la excusa.",
+     "life": "Di «fue nuestra falta» antes de contar la causa."
+    },
+    {
+     "title": "Temor y confianza",
+     "simple": "El temor nace de un daño cercano y posible; hace deliberar solo si queda esperanza.",
+     "lesson": "Miedo sin salida paraliza.",
+     "life": "Cuando avises de un riesgo, da en la misma frase un paso que lo reduzca."
+    },
+    {
+     "title": "Compasión e indignación",
+     "simple": "Sentimos compasión por un mal inmerecido que podría tocarnos y enojo por un bien inmerecido.",
+     "lesson": "La cercanía cuenta.",
+     "life": "Presenta a la persona afectada con detalles que el público reconozca de su vida, y con permiso."
+    },
+    {
+     "title": "Envidia y emulación",
+     "simple": "Ambas duelen ante el bien de un igual. La primera quiere que él no lo tenga; la segunda, conseguirlo también.",
+     "lesson": "Convierte una en otra.",
+     "life": "Al reconocer a alguien, explica el camino para que otros puedan repetirlo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué juicio hay debajo?",
+     "text": "Atiéndelo."
+    },
+    {
+     "title": "Miedo con salida",
+     "text": "O nada."
+    }
+   ],
+   "keyTerms": [
+    "inteligencia-emocional",
+    "heuristica-del-afecto",
+    "preferencias-relativas",
+    "salvar-la-cara",
+    "etos-patos-logos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Hablar según quién escucha",
+   "lede": "Describe jóvenes, mayores y personas maduras, y también a nobles, ricos y poderosos. Son retratos generales de su época, útiles como preguntas y peligrosos como etiquetas.",
+   "centralIdea": "La edad y la fortuna inclinan el carácter; un mismo discurso no sirve para todos.",
+   "simple": [
+    "No cuentas el mismo cuento a tu sobrino y a tu abuelo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Jóvenes",
+     "simple": "Viven de esperanza, sienten fuerte, aman el honor y exageran.",
+     "lesson": "Háblales de lo que pueden llegar a ser.",
+     "life": "Ofrece a un equipo joven un reto con sentido y límites claros."
+    },
+    {
+     "title": "Mayores",
+     "simple": "La experiencia los hace prudentes, dudan y cuidan lo que tienen.",
+     "lesson": "Háblales de lo que se protege.",
+     "life": "Presenta el mismo cambio mostrando qué se conserva y cómo se vuelve atrás."
+    },
+    {
+     "title": "Madurez",
+     "simple": "Une valor y prudencia.",
+     "lesson": "Busca ese punto en tu propio discurso.",
+     "life": "Junto a la esperanza pon el riesgo y el plan."
+    },
+    {
+     "title": "Dinero y poder",
+     "simple": "La riqueza puede volver insolente y el poder, serio y activo. Aristóteles no los idealiza.",
+     "lesson": "Observa qué cree merecer cada uno.",
+     "life": "Antes de hablar con dirección, piensa qué responsabilidad pesa sobre esa persona."
+    },
+    {
+     "title": "No confundir con la persona",
+     "simple": "Un promedio no es un individuo.",
+     "lesson": "Úsalo para preparar preguntas.",
+     "life": "Anota dos supuestos sobre tu público y compruébalos en los primeros minutos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué espera o teme?",
+     "text": "Pregunta por público."
+    },
+    {
+     "title": "Retrato",
+     "text": "No etiqueta."
+    }
+   ],
+   "keyTerms": [
+    "decoro",
+    "heuristica-de-representatividad",
+    "encuadre-amplio"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Ejemplos, máximas y entimemas",
+   "lede": "El ejemplo puede ser un hecho o una comparación inventada. El entimema deduce desde lo que se acepta. La máxima es una conclusión breve sobre la conducta humana.",
+   "centralIdea": "Un caso parecido muestra; una razón compartida demuestra; una frase general da carácter.",
+   "simple": [
+    "«El que mucho abarca poco aprieta.» Todos completan la razón."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ejemplo",
+     "simple": "Un precedente real pesa más; una fábula es fácil de encontrar. Si va solo, haz varios; si acompaña a una razón, basta uno al final.",
+     "lesson": "El orden cambia su fuerza.",
+     "life": "Expón tu razón y cierra con un solo caso cercano."
+    },
+    {
+     "title": "Entimema breve",
+     "simple": "No partas de demasiado lejos ni digas lo que todos saben. El público disfruta completando.",
+     "lesson": "Parte de lo admitido por los que juzgan.",
+     "life": "Reduce tu argumento a una frase con «porque» y quita la premisa obvia."
+    },
+    {
+     "title": "Refutar convence más",
+     "simple": "Poner dos ideas opuestas juntas las hace claras.",
+     "lesson": "El contraste ayuda a decidir.",
+     "life": "Muestra en una tabla «si seguimos igual» y «si cambiamos»."
+    },
+    {
+     "title": "Máximas con edad",
+     "simple": "Quedan bien en quien tiene experiencia del tema y mal en quien no.",
+     "lesson": "Una frase general necesita respaldo.",
+     "life": "Usa un dicho solo si puedes contar cuándo lo viviste. Si es discutible, añade el motivo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Razón y un caso",
+     "text": "En ese orden."
+    },
+    {
+     "title": "Que complete él",
+     "text": "La mitad."
+    }
+   ],
+   "keyTerms": [
+    "entimema",
+    "argumento-inductivo",
+    "argumento-deductivo",
+    "argumento-por-analogia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Dónde buscar argumentos y dónde se esconden trampas",
+   "lede": "Aristóteles reúne muchos tópicos: contrarios, más y menos, consecuencias, definición, división, causa, contradicción. También enumera argumentos que solo parecen serlo.",
+   "centralIdea": "Hay esquemas que sirven para cualquier tema; conocerlos te da ideas y te enseña a refutar.",
+   "simple": [
+    "Si perdiste las llaves, tienes sitios donde mirar siempre."
+   ],
+   "rules": [
+    {
+     "label": "Refutar",
+     "text": "Opón otro argumento, o muestra que una premisa no vale siempre."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Contrarios",
+     "simple": "Si la guerra trajo estos males, la paz los corrige.",
+     "lesson": "Invierte y comprueba.",
+     "life": "Pregunta si lo contrario de tu propuesta produciría lo contrario del beneficio. Si no, revisa."
+    },
+    {
+     "title": "Más y menos",
+     "simple": "Si no lo logra quien más puede, menos quien puede menos.",
+     "lesson": "Compara grados.",
+     "life": "Si el equipo con más recursos tardó un año, no prometas tres meses."
+    },
+    {
+     "title": "Volver la acusación",
+     "simple": "Aplica al otro su mismo criterio.",
+     "lesson": "La regla debe valer para ambos.",
+     "life": "Pregunta «¿aceptarías esta condición si yo te la pidiera?».",
+     "crossRef": "Es la prueba del doble rasero."
+    },
+    {
+     "title": "Trampas",
+     "simple": "Jugar con dos sentidos de una palabra, unir lo que va separado, tomar un signo por prueba, confundir después con por causa, u omitir cuándo y cómo.",
+     "lesson": "Pregunta por el sentido y la circunstancia.",
+     "life": "Ante «es legal, luego es justo», distingue los dos significados."
+    },
+    {
+     "title": "Objetar",
+     "simple": "Basta un caso contrario para mostrar que algo no es necesario, pero no para mostrar que no es probable.",
+     "lesson": "Ajusta tu respuesta.",
+     "life": "Si alguien dice «casi siempre», no respondas con una sola excepción."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Vale para los dos?",
+     "text": "Regla pareja."
+    },
+    {
+     "title": "Una excepción",
+     "text": "No tumba un «casi siempre»."
+    }
+   ],
+   "keyTerms": [
+    "topicos",
+    "contraejemplo",
+    "prueba-del-doble-rasero",
+    "correlacion-y-causa",
+    "falacia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "El estilo y el orden",
+   "lede": "No basta saber qué decir: hay que decirlo como conviene. La metáfora enseña y agrada a la vez. Y todo discurso necesita dos partes: exponer el asunto y probarlo.",
+   "centralIdea": "La mejor expresión es clara y adecuada; el arte debe parecer natural.",
+   "simple": [
+    "Si se nota el esfuerzo de adornar, dejas de oír lo que dice."
+   ],
+   "rules": [
+    {
+     "label": "Partes",
+     "text": "Introducción, exposición, prueba y cierre. Las imprescindibles son exponer y probar."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Claridad",
+     "simple": "Palabras corrientes con algo de novedad. Lo rebuscado enfría.",
+     "lesson": "Si no se entiende, no cumplió.",
+     "life": "Lee tu texto en voz alta y cambia lo que nunca dirías hablando."
+    },
+    {
+     "title": "Metáfora",
+     "simple": "Poner algo ante los ojos, en movimiento, permite aprender rápido. Debe venir de algo cercano y no obvio.",
+     "lesson": "Ver parecidos es señal de talento.",
+     "life": "Explica tu proceso como una cocina, una fila o un río, y comprueba si la comparación aguanta tres preguntas."
+    },
+    {
+     "title": "Ritmo y adecuación",
+     "simple": "Frases ni sueltas sin fin ni medidas como verso. Tono serio para lo serio.",
+     "lesson": "El tono también argumenta.",
+     "life": "Alterna una frase larga con una corta en tu párrafo principal."
+    },
+    {
+     "title": "Empezar",
+     "simple": "La introducción dice de qué trata. Si el público ya lo sabe, sobra.",
+     "lesson": "No prepares lo que nadie necesita.",
+     "life": "Borra tu primer párrafo y mira si falta algo."
+    },
+    {
+     "title": "Narrar y probar",
+     "simple": "Cuenta lo que ayuda a juzgar, ni de más ni de menos, y dirige cada prueba al punto que se discute.",
+     "lesson": "Responder a otra cosa no prueba.",
+     "life": "Escribe el punto en disputa arriba de la página y tacha lo que no lo toca."
+    },
+    {
+     "title": "Cerrar",
+     "simple": "Deja buena disposición hacia ti, muestra la importancia, mueve el ánimo y recuerda lo dicho.",
+     "lesson": "El final es breve.",
+     "life": "Termina con una frase sin rodeos: «Han oído. Tienen los datos. Decidan»."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Escribe para oídos",
+     "text": "El discurso hablado admite repetición y pausa. El escrito admite exactitud. No leas en público un texto hecho para ojos."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Claro y natural",
+     "text": "Que no se note."
+    },
+    {
+     "title": "Expón y prueba",
+     "text": "Lo demás ayuda."
+    }
+   ],
+   "keyTerms": [
+    "idea-pegajosa",
+    "argumento-por-analogia",
+    "piramide",
+    "etos-patos-logos"
+   ],
+   "exercises": []
+  }
+ ]
+}

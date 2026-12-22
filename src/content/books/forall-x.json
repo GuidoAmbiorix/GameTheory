@@ -1,0 +1,733 @@
+{
+ "slug": "forall-x",
+ "title": "forall x: Calgary",
+ "titleEs": "Introducción a la lógica formal",
+ "author": "P. D. Magnus, Tim Button, Robert Trueman y Richard Zach",
+ "year": 2025,
+ "level": 14,
+ "order": 83,
+ "sourceNote": "Escrito siguiendo el índice de la edición de otoño de 2025, publicada con licencia CC BY 4.0; adaptación al español con ejemplos propios. No incluye lógica modal ni metateoría.",
+ "intro": "La lógica formal estudia cuándo una conclusión se sigue de sus premisas, sin importar el tema. Este libro libre enseña dos lenguajes, el de los enunciados y el de los cuantificadores, y dos herramientas: buscar contraejemplos y construir pruebas.",
+ "whyItMatters": "Contratos, reglas y programas dependen de palabras pequeñas como «si», «o», «todos» y «salvo». Traducirlas con cuidado muestra ambigüedades que a simple vista no se notan.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Argumentos válidos",
+   "lede": "La validez no pregunta si las premisas son ciertas. Pregunta si la conclusión está obligada por ellas. Un argumento válido con premisas verdaderas se llama sólido.",
+   "centralIdea": "Un argumento es válido si no hay caso en que las premisas sean verdaderas y la conclusión falsa.",
+   "simple": [
+    "Todos los gatos vuelan. Michi es gato. Entonces Michi vuela. Bien encadenado, aunque los gatos no vuelen."
+   ],
+   "rules": [
+    {
+     "label": "Contraejemplo",
+     "text": "Un caso posible con premisas verdaderas y conclusión falsa. Con uno basta para mostrar que no es válido."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Separar premisas y conclusión",
+     "simple": "Busca «porque», «ya que», «por tanto», «así que». Escribe cada premisa en una línea y la conclusión al final.",
+     "lesson": "Ver las piezas evita discutir otra cosa.",
+     "life": "Toma un correo que pida algo y reescríbelo como premisas numeradas y conclusión."
+    },
+    {
+     "title": "Válido y verdadero",
+     "simple": "Puede ser válido con premisas falsas, y puede tener todo verdadero sin ser válido. «París está en Francia; por tanto, el agua moja» no se sigue.",
+     "lesson": "Son dos exámenes distintos.",
+     "life": "En tu próxima crítica di cuál falla: el paso o el dato."
+    },
+    {
+     "title": "Buscar el contraejemplo",
+     "simple": "Imagina una situación en que aceptes las premisas y niegues la conclusión.",
+     "lesson": "Si la encuentras, el argumento cae.",
+     "life": "«Si llueve, se moja la calle. Está mojada. Luego llovió.» Busca otra causa del agua."
+    },
+    {
+     "title": "Satisfacible y necesario",
+     "simple": "Un grupo de frases es satisfacible si pueden ser todas verdaderas a la vez. Una verdad necesaria no puede ser falsa.",
+     "lesson": "La lógica también sirve para detectar reglas que se contradicen.",
+     "life": "Revisa tres normas de tu oficina e imagina un caso que cumpla todas. Si no existe, avisa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Podría fallar?",
+     "text": "Busca el caso."
+    },
+    {
+     "title": "Paso y dato",
+     "text": "Dos exámenes."
+    }
+   ],
+   "keyTerms": [
+    "validez",
+    "argumento",
+    "premisa",
+    "conclusion",
+    "contraejemplo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "De frases a símbolos",
+   "lede": "El primer lenguaje se llama lógica veritativo-funcional. Usa letras como P y Q, y los signos ¬ (no), ∧ (y), ∨ (o), → (si… entonces) y ↔ (si y solo si).",
+   "centralIdea": "Las letras representan frases enteras; las conectivas las unen de cinco maneras.",
+   "simple": [
+    "Es como pasar un problema de manzanas a números. Se va el adorno y queda la cuenta."
+   ],
+   "rules": [
+    {
+     "label": "Las cinco",
+     "text": "¬P no P. P∧Q ambas. P∨Q al menos una. P→Q si P, entonces Q. P↔Q las dos o ninguna."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Haz una clave",
+     "simple": "Escribe qué frase es cada letra. P: «el paciente firmó». Q: «se realiza la operación».",
+     "lesson": "Sin clave, los símbolos no dicen nada.",
+     "life": "Escribe la clave de una cláusula con tres letras como máximo."
+    },
+    {
+     "title": "«Y», «pero», «aunque»",
+     "simple": "Las tres se traducen con ∧. El contraste no cambia la verdad.",
+     "lesson": "Se pierde el tono y se conserva el dato.",
+     "life": "Traduce «es caro, pero funciona» y comprueba qué afirma exactamente."
+    },
+    {
+     "title": "«O» incluye ambas",
+     "simple": "P∨Q es verdadera también si ocurren las dos. Para excluir se dice aparte: (P∨Q) ∧ ¬(P∧Q).",
+     "lesson": "Un contrato debe aclararlo.",
+     "life": "Busca una «o» en una regla y pregunta si se permiten las dos cosas."
+    },
+    {
+     "title": "«Solo si» y «si»",
+     "simple": "«Entras si pagas» es pagar → entrar. «Entras solo si pagas» es entrar → pagar.",
+     "lesson": "La palabra «solo» gira la flecha.",
+     "life": "Escribe las dos versiones de un requisito de tu trabajo y di cuál es la real."
+    },
+    {
+     "title": "«A menos que»",
+     "simple": "«Habrá clase a menos que llueva» se puede traducir como clase ∨ lluvia.",
+     "lesson": "Si no llueve, hay clase; si llueve, la frase no promete nada.",
+     "life": "Traduce una excepción de tu reglamento y mira qué pasa cuando se cumple."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Clave primero",
+     "text": "Luego signos."
+    },
+    {
+     "title": "«Solo si»",
+     "text": "Gira la flecha."
+    }
+   ],
+   "keyTerms": [
+    "condicional-material",
+    "premisa",
+    "argumento"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Paréntesis, alcance y ambigüedad",
+   "lede": "Las fórmulas se construyen por pasos, y los paréntesis muestran el orden. Una frase española puede tener dos lecturas; una fórmula, solo una.",
+   "centralIdea": "La conectiva principal dice qué clase de afirmación es toda la fórmula.",
+   "simple": [
+    "«Sopa o ensalada y postre.» ¿El postre viene siempre?"
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Conectiva principal",
+     "simple": "Es la última que se añadió. En ¬(P∧Q) es ¬; en ¬P∧Q es ∧. No significan lo mismo.",
+     "lesson": "Encuéntrala antes de evaluar.",
+     "life": "Escribe en palabras ambas fórmulas con P «vino Ana» y Q «vino Luis»."
+    },
+    {
+     "title": "Ni… ni, no ambos",
+     "simple": "«Ni P ni Q» es ¬P∧¬Q, igual que ¬(P∨Q). «No ambos» es ¬(P∧Q).",
+     "lesson": "Confundirlos cambia permisos.",
+     "life": "Revisa un cartel de prohibición y decide cuál de las dos dice."
+    },
+    {
+     "title": "Encontrar la ambigüedad",
+     "simple": "Si una frase admite dos fórmulas distintas, hay que preguntar o reescribir.",
+     "lesson": "La lógica no adivina la intención, la reclama.",
+     "life": "Traduce «se atenderá a menores y embarazadas con cita» de dos maneras."
+    },
+    {
+     "title": "Hablar de una palabra",
+     "simple": "Decir que París tiene cinco letras habla de «París», no de la ciudad. Las comillas distinguen usar y mencionar.",
+     "lesson": "Muchos enredos vienen de mezclar nombre y cosa.",
+     "life": "Al definir un término en un documento, ponlo entre comillas la primera vez."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cuál manda?",
+     "text": "La última añadida."
+    },
+    {
+     "title": "Dos fórmulas",
+     "text": "Una pregunta."
+    }
+   ],
+   "keyTerms": [
+    "frase-jardin",
+    "condicional-material",
+    "falacia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Tablas de verdad",
+   "lede": "Cada conectiva tiene su regla. Se calculan primero las partes pequeñas y después la principal. No hace falta ingenio, solo orden.",
+   "centralIdea": "Con n letras hay 2 elevado a n casos; la tabla los recorre todos.",
+   "simple": [
+    "Pruebas todas las combinaciones de interruptores y miras la luz."
+   ],
+   "rules": [
+    {
+     "label": "Reglas",
+     "text": "¬ cambia el valor. ∧ exige las dos. ∨ falla solo si fallan las dos. → falla solo con verdadero a la izquierda y falso a la derecha. ↔ exige valores iguales."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "El condicional",
+     "simple": "«Si apruebas, te invito.» Solo mentí si aprobaste y no te invité. Si no aprobaste, no rompí nada.",
+     "lesson": "Por eso con antecedente falso sale verdadero.",
+     "life": "Aplica la regla a una garantía: ¿cuándo se incumple de verdad?"
+    },
+    {
+     "title": "Construir",
+     "simple": "Dos letras, cuatro filas: VV, VF, FV, FF. Tres letras, ocho filas.",
+     "lesson": "El orden fijo evita olvidos.",
+     "life": "Haz la tabla de P→Q y de ¬P∨Q. Verás la misma columna."
+    },
+    {
+     "title": "Límite",
+     "simple": "Esta idea de «si» no recoge causa ni pertinencia: «si la luna es queso, dos y dos son cuatro» sale verdadera.",
+     "lesson": "El lenguaje formal gana exactitud y pierde matices.",
+     "life": "Cuando un «si» exprese causa, dilo aparte."
+    },
+    {
+     "title": "Tablas parciales",
+     "simple": "Para mostrar que algo no es siempre verdadero basta una fila. Para mostrar que sí, hacen falta todas.",
+     "lesson": "Un ejemplo refuta y ninguno prueba.",
+     "life": "Escoge una regla de tu área y busca la fila que la rompe."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Promesa rota",
+     "text": "V a la izquierda, F a la derecha."
+    },
+    {
+     "title": "Una fila",
+     "text": "Refuta."
+    }
+   ],
+   "keyTerms": [
+    "tabla-de-verdad",
+    "condicional-material",
+    "contraejemplo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Lo que la tabla demuestra",
+   "lede": "Tautología: columna toda verdadera. Contradicción: toda falsa. Equivalentes: columnas iguales. Se sigue: no hay fila con premisas verdaderas y conclusión falsa.",
+   "centralIdea": "Con la tabla se decide si algo es siempre verdadero, si dos frases dicen lo mismo y si una conclusión se sigue.",
+   "simple": [
+    "Revisas cada habitación. Si en ninguna está el gato, no está en la casa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Comprobar un argumento",
+     "simple": "P→Q, P, por tanto Q. En la única fila con ambas premisas verdaderas, Q es verdadera. Es válido.",
+     "lesson": "La tabla no opina, cuenta.",
+     "life": "Haz la tabla de cuatro filas y marca la fila donde se cumplen las premisas."
+    },
+    {
+     "title": "Dos errores famosos",
+     "simple": "De P→Q y Q no se sigue P. De P→Q y ¬P no se sigue ¬Q.",
+     "lesson": "La fila P falsa, Q verdadera los rompe.",
+     "life": "Encuentra uno en una conversación: «si estudias apruebas; aprobó; luego estudió»."
+    },
+    {
+     "title": "Darle la vuelta bien",
+     "simple": "P→Q equivale a ¬Q→¬P. No equivale a Q→P.",
+     "lesson": "Negar y girar a la vez conserva el sentido.",
+     "life": "Reescribe «si es urgente, se llama» como «si no se llamó, no era urgente»."
+    },
+    {
+     "title": "Leyes de De Morgan",
+     "simple": "Negar una «y» da una «o» de negaciones, y al revés.",
+     "lesson": "Útil para formularios y programas.",
+     "life": "Niega «tiene cédula y seguro»: le falta la cédula o le falta el seguro."
+    },
+    {
+     "title": "Premisas incompatibles",
+     "simple": "Si nunca pueden ser verdaderas juntas, de ellas se sigue cualquier cosa.",
+     "lesson": "Un reglamento contradictorio autoriza todo.",
+     "life": "Comprueba la compatibilidad antes de sacar conclusiones."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Niega y gira",
+     "text": "Las dos."
+    },
+    {
+     "title": "Sin fila mala",
+     "text": "Se sigue."
+    }
+   ],
+   "keyTerms": [
+    "tabla-de-verdad",
+    "validez",
+    "contraejemplo",
+    "argumento-deductivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Pruebas con reglas básicas",
+   "lede": "Cuando hay muchas letras la tabla crece demasiado. La deducción natural imita el razonamiento: cada conectiva tiene una regla para usarla y otra para obtenerla.",
+   "centralIdea": "Una prueba es una lista de pasos en la que cada línea está permitida por una regla.",
+   "simple": [
+    "No saltas al techo. Subes peldaño a peldaño, y cada uno aguanta."
+   ],
+   "rules": [
+    {
+     "label": "Usar y obtener",
+     "text": "De P∧Q sacas P. De P y Q obtienes P∧Q. De P→Q y P sacas Q. Para obtener P→Q supón P y llega a Q."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Suponer con permiso",
+     "simple": "Abres una subprueba con una suposición y la cierras al terminar. Lo de dentro no se puede usar fuera.",
+     "lesson": "Suponer no es afirmar.",
+     "life": "Demuestra P→P: supón P, repite P, cierra."
+    },
+    {
+     "title": "Casos",
+     "simple": "De P∨Q llegas a R si R sale de P y también sale de Q.",
+     "lesson": "Hay que cubrir ambos caminos.",
+     "life": "«Vendrá en carro o en autobús. En los dos casos llega tarde. Llegará tarde.»"
+    },
+    {
+     "title": "Reducción al absurdo",
+     "simple": "Para obtener ¬P supón P y llega a una contradicción, escrita ⊥.",
+     "lesson": "Lo imposible desmiente la suposición.",
+     "life": "Úsalo en una coartada: si estuvo allí, tuvo que estar en dos sitios."
+    },
+    {
+     "title": "Estrategia",
+     "simple": "Mira la conectiva principal de la meta y trabaja hacia atrás; mira las premisas y trabaja hacia delante. Si te atascas, prueba con el absurdo.",
+     "lesson": "La meta indica el siguiente movimiento.",
+     "life": "Prueba P→Q, Q→R, por tanto P→R. Empieza suponiendo P.",
+     "crossRef": "Es trabajar hacia atrás, como enseña Pólya."
+    },
+    {
+     "title": "Reglas de atajo",
+     "simple": "Si P∨Q y ¬P, entonces Q. Si P→Q y ¬Q, entonces ¬P.",
+     "lesson": "Ahorran pasos ya demostrados.",
+     "life": "Resuelve un problema de descarte en tu trabajo nombrando la regla usada."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué regla lo permite?",
+     "text": "En cada línea."
+    },
+    {
+     "title": "La meta",
+     "text": "Me dice qué suponer."
+    }
+   ],
+   "keyTerms": [
+    "deduccion-natural",
+    "trabajar-hacia-atras",
+    "metodo-directo-e-indirecto",
+    "validez"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Nombres, predicados y cuantificadores",
+   "lede": "Aquí comienza la segunda parte. «Todo humano es mortal; Sócrates es humano; luego Sócrates es mortal» es válido y las letras sueltas no lo ven. Se añaden nombres, predicados, variables y los signos ∀ y ∃.",
+   "centralIdea": "Para razonar con «todos» y «algunos» hay que abrir la frase y mirar dentro.",
+   "simple": [
+    "Antes mirabas la caja cerrada. Ahora ves los juguetes."
+   ],
+   "rules": [
+    {
+     "label": "Signos",
+     "text": "∀x: para todo x. ∃x: existe al menos un x. H(x): x es humano."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dominio",
+     "simple": "Di de qué objetos hablas. «Todos llegaron» se refiere a los invitados y no al mundo.",
+     "lesson": "El dominio cambia la verdad.",
+     "life": "Añade a una norma «todos» de tu oficina la lista de quiénes son."
+    },
+    {
+     "title": "Todos los A son B",
+     "simple": "∀x(A(x)→B(x)). Con flecha. Si usas ∧, dirías que todo lo del dominio es A y B.",
+     "lesson": "Error muy frecuente.",
+     "life": "Traduce «todos los médicos firmaron» y explica por qué no afirma que todos sean médicos."
+    },
+    {
+     "title": "Algún A es B",
+     "simple": "∃x(A(x)∧B(x)). Con «y». Con flecha bastaría un objeto que no fuera A.",
+     "lesson": "Cada cuantificador tiene su pareja.",
+     "life": "Traduce «algún usuario se quejó»."
+    },
+    {
+     "title": "Ninguno, solo",
+     "simple": "«Ningún A es B»: ∀x(A(x)→¬B(x)). «Solo los A son B»: ∀x(B(x)→A(x)).",
+     "lesson": "«Solo» vuelve a girar la flecha.",
+     "life": "Traduce «solo el personal entra» y comprueba si dice que todo el personal entra."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Todos con flecha",
+     "text": "Algunos con «y»."
+    },
+    {
+     "title": "¿De quiénes hablas?",
+     "text": "Dominio."
+    }
+   ],
+   "keyTerms": [
+    "cuantificador",
+    "dominio-de-discurso",
+    "condicional-material"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Varios cuantificadores e identidad",
+   "lede": "Los predicados pueden relacionar dos cosas: Q(x,y), x quiere a y. Entonces importa quién va primero.",
+   "centralIdea": "El orden de los cuantificadores cambia lo que dices.",
+   "simple": [
+    "Cada niño tiene una madre. No hay una madre de todos los niños."
+   ],
+   "rules": [
+    {
+     "label": "Orden",
+     "text": "∀x∃y Q(x,y): cada quien quiere a alguien. ∃y∀x Q(x,y): hay alguien a quien todos quieren."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "De la fuerte a la débil",
+     "simple": "Si hay alguien querido por todos, cada quien quiere a alguien. Al revés no.",
+     "lesson": "El orden no se cambia gratis.",
+     "life": "Distingue «toda sala tiene un responsable» y «hay un responsable de todas las salas»."
+    },
+    {
+     "title": "Traducir por etapas",
+     "simple": "Escribe primero «para todo x, si x es paciente, entonces…» y después completa lo que falta.",
+     "lesson": "Una capa cada vez.",
+     "life": "Traduce así «todo paciente tiene un médico que lo conoce»."
+    },
+    {
+     "title": "Identidad",
+     "simple": "El signo = dice que son el mismo objeto. Permite «otro», «el único» y contar.",
+     "lesson": "Dos nombres pueden señalar a una persona.",
+     "life": "Expresa «alguien distinto de Ana firmó»: ∃x(F(x)∧¬x=a)."
+    },
+    {
+     "title": "Contar",
+     "simple": "Al menos dos: ∃x∃y(A(x)∧A(y)∧¬x=y). Exactamente uno: existe uno y cualquier otro que cumpla es el mismo.",
+     "lesson": "Sin la desigualdad podrías contar dos veces al mismo.",
+     "life": "Revisa una regla de «dos firmas»: ¿prohíbe que firme dos veces la misma persona?"
+    },
+    {
+     "title": "El tal",
+     "simple": "«El director firmó» afirma que hay uno, solo uno y que firmó. Si no hay, la frase falla de otra manera.",
+     "lesson": "«El» promete existencia y unicidad.",
+     "life": "Busca «el responsable» en un documento y comprueba que haya exactamente uno."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Mismo para todos?",
+     "text": "Mira el orden."
+    },
+    {
+     "title": "Distintos",
+     "text": "Escríbelo."
+    }
+   ],
+   "keyTerms": [
+    "cuantificador",
+    "dominio-de-discurso",
+    "interpretacion-logica"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Interpretaciones y contraejemplos",
+   "lede": "Una interpretación fija dominio, a quién nombra cada nombre y de quién es verdadero cada predicado. No importa el significado, solo a qué objetos se aplica.",
+   "centralIdea": "Para mostrar que algo no se sigue, inventa un mundo pequeño donde las premisas valgan y la conclusión no.",
+   "simple": [
+    "Con dos muñecos y tres etiquetas puedes probar casi cualquier regla."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Un mundo de dos",
+     "simple": "Dominio: 1 y 2. A vale para 1; B para 2. Entonces hay algún A y algún B, pero ningún A que sea B.",
+     "lesson": "De ∃xA(x) y ∃xB(x) no se sigue ∃x(A(x)∧B(x)).",
+     "life": "Haz el ejemplo con «hay médicos» y «hay pilotos»."
+    },
+    {
+     "title": "Verdad de «todos» en vacío",
+     "simple": "«Todos los unicornios son azules» es verdadera si no hay unicornios.",
+     "lesson": "No hay caso que la rompa.",
+     "life": "Cuidado con «todos los reclamos se resolvieron» si no hubo reclamos."
+    },
+    {
+     "title": "Una basta y ninguna basta",
+     "simple": "Un contraejemplo muestra que no se sigue. Para mostrar que sí, no sirve ninguna colección de ejemplos: hace falta una prueba o un razonamiento general.",
+     "lesson": "Hay infinitos mundos posibles.",
+     "life": "Antes de intentar demostrar algo, dedica cinco minutos a romperlo."
+    },
+    {
+     "title": "Relaciones",
+     "simple": "Pueden ser reflexivas, simétricas o transitivas. «Ser jefe de» no es simétrica; «ser más alto que» es transitiva.",
+     "lesson": "Conocer la propiedad autoriza el paso.",
+     "life": "Pregunta si «confiar en» es transitiva antes de aceptar una recomendación."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Dos muñecos",
+     "text": "Y prueba."
+    },
+    {
+     "title": "Sin casos",
+     "text": "«Todos» es verdad."
+    }
+   ],
+   "keyTerms": [
+    "interpretacion-logica",
+    "contraejemplo",
+    "validez",
+    "dominio-de-discurso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Probar con «todos» y «algunos»",
+   "lede": "Se añaden cuatro reglas. Dos son fáciles y dos llevan condición. La condición evita trampas que en español pasan inadvertidas.",
+   "centralIdea": "De «todos» puedes bajar a cualquiera; para subir a «todos» necesitas uno verdaderamente cualquiera.",
+   "simple": [
+    "Si todos los dulces son de menta, este también. Que este sea de menta no dice nada de los demás."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro reglas",
+     "text": "De ∀xA(x) sacas A(c). De A(c) obtienes ∃xA(x). De A(c), con c nuevo y sin supuestos, obtienes ∀xA(x). De ∃xA(x) usas un nombre nuevo como testigo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Bajar de todos",
+     "simple": "Elige el nombre que te convenga y tantas veces como quieras.",
+     "lesson": "No se gasta.",
+     "life": "Prueba lo de Sócrates: baja la regla a s, usa H(s) y obtén M(s)."
+    },
+    {
+     "title": "Subir a todos",
+     "simple": "El nombre debe ser arbitrario: no puede aparecer en ninguna suposición abierta.",
+     "lesson": "Un caso especial no autoriza la regla.",
+     "life": "Pregunta en una generalización: «¿usamos algo particular de este ejemplo?»."
+    },
+    {
+     "title": "Usar un «alguno»",
+     "simple": "Llámalo con un nombre nuevo, razona y no lo menciones en la conclusión.",
+     "lesson": "No sabes quién es.",
+     "life": "«Alguien abrió la puerta. Sea quien sea, tenía llave. Alguien tenía llave.»"
+    },
+    {
+     "title": "Prueba completa",
+     "simple": "Premisas: ∀x(A(x)→B(x)), ∃xA(x). Meta: ∃xB(x). Toma un testigo c con A(c). Baja la regla: A(c)→B(c). Obtén B(c). Sube: ∃xB(x). Cierra.",
+     "lesson": "Primero el testigo y después la regla general.",
+     "life": "Reescríbela con «todo empleado tiene carné» y «hay un empleado»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cualquiera",
+     "text": "De verdad cualquiera."
+    },
+    {
+     "title": "Testigo nuevo",
+     "text": "Sin apellido."
+    }
+   ],
+   "keyTerms": [
+    "deduccion-natural",
+    "cuantificador",
+    "argumento-deductivo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Negar e identificar",
+   "lede": "Negar cuantificadores bien es una de las habilidades más útiles del curso. Y la identidad tiene dos reglas: todo es igual a sí mismo y los iguales se pueden sustituir.",
+   "centralIdea": "No todos es «alguno no»; no hay ninguno es «todos no».",
+   "simple": [
+    "«No todos comieron» no es «nadie comió»."
+   ],
+   "rules": [
+    {
+     "label": "Conversión",
+     "text": "¬∀xA(x) equivale a ∃x¬A(x). ¬∃xA(x) equivale a ∀x¬A(x)."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Negar una regla",
+     "simple": "«Todo archivo tiene respaldo» se desmiente con un archivo sin respaldo, no con demostrar que ninguno tiene.",
+     "lesson": "Exageramos las negaciones al discutir.",
+     "life": "Escribe la negación exacta de tres afirmaciones con «siempre»."
+    },
+    {
+     "title": "Negar por capas",
+     "simple": "¬∀x∃yQ(x,y) pasa a ∃x∀y¬Q(x,y): hay alguien que no quiere a nadie.",
+     "lesson": "La negación entra cambiando cada signo.",
+     "life": "Niega «cada sala tiene un extintor»."
+    },
+    {
+     "title": "Sustituir iguales",
+     "simple": "Si a=b y vale F(a), vale F(b).",
+     "lesson": "Funciona al hablar de objetos y no de lo que alguien cree sobre ellos.",
+     "life": "«Ana cree que el director es amable» no dice qué cree de Luis, aunque Luis sea el director."
+    },
+    {
+     "title": "Combinar",
+     "simple": "Muchas pruebas mezclan todo: baja, usa la flecha, sube.",
+     "lesson": "El plan sigue siendo mirar la meta.",
+     "life": "Prueba: ningún A es B; c es B; luego c no es A."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Uno que no",
+     "text": "Eso niega «todos»."
+    },
+    {
+     "title": "Cambia y entra",
+     "text": "Signo a signo."
+    }
+   ],
+   "keyTerms": [
+    "cuantificador",
+    "deduccion-natural",
+    "contraejemplo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Dos caminos que coinciden y cómo usarlos",
+   "lede": "Las reglas son correctas: nunca prueban algo que no se siga. Y son completas: todo lo que se sigue se puede probar. Por eso puedes elegir la vía más fácil.",
+   "centralIdea": "Lo que se puede probar es exactamente lo que no tiene contraejemplo.",
+   "simple": [
+    "Buscar la salida o demostrar que no hay. Una de las dos termina bien."
+   ],
+   "rules": [
+    {
+     "label": "Elegir",
+     "text": "Para mostrar que sí se sigue, una prueba. Para mostrar que no, un contraejemplo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Alternar",
+     "simple": "Intenta probar; si te atascas, lo que falta suele sugerir el contraejemplo.",
+     "lesson": "El fracaso de una vía informa a la otra.",
+     "life": "Hazlo con «todos los A son B; algún B es C; luego algún A es C». Encontrarás un mundo que lo rompe."
+    },
+    {
+     "title": "No hay máquina para todo",
+     "simple": "En el lenguaje de enunciados la tabla siempre decide. Con cuantificadores no existe un procedimiento que siempre termine y conteste.",
+     "lesson": "Hace falta ingenio.",
+     "life": "Pon límite de tiempo y cambia de camino."
+    },
+    {
+     "title": "Leer un contrato",
+     "simple": "Haz clave, traduce, marca «solo si», «salvo» y «todos», y busca el caso que las partes no previeron.",
+     "lesson": "La lógica encuentra huecos y no decide lo justo.",
+     "life": "Toma una cláusula real y escribe la situación que la cumpliría de forma absurda."
+    },
+    {
+     "title": "Límite del formalismo",
+     "simple": "La mayoría de razonamientos cotidianos son probables y no necesarios.",
+     "lesson": "Un argumento no válido puede ser bueno.",
+     "life": "Antes de rechazar, pregunta si pretendía ser seguro o solo probable.",
+     "crossRef": "Se completa con The Art of Statistics."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Escribe reglas verificables",
+     "text": "Para cada norma de tu área da un caso que la cumple y otro que la rompe. Si no puedes, está mal escrita."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Prueba o mundo",
+     "text": "Una de dos."
+    },
+    {
+     "title": "Válido",
+     "text": "No es lo único bueno."
+    }
+   ],
+   "keyTerms": [
+    "deduccion-natural",
+    "interpretacion-logica",
+    "argumento-inductivo",
+    "validez"
+   ],
+   "exercises": []
+  }
+ ]
+}

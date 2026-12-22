@@ -1,0 +1,534 @@
+{
+ "slug": "drive",
+ "title": "Drive",
+ "titleEs": "La sorprendente verdad sobre qué nos motiva",
+ "author": "Daniel H. Pink",
+ "year": 2009,
+ "level": 10,
+ "order": 60,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Pink resume décadas de investigación sobre motivación. Premios y castigos sirven para tareas rutinarias; para el trabajo creativo importan más la autonomía, la maestría y el propósito.",
+ "whyItMatters": "Un incentivo mal puesto puede apagar justo lo que quería encender. Saber cuándo usarlo y cuándo quitarse del medio cambia cómo diriges, enseñas y te organizas.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Los sistemas operativos de la motivación",
+   "lede": "La primera versión era sobrevivir. La segunda, buscar premio y evitar castigo. La tercera reconoce el gusto por aprender, crear y servir.",
+   "centralIdea": "Una organización funciona sobre una idea de qué mueve a la gente; si la idea es vieja, falla.",
+   "simple": [
+    "Un teléfono nuevo con un programa viejo se traba."
+   ],
+   "rules": [
+    {
+     "label": "Tres versiones",
+     "text": "1.0 necesidad, 2.0 zanahoria y palo, 3.0 interés propio."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Hay un tercer impulso",
+     "simple": "Las personas resuelven acertijos y ayudan gratis porque la actividad satisface.",
+     "lesson": "No todo esfuerzo se compra.",
+     "life": "Escribe tres cosas que haces bien sin que nadie te pague y qué tienen en común."
+    },
+    {
+     "title": "Por qué la segunda versión se queda corta",
+     "simple": "Supone que el trabajo no gusta y que hay que empujar.",
+     "lesson": "En tareas que piden criterio, empujar estorba.",
+     "life": "Revisa una regla de tu área y pregunta qué supone sobre la gente."
+    },
+    {
+     "title": "Trabajo de receta y de búsqueda",
+     "simple": "Uno sigue pasos conocidos; el otro inventa la solución.",
+     "lesson": "El incentivo adecuado cambia según la tarea.",
+     "life": "Clasifica tus tareas de la semana en receta o búsqueda."
+    },
+    {
+     "title": "Pago justo primero",
+     "simple": "Si el sueldo se siente injusto o no alcanza, solo se piensa en eso.",
+     "lesson": "Paga lo suficiente para que el dinero deje de ser el tema.",
+     "life": "Antes de hablar de propósito, revisa si los sueldos son parecidos a los de puestos comparables.",
+     "crossRef": "La justicia en el pago aparece en la aversión a la desigualdad."
+    },
+    {
+     "title": "Motivos mezclados",
+     "simple": "Casi nadie trabaja por una sola razón. El error es diseñar todo como si solo contara la más fácil de medir.",
+     "lesson": "Pregunta antes de suponer.",
+     "life": "Pide a tres personas que ordenen dinero, aprendizaje, libertad, compañeros y utilidad según lo que más les pesa hoy."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Receta o búsqueda?",
+     "text": "Decide el estímulo."
+    },
+    {
+     "title": "Justo primero",
+     "text": "Después, lo demás."
+    }
+   ],
+   "keyTerms": [
+    "motivacion-intrinseca",
+    "motivacion-extrinseca",
+    "aversion-a-la-desigualdad",
+    "homo-economicus"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Por qué premios y castigos fallan",
+   "lede": "El premio condicionado estrecha la mirada. Ayuda a correr en línea recta y estorba cuando la salida está a un lado.",
+   "centralIdea": "«Si haces esto, te doy aquello» puede quitar interés, creatividad y honestidad.",
+   "simple": [
+    "Págale a un niño por dibujar y un día preguntará cuánto por este dibujo."
+   ],
+   "rules": [
+    {
+     "label": "Siete daños",
+     "text": "Apagan el interés, bajan el rendimiento, frenan la creatividad, desplazan la buena conducta, invitan a la trampa, crean dependencia y acortan la vista."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Convertir juego en trabajo",
+     "simple": "Al poner precio a algo que gustaba, el gusto se debilita.",
+     "lesson": "El problema es la condición, no el regalo.",
+     "life": "No ofrezcas pago por cada libro que lea tu hijo; conversa con él sobre el libro."
+    },
+    {
+     "title": "Mirada estrecha",
+     "simple": "Con mucho en juego la mente busca la vía conocida.",
+     "lesson": "Para problemas nuevos conviene calma.",
+     "life": "No pongas un bono grande sobre una tarea de invención; asegura tiempo y libertad."
+    },
+    {
+     "title": "Desplazar lo moral",
+     "simple": "Una multa puede volverse un precio: «pago y llego tarde».",
+     "lesson": "El dinero cambia el significado del acto.",
+     "life": "Antes de multar una conducta, pregunta si la gente la hacía por respeto y qué pasará con ese respeto."
+    },
+    {
+     "title": "Trampa y corto plazo",
+     "simple": "Cuando solo cuenta la cifra, aparece quien la fabrica.",
+     "lesson": "Toda meta con premio alto necesita contrapeso.",
+     "life": "Junto a tu indicador principal añade otro que muestre el daño posible.",
+     "crossRef": "Son los indicadores en pares de High Output Management."
+    },
+    {
+     "title": "Subir la dosis",
+     "simple": "Un premio prometido se vuelve esperado y luego insuficiente. Para lograr lo mismo hace falta más.",
+     "lesson": "Lo que empezó como estímulo termina como derecho.",
+     "life": "Antes de crear un bono imagina el día en que tengas que retirarlo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Si… entonces",
+     "text": "Cuidado."
+    },
+    {
+     "title": "La multa",
+     "text": "Puede volverse tarifa."
+    }
+   ],
+   "keyTerms": [
+    "efecto-de-sobrejustificacion",
+    "incentivo-lineal",
+    "incentivos",
+    "indicadores-en-pares"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Cuándo sí funcionan los premios",
+   "lede": "No se trata de eliminar recompensas. Se trata de no usarlas como control donde la gente ya tiene interés.",
+   "centralIdea": "Para tareas rutinarias ayudan; para las creativas, mejor un reconocimiento inesperado y posterior.",
+   "simple": [
+    "El postre sorpresa alegra. El postre como soborno negocia."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Rutina honesta",
+     "simple": "Si la tarea es aburrida, dilo, explica por qué hace falta y deja libertad en la forma.",
+     "lesson": "La verdad respeta más que el disfraz.",
+     "life": "«Etiquetar esto es tedioso y sin ello no podemos avisar a los pacientes. Organícenlo como prefieran»."
+    },
+    {
+     "title": "Ahora que…",
+     "simple": "Un premio después de terminar y sin haberlo prometido no controla.",
+     "lesson": "Pero si se repite siempre, se vuelve esperado.",
+     "life": "Al cerrar un proyecto difícil, invita a comer sin haberlo anunciado."
+    },
+    {
+     "title": "Información antes que premio",
+     "simple": "Decir qué estuvo bien y por qué alimenta la maestría.",
+     "lesson": "El comentario útil dura más que el objeto.",
+     "life": "Cambia «¡genial!» por «la comparación de costos hizo fácil decidir»."
+    },
+    {
+     "title": "Prueba de tres preguntas",
+     "simple": "¿Es rutina? ¿Puedo añadir reto, sentido o autonomía? ¿Puedo explicar para qué?",
+     "lesson": "Responde antes de diseñar un incentivo.",
+     "life": "Aplícalo al próximo bono que propongan."
+    },
+    {
+     "title": "Información, no control",
+     "simple": "La misma felicitación puede decir «lo lograste así» o «haz lo que quiero». La primera anima y la segunda aprieta.",
+     "lesson": "El tono decide.",
+     "life": "Escribe tu próximo elogio con el hecho y su efecto, sin pedir nada a continuación."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Sorpresa después",
+     "text": "No soborno antes."
+    },
+    {
+     "title": "Di que aburre",
+     "text": "Y para qué sirve."
+    }
+   ],
+   "keyTerms": [
+    "retroalimentacion",
+    "motivacion-extrinseca",
+    "incentivos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Dos tipos de conducta",
+   "lede": "Pink los llama tipo X y tipo I. Todos mezclamos ambos. A la larga, quienes trabajan por interés suelen sostener mejor el esfuerzo.",
+   "centralIdea": "Unos trabajan sobre todo por lo externo y otros por la actividad misma; lo segundo se aprende.",
+   "simple": [
+    "Correr porque te miran cansa. Correr porque te gusta te lleva lejos."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Nadie es puro",
+     "simple": "El tipo I también quiere buen pago y reconocimiento.",
+     "lesson": "La diferencia está en qué dirige.",
+     "life": "Pregúntate si seguirías con tu proyecto en caso de que nadie lo aplaudiera un mes."
+    },
+    {
+     "title": "Se hace, no se nace",
+     "simple": "El entorno enseña a depender del premio o del interés.",
+     "lesson": "Cambiar condiciones cambia conductas.",
+     "life": "Recuerda un trabajo en que hacías solo lo mínimo y otro en que dabas todo. ¿Qué cambiaba alrededor?"
+    },
+    {
+     "title": "Energía que se renueva",
+     "simple": "El interés propio recarga; la presión gasta.",
+     "lesson": "Míralo al terminar el día.",
+     "life": "Anota durante una semana qué tareas te dejan con más energía."
+    },
+    {
+     "title": "Cuidado con la etiqueta",
+     "simple": "Decir «este es X» puede ser excusa del jefe.",
+     "lesson": "Revisa el sistema primero.",
+     "life": "Antes de juzgar a alguien desmotivado, pregunta qué decisión real puede tomar en su trabajo."
+    },
+    {
+     "title": "Volver a encender",
+     "simple": "Un interés apagado puede regresar cuando se recupera elección y se quita vigilancia. Tarda.",
+     "lesson": "No esperes entusiasmo en una semana.",
+     "life": "Devuelve una decisión pequeña a alguien desanimado y mantenla un mes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Sin aplauso?",
+     "text": "¿Seguirías?"
+    },
+    {
+     "title": "Mira el entorno",
+     "text": "Antes que a la persona."
+    }
+   ],
+   "keyTerms": [
+    "motivacion-intrinseca",
+    "mentalidad-de-crecimiento",
+    "principal-agente"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Autonomía",
+   "lede": "Hay autonomía sobre la tarea, el tiempo, la técnica y el equipo. No es hacer lo que sea: es elegir dentro de un resultado acordado.",
+   "centralIdea": "Queremos dirigir nuestra vida; controlar consigue obediencia, no compromiso.",
+   "simple": [
+    "Dime a qué fiesta vamos y déjame elegir los zapatos."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro palancas",
+     "text": "Qué hago, cuándo, cómo y con quién."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Tarea",
+     "simple": "Un tiempo para trabajar en lo que cada uno crea importante descubre ideas.",
+     "lesson": "Empieza pequeño y pide compartir resultados.",
+     "life": "Reserva una tarde al mes para mejorar algo elegido libremente. Al día siguiente muestren qué salió."
+    },
+    {
+     "title": "Tiempo",
+     "simple": "Contar horas premia presencia.",
+     "lesson": "En trabajo de criterio importa lo terminado.",
+     "life": "Prueba un mes en que el equipo acuerde resultados y horarios, respetando la atención a otros."
+    },
+    {
+     "title": "Técnica",
+     "simple": "Quien conoce el trabajo suele encontrar mejor forma.",
+     "lesson": "Fija calidad y límites, no cada paso.",
+     "life": "Entrega el resultado esperado de una tarea y no expliques el método salvo que lo pidan."
+    },
+    {
+     "title": "Equipo",
+     "simple": "Elegir con quién trabajar aumenta compromiso.",
+     "lesson": "Si no puedes darlo todo, da una parte.",
+     "life": "Deja que un grupo participe en la selección de su nuevo compañero."
+    },
+    {
+     "title": "Autonomía con cuentas",
+     "simple": "Libertad y responsabilidad se refuerzan.",
+     "lesson": "Sin claridad, la libertad asusta.",
+     "life": "Acuerda qué se revisará, cuándo y con qué medida.",
+     "crossRef": "Turn the Ship Around explica cómo entregar control por escalones."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Qué, cuándo, cómo, con quién",
+     "text": "Suelta una."
+    },
+    {
+     "title": "Libre y responsable",
+     "text": "Las dos."
+    }
+   ],
+   "keyTerms": [
+    "autonomia-maestria-proposito",
+    "delegacion",
+    "lider-lider",
+    "rendicion-de-cuentas"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Maestría",
+   "lede": "La maestría es una forma de pensar, duele y nunca se completa. El reto justo produce flujo: ni tan fácil que aburra ni tan difícil que asuste.",
+   "centralIdea": "Mejorar en algo que importa es uno de los mayores gustos del trabajo.",
+   "simple": [
+    "El videojuego engancha porque el siguiente nivel cuesta un poco más."
+   ],
+   "rules": [
+    {
+     "label": "Tres leyes",
+     "text": "Es mentalidad, es esfuerzo y es una línea a la que te acercas sin tocarla."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Mentalidad",
+     "simple": "Si crees que la capacidad crece, el error informa. Si crees que es fija, el error te define.",
+     "lesson": "La creencia decide si practicas.",
+     "life": "Cambia «no sirvo para esto» por «todavía no sé la parte de…»."
+    },
+    {
+     "title": "Esfuerzo sostenido",
+     "simple": "La práctica buena no siempre divierte.",
+     "lesson": "El interés da el motivo y la disciplina llena los días grises.",
+     "life": "Dedica veinte minutos diarios a tu parte más débil durante un mes.",
+     "crossRef": "Se detalla en Peak."
+    },
+    {
+     "title": "Tareas a tu medida",
+     "simple": "Demasiado difícil angustia y demasiado fácil duerme.",
+     "lesson": "Ajusta uno de los dos lados.",
+     "life": "Pregunta a cada persona si su semana estuvo aburrida, justa o abrumadora y cambia algo."
+    },
+    {
+     "title": "Nunca se llega",
+     "simple": "La distancia que queda puede frustrar o atraer.",
+     "lesson": "Disfruta acercarte.",
+     "life": "Guarda trabajos viejos y compáralos cada seis meses."
+    },
+    {
+     "title": "Práctica con respuesta",
+     "simple": "Pink recoge la idea de Ericsson: repetir, medir, corregir y trabajar lo que cuesta.",
+     "lesson": "El gusto llega con el avance visible.",
+     "life": "Crea con cada persona una señal mensual de progreso que ella misma pueda revisar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Todavía no",
+     "text": "Dos palabras útiles."
+    },
+    {
+     "title": "Un poco más difícil",
+     "text": "Ese es el sitio."
+    }
+   ],
+   "keyTerms": [
+    "estado-de-flujo",
+    "mentalidad-de-crecimiento",
+    "dificultad-deseable",
+    "autonomia-maestria-proposito"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Propósito",
+   "lede": "Se nota en las metas, en las palabras y en las reglas. Un propósito escrito que contradice las decisiones produce cinismo.",
+   "centralIdea": "La autonomía y la maestría llegan más lejos cuando sirven a algo mayor que uno.",
+   "simple": [
+    "Uno pone ladrillos. Otro levanta una escuela."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Metas",
+     "simple": "Ganar dinero sostiene el servicio; también puede ser consecuencia de él.",
+     "lesson": "Decide qué va primero cuando choquen.",
+     "life": "Escribe la última vez que tu organización renunció a algo por su propósito. Si no la encuentras, hay trabajo."
+    },
+    {
+     "title": "Palabras",
+     "simple": "«Ellos» o «nosotros» revela pertenencia.",
+     "lesson": "Escucha los pronombres.",
+     "life": "Durante una semana cuenta cómo habla tu equipo de la empresa."
+    },
+    {
+     "title": "Reglas",
+     "simple": "Dejar que la gente dedique parte de recursos o tiempo a una causa hace creíble el discurso.",
+     "lesson": "El propósito necesita presupuesto.",
+     "life": "Permitan que el equipo elija una mejora para la comunidad y dale horas reales."
+    },
+    {
+     "title": "Ver el efecto",
+     "simple": "Conocer a quien se beneficia de tu trabajo da energía.",
+     "lesson": "Acerca al usuario.",
+     "life": "Invita a un paciente o cliente a contar qué cambió gracias al servicio, con su permiso y sin exponerlo."
+    },
+    {
+     "title": "Riesgo de abuso",
+     "simple": "Pedir sacrificios «por la misión» para no pagar es explotación.",
+     "lesson": "El propósito complementa el trato justo.",
+     "life": "Revisa si a los más comprometidos les cae siempre el trabajo extra."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿A quién ayuda?",
+     "text": "Ve a verlo."
+    },
+    {
+     "title": "Propósito",
+     "text": "No excusa para pagar mal."
+    }
+   ],
+   "keyTerms": [
+    "autonomia-maestria-proposito",
+    "entorno-de-alto-proposito",
+    "metas-comunes",
+    "norma-de-lealtad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Usarlo en tu vida y en tu equipo",
+   "lede": "Una frase que te guíe, un registro de avance y pequeños espacios de decisión hacen más que una charla motivadora.",
+   "centralIdea": "Diseña condiciones, no discursos.",
+   "simple": [
+    "No le grites a la planta. Dale luz."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tu frase",
+     "simple": "Resume en una oración cómo quieres ser recordado. Cada noche pregunta si hoy fuiste un poco mejor.",
+     "lesson": "Una pregunta corta orienta.",
+     "life": "Escríbela esta noche y ponla donde la veas al acostarte."
+    },
+    {
+     "title": "Mide tu flujo",
+     "simple": "Alarmas al azar muestran cuándo te concentras.",
+     "lesson": "Los datos vencen la impresión.",
+     "life": "Durante cinco días, a cinco horas distintas, anota qué hacías y cómo te sentías. Protege lo que se repite."
+    },
+    {
+     "title": "Auditoría de autonomía",
+     "simple": "Pregunta al equipo, sin nombres, cuánta libertad siente sobre tarea, tiempo, técnica y compañeros. Compara con tu respuesta.",
+     "lesson": "La diferencia suele sorprender.",
+     "life": "Elige el punto más bajo y cambia una regla."
+    },
+    {
+     "title": "Evaluación propia",
+     "simple": "Escribe tus metas de aprendizaje y revísate cada mes.",
+     "lesson": "La revisión anual llega tarde.",
+     "life": "Reserva treinta minutos el último viernes con tres preguntas: qué mejoré, qué me estorbó y qué intentaré."
+    },
+    {
+     "title": "En casa y en la escuela",
+     "simple": "Tareas con sentido, algo de elección y elogio al proceso.",
+     "lesson": "Separa la ayuda doméstica de la mesada para que no se vuelva negocio.",
+     "life": "Elogia la estrategia: «probaste otro camino cuando el primero falló»."
+    },
+    {
+     "title": "Leer la evidencia",
+     "simple": "Los experimentos muestran efectos en condiciones concretas; no prueban que todo incentivo dañe.",
+     "lesson": "Prueba en tu caso.",
+     "life": "Compara dos meses con dos formas de reconocimiento y pregunta por ánimo y calidad."
+    },
+    {
+     "title": "Empieza con quien quiere",
+     "simple": "La autonomía impuesta de golpe asusta a quien siempre recibió órdenes.",
+     "lesson": "Da apoyo junto a la libertad.",
+     "life": "Ofrece tres niveles de elección y deja que cada uno escoja con cuál comenzar."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Empieza por quitar",
+     "text": "Antes de añadir un incentivo, elimina una aprobación, un informe o una prisa que estorbe."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Mejor que ayer?",
+     "text": "Cada noche."
+    },
+    {
+     "title": "Quita un estorbo",
+     "text": "Motiva más que un premio."
+    }
+   ],
+   "keyTerms": [
+    "autonomia-maestria-proposito",
+    "registro-de-tiempo",
+    "retroalimentacion",
+    "mentalidad-de-crecimiento"
+   ],
+   "exercises": []
+  }
+ ]
+}

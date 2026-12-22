@@ -1,0 +1,525 @@
+{
+ "slug": "pre-suasion",
+ "title": "Pre-Suasion",
+ "titleEs": "Pre-suasión",
+ "author": "Robert B. Cialdini",
+ "year": 2016,
+ "level": 4,
+ "order": 45,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "El momento anterior al mensaje decide buena parte de su efecto. Lo que la persona tiene en la mente justo antes cambia lo que considera importante. El libro explica cómo dirigir esa atención y dónde están los límites éticos.",
+ "whyItMatters": "Influence enseña qué principios mueven a decir que sí. Este libro enseña cuándo y cómo preparar el terreno, y te protege cuando otros lo preparan para ti.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Antes del mensaje",
+   "lede": "No hace falta cambiar lo que alguien cree. A menudo basta con llevar su atención a la parte de sus propios valores que encaja con tu propuesta.",
+   "centralIdea": "Persuadir mejor empieza por lo que haces un momento antes de pedir.",
+   "simple": [
+    "El agricultor prepara la tierra antes de sembrar. La semilla es la misma."
+   ],
+   "rules": [
+    {
+     "label": "La pregunta previa",
+     "text": "Antes de pensar qué dirás, decide en qué debería estar pensando la persona al escucharte."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Preparar, no empujar",
+     "simple": "Una apertura adecuada hace que el mensaje llegue a alguien ya dispuesto a considerarlo.",
+     "lesson": "Dedica tiempo al minuto anterior.",
+     "life": "Antes de presentar un cambio, empieza por el problema que tu equipo ya reconoce.",
+     "crossRef": "Completa los principios de Influence."
+    },
+    {
+     "title": "Preguntas que orientan",
+     "simple": "Preguntar por un rasgo hace que la persona busque en su memoria pruebas de que lo tiene. Si preguntas si es servicial, recordará cuando ayudó.",
+     "lesson": "Toda pregunta dirige la mirada.",
+     "life": "Antes de pedir ideas arriesgadas, pregunta: «¿Cuándo probaron algo nuevo que salió bien?»."
+    },
+    {
+     "title": "La pregunta de un solo lado",
+     "simple": "Preguntar solo si algo va mal hace encontrar fallos; preguntar solo si va bien, aciertos.",
+     "lesson": "Desconfía de la encuesta que mira a un lado.",
+     "life": "Cuando te pregunten «¿qué tan insatisfecho estás?», cambia la pregunta: «¿Qué tan satisfecho o insatisfecho?».",
+     "crossRef": "Es el sesgo de confirmación provocado desde fuera."
+    },
+    {
+     "title": "Primero el terreno común",
+     "simple": "Nombrar algo que ambos aceptan pone la conversación en acuerdo antes de llegar a lo que divide. No cambia tu propuesta: cambia desde dónde se escucha.",
+     "lesson": "La primera frase decide el tono de las demás.",
+     "life": "Abre tu próxima reunión difícil con un hecho que nadie discuta y una meta compartida."
+    },
+    {
+     "title": "Desactivar la objeción mayor",
+     "simple": "Si hay una duda que todos tienen, dejarla para el final hace que nadie escuche lo anterior. Dicha pronto y con calma, pierde fuerza.",
+     "lesson": "Lo que se calla ocupa la atención.",
+     "life": "Escribe la objeción más probable y contéstala en tus primeros dos minutos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Primero la atención",
+     "text": "Después el mensaje."
+    },
+    {
+     "title": "¿En qué piensa ahora?",
+     "text": "Empieza por ahí."
+    }
+   ],
+   "keyTerms": [
+    "momento-privilegiado",
+    "apertura",
+    "priming",
+    "sesgo-de-confirmacion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Lo que miras parece importante",
+   "lede": "La atención funciona como un foco. Lo iluminado parece grande y lo demás desaparece.",
+   "centralIdea": "Damos más valor a lo que tenemos delante, aunque esté ahí por casualidad.",
+   "simple": [
+    "Una mancha en la camisa ocupa todo el espejo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Agenda y no opinión",
+     "simple": "Los medios influyen menos en qué pensamos que en sobre qué pensamos. Lo repetido parece prioritario.",
+     "lesson": "Pregunta por qué estás mirando esto.",
+     "life": "Haz tu lista de tres prioridades antes de abrir el correo o las noticias."
+    },
+    {
+     "title": "Una sola opción enfocada",
+     "simple": "Evaluar una alternativa sin compararla la hace parecer mejor de lo que es.",
+     "lesson": "Compara siempre.",
+     "life": "Antes de aprobar a un proveedor, mira dos más con los mismos criterios.",
+     "crossRef": "Es la base de ampliar opciones en Decisive."
+    },
+    {
+     "title": "Lo que se ve parece la causa",
+     "simple": "Atribuimos los resultados a quien ocupa el centro de la escena, aunque otros factores pesen más.",
+     "lesson": "Mira fuera del foco.",
+     "life": "Tras un éxito o un fallo, enumera tres causas que no sean la persona más visible.",
+     "crossRef": "Es la heurística de disponibilidad."
+    },
+    {
+     "title": "Compara para corregir",
+     "simple": "La forma sencilla de quitar peso a lo que está delante es poner al lado otra opción y lo que piensas dejar de hacer.",
+     "lesson": "Una alternativa visible devuelve la proporción.",
+     "life": "Antes de aprobar algo, dedica cinco minutos a la mejor alternativa que no está sobre la mesa."
+    },
+    {
+     "title": "Repetido no es prioritario",
+     "simple": "Una noticia que aparece diez veces en un día parece más grave que otra con más víctimas y una sola mención.",
+     "lesson": "Mide por consecuencias y no por presencia.",
+     "life": "Haz tu lista de cinco problemas por daño real y compárala con lo que más mencionó tu equipo esta semana."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Cuida el primer punto",
+     "text": "El tema que pones primero en la reunión parecerá el más importante. Elígelo a propósito."
+    }
+   ],
+   "morals": [
+    {
+     "title": "Visible no es importante",
+     "text": "Solo es visible."
+    },
+    {
+     "title": "Compara dos",
+     "text": "Siempre."
+    }
+   ],
+   "keyTerms": [
+    "importancia-por-atencion",
+    "heuristica-de-disponibilidad",
+    "ilusion-de-concentracion",
+    "poder-de-agenda"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Captar y mantener la atención",
+   "lede": "Captar es fácil; conservar es difícil. Cada recurso funciona solo si guarda relación con el mensaje.",
+   "centralIdea": "Atrae lo que se relaciona con la supervivencia, el cambio y uno mismo; retiene lo que queda sin resolver.",
+   "simple": [
+    "Un grito hace girar la cabeza. Una buena pregunta la mantiene girada."
+   ],
+   "rules": [
+    {
+     "label": "Tres imanes",
+     "text": "Lo que se refiere a mí, lo que aún no termina y lo que encierra un misterio."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Hablar de la persona",
+     "simple": "La información que nos nombra o nos afecta recibe más atención.",
+     "lesson": "Sustituye «nuestros usuarios» por «tú».",
+     "life": "En tu próximo correo, escribe la primera frase sobre lo que gana quien lo lee."
+    },
+    {
+     "title": "Lo inacabado",
+     "simple": "Una tarea interrumpida sigue activa en la mente hasta cerrarse.",
+     "lesson": "Deja un hilo útil.",
+     "life": "Termina tu sesión de trabajo a mitad de una idea clara; mañana retomarla costará menos."
+    },
+    {
+     "title": "El misterio bien usado",
+     "simple": "Plantear un enigma y resolverlo con la explicación hace que el público quiera el argumento.",
+     "lesson": "Primero la pregunta, luego la respuesta.",
+     "life": "Abre tu presentación con un dato que no encaja y promete explicarlo.",
+     "crossRef": "Es la brecha de curiosidad de Made to Stick."
+    },
+    {
+     "title": "Cuidado con el ruido",
+     "simple": "Los recursos llamativos sin relación con la idea distraen de ella.",
+     "lesson": "Todo lo que brille debe apuntar al mensaje.",
+     "life": "Quita de tus diapositivas cada imagen que no ayude a entender."
+    },
+    {
+     "title": "El cambio despierta",
+     "simple": "Un corte, una pausa o una imagen nueva recupera la mirada. Si todo cambia todo el tiempo, deja de funcionar.",
+     "lesson": "Reserva el contraste para lo esencial.",
+     "life": "En tu presentación coloca un único cambio fuerte, justo antes de la idea que quieres que recuerden."
+    },
+    {
+     "title": "Peligro con salida",
+     "simple": "Un mensaje de amenaza atrae y también hace apartar la vista. Funciona mejor si enseguida ofrece un paso claro y posible.",
+     "lesson": "Miedo sin camino produce negación.",
+     "life": "Junto a cada advertencia de seguridad escribe la acción exacta, el lugar y cuánto tarda."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tú, pendiente, misterio",
+     "text": "Tres imanes."
+    },
+    {
+     "title": "Que apunte al mensaje",
+     "text": "O distrae."
+    }
+   ],
+   "keyTerms": [
+    "brecha-de-curiosidad",
+    "apertura"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "La mente trabaja por asociaciones",
+   "lede": "Pensar es conectar. Quien elige las conexiones prepara el juicio.",
+   "centralIdea": "Las palabras, imágenes y lugares activan ideas vecinas, y esas ideas influyen en lo que hacemos después.",
+   "simple": [
+    "Dices «limón» y se te hace agua la boca. Nadie te dio un limón."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Las palabras eligen el marco",
+     "simple": "Llamar batalla o viaje a un problema sugiere conductas distintas.",
+     "lesson": "Escoge la metáfora con cuidado.",
+     "life": "Si tu equipo habla de «sobrevivir» al proyecto, prueba «construir» y mira qué ideas aparecen.",
+     "crossRef": "Es el efecto de encuadre."
+    },
+    {
+     "title": "Lo fácil parece cierto",
+     "simple": "Un texto claro, con nombres sencillos y ritmo, se procesa mejor y resulta más creíble.",
+     "lesson": "La claridad persuade.",
+     "life": "Reescribe una propuesta con frases más cortas antes de añadir argumentos."
+    },
+    {
+     "title": "Evidencia con cautela",
+     "simple": "Varios estudios sobre estímulos muy sutiles no se han repetido bien. El efecto suele ser pequeño y depende del contexto.",
+     "lesson": "Usa la idea, no esperes magia.",
+     "life": "Prueba dos versiones de un mensaje y mide, en vez de confiar en un truco."
+    },
+    {
+     "title": "El primer vínculo dura",
+     "simple": "Lo que se junta con una idea la tiñe después, aunque la unión sea casual. Por eso importa con quién, dónde y con qué palabras se presenta algo.",
+     "lesson": "Elige las compañías de tu mensaje.",
+     "life": "Revisa en qué momento del día anuncias los cambios. Si siempre llega tras una mala noticia, muévelo."
+    },
+    {
+     "title": "Metáforas que resuelven",
+     "simple": "Hablar de una enfermedad invita a buscar causas y prevenir; hablar de una bestia invita a cazar. La imagen ya trae media solución.",
+     "lesson": "Escoge la metáfora según la conducta que ayuda.",
+     "life": "Cambia la imagen que tu equipo usa para su mayor problema y observa qué ideas nuevas aparecen."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "La palabra abre un cajón",
+     "text": "Elige cuál."
+    },
+    {
+     "title": "Claro convence",
+     "text": "Más que adornado."
+    }
+   ],
+   "keyTerms": [
+    "priming",
+    "efecto-de-encuadre",
+    "facilidad-cognitiva"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Lugares y entornos que persuaden",
+   "lede": "Las señales del lugar activan metas. Lo que cuelga en la pared también habla.",
+   "centralIdea": "Tu entorno te prepara todo el día; puedes diseñarlo para lo que quieres hacer.",
+   "simple": [
+    "En una biblioteca bajas la voz sin que nadie te lo pida."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Rodéate del destinatario",
+     "simple": "Ver señales de las personas a quienes escribes te ayuda a escribir para ellas.",
+     "lesson": "Trae al público a la habitación.",
+     "life": "Pon delante el nombre y la pregunta de un usuario real mientras redactas la guía."
+    },
+    {
+     "title": "Prepararte a ti mismo",
+     "simple": "Antes de una prueba, recordar tus logros y las razones de tu preparación reduce la amenaza.",
+     "lesson": "Elige tu última imagen antes de actuar.",
+     "life": "Diez minutos antes de una reunión difícil, lee tres cosas que hiciste bien en situaciones parecidas."
+    },
+    {
+     "title": "Planes si-entonces",
+     "simple": "Decidir «cuando ocurra esto, haré aquello» deja lista la respuesta.",
+     "lesson": "Prepara tu propio momento.",
+     "life": "«Cuando termine el almuerzo, llamaré al cliente antes de abrir el correo».",
+     "crossRef": "Es la intención de implementación de Atomic Habits."
+    },
+    {
+     "title": "Quitar señales contrarias",
+     "simple": "Tan útil como añadir recordatorios es retirar lo que empuja al otro lado: el dulce a la vista, el correo abierto, la silla frente al televisor.",
+     "lesson": "El entorno también se limpia.",
+     "life": "Elimina hoy de tu escritorio dos cosas que te lleven a lo que quieres evitar."
+    },
+    {
+     "title": "Ánimo elegido",
+     "simple": "Puedes orientar tu atención hacia lo que va bien sin negar lo demás. Muchas personas mayores lo hacen y se sienten mejor.",
+     "lesson": "La mirada es un hábito.",
+     "life": "Al cerrar la jornada escribe tres cosas que funcionaron y por qué."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Diseña la pared",
+     "text": "También habla."
+    },
+    {
+     "title": "Cuando X, haré Y",
+     "text": "Ya está decidido."
+    }
+   ],
+   "keyTerms": [
+    "intencion-de-implementacion",
+    "amenaza-del-estereotipo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Los principios, a su tiempo",
+   "lede": "Cada etapa de una relación pide algo distinto: primero vínculo, luego seguridad y al final acción.",
+   "centralIdea": "Los seis principios de influencia funcionan mejor si se recuerdan antes de pedir y en la etapa que corresponde.",
+   "simple": [
+    "No pides matrimonio al decir hola."
+   ],
+   "rules": [
+    {
+     "label": "Tres etapas",
+     "text": "Para acercarte, reciprocidad y simpatía. Para reducir la duda, prueba social y autoridad. Para mover a actuar, coherencia y escasez."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dar primero",
+     "simple": "Lo que se entrega antes, con sentido, inesperado y a medida, despierta reciprocidad.",
+     "lesson": "Da valor real sin cobrarlo al instante.",
+     "life": "Antes de pedir apoyo a otra área, resuelve algo pequeño que les moleste."
+    },
+    {
+     "title": "Credibilidad al admitir un límite",
+     "simple": "Reconocer pronto una debilidad y enlazarla con una fortaleza aumenta la confianza en lo que sigue.",
+     "lesson": "La honestidad temprana paga.",
+     "life": "Di: «Cuesta más al principio, y por eso reduce las fallas después»."
+    },
+    {
+     "title": "Motivos correctos",
+     "simple": "Recordar compromisos o mostrar que muchos ya actúan sirve cuando es cierto.",
+     "lesson": "Usa solo pruebas verdaderas.",
+     "life": "Muestra cuántos equipos ya usan el nuevo proceso, con el número real."
+    },
+    {
+     "title": "El orden de la relación",
+     "simple": "Al comienzo hace falta conexión; luego, bajar la incertidumbre; al final, mover a la acción. Cada etapa pide un principio distinto.",
+     "lesson": "Usar escasez con un desconocido suena a presión.",
+     "life": "Di en qué etapa estás con esa persona: ¿me conoce, me cree o solo le falta decidir?"
+    },
+    {
+     "title": "Escasez verdadera",
+     "simple": "Lo limitado llama porque tememos perderlo. Si el límite es inventado, la próxima vez nadie creerá.",
+     "lesson": "Solo se anuncia lo que es cierto.",
+     "life": "Revisa tus «últimos cupos» y borra los que no puedas demostrar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Vínculo, seguridad, acción",
+     "text": "En ese orden."
+    },
+    {
+     "title": "Admite pronto",
+     "text": "Y te creerán después."
+    }
+   ],
+   "keyTerms": [
+    "reciprocidad",
+    "simpatia",
+    "prueba-social",
+    "autoridad",
+    "consistencia",
+    "escasez"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Unidad: ser de los nuestros",
+   "lede": "Se crea por origen común o por actuar juntos. Es el más potente y por eso el más peligroso.",
+   "centralIdea": "El séptimo principio no es parecerse, sino compartir identidad: «es uno de nosotros».",
+   "simple": [
+    "Por un vecino haces un favor. Por un hermano, no preguntas."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ser juntos",
+     "simple": "Familia, lugar o historia compartida generan apoyo casi automático.",
+     "lesson": "Busca la pertenencia verdadera.",
+     "life": "En un conflicto entre áreas, nombra primero la meta que solo pueden lograr juntas."
+    },
+    {
+     "title": "Actuar juntos",
+     "simple": "Cantar, moverse o crear a la vez une. Colaborar en un producto aumenta el aprecio por él y por el otro.",
+     "lesson": "Haz a la gente coautora.",
+     "life": "Lleva un borrador y pide mejoras, no una aprobación."
+    },
+    {
+     "title": "Pedir consejo",
+     "simple": "Pedir consejo pone a la otra persona a tu lado; pedir opinión la pone enfrente a juzgar.",
+     "lesson": "Elige la palabra.",
+     "life": "Cambia «¿qué opinas?» por «¿qué consejo me darías?», y solo si lo vas a considerar."
+    },
+    {
+     "title": "El lado oscuro",
+     "simple": "La misma unidad puede tapar abusos y excluir.",
+     "lesson": "Exige lo mismo a los tuyos.",
+     "life": "Ante la falta de un cercano, pregúntate qué dirías si fuera de otro grupo."
+    },
+    {
+     "title": "Unidad más amplia",
+     "simple": "Se puede agrandar el «nosotros» juntando a personas distintas en tareas, comidas y metas comunes.",
+     "lesson": "La frontera se mueve con experiencia compartida.",
+     "life": "Forma parejas entre dos áreas que se culpan y dales un problema pequeño por resolver en una semana."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "De los nuestros",
+     "text": "Fuerza y riesgo."
+    },
+    {
+     "title": "Pide consejo",
+     "text": "Y considéralo."
+    }
+   ],
+   "keyTerms": [
+    "unidad",
+    "identidad-social",
+    "prueba-del-doble-rasero",
+    "conexion-social"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Ética y efectos duraderos",
+   "lede": "El efecto previo es breve. Para que siga, la persona debe actuar por decisión propia y encontrar señales que se lo recuerden.",
+   "centralIdea": "La influencia engañosa cuesta más de lo que gana; la que dura necesita compromisos y entornos.",
+   "simple": [
+    "El cerillo enciende. La leña mantiene."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La organización tramposa paga",
+     "simple": "El engaño interno trae mal desempeño, salida de la gente honesta y fraude contra la propia empresa.",
+     "lesson": "La trampa se aprende y vuelve.",
+     "life": "Rechaza un argumento falso aunque funcione y explica por qué al equipo."
+    },
+    {
+     "title": "Compromisos activos",
+     "simple": "Lo escrito, voluntario y elegido por uno mismo se sostiene más.",
+     "lesson": "Haz que la persona lo formule.",
+     "life": "Cierra la reunión pidiendo que cada uno escriba su siguiente paso."
+    },
+    {
+     "title": "Defenderte",
+     "simple": "Antes de decidir pregunta qué viste u oíste justo antes y si tiene relación con la decisión.",
+     "lesson": "Separa el momento del mérito.",
+     "life": "Ante una compra emocionante, espera un día y vuelve a mirar los datos.",
+     "crossRef": "Es bajar del sistema rápido al lento."
+    },
+    {
+     "title": "El contagio de la norma",
+     "simple": "Cuando el engaño se tolera, la gente honesta se va y queda quien se adapta. El daño llega después a la propia caja.",
+     "lesson": "Lo que permites selecciona a tu gente.",
+     "life": "Pregunta en salidas y entrevistas qué práctica le daría vergüenza contar a su familia."
+    },
+    {
+     "title": "Convertir el impulso en costumbre",
+     "simple": "El efecto de una apertura pasa pronto. Para que dure hay que unirlo a un acto, una fecha y un lugar.",
+     "lesson": "Sin ancla, el entusiasmo se evapora.",
+     "life": "Al terminar un taller pide que cada persona ponga en su calendario la primera acción antes de salir."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué vi justo antes?",
+     "text": "Tu defensa."
+    },
+    {
+     "title": "Verdad o nada",
+     "text": "La trampa vuelve."
+    }
+   ],
+   "keyTerms": [
+    "compromiso",
+    "reputacion",
+    "sistema-1-y-sistema-2"
+   ],
+   "exercises": []
+  }
+ ]
+}

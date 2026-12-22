@@ -1,0 +1,615 @@
+{
+ "slug": "the-prince",
+ "title": "The Prince",
+ "titleEs": "El príncipe",
+ "author": "Nicolás Maquiavelo",
+ "year": 1532,
+ "level": 15,
+ "order": 52,
+ "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
+ "intro": "Maquiavelo describe cómo se gana, se conserva y se pierde el poder, mirando lo que los gobernantes hacen y no lo que dicen que debe hacerse. Es un análisis útil y peligroso, y conviene leerlo con ojo crítico.",
+ "whyItMatters": "Conocer estas tácticas permite reconocerlas. También enseña una lección que muchos olvidan al citarlo: sin el apoyo de la gente, ningún poder está seguro.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Mirar lo que es",
+   "lede": "Maquiavelo rompe con los consejos morales para gobernantes. Separa describir de aprobar, aunque a menudo también aconseja.",
+   "centralIdea": "Para actuar con eficacia hay que estudiar cómo se comporta el poder y no cómo debería comportarse.",
+   "simple": [
+    "El médico que no quiere ver la herida no la cura."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Verdad efectiva",
+     "simple": "Quien solo atiende a lo ideal se pierde entre quienes no lo siguen.",
+     "lesson": "Describe antes de juzgar.",
+     "life": "Ante una decisión rara en tu empresa, escribe quién gana y quién pierde antes de opinar."
+    },
+    {
+     "title": "Describir no es justificar",
+     "simple": "Entender una táctica no obliga a usarla.",
+     "lesson": "Separa las dos preguntas.",
+     "life": "Con cada consejo del libro responde: ¿funciona?, ¿es correcto?, ¿qué costo oculta?"
+    },
+    {
+     "title": "Contexto",
+     "simple": "Escribe para pequeños estados en guerra, sin leyes que limiten al gobernante. Trasladarlo a una oficina exige cuidado.",
+     "lesson": "Comprueba si el juego es el mismo.",
+     "life": "Pregúntate qué instituciones existen hoy que allí faltaban."
+    },
+    {
+     "title": "Leerlo con otros ojos",
+     "simple": "Se discute si es consejo sincero, retrato crudo o advertencia. En otra obra el autor defendió la república.",
+     "lesson": "No reduzcas a una frase.",
+     "life": "Al leer una máxima pregunta a quién sirve y qué ocurriría si todos la siguieran."
+    },
+    {
+     "title": "Preguntas y no recetas",
+     "simple": "¿De qué depende este poder? ¿Quién pierde? ¿Qué pasará cuando cambie la suerte?",
+     "lesson": "Las preguntas viajan mejor que los consejos.",
+     "life": "Aplícalas a la última decisión importante de tu institución."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Qué es",
+     "text": "Y luego qué debe ser."
+    },
+    {
+     "title": "Conocer no es usar",
+     "text": "Recuérdalo."
+    }
+   ],
+   "keyTerms": [
+    "verdad-efectiva",
+    "empirismo-cientifico",
+    "instituciones"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Maneras de llegar",
+   "lede": "No es igual heredar que conquistar, ni subir por mérito que por favor. Lo fácil al entrar suele ser difícil después.",
+   "centralIdea": "La forma de obtener el poder decide qué hará falta para conservarlo.",
+   "simple": [
+    "Lo que te regalan te lo pueden pedir de vuelta."
+   ],
+   "rules": [
+    {
+     "label": "Cuatro vías",
+     "text": "Por capacidad propia, por fortuna o apoyo ajeno, por crimen y por favor de los ciudadanos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Heredar",
+     "simple": "Quien continúa lo conocido tiene a la costumbre de su parte.",
+     "lesson": "No rompas sin motivo.",
+     "life": "Si recibes un equipo que funciona, escucha un mes antes de cambiar nada."
+    },
+    {
+     "title": "Subir por otros",
+     "simple": "El apoyo ajeno depende de la voluntad y la suerte de quien lo da.",
+     "lesson": "Construye raíces propias pronto.",
+     "life": "Si te ascendió un padrino, gana en noventa días la confianza de tres áreas por tu trabajo."
+    },
+    {
+     "title": "Por capacidad",
+     "simple": "Cuesta más llegar y menos mantenerse.",
+     "lesson": "El esfuerzo inicial es cimiento.",
+     "life": "Elige proyectos que dejen habilidades y no solo un cargo."
+    },
+    {
+     "title": "Llegar por crimen o por favor",
+     "simple": "Distingue la crueldad de la capacidad: puede dar mando y no gloria.",
+     "lesson": "El modo de llegar queda en la memoria.",
+     "life": "Si obtuviste un cargo en una disputa, repara primero con quien perdió."
+    },
+    {
+     "title": "El primer año",
+     "simple": "Quien recibe poder prestado debe poner raíces deprisa.",
+     "lesson": "El apoyo inicial se gasta.",
+     "life": "En tus primeros noventa días gana una capacidad, un aliado y un resultado que no dependan de quien te nombró."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Cómo llegué?",
+     "text": "Dice qué me falta."
+    },
+    {
+     "title": "Raíces propias",
+     "text": "Cuanto antes."
+    }
+   ],
+   "keyTerms": [
+    "virtu",
+    "fortuna",
+    "patrocinio"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "Lo difícil de cambiar las cosas",
+   "lede": "Los que pierden lo saben hoy; los que ganarán todavía no lo creen.",
+   "centralIdea": "Quien introduce un orden nuevo tiene enemigos firmes y amigos tibios.",
+   "simple": [
+    "El que cambia los asientos oye a los que perdieron la ventana."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Asimetría",
+     "simple": "Quien defiende lo viejo actúa con pasión; quien espera lo nuevo, con prudencia.",
+     "lesson": "Prevé el desequilibrio.",
+     "life": "Haz una lista de quién pierde qué con tu cambio y habla con ellos primero."
+    },
+    {
+     "title": "Medios propios",
+     "simple": "Depender solo de convencer es frágil si el ánimo cambia. Hacen falta recursos y reglas que sostengan.",
+     "lesson": "Asegura el sostén.",
+     "life": "Antes de anunciar, consigue presupuesto, responsable y fecha."
+    },
+    {
+     "title": "Resultados tempranos",
+     "simple": "La gente cree cuando ve.",
+     "lesson": "Muestra pronto.",
+     "life": "Diseña una mejora visible en treinta días.",
+     "crossRef": "Coincide con la aversión a la pérdida."
+    },
+    {
+     "title": "Miedo a lo no probado",
+     "simple": "La gente duda de lo nuevo porque no lo ha vivido, no siempre por mala fe.",
+     "lesson": "La experiencia convence más que el argumento.",
+     "life": "Da a los escépticos una prueba de dos semanas con posibilidad de volver atrás."
+    },
+    {
+     "title": "Perdedores visibles",
+     "simple": "Todo cambio quita algo a alguien. Negarlo crea un enemigo silencioso.",
+     "lesson": "Nómbralo y compensa lo justo.",
+     "life": "Haz una lista de quién pierde comodidad, estatus o ingreso con tu propuesta."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Tibios y furiosos",
+     "text": "Así empieza."
+    },
+    {
+     "title": "Muestra pronto",
+     "text": "Y creerán."
+    }
+   ],
+   "keyTerms": [
+    "aversion-a-la-perdida",
+    "inercia-organizacional",
+    "ola-de-cambio"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Prever a tiempo",
+   "lede": "Aplazar un conflicto inevitable suele favorecer al otro. Prever es la mayor ventaja.",
+   "centralIdea": "Los males de un Estado, como los del cuerpo, se curan fácil cuando cuesta verlos y se ven fácil cuando ya no tienen cura.",
+   "simple": [
+    "La gotera se arregla con sol."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Señales débiles",
+     "simple": "Lo pequeño que se repite anuncia lo grande.",
+     "lesson": "Atiende pronto.",
+     "life": "Lleva una lista de tres señales que hoy parecen menores y revísala cada mes."
+    },
+    {
+     "title": "No esperar por esperar",
+     "simple": "El tiempo trae el bien y el mal.",
+     "lesson": "Pregunta a quién favorece la demora.",
+     "life": "Ante un problema aplazado, escribe qué será más difícil dentro de seis meses."
+    },
+    {
+     "title": "Alianzas",
+     "simple": "Ayudar a crecer a un poderoso puede debilitarte.",
+     "lesson": "Mira el equilibrio que creas.",
+     "life": "Antes de apoyarte en un proveedor único, prepara una segunda opción."
+    },
+    {
+     "title": "Estar presente",
+     "simple": "Quien vive cerca del problema lo ve nacer; de lejos se conoce cuando ya creció.",
+     "lesson": "La distancia retrasa.",
+     "life": "Pasa una mañana al mes donde se atiende al público, sin comitiva."
+    },
+    {
+     "title": "Prudencia es elegir el mal menor",
+     "simple": "No existen decisiones sin peligro. Evitar uno suele acercar otro.",
+     "lesson": "Compara daños.",
+     "life": "Escribe el riesgo de actuar y el de esperar con el mismo cuidado."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Pronto es barato",
+     "text": "Tarde, no."
+    },
+    {
+     "title": "¿A quién ayuda esperar?",
+     "text": "Pregúntalo."
+    }
+   ],
+   "keyTerms": [
+    "retraso-del-sistema",
+    "proveedor-cautivo",
+    "costo-de-esperar"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "El apoyo de la gente",
+   "lede": "Los grandes quieren mandar; la mayoría quiere no ser oprimida. Esa petición es más fácil de satisfacer y más segura.",
+   "centralIdea": "La mejor fortaleza es no ser odiado por el pueblo.",
+   "simple": [
+    "Una muralla no protege de los que viven dentro."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Base amplia",
+     "simple": "Quien se apoya en unos pocos poderosos está rodeado de iguales que pueden abandonarlo.",
+     "lesson": "Amplía tu base.",
+     "life": "Pasa tiempo cada semana con quienes hacen el trabajo y no solo con directivos."
+    },
+    {
+     "title": "Lo que provoca odio",
+     "simple": "Tocar los bienes, la dignidad y lo cercano a las personas crea enemigos duraderos.",
+     "lesson": "Hay líneas que no se cruzan.",
+     "life": "Nunca corrijas a alguien humillándolo delante de otros."
+    },
+    {
+     "title": "Hacer que te necesiten",
+     "simple": "Que la gente se beneficie del orden que propones.",
+     "lesson": "Une tu suerte a la suya.",
+     "life": "Pregunta qué perdería tu equipo si te fueras. Si nada, trabaja en eso.",
+     "crossRef": "Contrasta con The Dictator's Handbook."
+    },
+    {
+     "title": "Los que querían otra cosa",
+     "simple": "El pueblo pide no ser oprimido; los grandes quieren mandar. La primera demanda es más fácil de cumplir.",
+     "lesson": "Escucha qué piden de verdad.",
+     "life": "Pregunta al personal de base qué dejaría de ser injusto con un cambio pequeño."
+    },
+    {
+     "title": "Muros o confianza",
+     "simple": "Las defensas sirven contra extraños y no salvan de los propios si te odian.",
+     "lesson": "La seguridad empieza dentro.",
+     "life": "Revisa qué control podrías quitar si hubiera más confianza."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "No ser odiado",
+     "text": "Regla mínima."
+    },
+    {
+     "title": "Base amplia",
+     "text": "Más segura."
+    }
+   ],
+   "keyTerms": [
+    "coalicion-ganadora",
+    "reputacion",
+    "identidad-social"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "¿Amado o temido?",
+   "lede": "El argumento es que el amor depende de la voluntad ajena y el temor, de la propia. Se cita sin su límite: evitar el odio.",
+   "centralIdea": "Si no puedes tener ambas cosas, el temor es más seguro que el afecto, pero nunca a costa del odio.",
+   "simple": [
+    "Se respeta la luz roja, no al que grita."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lectura crítica",
+     "simple": "El miedo produce obediencia visible y silencio sobre los errores.",
+     "lesson": "En trabajo de conocimiento sale caro.",
+     "life": "Pregunta en privado qué no se atreven a decir en la reunión.",
+     "crossRef": "Lo muestran la tipología de Westrum y la seguridad psicológica."
+    },
+    {
+     "title": "Traducción útil",
+     "simple": "Firmeza previsible: reglas claras y consecuencias proporcionadas.",
+     "lesson": "Respeto sin terror.",
+     "life": "Define qué pasa si se incumple un acuerdo y aplícalo igual a todos."
+    },
+    {
+     "title": "Clemencia mal entendida",
+     "simple": "Tolerar un abuso por parecer amable daña a muchos.",
+     "lesson": "La blandura también tiene víctimas.",
+     "life": "Aborda esta semana la conducta que todos sufren y nadie nombra."
+    },
+    {
+     "title": "Generosidad con lo ajeno",
+     "simple": "Quien reparte sin medida acaba cobrando a todos. Mejor parecer austero que quitar después.",
+     "lesson": "Lo sostenible es más generoso.",
+     "life": "Antes de dar un beneficio comprueba si podrás mantenerlo tres años."
+    },
+    {
+     "title": "Daño de una vez",
+     "simple": "Afirma que lo duro debe hacerse junto y lo bueno, poco a poco. Hoy sirve como aviso contra el goteo de malas noticias.",
+     "lesson": "La incertidumbre larga desgasta.",
+     "life": "Si hay recortes, comunícalos completos, con criterios y apoyo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Firme y justo",
+     "text": "No temible."
+    },
+    {
+     "title": "El miedo calla",
+     "text": "Y tú no te enteras."
+    }
+   ],
+   "keyTerms": [
+    "seguridad-psicologica",
+    "tipologia-de-westrum",
+    "normas-emergentes"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Apariencia, palabra y engaño",
+   "lede": "Maquiavelo aconseja ser zorro para ver trampas y león para espantar lobos, y justifica romper la palabra. Es su parte más peligrosa.",
+   "centralIdea": "Muchos juzgan por lo que ven y pocos por lo que conocen; por eso la apariencia gobierna.",
+   "simple": [
+    "Todos ven la fachada. Pocos entran."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ver las trampas",
+     "simple": "La mitad útil del zorro es reconocer el engaño.",
+     "lesson": "Aprende la defensa.",
+     "life": "Ante una oferta muy buena, pregunta qué gana quien la hace y pide pruebas."
+    },
+    {
+     "title": "Por qué engañar falla hoy",
+     "simple": "En relaciones repetidas y con memoria pública, romper la palabra destruye la cooperación.",
+     "lesson": "Piensa en la próxima partida.",
+     "life": "Antes de incumplir, renegocia abiertamente y a tiempo.",
+     "crossRef": "Es la lección de Axelrod."
+    },
+    {
+     "title": "Cuidar la imagen con verdad",
+     "simple": "Ser competente y no mostrarlo también cuesta.",
+     "lesson": "Haz visible lo real.",
+     "life": "Envía cada mes un resumen breve de resultados con el mérito de tu equipo."
+    },
+    {
+     "title": "Zorro y león",
+     "simple": "Uno ve trampas, el otro espanta lobos. Solo fuerza cae en engaños; solo astucia no se defiende.",
+     "lesson": "Combina ver y poder.",
+     "life": "Ante un contrato pregunta dónde está la trampa y qué harías si no cumplen."
+    },
+    {
+     "title": "Verdad que se descubre",
+     "simple": "Hoy hay registros y testigos por todas partes.",
+     "lesson": "Actúa como si fuera a saberse.",
+     "life": "Lee tu mensaje antes de enviarlo imaginándolo en la primera página."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Zorro para ver",
+     "text": "No para engañar."
+    },
+    {
+     "title": "Habrá otra partida",
+     "text": "Cuida tu palabra."
+    }
+   ],
+   "keyTerms": [
+    "reputacion",
+    "sombra-del-futuro",
+    "senal-costosa"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Consejeros y aduladores",
+   "lede": "Los aduladores prosperan porque nos gustan. La defensa es que se sepa que la verdad no te ofende.",
+   "centralIdea": "La primera medida de la inteligencia de un líder es la gente que tiene alrededor.",
+   "simple": [
+    "El espejo que siempre te ve guapo está roto."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Pedir verdad con orden",
+     "simple": "Elige personas sensatas, dales permiso para hablar claro y pregúntales tú.",
+     "lesson": "Pregunta mucho; decide después.",
+     "life": "Nombra a dos personas para que critiquen cada propuesta tuya antes de anunciarla."
+    },
+    {
+     "title": "Conocer a un colaborador",
+     "simple": "Si piensa más en sí mismo que en el trabajo común, no será de fiar. Y a quien es bueno hay que honrarlo.",
+     "lesson": "Mira a quién sirve.",
+     "life": "Observa quién reparte el mérito."
+    },
+    {
+     "title": "Decidir",
+     "simple": "Escuchar a todos no sustituye decidir. Cambiar con cada opinión pierde respeto.",
+     "lesson": "Oye, resuelve y sostén.",
+     "life": "Pon fecha de cierre al debate y explica tu razón."
+    },
+    {
+     "title": "Tres clases de mente",
+     "simple": "La que entiende sola, la que reconoce lo bueno que otros dicen y la que ni una cosa ni otra. La segunda ya gobierna bien si elige consejeros.",
+     "lesson": "No necesitas saberlo todo.",
+     "life": "Di en qué temas estás en la segunda y quién te aconseja en cada uno."
+    },
+    {
+     "title": "Neutral por miedo",
+     "simple": "No tomar posición puede dejarte sin amigos en ambos lados.",
+     "lesson": "La claridad gana respeto.",
+     "life": "En un conflicto de equipo di qué criterio apoyas y por qué, aunque no apoyes a nadie."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Que la verdad no ofenda",
+     "text": "Demuéstralo."
+    },
+    {
+     "title": "Pregunta, decide",
+     "text": "En ese orden."
+    }
+   ],
+   "keyTerms": [
+    "equipo-rojo",
+    "pensamiento-de-grupo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Fuerzas propias",
+   "lede": "Los mercenarios cobran en la paz y huyen en la guerra. Los auxiliares obedecen a otro.",
+   "centralIdea": "Quien depende de armas ajenas no está seguro; construye capacidades tuyas.",
+   "simple": [
+    "Con zapatos prestados corres hasta que te los piden."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Lo esencial en casa",
+     "simple": "Lo que define tu supervivencia no se deja del todo en manos de otros.",
+     "lesson": "Separa lo esencial de lo cómodo.",
+     "life": "Lista qué conocimiento crítico solo tiene un proveedor y aprende una parte."
+    },
+    {
+     "title": "Prepararse en la calma",
+     "simple": "El líder entrena cuando no hay guerra: recorre el terreno y estudia ejemplos.",
+     "lesson": "La paz es para practicar.",
+     "life": "Haz un simulacro de tu peor falla este trimestre."
+    },
+    {
+     "title": "Aprender de otros",
+     "simple": "Imitar buenos ejemplos acerca, aunque no los igualemos.",
+     "lesson": "Apunta alto.",
+     "life": "Lee el caso de alguien que resolvió tu reto y toma una práctica.",
+     "crossRef": "Coincide con el conocimiento previo de The Art of War."
+    },
+    {
+     "title": "Auxiliares",
+     "simple": "La ayuda poderosa puede quedarse. Si pierde, pierdes; si gana, dependes.",
+     "lesson": "Toda ayuda tiene salida pactada.",
+     "life": "Pregunta a tu proveedor principal cómo te irías y cuánto costaría."
+    },
+    {
+     "title": "Ejercicio mental",
+     "simple": "En la calma conviene preguntar «si apareciera ahora el problema, ¿por dónde?».",
+     "lesson": "La respuesta se ensaya andando.",
+     "life": "Haz un simulacro de diez minutos con el fallo que más temes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Lo esencial, tuyo",
+     "text": "Lo demás, contratado."
+    },
+    {
+     "title": "Entrena en calma",
+     "text": "Usa en crisis."
+    }
+   ],
+   "keyTerms": [
+    "conocimiento-previo",
+    "proveedor-cautivo",
+    "recurso-estrategico"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Fortuna y carácter",
+   "lede": "Compara la fortuna con un río: no puedes detener la crecida, pero sí levantar diques cuando está tranquilo.",
+   "centralIdea": "La suerte decide parte de los hechos; la preparación y la adaptación deciden el resto.",
+   "simple": [
+    "No eliges la lluvia. Eliges si hay techo."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Diques",
+     "simple": "La prevención reduce lo que el azar puede dañar.",
+     "lesson": "Prepárate antes.",
+     "life": "Elige un riesgo y construye esta semana una defensa: copia, ahorro o contacto."
+    },
+    {
+     "title": "Cambiar con los tiempos",
+     "simple": "Un estilo gana en una época y fracasa en otra. Casi nadie cambia el que le dio éxito.",
+     "lesson": "Revisa tu fórmula.",
+     "life": "Pregunta: «¿Qué hábito que me trajo aquí me impide avanzar?»."
+    },
+    {
+     "title": "Audacia y prudencia",
+     "simple": "Maquiavelo prefiere el ímpetu. Mejor regla: audaz si puedes reparar, prudente si no.",
+     "lesson": "Mira si tiene vuelta atrás.",
+     "life": "Clasifica tu próxima decisión como reversible o no antes de elegir la velocidad."
+    },
+    {
+     "title": "Mitad y mitad",
+     "simple": "Deja a la fortuna cerca de la mitad de nuestros actos. No es excusa para quedarse quieto.",
+     "lesson": "Trabaja tu mitad.",
+     "life": "Divide un problema en lo que decides, lo que influyes y lo que solo puedes preparar."
+    },
+    {
+     "title": "Rodearte de distintos",
+     "simple": "Si no puedes cambiar de carácter, ten cerca a quien tenga otro.",
+     "lesson": "La variedad adapta al grupo.",
+     "life": "Nombra a la persona de tu equipo que haría lo contrario y pregúntale primero."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Diques en calma",
+     "text": "No en la crecida."
+    },
+    {
+     "title": "Lo que te trajo",
+     "text": "Quizá no te lleve."
+    }
+   ],
+   "keyTerms": [
+    "fortuna",
+    "virtu",
+    "margen-de-seguridad",
+    "riesgo-de-ruina"
+   ],
+   "exercises": []
+  }
+ ]
+}

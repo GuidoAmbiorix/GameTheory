@@ -1,0 +1,723 @@
+{
+ "slug": "peloponnesian-war",
+ "title": "History of the Peloponnesian War",
+ "titleEs": "Historia de la guerra del Peloponeso",
+ "author": "Tucídides",
+ "level": 15,
+ "order": 88,
+ "sourceNote": "Escrito siguiendo los libros y capítulos de la traducción inglesa de dominio público (Richard Crawley) y las ideas conocidas de la obra; no se cotejó página por página.",
+ "intro": "Tucídides estudió la guerra entre Atenas y Esparta mientras ocurría. Quiso dejar una obra útil para siempre, porque pensaba que personas parecidas, bajo presiones parecidas, volverían a actuar de forma semejante.",
+ "whyItMatters": "Muestra cómo dos potencias acaban en una guerra larga que las arruina, cómo el miedo deforma las palabras y cómo una democracia fuerte se pierde por exceso de confianza.",
+ "version": 1,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Cómo mirar un conflicto",
+   "lede": "Tucídides separa lo que se dijo de lo que empujaba. Avisa que los testigos discrepan por simpatía o memoria, y que los discursos los escribió conservando el sentido general.",
+   "centralIdea": "Busca la causa verdadera debajo de las quejas y comprueba los testimonios.",
+   "simple": [
+    "«Me quitó el lápiz.» No pelean por el lápiz."
+   ],
+   "rules": [
+    {
+     "label": "Dos capas",
+     "text": "Motivos declarados: los incidentes. Causa más verdadera: el crecimiento de Atenas y el temor que despertó en Esparta."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pretexto y causa",
+     "simple": "Resolver el incidente alivia; si la causa sigue, habrá otro.",
+     "lesson": "Trabaja en ambas capas.",
+     "life": "En un conflicto que se repite, escribe la queja y debajo qué teme cada uno."
+    },
+    {
+     "title": "Testigos",
+     "simple": "Cada quien cuenta desde su sitio.",
+     "lesson": "Cruza versiones aunque cueste.",
+     "life": "Pide el relato por separado a dos partes y marca solo lo que coincide."
+    },
+    {
+     "title": "Discursos opuestos",
+     "simple": "Pone frente a frente dos razonamientos fuertes. Obliga al lector a juzgar.",
+     "lesson": "Entender al contrario no es darle la razón.",
+     "life": "Escribe el mejor discurso de la otra parte antes de decidir."
+    },
+    {
+     "title": "Utilidad",
+     "simple": "La historia no se repite igual; se parecen las presiones.",
+     "lesson": "Compara mecanismos y no fechas.",
+     "life": "Al usar un caso antiguo, di qué se parece y qué es distinto."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Por el lápiz?",
+     "text": "Mira debajo."
+    },
+    {
+     "title": "Dos discursos",
+     "text": "Los dos fuertes."
+    }
+   ],
+   "keyTerms": [
+    "causa-profunda-y-pretexto",
+    "intereses-vs-posiciones",
+    "hipotesis-en-competencia"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "Miedo, honor e interés",
+   "lede": "Los enviados atenienses explican así por qué no sueltan su imperio. Es una llave para leer casi cualquier disputa de poder, también en oficinas.",
+   "centralIdea": "Los Estados se mueven por temor, prestigio y provecho, y suelen mostrar solo el más noble.",
+   "simple": [
+    "No quiere devolver el juguete. ¿Teme perderlo, quiere quedar bien o le gusta?"
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Miedo",
+     "simple": "Quien domina teme que aflojar invite a la venganza.",
+     "lesson": "El poder también da miedo a quien lo tiene.",
+     "life": "Pregunta a un jefe que controla demasiado qué cree que pasaría si soltara."
+    },
+    {
+     "title": "Honor",
+     "simple": "Ser visto como débil puede pesar más que la pérdida real.",
+     "lesson": "Ofrece una salida digna.",
+     "life": "En tu propuesta añade una frase con la que el otro pueda explicar el acuerdo a los suyos."
+    },
+    {
+     "title": "Interés",
+     "simple": "Es el más fácil de negociar cuando se nombra.",
+     "lesson": "Los otros dos suelen esconderse detrás.",
+     "life": "Clasifica la última negativa que recibiste."
+    },
+    {
+     "title": "De líder a dueño",
+     "simple": "Atenas pasó de encabezar una alianza a cobrar tributo y castigar salidas.",
+     "lesson": "Una ayuda puede volverse dominio sin día exacto.",
+     "life": "Revisa si tus aliados podrían irse. Si no, ya no son aliados."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Teme, luce o gana?",
+     "text": "Pregunta."
+    },
+    {
+     "title": "¿Podrían irse?",
+     "text": "Entonces son aliados."
+    }
+   ],
+   "keyTerms": [
+    "miedo-honor-interes",
+    "salvar-la-cara",
+    "poder",
+    "autoridad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "De la rivalidad a la guerra",
+   "lede": "Conflictos de terceros arrastraron a las grandes. Corinto empujó a Esparta. Cada paso defensivo de uno parecía ofensivo al otro. Hablar hoy de «trampa» ayuda, siempre que no se crea inevitable.",
+   "centralIdea": "El miedo al crecimiento ajeno, unido a aliados y plazos, convierte una tensión en guerra.",
+   "simple": [
+    "Dos perros grandes. Sus dueños pequeños tiran de la correa."
+   ],
+   "rules": [
+    {
+     "label": "Cinco impulsos",
+     "text": "Cambio de poder, miedo, aliados exigentes, prestigio y decisiones con reloj."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Aliados que arrastran",
+     "simple": "Defenderlos da crédito y te ata a sus peleas.",
+     "lesson": "Fija límites antes de la crisis.",
+     "life": "Escribe en qué casos apoyarás a tu socio y en cuáles no, y díselo."
+    },
+    {
+     "title": "Lo defensivo asusta",
+     "simple": "Un muro protege y permite atacar sin temor.",
+     "lesson": "Mira tu gesto con ojos ajenos.",
+     "life": "Antes de tomar una medida «solo preventiva», pregunta cómo la leerá el otro."
+    },
+    {
+     "title": "Prudencia de Arquidamo",
+     "simple": "El rey espartano pidió tiempo, dinero y preparación antes de empezar. Fue escuchado a medias.",
+     "lesson": "La guerra se elige con facilidad y se deja con dificultad.",
+     "life": "Pide en toda propuesta drástica el costo del segundo año."
+    },
+    {
+     "title": "No es destino",
+     "simple": "Personas y asambleas decidieron en cada paso. Hubo ofertas de arbitraje.",
+     "lesson": "«Inevitable» suele servir para dejar de buscar salidas.",
+     "life": "Marca tres momentos en que tu conflicto pudo girar y qué hacía falta."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién tira de la correa?",
+     "text": "Mira."
+    },
+    {
+     "title": "¿Y el segundo año?",
+     "text": "Calcula."
+    }
+   ],
+   "keyTerms": [
+    "trampa-de-tucidides",
+    "escalada-inadvertida",
+    "alianza-estrategica",
+    "error-de-percepcion"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Pericles: una estrategia de contención",
+   "lede": "Pericles propuso evitar batalla en tierra, confiar en muros, barcos y dinero, y no ampliar el imperio durante la guerra. Era coherente con sus fuerzas. Pedía ver arder los campos sin salir.",
+   "centralIdea": "Un plan sensato puede fallar si exige una paciencia que la gente no soporta.",
+   "simple": [
+    "«No salgas a pelear.» Y desde la ventana ves cómo pisan tu jardín."
+   ],
+   "rules": [
+    {
+     "label": "Estrategia",
+     "text": "Resistir, conservar la flota, no añadir conquistas ni riesgos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Fuerza contra fuerza",
+     "simple": "Esparta en tierra, Atenas en el mar. Cada uno evitaba el terreno del otro.",
+     "lesson": "Elige dónde se juega.",
+     "life": "Escribe tu terreno fuerte y el de tu rival, y comprueba en cuál estás ahora."
+    },
+    {
+     "title": "Costo emocional",
+     "simple": "Un plan bueno en números puede romperse por rabia.",
+     "lesson": "El ánimo también es recurso.",
+     "life": "Prevé qué verá tu gente cada día y prepárala."
+    },
+    {
+     "title": "Todo en uno",
+     "simple": "Funcionaba con Pericles explicándolo. Al morir, otros compitieron por gustar.",
+     "lesson": "Un plan no debe depender de una sola voz.",
+     "life": "Asegura que tres personas puedan explicar y defender el rumbo."
+    },
+    {
+     "title": "Ideal de ciudad",
+     "simple": "El discurso fúnebre elogia ley, participación y confianza. Describe lo que se quiere ser, no todo lo que se era: había esclavos, mujeres sin voz política y súbditos.",
+     "lesson": "Una comunidad se mide también por quién queda fuera.",
+     "life": "Compara los valores de tu organización con una decisión reciente."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿En qué terreno?",
+     "text": "El tuyo."
+    },
+    {
+     "title": "¿Tres voces?",
+     "text": "Que lo expliquen."
+    }
+   ],
+   "keyTerms": [
+    "ventaja-de-posicion",
+    "concentracion-estrategica",
+    "costos-asimetricos",
+    "etos-patos-logos"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Peste, pánico y normas",
+   "lede": "La epidemia mató a muchos en una ciudad llena de refugiados. Tucídides la sufrió y describió síntomas y conductas. Le interesó cómo cambió el trato entre las personas.",
+   "centralIdea": "Cuando la gente cree que no habrá mañana, las normas pierden fuerza.",
+   "simple": [
+    "Si mañana no hay escuela nunca más, ¿quién hace la tarea?"
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Sombra del futuro",
+     "simple": "Cooperar y cumplir dependen de esperar un después.",
+     "lesson": "Sin futuro domina lo inmediato.",
+     "life": "En una crisis da fechas, próximos pasos y señales de que habrá continuidad."
+    },
+    {
+     "title": "Cuidado y contagio",
+     "simple": "Quien ayudaba enfermaba; quien no, dejaba a otros solos.",
+     "lesson": "Protege a quien cuida.",
+     "life": "Pregunta qué necesita tu equipo de primera línea antes de pedirle más."
+    },
+    {
+     "title": "Lo no planeado",
+     "simple": "La concentración de gente, parte del plan militar, empeoró la enfermedad.",
+     "lesson": "Toda estrategia tiene efectos laterales.",
+     "life": "Busca en tu plan qué riesgo aumentas al protegerte de otro."
+    },
+    {
+     "title": "Buscar culpable",
+     "simple": "La gente se volvió contra Pericles y después lo eligió otra vez.",
+     "lesson": "El dolor cambia los juicios.",
+     "life": "Espera a tener datos para cambiar de dirección tras un golpe."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Habrá mañana?",
+     "text": "Díselo."
+    },
+    {
+     "title": "Protege al que cuida",
+     "text": "Primero."
+    }
+   ],
+   "keyTerms": [
+    "sombra-del-futuro",
+    "normas-emergentes",
+    "externalidad-o-efecto-secundario"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Cuando se rompe una ciudad",
+   "lede": "Al hablar de Corcira explica el mecanismo: miedo, ambición, facción y venganza. La temeridad se llamó valor; la prudencia, excusa. Es una de sus páginas más actuales.",
+   "centralIdea": "En la guerra civil las palabras cambian de sentido y la moderación parece cobardía.",
+   "simple": [
+    "Primero cambian las palabras. Después, las manos."
+   ],
+   "rules": [
+    {
+     "label": "Señales",
+     "text": "Pertenencia por encima de verdad, sospecha del moderado, venganza preferida a seguridad, promesas que duran hasta que convenga."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Palabras torcidas",
+     "simple": "Nombrar crueldad como firmeza facilita hacerla.",
+     "lesson": "Cuida el diccionario.",
+     "life": "En una reunión tensa pide describir la acción sin adjetivos."
+    },
+    {
+     "title": "Moderados atrapados",
+     "simple": "Los dos bandos los atacan por no unirse.",
+     "lesson": "Sin ellos no hay regreso.",
+     "life": "Defiende en público a alguien razonable del otro lado."
+    },
+    {
+     "title": "Líderes de facción",
+     "simple": "Hablan de igualdad o de orden y buscan mando.",
+     "lesson": "Mira hechos.",
+     "life": "Pregunta qué regla aceptarían también cuando manden los otros."
+    },
+    {
+     "title": "Reglas comunes",
+     "simple": "Quien destruye las leyes que protegen al vencido puede necesitarlas mañana.",
+     "lesson": "Las garantías son para el día malo.",
+     "life": "Antes de saltarte un procedimiento, imagina que lo usa tu rival."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Sin adjetivos",
+     "text": "Describe."
+    },
+    {
+     "title": "¿Y si mandan ellos?",
+     "text": "La misma regla."
+    }
+   ],
+   "keyTerms": [
+    "stasis",
+    "norma-de-lealtad",
+    "polarizacion-de-grupo"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Decidir con rabia y decidir con fuerza",
+   "lede": "En Mitilene Atenas votó matar a todos los hombres, y al día siguiente lo revisó. Diodoto no apeló a la piedad sino a la utilidad. En Melos los fuertes negaron que la justicia contara entre desiguales.",
+   "centralIdea": "Castigar para dar ejemplo y mandar sin límite pueden salir caros incluso a quien solo busca provecho.",
+   "simple": [
+    "Si castigas igual al que se rinde y al que pelea, nadie se rinde."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dormir la decisión",
+     "simple": "La segunda asamblea salvó a la ciudad por poco.",
+     "lesson": "La ira vota deprisa.",
+     "life": "Pon un día de espera obligatorio a toda sanción grave."
+    },
+    {
+     "title": "Incentivos del castigo",
+     "simple": "Si no hay salida, el rebelde resiste hasta el final.",
+     "lesson": "La clemencia puede ser útil.",
+     "life": "Diferencia el trato a quien informa de su error y a quien lo oculta."
+    },
+    {
+     "title": "Melos",
+     "simple": "«Los fuertes hacen lo que pueden y los débiles sufren lo que deben.» Es lo que dicen los enviados, no una regla que el autor apruebe sin más.",
+     "lesson": "Describir el poder no lo justifica.",
+     "life": "Al oír «así es el mundo», pregunta quién gana con que lo creas."
+    },
+    {
+     "title": "Esperanza y riesgo",
+     "simple": "Los melios confiaron en ayuda improbable y la ciudad fue destruida.",
+     "lesson": "El débil necesita alternativas reales y no solo razón.",
+     "life": "Escribe tu alternativa si nadie viene a apoyarte."
+    },
+    {
+     "title": "Precio de la dureza",
+     "simple": "Un imperio temido pierde amigos justo cuando los necesita.",
+     "lesson": "La cuenta llega.",
+     "life": "Anota a quién deberías una llamada si mañana fueras tú el débil."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Un día",
+     "text": "Antes de castigar."
+    },
+    {
+     "title": "¿Quién gana si lo creo?",
+     "text": "Pregunta."
+    }
+   ],
+   "keyTerms": [
+    "castigo-esperado",
+    "disuasion",
+    "batna",
+    "miedo-honor-interes"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Oportunidad, éxito y paz frágil",
+   "lede": "Esta segunda parte sigue la caída. En Pilos, Atenas capturó espartanos y pudo negociar bien. Pidió más. Años después firmó la paz de Nicias, que dejó fuera a aliados importantes.",
+   "centralIdea": "Ganar da ganas de más; una paz que nadie desea cumplir solo aplaza la guerra.",
+   "simple": [
+    "Tenías el pastel. Pediste también la mesa."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Negociar al ganar",
+     "simple": "El mejor momento para un acuerdo generoso es cuando vas delante.",
+     "lesson": "Una ventaja se gasta.",
+     "life": "Tras una victoria escribe qué oferta aceptarías hoy y preséntala antes de una semana."
+    },
+    {
+     "title": "Suerte",
+     "simple": "El propio enviado espartano advirtió que los éxitos inesperados cambian.",
+     "lesson": "No confundas racha y capacidad.",
+     "life": "Separa en tu último logro lo que podrías repetir."
+    },
+    {
+     "title": "Paz sin apoyos",
+     "simple": "Los que quedan fuera la sabotean.",
+     "lesson": "El acuerdo debe incluir a quien puede romperlo.",
+     "life": "Haz lista de actores con poder para bloquear y habla con cada uno."
+    },
+    {
+     "title": "Brásidas",
+     "simple": "Un jefe espartano ganó ciudades con moderación y buena palabra.",
+     "lesson": "La reputación abre puertas que la fuerza no.",
+     "life": "Trata bien al primer cliente difícil: los demás miran."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Qué acepto hoy?",
+     "text": "Ofrece."
+    },
+    {
+     "title": "¿Quién puede romperla?",
+     "text": "Incluye."
+    }
+   ],
+   "keyTerms": [
+    "salida-negociada",
+    "reputacion",
+    "compromiso"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Sicilia: cómo se decide mal",
+   "lede": "La mayoría desconocía el tamaño de la isla y de su población. Alcibíades ofreció gloria. Nicias quiso asustar exagerando lo necesario y logró que aprobaran una fuerza enorme.",
+   "centralIdea": "La gran expedición nació de deseo, ignorancia, presión del grupo y un debate mal conducido.",
+   "simple": [
+    "«Harán falta cien barcos.» «¡Pues cien barcos!»"
+   ],
+   "rules": [
+    {
+     "label": "Siete preguntas",
+     "text": "¿Qué queremos? ¿Qué sabemos? ¿Quién gana si vamos? ¿Quién calla? ¿Qué dejamos sin cuidar? ¿Qué señal nos haría volver? ¿Quién puede ordenarlo?"
+    }
+   ],
+   "ideas": [
+    {
+     "title": "No sabían",
+     "simple": "Se votó una guerra casi tan grande como la que ya tenían, sin entender el lugar.",
+     "lesson": "El entusiasmo llena los huecos.",
+     "life": "Pide una página de hechos comprobados antes de una inversión grande."
+    },
+    {
+     "title": "Silencio",
+     "simple": "Quien dudaba calló para no parecer mal patriota.",
+     "lesson": "La unanimidad puede ser miedo.",
+     "life": "Haz votación escrita y anónima antes del debate.",
+     "crossRef": "Es pensamiento de grupo."
+    },
+    {
+     "title": "Argumento que rebota",
+     "simple": "Nicias pidió mucho para disuadir y creó falsa seguridad.",
+     "lesson": "No uses el rodeo: di «no» y por qué.",
+     "life": "Si te opones, escribe tu razón principal en una frase y dila primero."
+    },
+    {
+     "title": "Interés del promotor",
+     "simple": "Alcibíades quería prestigio y mando. No por eso todo era falso.",
+     "lesson": "Conocer el interés ayuda a pesar la prueba.",
+     "life": "Pregunta a quien propone qué gana si sale bien y qué pierde si sale mal."
+    },
+    {
+     "title": "Dejar la casa",
+     "simple": "Abrieron un frente lejano con el enemigo cerca y sin vencer.",
+     "lesson": "Una oportunidad nueva quita fuerza a lo no resuelto.",
+     "life": "Antes de expandir, enumera lo que sigue abierto."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "¿Quién calla?",
+     "text": "Pregunta por escrito."
+    },
+    {
+     "title": "Di no",
+     "text": "Sin rodeos."
+    }
+   ],
+   "keyTerms": [
+    "pensamiento-de-grupo",
+    "extension-excesiva",
+    "exceso-de-confianza",
+    "ignorancia-pluralista"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Sicilia: cómo se ejecuta mal",
+   "lede": "Tres jefes con tres planes. Uno fue llamado a juicio y se pasó al enemigo. El que quedó no creía en la misión. Cuando aún podían retirarse, se detuvo por temor al castigo y por un eclipse.",
+   "centralIdea": "Mando dividido, retrasos y miedo a volver convirtieron un error en catástrofe.",
+   "simple": [
+    "Tres choferes, un volante."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Mando",
+     "simple": "Un compromiso entre planes puede ser peor que cualquiera de ellos.",
+     "lesson": "Uno decide y los demás apoyan.",
+     "life": "Escribe quién tiene la última palabra en tu proyecto."
+    },
+    {
+     "title": "Quitar al que sabe",
+     "simple": "La lucha política de casa dejó sin conductor a la expedición.",
+     "lesson": "Las cuentas internas se cobran fuera.",
+     "life": "Si relevas a alguien, asegura plan, contactos y saber."
+    },
+    {
+     "title": "Aprovechar el principio",
+     "simple": "El primer temor del rival se gasta pronto. La demora lo convirtió en organización.",
+     "lesson": "La iniciativa tiene fecha.",
+     "life": "Decide qué harás en las primeras dos semanas."
+    },
+    {
+     "title": "Pedir refuerzos",
+     "simple": "Nicias volvió a ofrecer retirarse o recibir tanto como al inicio. Mandaron más.",
+     "lesson": "Doblar una apuesta mala la agranda.",
+     "life": "En la revisión, decide como si empezaras hoy sin haber gastado nada."
+    },
+    {
+     "title": "Miedo a informar",
+     "simple": "Prefirió morir allí antes que ser condenado en Atenas.",
+     "lesson": "Si traer malas noticias se castiga, llegan tarde.",
+     "life": "Agradece en público el próximo aviso de fracaso."
+    }
+   ],
+   "leaderChecks": [
+    {
+     "title": "Haz posible volver",
+     "text": "Acuerda antes qué señal autoriza la retirada y promete que nadie será castigado por darla. Sin eso, tu gente seguirá hasta el final por miedo a ti."
+    }
+   ],
+   "morals": [
+    {
+     "title": "¿Quién decide?",
+     "text": "Uno."
+    },
+    {
+     "title": "Como si empezara hoy",
+     "text": "¿Lo haría?"
+    }
+   ],
+   "keyTerms": [
+    "costo-hundido",
+    "friccion",
+    "seguridad-psicologica",
+    "punto-culminante"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 11,
+   "title": "Derrumbe y resistencia",
+   "lede": "Perdida la flota, aliados se rebelaron y Persia financió a los rivales. Un grupo tomó el poder en nombre de la eficacia y cayó pronto. La obra se interrumpe antes del final de la guerra, en el año 404.",
+   "centralIdea": "La derrota externa abrió la lucha interna; aun así, Atenas resistió varios años.",
+   "simple": [
+    "La casa se agrieta desde dentro cuando llueve fuera."
+   ],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Todos se mueven",
+     "simple": "Al verte débil, aliados, neutrales y rivales recalculan.",
+     "lesson": "La lealtad comprada con miedo se va primero.",
+     "life": "Tras un golpe habla ese mismo día con tus tres apoyos principales."
+    },
+    {
+     "title": "Tercero que financia",
+     "simple": "Persia ayudaba a que ninguno ganara demasiado.",
+     "lesson": "Quien paga tiene su propio plan.",
+     "life": "Pregunta a tu financiador qué resultado le conviene, no solo cuánto da."
+    },
+    {
+     "title": "Atajos al poder",
+     "simple": "«Para salvarnos hacen falta pocos que manden» prometió ayuda y orden, y trajo temor.",
+     "lesson": "La urgencia invita a suspender controles.",
+     "life": "Toda medida excepcional necesita fecha de fin y quien la revise."
+    },
+    {
+     "title": "Reserva",
+     "simple": "Atenas usó un fondo guardado para lo peor y reconstruyó barcos.",
+     "lesson": "La previsión compra años.",
+     "life": "Crea una reserva con regla escrita sobre cuándo se toca."
+    },
+    {
+     "title": "Fuerte y lento",
+     "simple": "Tucídides observa que los espartanos fueron rivales cómodos por su lentitud.",
+     "lesson": "También importa qué enemigo tienes.",
+     "life": "Evalúa a tu competidor por velocidad y no solo por tamaño."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Fecha de fin",
+     "text": "A lo excepcional."
+    },
+    {
+     "title": "¿Qué le conviene?",
+     "text": "A quien paga."
+    }
+   ],
+   "keyTerms": [
+    "efecto-de-arrastre",
+    "jugadores-detras-de-la-mesa",
+    "margen-de-seguridad"
+   ],
+   "exercises": []
+  },
+  {
+   "number": 12,
+   "title": "Lo que deja para siempre",
+   "lede": "No dejó una moraleja. Dejó casos. Pericles aconsejó no ampliar durante la guerra; sus sucesores hicieron lo contrario. El fuerte cayó más por sus decisiones que por la habilidad del otro.",
+   "centralIdea": "El poder sin medida se destruye; la prudencia necesita instituciones que la protejan cuando la gente se entusiasma.",
+   "simple": [
+    "No lo empujaron. Se subió demasiado alto."
+   ],
+   "rules": [
+    {
+     "label": "Revisión",
+     "text": "Motivos, supuestos, aliados, ánimo, casa, límite y salida."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Democracia que decide",
+     "simple": "Puede corregirse, como en Mitilene, y puede embriagarse, como en Sicilia.",
+     "lesson": "Hacen falta datos, tiempo y voces contrarias.",
+     "life": "Añade a tu comité una segunda lectura para lo irreversible."
+    },
+    {
+     "title": "Líder que frena",
+     "simple": "Decir la verdad incómoda es más raro que prometer.",
+     "lesson": "Mide a un líder por lo que se atreve a negar.",
+     "life": "Pregunta a tu equipo qué idea popular deberías rechazar."
+    },
+    {
+     "title": "Extensión",
+     "simple": "Cada logro añade fronteras que cuidar.",
+     "lesson": "Conquistar es más fácil que sostener.",
+     "life": "Suma los compromisos abiertos y las personas disponibles antes del próximo sí."
+    },
+    {
+     "title": "Comparaciones con hoy",
+     "simple": "Su caso no prueba que toda potencia nueva termine en guerra. Economía, armas e instituciones son distintas.",
+     "lesson": "Úsalo para preguntar y no para profetizar.",
+     "life": "Con dos países actuales, escribe tres parecidos y tres diferencias."
+    },
+    {
+     "title": "Sufrimiento",
+     "simple": "La grandeza de la guerra es también la de su daño.",
+     "lesson": "Mira a quien no votó.",
+     "life": "En tu decisión nombra al grupo afectado que no está en la sala e invítalo."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Segunda lectura",
+     "text": "A lo irreversible."
+    },
+    {
+     "title": "¿Quién no votó?",
+     "text": "Míralo."
+    }
+   ],
+   "keyTerms": [
+    "extension-excesiva",
+    "arrogancia-del-poder",
+    "trampa-de-tucidides",
+    "premortem"
+   ],
+   "exercises": []
+  }
+ ]
+}
