@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
+import { useBigReader } from '@/modules/reader/useBigReader'
 import { IconBookmark, IconBookmarkFilled, IconCircle, IconCircleCheckFilled, IconArrowLeft, IconArrowRight } from '@tabler/icons-vue'
 import { useLive } from '@/modules/shared/composables/useLive'
 import { db } from '@/db/database'
@@ -10,6 +11,7 @@ import ExerciseItem from '@/modules/exercises/components/ExerciseItem.vue'
 import ChapterNotes from '@/modules/notes/components/ChapterNotes.vue'
 
 const route = useRoute()
+const { big, toggle: toggleBig } = useBigReader()
 const slug = computed(() => String(route.params.slug))
 const n = computed(() => Number(route.params.chapter))
 const deps = () => [slug.value, n.value]
@@ -63,6 +65,9 @@ function onMission(idea: number, done: boolean) {
       </div>
     </header>
 
+    <!-- En grande, el libro cubre toda la pantalla y sigue así al cambiar de capítulo. -->
+    <Teleport to="body" :disabled="!big">
+    <div :class="big ? 'big-reader fixed inset-0 z-[55] bg-bg' : ''" :role="big ? 'dialog' : undefined" :aria-modal="big || undefined" :aria-label="big ? 'Lectura en grande' : undefined">
     <BookReader
       v-if="startRatio !== null"
       :key="`${slug}#${n}`"
@@ -72,6 +77,8 @@ function onMission(idea: number, done: boolean) {
       :terms="terms as any"
       :missions="missions"
       :start-ratio="startRatio"
+      :big="big"
+      @toggle-big="toggleBig"
       @position="onPosition"
       @end="onEnd"
       @mission="onMission"
@@ -81,6 +88,8 @@ function onMission(idea: number, done: boolean) {
         <RouterLink v-else :to="`/libro/${slug}`" class="end-link">Volver al libro →</RouterLink>
       </template>
     </BookReader>
+    </div>
+    </Teleport>
 
     <nav class="flex flex-wrap items-center justify-between gap-3" aria-label="Navegación entre capítulos">
       <RouterLink v-if="prev" :to="`/libro/${slug}/${prev.number}`" class="btn-ghost text-[14px]"><IconArrowLeft :size="16" /> {{ label(prev.number) }}</RouterLink>
@@ -104,6 +113,9 @@ function onMission(idea: number, done: boolean) {
 </template>
 
 <style scoped>
+.big-reader {
+  padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+}
 .end-link {
   display: inline-block;
   font-family: 'Instrument Sans', sans-serif;
