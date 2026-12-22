@@ -2,6 +2,7 @@
 import { computed, onBeforeUnmount, ref, shallowRef } from 'vue'
 import DominoBoard from './DominoBoard.vue'
 import { apply, dealHands, legal, newHand, sameMove, teamOf, type DMove, type DState, type Seat } from './rules'
+import CoachPanel from './school/CoachPanel.vue'
 import { PARTNER, botMove, dominoLevel, rate } from './bot'
 
 const props = defineProps<{ difficulty: number }>()
@@ -12,6 +13,7 @@ const state = shallowRef<DState | null>(null)
 const points = ref<[number, number]>([0, 0])
 const hand = ref(0)
 const over = ref(false)
+const coach = ref(props.difficulty <= 3)
 const notes = ref<string[]>([])
 let starter: Seat = 0
 let timer = 0
@@ -80,7 +82,8 @@ const ending = computed(() => {
         <li>Tranque: gana la pareja con menos puntos y suma todo. Si empatan, nadie suma.</li>
       </ul>
       <p class="text-[15px]">Gana la primera pareja que llega a <b class="text-teal">{{ goal }}</b>.</p>
-      <button class="btn-primary self-start" @click="start">Repartir</button>
+      <label class="flex items-center gap-2 text-[15px]"><input v-model="coach" type="checkbox" class="accent-[#a3e635]" /> Entrenador COMPA en cada turno</label>
+      <div class="flex flex-wrap gap-2"><button class="btn-primary" @click="start">Repartir</button><RouterLink to="/juegos/domino/escuela" class="btn-ghost">Aprender desde cero</RouterLink></div>
     </div>
     <template v-else>
       <div class="flex flex-wrap gap-4 font-mono text-[13px] text-muted">
@@ -88,8 +91,10 @@ const ending = computed(() => {
         <span>Nosotros <b class="text-teal">{{ points[0] }}</b></span>
         <span>Ellos <b class="text-red">{{ points[1] }}</b></span>
         <span>Meta {{ goal }}</span>
+        <button class="ml-auto underline hover:text-teal" :aria-pressed="coach" @click="coach = !coach">{{ coach ? 'quitar' : 'poner' }} entrenador</button>
       </div>
       <div class="card flex justify-center !p-3 sm:!p-5"><DominoBoard :state="state" :interactive="state.turn === 0 && !state.over" @move="play" /></div>
+      <CoachPanel v-if="coach && !state.over && state.turn === 0" :state="state" />
       <div v-if="state.over" class="panel-hl flex flex-col gap-2 p-4" role="status">
         <div class="flex flex-wrap items-center gap-3">
           <b class="text-lg">{{ over ? (points[0] >= goal ? '¡Partida ganada!' : 'Ganaron los rivales') : ending }}</b>

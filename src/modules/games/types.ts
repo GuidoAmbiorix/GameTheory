@@ -55,6 +55,8 @@ export interface GameDef {
   /** Qué entrena, en una frase. */
   trains: string
   concepts: string[]
+  /** Curso desde cero, si el juego lo tiene. */
+  school?: { to: string; title: string; text: string }
   adapter: GameAdapter<any, any>
   lessons: Lesson<any>[]
   Board: Component

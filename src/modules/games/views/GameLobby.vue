@@ -29,6 +29,8 @@ watch(() => progress.value.open, (k) => (level.value = k), { immediate: true })
       <RouterLink to="/juegos" class="font-mono text-[12px] text-muted hover:text-teal">← sala de juegos</RouterLink>
     </PageHeader>
 
+    <RouterLink v-if="def?.school" :to="def.school.to" class="panel-hl flex flex-wrap items-center gap-x-4 gap-y-1 p-4 hover:border-teal"><b class="text-xl">{{ def.school.title }}</b><span class="text-muted">{{ def.school.text }}</span><span class="ml-auto font-mono text-[12px] text-teal">entrar →</span></RouterLink>
+
     <section v-if="def" class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
       <div class="flex flex-col gap-3">
         <h2 class="text-xl font-bold"><span class="eyebrow mr-2">//</span>Lecciones</h2>
