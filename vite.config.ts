@@ -33,6 +33,8 @@ export default defineConfig({
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2}'],
         runtimeCaching: [
+          // Motor de ajedrez: se guarda la primera vez que se usa.
+          { urlPattern: /\/stockfish\/.*\.wasm$/, handler: 'CacheFirst', options: { cacheName: 'stockfish', cacheableResponse: { statuses: [200] } } },
           {
             urlPattern: /^https:\/\/fonts\.(googleapis|gstatic)\.com\/.*/i,
             handler: 'CacheFirst',

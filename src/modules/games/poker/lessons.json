@@ -1,0 +1,107 @@
+[
+  {
+    "id": "dominadas",
+    "title": "Kuhn: jugadas que nunca convienen",
+    "concept": "estrategias dominadas",
+    "summary": "Póker mínimo: J, Q y K, una carta por jugador y una sola apuesta de 1. Antes de pensar en faroles, elimina lo que siempre es peor.",
+    "setup": { "kind": "kuhn", "hole": ["Qs", "Ks"], "hero": 1 },
+    "steps": [
+      { "move": { "a": "check" }, "text": "El rival habla primero y pasa. Tú tienes K, la carta más alta." },
+      { "move": { "a": "raise" }, "ask": true, "prompt": "Tienes K y el rival pasó. ¿Qué haces?", "text": "Apostar es dominante. Si pasas ganas 1; si apuestas ganas 1 cuando se retira y 2 cuando paga. Nunca sales peor.", "concepts": ["estrategia-dominante"] },
+      { "move": { "a": "fold" }, "text": "Se retira con Q. Ganas 1, lo mismo que pasando: la ventaja aparece las veces que paga." },
+      { "move": { "deal": { "kind": "kuhn", "hole": ["Ks", "Js"], "hero": 1 } }, "text": "Mano nueva. Ahora tienes J, la carta más baja." },
+      { "move": { "a": "raise" }, "text": "El rival apuesta. Puede tener Q o K; las dos le ganan a J." },
+      { "move": { "a": "fold" }, "ask": true, "prompt": "Tienes J y te apuestan 1.", "text": "Retirarse pierde 1; pagar pierde 2 siempre. Pagar con J está dominado: no hace falta adivinar qué tiene el rival.", "concepts": ["estrategia-dominada"] },
+      { "move": { "deal": { "kind": "kuhn", "hole": ["Qs", "Ks"], "hero": 0 } }, "text": "Mano nueva. Tienes Q y hablas primero." },
+      { "move": { "a": "check" }, "ask": true, "prompt": "Tienes Q y hablas primero.", "text": "Si apuestas con Q, J se retira y K paga: solo te pagan cuando pierdes. Pasar evita pagar ese extra y deja que J intente un farol.", "concepts": ["valor-esperado"] },
+      { "move": { "a": "raise" }, "text": "El rival apuesta. Con K apuesta siempre; con J, algunas veces. Ya no hay jugada dominada: aquí empieza la mezcla." },
+      { "move": { "a": "fold" }, "text": "Con Q ni pagar siempre ni retirarse siempre es bueno. La proporción correcta es el tema de la lección siguiente.", "concepts": ["estrategia-mixta"] }
+    ],
+    "takeaway": "Primero elimina lo dominado: no exige leer al rival. Lo que queda es la parte difícil del juego, y suele ser mucho más pequeña de lo que parecía."
+  },
+  {
+    "id": "farol-exacto",
+    "title": "Kuhn: el farol tiene una dosis exacta",
+    "concept": "estrategia mixta",
+    "summary": "Farolear nunca es malo y farolear siempre también. El equilibrio fija una proporción que deja al rival indiferente.",
+    "setup": { "kind": "kuhn", "hole": ["Qs", "Js"], "hero": 1 },
+    "steps": [
+      { "move": { "a": "check" }, "text": "El rival pasa. Tú tienes J: si pasas, pierdes 1 seguro. La única forma de ganar es que se retire." },
+      { "move": { "a": "raise" }, "ask": true, "prompt": "Tienes J. Pasar pierde seguro. Prueba el farol.", "text": "El equilibrio farolea aquí 1 de cada 3 veces. Con K apuestas siempre, así que de cada 4 apuestas 3 son de verdad y 1 es farol.", "concepts": ["estrategia-mixta"] },
+      { "move": { "a": "fold" }, "text": "Con Q, el rival paga 1 para ganar un pozo de 3: necesita acertar 1 de cada 4 veces. Justo esa es tu proporción de faroles, así que pagar o retirarse le da igual. No puede explotarte.", "concepts": ["equilibrio-de-nash"] },
+      { "move": { "deal": { "kind": "kuhn", "hole": ["Js", "Qs"], "hero": 1 } }, "text": "Ahora al revés: tienes Q y el rival habla primero." },
+      { "move": { "a": "raise" }, "text": "Apuesta. Si te retiras siempre con Q, le conviene farolear con cada J. Si pagas siempre, le conviene no farolear nunca y apostar solo con K." },
+      { "move": { "a": "call" }, "ask": true, "prompt": "Tienes Q y te apuestan. Esta vez, descubre el farol.", "text": "El equilibrio paga aquí 1 de cada 3 veces. Su farol arriesga 1 para ganar 2, así que le basta con que funcione 1 de cada 3 veces. Cuando él tiene J, tú tienes Q o K por igual: K paga siempre y Q un tercio. En total pagas 2 de cada 3 y te retiras 1 de cada 3: farolear o no le da lo mismo.", "concepts": ["estrategia-mixta", "equilibrio-de-nash"] },
+      { "move": { "deal": { "kind": "kuhn", "hole": ["Js", "Ks"], "hero": 0 } }, "text": "Última mano: tienes J y hablas primero. El equilibrio permite apostar con J hasta 1 de cada 3 veces, siempre que con K apuestes el triple de veces que con J." },
+      { "move": { "a": "check" }, "text": "Esta vez toca pasar. Decidirlo al azar es parte de la estrategia: si siguieras un patrón, el rival podría aprenderlo.", "concepts": ["compromiso-aleatorio"] },
+      { "move": { "a": "raise" }, "text": "El rival apuesta con K." },
+      { "move": { "a": "fold" }, "ask": true, "prompt": "Pasaste con J y ahora te apuestan.", "text": "J no gana nunca: retirarse. El farol se decide antes de apostar; pagar con J no es un farol, es regalar una ficha." }
+    ],
+    "takeaway": "Un buen farol no busca engañar en esta mano: hace que tus apuestas fuertes cobren. La proporción sale del precio que le ofreces al rival, no de tu intuición."
+  },
+  {
+    "id": "precio",
+    "title": "El precio del pozo",
+    "concept": "valor esperado",
+    "summary": "Pagar es comprar una probabilidad. Compara lo que cuesta con lo que hay en el pozo y con las cartas que te salvan.",
+    "setup": { "kind": "holdem", "hole": ["Kc Kd", "Ah 9h"], "board": "Qh 7h 3s 2c 5h", "hero": 1 },
+    "steps": [
+      { "move": { "a": "raise" }, "text": "El rival sube a 4 desde el botón." },
+      { "move": { "a": "call" }, "ask": true, "prompt": "Tienes A♥ 9♥. Pagar cuesta 2.", "text": "Pagas 2 para un pozo de 6: necesitas 25 %. Un as con otra carta del mismo palo supera eso contra casi cualquier mano.", "concepts": ["valor-esperado"] },
+      { "move": { "a": "check" }, "text": "Flop con dos corazones: tienes cuatro para el color. Pasas para ver qué hace." },
+      { "move": { "a": "raise" }, "text": "Apuesta 2. El pozo queda en 10." },
+      { "move": { "a": "call" }, "ask": true, "prompt": "Quedan 9 corazones entre 47 cartas ocultas. ¿Pagas 2 para ganar 10?", "text": "La carta siguiente completa el color 9 de 47 veces: 19 %. El precio pide 2 de 12: 17 %. Alcanza sin contar el as ni la segunda carta que viene.", "concepts": ["probabilidad-condicional", "valor-esperado"] },
+      { "move": { "a": "check" }, "text": "El 2♣ no ayuda." },
+      { "move": { "a": "raise" }, "text": "Apuesta 4. El pozo es 16 y pagar cuesta 4: el precio pide 20 %. Tienes 9 de 46: 19,6 %." },
+      { "move": { "a": "call" }, "ask": true, "prompt": "19,6 % contra 20 %. ¿Pagas?", "text": "Está casi exacto, y si llega el corazón cobrarás otra apuesta de 4. Esas ganancias futuras cuentan: ganarías 20 y no 16, y entonces basta 16,7 %.", "concepts": ["valor-esperado", "anticipacion"] },
+      { "move": { "a": "raise" }, "ask": true, "prompt": "Llegó el 5♥: tienes el mejor color posible.", "text": "Apuestas por valor. Con la mejor mano, pasar y esperar corre el riesgo de no cobrar nada." },
+      { "move": { "a": "call" }, "text": "Paga con pareja de reyes. Ganaste esta vez, pero la decisión ya era correcta antes de ver la última carta.", "concepts": ["sesgo-de-resultado"] },
+      { "move": { "deal": { "kind": "holdem", "hole": ["As Kd", "9c 8c"], "board": "Qh 6d 5s Kh 7d", "hero": 1 } }, "text": "Otra mano, con un proyecto peor." },
+      { "move": { "a": "call" }, "text": "El rival solo completa la ciega." },
+      { "move": { "a": "check" }, "text": "Ves el flop gratis. El pozo es 4." },
+      { "move": { "a": "check" }, "text": "Q-6-5: solo un 7 te daría escalera." },
+      { "move": { "a": "check" }, "text": "El rival también pasa: otra carta gratis." },
+      { "move": { "a": "check" }, "text": "El K♥ no cambia tu mano." },
+      { "move": { "a": "raise" }, "text": "Apuesta 4. El pozo es 8." },
+      { "move": { "a": "fold" }, "ask": true, "prompt": "Te sirven cuatro sietes entre 46 cartas. Pagar cuesta 4 para ganar 8.", "text": "4 de 46 es 8,7 % y el precio pide 33 %. Ni sumando otra apuesta futura alcanza. Que el 7 fuera a salir no cambia la decisión: no lo sabías.", "concepts": ["valor-esperado", "sesgo-de-resultado"] }
+    ],
+    "takeaway": "Precio = lo que pagas ÷ (pozo + lo que pagas). Si tu probabilidad es mayor, paga; si es menor, suma lo que cobrarás después y vuelve a comparar. Juzga la decisión, no la carta que salió."
+  },
+  {
+    "id": "semifarol",
+    "title": "Semi-farol: dos formas de ganar",
+    "concept": "amenaza creíble",
+    "summary": "Apostar con un proyecto gana si el rival se retira y también si la carta llega. Sumar las dos vías cambia la cuenta.",
+    "setup": { "kind": "holdem", "hole": ["Js Td", "Ac 5c"], "board": "Kc 8c 2d 3h 9s", "hero": 1 },
+    "steps": [
+      { "move": { "a": "call" }, "text": "El rival completa la ciega." },
+      { "move": { "a": "check" }, "text": "Ves el flop con A♣ 5♣. Pozo de 4." },
+      { "move": { "a": "raise" }, "ask": true, "prompt": "Flop K♣ 8♣ 2♦: tienes proyecto de color y ninguna pareja. Hablas primero.", "text": "Apuestas 2 para ganar 4. Como farol puro tendría que funcionar 1 de cada 3 veces. Pero si te pagan aún completas el color cerca del 35 % de las veces entre las dos cartas, así que necesitas mucho menos.", "concepts": ["valor-esperado"] },
+      { "move": { "a": "call" }, "text": "Paga con J-10. No tiene nada hecho, pero no te creyó todavía." },
+      { "move": { "a": "raise" }, "ask": true, "prompt": "El 3♥ no ayuda. ¿Mantienes la presión?", "text": "Ahora apuestas 4 para ganar 8. Repetir la apuesta es coherente con una mano fuerte: es la misma historia que contaste en el flop. Un farol que cambia de historia deja de ser creíble.", "concepts": ["senal", "actualizacion-bayesiana"] },
+      { "move": { "a": "fold" }, "text": "Se retira. Ganaste sin completar nada. Con las mismas cartas, pasar y esperar solo te dejaba una vía." }
+    ],
+    "takeaway": "Elige para tus faroles las manos que todavía pueden mejorar. Cuando el rival se retira ganas ya, y cuando no se retira sigues teniendo una probabilidad real."
+  },
+  {
+    "id": "cazar-faroles",
+    "title": "Pagar o retirarse al final",
+    "concept": "actualizar creencias",
+    "summary": "En la última ronda ya no hay cartas por venir. Todo depende de qué manos apostaría así el rival.",
+    "setup": { "kind": "holdem", "hole": ["7s 6s", "Qd Jd"], "board": "Js 5s 2h Kd 3c", "hero": 1 },
+    "steps": [
+      { "move": { "a": "raise" }, "text": "El rival sube desde el botón. Mano a mano se sube con muchas cartas distintas: dice poco." },
+      { "move": { "a": "call" }, "text": "Pagas con Q♦ J♦. Pozo de 8." },
+      { "move": { "a": "check" }, "text": "Flop J-5-2: tienes la pareja más alta de la mesa." },
+      { "move": { "a": "raise" }, "text": "Apuesta 2. Puede tener una jota, una pareja mayor, un proyecto de picas o nada." },
+      { "move": { "a": "call" }, "ask": true, "prompt": "Pareja de jotas. ¿Pagas 2 para ganar 10?", "text": "Pides 17 % y tienes bastante más. Pagar deja además que siga apostando con sus manos débiles." },
+      { "move": { "a": "check" }, "text": "Sale K♦. Es una carta que te asusta a ti y que él puede fingir que tiene." },
+      { "move": { "a": "raise" }, "text": "Apuesta 4. Pozo de 16." },
+      { "move": { "a": "call" }, "ask": true, "prompt": "Pagar cuesta 4 para ganar 16.", "text": "Basta con ganar 1 de cada 5 veces. Actualiza por partes: un rey apostaría siempre, y también las picas que no llegaron. No descartes las segundas porque la carta dé miedo.", "concepts": ["actualizacion-bayesiana", "regla-de-bayes"] },
+      { "move": { "a": "check" }, "text": "El 3♣ no completa las picas. Todos los proyectos de color fallaron." },
+      { "move": { "a": "raise" }, "text": "Apuesta 4 otra vez. Pozo de 24." },
+      { "move": { "a": "call" }, "ask": true, "prompt": "Última apuesta: 4 para ganar 24.", "text": "El precio pide 4 de 28: 14 %. No necesitas creer que farolea; solo que lo hace una de cada siete veces. Con tantos proyectos fallados, es razonable.", "concepts": ["valor-esperado"] }
+    ],
+    "takeaway": "La pregunta no es «¿está faroleando?», sino «¿farolea más veces de las que pide el precio?». Cuanto mayor es el pozo frente a la apuesta, menos seguridad necesitas."
+  }
+]
