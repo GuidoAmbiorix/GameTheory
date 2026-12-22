@@ -26,7 +26,7 @@ export async function importDoc(db: GTDatabase, doc: SaveDoc) {
   await db.transaction('rw', tables, async () => {
     for (const t of SYNC_TABLES) {
       const table = db.table(t)
-      let rows = doc.records[t]
+      let rows = doc.records[t] ?? []
       if (t === 'notes' || t === 'bookmarks') {
         const ids = new Map(((await table.toArray()) as SyncRecord[]).map((r) => [r.uid as string, r.id as number]))
         rows = rows.map((r) => {

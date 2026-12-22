@@ -3,7 +3,7 @@ import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import {
   IconHome, IconRoute, IconBooks, IconBulb, IconPencil, IconNotes, IconSearch, IconLock,
-  IconUserBolt, IconDeviceGamepad2, IconDots, IconX, IconChessKnight,
+  IconUserBolt, IconDeviceGamepad2, IconPuzzle, IconDots, IconX, IconChessKnight,
 } from '@tabler/icons-vue'
 import { useLayoutStore } from '@/stores/layout'
 import { useLockStore } from '@/stores/lock'
@@ -22,12 +22,13 @@ const nav = [
   { to: '/especializacion', label: 'Especialización', short: 'Ruta', icon: IconRoute },
   { to: '/biblioteca', label: 'Biblioteca', icon: IconBooks },
   { to: '/personaje', label: 'Personaje', icon: IconUserBolt },
+  { to: '/juegos', label: 'Juegos', icon: IconPuzzle },
   { to: '/conceptos', label: 'Conceptos', icon: IconBulb },
   { to: '/ejercicios', label: 'Ejercicios', icon: IconPencil },
   { to: '/notas', label: 'Notas y marcadores', short: 'Notas', icon: IconNotes },
   { to: '/partida', label: 'Partida', icon: IconDeviceGamepad2 },
 ]
-const tabs = nav.filter((n) => ['/', '/especializacion', '/biblioteca', '/personaje'].includes(n.to))
+const tabs = nav.filter((n) => ['/', '/biblioteca', '/juegos', '/personaje'].includes(n.to))
 const more = nav.filter((n) => !tabs.includes(n))
 const isActive = (to: string) => (to === '/' ? route.path === '/' : route.path.startsWith(to))
 const moreActive = computed(() => more.some((m) => isActive(m.to)))

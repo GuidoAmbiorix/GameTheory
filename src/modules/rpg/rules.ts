@@ -1,7 +1,16 @@
 // Reglas del personaje. Todo se deriva de los registros guardados (capítulos leídos, posiciones, misiones),
 // nunca de contadores sueltos: así la mezcla entre dispositivos no puede descuadrar la experiencia.
 
-export const XP = { page: 5, chapter: 50, book: 500, mission: 120 }
+export const XP = { page: 5, chapter: 50, book: 500, mission: 120, lesson: 100, guess: 40, win: 30 }
+
+export interface GameResult {
+  kind: 'lesson' | 'guess' | 'match'
+  result: string
+  difficulty: number
+}
+/** Experiencia ganada en el apartado de juegos. */
+export const gameXp = (records: GameResult[]) =>
+  records.reduce((s, r) => s + (r.kind === 'lesson' ? XP.lesson : r.kind === 'guess' ? XP.guess : r.result === 'win' ? XP.win * r.difficulty : 0), 0)
 
 export const xpForLevel = (n: number) => Math.round(100 * Math.pow(n, 1.5))
 
@@ -55,6 +64,7 @@ export interface CharacterInput {
   read: { bookSlug: string; chapter: number; readAt: string }[]
   positions: { bookSlug: string; chapter: number; maxRatio: number; pagesEq: number; updatedAt: string }[]
   missions: { level: number; doneAt: string }[]
+  games?: (GameResult & { at: string })[]
 }
 
 export interface Branch {
@@ -73,7 +83,7 @@ export interface Character {
   into: number
   need: number
   title: string
-  stats: { pages: number; chapters: number; books: number; missions: number }
+  stats: { pages: number; chapters: number; books: number; missions: number; gameXp: number }
   branches: Branch[]
   streak: number
 }
@@ -83,8 +93,8 @@ export function computeCharacter(input: CharacterInput, now = new Date()): Chara
   const readByBook = new Map<string, number>()
   for (const r of input.read) readByBook.set(r.bookSlug, (readByBook.get(r.bookSlug) ?? 0) + 1)
   const done = new Set(input.books.filter((b) => b.chapterCount > 0 && (readByBook.get(b.slug) ?? 0) >= b.chapterCount).map((b) => b.slug))
-  const stats = { pages, chapters: input.read.length, books: done.size, missions: input.missions.length }
-  const xp = stats.pages * XP.page + stats.chapters * XP.chapter + stats.books * XP.book + stats.missions * XP.mission
+  const stats = { pages, chapters: input.read.length, books: done.size, missions: input.missions.length, gameXp: gameXp(input.games ?? []) }
+  const xp = stats.pages * XP.page + stats.chapters * XP.chapter + stats.books * XP.book + stats.missions * XP.mission + stats.gameXp
   const lv = levelFromXp(xp)
   const known = new Set(input.books.map((b) => b.slug))
 
@@ -103,6 +113,6 @@ export function computeCharacter(input: CharacterInput, now = new Date()): Chara
     }
   })
 
-  const dates = [...input.read.map((r) => r.readAt), ...input.positions.map((p) => p.updatedAt), ...input.missions.map((m) => m.doneAt)]
+  const dates = [...input.read.map((r) => r.readAt), ...input.positions.map((p) => p.updatedAt), ...input.missions.map((m) => m.doneAt), ...(input.games ?? []).map((g) => g.at)]
   return { xp, ...lv, title: titleFor(lv.level), stats, branches, streak: streakDays(dates, now) }
 }

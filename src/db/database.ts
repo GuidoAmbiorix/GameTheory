@@ -58,6 +58,18 @@ export interface MissionRow {
   level: number
   doneAt: string
 }
+export type GameId = 'nim' | 'hex' | 'poker' | 'domino' | 'chess'
+/** Resultado de un juego. id: `juego:lesson:<lección>`, `juego:guess:<lección>:<paso>` o `juego:match:<uuid>`. */
+export interface GameRecordRow {
+  id: string
+  game: GameId
+  kind: 'lesson' | 'guess' | 'match'
+  ref: string
+  result: 'done' | 'win' | 'loss' | 'draw'
+  /** 1–4 en partidas contra la máquina; 0 en lecciones. */
+  difficulty: number
+  at: string
+}
 export interface ProfileRow {
   key: string
   value: unknown
@@ -77,7 +89,7 @@ export interface MetaRow {
 
 /** Tablas de contenido: se reconstruyen al sembrar. Las de usuario (progress, notes, bookmarks) nunca se tocan al sembrar. */
 export const CONTENT_TABLES = ['books', 'chapters', 'concepts', 'conceptLinks', 'exercises', 'meta'] as const
-export const USER_TABLES = ['progress', 'notes', 'bookmarks', 'readingPos', 'missions', 'profile', 'tombstones'] as const
+export const USER_TABLES = ['progress', 'notes', 'bookmarks', 'readingPos', 'missions', 'profile', 'tombstones', 'gameRecords'] as const
 
 export class GTDatabase extends Dexie {
   books!: Table<BookRow, string>
@@ -93,6 +105,7 @@ export class GTDatabase extends Dexie {
   missions!: Table<MissionRow, string>
   profile!: Table<ProfileRow, string>
   tombstones!: Table<TombstoneRow, string>
+  gameRecords!: Table<GameRecordRow, string>
 
   constructor(name = 'game-theory') {
     super(name)
@@ -122,6 +135,7 @@ export class GTDatabase extends Dexie {
         await tx.table('notes').toCollection().modify((n: NoteRow) => { n.uid ??= newUid() })
         await tx.table('bookmarks').toCollection().modify((b: BookmarkRow) => { b.uid ??= newUid() })
       })
+    this.version(4).stores({ gameRecords: 'id,game,kind' })
     // Toda nota o marcador nuevo (incluidos los de un respaldo) recibe su uid.
     this.notes.hook('creating', (_k, obj) => { obj.uid ??= newUid() })
     this.bookmarks.hook('creating', (_k, obj) => { obj.uid ??= newUid() })

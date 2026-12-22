@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { XP, xpForLevel, levelFromXp, titleFor, starsFor, streakDays, computeCharacter, type CharacterInput } from '@/modules/rpg/rules'
+import { XP, gameXp, xpForLevel, levelFromXp, titleFor, starsFor, streakDays, computeCharacter, type CharacterInput } from '@/modules/rpg/rules'
 
 describe('niveles', () => {
   it('la experiencia por nivel crece', () => {
@@ -72,7 +72,7 @@ describe('personaje', () => {
   it('suma la experiencia de todas las fuentes', () => {
     const c = computeCharacter(input, now)
     // páginas: 10 + round(3.5)=4 → 14 · capítulos: 3 · libros: 1 (a) · misiones: 1
-    expect(c.stats).toEqual({ pages: 14, chapters: 3, books: 1, missions: 1 })
+    expect(c.stats).toEqual({ pages: 14, chapters: 3, books: 1, missions: 1, gameXp: 0 })
     expect(c.xp).toBe(14 * XP.page + 3 * XP.chapter + 1 * XP.book + 1 * XP.mission)
   })
   it('arma ramas con habilidades y estrellas', () => {
@@ -82,5 +82,18 @@ describe('personaje', () => {
     // Los libros que aún no existen no cuentan para el total.
     expect(c.branches[1]).toMatchObject({ booksDone: 0, booksTotal: 1, stars: 0 })
     expect(c.streak).toBe(2)
+  })
+})
+
+describe('juegos', () => {
+  it('da experiencia por lecciones, aciertos y victorias según dificultad', () => {
+    expect(
+      gameXp([
+        { kind: 'lesson', result: 'done', difficulty: 0 },
+        { kind: 'guess', result: 'done', difficulty: 0 },
+        { kind: 'match', result: 'win', difficulty: 3 },
+        { kind: 'match', result: 'loss', difficulty: 4 },
+      ]),
+    ).toBe(100 + 40 + 90)
   })
 })

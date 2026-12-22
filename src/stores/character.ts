@@ -12,12 +12,13 @@ export interface Toast {
 }
 
 async function loadCharacter(): Promise<Character> {
-  const [books, curriculum, read, positions, missions] = await Promise.all([
+  const [books, curriculum, read, positions, missions, games] = await Promise.all([
     db.books.toArray(),
     getCurriculum(),
     db.progress.toArray(),
     db.readingPos.toArray(),
     db.missions.toArray(),
+    db.gameRecords.toArray(),
   ])
   return computeCharacter({
     books: books.map((b) => ({ slug: b.slug, level: b.level, chapterCount: b.chapterCount })),
@@ -25,6 +26,7 @@ async function loadCharacter(): Promise<Character> {
     read,
     positions,
     missions,
+    games,
   })
 }
 

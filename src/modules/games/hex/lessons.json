@@ -1,0 +1,57 @@
+[
+  {
+    "id": "doble-amenaza",
+    "title": "Dos caminos: la amenaza que no se puede tapar",
+    "concept": "amenaza doble",
+    "summary": "Tablero 5×5. Rojo une arriba con abajo; Azul, izquierda con derecha. Mira cómo Rojo elige casillas que dejan siempre dos caminos libres: Azul solo puede tapar uno por turno.",
+    "setup": { "n": 5 },
+    "steps": [
+      { "move": "c3", "text": "Rojo abre en el centro: es la casilla con más vecinos y más caminos hacia ambos bordes.", "concepts": ["ventaja-del-primero-en-mover"] },
+      { "move": "c2", "text": "Azul bloquea el paso directo hacia arriba." },
+      { "move": "d2", "ask": true, "prompt": "Rojo: sigue hacia arriba sin que Azul pueda cortarte.", "text": "d2 toca a c3 y tiene DOS casillas libres en la fila de arriba (d1 y e1). Si Azul tapa una, Rojo toma la otra: la conexión con el borde ya está asegurada.", "concepts": ["estrategia-ganadora"] },
+      { "move": "d1", "text": "Azul tapa una de las dos." },
+      { "move": "e1", "ask": true, "prompt": "Asegura el borde de arriba.", "text": "Rojo toma la otra. Así funciona una amenaza doble: obliga al rival a responder y siempre te queda una salida." },
+      { "move": "b4", "text": "Azul intenta frenar el camino hacia abajo." },
+      { "move": "c4", "ask": true, "prompt": "Ahora hacia abajo, con dos salidas.", "text": "c4 toca a c3 y tiene dos casillas libres en la última fila (b5 y c5). Mismo patrón: dos caminos, uno por turno para el rival." },
+      { "move": "c5", "text": "Azul tapa c5." },
+      { "move": "b5", "ask": true, "prompt": "Cierra la conexión.", "text": "Rojo toma b5 y une arriba con abajo: e1–d2–c3–c4–b5. Gana Rojo.", "concepts": ["estrategia-ganadora"] }
+    ],
+    "takeaway": "Una jugada que crea dos amenazas a la vez vale más que dos jugadas con una amenaza cada una: el rival solo puede responder a una. Es la misma lógica de la estrategia espejo: para toda jugada del rival tienes respuesta."
+  },
+  {
+    "id": "puente",
+    "title": "El puente",
+    "concept": "conexión virtual",
+    "summary": "Dos fichas separadas por un hueco, pero con dos casillas comunes libres, están conectadas aunque no se toquen: si el rival ocupa una, tú ocupas la otra.",
+    "setup": { "n": 5 },
+    "steps": [
+      { "move": "c3", "text": "Rojo abre en el centro." },
+      { "move": "d2", "text": "Azul bloquea arriba a la derecha." },
+      { "move": "b2", "ask": true, "prompt": "Avanza dos pasos de golpe, sin perder la conexión con c3.", "text": "b2 no toca a c3, pero ambas comparten dos vecinas libres: c2 y b3. Eso es un puente: una conexión virtual. Avanzas el doble que con una ficha pegada.", "concepts": ["estrategia-ganadora"] },
+      { "move": "c2", "text": "Azul entra en el puente ocupando c2." },
+      { "move": "b3", "ask": true, "prompt": "Azul se metió en tu puente. ¿Qué haces?", "text": "Respondes en la otra casilla común. El puente nunca se rompe si contestas en el acto: es una amenaza doble pequeña y reutilizable." },
+      { "move": "b1", "text": "Azul tapa una de las dos salidas de b2 hacia arriba." },
+      { "move": "c1", "ask": true, "prompt": "Asegura arriba.", "text": "b2 tenía dos casillas en el borde (b1 y c1): Rojo toma la que queda." },
+      { "move": "c4", "text": "Azul bloquea abajo." },
+      { "move": "b4", "ask": true, "prompt": "Baja hacia el borde inferior.", "text": "b4 toca a c3 y tiene dos casillas en la última fila: a5 y b5." },
+      { "move": "a5", "text": "Azul tapa una." },
+      { "move": "b5", "ask": true, "prompt": "Cierra.", "text": "c1–b2–b3–c3–b4–b5: Rojo conecta y gana." }
+    ],
+    "takeaway": "No hace falta que tus fichas se toquen para estar unidas: basta con que el rival no pueda cortarlas. Pensar en conexiones aseguradas en lugar de jugadas sueltas es pensar en estrategias, no en movimientos."
+  },
+  {
+    "id": "robo-de-estrategia",
+    "title": "Por qué el primero siempre puede ganar",
+    "concept": "robo de estrategia",
+    "summary": "En 3×3, Rojo gana jugando en el centro. Pero lo importante es el argumento de John Nash: en cualquier tamaño de tablero el primer jugador tiene una estrategia ganadora, aunque nadie la conozca.",
+    "setup": { "n": 3 },
+    "steps": [
+      { "move": "b2", "ask": true, "prompt": "Rojo empieza. ¿Dónde juegas en 3×3?", "text": "En el centro, b2 tiene dos casillas libres hacia arriba (b1, c1) y dos hacia abajo (a3, b3). Son dos amenazas dobles independientes: Rojo ya ganó.", "concepts": ["ventaja-del-primero-en-mover"] },
+      { "move": "b1", "text": "Azul tapa una salida de arriba." },
+      { "move": "c1", "ask": true, "prompt": "Responde.", "text": "Rojo toma la otra." },
+      { "move": "a3", "text": "Azul tapa una salida de abajo." },
+      { "move": "b3", "ask": true, "prompt": "Termina.", "text": "Rojo conecta c1–b2–b3. Ahora el argumento general: Hex no puede terminar en empate, así que alguno de los dos tiene una estrategia ganadora. Si la tuviera el segundo, el primero podría jugar una ficha cualquiera y después copiar la estrategia del segundo como si él fuera el segundo. Una ficha de más nunca estorba en Hex, así que ganaría el primero: contradicción. Luego la estrategia ganadora es del primero.", "concepts": ["robo-de-estrategia", "estrategia-ganadora"] }
+    ],
+    "takeaway": "Se puede saber QUIÉN gana un juego sin saber CÓMO: el robo de estrategia lo prueba por contradicción. Por eso en Hex de torneo existe la regla de intercambio: el segundo puede quedarse con la primera jugada del rival, y así el primero no tiene incentivo para abrir demasiado fuerte."
+  }
+]
