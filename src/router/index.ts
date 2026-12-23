@@ -30,7 +30,7 @@ const router = createRouter({
 
 router.afterEach((to) => {
   const t = to.meta.title as string | undefined
-  document.title = t ? `${t} · Una guía para la acción` : 'Una guía para la acción'
+  document.title = t ? `${t} · The Society` : 'The Society'
 })
 
 export default router

@@ -25,7 +25,7 @@ function toggleAction() {
 
 <template>
   <div class="flex flex-col gap-12">
-    <h1 class="sr-only">Una guía para la acción</h1>
+    <h1 class="sr-only">The Society</h1>
     <section class="grid items-center gap-8 lg:grid-cols-[minmax(0,440px)_minmax(0,1fr)] lg:gap-14">
       <RoundTable class="mx-auto max-w-[440px]" :seats="seats" :level="me.character.level" :title="me.character.title" />
 

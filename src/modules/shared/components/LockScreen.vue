@@ -28,7 +28,7 @@ async function submit() {
   <div class="door grid min-h-screen place-items-center px-5 py-8">
     <form class="flex w-full max-w-[360px] flex-col items-center gap-6 text-center" @submit.prevent="submit">
       <SealMark :size="118" class="text-teal" />
-      <h1 class="text-[clamp(36px,11vw,46px)] leading-[1.08]">Una guía para la acción</h1>
+      <h1 class="text-[clamp(36px,11vw,46px)] leading-[1.08]">The Society</h1>
       <div class="flex w-full flex-col gap-3">
         <label for="clave" class="text-[15px] text-muted">Escribe tu clave personal</label>
         <input

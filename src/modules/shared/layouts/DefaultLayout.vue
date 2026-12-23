@@ -56,7 +56,7 @@ const link = computed(() =>
     <aside class="sticky top-0 hidden h-screen w-60 flex-none flex-col gap-6 overflow-y-auto border-r border-line bg-bg/80 p-5 backdrop-blur lg:flex">
       <RouterLink to="/" class="flex items-center gap-2.5">
         <SealMark :size="38" simple class="flex-none text-teal" />
-        <span class="font-display text-[19px] font-medium leading-[1.1]">Una guía para la acción</span>
+        <span class="font-display text-[19px] font-medium leading-[1.1]">The Society</span>
       </RouterLink>
       <RouterLink to="/partida" class="flex items-center gap-2 text-[13.5px] text-muted hover:text-ink">
         <span class="h-2 w-2 rounded-full" :class="link.dot"></span> {{ link.text }}

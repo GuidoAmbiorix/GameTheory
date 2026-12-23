@@ -14,8 +14,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
-        name: 'Una guía para la acción',
-        short_name: 'La acción',
+        name: 'The Society',
+        short_name: 'The Society',
         description: 'Libros, juegos y acciones para decidir, influir y liderar mejor.',
         lang: 'es',
         start_url: '.',

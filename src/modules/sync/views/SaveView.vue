@@ -50,7 +50,7 @@ async function download() {
   const url = URL.createObjectURL(new Blob([JSON.stringify(doc, null, 2)], { type: 'application/json' }))
   const a = document.createElement('a')
   a.href = url
-  a.download = `guia-para-la-accion-${new Date().toISOString().slice(0, 10)}.json`
+  a.download = `the-society-${new Date().toISOString().slice(0, 10)}.json`
   a.click()
   URL.revokeObjectURL(url)
 }
