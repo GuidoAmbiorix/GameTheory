@@ -23,6 +23,7 @@ const router = createRouter({
       children: [...curriculumRoutes, ...libraryRoutes, ...conceptsRoutes, ...exercisesRoutes, ...notesRoutes, ...searchRoutes, ...rpgRoutes, ...syncRoutes, ...gamesRoutes, ...gymRoutes, ...specialtiesRoutes, ...membersRoutes],
     },
     { path: '/admin', name: 'admin', component: () => import('@/modules/members/views/AdminView.vue'), meta: { title: 'Administrar la mesa', open: true } },
+    { path: '/a-oscuras/:slug/:chapter', name: 'dark', component: () => import('@/modules/immersion/DarkView.vue'), meta: { title: 'A oscuras' } },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
   scrollBehavior: (to, _from, saved) => saved ?? (to.hash ? { el: to.hash, top: 80 } : { top: 0 }),

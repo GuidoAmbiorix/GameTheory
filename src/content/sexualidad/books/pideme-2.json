@@ -5,7 +5,7 @@
  "year": 2013,
  "level": 16,
  "order": 93,
- "version": 2,
+ "version": 4,
  "sourceNote": "Inspirado en los temas de la novela, sin su historia. Las escenas son originales. Los temas se buscaron en el texto; no se leyó entera.",
  "intro": "El deseo cuando ya son pareja: convertir el enfado en acercamiento, jugar con una pluma, elegir juguetes juntos, bailar a oscuras y ser la fantasía del otro.",
  "whyItMatters": "La convivencia trae discusiones y rutina. Esta ruta enseña a jugar dentro de ella.",
@@ -13,7 +13,7 @@
   {
    "number": 1,
    "title": "Después de la tormenta",
-   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "lede": "Primero vívelo a oscuras. Después vuelve aquí: lo entiendes y lo haces tuyo.",
    "centralIdea": "Primero se arregla lo que dolió; luego el fuego que queda se aprovecha.",
    "simple": [],
    "rules": [],
@@ -30,14 +30,6 @@
    "keyTerms": [],
    "exercises": [],
    "applied": {
-    "scene": [
-     "La discusión terminó hace una hora y la casa sigue en silencio. Estás en la cocina, de espaldas, lavando una taza que ya está limpia.",
-     "Entra. No dice nada. Se queda en el marco de la puerta y sientes su mirada en la nuca.",
-     "—Tenías razón en una cosa —dice.",
-     "—¿En cuál?",
-     "—Ven y te la digo.",
-     "Te das la vuelta con las manos mojadas. Hay dos metros de cocina. Los cruza él. No te besa: apoya la frente en la tuya y espera. Eres tú quien inclina la boca, y todo lo que gritaron se vuelve de golpe otra clase de calor."
-    ],
     "why": [
      {
       "title": "La energía sigue ahí",
@@ -69,12 +61,156 @@
      }
     ],
     "avoid": "Usar el sexo para no hablar del problema. Si solo se tapa, vuelve más grande."
-   }
+   },
+   "immersion": [
+    "Hace una hora que nadie habla en esta casa.",
+    "Estás en la cocina, lavando una taza que ya está limpia. Oyes cómo llega y se queda en la puerta. Notas sus ojos en la nuca.",
+    "—Tenías razón en lo del jueves —dice.",
+    "Cierras el grifo.",
+    "—Debí avisarte. No lo hice porque me daba vergüenza. Lo siento.",
+    "No hay un «pero». Lo esperas y no llega.",
+    {
+     "options": [
+      {
+       "label": "«Yo también te grité»",
+       "beats": [
+        "—Yo también te grité.",
+        "—Un poco.",
+        "—Bastante.",
+        "Algo parecido a una sonrisa. No llega a serlo, pero se queda en la habitación."
+       ]
+      },
+      {
+       "label": "«Dilo otra vez»",
+       "beats": [
+        "—Dilo otra vez.",
+        "—Lo siento.",
+        "Lo dice más despacio. Y esta vez lo dice mirándote la boca."
+       ]
+      }
+     ]
+    },
+    "Te das la vuelta. Tienes las manos mojadas y no sabes dónde ponerlas.",
+    "Se acerca. Un paso. Mira si te apartas. No te apartas. Otro.",
+    "Todavía te late la rabia en alguna parte, pero ha cambiado de sitio. Ha bajado.",
+    "—Sigo sin querer que me toques —dices.",
+    "—No te estoy tocando.",
+    "Es verdad. Tiene una mano en la encimera a cada lado de ti. Estás en medio, y no te roza ni la tela.",
+    "Se oye gotear el grifo. Notas su respiración en la frente. Te molesta lo bien que huele.",
+    "—¿Estamos bien? —pregunta—. De verdad. Antes de nada.",
+    "Lo piensas. Lo miras por dentro. Sí.",
+    "—Estamos bien.",
+    "—Entonces dime cuándo.",
+    "Le pones las dos manos mojadas en el pecho. La camisa se le pega a la piel y ves cómo aguanta el frío sin moverse.",
+    "Agarras la tela.",
+    "—Cuándo —dices.",
+    "Tiras de la camisa. Viene.",
+    "El primer beso todavía tiene pelea dentro. Es duro, con dientes, con una hora de silencio. En mitad del beso cambia. Lo notas cambiar: se le afloja la boca, y se le escapa un «perdona» que tú te tragas.",
+    "—Ya está —dices—. Ya está. Ven.",
+    "Te sube a la encimera. La taza limpia cae al fregadero y no se rompe. Tus piernas le rodean la cintura como si hubieran estado esperando el permiso.",
+    "Tienes las manos mojadas todavía. Dejas huellas por toda su espalda, frías, y ve cómo la piel se le levanta detrás de cada una.",
+    {
+     "options": [
+      {
+       "label": "«No seas tan suave»",
+       "beats": [
+        "—No seas tan suave.",
+        "Te mira. Comprueba. Y te agarra las caderas y te trae al borde de un tirón, y todo el aire de la cocina se queda sin sitio."
+       ]
+      },
+      {
+       "label": "«Despacio. Me dolió»",
+       "beats": [
+        "—Despacio —dices—. Me dolió.",
+        "—Ya lo sé.",
+        "Va tan despacio que vuelve a doler, pero de otra manera. Te besa los párpados. Te besa la mano con la que fregabas."
+       ]
+      }
+     ]
+    },
+    "La luz del extractor. El grifo goteando. Cosas de todos los días, y en medio, esto.",
+    "Se te enreda la rabia con las ganas y resulta que llevaban la misma ropa. Le clavas los dedos. Te contesta con la cadera.",
+    "—Te eché de menos a dos metros —dice contra tu cuello.",
+    "Eso. Es eso lo que te rompe.",
+    {
+     "rush": [
+      "dos",
+      "metros",
+      "dos",
+      "metros",
+      "ven",
+      "más",
+      "más",
+      "aquí"
+     ]
+    },
+    "Apoyas la cara en su hombro y tiemblas, y no es solo placer, y te abraza como si lo supiera.",
+    "El grifo sigue goteando. Estira el brazo y lo cierra.",
+    "—La próxima vez —dices— discutimos en la habitación.",
+    "—¿La próxima vez? —dice—. Yo no he terminado de pedirte perdón.",
+    "La rabia ya se ha ido. Ha dejado el cuerpo abierto, sin cáscara.",
+    {
+     "options": [
+      {
+       "label": "Dejas que te lo pida con la boca",
+       "beats": [
+        "Se arrodilla en la cocina. No hay teatro. Apoya la frente en tu vientre un momento largo.",
+        "—Dime si puedo.",
+        "—Puedes.",
+        "Los besos suben por dentro del muslo como quien sube una escalera a oscuras: probando cada peldaño."
+       ]
+      },
+      {
+       "label": "Se lo pides tú, de rodillas",
+       "beats": [
+        "Te arrodillas. Apoyas la frente en su vientre. Le notas aflojar, por fin, algo que tenía apretado desde el martes.",
+        "—¿Puedo?",
+        "—Llevo dos metros esperándote."
+       ]
+      }
+     ]
+    },
+    "Nada de ir directo. Con alguien que viene de una tormenta se va despacio. Primero la calma. Luego el calor.",
+    "La lengua, plana. Una caricia que dice «lo siento». Otra que dice «sigo aquí».",
+    {
+     "options": [
+      {
+       "label": "Una mano busca la tuya",
+       "beats": [
+        "Se entrelazan los dedos sobre el vientre. Ahora lo que pasa abajo se aprieta arriba. Se oye en las manos."
+       ]
+      },
+      {
+       "label": "Un «no pares» entre dientes",
+       "beats": [
+        "«No pares.» No para. En todo el día no se habían entendido tan bien."
+       ]
+      }
+     ]
+    },
+    "Los mismos dos metros, recorridos milímetro a milímetro. El mismo sitio. La misma presión. Sin discutir nada.",
+    "Se dobla una espalda sobre el mármol. Algo que era un nudo empieza a deshacerse desde abajo.",
+    {
+     "rush": [
+      "perdón",
+      "sí",
+      "perdón",
+      "sí",
+      "perdón",
+      "sí",
+      "sí",
+      "sí"
+     ]
+    },
+    "—Perdonad{o|a} —dices.",
+    "Lo piensas mejor.",
+    "—Casi. Vuelve a explicármelo."
+   ]
   },
   {
    "number": 2,
    "title": "La pluma",
-   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "lede": "Primero vívelo a oscuras. Después vuelve aquí: lo entiendes y lo haces tuyo.",
    "centralIdea": "Lo más ligero puede ser lo más intenso.",
    "simple": [],
    "rules": [],
@@ -91,16 +227,6 @@
    "keyTerms": [],
    "exercises": [],
    "applied": {
-    "scene": [
-     "—No puedes moverte —le dices—. Si te mueves, empiezo otra vez.",
-     "Se ríe, tumbado, con las manos bajo la nuca. Deja de reírse cuando la pluma le toca el cuello.",
-     "Baja por el hombro, por el costado, y ahí se le contrae todo el vientre. No la apoyas: casi la dejas caer. Rodeas, te acercas, y justo cuando contiene el aire te vas a otra parte.",
-     "—Eso es trampa —murmura con los ojos cerrados.",
-     "—Te moviste.",
-     "—No me moví.",
-     "—Empiezo otra vez —dices.",
-     "Y ves cómo aprieta los puños, encantado."
-    ],
     "why": [
      {
       "title": "La piel busca lo que casi no siente",
@@ -133,12 +259,155 @@
      }
     ],
     "avoid": "Seguir con las cosquillas cuando ya no hacen gracia. Reír no siempre significa que le gusta."
-   }
+   },
+   "immersion": [
+    "—Las reglas son fáciles —le dices—. Si te mueves, empiezo desde el principio.",
+    "Está boca arriba, con las manos bajo la nuca y una seguridad que dan ganas de borrarle.",
+    "—¿Con eso? —Mira la pluma—. ¿Eso es todo lo que tienes?",
+    "No contestas. La dejas caer sobre su frente, y baja por la nariz, por los labios, por la barbilla. Se le escapa media sonrisa.",
+    "En el cuello deja de sonreír.",
+    "La llevas por la clavícula. No la aprietas. Casi no la tocas: la dejas ir. Hombro, costado, y ahí se le contrae el vientre entero como si le hubieras echado agua helada.",
+    "—Eso ha sido moverse —dices.",
+    "—Eso ha sido respirar.",
+    {
+     "options": [
+      {
+       "label": "Eres inflexible: vuelves a empezar",
+       "beats": [
+        "Vuelves a la frente.",
+        "—No puede ser —gime.",
+        "La nariz. Los labios. Ahora ya sabe lo que viene, y eso es peor. La pluma va por el cuello y su cuerpo la está esperando en el costado."
+       ]
+      },
+      {
+       "label": "Haces la vista gorda y sigues bajando",
+       "beats": [
+        "—Te la paso —dices—. Una.",
+        "La pluma sigue bajando. Rodea el ombligo. Una vuelta. Otra más pequeña."
+       ]
+      }
+     ]
+    },
+    "La detienes en el aire, justo encima de donde quiere que vaya. Lo ve. Lo nota sin que lo toque.",
+    "Tiene los tendones del cuello marcados. No mueve ni un dedo.",
+    "—Por favor —dice entre dientes.",
+    "—¿Por favor qué?",
+    "—Por favor, muévete tú, ya que yo no puedo.",
+    "Bajas la pluma. Un milímetro. La subes.",
+    "Y a esa persona tan segura de hace un rato se le escapa un sonido que no le habías oído en la vida.",
+    "—Te has movido —susurras en su oído—. Otra vez desde el principio.",
+    "Vuelves a la frente. Protesta con todo el cuerpo menos con las manos.",
+    "Esta vez la pluma va más deprisa por donde ya conoce y mucho más despacio por donde no. Has llegado al ombligo. Has pasado el ombligo.",
+    "Tiene los ojos clavados en el techo y está recitando algo entre dientes.",
+    "—¿Qué dices?",
+    "—La tabla del siete.",
+    "Dejas la pluma.",
+    "Lo oye. Oye que la has dejado. Levanta la cabeza, alarmad{o|a}.",
+    "—¿Por qué…?",
+    "Bajas la boca justo donde estaba la pluma. No la apoyas. Solo respiras.",
+    {
+     "options": [
+      {
+       "label": "Soplas muy suave",
+       "beats": [
+        "El aire. Fresco. Un camino entero de piel que se eriza hasta perderse de vista.",
+        "—Siete por ocho —dice con un hilo de voz. No sigue."
+       ]
+      },
+      {
+       "label": "Apoyas la lengua, solo la punta",
+       "beats": [
+        "La punta. Una línea de dos centímetros. Se le levanta el cuerpo entero del colchón, sostenido por los talones y la nuca.",
+        "Las manos, todavía ahí, debajo de la cabeza. Admirable."
+       ]
+      }
+     ]
+    },
+    "—Ya puedes moverte —dices.",
+    "No le da tiempo a que acabes la frase.",
+    "Te da la vuelta. Tienes de pronto todo su peso, todo su calor, media hora de quietud desatada de golpe. Las manos que no podían tocarte están en todas partes a la vez.",
+    "—Te vas a enterar —dice riéndose y sin reírse nada.",
+    "La pluma ha acabado debajo de tu espalda. Te hace cosquillas en cada embate, y es ridículo, y es insoportable.",
+    {
+     "rush": [
+      "siete",
+      "catorce",
+      "veintiuno",
+      "veintiocho",
+      "más",
+      "más",
+      "más"
+     ]
+    },
+    "Pierden los dos la cuenta en el mismo momento.",
+    "Hay una pluma partida por la mitad en la almohada.",
+    "—Mañana compro otra —dice cuando recupera la voz.",
+    "—Compra dos —contestas—. Mañana me toca a mí no moverme.",
+    "—Mañana no —dice—. Ahora. No te muevas.",
+    "Le queda media pluma en la mano. La mira. La tira.",
+    {
+     "options": [
+      {
+       "label": "«Úsalo todo menos las manos»",
+       "beats": [
+        "Obedece. Solo boca. Tú, quietud. Esa es la regla.",
+        "Siete besos en un muslo. Siete en el otro. Sabes contar. Sabes perfectamente cuál viene después, y no viene."
+       ]
+      },
+      {
+       "label": "Le quitas el turno: te toca a ti",
+       "beats": [
+        "Le tumbas otra vez.",
+        "—Dije que no te movieras.",
+        "Siete besos en un muslo. Siete en el otro. Ves cómo cuenta con los labios. Ves cómo llega al catorce y se queda sin aire."
+       ]
+      }
+     ]
+    },
+    "Y luego, una caricia que no parece de lengua. Parece de pluma. Apenas un roce, húmedo, lentísimo.",
+    "Los puños agarran la sábana.",
+    {
+     "options": [
+      {
+       "label": "La cadera se mueve sin permiso",
+       "beats": [
+        "Se ha movido. La boca se retira.",
+        "—Vuelta a empezar.",
+        "Y vuelve, igual de leve. Dios. Igual de leve."
+       ]
+      },
+      {
+       "label": "La cadera aguanta",
+       "beats": [
+        "Aguanta. Tiembla de aguantar. Toda la fuerza de un cuerpo concentrada en no pedir. La boca lo premia: un poco más de peso. Un poco."
+       ]
+      }
+     ]
+    },
+    "Pluma. Pluma. Pluma. No hace falta más fuerza; hace falta que no se vaya.",
+    "Lo leve, si se queda, acaba pesando como una montaña.",
+    {
+     "rush": [
+      "siete",
+      "y siete",
+      "y siete",
+      "y siete",
+      "y siete",
+      "y",
+      "y",
+      "ya"
+     ]
+    },
+    "Ahora sí se mueve. Todo.",
+    "Una pelusa blanca baja flotando y se posa en un ombligo.",
+    "—Has perdido —dice.",
+    "Nadie ha ganado nunca tanto."
+   ]
   },
   {
    "number": 3,
    "title": "La tienda",
-   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "lede": "Primero vívelo a oscuras. Después vuelve aquí: lo entiendes y lo haces tuyo.",
    "centralIdea": "Elegir juntos es la mitad del juego.",
    "simple": [],
    "rules": [],
@@ -155,15 +424,6 @@
    "keyTerms": [],
    "exercises": [],
    "applied": {
-    "scene": [
-     "Hay una pared entera de cajas de colores y tú finges leer las instrucciones de una.",
-     "—¿Este? —pregunta, muy serio, como quien elige una lámpara.",
-     "—Demasiado grande.",
-     "—¿Y este?",
-     "—Ese… puede ser.",
-     "Se acerca por detrás para mirarlo contigo. No te roza. Te habla bajito, junto al oído, y te pregunta dónde lo usarías. La dependienta está a tres metros. Se te calientan las orejas.",
-     "De camino a casa la bolsa va entre los dos, en el asiento. Nadie la menciona. Nadie piensa en otra cosa."
-    ],
     "why": [
      {
       "title": "La complicidad enciende",
@@ -195,12 +455,159 @@
      }
     ],
     "avoid": "Comprar algo y ponerlo sobre la cama sin avisar, como si fuera un examen."
-   }
+   },
+   "immersion": [
+    "La tienda está casi vacía. Suena una música absurda, de ascensor. Finges leer las instrucciones de una caja.",
+    "—¿Este? —dice, con la seriedad de quien compra una lámpara.",
+    "—Muy grande.",
+    "—¿Este?",
+    "—… Puede ser.",
+    "Se pone detrás para leer contigo. No te toca. Lee en voz alta, junto a tu oído, muy despacio, un texto que no debería sonar así.",
+    "—«Tres velocidades» —dice—. «Resistente al agua.»",
+    "Miras fijamente la caja. Se te ha olvidado leer.",
+    "La dependienta está a cuatro metros, colocando un estante.",
+    "—¿Dónde lo usarías? —pregunta en un susurro.",
+    {
+     "options": [
+      {
+       "label": "«En casa. Despacio»",
+       "beats": [
+        "—En casa. Despacio.",
+        "—¿Con la luz encendida?",
+        "—Con la luz encendida.",
+        "Se le ha ido la seriedad. Te está mirando el cuello."
+       ]
+      },
+      {
+       "label": "«En un sitio donde no pudiera hacer ruido»",
+       "beats": [
+        "Lo dices sin mirarle.",
+        "No contesta. Le oyes tragar.",
+        "—Repítelo —pide.",
+        "—No. Está ahí la chica."
+       ]
+      }
+     ]
+    },
+    "—¿Les puedo ayudar en algo? —dice la dependienta.",
+    "Los dos dan un salto.",
+    "—No, no. Gracias. Estamos… comparando.",
+    "La mano que no te había tocado en todo el rato encuentra la tuya por debajo de la caja. Un dedo te recorre la palma. Solo eso. Una vez, en círculo.",
+    "Son tres velocidades, piensas. Esa ha sido la primera.",
+    "En la caja paga sin dejar de mirarte. La bolsa es discreta. Ustedes no.",
+    "En el coche nadie pone la radio. La bolsa va en tus rodillas. Hace un ruidito de papel cada vez que hay un bache.",
+    "Un semáforo en rojo.",
+    "—Queda un cuarto de hora hasta casa —dice.",
+    "—Ya lo sé.",
+    "—Lee las instrucciones —dice—. En voz alta.",
+    "—«Antes del primer uso…» —lees en voz alta. El semáforo sigue en rojo.",
+    "—Sigue.",
+    "—«… comience por la velocidad más baja.»",
+    "Los nudillos en el volante están blancos. Verde. Alguien pita detrás.",
+    "La bolsa se rompe en el ascensor. La caja se abre a mordiscos, casi. No llegan a encender la luz de la habitación, porque lo dijiste en la tienda, o porque no lo dijiste; ya da igual.",
+    "—Velocidad más baja —dice. Muy obediente.",
+    "Un murmullo. Lo pasa por encima de la ropa. La ropa no sirve de nada.",
+    {
+     "options": [
+      {
+       "label": "«Segunda»",
+       "beats": [
+        "—Segunda —pides.",
+        "El murmullo sube medio tono. Tus caderas también."
+       ]
+      },
+      {
+       "label": "«Quédate en la primera»",
+       "beats": [
+        "—Quédate en la primera.",
+        "—¿Seguro?",
+        "—No.",
+        "Se queda. Y te mira pelearte contigo."
+       ]
+      }
+     ]
+    },
+    "La ropa se va. No sabes cómo. Hay una boca en tu pecho y ese zumbido que te sube por los huesos, y la voz de la tienda, la voz de lámpara, leyéndote en el oído lo que decía la caja.",
+    "—«Resistente al agua» —susurra—. Menos mal.",
+    "Te ríes. Te estás riendo cuando sube a la tercera.",
+    "Se acaba la risa.",
+    "Le agarras la muñeca para que pare, para que no pare. No aparta la mano. No aparta los ojos.",
+    "—Hazlo ahora —dice—. Haz el ruido que no podías hacer allí.",
+    {
+     "rush": [
+      "uno",
+      "dos",
+      "tres",
+      "tres",
+      "tres",
+      "tres",
+      "ya"
+     ]
+    },
+    "Lo haces. Seguro que lo ha oído el vecino. Seguro que lo ha oído la dependienta.",
+    "En el suelo, el recibo. Lo recoge. Lo mira con un ojo abierto.",
+    "—Se puede cambiar en quince días —lee.",
+    "Le quitas el recibo y lo haces bolita.",
+    "—Con el ticket no —dice, recogiendo la bolita de papel—. Pero podemos hacer una reclamación.",
+    "La prenda nueva sigue puesta a medias. Nadie ha dicho de quién es la prenda.",
+    {
+     "options": [
+      {
+       "label": "«Déjatela puesta»",
+       "beats": [
+        "Se la dejas. Besas por encima de la tela. La tela se calienta. Se humedece. Pega.",
+        "—Eso no vale —protesta.",
+        "—Eso se llama probador —dices."
+       ]
+      },
+      {
+       "label": "«Quítamela con los dientes»",
+       "beats": [
+        "Con los dientes. Tarda. Te roza la nariz, los labios, el aliento en cada sitio menos en uno.",
+        "—En la tienda —dice— pensé justo en esto. Con la dependienta delante."
+       ]
+      }
+     ]
+    },
+    "A través de la tela, la boca es solo calor. Un rumor. Un «ya verás».",
+    {
+     "options": [
+      {
+       "label": "La tela se aparta un dedo",
+       "beats": [
+        "Un dedo. Y por ese hueco, la lengua. Una vez. El grito de la tienda, el que se tragaron, sale entero."
+       ]
+      },
+      {
+       "label": "La tela se queda un rato más",
+       "beats": [
+        "Un rato más. El placer con guantes. Una espalda se arquea entera para atravesar tres gramos de encaje."
+       ]
+      }
+     ]
+    },
+    "Ya no hay prenda. Hay una almohada bajo la cadera, una mano que sostiene, un ritmo que se puede adivinar. Y se adivina. Y se espera. Y llega siempre a tiempo.",
+    "—Más fuerte no —se oye—. Igual. Igual. Igual.",
+    {
+     "rush": [
+      "igual",
+      "igual",
+      "igual",
+      "igual",
+      "igual",
+      "igual",
+      "igual"
+     ]
+    },
+    "El encaje aparece en la lámpara. Nadie sabe cómo.",
+    "—¿Se devuelve? —preguntas.",
+    "—Se compra en todos los colores."
+   ]
   },
   {
    "number": 4,
    "title": "El cuarto violeta",
-   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "lede": "Primero vívelo a oscuras. Después vuelve aquí: lo entiendes y lo haces tuyo.",
    "centralIdea": "Bailar sin luz es hablar con el cuerpo entero.",
    "simple": [],
    "rules": [],
@@ -217,12 +624,6 @@
    "keyTerms": [],
    "exercises": [],
    "applied": {
-    "scene": [
-     "La única luz es violeta y apenas dibuja su contorno. Suena algo lento. Te toma de la mano y te lleva al centro.",
-     "—No te suelto —dice.",
-     "Una mano en la parte baja de tu espalda. La otra entrelazada con la tuya. Se mueven poco, casi nada; lo que se mueve es el calor. Su mejilla roza la tuya y se queda.",
-     "A mitad de la canción notas que respiran a la vez. Cierras los ojos. Podría haber cien personas o nadie. Cuando la música se acaba, siguen bailando."
-    ],
     "why": [
      {
       "title": "Sincronizarse une",
@@ -255,12 +656,149 @@
      }
     ],
     "avoid": "Aprovechar la oscuridad para hacer lo que con luz te habrían dicho que no."
-   }
+   },
+   "immersion": [
+    "La única luz es violeta y dibuja solo los bordes de las cosas. El borde de su hombro. El de su boca.",
+    "Suena algo muy lento. Te da la mano y te lleva al centro del cuarto.",
+    "—No sé bailar —dices.",
+    "—No vamos a bailar.",
+    "Una mano en la parte baja de tu espalda. La otra, enlazada en la tuya, contra su pecho. Se mueven tan poco que parece que respira el suelo.",
+    "La mejilla roza la tuya. Se queda. Si alguno girara la cabeza dos centímetros sería un beso.",
+    "Nadie la gira.",
+    {
+     "options": [
+      {
+       "label": "Giras la cabeza",
+       "beats": [
+        "La giras. Llegas a la comisura. La rozas.",
+        "Se aparta lo justo.",
+        "—Hasta que acabe la canción —dice."
+       ]
+      },
+      {
+       "label": "Esperas a que lo haga {él|ella}",
+       "beats": [
+        "Esperas. La canción sube, y su mano baja, y tú sigues esperando.",
+        "—Tienes más aguante que yo —murmura contra tu piel. Y se ríe, y sientes la risa en el pecho."
+       ]
+      }
+     ]
+    },
+    "La mano de tu espalda abre los dedos. Cada uno por separado. Encuentra el borde de la tela. Lo pasa.",
+    "Piel.",
+    "Se te corta el paso. {Él|Ella} no se detiene. Te lleva. Te mece. Con la palma caliente contra tu cintura desnuda, y todo lo demás vestido, y nada más.",
+    "Ya no oyes la música. Oyes lo que hay debajo: el roce de la ropa, su respiración, la tuya, que no van al mismo compás y luego sí.",
+    "Un muslo encaja entre los tuyos. Es el baile. Podría ser el baile.",
+    "—¿Cuánto queda de canción? —preguntas.",
+    "—Se ha acabado hace rato.",
+    "Es verdad. Está todo en silencio.",
+    "Y siguen moviéndose.",
+    "No hay música. El suelo está frío, y es ahí donde acaban, porque ninguno quiso soltarse para buscar la cama.",
+    "La luz violeta le cae por la espalda. Parece dibujad{o|a} con tiza.",
+    "—Ahora sí —dice—. Ahora no hay canción.",
+    "Y te besa como si se le hubieran ido acumulando.",
+    "Le abres la camisa a tientas. Piel contra piel, de golpe, desde el cuello hasta el ombligo. Los dos hacen el mismo ruido.",
+    "Siguen bailando. Lo de antes era este baile, con ropa.",
+    {
+     "options": [
+      {
+       "label": "Llevas tú el paso",
+       "beats": [
+        "Le empujas hasta que su espalda toca el suelo. Mandas tú. Lento, como la canción. Le pones las manos donde quieres y se las sujetas ahí.",
+        "Te mira desde abajo, violeta, con la boca abierta."
+       ]
+      },
+      {
+       "label": "Te dejas llevar",
+       "beats": [
+        "Te acuesta sobre los abrigos. Una mano en la espalda, igual que antes. Te mece. No tienes que hacer nada más que seguir.",
+        "Y sigues. Sabes seguir. Resulta que sí sabías bailar."
+       ]
+      }
+     ]
+    },
+    "El compás está dentro. Lo llevan en la respiración. Uno entra cuando el otro sale. Despacio, despacio, con esa crueldad de la música lenta que no se acelera aunque se lo pidas.",
+    "Se lo pides.",
+    "—La canción es así —dice con los dientes apretados.",
+    "Sudas. Le sudas. Resbalan. El violeta tiembla en el techo.",
+    {
+     "rush": [
+      "lento",
+      "lento",
+      "lento",
+      "no",
+      "puedo",
+      "lento",
+      "ahora",
+      "ahora"
+     ]
+    },
+    "Se quedan pegados, latiendo, hasta que deja de haber compás.",
+    "—¿Pongo otra? —pregunta al cabo de un rato.",
+    "Tienes la mejilla en su pecho. Escuchas.",
+    "—Ya está puesta.",
+    "Ya está puesta, sí. Pero ahora la canción empieza de nuevo, desde el principio, y esta vez la canta otra parte del cuerpo.",
+    "Violeta en el techo. Violeta en una rodilla doblada.",
+    {
+     "options": [
+      {
+       "label": "Te deslizas hacia abajo por su cuerpo",
+       "beats": [
+        "Bajas siguiendo la luz. Donde cae el violeta, besas. Costilla. Ombligo. Hueso de la cadera.",
+        "Una mano se te enreda en el pelo y se deja llevar por el compás."
+       ]
+      },
+      {
+       "label": "Se desliza por el tuyo",
+       "beats": [
+        "Baja siguiendo la luz. Donde cae el violeta, besa. Costilla. Ombligo. Hueso de la cadera.",
+        "El techo se balancea. O eres tú."
+       ]
+      }
+     ]
+    },
+    "Una canción buena no empieza por el estribillo. Los muslos. La ingle. Vuelta a los muslos.",
+    {
+     "options": [
+      {
+       "label": "Solo la lengua",
+       "beats": [
+        "Solo la lengua. Un único instrumento, lento, que llena el cuarto entero."
+       ]
+      },
+      {
+       "label": "La lengua, y una mano que acompaña",
+       "beats": [
+        "La lengua lleva la melodía. La palma, apoyada arriba, pone el bajo. Cuando las dos coinciden, se oye."
+       ]
+      }
+     ]
+    },
+    "Nadie improvisa ahora. El mismo compás, tan constante que el cuerpo se le sube encima y se deja mecer.",
+    "Un pie marca el ritmo en el colchón. Luego deja de marcarlo. Luego se estira.",
+    "—Lento —dice la voz—. Lento. Aunque te lo pida. Lento.",
+    "Y aunque lo pida, lento.",
+    {
+     "rush": [
+      "lento",
+      "lento",
+      "lento",
+      "lento",
+      "lento",
+      "lento",
+      "lento"
+     ]
+    },
+    "Y es lento también al caer. Cae durante un siglo.",
+    "La lámpara parpadea.",
+    "—¿Qué canción era? —preguntas.",
+    "Te la tararea, con la boca todavía ahí. La sientes más que la oyes."
+   ]
   },
   {
    "number": 5,
    "title": "Mi fantasía eres tú",
-   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "lede": "Primero vívelo a oscuras. Después vuelve aquí: lo entiendes y lo haces tuyo.",
    "centralIdea": "Sentirse elegido, después de conocerlo todo, es la fantasía más difícil.",
    "simple": [],
    "rules": [],
@@ -277,13 +815,6 @@
    "keyTerms": [],
    "exercises": [],
    "applied": {
-    "scene": [
-     "Lo miras hacer algo de todos los días: abrocharse el reloj. Lo has visto mil veces. Hoy te quedas mirando.",
-     "—¿Qué? —pregunta.",
-     "—Nada. Que te elegiría otra vez.",
-     "Se le borra la sonrisa de costumbre y le sale otra, más lenta. Deja el reloj sobre la mesa.",
-     "Te acercas y le dices al oído, una por una, tres cosas suyas que no tiene nadie más. A la segunda ya te sujeta por la cintura. A la tercera, los dos van a llegar tarde."
-    ],
     "why": [
      {
       "title": "Lo específico atraviesa",
@@ -315,7 +846,162 @@
      }
     ],
     "avoid": "Creer que «eres mío» da derecho a controlar. Elegir no es poseer."
-   }
+   },
+   "immersion": [
+    "Se abrocha el reloj. Es lo que hace todas las mañanas. Lo has visto mil veces.",
+    "Hoy te quedas mirándole las manos.",
+    "—¿Qué? —pregunta.",
+    "—Nada.",
+    "—Eso no es nada. Eso es una cara.",
+    "Te levantas. Le quitas el reloj. Lo dejas en la mesa.",
+    "—Que no necesito inventarme a nadie —dices—. Eso es lo que me pasa.",
+    "Se queda quiet{o|a}. No está acostumbrad{o|a} a que le miren así por la mañana, con luz, con prisa.",
+    "—Llego tarde —dice sin moverse.",
+    {
+     "options": [
+      {
+       "label": "«Pues vete»",
+       "beats": [
+        "—Pues vete.",
+        "Agarra las llaves. Las suelta.",
+        "—Dime una cosa antes."
+       ]
+      },
+      {
+       "label": "«Tres cosas y te dejo ir»",
+       "beats": [
+        "—Tres cosas y te dejo ir.",
+        "—¿Tres cosas de qué?",
+        "—Tuyas."
+       ]
+      }
+     ]
+    },
+    "Le hablas al oído. La primera es la forma en que se ríe antes de acabar un chiste. Notas que sonríe.",
+    "La segunda es cómo te busca el pie debajo de la manta cuando cree que duermes. Ya no sonríe.",
+    "La tercera no se parece a las otras. La tercera es de anoche. Se la cuentas con todo lujo de detalles. Lo que hizo. Con qué mano. Cómo sonabas tú.",
+    {
+     "options": [
+      {
+       "label": "«Me enciende cuando pierdes la paciencia»",
+       "beats": [
+        "Lo dices en su oído, con todas las letras, y se le va la mano a la pared."
+       ]
+      },
+      {
+       "label": "«Me enciende cuando me miras y no paras»",
+       "beats": [
+        "Te mira. No para. Ahora sabe exactamente lo que hace."
+       ]
+      }
+     ]
+    },
+    "Tiene la frente apoyada en tu hombro. Le late el cuello.",
+    "—Llego tardísimo —dice.",
+    "—Sí.",
+    "—Van a preguntarme por qué.",
+    "Le aflojas el primer botón. El que se acababa de abrochar.",
+    "—¿Y qué vas a decirles?",
+    "No dice nada. Está mandando un mensaje con una sola mano, a ciegas. La otra ya no está libre.",
+    "Manda el mensaje. «Llego tarde. Un imprevisto.»",
+    "El imprevisto le está quitando el cinturón.",
+    "La luz de la mañana entra de lado y no perdona nada. Mejor. Quieres verlo todo. Las pestañas. La marca de la almohada en la mejilla. El vello de los brazos encendido por el sol.",
+    "—Así —dices—. No cierres los ojos.",
+    "Le conoces cada rincón, y vas a cada uno como quien vuelve a su bar de siempre. Detrás de la oreja: el suspiro. Las costillas: la risa. El hueso de la cadera: eso. Eso que hace.",
+    {
+     "options": [
+      {
+       "label": "Vas directo a lo que nunca falla",
+       "beats": [
+        "No falla. No ha fallado nunca. Le ves rendirse en tres segundos y te sigue pareciendo un milagro."
+       ]
+      },
+      {
+       "label": "Buscas algo que no hayas probado en todos estos años",
+       "beats": [
+        "Buscas. Mil mañanas y todavía queda un sitio. Es pequeño, está en la espalda, y cuando apoyas ahí la boca se agarra a la mesa.",
+        "—¿Qué es eso? —jadea—. ¿Desde cuándo tengo eso?"
+       ]
+      }
+     ]
+    },
+    "Hay café enfriándose. Hay un reloj parado en la mesa con la hora equivocada. Hay alguien que podría elegir a cualquiera y vuelve a elegirte, ahora mismo, con todo el cuerpo.",
+    "—Dilo otra vez —te pide—. Lo de que no necesitas inventarte a nadie.",
+    "Se lo dices. Se lo dices moviéndote. Lo partes en sílabas.",
+    {
+     "rush": [
+      "no",
+      "ne",
+      "ce",
+      "si",
+      "to",
+      "a",
+      "na",
+      "die"
+     ]
+    },
+    "Le notas venirse abajo entre tus brazos, a plena luz, sin esconder la cara.",
+    "Suena su teléfono. Suena otra vez.",
+    "Se abrocha la camisa. Mal. Se la abrochas tú. Bien.",
+    "En la puerta se gira. Te mira. Suelta las llaves.",
+    "—Total —dice—, ya llego tarde.",
+    "Tarde, entonces. Muy tarde. La camisa vuelve a abrirse, a plena luz.",
+    {
+     "options": [
+      {
+       "label": "«Siéntate. Te toca a ti primero»",
+       "beats": [
+        "Le sientas en el borde de la cama. Te arrodillas en el sol de la mañana. Le ves la cara. Quieres verle la cara todo el tiempo.",
+        "Miras hacia arriba mientras besas hacia abajo."
+       ]
+      },
+      {
+       "label": "«Diles que ha surgido algo»",
+       "beats": [
+        "Escribe tres palabras. Tira el teléfono. Se arrodilla en el sol, y desde abajo te mira, y no deja de mirarte mientras te besa los muslos.",
+        "—¿Esto es lo que ha surgido? —dices, y ya no te sale la voz."
+       ]
+      }
+     ]
+    },
+    "Sin personajes. Sin cuento. Con la luz encendida y los dos nombres de siempre.",
+    "Lengua blanda. Ojos abiertos. Es más desnudo que estar sin ropa.",
+    {
+     "options": [
+      {
+       "label": "Se miran sin parpadear",
+       "beats": [
+        "Se sostienen la mirada. Cada caricia se ve llegar a los ojos. Es como verla caer en el agua."
+       ]
+      },
+      {
+       "label": "La cabeza cae hacia atrás",
+       "beats": [
+        "Cae. El cuello, larguísimo. Una mano a tientas que busca una cara, la encuentra, se queda ahí."
+       ]
+      }
+     ]
+    },
+    "—Sé lo que viene ahora —dice.",
+    "—¿Y?",
+    "—Que por eso. Que por eso.",
+    "Sabe lo que viene. Siempre es así. Ese pulso exacto que solo una persona en el mundo conoce, y que no cambia, y no cambia, y no cambia.",
+    {
+     "rush": [
+      "eres",
+      "tú",
+      "eres",
+      "tú",
+      "eres",
+      "tú",
+      "tú",
+      "tú"
+     ]
+    },
+    "—¿Con quién estabas? —pregunta después, en broma.",
+    "—Contigo —dices.",
+    "Y no es broma."
+   ]
   }
  ]
 }

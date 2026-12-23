@@ -22,11 +22,16 @@ defineEmits<{ (e: 'mission', idea: number, done: boolean): void }>()
       <p v-if="chapter.centralNote" class="central-note">{{ chapter.centralNote }}</p>
     </aside>
 
+    <section v-if="chapter.immersion" class="scene">
+      <h2>Imagina</h2>
+      <RouterLink :to="`/a-oscuras/${chapter.bookSlug}/${chapter.number}`" class="dark-door">Apagar la luz</RouterLink>
+    </section>
+    <section v-else-if="chapter.applied?.scene" class="scene">
+      <h2>Imagina</h2>
+      <p v-for="(p, i) in chapter.applied.scene" :key="i">{{ p }}</p>
+    </section>
+
     <template v-if="chapter.applied">
-      <section class="scene">
-        <h2>Imagina</h2>
-        <p v-for="(p, i) in chapter.applied.scene" :key="i">{{ p }}</p>
-      </section>
       <section>
         <h2>Qué está pasando</h2>
         <div v-for="w in chapter.applied.why" :key="w.title" class="item"><h4>{{ w.title }}</h4><p>{{ w.text }}</p></div>
@@ -145,6 +150,8 @@ h4 { font-size: 1em; font-weight: 700; margin: 0 0 0.2em; }
 .note { font-size: 0.88em; color: rgb(var(--gt-muted)); text-indent: 0 !important; margin-top: 0 !important; }
 .lesson { background: rgb(var(--gt-teal-soft)); border-radius: 6px; padding: 0.55em 0.75em; text-indent: 0 !important; margin-top: 0 !important; break-inside: avoid; }
 .scene p { text-align: left; text-indent: 0 !important; margin: 0 0 0.75em !important; font-size: 1.06em; }
+.dark-door { display: block; break-inside: avoid; text-align: center; background: #070404; color: #ecd9bd; font-family: 'Instrument Sans', sans-serif; font-weight: 700; font-size: 0.95em; padding: 2.6em 1em; border-radius: 8px; box-shadow: inset 0 0 40px rgb(142 43 38 / 0.55); margin: 1em 0; }
+.dark-door:hover { box-shadow: inset 0 0 55px rgb(190 60 48 / 0.7); }
 .avoid { break-inside: avoid; border-left: 3px solid rgb(var(--gt-red)); padding-left: 0.8em; text-align: left; margin: 1em 0; }
 .idea p { text-indent: 0 !important; margin-top: 0 !important; }
 .figure { margin: 0.4em 0 0.9em; font-family: 'Instrument Sans', system-ui, sans-serif; text-align: left; hyphens: manual; }

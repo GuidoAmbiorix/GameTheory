@@ -71,9 +71,15 @@ export interface Rule {
   text: string
   note?: string
 }
+/**
+ * Escena para leer a oscuras: frases, decisiones y palabras sueltas que se aceleran hasta el negro (`rush`).
+ * `{él|ella}` cambia según con quién se imagine; la primera forma es la masculina.
+ */
+export type Beat = string | { rush: string[] } | { options: { label: string; beats: Beat[] }[] }
 /** Lección aplicada: se imagina, se entiende y se lleva a la vida. */
 export interface Applied {
-  scene: string[]
+  /** Escena corta, en el papel. No se usa si el capítulo tiene `immersion`. */
+  scene?: string[]
   why: { title: string; text: string }[]
   steps: string[]
   say: { title: string; text: string }[]
@@ -90,6 +96,7 @@ export interface Chapter {
   ideas: Idea[]
   case?: CaseStudy
   applied?: Applied
+  immersion?: Beat[]
   leaderChecks: { title: string; text: string }[]
   morals: { title: string; text: string }[]
   keyTerms: string[]
@@ -188,6 +195,25 @@ class Checker {
 }
 
 const COLORS = ['red', 'teal', 'gold', 'violet']
+
+function checkBeats(c: Checker, beats: unknown, path: string) {
+  if (!Array.isArray(beats) || !beats.length) return c.fail(path, 'debe ser una lista con contenido')
+  beats.forEach((b: unknown, i) => {
+    const q = `${path}[${i}]`
+    if (typeof b === 'string') {
+      if (!b.trim()) c.fail(q, 'frase vacía')
+      if (/[{}]/.test(b.replace(/\{[^{}|]*\|[^{}|]*\}/g, ''))) c.fail(q, 'variante {a|b} mal escrita')
+    } else if (!isObj(b)) c.fail(q, 'debe ser una frase o un objeto')
+    else if ('rush' in b) c.strList(b, 'rush', q)
+    else if (Array.isArray(b.options) && b.options.length >= 2) {
+      b.options.forEach((o: unknown, j) => {
+        if (!isObj(o)) return c.fail(`${q}.options[${j}]`, 'debe ser un objeto')
+        c.str(o, 'label', `${q}.options[${j}]`)
+        checkBeats(c, o.beats, `${q}.options[${j}].beats`)
+      })
+    } else c.fail(q, 'paso desconocido')
+  })
+}
 
 function checkDiagram(c: Checker, d: unknown, path: string) {
   if (!isObj(d)) return c.fail(path, 'debe ser un objeto')
@@ -310,13 +336,14 @@ export function validateBook(b: unknown, conceptSlugs: Set<string>): ValidationI
       const q = `${p}.applied`
       if (!isObj(ch.applied)) c.fail(q, 'debe ser un objeto')
       else {
-        c.strList(ch.applied, 'scene', q)
+        if (ch.immersion === undefined) c.strList(ch.applied, 'scene', q)
         c.titled(ch.applied, 'why', q)
         c.strList(ch.applied, 'steps', q)
         c.titled(ch.applied, 'say', q)
         c.str(ch.applied, 'avoid', q)
       }
     }
+    if (ch.immersion !== undefined) checkBeats(c, ch.immersion, `${p}.immersion`)
     c.titled(ch, 'leaderChecks', p)
     c.titled(ch, 'morals', p)
     c.arr(ch, 'keyTerms', p)?.forEach((t, j) => {
