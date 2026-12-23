@@ -2,13 +2,15 @@ import 'fake-indexeddb/auto'
 import { beforeEach, describe, expect, it } from 'vitest'
 import curriculum from '@/content/curriculum.json'
 import { db } from '@/db/database'
+import { adultArea } from '@/content/adult'
 import { SPECIALTIES, seatsFrom } from '@/modules/specialties/specialties'
 import { actionOfDay, pickOfDay } from '@/modules/specialties/action'
 
 describe('especializaciones', () => {
-  it('son nueve y cada libro de la ruta está en una sola', () => {
-    expect(SPECIALTIES).toHaveLength(9)
-    const mine = SPECIALTIES.flatMap((s) => s.books).sort()
+  const open = SPECIALTIES.filter((s) => s.id !== adultArea?.specialty.id)
+  it('las publicadas son nueve y cada libro de la ruta está en una sola', () => {
+    expect(open).toHaveLength(9)
+    const mine = open.flatMap((s) => s.books).sort()
     expect(mine).toEqual(curriculum.levels.flatMap((l) => l.books).sort())
   })
   it('ningún asiento está vacío', () => {

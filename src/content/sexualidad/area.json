@@ -1,0 +1,170 @@
+{
+ "specialty": {
+  "id": "sexualidad",
+  "name": "Sexualidad",
+  "trains": "Entender el placer, encender el deseo y pedir lo que quieres. Solo para adultos.",
+  "books": [
+   "ella-primero"
+  ],
+  "applied": [
+   "pideme-1",
+   "pideme-2",
+   "pideme-3",
+   "pideme-4",
+   "grey-1",
+   "grey-2",
+   "grey-3",
+   "christian-1",
+   "christian-2",
+   "noche-1",
+   "noche-2",
+   "noche-3"
+  ],
+  "adult": true,
+  "icon": "M12 21C5 15 3 11 3 8a4.500 4.500 0 0 1 9-1a4.500 4.500 0 0 1 9 1c0 3-2 7-9 13z"
+ },
+ "path": [
+  {
+   "title": "Ella primero",
+   "goal": "Cambiar la meta: su placer primero y sin prisa.",
+   "challenge": "Una noche de veinte minutos de besos y caricias sin pasar a nada más. Al final, cuenten qué sintieron.",
+   "readings": [
+    {
+     "book": "ella-primero",
+     "chapter": 1
+    }
+   ]
+  },
+  {
+   "title": "El mapa de fuera",
+   "goal": "Nombrar y reconocer cada zona externa.",
+   "challenge": "Pídele que te guíe por el mapa externo y te diga «más» o «menos» en cada zona.",
+   "readings": [
+    {
+     "book": "ella-primero",
+     "chapter": 2
+    }
+   ]
+  },
+  {
+   "title": "El mapa de dentro",
+   "goal": "Entender la red completa del clítoris y el «punto G».",
+   "challenge": "Prueben la palma quieta y, si ella quiere, un dedo en la pared delantera. Que ponga nota de cero a diez.",
+   "readings": [
+    {
+     "book": "ella-primero",
+     "chapter": 3
+    }
+   ]
+  },
+  {
+   "title": "Cómo se enciende",
+   "goal": "Reconocer las etapas de la excitación y sus frenos.",
+   "challenge": "Pregúntale qué tres cosas frenan su deseo y quita una durante una semana.",
+   "readings": [
+    {
+     "book": "ella-primero",
+     "chapter": 4
+    }
+   ]
+  },
+  {
+   "title": "Confianza y cuidado",
+   "goal": "Crear confianza, cuidar la salud y pedir un sí claro.",
+   "challenge": "Di las tres promesas en voz alta y acuerden cómo decir «para».",
+   "readings": [
+    {
+     "book": "ella-primero",
+     "chapter": 5
+    }
+   ]
+  },
+  {
+   "title": "Preliminares que empiezan antes",
+   "goal": "Encender el deseo mucho antes de tocar los genitales.",
+   "challenge": "Un día entero de anticipación: una frase a mediodía y quince minutos sin tocar los genitales por la noche.",
+   "readings": [
+    {
+     "book": "ella-primero",
+     "chapter": 6
+    }
+   ]
+  },
+  {
+   "title": "Posición, primer beso y ritmo",
+   "goal": "Colocarse bien, empezar lento y sostener un ritmo.",
+   "challenge": "Encuentren una postura cómoda para diez minutos y hagan diez rondas de movimiento y quietud.",
+   "readings": [
+    {
+     "book": "ella-primero",
+     "chapter": 7
+    }
+   ]
+  },
+  {
+   "title": "Lengua, manos y presión",
+   "goal": "Combinar boca, manos y presión sin abrumar.",
+   "challenge": "Añade una sola novedad por noche durante tres noches y anoten cuál se queda.",
+   "readings": [
+    {
+     "book": "ella-primero",
+     "chapter": 8
+    }
+   ]
+  },
+  {
+   "title": "Cerca, y cuando no llega",
+   "goal": "Acompañar el orgasmo y saber qué hacer si no llega.",
+   "challenge": "La próxima vez que diga «así», no cambies nada. Después pregúntale qué notó justo antes.",
+   "readings": [
+    {
+     "book": "ella-primero",
+     "chapter": 9
+    }
+   ]
+  },
+  {
+   "title": "Después, juntos y a tu manera",
+   "goal": "Unir todo, quedarse después y crear una rutina propia.",
+   "challenge": "Escriban su rutina en una tabla, pruébenla y corrijan un detalle.",
+   "readings": [
+    {
+     "book": "ella-primero",
+     "chapter": 10
+    }
+   ]
+  }
+ ],
+ "level": {
+  "level": 16,
+  "title": "La intimidad",
+  "subtitle": "Placer, deseo y acuerdos entre adultos",
+  "books": [
+   "ella-primero",
+   "pideme-1",
+   "pideme-2",
+   "pideme-3",
+   "pideme-4",
+   "grey-1",
+   "grey-2",
+   "grey-3",
+   "christian-1",
+   "christian-2",
+   "noche-1",
+   "noche-2",
+   "noche-3"
+  ],
+  "intro": "Primero se aprende cómo funciona el cuerpo. Después se imagina, se acuerda y se lleva a la vida.",
+  "outcomes": [
+   "Conocer la anatomía y la respuesta del placer femenino",
+   "Crear tensión y deseo con calma",
+   "Acordar límites y respetarlos"
+  ],
+  "capstone": {
+   "title": "Proyecto integrador: nuestra noche",
+   "text": "Escriban juntos una noche completa: anticipación, lugar, un nivel de Aplicada, una palabra para parar y el cuidado de después. Háganla y revisen qué cambiarían.",
+   "cases": []
+  }
+ },
+ "concepts": []
+}

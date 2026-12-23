@@ -63,7 +63,7 @@ function toggleAction() {
         </span>
         <span class="flex-none tabular-nums">{{ Math.round(s.share * 100) }}&nbsp;%</span>
       </RouterLink>
-      <RouterLink to="/especializacion" class="btn-ghost mt-5 self-start">Ver las nueve especializaciones</RouterLink>
+      <RouterLink to="/especializacion" class="btn-ghost mt-5 self-start">Ver todas las especializaciones</RouterLink>
     </section>
   </div>
 </template>

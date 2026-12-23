@@ -1,9 +1,15 @@
-// Las nueve especializaciones: los asientos de la mesa. Cada libro pertenece a una sola.
+import { adultArea } from '@/content/adult'
+
+// Las especializaciones: los asientos de la mesa. Cada libro pertenece a una sola.
 export interface Specialty {
   id: string
   name: string
   trains: string
   books: string[]
+  /** Libros de la segunda parte, fuera de los diez niveles: cada uno trae los suyos. */
+  applied?: string[]
+  /** Solo para adultos: no sale en la portada como acción del día. */
+  adult?: boolean
   /** Trazos del emblema en una caja de 24×24. */
   icon: string
 }
@@ -42,6 +48,7 @@ export const SPECIALTIES: readonly Specialty[] = [
   { id: 'mente', name: 'Mente', trains: 'Memoria, atención, aprendizaje y hábitos.', books: ['make-it-stick', 'atomic-habits', 'a-mind-for-numbers', 'peak', 'moonwalking-with-einstein', 'deep-work', 'attention-span'], icon: 'M2 12c5-8 15-8 20 0-5 8-15 8-20 0zM9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0' },
   { id: 'logica', name: 'Lógica', trains: 'Argumentos, falacias y probabilidad.', books: ['rulebook-for-arguments', 'how-to-solve-it', 'the-art-of-statistics', 'forall-x', 'introduction-to-probability', 'the-book-of-why'], icon: 'M12 3l9 17H3zM12 10v5M7.500 15h9' },
   { id: 'historia', name: 'Historia', trains: 'Estrategia militar, diplomacia e imperios.', books: ['art-of-war', 'the-prince', 'strategy-a-history', 'on-war', 'peloponnesian-war', 'strategy-liddell-hart', 'diplomacy'], icon: 'M12 2l2.500 12h-5zM6 14h12M12 14v8' },
+  ...(adultArea ? [adultArea.specialty] : []),
 ]
 
 export const specialtyOf = (book: string) => SPECIALTIES.find((s) => s.books.includes(book))

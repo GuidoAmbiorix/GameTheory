@@ -2,11 +2,12 @@ import { describe, expect, it } from 'vitest'
 import curriculum from '@/content/curriculum.json'
 import { catalog } from '@/content/catalog'
 import { chaptersOf, PATH_LEVELS, PATHS } from '@/modules/specialties/paths'
+import { adultArea } from '@/content/adult'
 import { SPECIALTIES } from '@/modules/specialties/specialties'
 
 describe('rutas por especialización', () => {
   const others = SPECIALTIES.filter((s) => s.id !== 'estrategia')
-  it('las nueve tienen diez niveles', () => {
+  it('todas tienen diez niveles', () => {
     expect(curriculum.levels.length).toBeGreaterThanOrEqual(PATH_LEVELS)
     expect(Object.keys(PATHS).sort()).toEqual(others.map((s) => s.id).sort())
     for (const levels of Object.values(PATHS)) expect(levels).toHaveLength(PATH_LEVELS)
@@ -18,9 +19,12 @@ describe('rutas por especialización', () => {
     }
   })
   it('son 90 libros, todos en el catálogo', () => {
-    const all = new Set([...Object.values(PATHS).flatMap((ls) => ls.flatMap((l) => l.readings.map((r) => r.book))), ...curriculum.levels.flatMap((l) => l.books)])
+    const all = new Set([...Object.entries(PATHS).filter(([id]) => id !== adultArea?.specialty.id).flatMap(([, ls]) => ls.flatMap((l) => l.readings.map((r) => r.book))), ...curriculum.levels.flatMap((l) => l.books)])
     expect([...all].filter((b) => !catalog[b])).toEqual([])
     expect(all.size).toBe(90)
+  })
+  it('una lectura de un solo capítulo da ese capítulo', () => {
+    expect(chaptersOf(['a', 'b', 'c'], { book: 'x', chapter: 2 })).toEqual(['b'])
   })
   it('un libro repartido aparece en sus dos partes y no pierde capítulos', () => {
     for (const levels of Object.values(PATHS)) {

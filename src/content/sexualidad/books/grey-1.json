@@ -1,0 +1,327 @@
+{
+ "slug": "grey-1",
+ "title": "Cincuenta sombras de Grey",
+ "author": "E. L. James",
+ "year": 2011,
+ "level": 16,
+ "order": 96,
+ "version": 2,
+ "sourceNote": "Inspirado en los temas de la novela, sin su historia. Las escenas son originales. Los temas se buscaron en el texto; no se leyó entera.",
+ "intro": "Tensión sin tocarse, mensajes, una corbata, hielo y un sistema claro para parar. La fantasía de ceder el control, con los acuerdos que de verdad la hacen segura.",
+ "whyItMatters": "Popularizó la dominación en la conversación diaria, y mezcló juego con control. Aquí se separan las dos cosas.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "El ascensor",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Doce pisos sin tocarse pueden más que una hora de besos.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Un palmo",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Contenerse también es seducir.",
+     "life": "Pasen una tarde en público a un palmo, sin tocarse. En casa, cuenten el peor momento."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Se cierran las puertas. Son doce pisos. Hay dos personas más y ninguna sabe nada.",
+     "Él mira los números. Tú miras los números. El aire entre su manga y tu brazo tiene temperatura.",
+     "En el cuarto se baja alguien. En el séptimo, alguien más. Quedan solos y ninguno se mueve. Oyes cómo respira.",
+     "—Dos pisos —dice, sin mirarte.",
+     "—Ya lo sé —contestas.",
+     "Y cuando se abren las puertas ninguno sale."
+    ],
+    "why": [
+     {
+      "title": "Lo que no pasa se agranda",
+      "text": "Contenerse concentra toda la atención en un solo punto."
+     },
+     {
+      "title": "Un público que no sabe",
+      "text": "El secreto sube la temperatura."
+     }
+    ],
+    "steps": [
+     "Elijan un lugar corriente: un ascensor, una fila, una cena familiar.",
+     "Regla: no tocarse, pero estar a un palmo.",
+     "Digan una sola frase cada uno, en voz normal, con doble sentido.",
+     "Aguanten hasta llegar a casa."
+    ],
+    "say": [
+     {
+      "title": "Provocar",
+      "text": "No me mires así aquí."
+     },
+     {
+      "title": "Prometer",
+      "text": "Cuando se cierre esa puerta, me cuentas qué pensabas."
+     },
+     {
+      "title": "Soltar",
+      "text": "Hoy no estoy para juegos, dame la mano."
+     }
+    ],
+    "avoid": "Acorralar a alguien que no dio señales claras de querer. La tensión es de dos o es acoso."
+   }
+  },
+  {
+   "number": 2,
+   "title": "El correo",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Escribir despacio lo que harás es empezar a hacerlo.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres mensajes",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Lo breve deja sitio a la imaginación.",
+     "life": "Mañana, tres mensajes en todo el día. Ni uno más."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Asunto: «Esta noche». El mensaje tiene una sola línea: «¿Qué llevas puesto debajo de esa seriedad?».",
+     "Lo lees tres veces. Miras alrededor. Escribes, borras, vuelves a escribir: «Trabajo. Pregúntame a las cinco».",
+     "A las cinco en punto: «Son las cinco».",
+     "Contestas con dos frases. Tardas veinte minutos en elegirlas y él tarda diez segundos en responder: «Sal ya»."
+    ],
+    "why": [
+     {
+      "title": "La palabra escrita se relee",
+      "text": "Cada lectura enciende otra vez."
+     },
+     {
+      "title": "El ritmo de respuesta juega",
+      "text": "Un silencio bien puesto tensa más que diez mensajes."
+     }
+    ],
+    "steps": [
+     "Acuerden que ese día habrá mensajes y a qué horas no.",
+     "Tres mensajes: uno que intrigue, uno que describa un gesto, uno con una hora.",
+     "Usen el teléfono personal, nunca el del trabajo.",
+     "Quédense en palabras. Las imágenes solo con confianza plena, sin cara y con acuerdo sobre borrarlas."
+    ],
+    "say": [
+     {
+      "title": "Intrigar",
+      "text": "Tengo una idea y no puedo decirla aquí."
+     },
+     {
+      "title": "Seguir",
+      "text": "Descríbeme el primer minuto."
+     },
+     {
+      "title": "Pausar",
+      "text": "Estoy hasta arriba; guárdamelo para luego."
+     }
+    ],
+    "avoid": "Inundar de mensajes o exigir saber dónde está. Eso es vigilancia."
+   }
+  },
+  {
+   "number": 3,
+   "title": "La corbata",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Unas muñecas atadas flojas dicen: «no tienes que hacer nada».",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Sin nudo",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "La entrega empieza en la confianza, no en el nudo.",
+     "life": "Prueben primero la versión sin tela: brazos arriba y «déjalos ahí» durante cinco minutos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Se quita la corbata con dos dedos y no la deja en la silla. La sostiene. La miras.",
+     "—Dame las manos —dice.",
+     "—¿Y si no?",
+     "—Entonces la guardo y te beso igual.",
+     "Se las das. La seda da dos vueltas, sin apretar. Podrías soltarte de un tirón, y los dos lo saben. Por eso funciona.",
+     "Te levanta los brazos por encima de la cabeza.",
+     "—Déjalos ahí —susurra.",
+     "Y es increíble cuánto ruido hace tu propio pulso cuando no tienes nada que hacer con las manos más que sentir."
+    ],
+    "why": [
+     {
+      "title": "Soltar la tarea",
+      "text": "Sin manos, no hay que corresponder ni decidir."
+     },
+     {
+      "title": "La elección excita",
+      "text": "Quedarse quieta pudiendo irse es un regalo que se siente."
+     }
+    ],
+    "steps": [
+     "Hablen antes y elijan una palabra para parar.",
+     "Tela ancha, muñecas por delante, que quepan dos dedos por debajo. Nada en el cuello.",
+     "Tijeras de punta redonda a mano. No dejen sola a la persona atada.",
+     "Diez minutos como máximo la primera vez. Si hay hormigueo o frío, se suelta ya.",
+     "Al soltar, masajea las muñecas y abraza."
+    ],
+    "say": [
+     {
+      "title": "Ofrecer",
+      "text": "¿Me das las manos?"
+     },
+     {
+      "title": "Comprobar",
+      "text": "¿Color? ¿Todo bien en las manos?"
+     },
+     {
+      "title": "Soltar",
+      "text": "Suéltame."
+     }
+    ],
+    "avoid": "Atar sin hablarlo antes, o después de haber bebido."
+   }
+  },
+  {
+   "number": 4,
+   "title": "Vino y hielo",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Frío y calor despiertan zonas dormidas.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Frío, calor",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Un contraste vale más que un exceso.",
+     "life": "Diez trazos de frío, diez respuestas de calor. Encuentren el mejor lugar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Oyes el tintineo antes de saber qué es. Tienes los ojos cerrados porque te lo pidió.",
+     "Una gota cae en el hueco de tu cuello. Está helada. Antes de que te quejes, su boca, tibia, la recoge.",
+     "Otra gota, más abajo. Esperas la boca. No llega.",
+     "—Pídela —dice.",
+     "El hielo dibuja una línea por tu costado y tú te arqueas para seguirlo y para huir de él, todo al mismo tiempo. Él se ríe bajito.",
+     "—No derrames nada —dice, dejando una sola gota temblando en tu ombligo."
+    ],
+    "why": [
+     {
+      "title": "El contraste despierta",
+      "text": "El paso de frío a calor hace que la piel preste atención."
+     },
+     {
+      "title": "Un juego de quietud",
+      "text": "Intentar no moverse concentra la sensación."
+     }
+    ],
+    "steps": [
+     "Una toalla debajo y un vaso de hielo al lado.",
+     "Pasa primero el hielo por tus dedos y toca con los dedos fríos.",
+     "Muévelo siempre; no lo dejes quieto sobre la piel ni lo uses en los genitales.",
+     "Tras cada trazo frío, calor: aliento, boca o palma.",
+     "Si hay vino, solo por sabor. Quien juega está sobrio."
+    ],
+    "say": [
+     {
+      "title": "Avisar",
+      "text": "Va a estar frío."
+     },
+     {
+      "title": "Pedir",
+      "text": "Ahora tu boca."
+     },
+     {
+      "title": "Parar",
+      "text": "Demasiado frío, abrázame."
+     }
+    ],
+    "avoid": "Usar vino para quitar inhibiciones. Bebida no es consentimiento."
+   }
+  },
+  {
+   "number": 5,
+   "title": "Verde, amarillo, rojo",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Quien puede parar en un segundo puede entregarse del todo.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Ensayo general",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Practicar el «para» hace posible el «sigue».",
+     "life": "Jueguen al semáforo con un masaje. Cada uno dice «rojo» una vez, a propósito."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "—¿Color? —pregunta.",
+     "—Verde.",
+     "Tu voz suena más ronca de lo que esperabas.",
+     "Sube un poco. Una mano firme donde antes había caricia. Te mira la cara, no el cuerpo.",
+     "—¿Color?",
+     "—Verde… amarillo.",
+     "Se detiene al instante. No se enfada ni pregunta por qué. Vuelve a la palma abierta, tibia, y respira contigo.",
+     "—Aquí estoy.",
+     "Tardas unos segundos en entender lo que sientes. No es vergüenza. Es poder.",
+     "—Verde —dices.",
+     "Y esta vez lo dices sonriendo."
+    ],
+    "why": [
+     {
+      "title": "El semáforo mantiene la magia",
+      "text": "Una palabra ajusta la escena sin romperla."
+     },
+     {
+      "title": "Mandar es escuchar",
+      "text": "Quien guía trabaja para quien se entrega."
+     }
+    ],
+    "steps": [
+     "Verde: sigue. Amarillo: baja o cambia. Rojo: se acaba todo y se cuida.",
+     "Si la boca está ocupada, un objeto en la mano: soltarlo equivale a rojo.",
+     "Quien guía pregunta color cada pocos minutos.",
+     "Prueben presión y palmadas suaves solo en las nalgas, de menos a más y con acuerdo previo.",
+     "Después de «rojo» no hay reproches. Hay manta, agua y abrazo."
+    ],
+    "say": [
+     {
+      "title": "Preguntar",
+      "text": "¿Color?"
+     },
+     {
+      "title": "Ajustar",
+      "text": "Amarillo: más suave."
+     },
+     {
+      "title": "Terminar",
+      "text": "Rojo."
+     }
+    ],
+    "avoid": "Contratos que mandan sobre tu comida, tu ropa o tus amistades, o castigos reales. Eso no es juego: es control."
+   }
+  }
+ ]
+}

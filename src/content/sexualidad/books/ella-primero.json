@@ -1,0 +1,828 @@
+{
+ "slug": "ella-primero",
+ "title": "She Comes First",
+ "titleEs": "Ellas llegan primero",
+ "author": "Ian Kerner",
+ "year": 2004,
+ "level": 16,
+ "order": 91,
+ "version": 2,
+ "sourceNote": "Escrito a partir de un resumen del libro, no del texto completo, y completado con conocimientos actuales de salud sexual. No sustituye una consulta médica.",
+ "intro": "Una guía directa para entender el placer femenino y darlo sin prisa: qué hay, cómo responde y qué hacer paso a paso. Está escrita pensando en quien quiere aprender a tocar, y sirve también a quien quiere aprender a pedir.",
+ "whyItMatters": "Mucha gente llega a la vida adulta sin que nadie le haya explicado esto. Saberlo quita ansiedad, mejora la confianza y hace que los dos disfruten.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Ella primero",
+   "lede": "Este nivel cambia la meta. Dejas de preguntarte cuánto vas a durar y empiezas a preguntarte qué está sintiendo ella.",
+   "centralIdea": "Si su placer va primero, los dos disfrutan más y nadie tiene que correr.",
+   "simple": [
+    "Muchos encuentros siguen el reloj del cuerpo que llega antes. El otro cuerpo apenas está empezando cuando todo termina.",
+    "Kerner propone invertir el orden. Primero el placer de ella, con calma. Después, lo que los dos quieran."
+   ],
+   "rules": [
+    {
+     "label": "La cortesía que cuenta",
+     "text": "Ella primero, sin prisa y sin cobrarlo después.",
+     "note": "No es un favor ni una deuda: es el plan de los dos."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Dos ritmos distintos",
+     "simple": "De media, ellos llegan antes y pierden antes la excitación. Muchas mujeres suben despacio y también bajan despacio.",
+     "lesson": "Un ritmo lento no es frialdad; es otro reloj.",
+     "life": "Esta semana quita la hora de la vista. Decidan que esa noche no hay que llegar a ningún lado.",
+     "diagram": {
+      "type": "bars",
+      "caption": "Orgasmo en el último encuentro con pareja habitual",
+      "note": "Estudio de más de 52 000 adultos en Estados Unidos (Frederick y otros, 2018). La diferencia depende mucho de lo que se hace, no de «cómo son» ellas.",
+      "bars": [
+       {
+        "label": "Hombres heterosexuales",
+        "value": "95 %",
+        "pct": 95,
+        "color": "violet"
+       },
+       {
+        "label": "Mujeres heterosexuales",
+        "value": "65 %",
+        "pct": 65,
+        "color": "red"
+       },
+       {
+        "label": "Mujeres lesbianas",
+        "value": "86 %",
+        "pct": 86,
+        "color": "teal"
+       }
+      ]
+     }
+    },
+    {
+     "title": "El tiempo es técnica",
+     "simple": "El libro cita un estudio en el que, con más de veinte minutos de juego previo, muy pocas mujeres se quedaban sin orgasmo de forma habitual. No prueba que el reloj sea la causa, pero apunta a lo mismo que cuentan muchas parejas.",
+     "lesson": "Veinte minutos de atención valen más que cualquier truco.",
+     "life": "Dedica una noche solo a besar y acariciar durante veinte minutos, sin pasar a nada más."
+    },
+    {
+     "title": "La penetración no es el centro",
+     "simple": "A muchas mujeres no les basta para llegar, porque estimula poco el clítoris. No falla ella ni fallas tú.",
+     "lesson": "Cambia la pregunta «¿llegaste conmigo dentro?» por «¿qué te gustó?».",
+     "life": "Pregúntale qué parte de la última vez repetiría. Escucha sin defenderte."
+    },
+    {
+     "title": "Placer sin examen",
+     "simple": "Mirarla esperando un resultado la hace sentirse evaluada. La presión corta el deseo.",
+     "lesson": "El orgasmo es bienvenido, no obligatorio.",
+     "life": "Dile: «No tienes que llegar a nada. Quiero que lo disfrutes»."
+    },
+    {
+     "title": "Dar también enciende",
+     "simple": "Concentrarte en ella te saca de la ansiedad por tu propio rendimiento. Ver que disfruta aumenta tu deseo.",
+     "lesson": "Quien da atención deja de vigilarse.",
+     "life": "La próxima vez, fíjate en tres señales de que algo le gusta y recuérdalas."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Orden",
+     "text": "Primero ella, después los dos."
+    },
+    {
+     "title": "Prisa",
+     "text": "La prisa se nota en la piel."
+    }
+   ],
+   "keyTerms": [],
+   "exercises": []
+  },
+  {
+   "number": 2,
+   "title": "El mapa de fuera",
+   "lede": "Nadie se orienta bien en un lugar que no sabe nombrar. Aquí aprendes los nombres, dónde está cada parte y cómo suele responder.",
+   "centralIdea": "Lo que se ve es la vulva, y su punto más sensible es la punta del clítoris.",
+   "simple": [
+    "Mucha gente dice «vagina» para hablar de todo. La vagina es el canal interior. Lo de fuera se llama vulva.",
+    "Cada vulva es distinta en color, tamaño y forma. Las diferencias entre los dos labios son normales."
+   ],
+   "rules": [
+    {
+     "label": "Regla del mapa",
+     "text": "De fuera hacia dentro y de lo menos sensible a lo más sensible.",
+     "note": "El glande del clítoris se toca al final, no al principio."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Las nueve zonas",
+     "simple": "Conócelas con calma y buena luz, si a ella le apetece. No es un examen médico; es curiosidad con cariño.",
+     "lesson": "Saber dónde estás te permite ir despacio.",
+     "life": "Pídele que te guíe la mano y que te diga «más» o «menos» en cada zona.",
+     "diagram": {
+      "type": "anatomy",
+      "view": "externa",
+      "caption": "Las zonas externas",
+      "labels": [
+       "Monte de Venus: acolchado, agradece la presión de la palma",
+       "Comisura: donde se unen los labios; debajo se nota el cuerpo del clítoris",
+       "Glande del clítoris: la punta visible, la zona más sensible",
+       "Capuchón y frenillo: lo cubren por arriba y lo sujetan por abajo",
+       "Labios menores: finos y sensibles, se hinchan con la excitación",
+       "Uretra: por donde sale la orina; no se estimula directamente",
+       "Entrada de la vagina: muy sensible en su primer tramo",
+       "Labios mayores: protegen y también responden al tacto",
+       "Perineo: entre la vagina y el ano; le gusta la presión suave"
+      ],
+      "note": "Esquema simplificado. Las formas reales varían mucho."
+     }
+    },
+    {
+     "title": "El glande",
+     "simple": "Es pequeño y reúne miles de fibras nerviosas; un conteo de 2022 encontró más de diez mil en el nervio principal. Por eso al principio el contacto directo puede molestar.",
+     "lesson": "Lo más sensible pide lo más suave.",
+     "life": "Empieza por encima del capuchón, a través de la piel, y espera a que ella busque más."
+    },
+    {
+     "title": "El capuchón",
+     "simple": "Es una funda de piel que protege el glande y resbala sobre él. Moverlo suavemente da placer sin rozar directo.",
+     "lesson": "A veces lo indirecto llega mejor.",
+     "life": "Prueba círculos lentos sobre el capuchón y pregunta si los prefiere más arriba o a un lado."
+    },
+    {
+     "title": "Los labios",
+     "simple": "Con la excitación se llenan de sangre, cambian de color y se vuelven más sensibles.",
+     "lesson": "El color y la hinchazón te cuentan cómo va.",
+     "life": "Recórrelos despacio de abajo arriba antes de acercarte al clítoris."
+    },
+    {
+     "title": "La entrada",
+     "simple": "Las terminaciones nerviosas se concentran en el primer tramo de la vagina. Más profundo no significa mejor.",
+     "lesson": "Cerca de la puerta pasa casi todo.",
+     "life": "Quédate un minuto en la entrada, sin avanzar, solo con presión suave."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Nombra bien",
+     "text": "Vulva fuera, vagina dentro."
+    },
+    {
+     "title": "Camina por el borde",
+     "text": "El centro se gana."
+    }
+   ],
+   "keyTerms": [],
+   "exercises": []
+  },
+  {
+   "number": 3,
+   "title": "El mapa de dentro",
+   "lede": "Lo visible es solo la punta. Debajo de la piel, el clítoris se divide y abraza la entrada de la vagina.",
+   "centralIdea": "El clítoris es grande y casi todo está oculto, así que la mayoría de las zonas «mágicas» son partes de la misma red.",
+   "simple": [
+    "Piensa en un árbol. Desde fuera ves un brote; las raíces ocupan mucho más.",
+    "Por eso una presión sobre el monte, un dedo en la entrada o un movimiento de cadera pueden sentirse en el mismo sitio."
+   ],
+   "rules": [
+    {
+     "label": "Una sola red",
+     "text": "Fuera, dentro o las dos cosas: todo cuenta.",
+     "note": "No hay orgasmos maduros ni inmaduros. Esa idea venía de Freud y no se sostiene."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Las raíces",
+     "simple": "El cuerpo del clítoris se abre en dos piernas y dos bulbos que se llenan de sangre al excitarse.",
+     "lesson": "Cuando ella está encendida, todo el conjunto está más despierto.",
+     "life": "Apoya la palma entera sobre la vulva y presiona con calma, sin mover los dedos, durante varias respiraciones.",
+     "diagram": {
+      "type": "anatomy",
+      "view": "interna",
+      "caption": "El clítoris completo",
+      "labels": [
+       "Glande: lo único que se ve desde fuera",
+       "Cuerpo: sube bajo la piel, por debajo de la comisura",
+       "Piernas: dos ramas que siguen el hueso",
+       "Bulbos: tejido que se hincha a los lados de la entrada",
+       "Uretra: rodeada de tejido esponjoso",
+       "Vagina: su pared delantera queda pegada a la red"
+      ],
+      "note": "Esquema simplificado visto de frente."
+     }
+    },
+    {
+     "title": "El famoso punto G",
+     "simple": "No se ha encontrado un botón aparte. Es una zona de la pared delantera, a pocos centímetros de la entrada, donde coinciden uretra, tejido esponjoso y clítoris. A algunas les encanta, a otras les da igual.",
+     "lesson": "Es una zona, no un interruptor.",
+     "life": "Si ella quiere, prueba con un dedo hacia el ombligo, con presión firme y lenta. Si no le dice nada, sigan con otra cosa."
+    },
+    {
+     "title": "Primero encendida",
+     "simple": "Esa zona suele sentirse poco sin excitación, y puede dar ganas de orinar. Es normal y suele pasar.",
+     "lesson": "El dedo llega después del deseo, no para crearlo.",
+     "life": "Espera a que ella esté mojada y lo pida, y ten lubricante a mano."
+    },
+    {
+     "title": "El suelo pélvico",
+     "simple": "Son los músculos que se contraen en el orgasmo. Fortalecerlos ayuda a algunas personas; si hay dolor, a veces toca aprender a relajarlos.",
+     "lesson": "Fuerza y descanso valen igual.",
+     "life": "Aprieta tres segundos y suelta seis, diez veces, sin contener el aire. Si duele, para y consulta."
+    },
+    {
+     "title": "Si sale líquido",
+     "simple": "Algunas mujeres expulsan líquido con el placer. Puede venir de las glándulas junto a la uretra, de la vejiga o de las dos. No es suciedad ni una meta.",
+     "lesson": "Ni se persigue ni se esconde.",
+     "life": "Pon una toalla y olvídense del tema."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Lo oculto",
+     "text": "La punta se ve; la red se siente."
+    },
+    {
+     "title": "Sin rangos",
+     "text": "Todos los orgasmos valen."
+    }
+   ],
+   "keyTerms": [],
+   "exercises": []
+  },
+  {
+   "number": 4,
+   "title": "Cómo se enciende",
+   "lede": "Kerner compara la excitación con una obra de teatro: hay comienzo, tensión y final. Saltarse un acto rompe la función.",
+   "centralIdea": "El deseo sube por etapas, y cada una necesita que la anterior haya terminado.",
+   "simple": [
+    "La mente se abre, la sangre llega, el cuerpo se tensa y luego suelta. Si empiezas por el final, el cuerpo todavía no ha entrado en escena."
+   ],
+   "rules": [
+    {
+     "label": "Tres actos",
+     "text": "Antes, durante y después.",
+     "note": "Los tres son sexo. Ninguno es relleno."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Las etapas",
+     "simple": "La excitación crece, se mantiene alta, se descarga y baja. No siempre es una línea recta: puede subir, pausar y volver.",
+     "lesson": "Una bajada no es un fracaso, es parte del camino.",
+     "life": "Si notas que se enfría, no aceleres. Vuelve un paso atrás, a lo último que le gustó.",
+     "diagram": {
+      "type": "table",
+      "caption": "Qué suele pasar en cada etapa",
+      "note": "Son señales frecuentes, no obligatorias. Pregunta gana a adivinar.",
+      "headers": [
+       "Etapa",
+       "Señales",
+       "Qué ayuda"
+      ],
+      "rows": [
+       [
+        "Encendido",
+        "Respira más hondo, piel sensible, humedad",
+        "Besos, voz, manos lejos de los genitales"
+       ],
+       [
+        "Subida",
+        "Cadera que busca, músculos tensos, rubor",
+        "Ritmo constante y más presión si la pide"
+       ],
+       [
+        "Orgasmo",
+        "Contracciones, sonidos o silencio",
+        "No cambiar nada hasta que pase"
+       ],
+       [
+        "Calma",
+        "Cuerpo flojo, glande muy sensible",
+        "Presión suave, abrazo, palabras"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Mojada no siempre es lista",
+     "simple": "La humedad depende también de hormonas, medicinas, lactancia, estrés o edad. Se puede desear mucho y estar seca, o al revés.",
+     "lesson": "El cuerpo informa; las palabras deciden.",
+     "life": "Usa lubricante sin drama y pregunta «¿quieres que siga?»."
+    },
+    {
+     "title": "Acelerador y freno",
+     "simple": "Hay cosas que excitan y cosas que apagan: ruido, cansancio, una pelea, sentirse observada. A veces no falta estímulo, sobra freno.",
+     "lesson": "Quitar un freno puede valer más que añadir una caricia.",
+     "life": "Pregúntale qué tres cosas la desconectan. Quita una esta semana."
+    },
+    {
+     "title": "El glande que se esconde",
+     "simple": "Cuando sube la tensión, la punta puede retirarse bajo el capuchón. No significa que perdió el interés.",
+     "lesson": "Si desaparece, puede estar más cerca, no más lejos.",
+     "life": "Mantén el ritmo donde estabas y no vayas a buscarlo."
+    },
+    {
+     "title": "Bajar despacio",
+     "simple": "Muchas mujeres conservan la excitación un rato después del orgasmo. Algunas quieren más; otras solo un abrazo.",
+     "lesson": "El final de uno no tiene que ser el final de los dos.",
+     "life": "Quédate cinco minutos cerca, sin teléfono y sin levantarte."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Orden",
+     "text": "Cada acto prepara el siguiente."
+    },
+    {
+     "title": "Freno",
+     "text": "Primero suelta el freno; después pisa."
+    }
+   ],
+   "keyTerms": [],
+   "exercises": []
+  },
+  {
+   "number": 5,
+   "title": "Confianza y cuidado",
+   "lede": "Antes de la técnica van tres seguridades: que quiere estar ahí, que su cuerpo te gusta y que están protegidos.",
+   "centralIdea": "Nadie se entrega mientras se siente juzgada, insegura o en riesgo.",
+   "simple": [
+    "Una mujer preocupada por cómo huele, por si tardas o por una infección no está en la cama: está en su cabeza."
+   ],
+   "rules": [
+    {
+     "label": "Las tres promesas",
+     "text": "Me encanta hacerlo. No tengo prisa. Me gusta cómo hueles y cómo sabes.",
+     "note": "Dilas con palabras y con el cuerpo. Solo funcionan si son verdad."
+    },
+    {
+     "label": "El sí",
+     "text": "Se da despierta, sobria y con ganas. Puede cambiar en cualquier momento.",
+     "note": "Silencio, duda o «bueno, está bien» no son un sí."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Decir las promesas",
+     "simple": "Muchas mujeres aprendieron a avergonzarse de su vulva. Una frase sincera quita años de duda.",
+     "lesson": "Lo que callas, ella lo rellena con miedo.",
+     "life": "Antes de empezar, dile una de las tres promesas al oído."
+    },
+    {
+     "title": "Olor y sabor",
+     "simple": "Una vulva sana huele y sabe a cuerpo. La vagina se limpia sola: agua por fuera basta, sin duchas internas ni perfumes. Un olor fuerte y nuevo, picor o flujo distinto piden consulta.",
+     "lesson": "Lo natural no se corrige; lo extraño se revisa.",
+     "life": "Dúchense juntos y conviértanlo en el primer acto."
+    },
+    {
+     "title": "Protección en el sexo oral",
+     "simple": "También puede transmitir herpes, gonorrea, sífilis, clamidia o VPH. Reducen el riesgo las pruebas, la barrera de látex, la vacuna del VPH y evitarlo con llagas o heridas en la boca.",
+     "lesson": "El cuidado se habla antes de quitarse la ropa.",
+     "life": "Con pareja nueva, acuerden pruebas para los dos y tengan barreras en casa."
+    },
+    {
+     "title": "Tus manos y tu boca",
+     "simple": "Uñas cortas y sin filos, manos limpias, barba suave o bien afeitada. Lo que toca el ano no vuelve a la vulva sin lavarse.",
+     "lesson": "Los detalles pequeños hacen posible soltarse.",
+     "life": "Prepara una toalla, lubricante y agua al lado de la cama."
+    },
+    {
+     "title": "Parar bien",
+     "simple": "Si duele, si se tensa o si dice «espera», se para. Después se pregunta sin reproche.",
+     "lesson": "Un «para» respetado crea más confianza que cien caricias.",
+     "life": "Practiquen: ella dice «para» en cualquier momento y tú retiras la mano con una sonrisa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Seguridad",
+     "text": "La calma también excita."
+    },
+    {
+     "title": "Sí",
+     "text": "Si no es claro, todavía no."
+    }
+   ],
+   "keyTerms": [],
+   "exercises": []
+  },
+  {
+   "number": 6,
+   "title": "Preliminares que empiezan antes",
+   "lede": "Kerner pide al menos diez o quince minutos sin tocar los genitales. No es una espera vacía: es donde se construye el deseo.",
+   "centralIdea": "El juego previo empieza horas antes y se queda lejos de los genitales más de lo que crees.",
+   "simple": [
+    "Si vas directo, el cuerpo se protege. Si rodeas, el cuerpo te busca."
+   ],
+   "rules": [
+    {
+     "label": "Regla del rodeo",
+     "text": "Toca todo lo demás hasta que ella acerque lo que quiere que toques."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Anticipación",
+     "simple": "Un mensaje a mediodía, una mano en la espalda al pasar, una frase a medias. La mente hace el resto.",
+     "lesson": "El deseo crece en el hueco entre lo dicho y lo hecho.",
+     "life": "Hoy dile una sola frase sobre esta noche. No la expliques."
+    },
+    {
+     "title": "Besar de verdad",
+     "simple": "Un beso largo dice más de tu paciencia que cualquier discurso. Cambia de presión, detente a un centímetro, vuelve.",
+     "lesson": "Quien besa con prisa anuncia prisa.",
+     "life": "Bésense cinco minutos seguidos sin que las manos bajen del cuello."
+    },
+    {
+     "title": "Piel entera",
+     "simple": "Nuca, orejas, interior de los brazos, espalda baja, detrás de las rodillas, pies.",
+     "lesson": "Cada zona olvidada es una sorpresa.",
+     "life": "Elige tres zonas que nunca tocas y dedica dos minutos a cada una."
+    },
+    {
+     "title": "Pechos sin fórmula",
+     "simple": "A unas les encanta firme, a otras muy suave, y puede cambiar durante el mes.",
+     "lesson": "Pregunta también lo que crees que ya sabes.",
+     "life": "Empieza por los lados y el contorno. Ve al centro solo cuando ella se acerque."
+    },
+    {
+     "title": "Escucha su respiración",
+     "simple": "Se hace más honda, se corta, se acelera. Suele hablar antes que la boca.",
+     "lesson": "La respiración es tu guía más honesta.",
+     "life": "Cuando cambie, repite exactamente lo que hacías."
+    },
+    {
+     "title": "La voz",
+     "simple": "Decir lo que ves y lo que te gusta la mantiene contigo. Habla poco, lento y en su idioma, no en el de una película.",
+     "lesson": "Una frase verdadera enciende más que diez aprendidas.",
+     "life": "Dile qué parte de ella estás mirando y por qué no puedes dejar de mirarla."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Rodeo",
+     "text": "Lejos, cerca, casi, lejos."
+    },
+    {
+     "title": "Mediodía",
+     "text": "La noche empieza a las doce del día."
+    }
+   ],
+   "keyTerms": [],
+   "exercises": []
+  },
+  {
+   "number": 7,
+   "title": "Posición, primer beso y ritmo",
+   "lede": "Aquí empieza el sexo oral, que Kerner no trata como aperitivo sino como plato principal.",
+   "centralIdea": "Cómodos los dos, despacio al principio y con un ritmo que ella pueda anticipar.",
+   "simple": [
+    "Si te duele el cuello a los tres minutos, vas a querer terminar. Por eso la posición va antes que la lengua."
+   ],
+   "rules": [
+    {
+     "label": "La postura base",
+     "text": "Ella tumbada, con una almohada bajo la cadera y las piernas flexionadas. Tú, tumbado boca abajo entre ellas, con el cuello recto.",
+     "note": "Las posturas de película se ven bien y cansan pronto."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "La almohada",
+     "simple": "Levanta la cadera, acerca la vulva a tu boca y descansa tu cuello.",
+     "lesson": "La comodidad da tiempo, y el tiempo da placer.",
+     "life": "Prueben la postura vestidos y ajusten la altura hasta que los dos puedan quedarse diez minutos."
+    },
+    {
+     "title": "Antes del primer beso",
+     "simple": "Acércate y detente. Que note tu aliento por fuera, en los muslos y en los labios. Nunca soples dentro de la vagina: es peligroso.",
+     "lesson": "La espera convierte el primer contacto en un acontecimiento.",
+     "life": "Besa la cara interna de cada muslo tres veces antes de llegar al centro."
+    },
+    {
+     "title": "El primer beso",
+     "simple": "Lengua ancha y blanda, muy lenta, de abajo hacia arriba, rozando el capuchón apenas al final. Luego quédate quieto.",
+     "lesson": "Lento, húmedo y plano al principio; la punta viene después.",
+     "life": "Haz un solo recorrido que dure cinco segundos. Para. Espera a que ella se mueva."
+    },
+    {
+     "title": "Movimiento y quietud",
+     "simple": "Alterna recorridos largos con la lengua apoyada y quieta. En la quietud ella empuja y te muestra la presión que quiere.",
+     "lesson": "No moverte también es hacer algo.",
+     "life": "Diez rondas: un recorrido lento, y después tres respiraciones sin moverte."
+    },
+    {
+     "title": "Un ritmo reconocible",
+     "simple": "El cuerpo se suelta cuando sabe lo que viene. Kerner sugiere pensar en el compás de un verso.",
+     "lesson": "La constancia tranquiliza y la tranquilidad enciende.",
+     "life": "Elige una canción lenta que los dos conozcan y sigue su pulso."
+    },
+    {
+     "title": "Deja que ella guíe",
+     "simple": "Una mano en tu pelo, la cadera que sube, un «ahí». Son instrucciones.",
+     "lesson": "Su cuerpo sabe el camino mejor que tu plan.",
+     "life": "Dile: «Muévete tú; yo te sigo»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Cómodo",
+     "text": "Lo que cansa no dura."
+    },
+    {
+     "title": "Casi quieto",
+     "text": "Donde ella empuja, está la respuesta."
+    }
+   ],
+   "keyTerms": [],
+   "exercises": []
+  },
+  {
+   "number": 8,
+   "title": "Lengua, manos y presión",
+   "lede": "Con el ritmo asentado, ahora sube la tensión. No haces más rápido: haces más completo.",
+   "centralIdea": "La boca lleva el ritmo y las manos le dan apoyo; se añade una cosa cada vez.",
+   "simple": [
+    "Imagina un trío de jazz. Si todos tocan solos a la vez, solo hay ruido."
+   ],
+   "rules": [
+    {
+     "label": "Una novedad por vez",
+     "text": "Cambia un elemento y deja los demás igual.",
+     "note": "Así sabes qué fue lo que le gustó."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Cambios de dirección",
+     "simple": "Vertical, horizontal, en diagonal, círculos amplios. Vuelve siempre al movimiento base.",
+     "lesson": "La variedad sorprende; la vuelta tranquiliza.",
+     "life": "Cuatro recorridos iguales y uno distinto. Observa en cuál respira más fuerte."
+    },
+    {
+     "title": "La mano de abajo",
+     "simple": "Una mano bajo sus nalgas la sostiene y mantiene el contacto cuando se mueve.",
+     "lesson": "Sostener dice «te tengo».",
+     "life": "Apoya toda la palma, sin apretar, y muévete con ella."
+    },
+    {
+     "title": "La mano de arriba",
+     "simple": "La palma sobre el monte de Venus, con presión suave hacia abajo o hacia el ombligo, despierta la red desde fuera.",
+     "lesson": "La presión llega donde la lengua no alcanza.",
+     "life": "Coloca la palma y sube poco a poco la presión hasta que ella diga «así»."
+    },
+    {
+     "title": "El dedo que acompaña",
+     "simple": "Si lo desea, un dedo con lubricante en la entrada. Primero quieto. Luego, un gesto lento de «ven aquí» hacia la pared delantera.",
+     "lesson": "Dentro se presiona más que se mete y se saca.",
+     "life": "Pregunta antes: «¿Quieres sentir mi dedo?». Entra solo con su sí y quédate quieto tres respiraciones."
+    },
+    {
+     "title": "Dos lugares a la vez",
+     "simple": "Boca fuera y presión dentro estimulan la misma red por dos lados. A algunas les encanta; a otras las distrae.",
+     "lesson": "Más no siempre es mejor; mejor es lo que ella dice.",
+     "life": "Pruébalo un minuto y pregunta «¿con o sin?»."
+    },
+    {
+     "title": "Un vibrador ayuda",
+     "simple": "No compite contigo. Da un ritmo constante que una mano no puede mantener.",
+     "lesson": "Un juguete es un instrumento más de la banda.",
+     "life": "Déjale a ella el control del vibrador mientras tú la besas."
+    },
+    {
+     "title": "Pausa sin perderla",
+     "simple": "Sube a besarla mientras la mano sigue apoyada. Descansas el cuello y ella no se queda sola.",
+     "lesson": "Descansar no es desaparecer.",
+     "life": "Cada diez minutos, sube, mírala y pregúntale cómo va."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Trío",
+     "text": "Boca, mano que sostiene, mano que presiona."
+    },
+    {
+     "title": "Una cosa",
+     "text": "Cambia poco, observa mucho."
+    }
+   ],
+   "keyTerms": [],
+   "exercises": []
+  },
+  {
+   "number": 9,
+   "title": "Cerca, y cuando no llega",
+   "lede": "Aquí se estropean más noches que en ningún otro momento: justo antes del final, muchos aceleran.",
+   "centralIdea": "Cuando ella está cerca, no cambies nada; y si no llega, no ha fallado nadie.",
+   "simple": [
+    "Si dice «así, así», quiere decir así. No más fuerte ni más rápido."
+   ],
+   "rules": [
+    {
+     "label": "La regla de oro",
+     "text": "Mismo lugar, misma presión, mismo ritmo."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Señales de cercanía",
+     "simple": "Muslos tensos, respiración corta o cortada, pies que se estiran, piel caliente, silencio repentino. Cada mujer tiene las suyas.",
+     "lesson": "Aprende su idioma, no el de otra.",
+     "life": "Después, pregúntale: «¿Qué notaste justo antes?».",
+     "diagram": {
+      "type": "tree",
+      "root": "«Está cerca»",
+      "branches": [
+       {
+        "who": "Aceleras",
+        "detail": "Más rápido y más fuerte",
+        "outcome": "Puede cortar la subida",
+        "result": "lose"
+       },
+       {
+        "who": "Cambias de sitio",
+        "detail": "Buscas algo mejor",
+        "outcome": "Se pierde el hilo",
+        "result": "risk"
+       },
+       {
+        "who": "Sigues igual",
+        "detail": "Respiras y mantienes",
+        "outcome": "La ola llega sola",
+        "result": "win"
+       }
+      ],
+      "note": "Si ella pide más, entonces sí: su palabra gana."
+     }
+    },
+    {
+     "title": "Mantener el contacto",
+     "simple": "Al acercarse, el cuerpo se mueve mucho. Acompáñala con la mano de abajo. A algunas les ayuda juntar las piernas.",
+     "lesson": "Tu trabajo es no perderte.",
+     "life": "Pregunta otro día si le gusta más con las piernas abiertas o juntas."
+    },
+    {
+     "title": "Jugar con el borde",
+     "simple": "Bajar un poco la intensidad y volver a subir puede hacer el final más fuerte. Es un juego acordado, no un castigo.",
+     "lesson": "La espera se pacta.",
+     "life": "Prueben dos subidas con pausa antes de dejar que llegue."
+    },
+    {
+     "title": "Durante",
+     "simple": "Sigue suave mientras dure y afloja en cuanto se retire. El glande queda muy sensible.",
+     "lesson": "El final se acompaña, no se corta.",
+     "life": "Cambia a la lengua plana y quieta y espera a que ella te aparte o te pida más."
+    },
+    {
+     "title": "Si no llega",
+     "simple": "Cansancio, antidepresivos, alcohol, dolor, nervios o simplemente hoy no. Fingir suele nacer de la presión.",
+     "lesson": "El placer cuenta aunque no haya orgasmo.",
+     "life": "Dile: «Me encantó estar ahí. ¿Qué te apetece ahora?»."
+    },
+    {
+     "title": "Que ella te enseñe",
+     "simple": "Muchas mujeres llegan mejor con su propia mano. Mirarla, si quiere, es la mejor clase.",
+     "lesson": "Quien conoce el camino es ella.",
+     "life": "Pídele que ponga tu mano debajo de la suya y siga como cuando está sola."
+    },
+    {
+     "title": "Cuándo consultar",
+     "simple": "Dolor al penetrar, ausencia nueva de orgasmo o de deseo que les preocupa. Hay ayuda en ginecología, fisioterapia pélvica y terapia sexual.",
+     "lesson": "Pedir ayuda también es cuidar el placer.",
+     "life": "Si algo duele más de una vez, reserva cita."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Así",
+     "text": "«Así» significa así."
+    },
+    {
+     "title": "Hoy no",
+     "text": "También puede ser una buena noche."
+    }
+   ],
+   "keyTerms": [],
+   "exercises": []
+  },
+  {
+   "number": 10,
+   "title": "Después, juntos y a tu manera",
+   "lede": "Este nivel une todo: pasar a la penetración sin romper la magia, quedarse después y crear su propia rutina.",
+   "centralIdea": "Una buena noche tiene final, y el mejor estilo es el que construyen los dos.",
+   "simple": [
+    "Ya tienes las piezas. Ahora armas algo que se parezca a ustedes."
+   ],
+   "rules": [
+    {
+     "label": "Las seis etapas",
+     "text": "Primer beso, ritmo, tensión, subida, borde y calma.",
+     "note": "Es una guía; pueden parar en cualquiera."
+    }
+   ],
+   "ideas": [
+    {
+     "title": "Pasar a la penetración",
+     "simple": "Que ella diga cuándo y con qué ritmo. Con ella encima controla ángulo y presión.",
+     "lesson": "El cambio funciona si el clítoris sigue invitado.",
+     "life": "Sigan el mismo pulso que llevaban y mantengan una mano donde estaba la boca."
+    },
+    {
+     "title": "Balanceo en lugar de embestida",
+     "simple": "En la postura del misionero, sube un poco el cuerpo y mécete pegado a ella. El roce es constante.",
+     "lesson": "Menos distancia, más contacto.",
+     "life": "Prueben un minuto entero sin separarse nada."
+    },
+    {
+     "title": "Más de una vez",
+     "simple": "Algunas mujeres pueden repetir y otras no quieren. Tras el primero, espera, baja la presión y pregunta.",
+     "lesson": "Es una posibilidad, no un marcador.",
+     "life": "Di «¿más o abrazo?» y haz lo que conteste."
+    },
+    {
+     "title": "Quedarse",
+     "simple": "Ahí se decide cómo se recordará la noche. Agua, abrazo, una frase sincera.",
+     "lesson": "Lo que haces después explica lo que sentías antes.",
+     "life": "Diez minutos juntos sin teléfono. Dile un momento concreto que te gustó."
+    },
+    {
+     "title": "La repetición es un regalo",
+     "simple": "Con el tiempo ya no adivinas: sabes. Eso permite soltarse y añadir cosas nuevas sobre algo firme.",
+     "lesson": "La confianza no apaga el deseo si sigues prestando atención.",
+     "life": "Repitan su mejor noche y cambien un solo detalle."
+    },
+    {
+     "title": "Tu rutina",
+     "simple": "Escríbela con ella y revísenla.",
+     "lesson": "Un plan sencillo deja la cabeza libre.",
+     "life": "Llenen la tabla con lo que a ella le gusta y pruébenla esta semana.",
+     "diagram": {
+      "type": "table",
+      "caption": "Una rutina de ejemplo",
+      "note": "Los tiempos orientan. Manda ella.",
+      "headers": [
+       "Etapa",
+       "Tiempo",
+       "Qué haces"
+      ],
+      "rows": [
+       [
+        "Antes",
+        "15 min",
+        "Besos, espalda y muslos, sin tocar los genitales"
+       ],
+       [
+        "Primer beso",
+        "2 min",
+        "Lengua ancha y pausas"
+       ],
+       [
+        "Ritmo",
+        "5 min",
+        "Recorridos lentos, sin ir al glande"
+       ],
+       [
+        "Tensión",
+        "5 min",
+        "Mano en el monte, cambios de dirección"
+       ],
+       [
+        "Subida y borde",
+        "Lo que pida",
+        "Mismo lugar, misma presión"
+       ],
+       [
+        "Calma",
+        "10 min",
+        "Abrazo, agua, palabras"
+       ]
+      ]
+     }
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [
+    {
+     "title": "Estilo",
+     "text": "La técnica se aprende; el estilo se conversa."
+    },
+    {
+     "title": "Final",
+     "text": "Nadie recuerda la prisa con cariño."
+    }
+   ],
+   "keyTerms": [],
+   "exercises": []
+  }
+ ]
+}

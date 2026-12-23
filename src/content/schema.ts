@@ -33,7 +33,15 @@ export interface TableDiagram {
   rows: string[][]
   note?: string
 }
-export type Diagram = MatrixDiagram | TreeDiagram | BarsDiagram | TableDiagram
+/** Esquema de anatomía rotulado con números, como en un libro de salud. */
+export interface AnatomyDiagram {
+  type: 'anatomy'
+  view: 'externa' | 'interna'
+  caption?: string
+  labels: string[]
+  note?: string
+}
+export type Diagram = AnatomyDiagram | MatrixDiagram | TreeDiagram | BarsDiagram | TableDiagram
 
 export interface Idea {
   title: string
@@ -63,6 +71,14 @@ export interface Rule {
   text: string
   note?: string
 }
+/** Lección aplicada: se imagina, se entiende y se lleva a la vida. */
+export interface Applied {
+  scene: string[]
+  why: { title: string; text: string }[]
+  steps: string[]
+  say: { title: string; text: string }[]
+  avoid: string
+}
 export interface Chapter {
   number: number
   title: string
@@ -73,6 +89,7 @@ export interface Chapter {
   rules: Rule[]
   ideas: Idea[]
   case?: CaseStudy
+  applied?: Applied
   leaderChecks: { title: string; text: string }[]
   morals: { title: string; text: string }[]
   keyTerms: string[]
@@ -98,8 +115,8 @@ export interface Concept {
   english?: string
   definition: string
 }
-export type LevelNumber = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15
-export const LEVELS: readonly LevelNumber[] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+export type LevelNumber = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16
+export const LEVELS: readonly LevelNumber[] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
 export interface Level {
   level: LevelNumber
   title: string
@@ -220,6 +237,11 @@ function checkDiagram(c: Checker, d: unknown, path: string) {
       })
       break
     }
+    case 'anatomy': {
+      if (d.view !== 'externa' && d.view !== 'interna') c.fail(`${path}.view`, 'debe ser externa o interna')
+      c.strList(d, 'labels', path)
+      break
+    }
     case 'table': {
       c.strList(d, 'headers', path)
       const n = Array.isArray(d.headers) ? d.headers.length : 0
@@ -229,7 +251,7 @@ function checkDiagram(c: Checker, d: unknown, path: string) {
       break
     }
     default:
-      c.fail(`${path}.type`, 'debe ser matrix, tree, bars o table')
+      c.fail(`${path}.type`, 'debe ser matrix, tree, bars, table o anatomy')
   }
 }
 
@@ -282,6 +304,17 @@ export function validateBook(b: unknown, conceptSlugs: Set<string>): ValidationI
         c.str(ch.case, 'life', q, true)
         c.strList(ch.case, 'steps', q)
         if (ch.case.diagram !== undefined) checkDiagram(c, ch.case.diagram, `${q}.diagram`)
+      }
+    }
+    if (ch.applied !== undefined) {
+      const q = `${p}.applied`
+      if (!isObj(ch.applied)) c.fail(q, 'debe ser un objeto')
+      else {
+        c.strList(ch.applied, 'scene', q)
+        c.titled(ch.applied, 'why', q)
+        c.strList(ch.applied, 'steps', q)
+        c.titled(ch.applied, 'say', q)
+        c.str(ch.applied, 'avoid', q)
       }
     }
     c.titled(ch, 'leaderChecks', p)

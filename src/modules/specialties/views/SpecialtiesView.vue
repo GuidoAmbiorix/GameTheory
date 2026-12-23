@@ -10,7 +10,7 @@ const { levels, ready } = usePaths()
 const rows = computed(() =>
   SPECIALTIES.map((s) => {
     const ls = levels(s.id)
-    const books = new Set(ls.flatMap((l) => l.readings.map((r) => r.book))).size
+    const books = new Set([...ls.flatMap((l) => l.readings.map((r) => r.book)), ...(s.applied ?? [])]).size
     const done = ls.filter(isDone).length
     const next = ls.find((l) => !isDone(l) && l.total > l.read)
     return { ...s, count: books, done, next }
@@ -20,7 +20,7 @@ const rows = computed(() =>
 
 <template>
   <div class="flex flex-col gap-8">
-    <PageHeader title="Nueve especializaciones" :lede="`Cada una es una ruta de ${PATH_LEVELS} niveles, con sus lecturas y una prueba práctica al final de cada nivel. Empieza por la que más te haga falta.`" />
+    <PageHeader title="Especializaciones" :lede="`Cada una es una ruta de ${PATH_LEVELS} niveles, con sus lecturas y una prueba práctica al final de cada nivel. Empieza por la que más te haga falta.`" />
     <ul v-if="ready" class="grid gap-3 md:grid-cols-2">
       <li v-for="s in rows" :key="s.id">
         <RouterLink :to="`/especializacion/${s.id}`" class="card group flex h-full gap-4 !p-5 transition hover:border-teal">

@@ -22,6 +22,26 @@ defineEmits<{ (e: 'mission', idea: number, done: boolean): void }>()
       <p v-if="chapter.centralNote" class="central-note">{{ chapter.centralNote }}</p>
     </aside>
 
+    <template v-if="chapter.applied">
+      <section class="scene">
+        <h2>Imagina</h2>
+        <p v-for="(p, i) in chapter.applied.scene" :key="i">{{ p }}</p>
+      </section>
+      <section>
+        <h2>Qué está pasando</h2>
+        <div v-for="w in chapter.applied.why" :key="w.title" class="item"><h4>{{ w.title }}</h4><p>{{ w.text }}</p></div>
+      </section>
+      <section>
+        <h2>Hazlo tuyo</h2>
+        <ol class="steps"><li v-for="(s, i) in chapter.applied.steps" :key="i">{{ s }}</li></ol>
+      </section>
+      <section>
+        <h2>Dilo así</h2>
+        <div v-for="s in chapter.applied.say" :key="s.title" class="rule"><span class="smallcaps">{{ s.title }}</span><p class="rule-text">«{{ s.text }}»</p></div>
+      </section>
+      <p class="avoid"><b>No copies esto.</b> {{ chapter.applied.avoid }}</p>
+    </template>
+
     <section v-if="chapter.simple.length">
       <h2>En palabras simples</h2>
       <p v-for="(p, i) in chapter.simple" :key="i">{{ p }}</p>
@@ -37,9 +57,9 @@ defineEmits<{ (e: 'mission', idea: number, done: boolean): void }>()
     </section>
 
     <section>
-      <h2>Las ideas, una por una</h2>
+      <h2>{{ chapter.applied ? 'Reto de la semana' : 'Las ideas, una por una' }}</h2>
       <article v-for="(idea, i) in chapter.ideas" :key="i" class="idea">
-        <h3><span class="num">{{ i + 1 }}.</span> {{ idea.title }}</h3>
+        <h3><span v-if="!chapter.applied" class="num">{{ i + 1 }}.</span> {{ idea.title }}</h3>
         <DiagramView v-if="idea.diagram" :diagram="idea.diagram" class="figure" :class="{ 'keep': idea.diagram.type !== 'table' }" />
         <p>{{ idea.simple }}</p>
         <p class="lesson"><b>Lección.</b> {{ idea.lesson }}</p>
@@ -124,6 +144,8 @@ h4 { font-size: 1em; font-weight: 700; margin: 0 0 0.2em; }
 .rule-text { font-weight: 600; text-align: left; margin: 0; text-indent: 0 !important; }
 .note { font-size: 0.88em; color: rgb(var(--gt-muted)); text-indent: 0 !important; margin-top: 0 !important; }
 .lesson { background: rgb(var(--gt-teal-soft)); border-radius: 6px; padding: 0.55em 0.75em; text-indent: 0 !important; margin-top: 0 !important; break-inside: avoid; }
+.scene p { text-align: left; text-indent: 0 !important; margin: 0 0 0.75em !important; font-size: 1.06em; }
+.avoid { break-inside: avoid; border-left: 3px solid rgb(var(--gt-red)); padding-left: 0.8em; text-align: left; margin: 1em 0; }
 .idea p { text-indent: 0 !important; margin-top: 0 !important; }
 .figure { margin: 0.4em 0 0.9em; font-family: 'Instrument Sans', system-ui, sans-serif; text-align: left; hyphens: manual; }
 .figure.keep { break-inside: avoid; }
@@ -132,7 +154,7 @@ h4 { font-size: 1em; font-weight: 700; margin: 0 0 0.2em; }
 .mission p { margin-bottom: 0.55em; }
 .mission-btn { font-family: 'Instrument Sans', sans-serif; font-size: 0.82em; font-weight: 700; letter-spacing: 0.04em; padding: 0.45em 0.9em; border-radius: 6px; border: 1.5px solid rgb(var(--gt-teal)); color: rgb(var(--gt-teal)); background: transparent; cursor: pointer; }
 .mission.done .mission-btn { background: rgb(var(--gt-teal)); color: rgb(var(--gt-surface)); }
-.steps { padding-left: 1.3em; margin: 0 0 0.8em; }
+.steps { list-style: decimal; padding-left: 1.5em; margin: 0 0 0.8em; }
 .steps li { margin-bottom: 0.3em; }
 .item { break-inside: avoid; margin-bottom: 0.8em; }
 .item p { text-indent: 0 !important; margin-top: 0 !important; }

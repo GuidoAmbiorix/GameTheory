@@ -1,0 +1,324 @@
+{
+ "slug": "pideme-1",
+ "title": "Pídeme lo que quieras",
+ "author": "Megan Maxwell",
+ "year": 2012,
+ "level": 16,
+ "order": 92,
+ "version": 2,
+ "sourceNote": "Inspirado en los temas de la novela, sin su historia. Las escenas son originales. El archivo no permitía buscar en el texto, así que los temas salen de lo que se conoce de la obra.",
+ "intro": "El juego de pedir. Cinco niveles para poner el deseo en palabras: primero una pregunta, después un regalo, una venda, una fantasía contada al oído y, al final, las reglas de los dos.",
+ "whyItMatters": "Casi nadie enseña a pedir. Quien aprende a decir «quiero esto» deja de esperar que el otro adivine.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "La pregunta",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Pedir en voz alta ya es una caricia.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres peticiones",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Quien pide claro recibe mejor.",
+     "life": "Hoy pide en voz alta tres cosas que normalmente esperas que adivine. Una puede ser fuera de la cama."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "La puerta se cierra y se queda el ruido fuera. Estás apoyada en la pared del pasillo, todavía con el abrigo puesto, y él está a un paso. Solo uno.",
+     "—Pídeme algo —dice.",
+     "Te ríes. Miras al suelo. Él no se mueve ni rellena el silencio, y de pronto ese paso que los separa pesa más que cualquier beso.",
+     "—Acércate —dices por fin.",
+     "Y se acerca. Exactamente lo que pediste, ni un centímetro más. Entonces entiendes el juego: todo lo que nombres va a ocurrir, y lo que no nombres se va a quedar ahí, ardiendo entre los dos."
+    ],
+    "why": [
+     {
+      "title": "Nombrar enciende",
+      "text": "Al decir lo que quieres lo imaginas primero, y el cuerpo empieza a responder antes del roce."
+     },
+     {
+      "title": "La exactitud da seguridad",
+      "text": "Si hace justo lo que pediste, tu «sí» y tu «no» valen lo mismo."
+     }
+    ],
+    "steps": [
+     "Quédense de pie, vestidos, a un paso de distancia.",
+     "Por turnos, uno pide una sola cosa pequeña: una mano, una mirada, un beso en un lugar.",
+     "El otro la cumple tal cual, sin añadir nada, y vuelve a su sitio.",
+     "Diez peticiones cada uno. Suban la intensidad solo si las dos partes sonríen."
+    ],
+    "say": [
+     {
+      "title": "Proponer",
+      "text": "Esta noche solo va a pasar lo que nos pidamos."
+     },
+     {
+      "title": "Pedir",
+      "text": "Quiero tu boca aquí. Despacio."
+     },
+     {
+      "title": "Frenar",
+      "text": "Eso no. Pídeme otra cosa."
+     }
+    ],
+    "avoid": "Que quien tiene poder sobre tu sueldo te lance el juego. Entre jefe y empleada es difícil saber si el sí es libre."
+   }
+  },
+  {
+   "number": 2,
+   "title": "El regalo",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Un objeto con una nota puede encender un día entero.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La nota",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Lo prometido se saborea dos veces.",
+     "life": "Deja una nota escondida donde solo la encuentre tu pareja, con una hora y una frase. Cumple lo que promete."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Encuentras la caja sobre tu almohada. Es pequeña, con un lazo oscuro. Encima, una tarjeta: «Ábrela sola. No lo uses. Espérame».",
+     "Tiras del lazo. Levantas el papel de seda. Lo miras y se te escapa una sonrisa que nadie ve.",
+     "El resto de la tarde la caja está en el cajón y también en tu cabeza. Contestas correos. Haces café. Cada vez que pasas frente al dormitorio, el cajón sigue cerrado y tú sigues sabiendo lo que hay dentro.",
+     "A las nueve suena la llave en la puerta.",
+     "—¿La abriste? —pregunta.",
+     "Y tú, muy despacio, señalas el pasillo."
+    ],
+    "why": [
+     {
+      "title": "La espera trabaja sola",
+      "text": "Un regalo que no puedes usar todavía se convierte en una promesa."
+     },
+     {
+      "title": "Elegir es prestar atención",
+      "text": "Pensar qué le gustaría dice «he estado imaginándote»."
+     }
+    ],
+    "steps": [
+     "Elijan algo sencillo: una prenda, un aceite, un juguete externo de silicona.",
+     "Hablen antes de qué tipo de regalos les gustan y cuáles no.",
+     "Escribe una nota con una sola instrucción y una hora.",
+     "Lávenlo antes de usarlo. Que quien lo recibe decida si se estrena hoy."
+    ],
+    "say": [
+     {
+      "title": "Anunciar",
+      "text": "Hay algo para ti en el cajón. Puedes mirarlo, no usarlo."
+     },
+     {
+      "title": "Preguntar",
+      "text": "¿Te apetece que lo estrenemos?"
+     },
+     {
+      "title": "Decir que hoy no",
+      "text": "Me encanta. Lo guardo para una noche con más calma."
+     }
+    ],
+    "avoid": "Regalar algo para presionar. Un regalo no obliga a usarlo ni a agradecerlo con el cuerpo."
+   }
+  },
+  {
+   "number": 3,
+   "title": "La venda",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Al quitar la vista, la piel escucha.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Diez minutos a ciegas",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Confiar también se entrena.",
+     "life": "Diez minutos de venda sin tocar zonas íntimas. Al final, cada uno cuenta su mejor momento. Otra noche, cambien de lugar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "La habitación está casi a oscuras. Ella está sentada al borde de la cama y tú, detrás, sostienes un pañuelo de seda.",
+     "—¿Confías en mí?",
+     "Asiente. No te basta.",
+     "—Dímelo.",
+     "—Confío en ti.",
+     "La seda le cubre los ojos y el mundo se le vuelve sonido. Tus pasos rodean la cama y se detienen. Ella gira la cabeza, buscándote. Tú no dices nada.",
+     "Lo primero que siente no es tu mano: es tu aliento en el cuello. Después, nada. Tres segundos. Cinco. Cuando un dedo le recorre la espalda, de la nuca a la cintura, se le escapa el aire que estaba guardando.",
+     "—¿Dónde quieres el siguiente? —le preguntas.",
+     "Y te das cuenta de que lleva rato esperando esa pregunta."
+    ],
+    "why": [
+     {
+      "title": "La atención cambia de sitio",
+      "text": "Sin imágenes, un roce pequeño se siente enorme."
+     },
+     {
+      "title": "La pausa es caricia",
+      "text": "No saber cuándo llega el próximo contacto mantiene todo el cuerpo despierto."
+     }
+    ],
+    "steps": [
+     "Acuerden antes, vestidos, qué sí, qué no y una palabra para parar.",
+     "Venda floja, que pueda quitarse sola.",
+     "Cinco minutos solo en cuello, espalda, brazos y manos. Alterna aliento, yemas y una tela.",
+     "Cuenta hasta cinco sin tocar entre una y otra.",
+     "Pregunta dónde quiere la siguiente y cumple justo eso."
+    ],
+    "say": [
+     {
+      "title": "Proponer",
+      "text": "Quiero vendarte los ojos y tomarme mi tiempo. ¿Te gustaría?"
+     },
+     {
+      "title": "Guiar",
+      "text": "Solo dime más, menos o ahí."
+     },
+     {
+      "title": "Comprobar",
+      "text": "¿Sigo?"
+     }
+    ],
+    "avoid": "Sorprender con algo que no hablaron, y mucho menos con otra persona en la habitación. La sorpresa está en el cuándo y el dónde, nunca en el qué ni en el quién."
+   }
+  },
+  {
+   "number": 4,
+   "title": "Al oído",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Una fantasía contada no es una orden: es una puerta entreabierta.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Una línea cada uno",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Contar es ya una forma de tocar.",
+     "life": "Escriban una fantasía en una sola línea, intercambien papeles y léanlos a oscuras."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Están los dos boca arriba, con la luz apagada. Se oye la lluvia. Tu mano descansa en su vientre y no se mueve.",
+     "—Te voy a contar algo —susurra—. Pero no me mires.",
+     "Empieza despacio. Un lugar. Una hora. Lo que llevas puesto. En su voz eres más atrevida de lo que has sido nunca, y sin embargo te reconoces. No te toca. Solo habla, y cada frase baja un poco más que la anterior.",
+     "Cuando se calla, tu respiración ya no es la misma.",
+     "—¿Y después? —preguntas.",
+     "—Después —dice— te toca a ti contarlo."
+    ],
+    "why": [
+     {
+      "title": "La imaginación no necesita permiso para existir",
+      "text": "Imaginar algo no significa querer hacerlo. Saberlo permite contarlo sin miedo."
+     },
+     {
+      "title": "La oscuridad protege",
+      "text": "Sin mirarse, da menos vergüenza decir lo que nunca se dijo."
+     }
+    ],
+    "steps": [
+     "Luz apagada, tumbados, sin mirarse.",
+     "Uno cuenta una escena de dos minutos en la que solo estén ustedes.",
+     "El otro escucha y al final dice una de tres cosas: «me gusta oírlo», «me gustaría probarlo» o «para mí no».",
+     "Cambien. Terminen la historia entre los dos."
+    ],
+    "say": [
+     {
+      "title": "Abrir",
+      "text": "¿Puedo contarte algo que imagino? No hay que hacerlo."
+     },
+     {
+      "title": "Recibir",
+      "text": "Gracias por contármelo."
+     },
+     {
+      "title": "Poner borde",
+      "text": "Me gusta escucharlo, pero no hacerlo."
+     }
+    ],
+    "avoid": "Usar después esa confesión en una pelea o contársela a amigos. Se pierde en un segundo lo que costó años."
+   }
+  },
+  {
+   "number": 5,
+   "title": "Nuestras reglas",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Las reglas no enfrían el juego: permiten jugar a fondo.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La hoja",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Un deseo con reglas dura más que uno con dudas.",
+     "life": "Llenen la tabla esta semana y cumplan un solo «sí» en común."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Hay una hoja en blanco sobre la mesa, dos copas de agua y una vela. Parece una reunión. No lo es.",
+     "—Escribe algo que quieras —te dice.",
+     "Escribes. Doblas el papel. Lo empujas hacia el centro con un dedo.",
+     "Lo abre, lo lee, y tarda en levantar la vista. Cuando lo hace, ya no están hablando de reglas.",
+     "—¿Desde cuándo quieres esto?",
+     "—Desde hace mucho.",
+     "—Entonces hay que hacerlo bien —contesta, y te devuelve la hoja para que escribas también lo que no."
+    ],
+    "why": [
+     {
+      "title": "El límite da libertad",
+      "text": "Cuando sabes dónde está el borde, puedes acercarte sin miedo."
+     },
+     {
+      "title": "Escribir iguala",
+      "text": "En el papel los dos tienen la misma voz, aunque uno hable más."
+     }
+    ],
+    "steps": [
+     "Tres columnas: sí, quizá, no. Cada uno llena la suya a solas.",
+     "Compartan. Los «no» no se discuten.",
+     "Elijan un «sí» que coincida y pónganle fecha.",
+     "Acuerden una palabra para parar y qué necesita cada uno después.",
+     "Revisen la hoja cada pocos meses. Un «quizá» puede moverse hacia cualquier lado."
+    ],
+    "say": [
+     {
+      "title": "Invitar",
+      "text": "Quiero saber qué quieres. Todo. Y también qué no."
+     },
+     {
+      "title": "Aceptar un no",
+      "text": "Perfecto, eso queda fuera."
+     },
+     {
+      "title": "Cambiar de opinión",
+      "text": "Antes dije sí; hoy quiero pararlo."
+     }
+    ],
+    "avoid": "Dar por hecho que un «sí» de ayer sirve para hoy."
+   }
+  }
+ ]
+}

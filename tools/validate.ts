@@ -1,5 +1,5 @@
 // Valida todo el contenido (glosario, libros y currículo). Sale con código 1 si hay errores.
-import { readFileSync, readdirSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { validateBook, validateConcepts, validateCurriculum, type Book, type Concept } from '../src/content/schema'
 
@@ -10,13 +10,15 @@ const report = (where: string, issues: { path: string; message: string }[]) => {
   errors += issues.length
 }
 
-const concepts: Concept[] = JSON.parse(readFileSync('src/content/concepts.json', 'utf8'))
+// La especialización para adultos vive en su propia carpeta.
+const ADULT = 'src/content/sexualidad'
+const area = existsSync(`${ADULT}/area.json`) ? JSON.parse(readFileSync(`${ADULT}/area.json`, 'utf8')) : null
+const concepts: Concept[] = [...JSON.parse(readFileSync('src/content/concepts.json', 'utf8')), ...(area?.concepts ?? [])]
 report('concepts.json', validateConcepts(concepts))
 const slugs = new Set(concepts.map((c) => c.slug))
 
-const books: Book[] = readdirSync('src/content/books')
-  .filter((f) => f.endsWith('.json'))
-  .map((f) => JSON.parse(readFileSync(join('src/content/books', f), 'utf8')))
+const read = (dir: string): Book[] => readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')))
+const books: Book[] = [...read('src/content/books'), ...(area ? read(`${ADULT}/books`) : [])]
 for (const b of books) {
   const issues = validateBook(b, slugs)
   report(`books/${b.slug}.json`, issues)
@@ -26,7 +28,9 @@ for (const b of books) {
     console.log(`✓ ${b.slug}: ${b.chapters.length} capítulos · ${ideas} ideas · ${ex} ejercicios`)
   }
 }
-const cur = validateCurriculum(JSON.parse(readFileSync('src/content/curriculum.json', 'utf8')), new Set(books.map((b) => b.slug)))
+const curriculum = JSON.parse(readFileSync('src/content/curriculum.json', 'utf8'))
+if (area) curriculum.levels.push(area.level)
+const cur = validateCurriculum(curriculum, new Set(books.map((b) => b.slug)))
 report('curriculum.json', cur.issues)
 if (cur.missingBooks.length) console.log(`· libros en preparación: ${cur.missingBooks.join(', ')}`)
 console.log(errors ? `\n${errors} errores` : `\nTodo válido · ${concepts.length} conceptos`)

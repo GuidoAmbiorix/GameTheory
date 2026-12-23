@@ -1,0 +1,327 @@
+{
+ "slug": "grey-2",
+ "title": "Cincuenta sombras más oscuras",
+ "author": "E. L. James",
+ "year": 2012,
+ "level": 16,
+ "order": 97,
+ "version": 2,
+ "sourceNote": "Inspirado en los temas de la novela, sin su historia. Las escenas son originales. Los temas se buscaron en el texto; no se leyó entera.",
+ "intro": "Volver después de una ruptura y negociar de nuevo. Un mapa dibujado en la piel, máscaras, un secreto bajo el vestido, dulce en la cama y ternura sin castigos.",
+ "whyItMatters": "Muestra que el deseo puede rehacerse si se cambian las reglas que hicieron daño.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "El mapa en la piel",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Dibujar los límites los vuelve parte del juego.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dos colores",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Un límite respetado es una caricia.",
+     "life": "Hagan el mapa y pasen diez minutos solo dentro del «sí»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Le das el pintalabios.",
+     "—Dibújalo —dice—. Dónde sí. Dónde no.",
+     "Se queda muy quieto mientras la barra roja le cruza el pecho. No es broma: hay lugares que le cuestan, y te los está enseñando.",
+     "—¿Aquí?",
+     "—Ahí no.",
+     "—¿Y aquí?",
+     "Traga saliva.",
+     "—Ahí sí. Despacio.",
+     "Cuando terminas, lleva el mapa encima. Pones la mano en la zona permitida, justo al borde de la línea, y no la cruzas. Sientes cómo se le afloja todo el cuerpo. Nadie le había respetado antes una frontera tan de cerca."
+    ],
+    "why": [
+     {
+      "title": "Ver el límite tranquiliza",
+      "text": "Lo que está dibujado no hay que vigilarlo."
+     },
+     {
+      "title": "Cerca del borde",
+      "text": "Respetar la línea a un milímetro crea más tensión que cruzarla."
+     }
+    ],
+    "steps": [
+     "Usen maquillaje o pintura corporal lavable.",
+     "Verde o rosa para «sí», rojo para «no». Cada uno dibuja en su propio cuerpo o guía la mano del otro.",
+     "Recorran todo el «sí». Acérquense al «no» sin pasar.",
+     "Dúchense juntos para borrarlo."
+    ],
+    "say": [
+     {
+      "title": "Invitar",
+      "text": "Dibújame dónde quieres mis manos."
+     },
+     {
+      "title": "Respetar",
+      "text": "No voy a cruzar esta línea."
+     },
+     {
+      "title": "Cambiar",
+      "text": "Hoy puedes borrar este trozo."
+     }
+    ],
+    "avoid": "Exigir que explique por qué una zona es «no». Basta con que lo sea."
+   }
+  },
+  {
+   "number": 2,
+   "title": "La máscara",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Cubrir la cara descubre lo demás.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cena con antifaz",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "A veces hay que taparse para mostrarse.",
+     "life": "Una cena, dos antifaces, tratamiento de usted hasta el postre."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Es plateada y te tapa media cara. Te miras y no eres la de siempre: tienes la boca más seria y los ojos más oscuros.",
+     "Él lleva la suya. Se acerca entre la gente y se inclina.",
+     "—Buenas noches —dice, como si no se hubieran vestido en la misma habitación.",
+     "Bailan. Solo le ves la boca, así que le miras la boca. Te ofrece la mano para subir la escalera y cada escalón hace más lejana la música.",
+     "Arriba, en la penumbra, levantas las manos para quitártela.",
+     "—Todavía no —dice."
+    ],
+    "why": [
+     {
+      "title": "Menos cara, más gesto",
+      "text": "Se lee mejor una boca y una mano cuando el resto está oculto."
+     },
+     {
+      "title": "El disfraz afloja la vergüenza",
+      "text": "Una versión atrevida de ti necesita solo una excusa."
+     }
+    ],
+    "steps": [
+     "Dos antifaces y algo elegante, aunque sea en casa.",
+     "Cenen o bailen con ellos puestos, hablándose de usted.",
+     "Decidan juntos quién se la quita a quién, y cuándo.",
+     "Cuando caigan, mírense diez segundos sin hablar."
+    ],
+    "say": [
+     {
+      "title": "Abrir",
+      "text": "Buenas noches. Creo que la estaba esperando."
+     },
+     {
+      "title": "Tensar",
+      "text": "Todavía no se la quite."
+     },
+     {
+      "title": "Acabar",
+      "text": "Quiero verte la cara."
+     }
+    ],
+    "avoid": "Esconder detrás del misterio cosas que la pareja debe saber."
+   }
+  },
+  {
+   "number": 3,
+   "title": "El secreto bajo la ropa",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Llevar un secreto encima convierte cualquier sala en un escenario.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La prenda",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Lo que nadie ve puede sentirse toda la noche.",
+     "life": "En la próxima salida, lleven un secreto cada uno y revélenlo en la puerta de casa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Saludas, sonríes, das la mano. Nadie sabe lo que llevas debajo del vestido. Él sí.",
+     "Desde el otro lado de la mesa levanta la copa apenas un centímetro. Es para ti. Cruzas las piernas y pierdes el hilo de la conversación.",
+     "—¿Se encuentra bien? —te preguntan.",
+     "—Perfectamente. Hace calor, ¿no?",
+     "Pasa una hora. Luego otra. Al ponerte el abrigo, te roza la nuca con los nudillos: el primer contacto de toda la noche.",
+     "—Aguantaste —murmura.",
+     "—No sé si llego al coche."
+    ],
+    "why": [
+     {
+      "title": "Doble vida",
+      "text": "Mantener la compostura por fuera hace más fuerte lo de dentro."
+     },
+     {
+      "title": "Dos horas de juego previo",
+      "text": "Cada minuto en público suma."
+     }
+    ],
+    "steps": [
+     "Lo más sencillo: una prenda especial, o ninguna, y que solo lo sepa la otra persona.",
+     "Si usan bolas chinas, que sean de silicona, unidas con cordón, lavadas y probadas antes en casa. Fuera si molestan.",
+     "Acuerden una señal para «vámonos».",
+     "Que nadie más se dé cuenta. El juego es de dos."
+    ],
+    "say": [
+     {
+      "title": "Confesar",
+      "text": "Solo tú sabes lo que llevo."
+     },
+     {
+      "title": "Preguntar",
+      "text": "¿Cuánto aguantas?"
+     },
+     {
+      "title": "Rendirse",
+      "text": "Vámonos ya."
+     }
+    ],
+    "avoid": "Obligar a alguien a aguantar incómodo para quedar bien."
+   }
+  },
+  {
+   "number": 4,
+   "title": "Helado en la cama",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Jugar con comida devuelve la risa al deseo.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Postre",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "El deseo también sabe jugar.",
+     "life": "Un postre, una cuchara, dos cuerpos. Quien ría primero friega."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "—No lo vas a ensuciar todo —dices.",
+     "—Voy a ensuciarlo todo —contesta, con la cuchara en la mano.",
+     "La primera es para ti, de verdad, en la boca. La segunda se le «cae». Está fría y resbala, y él la mira bajar con cara de científico.",
+     "—Qué torpe.",
+     "—Muchísimo.",
+     "Se inclina a arreglarlo y tarda bastante más de lo necesario.",
+     "Le quitas la cuchara. Le brillan los ojos, porque ya sabe lo que viene.",
+     "—Quieto —dices—. Ahora la torpe soy yo."
+    ],
+    "why": [
+     {
+      "title": "La risa relaja",
+      "text": "Quien se ríe suelta el cuerpo."
+     },
+     {
+      "title": "Sabor, frío y boca",
+      "text": "Tres sentidos trabajando a la vez."
+     }
+    ],
+    "steps": [
+     "Toalla vieja, luz baja, algo que les guste: helado, fruta, crema.",
+     "Comprueben alergias.",
+     "Solo sobre la piel de fuera: nada de azúcar en la vulva ni dentro de la vagina, porque puede irritar y favorecer hongos.",
+     "El aceite y las grasas estropean el látex. Lávense antes de usar condón.",
+     "Turnos: uno sirve, el otro limpia."
+    ],
+    "say": [
+     {
+      "title": "Provocar",
+      "text": "Se me cayó. ¿Lo recoges tú?"
+     },
+     {
+      "title": "Dirigir",
+      "text": "Aquí también."
+     },
+     {
+      "title": "Cambiar",
+      "text": "Estoy pegajosa. Ducha, y sigues ahí."
+     }
+    ],
+    "avoid": "Convertirlo en una producción seria. Si se rompe la risa, se rompió el juego."
+   }
+  },
+  {
+   "number": 5,
+   "title": "Sin castigos",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Volver exige cambiar lo que dolió, no olvidarlo.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Una regla nueva",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Perdonar no es repetir.",
+     "life": "Elijan una cosa que dolió y escriban la regla que la reemplaza. Revísenla en un mes."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "—No puedo volver a lo de antes —dices.",
+     "Tienes el abrigo puesto. No te lo has quitado a propósito.",
+     "—Yo tampoco quiero.",
+     "Se sienta en el suelo, más abajo que tú.",
+     "—Dime qué cambia.",
+     "Se lo dices. Una cosa. Dos. No discute. A la tercera cierra los ojos como si le costara y asiente.",
+     "Te desabrochas el abrigo, despacio, mirándolo. No como quien se rinde: como quien decide quedarse. Y él no se levanta hasta que tú le tiendes la mano."
+    ],
+    "why": [
+     {
+      "title": "La seguridad vuelve por hechos",
+      "text": "Una regla nueva cumplida vale más que mil disculpas."
+     },
+     {
+      "title": "Ternura también es intensidad",
+      "text": "Sin miedo se siente más."
+     }
+    ],
+    "steps": [
+     "Digan qué hizo daño y qué no vuelve a pasar.",
+     "Elijan una regla nueva comprobable.",
+     "Pasen unas semanas solo con lo suave.",
+     "Si reaparece lo que dolió, se para y se busca ayuda."
+    ],
+    "say": [
+     {
+      "title": "Poner condición",
+      "text": "Vuelvo si esto cambia."
+     },
+     {
+      "title": "Aceptar",
+      "text": "Tienes razón. No volverá a pasar."
+     },
+     {
+      "title": "Irse",
+      "text": "No está cambiando. Me voy."
+     }
+    ],
+    "avoid": "Creer que el amor cura a quien controla o hace daño. No es tu tarea, y puedes irte."
+   }
+  }
+ ]
+}

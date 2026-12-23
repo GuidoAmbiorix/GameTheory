@@ -1,0 +1,330 @@
+{
+ "slug": "christian-1",
+ "title": "Grey",
+ "author": "E. L. James",
+ "year": 2015,
+ "level": 16,
+ "order": 99,
+ "version": 2,
+ "sourceNote": "Inspirado en los temas de la novela, sin su historia. Las escenas son originales. Los temas se buscaron en el texto; no se leyó entera.",
+ "intro": "La misma historia vista por quien guía. Aquí se entrena el otro lado: mirar, dirigir con voz tranquila, marcar el ritmo, leer el cuerpo y cuidar al terminar.",
+ "whyItMatters": "Guiar no es hacer lo que quieres. Es hacerte responsable de lo que siente quien confía en ti.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Mirar antes de tocar",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Quien guía empieza callado y con los ojos abiertos.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres gestos",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Antes de tocar bien, hay que mirar bien.",
+     "life": "Descubre tres gestos que nunca habías notado y cuéntaselos esta noche."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Está hablando de cualquier cosa y tú no la escuchas del todo. La miras escucharse. Se muerde el labio cuando duda. Se toca la muñeca cuando se pone nerviosa.",
+     "—¿Qué? —dice.",
+     "—Sigue —contestas.",
+     "Se le suben los colores. Habla más despacio, porque ahora sabe que cada gesto llega a alguien. No te has movido de la silla.",
+     "—Me estás poniendo nerviosa.",
+     "—¿Nerviosa bien o nerviosa mal?",
+     "Tarda un segundo.",
+     "—Bien.",
+     "Entonces, y solo entonces, acercas la silla."
+    ],
+    "why": [
+     {
+      "title": "La atención seduce",
+      "text": "Sentirse observada con interés es poco común y muy intenso."
+     },
+     {
+      "title": "La pregunta la protege",
+      "text": "«¿Bien o mal?» distingue deseo de incomodidad."
+     }
+    ],
+    "steps": [
+     "Durante una cena, observa sin teléfono tres gestos suyos.",
+     "Dile uno en voz alta, sin juzgarlo.",
+     "Sostén la mirada tres segundos más de lo normal y luego sonríe.",
+     "Pregunta cómo le sienta antes de acercarte."
+    ],
+    "say": [
+     {
+      "title": "Notar",
+      "text": "Te tocas la muñeca cuando dudas."
+     },
+     {
+      "title": "Preguntar",
+      "text": "¿Te gusta que te mire así?"
+     },
+     {
+      "title": "Retirarse",
+      "text": "Te incomodé. Cambio de tema."
+     }
+    ],
+    "avoid": "Investigar su vida, aparecer sin avisar o rastrearla. En una novela parece interés; fuera de ella es acoso."
+   }
+  },
+  {
+   "number": 2,
+   "title": "La orden amable",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Una instrucción clara, dicha con calma, descansa la cabeza de quien la recibe.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Veinte minutos",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Mandar bien es servir.",
+     "life": "Pide veinte minutos de mando y úsalos solo para que descanse y disfrute."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "—Siéntate.",
+     "Lo dices bajo, sin dureza. Se sienta.",
+     "—Mírame.",
+     "Te mira. Podrías decirle cualquier cosa y eliges: —Suelta los hombros.",
+     "Se ríe, los baja, y con ellos baja media semana de trabajo.",
+     "—Ahora no tienes que decidir nada durante un rato. ¿Quieres?",
+     "—Quiero.",
+     "Das instrucciones pequeñas, una detrás de otra, con silencio en medio. Desabrocha el primer botón. Espera. El segundo. La habitación entera se ordena alrededor de tu voz."
+    ],
+    "why": [
+     {
+      "title": "Decidir cansa",
+      "text": "Para quien decide todo el día, obedecer un rato es descanso."
+     },
+     {
+      "title": "Voz baja, efecto alto",
+      "text": "La calma transmite control de uno mismo."
+     }
+    ],
+    "steps": [
+     "Pidan permiso para el juego y pongan un tiempo.",
+     "Frases cortas, de una en una, con pausa.",
+     "Empieza por lo fácil: sentarse, respirar, mirar.",
+     "Alterna instrucción y aprecio.",
+     "Si duda, vuelve a preguntar en tono normal."
+    ],
+    "say": [
+     {
+      "title": "Pedir el mando",
+      "text": "¿Me dejas decidir los próximos veinte minutos?"
+     },
+     {
+      "title": "Guiar",
+      "text": "Despacio. Así. Muy bien."
+     },
+     {
+      "title": "Negarse",
+      "text": "Esa no."
+     }
+    ],
+    "avoid": "Mandar fuera del juego: qué comer, a quién ver, qué ponerse. El permiso acaba cuando acaba la escena."
+   }
+  },
+  {
+   "number": 3,
+   "title": "El ritmo es tuyo",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Subir, frenar y volver a subir crea una tensión que nadie olvida.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Dos olas",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Quien sabe esperar multiplica.",
+     "life": "Dos subidas con pausa y la tercera, a su orden."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Está cerca y tú lo sabes. Lo notas en la mano que te aprieta el brazo.",
+     "Aflojas. Abre los ojos, indignada.",
+     "—¿Por qué paras?",
+     "—No paré. Fui más lento.",
+     "Vuelves. Sube otra vez, más rápido que antes. Aflojas. Se ríe, protesta y te insulta con mucho cariño.",
+     "—Dime cuándo —le dices al oído—. Esta vez decides tú.",
+     "Y ves cómo se le escapa todo el aire antes de poder contestar."
+    ],
+    "why": [
+     {
+      "title": "Cada ola empieza más arriba",
+      "text": "La tensión que no se descarga se acumula."
+     },
+     {
+      "title": "El final lo entrega ella",
+      "text": "Mantiene el juego como regalo y no como prueba."
+     }
+    ],
+    "steps": [
+     "Acuerden que habrá pausas y cuántas como máximo: dos o tres.",
+     "Reduce presión o velocidad, pero no retires el contacto por completo.",
+     "Pregunta «¿otra o ya?».",
+     "Cumple lo que diga a la primera."
+    ],
+    "say": [
+     {
+      "title": "Tensar",
+      "text": "Todavía no."
+     },
+     {
+      "title": "Ofrecer",
+      "text": "¿Otra o ya?"
+     },
+     {
+      "title": "Exigir",
+      "text": "Ya. Ahora."
+     }
+    ],
+    "avoid": "Alargarlo por orgullo cuando dejó de disfrutar."
+   }
+  },
+  {
+   "number": 4,
+   "title": "Leer el cuerpo",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "El cuerpo contesta antes que la boca, pero la boca tiene la última palabra.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Semáforo sin palabras",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Escuchar también se hace con las manos.",
+     "life": "Cinco minutos en silencio guiando solo con su cuerpo. Luego comparen lo que cada uno entendió."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Le pasas la mano por la espalda y se curva hacia ti. Eso es un sí de piel.",
+     "Subes hacia el cuello y, por un instante, se queda quieta. Es casi nada. Un segundo sin aire.",
+     "Te detienes.",
+     "—¿Aquí no?",
+     "—… No sé. Creo que no.",
+     "—Entonces no.",
+     "Bajas la mano y vuelves a donde se curvaba.",
+     "—¿Cómo lo supiste? —pregunta.",
+     "—Dejaste de respirar."
+    ],
+    "why": [
+     {
+      "title": "Tensión buena y mala",
+      "text": "Una busca, la otra se congela. Se parecen; por eso se pregunta."
+     },
+     {
+      "title": "Que te lean da confianza",
+      "text": "Notar un «no» pequeño evita uno grande."
+     }
+    ],
+    "steps": [
+     "Aprende sus tres señales de «más» y sus tres de «menos».",
+     "Mira cara, manos y respiración, no solo lo que tocas.",
+     "Ante quietud repentina, para y pregunta.",
+     "Después, comprueba si acertaste."
+    ],
+    "say": [
+     {
+      "title": "Preguntar",
+      "text": "¿Eso fue un sí?"
+     },
+     {
+      "title": "Contestar",
+      "text": "Me gustó, pero más lento."
+     },
+     {
+      "title": "Guiar",
+      "text": "Pon tu mano donde quieras la mía."
+     }
+    ],
+    "avoid": "Decir «tu cuerpo dice que sí» para ignorar un no. La excitación no es consentimiento."
+   }
+  },
+  {
+   "number": 5,
+   "title": "Cuidar al terminar",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "El que guió la subida también acompaña la bajada.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Quince minutos",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "La ternura no baja la intensidad: la completa.",
+     "life": "Después de la próxima vez, quince minutos sin levantarse. Pregunta y cumple."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Se ha acabado y sigue temblando un poco. No te levantas.",
+     "La tapas. Le acercas el agua. Le quitas un mechón de la frente, uno, luego otro, como si tuvieras toda la noche. La tienes.",
+     "—¿Estás?",
+     "—Mmm.",
+     "—¿Eso es que sí?",
+     "—Eso es que no te muevas.",
+     "No te mueves. Notas cómo su respiración se va alargando sobre tu pecho. Y descubres que esta parte, la que nadie cuenta, es la que te hace querer volver."
+    ],
+    "why": [
+     {
+      "title": "Bajar necesita compañía",
+      "text": "Después de mucha intensidad puede llegar un bajón físico y emocional."
+     },
+     {
+      "title": "Quien guía también baja",
+      "text": "Preguntar por los dos evita que uno se quede solo."
+     }
+    ],
+    "steps": [
+     "Quédense al menos quince minutos.",
+     "Manta, agua, algo dulce, silencio o palabras, según lo que cada uno pidió antes.",
+     "Di una cosa concreta que admiras de cómo se entregó.",
+     "Escríbele al día siguiente."
+    ],
+    "say": [
+     {
+      "title": "Asegurar",
+      "text": "Lo hiciste muy bien. Estoy aquí."
+     },
+     {
+      "title": "Preguntar",
+      "text": "¿Agua, manta o abrazo?"
+     },
+     {
+      "title": "Pedir para ti",
+      "text": "Yo también necesito que me abraces."
+     }
+    ],
+    "avoid": "Dejarla sola en cuanto termina, con la excusa de «yo soy así»."
+   }
+  }
+ ]
+}

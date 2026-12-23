@@ -1,0 +1,321 @@
+{
+ "slug": "pideme-2",
+ "title": "Pídeme lo que quieras, ahora y siempre",
+ "author": "Megan Maxwell",
+ "year": 2013,
+ "level": 16,
+ "order": 93,
+ "version": 2,
+ "sourceNote": "Inspirado en los temas de la novela, sin su historia. Las escenas son originales. Los temas se buscaron en el texto; no se leyó entera.",
+ "intro": "El deseo cuando ya son pareja: convertir el enfado en acercamiento, jugar con una pluma, elegir juguetes juntos, bailar a oscuras y ser la fantasía del otro.",
+ "whyItMatters": "La convivencia trae discusiones y rutina. Esta ruta enseña a jugar dentro de ella.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Después de la tormenta",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Primero se arregla lo que dolió; luego el fuego que queda se aprovecha.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La frase difícil",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Bajar la guardia es muy atractivo.",
+     "life": "En el próximo roce, di primero en qué tenía razón la otra persona."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "La discusión terminó hace una hora y la casa sigue en silencio. Estás en la cocina, de espaldas, lavando una taza que ya está limpia.",
+     "Entra. No dice nada. Se queda en el marco de la puerta y sientes su mirada en la nuca.",
+     "—Tenías razón en una cosa —dice.",
+     "—¿En cuál?",
+     "—Ven y te la digo.",
+     "Te das la vuelta con las manos mojadas. Hay dos metros de cocina. Los cruza él. No te besa: apoya la frente en la tuya y espera. Eres tú quien inclina la boca, y todo lo que gritaron se vuelve de golpe otra clase de calor."
+    ],
+    "why": [
+     {
+      "title": "La energía sigue ahí",
+      "text": "Tras una pelea el cuerpo está acelerado. Si hay paz de verdad, esa energía se convierte en cercanía."
+     },
+     {
+      "title": "Reparar excita",
+      "text": "Sentirse escuchada quita un freno enorme."
+     }
+    ],
+    "steps": [
+     "Paren cuando suba el tono y dense veinte minutos.",
+     "Cada uno dice una cosa en la que el otro tenía razón.",
+     "Pregunten: «¿Estamos bien?». Solo si los dos dicen que sí, acérquense.",
+     "Empiecen por la frente, las manos y el abrazo. Que el resto lo decida el cuerpo."
+    ],
+    "say": [
+     {
+      "title": "Reparar",
+      "text": "Me pasé. Lo siento."
+     },
+     {
+      "title": "Acercarse",
+      "text": "¿Puedo abrazarte?"
+     },
+     {
+      "title": "Necesitar más tiempo",
+      "text": "Todavía estoy dolida. Hoy solo abrázame."
+     }
+    ],
+    "avoid": "Usar el sexo para no hablar del problema. Si solo se tapa, vuelve más grande."
+   }
+  },
+  {
+   "number": 2,
+   "title": "La pluma",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Lo más ligero puede ser lo más intenso.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Diez minutos",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Quien menos aprieta, más despierta.",
+     "life": "Prueben la pluma dos noches: una cada uno. Anoten las tres zonas que los hicieron saltar."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "—No puedes moverte —le dices—. Si te mueves, empiezo otra vez.",
+     "Se ríe, tumbado, con las manos bajo la nuca. Deja de reírse cuando la pluma le toca el cuello.",
+     "Baja por el hombro, por el costado, y ahí se le contrae todo el vientre. No la apoyas: casi la dejas caer. Rodeas, te acercas, y justo cuando contiene el aire te vas a otra parte.",
+     "—Eso es trampa —murmura con los ojos cerrados.",
+     "—Te moviste.",
+     "—No me moví.",
+     "—Empiezo otra vez —dices.",
+     "Y ves cómo aprieta los puños, encantado."
+    ],
+    "why": [
+     {
+      "title": "La piel busca lo que casi no siente",
+      "text": "Un toque leve obliga a prestar atención."
+     },
+     {
+      "title": "La regla crea tensión",
+      "text": "«No te muevas» convierte un cosquilleo en un desafío."
+     }
+    ],
+    "steps": [
+     "Elige pluma, brocha suave o un pañuelo.",
+     "Pon un reloj de diez minutos: durante ese tiempo no se puede mover.",
+     "Recorre de fuera hacia dentro. Pasa cerca de lo más sensible y sigue de largo.",
+     "Cambia de velocidad. Si da risa, usa la palma y vuelve.",
+     "Al sonar el reloj, mandan quienes estaban quietos."
+    ],
+    "say": [
+     {
+      "title": "Retar",
+      "text": "Diez minutos sin moverte. ¿Puedes?"
+     },
+     {
+      "title": "Provocar",
+      "text": "Casi. Empiezo otra vez."
+     },
+     {
+      "title": "Ajustar",
+      "text": "Me da cosquillas, aprieta un poco."
+     }
+    ],
+    "avoid": "Seguir con las cosquillas cuando ya no hacen gracia. Reír no siempre significa que le gusta."
+   }
+  },
+  {
+   "number": 3,
+   "title": "La tienda",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Elegir juntos es la mitad del juego.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Una cosa elegida entre dos",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Lo que se elige entre dos se disfruta dos veces.",
+     "life": "Compren o rescaten un objeto elegido por ambos y estrénenlo sin prisa."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Hay una pared entera de cajas de colores y tú finges leer las instrucciones de una.",
+     "—¿Este? —pregunta, muy serio, como quien elige una lámpara.",
+     "—Demasiado grande.",
+     "—¿Y este?",
+     "—Ese… puede ser.",
+     "Se acerca por detrás para mirarlo contigo. No te roza. Te habla bajito, junto al oído, y te pregunta dónde lo usarías. La dependienta está a tres metros. Se te calientan las orejas.",
+     "De camino a casa la bolsa va entre los dos, en el asiento. Nadie la menciona. Nadie piensa en otra cosa."
+    ],
+    "why": [
+     {
+      "title": "La complicidad enciende",
+      "text": "Compartir un secreto en público los pone del mismo lado."
+     },
+     {
+      "title": "Elegir quita vergüenza",
+      "text": "Nombrar lo que te da curiosidad lo vuelve normal."
+     }
+    ],
+    "steps": [
+     "Entren a una tienda física o en línea y elijan tres cosas cada uno.",
+     "Busquen silicona de uso médico o materiales no porosos. Para el ano, solo piezas con base ancha.",
+     "Con silicona usen lubricante de agua. Limpien antes y después.",
+     "Quien va a sentirlo lo controla la primera vez."
+    ],
+    "say": [
+     {
+      "title": "Curiosear",
+      "text": "¿Qué te da curiosidad aunque te dé vergüenza?"
+     },
+     {
+      "title": "Coincidir",
+      "text": "Ese me lo llevo solo por tu cara."
+     },
+     {
+      "title": "Descartar",
+      "text": "Ese no es para mí."
+     }
+    ],
+    "avoid": "Comprar algo y ponerlo sobre la cama sin avisar, como si fuera un examen."
+   }
+  },
+  {
+   "number": 4,
+   "title": "El cuarto violeta",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Bailar sin luz es hablar con el cuerpo entero.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cinco canciones",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Quien sabe esperar una canción sabe esperar una noche.",
+     "life": "Hagan cada uno la mitad de la lista y bailen en casa, a oscuras."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "La única luz es violeta y apenas dibuja su contorno. Suena algo lento. Te toma de la mano y te lleva al centro.",
+     "—No te suelto —dice.",
+     "Una mano en la parte baja de tu espalda. La otra entrelazada con la tuya. Se mueven poco, casi nada; lo que se mueve es el calor. Su mejilla roza la tuya y se queda.",
+     "A mitad de la canción notas que respiran a la vez. Cierras los ojos. Podría haber cien personas o nadie. Cuando la música se acaba, siguen bailando."
+    ],
+    "why": [
+     {
+      "title": "Sincronizarse une",
+      "text": "Seguir el mismo ritmo acerca los cuerpos y afloja la mente."
+     },
+     {
+      "title": "La penumbra quita vigilancia",
+      "text": "Si nadie te ve bien, dejas de mirarte a ti misma."
+     }
+    ],
+    "steps": [
+     "Una bombilla tenue o de color, muebles apartados, cinco canciones lentas.",
+     "Las dos primeras, solo manos y espalda.",
+     "En la tercera, caderas pegadas y nada de besos.",
+     "En la cuarta, un beso que dure toda la canción.",
+     "En la quinta, decidan los dos."
+    ],
+    "say": [
+     {
+      "title": "Invitar",
+      "text": "Baila conmigo. No hace falta saber."
+     },
+     {
+      "title": "Susurrar",
+      "text": "Quédate así."
+     },
+     {
+      "title": "Pausar",
+      "text": "Solo bailemos hoy."
+     }
+    ],
+    "avoid": "Aprovechar la oscuridad para hacer lo que con luz te habrían dicho que no."
+   }
+  },
+  {
+   "number": 5,
+   "title": "Mi fantasía eres tú",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Sentirse elegido, después de conocerlo todo, es la fantasía más difícil.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres verdades",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "El deseo empieza en la mirada diaria.",
+     "life": "Dile tres cosas concretas en un momento corriente, no en la cama."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Lo miras hacer algo de todos los días: abrocharse el reloj. Lo has visto mil veces. Hoy te quedas mirando.",
+     "—¿Qué? —pregunta.",
+     "—Nada. Que te elegiría otra vez.",
+     "Se le borra la sonrisa de costumbre y le sale otra, más lenta. Deja el reloj sobre la mesa.",
+     "Te acercas y le dices al oído, una por una, tres cosas suyas que no tiene nadie más. A la segunda ya te sujeta por la cintura. A la tercera, los dos van a llegar tarde."
+    ],
+    "why": [
+     {
+      "title": "Lo específico atraviesa",
+      "text": "«Eres guapo» resbala; «me gusta cómo frunces el ceño al leer» se queda."
+     },
+     {
+      "title": "Mirar de nuevo",
+      "text": "El deseo crece cuando vuelves a ver a quien dabas por visto."
+     }
+    ],
+    "steps": [
+     "Durante un día, observa a tu pareja como si la vieras por primera vez.",
+     "Anota tres detalles que solo tiene esa persona.",
+     "Díselos de cerca, sin bromear para quitarle peso.",
+     "Pídele que te diga uno a ti y quédate a escucharlo."
+    ],
+    "say": [
+     {
+      "title": "Elegir",
+      "text": "De todas las personas, tú."
+     },
+     {
+      "title": "Detallar",
+      "text": "Me vuelve loca cuando haces eso con las manos."
+     },
+     {
+      "title": "Recibir",
+      "text": "Dímelo otra vez."
+     }
+    ],
+    "avoid": "Creer que «eres mío» da derecho a controlar. Elegir no es poseer."
+   }
+  }
+ ]
+}

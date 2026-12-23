@@ -1,3 +1,5 @@
+import { adultArea } from '@/content/adult'
+
 // Ruta de diez niveles de cada especialización. La de Estrategia (teoría de juegos) vive en curriculum.json.
 export const PATH_LEVELS = 10
 
@@ -5,6 +7,8 @@ export const PATH_LEVELS = 10
 export interface Reading {
   book: string
   part?: 1 | 2
+  /** Un solo capítulo, por su posición, cuando un libro da un nivel por capítulo. */
+  chapter?: number
 }
 export interface PathLevel {
   title: string
@@ -119,10 +123,12 @@ export const PATHS: Record<string, readonly PathLevel[]> = {
     L('Diplomacia', 'Leer el equilibrio de poder y negociar entre Estados.', 'Resume un conflicto internacional actual por intereses, equilibrio y legitimidad.', 'diplomacy'),
     L('Una historia de la estrategia', 'Comparar las grandes escuelas y elegir la tuya.', 'Escribe tu propia definición de estrategia en una página, con tres ejemplos de esta ruta.', 'strategy-a-history'),
   ],
+  ...(adultArea ? { [adultArea.specialty.id]: adultArea.path } : {}),
 }
 
 /** Capítulos que tocan en esta lectura. Repartido en dos, la primera mitad se lleva el impar. */
 export function chaptersOf<T>(chapters: readonly T[], r: Reading): T[] {
+  if (r.chapter) return chapters.slice(r.chapter - 1, r.chapter)
   if (!r.part) return [...chapters]
   const half = Math.ceil(chapters.length / 2)
   return r.part === 1 ? chapters.slice(0, half) : chapters.slice(half)

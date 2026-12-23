@@ -24,7 +24,7 @@ const pct = (s: Seat) => Math.round(s.share * 100)
 </script>
 
 <template>
-  <svg viewBox="0 0 328 328" class="w-full" role="group" aria-label="Las nueve especializaciones">
+  <svg viewBox="0 0 328 328" class="w-full" role="group" aria-label="Las especializaciones">
     <RouterLink v-for="(s, i) in seats" :key="s.id" v-slot="{ href, navigate }" :to="`/especializacion/${s.id}`" custom>
       <a :href="href" class="seat" :class="{ empty: !s.total }" :aria-label="s.total ? `${s.name}: ${pct(s)} % leído` : `${s.name}: próximamente`" @click="navigate">
         <path class="base" :d="wedge(i, seats.length, OUT)" />

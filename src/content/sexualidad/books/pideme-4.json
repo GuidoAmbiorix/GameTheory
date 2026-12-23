@@ -1,0 +1,327 @@
+{
+ "slug": "pideme-4",
+ "title": "Pídeme lo que quieras y yo te lo daré",
+ "author": "Megan Maxwell",
+ "year": 2015,
+ "level": 16,
+ "order": 95,
+ "version": 2,
+ "sourceNote": "Inspirado en los temas de la novela, sin su historia. Las escenas son originales. Los temas se buscaron en el texto; no se leyó entera.",
+ "intro": "Pareja larga, hijos, trabajo y ganas de seguir jugando. De robar una hora a decidir con cabeza si se abre o no la puerta a otras personas.",
+ "whyItMatters": "El deseo con agenda llena necesita intención. Y las fantasías grandes necesitan acuerdos todavía más grandes.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "La hora robada",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Una hora elegida vale más que una noche que nunca llega.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "En la agenda",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Planear no mata el deseo; olvidarlo sí.",
+     "life": "Pongan una hora esta semana, con día y nombre en clave."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "El mensaje llega a las once: «Tengo de una a dos. ¿Tú?». Lo lees en medio de una reunión y bajas el teléfono boca abajo, como si alguien pudiera verte la cara.",
+     "A la una y cuatro están los dos en casa, a plena luz, con la cama sin hacer. Resulta extraño. Resulta prohibido.",
+     "—Tenemos cincuenta y seis minutos —dice, aflojándose el cuello de la camisa.",
+     "—Entonces no los gastes hablando —contestas.",
+     "Pero los primeros diez solo se besan de pie, riéndose, como si alguien pudiera descubrirlos."
+    ],
+    "why": [
+     {
+      "title": "Lo escaso se desea",
+      "text": "Un límite de tiempo pone toda la atención en el presente."
+     },
+     {
+      "title": "Romper el horario despierta",
+      "text": "Otra hora y otra luz hacen nueva a la misma persona."
+     }
+    ],
+    "steps": [
+     "Busquen un hueco real en la semana y protéjanlo como una cita médica.",
+     "Preparen antes: teléfonos en silencio, puerta cerrada, tareas prohibidas.",
+     "Diez minutos de besos sin quitarse nada.",
+     "Reserven los últimos diez para quedarse abrazados."
+    ],
+    "say": [
+     {
+      "title": "Citar",
+      "text": "Jueves, a la una. Solo nosotros."
+     },
+     {
+      "title": "Avivar",
+      "text": "Llevo toda la mañana mirando el reloj."
+     },
+     {
+      "title": "Mover la cita",
+      "text": "Hoy no puedo. Elige tú otra hora y la cumplo."
+     }
+    ],
+    "avoid": "Usar la hora para revisar pendientes de la casa."
+   }
+  },
+  {
+   "number": 2,
+   "title": "El espejo",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Verte deseada cambia cómo te ves.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Cinco cosas",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "A veces hay que mirarse con ojos prestados.",
+     "life": "Delante del espejo, cada uno dice cinco cosas que le gustan del cuerpo del otro."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Te coloca frente al espejo y se queda detrás.",
+     "—Mira —dice—. No a mí.",
+     "Te cuesta. Vas directa a lo que no te gusta. Él lo nota y pone un dedo sobre tu hombro.",
+     "—Yo veo esto primero.",
+     "El dedo baja por el brazo.",
+     "—Luego, esto.",
+     "Le brillan los ojos en el reflejo. Va nombrando y tocando, y tú sigues su dedo como si fuera la primera vez que alguien te enseña un cuadro.",
+     "En algún momento dejas de mirar lo que falta. Miras a la mujer del espejo, la mano que la recorre, y piensas: soy yo."
+    ],
+    "why": [
+     {
+      "title": "Prestarte su mirada",
+      "text": "Ver cómo te mira el otro apaga por un rato la crítica interna."
+     },
+     {
+      "title": "Ver y sentir a la vez",
+      "text": "El reflejo duplica la caricia."
+     }
+    ],
+    "steps": [
+     "Un espejo grande y luz cálida desde un lado.",
+     "Empiecen vestidos. Quien está detrás nombra una parte y luego la toca.",
+     "Quien mira repite en voz alta algo que le guste de sí.",
+     "Cambien de lugar. Ellos también lo necesitan."
+    ],
+    "say": [
+     {
+      "title": "Invitar",
+      "text": "Quiero que te veas como te veo."
+     },
+     {
+      "title": "Nombrar",
+      "text": "Esto es lo que miro cuando te duermes."
+     },
+     {
+      "title": "Parar",
+      "text": "Me cuesta mirarme. Tápame y sigue hablando."
+     }
+    ],
+    "avoid": "Bromear sobre un defecto en ese momento. Se recuerda durante años."
+   }
+  },
+  {
+   "number": 3,
+   "title": "Los nombres nuevos",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Ser otra persona un rato deja salir cosas tuyas.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Un desconocido",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Nadie se acaba de conocer del todo.",
+     "life": "Queden en un café con nombres falsos durante una hora."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Llegas al bar y está sentado solo. Te mira como si no te conociera.",
+     "—¿Está ocupado? —preguntas.",
+     "—Depende de quién pregunte.",
+     "Te inventas un nombre. Él se inventa un oficio imposible. Llevan años juntos y de pronto no sabes qué va a decir.",
+     "Le rozas la rodilla al reírte y se disculpa, muy correcto, como si no supiera de memoria esa rodilla. Hay un momento en que casi se te escapa la risa. Lo sostienes.",
+     "—No suelo hacer esto —dices en la puerta.",
+     "—Yo tampoco —contesta.",
+     "Y en el taxi, por primera vez en mucho tiempo, no tienes ni idea de lo que va a pasar."
+    ],
+    "why": [
+     {
+      "title": "Lo conocido se vuelve desconocido",
+      "text": "El misterio vuelve si se deja de dar todo por sabido."
+     },
+     {
+      "title": "El papel da permiso",
+      "text": "Es más fácil atreverse cuando «no eres tú»."
+     }
+    ],
+    "steps": [
+     "Acuerden lugar, hora y qué cosas no entran en el juego.",
+     "Lleguen por separado. Nombres y vidas inventadas.",
+     "Una hora sin romper el papel.",
+     "Elijan una frase normal que signifique «salgo del juego»."
+    ],
+    "say": [
+     {
+      "title": "Empezar",
+      "text": "Creo que no nos conocemos."
+     },
+     {
+      "title": "Subir",
+      "text": "¿Siempre miras así a los desconocidos?"
+     },
+     {
+      "title": "Salir del papel",
+      "text": "¿Pagaste la luz?"
+     }
+    ],
+    "avoid": "Usar el papel para soltar reproches reales o para saltarse un límite."
+   }
+  },
+  {
+   "number": 4,
+   "title": "Hablar de la puerta",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Incluir a otras personas se decide con calma, y «no» es una respuesta completa.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres preguntas",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Una fantasía puede cumplirse sin salir de la imaginación.",
+     "life": "Contesten por escrito qué atrae, qué asusta y qué queda solo para ustedes. No decidan nada en una semana."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "No hay música ni copas. Es domingo y están doblando sábanas, uno a cada lado.",
+     "—¿Te acuerdas de lo que hablamos? —pregunta.",
+     "Te acuerdas. Llevas días acordándote.",
+     "—Sí.",
+     "—No hace falta que pase nunca. Solo quiero saber qué sientes.",
+     "Se juntan para doblar la última esquina y se quedan con la tela entre los dos.",
+     "—Curiosidad —dices—. Y miedo.",
+     "—Yo igual.",
+     "No deciden nada. Pero esa noche hablan hasta tarde de lo que imaginan, y lo que imaginan les alcanza."
+    ],
+    "why": [
+     {
+      "title": "Hablarlo no obliga",
+      "text": "Muchas parejas disfrutan la idea y nunca quieren vivirla."
+     },
+     {
+      "title": "El miedo informa",
+      "text": "Señala qué habría que cuidar."
+     }
+    ],
+    "steps": [
+     "Cada uno contesta por separado: qué me atrae, qué me asusta, qué rompería algo.",
+     "Si uno dice «no», se acaba el tema sin castigo.",
+     "Si los dos quieren seguir, fijen reglas por escrito: con quién, dónde, qué queda solo para ustedes, protección y pruebas recientes.",
+     "Cualquiera puede parar en cualquier momento. Nada de alcohol para darse valor.",
+     "La tercera persona también tiene límites y merece saber las reglas."
+    ],
+    "say": [
+     {
+      "title": "Explorar",
+      "text": "Me gusta imaginarlo. No sé si quiero vivirlo."
+     },
+     {
+      "title": "Negarse",
+      "text": "No es para mí, y no va a cambiar por insistir."
+     },
+     {
+      "title": "Detener",
+      "text": "Quiero irme a casa ahora."
+     }
+    ],
+    "avoid": "Aceptar para no perder a alguien, o abrir la puerta para salvar una relación rota."
+   }
+  },
+  {
+   "number": 5,
+   "title": "De vuelta a casa",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Lo que se hace después decide si la aventura une o separa.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Mejor, peor, otra vez",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "La confianza se construye en el regreso.",
+     "life": "Tras cualquier novedad, háganse esas tres preguntas antes de dormir."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Han hecho algo nuevo. No importa qué. Están en el coche, con las luces de la ciudad pasando por su cara, y ninguno habla.",
+     "Pone la mano sobre la tuya. No aprieta.",
+     "—¿Dónde estás? —pregunta.",
+     "—Aquí. Todavía llegando.",
+     "En casa te prepara un té sin preguntarte si quieres. Se sientan en el suelo de la cocina, descalzos.",
+     "—Dime lo mejor y lo peor —pide.",
+     "Se lo dices. Él también. Y cuando por fin apagan la luz, te abraza por la espalda, y ese abrazo de siempre resulta ser lo más íntimo de toda la noche."
+    ],
+    "why": [
+     {
+      "title": "El cuerpo tarda en bajar",
+      "text": "Tras algo intenso puede haber euforia, tristeza o silencio, incluso al día siguiente."
+     },
+     {
+      "title": "Volver al nido",
+      "text": "Lo cotidiano confirma que siguen siendo ustedes."
+     }
+    ],
+    "steps": [
+     "Reserven tiempo después; no lo programen todo pegado.",
+     "Agua, comida, ducha, manta.",
+     "Cada uno dice lo mejor, lo peor y si repetiría.",
+     "Hablen otra vez a los dos días, cuando se asiente."
+    ],
+    "say": [
+     {
+      "title": "Preguntar",
+      "text": "¿Cómo estás ahora mismo?"
+     },
+     {
+      "title": "Pedir",
+      "text": "Abrázame y no hables todavía."
+     },
+     {
+      "title": "Ser sincera",
+      "text": "Esa parte no quiero repetirla."
+     }
+    ],
+    "avoid": "Dormirse o irse sin comprobar cómo está la otra persona."
+   }
+  }
+ ]
+}

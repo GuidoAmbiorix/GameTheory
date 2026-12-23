@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { Diagram } from '@/content/schema'
 import { chipBg } from '../colors'
+import AnatomyFigure from './AnatomyFigure.vue'
 
 defineProps<{ diagram: Diagram }>()
 const outcomeClass = { win: 'bg-teal-soft', lose: 'bg-red-soft', risk: 'bg-gold-soft' }
@@ -73,6 +74,8 @@ const outcomeClass = { win: 'bg-teal-soft', lose: 'bg-red-soft', risk: 'bg-gold-
         </tbody>
       </table>
     </div>
+
+    <AnatomyFigure v-else-if="diagram.type === 'anatomy'" :view="diagram.view" :labels="diagram.labels" />
 
     <p v-if="diagram.note" class="text-[14px] text-muted">{{ diagram.note }}</p>
   </figure>

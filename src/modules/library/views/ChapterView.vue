@@ -34,7 +34,7 @@ watch(deps, async () => {
 const idx = computed(() => chapters.value.findIndex((c) => c.number === n.value))
 const prev = computed(() => (idx.value > 0 ? chapters.value[idx.value - 1] : undefined))
 const next = computed(() => (idx.value >= 0 && idx.value < chapters.value.length - 1 ? chapters.value[idx.value + 1] : undefined))
-const label = (num: number) => (num === 0 ? 'Introducción' : `Capítulo ${num}`)
+const label = (num: number) => (num === 0 ? 'Introducción' : `${chapter.value?.applied ? 'Nivel' : 'Capítulo'} ${num}`)
 
 function bookmark() {
   if (chapter.value && book.value) toggleBookmark(route.path, `${book.value.title} · ${label(n.value)}: ${chapter.value.title}`)

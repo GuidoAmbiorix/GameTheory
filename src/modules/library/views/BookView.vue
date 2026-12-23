@@ -12,6 +12,7 @@ const route = useRoute()
 const slug = computed(() => String(route.params.slug))
 const book = useLive(() => db.books.get(slug.value), undefined, () => slug.value)
 const chapters = useLive(() => listChapters(slug.value), [], () => slug.value)
+const byLevels = computed(() => !!specialtyOf(slug.value)?.applied?.includes(slug.value))
 const done = useLive(readSet, new Set<string>())
 const read = computed(() => chapters.value.filter((c) => done.value.has(key(slug.value, c.number))).length)
 const pct = computed(() => (chapters.value.length ? Math.round((read.value / chapters.value.length) * 100) : 0))
@@ -32,15 +33,15 @@ const firstUnread = computed(() => chapters.value.find((c) => !done.value.has(ke
       </div>
       <div class="flex flex-wrap items-center gap-4">
         <div class="min-w-[220px] flex-1"><ProgressBar :pct="pct" /></div>
-        <span class="font-mono text-sm">{{ read }}/{{ chapters.length }} capítulos · {{ pct }}%</span>
+        <span class="font-mono text-sm">{{ read }}/{{ chapters.length }} {{ byLevels ? 'niveles' : 'capítulos' }} · {{ pct }}%</span>
         <RouterLink v-if="firstUnread" :to="`/libro/${slug}/${firstUnread.number}`" class="btn-primary">
-          {{ read ? 'Continuar' : 'Empezar' }}: cap. {{ firstUnread.number }}
+          {{ read ? 'Continuar' : 'Empezar' }}: {{ byLevels ? 'nivel' : 'cap.' }} {{ firstUnread.number }}
         </RouterLink>
       </div>
     </header>
 
     <section class="flex flex-col gap-2">
-      <h2 class="text-2xl font-bold">Capítulos</h2>
+      <h2 class="text-2xl font-bold">{{ byLevels ? 'Niveles' : 'Capítulos' }}</h2>
       <RouterLink
         v-for="c in chapters"
         :key="c.number"
@@ -52,7 +53,7 @@ const firstUnread = computed(() => chapters.value.find((c) => !done.value.has(ke
           <IconCircle v-else :size="24" />
         </span>
         <div class="flex min-w-0 flex-col gap-1">
-          <span class="font-mono text-xs text-muted">{{ c.number === 0 ? 'Introducción' : `Capítulo ${c.number}` }}</span>
+          <span class="font-mono text-xs text-muted">{{ c.number === 0 ? 'Introducción' : `${byLevels ? 'Nivel' : 'Capítulo'} ${c.number}` }}</span>
           <span class="font-display font-bold">{{ c.title }}</span>
           <span class="text-[15px] text-muted">{{ c.centralIdea }}</span>
         </div>

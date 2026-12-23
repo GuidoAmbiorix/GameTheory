@@ -1,0 +1,328 @@
+{
+ "slug": "christian-2",
+ "title": "Más oscuro",
+ "author": "E. L. James",
+ "year": 2017,
+ "level": 16,
+ "order": 100,
+ "version": 2,
+ "sourceNote": "Inspirado en los temas de la novela, sin su historia. Las escenas son originales. Los temas se buscaron en el texto; no se leyó entera.",
+ "intro": "Quien siempre llevó el control aprende a soltarlo: dejarse tocar, ceder el mando, disculparse, perder una apuesta y mostrarse sin armadura.",
+ "whyItMatters": "A muchas personas les cuesta más recibir que dar. Esta ruta entrena esa parte.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Dejarse tocar",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Recibir sin devolver nada es más difícil que dar.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Quince minutos sin devolver",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Aceptar cuidado también es valiente.",
+     "life": "Recibe quince minutos sin compensar. Observa qué te cuesta."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "—Las manos quietas —dice ella—. Hoy no haces nada.",
+     "Te parece fácil. Dura cuatro segundos. Te toca el pecho y todo tu cuerpo quiere corregir, devolver, tomar el mando.",
+     "—Quieto.",
+     "Ni siquiera lo dice fuerte. Apoya la palma entera y la deja ahí, sin moverla, hasta que tu corazón deja de defenderse.",
+     "Entonces baja un centímetro.",
+     "—¿Aquí?",
+     "—Aquí —dices.",
+     "Y la voz que te sale no la conocías."
+    ],
+    "why": [
+     {
+      "title": "El control protege y aísla",
+      "text": "Si siempre das, nadie llega a ti."
+     },
+     {
+      "title": "Una palma quieta",
+      "text": "Da tiempo al cuerpo para aceptar el contacto."
+     }
+    ],
+    "steps": [
+     "Quien suele dar se tumba. Quince minutos.",
+     "Quien toca empieza por manos y brazos, con presión firme.",
+     "Se pregunta antes de cada zona nueva.",
+     "Quien recibe solo puede decir «sí», «no» o «más lento»."
+    ],
+    "say": [
+     {
+      "title": "Ofrecer",
+      "text": "Hoy te toca recibir."
+     },
+     {
+      "title": "Permitir",
+      "text": "Ahí sí."
+     },
+     {
+      "title": "Limitar",
+      "text": "Ahí no puedo. Vuelve al hombro."
+     }
+    ],
+    "avoid": "Obligar a alguien con una historia dolorosa a dejarse tocar «para curarse». Eso se trabaja a su paso y, si hace falta, con terapia."
+   }
+  },
+  {
+   "number": 2,
+   "title": "Cambiar de lado",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Quien cede el mando descubre lo que pedía.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres instrucciones",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Para mandar bien, conviene haber obedecido.",
+     "life": "Quien nunca guía da tres instrucciones esta semana."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Le pones en la mano lo que siempre llevas tú: la venda, el reloj, la voz.",
+     "—¿Seguro? —pregunta.",
+     "—No —contestas.",
+     "Y se le enciende la mirada.",
+     "Camina a tu alrededor. No sabes en qué piensa. Qué raro es no saberlo.",
+     "—Siéntate —dice, probando la palabra.",
+     "Le gusta cómo suena. Te das cuenta de que a ti también.",
+     "Se inclina hasta quedar a la altura de tus ojos.",
+     "—Ahora —dice, muy tranquila— vas a esperar.",
+     "Y esperas."
+    ],
+    "why": [
+     {
+      "title": "Ver desde el otro sitio",
+      "text": "Entiendes cuánta confianza pedías cuando te toca darla."
+     },
+     {
+      "title": "Un papel no es una identidad",
+      "text": "Se puede guiar hoy y seguir mañana."
+     }
+    ],
+    "steps": [
+     "Acuerden quién guía y por cuánto tiempo.",
+     "Quien guía por primera vez prepara solo tres instrucciones.",
+     "Mismo semáforo para los dos.",
+     "Al acabar, cada uno cuenta qué fue lo más extraño."
+    ],
+    "say": [
+     {
+      "title": "Ceder",
+      "text": "Hoy mandas tú."
+     },
+     {
+      "title": "Probar",
+      "text": "Siéntate. Espera."
+     },
+     {
+      "title": "Volver",
+      "text": "No me siento cómoda mandando. ¿Seguimos iguales?"
+     }
+    ],
+    "avoid": "Burlarse cuando la otra persona se equivoca al guiar."
+   }
+  },
+  {
+   "number": 3,
+   "title": "Pedir perdón con el cuerpo presente",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Una buena disculpa quita la barrera que ninguna caricia puede saltar.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La disculpa pendiente",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Reparar es una forma de deseo.",
+     "life": "Haz una que debes, en tres frases y sin «pero»."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Llevas las flores en la mano y sabes que no bastan. Las dejas en la mesa.",
+     "—No vengo a que me perdones hoy —dices—. Vengo a decirte lo que hice.",
+     "Y lo dices. Entero. Sin «pero».",
+     "Ella no contesta. Mira tus manos, que no saben dónde ponerse. Pasa un minuto larguísimo.",
+     "—Siéntate —dice al fin, y corre la silla de al lado.",
+     "No es el perdón. Es una silla. Pero está tan cerca que notas su calor."
+    ],
+    "why": [
+     {
+      "title": "Nombrar el daño baja la guardia",
+      "text": "El cuerpo se relaja cuando ya no tiene que demostrar que le dolió."
+     },
+     {
+      "title": "Sin exigir premio",
+      "text": "Una disculpa que pide algo a cambio no repara."
+     }
+    ],
+    "steps": [
+     "Di qué hiciste, qué causó y qué harás distinto.",
+     "Quita el «pero» y el «si te molestó».",
+     "Pregunta qué necesita y acepta «tiempo».",
+     "Deja que sea la otra persona quien acorte la distancia."
+    ],
+    "say": [
+     {
+      "title": "Asumir",
+      "text": "Lo hice mal. Te hice sentir sola."
+     },
+     {
+      "title": "Cambiar",
+      "text": "La próxima vez te aviso antes."
+     },
+     {
+      "title": "Esperar",
+      "text": "Tómate el tiempo que quieras."
+     }
+    ],
+    "avoid": "Comprar el perdón con regalos o buscar sexo para cerrar el tema."
+   }
+  },
+  {
+   "number": 4,
+   "title": "La apuesta",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Un juego con premio devuelve la travesura.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "Tres premios",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Jugar juntos es desearse riendo.",
+     "life": "Jueguen una partida con tres premios escritos por los dos."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "—Si gano, elijo yo —dice ella, pasando tiza por la punta del taco.",
+     "—¿Elegir qué?",
+     "—Todo.",
+     "Fallas un tiro sencillo. No fue a propósito. O quizá sí. Se inclina sobre la mesa y tarda en tirar más de lo que exige la geometría.",
+     "—Te estás distrayendo.",
+     "—En absoluto.",
+     "Entra la bola. Se endereza despacio y te sostiene la mirada.",
+     "Queda una. La mete sin mirar la mesa. Te mira a ti.",
+     "—Deja el taco —dice."
+    ],
+    "why": [
+     {
+      "title": "Competir despierta",
+      "text": "Un reto amistoso acelera el pulso, y el cuerpo lo aprovecha."
+     },
+     {
+      "title": "El premio se imagina",
+      "text": "Durante toda la partida los dos piensan en lo mismo."
+     }
+    ],
+    "steps": [
+     "Elijan un juego corto: cartas, dominó, billar, un videojuego.",
+     "Escriban antes tres premios que gusten a los dos.",
+     "El que gana elige entre esos tres.",
+     "Quien pierde puede cambiar un premio una vez."
+    ],
+    "say": [
+     {
+      "title": "Retar",
+      "text": "Si gano, elijo yo."
+     },
+     {
+      "title": "Provocar",
+      "text": "Estás perdiendo la concentración."
+     },
+     {
+      "title": "Salir",
+      "text": "Ese premio hoy no. Dame otro."
+     }
+    ],
+    "avoid": "Apostar cosas que alguien no quiere de verdad. Perder no obliga."
+   }
+  },
+  {
+   "number": 5,
+   "title": "Sin armadura",
+   "lede": "Léelo despacio. Primero imagínalo; después lo entiendes y lo haces tuyo.",
+   "centralIdea": "Decir lo que temes acerca más que mostrar lo que puedes.",
+   "simple": [],
+   "rules": [],
+   "ideas": [
+    {
+     "title": "La frase",
+     "simple": "Ponle día y hazlo sin buscar que salga perfecto.",
+     "lesson": "Desnudarse también es hablar.",
+     "life": "Terminen los dos la frase antes de dormir."
+    }
+   ],
+   "leaderChecks": [],
+   "morals": [],
+   "keyTerms": [],
+   "exercises": [],
+   "applied": {
+    "scene": [
+     "Está oscuro y podrías no decirlo. Nadie lo sabría.",
+     "—Me da miedo que un día te canses —dices.",
+     "Ya está. Suena pequeño y tonto y te arde la cara.",
+     "Ella no se ríe. No te dice «qué va». Se mueve hasta que su nariz toca la tuya.",
+     "—Dilo otra vez.",
+     "Lo dices. Te besa como si acabaras de darle algo muy caro. Y lo que sigue no se parece a nada de lo anterior, porque por primera vez no estás demostrando nada."
+    ],
+    "why": [
+     {
+      "title": "La vulnerabilidad es intimidad",
+      "text": "Mostrar miedo invita al otro a quedarse."
+     },
+     {
+      "title": "Sin actuación",
+      "text": "Cuando no hay papel que sostener, se siente todo."
+     }
+    ],
+    "steps": [
+     "A oscuras, cada uno termina la frase: «Me da miedo que…».",
+     "El otro no arregla ni discute. Repite lo que oyó.",
+     "Quédense piel con piel cinco minutos.",
+     "Si nace el deseo, sigan lento y con los ojos abiertos."
+    ],
+    "say": [
+     {
+      "title": "Abrirse",
+      "text": "Hay algo que nunca te dije."
+     },
+     {
+      "title": "Acoger",
+      "text": "Gracias. Me quedo."
+     },
+     {
+      "title": "Dosificar",
+      "text": "Te cuento la mitad hoy."
+     }
+    ],
+    "avoid": "Usar un miedo o un pasado difícil para justificar que lastimas."
+   }
+  }
+ ]
+}

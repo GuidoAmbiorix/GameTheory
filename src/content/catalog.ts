@@ -1,3 +1,5 @@
+import { adultBooks } from './adult'
+
 // Títulos de todos los libros de la especialización, para mostrarlos aunque su contenido todavía no esté cargado.
 export const catalog: Record<string, { title: string; author: string }> = {
   "art-of-strategy": {
@@ -212,5 +214,6 @@ export const catalog: Record<string, { title: string; author: string }> = {
   "on-war": {"title": "On War", "author": "Carl von Clausewitz"},
   "peloponnesian-war": {"title": "History of the Peloponnesian War", "author": "Tucídides"},
   "strategy-liddell-hart": {"title": "Strategy", "author": "B. H. Liddell Hart"},
-  "diplomacy": {"title": "Diplomacy", "author": "Henry Kissinger"}
+  "diplomacy": {"title": "Diplomacy", "author": "Henry Kissinger"},
+  ...Object.fromEntries(adultBooks.map((x) => [x.slug, { title: x.titleEs ?? x.title, author: x.author }])),
 }

@@ -1,4 +1,5 @@
 import { db } from '@/db/database'
+import { specialtyOf } from './specialties'
 import { getCurriculum, listChapters, missionId } from '@/db/queries'
 
 export const dayOf = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
@@ -49,11 +50,12 @@ export async function actionOfDay(now = new Date()): Promise<DayAction | null> {
   const candidates = async (keys: [string, number][]) =>
     (await db.chapters.bulkGet(keys)).flatMap((c) => (c ? c.ideas.map((_, i) => missionId(c.bookSlug, c.number, i)) : [])).filter((id) => !doneBefore.has(id))
 
-  const before = read.filter((r) => dayOf(new Date(r.readAt)) < day)
+  const before = read.filter((r) => !specialtyOf(r.bookSlug)?.adult && dayOf(new Date(r.readAt)) < day)
   let ids = await candidates(before.map((r) => [r.bookSlug, r.chapter]))
   if (!ids.length) {
     const known = new Set(before.map((r) => `${r.bookSlug}#${r.chapter}`))
     for (const slug of (await getCurriculum())?.levels.flatMap((l) => l.books) ?? []) {
+      if (specialtyOf(slug)?.adult) continue
       const next = (await listChapters(slug)).filter((c) => !known.has(`${slug}#${c.number}`))
       for (const c of next) if (!ids.length) ids = await candidates([[slug, c.number]])
       if (ids.length) break
