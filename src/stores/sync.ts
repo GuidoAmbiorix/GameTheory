@@ -2,8 +2,8 @@ import { defineStore } from 'pinia'
 import { ref } from 'vue'
 import { liveQuery, type Subscription } from 'dexie'
 import { db } from '@/db/database'
-import { exportDoc, importDoc } from '@/modules/sync/doc'
-import { fingerprint, isSaveDoc, merge, type SaveDoc } from '@/modules/sync/merge'
+import { exportDoc, mergeDoc } from '@/modules/sync/doc'
+import { fingerprint, isSaveDoc } from '@/modules/sync/merge'
 import { isValidCode, loadCode, normalizeCode, storeCode } from '@/modules/sync/code'
 
 export type SyncStatus = 'off' | 'idle' | 'syncing' | 'offline' | 'error'
@@ -50,9 +50,11 @@ export const useSyncStore = defineStore('sync', () => {
       if (!res.ok) throw new Error(((await res.json().catch(() => null)) as { error?: string } | null)?.error ?? `El servidor respondió ${res.status}.`)
       const remote: unknown = await res.json()
       if (!isSaveDoc(remote)) throw new Error('El servidor devolvió una partida inválida.')
-      if (fingerprint(remote) !== fingerprint(local)) await importDoc(db, remote)
-      // La huella se toma de la base ya importada: así el aviso de cambios que dispara la importación no vuelve a subir nada.
-      lastPrint = fingerprint(await exportDoc(db))
+      const { print, pending } = await mergeDoc(db, remote)
+      // Con la huella de lo ya mezclado, el aviso de cambios que dispara la importación no vuelve a subir nada.
+      lastPrint = print
+      // Lo escrito mientras respondía el servidor sube en la próxima vuelta.
+      if (pending) schedule()
       lastSync.value = new Date().toISOString()
       status.value = 'idle'
       error.value = ''
@@ -101,7 +103,7 @@ export const useSyncStore = defineStore('sync', () => {
       const old: unknown = await res.json()
       if (!isSaveDoc(old)) return 'El servidor devolvió una partida inválida.'
       if (!Object.values(old.records).some((r) => r.length)) return 'No hay progreso guardado con ese código.'
-      await importDoc(db, merge(await exportDoc(db), old))
+      await mergeDoc(db, old)
       await syncNow()
       return null
     } catch {
@@ -118,7 +120,7 @@ export const useSyncStore = defineStore('sync', () => {
   /** Mezcla un archivo de partida con lo local (no borra nada que no esté borrado en ambos). */
   async function importFile(data: unknown) {
     if (!isSaveDoc(data)) throw new Error('El archivo no es una partida de esta app.')
-    await importDoc(db, merge(await exportDoc(db), data as SaveDoc))
+    await mergeDoc(db, data)
     schedule(300)
   }
 

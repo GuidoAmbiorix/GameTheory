@@ -7,19 +7,20 @@ import { SPECIALTIES, seatsFrom } from '@/modules/specialties/specialties'
 import { actionOfDay, pickOfDay } from '@/modules/specialties/action'
 
 describe('especializaciones', () => {
-  const open = SPECIALTIES.filter((s) => s.id !== adultArea?.specialty.id)
+  const open = SPECIALTIES.filter((s) => s.id !== adultArea?.specialty.id && !s.courses)
   it('las publicadas son nueve y cada libro de la ruta está en una sola', () => {
     expect(open).toHaveLength(9)
     const mine = open.flatMap((s) => s.books).sort()
     expect(mine).toEqual(curriculum.levels.flatMap((l) => l.books).sort())
   })
-  it('ningún asiento está vacío', () => {
-    expect(SPECIALTIES.filter((s) => !s.books.length)).toEqual([])
+  it('ningún asiento está vacío: tiene libros o cursos', () => {
+    expect(SPECIALTIES.filter((s) => !s.books.length && !s.courses)).toEqual([])
   })
   it('el asiento suma los capítulos de sus libros', () => {
     const seats = seatsFrom([{ book: { slug: 'influence' }, read: 1, total: 4 }, { book: { slug: 'getting-to-yes' }, read: 2, total: 8 }])
     expect(seats.find((s) => s.id === 'influencia')).toMatchObject({ read: 3, total: 12, share: 0.25 })
     expect(seats.find((s) => s.id === 'palabra')).toMatchObject({ total: 0, share: 0 })
+    expect(seatsFrom([], { idiomas: { read: 5, total: 50 } }).find((s) => s.id === 'idiomas')).toMatchObject({ share: 0.1 })
   })
 })
 

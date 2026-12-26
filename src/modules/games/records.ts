@@ -1,9 +1,9 @@
-import { db, newUid, type GameId, type GameRecordRow, type GymId } from '@/db/database'
+import { db, newUid, type CourseGameId, type GameId, type GameRecordRow, type GymId } from '@/db/database'
 
 const now = () => new Date().toISOString()
 
 /** Lección terminada (una vez por lección). */
-export async function recordLesson(game: GameId | GymId, lessonId: string) {
+export async function recordLesson(game: GameId | GymId | CourseGameId, lessonId: string) {
   const id = `${game}:lesson:${lessonId}`
   if (await db.gameRecords.get(id)) return
   await db.gameRecords.put({ id, game, kind: 'lesson', ref: lessonId, result: 'done', difficulty: 0, at: now() })
@@ -17,7 +17,7 @@ export async function recordGuess(game: GameId | GymId, lessonId: string, step: 
   return true
 }
 
-export async function recordMatch(game: GameId, result: 'win' | 'loss' | 'draw', difficulty: number, level: number, ref = '') {
+export async function recordMatch(game: GameId | CourseGameId, result: 'win' | 'loss' | 'draw', difficulty: number, level: number, ref = '') {
   await db.gameRecords.put({ id: `${game}:match:${newUid()}`, game, kind: 'match', ref, result, difficulty, at: now(), data: { level } })
 }
 

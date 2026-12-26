@@ -4,9 +4,11 @@ import PageHeader from '@/modules/shared/components/PageHeader.vue'
 import ProgressBar from '@/modules/shared/components/ProgressBar.vue'
 import { SPECIALTIES } from '../specialties'
 import { PATH_LEVELS } from '../paths'
+import { courses, loadCourses } from '@/modules/languages/courses'
 import { isDone, usePaths } from '../usePath'
 
 const { levels, ready } = usePaths()
+loadCourses().catch((e) => console.error('[idiomas]', e))
 const rows = computed(() =>
   SPECIALTIES.map((s) => {
     const ls = levels(s.id)
@@ -28,9 +30,12 @@ const rows = computed(() =>
           <span class="flex min-w-0 flex-1 flex-col gap-2">
             <span class="font-display text-[23px] font-semibold leading-tight group-hover:text-teal">{{ s.name }}</span>
             <span class="text-[15.5px] text-muted">{{ s.trains }}</span>
+            <span v-if="s.courses" class="mt-auto pt-2 text-[15px]">{{ courses.map((c) => c.name).join(', ') }}</span>
+            <template v-else>
             <span class="mt-auto pt-2"><ProgressBar :pct="(s.done / PATH_LEVELS) * 100" /></span>
             <span class="text-[14px] text-muted">{{ s.done }} de {{ PATH_LEVELS }} niveles, {{ s.count }} libros</span>
             <span v-if="s.next" class="text-[15px]">Sigue: nivel {{ s.next.n }}, {{ s.next.title }}</span>
+            </template>
           </span>
         </RouterLink>
       </li>

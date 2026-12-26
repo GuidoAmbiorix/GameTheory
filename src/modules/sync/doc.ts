@@ -1,5 +1,5 @@
 import type { GTDatabase } from '@/db/database'
-import { emptyDoc, fingerprint, recordKey, SYNC_TABLES, type SaveDoc, type SyncRecord, type SyncTable } from './merge'
+import { emptyDoc, fingerprint, merge, recordKey, SYNC_TABLES, type SaveDoc, type SyncRecord, type SyncTable } from './merge'
 
 /** Lee tu partida local como documento. El `id` numérico de notas y marcadores es local y no viaja. */
 export async function exportDoc(db: GTDatabase): Promise<SaveDoc> {
@@ -39,6 +39,22 @@ export async function importDoc(db: GTDatabase, doc: SaveDoc) {
     }
     await db.tombstones.clear()
     if (doc.tombstones.length) await db.tombstones.bulkPut(doc.tombstones)
+  })
+}
+
+/**
+ * Mezcla un documento con lo que hay ahora mismo en la base, todo en una transacción: lo que escribiste
+ * mientras el servidor respondía no se pierde. Devuelve la huella final y si quedó algo local sin subir.
+ */
+export async function mergeDoc(db: GTDatabase, incoming: SaveDoc): Promise<{ print: string; pending: boolean }> {
+  const tables = [...SYNC_TABLES.map((t) => db.table(t)), db.tombstones]
+  return db.transaction('rw', tables, async () => {
+    const current = await exportDoc(db)
+    // En un empate gana lo recibido, igual que en el servidor: así los dos lados acaban iguales.
+    const merged = merge(incoming, current)
+    const print = fingerprint(merged)
+    if (print !== fingerprint(current)) await importDoc(db, merged)
+    return { print, pending: print !== fingerprint(merge(incoming, emptyDoc())) }
   })
 }
 

@@ -7,6 +7,11 @@ import ProgressBar from '@/modules/shared/components/ProgressBar.vue'
 import RoundTable from '@/modules/specialties/RoundTable.vue'
 import { seatsFrom } from '@/modules/specialties/specialties'
 import { actionOfDay } from '@/modules/specialties/action'
+import { courses, languagesShare, loadCourses } from '@/modules/languages/courses'
+import BlockCard from '@/modules/calendar/components/BlockCard.vue'
+import { doneBlocks, listEvents } from '@/modules/calendar/data'
+import { blocksOn } from '@/modules/calendar/plan'
+import { dayOf } from '@/modules/shared/day'
 import { useCharacterStore } from '@/stores/character'
 import { XP } from '@/modules/rpg/rules'
 
@@ -14,7 +19,10 @@ const progress = useLive(booksProgress, [])
 const next = useLive(nextToRead, null)
 const action = useLive(() => actionOfDay(), null)
 const me = useCharacterStore()
-const seats = computed(() => seatsFrom(progress.value))
+loadCourses().catch((e) => console.error('[idiomas]', e))
+const languages = useLive(() => languagesShare(courses.value), { read: 0, total: 0 }, () => courses.value)
+const seats = computed(() => seatsFrom(progress.value, { idiomas: languages.value }))
+const blocks = useLive(async () => blocksOn(await listEvents(), dayOf(new Date()), await doneBlocks()), [])
 const open = computed(() => seats.value.filter((s) => s.total))
 
 function toggleAction() {
@@ -30,6 +38,11 @@ function toggleAction() {
       <RoundTable class="mx-auto max-w-[440px]" :seats="seats" :level="me.character.level" :title="me.character.title" />
 
       <div class="flex flex-col gap-8">
+        <section class="flex flex-col gap-3" aria-labelledby="hoy">
+          <div class="flex items-baseline justify-between gap-3"><h2 id="hoy" class="text-[24px]">Tu día</h2><RouterLink to="/calendario" class="text-[15px] text-teal underline underline-offset-4">Calendario</RouterLink></div>
+          <BlockCard v-for="b in blocks" :key="b.event.uid" :block="b" task />
+          <p v-if="!blocks.length" class="text-muted">Nada agendado hoy. <RouterLink to="/calendario" class="text-teal underline underline-offset-4">Organiza tu semana</RouterLink></p>
+        </section>
         <div v-if="action" class="flex flex-col items-start gap-3">
           <p class="text-muted">Tu acción de hoy</p>
           <h2 class="!leading-[1.32] text-[clamp(20px,2.5vw,25px)] [text-wrap:pretty]">{{ action.life }}</h2>

@@ -10,6 +10,8 @@ import { rpgRoutes } from '@/modules/rpg/routes'
 import { syncRoutes } from '@/modules/sync/routes'
 import { gamesRoutes } from '@/modules/games/routes'
 import { gymRoutes } from '@/modules/gym/routes'
+import { languagesRoutes } from '@/modules/languages/routes'
+import { calendarRoutes } from '@/modules/calendar/routes'
 import { membersRoutes } from '@/modules/members/routes'
 import { specialtiesRoutes } from '@/modules/specialties/routes'
 
@@ -20,7 +22,7 @@ const router = createRouter({
     {
       path: '/',
       component: DefaultLayout,
-      children: [...curriculumRoutes, ...libraryRoutes, ...conceptsRoutes, ...exercisesRoutes, ...notesRoutes, ...searchRoutes, ...rpgRoutes, ...syncRoutes, ...gamesRoutes, ...gymRoutes, ...specialtiesRoutes, ...membersRoutes],
+      children: [...curriculumRoutes, ...libraryRoutes, ...conceptsRoutes, ...exercisesRoutes, ...notesRoutes, ...searchRoutes, ...rpgRoutes, ...syncRoutes, ...gamesRoutes, ...gymRoutes, ...specialtiesRoutes, ...languagesRoutes, ...calendarRoutes, ...membersRoutes],
     },
     { path: '/admin', name: 'admin', component: () => import('@/modules/members/views/AdminView.vue'), meta: { title: 'Administrar la mesa', open: true } },
     { path: '/a-oscuras/:slug/:chapter', name: 'dark', component: () => import('@/modules/immersion/DarkView.vue'), meta: { title: 'A oscuras' } },

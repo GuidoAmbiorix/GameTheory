@@ -33,7 +33,7 @@ export async function readSet(): Promise<Set<string>> {
 }
 
 /** Deja constancia de un borrado para que la sincronización lo propague. */
-async function bury(table: SyncTable, key: string) {
+export async function bury(table: SyncTable, key: string) {
   await db.tombstones.put({ key: tombKey(table, key), deletedAt: new Date().toISOString() })
 }
 

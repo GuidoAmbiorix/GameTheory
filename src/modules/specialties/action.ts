@@ -1,8 +1,7 @@
 import { db } from '@/db/database'
+import { dayOf } from '@/modules/shared/day'
 import { specialtyOf } from './specialties'
 import { getCurriculum, listChapters, missionId } from '@/db/queries'
-
-export const dayOf = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
 
 function hash(s: string) {
   let h = 2166136261

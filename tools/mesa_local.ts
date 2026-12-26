@@ -12,7 +12,7 @@ function start(root: string) {
   const kv = memoryKv(Date.now, existsSync(file) ? readFileSync(file, 'utf8') : undefined, (json) => writeFileSync(file, json))
 
   return async (req: IncomingMessage, res: ServerResponse, next: Connect.NextFunction) => {
-    const name = /^\/api\/(mesa|admin|partida)(?:\?|$)/.exec(req.url ?? '')?.[1] as 'mesa' | 'admin' | 'partida' | undefined
+    const name = /^\/api\/(mesa|admin|partida|equipo)(?:\?|$)/.exec(req.url ?? '')?.[1] as 'mesa' | 'admin' | 'partida' | 'equipo' | undefined
     if (!name) return next()
     try {
       const chunks: Buffer[] = []

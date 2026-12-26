@@ -18,6 +18,16 @@ export interface TableView {
   seats: TableSeat[]
 }
 
+/** Compromiso de una persona con la mesa: días de estudio prometidos y cumplidos esa semana. */
+export interface TeamRow extends TableSeat {
+  promise: number
+  days: number
+}
+/** Semanas identificadas por su lunes (AAAA-MM-DD). */
+export interface TeamView {
+  weeks: { week: string; rows: TeamRow[] }[]
+}
+
 /** Lo que ve el admin. */
 export interface AdminSeat extends Me {
   status: SeatStatus

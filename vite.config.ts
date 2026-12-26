@@ -52,6 +52,6 @@ export default defineConfig({
   // El contenido de los libros va en su propio archivo para no mezclarlo con el código de la app.
   build: {
     chunkSizeWarningLimit: 6000,
-    rollupOptions: { output: { manualChunks: (id) => (id.includes('/src/content/') ? 'content' : undefined) } },
+    rollupOptions: { output: { manualChunks: (id) => (id.includes('/src/content/') && !id.includes('/idiomas/') ? 'content' : undefined) } },
   },
 })

@@ -14,6 +14,7 @@ export const specialtiesRoutes: RouteRecordRaw[] = [
     },
   },
   { path: 'especialidad/:id', redirect: (to) => `/especializacion/${String(to.params.id)}` },
+  { path: 'especializacion/idiomas', name: 'languages', component: () => import('@/modules/languages/views/LanguagesView.vue'), meta: { title: 'Idiomas' } },
   { path: 'especializacion/estrategia/:level', name: 'level', component: () => import('@/modules/curriculum/views/LevelView.vue'), meta: { title: 'Nivel' } },
   { path: 'especializacion/:id', name: 'specialty', component: () => import('./views/SpecialtyView.vue'), meta: { title: 'Especialización' } },
   { path: 'especializacion/:id/:level', name: 'path-level', component: () => import('./views/PathLevelView.vue'), meta: { title: 'Nivel' } },

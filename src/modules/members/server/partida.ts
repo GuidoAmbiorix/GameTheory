@@ -1,6 +1,7 @@
 // Progreso en la nube. PUT recibe la partida del dispositivo, la mezcla con la guardada y devuelve el resultado:
 // una sola ida y vuelta sincroniza, y dos dispositivos a la vez no se pisan.
-// Cada miembro usa la partida de su silla. Los códigos GT- anteriores siguen valiendo para traer el progreso viejo.
+// Cada miembro usa la partida de su silla. Los códigos GT- anteriores solo sirven para leer el progreso viejo:
+// cualquiera puede inventar uno, así que no dejan escribir.
 import { emptyDoc, isSaveDoc, merge, type SaveDoc } from '../../sync/merge.js'
 import type { Kv } from './kv.js'
 import { saveKey, sha256 } from './members.js'
@@ -17,6 +18,7 @@ export function createSaves(kv: Kv, memberOf: (req: Request) => Promise<{ id: st
     let key: string
     if (code) {
       if (!CODE.test(code)) return fail(400, 'Código de partida inválido.')
+      if (req.method !== 'GET') return fail(405, 'Ese código solo permite leer.')
       key = `partida:${await sha256(code)}`
     } else {
       const m = await memberOf(req)

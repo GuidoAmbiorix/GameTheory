@@ -1,6 +1,7 @@
 import type { AdminResult, TableView } from '../types.js'
 import type { Kv } from './kv.js'
 import { createSaves } from './partida.js'
+import { createTeam } from './equipo.js'
 import { ADMIN_TTL, createMembers, MEMBER_TTL, MesaError, type Seated } from './members.js'
 
 const MAX_TRIES = 8
@@ -131,5 +132,16 @@ export function createApi(kv: Kv, adminHash: string | undefined, now?: () => num
   })
 
   const partida = handle(createSaves(kv, (req) => members.member(readCookie(req, MEMBER_COOKIE))))
-  return { mesa, admin, partida }
+  const team = createTeam(kv, members.seated, now)
+  const equipo = handle(async (req) => {
+    if (req.method !== 'GET' && req.method !== 'POST') throw new MesaError(405, 'Método no permitido.')
+    const me = await members.member(readCookie(req, MEMBER_COOKIE))
+    if (!me) throw new MesaError(401, 'Entra con tu clave.')
+    if (req.method === 'POST') {
+      const { week, days, promise } = await body(req)
+      await team.report(me.id, week, days, promise)
+    }
+    return json(await team.view())
+  })
+  return { mesa, admin, partida, equipo }
 }

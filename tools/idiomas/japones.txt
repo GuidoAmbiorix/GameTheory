@@ -1,0 +1,1506 @@
+@ japones | Japonés | 日本語 | ja-JP | 150 | 円
+? frio | つめたい です か。 | Tsumetai desu ka. | ¿Está frío?
+? bebida | のみもの です か。 | Nomimono desu ka. | ¿Es una bebida?
+? alcohol | おさけ です か。 | O-sake desu ka. | ¿Es alcohol?
+? dulce | あまい です か。 | Amai desu ka. | ¿Es dulce?
+? carne | にく です か。 | Niku desu ka. | ¿Es carne?
+? pescado | さかな です か。 | Sakana desu ka. | ¿Es pescado?
+? rojo | あかい です か。 | Akai desu ka. | ¿Es rojo?
+* 💧 | みず | mizu | agua fría | frio bebida
+* 🍵 | おちゃ | ocha | té caliente | bebida
+* 🍺 | ビール | bīru | cerveza | frio bebida alcohol
+* 🍶 | にほんしゅ | nihonshu | sake caliente | bebida alcohol
+* 🧃 | ジュース | jūsu | jugo | frio bebida dulce
+* ☕ | ココア | kokoa | chocolate caliente | bebida dulce
+* 🍨 | アイス | aisu | helado | frio dulce
+* 🍰 | ケーキ | kēki | pastel | dulce
+* 🍖 | とんかつ | tonkatsu | cerdo empanizado | carne
+* 🍣 | さしみ | sashimi | pescado crudo | frio pescado
+* 🐟 | やきざかな | yakizakana | pescado asado | pescado
+* 🍎 | りんご | ringo | manzana | dulce rojo
+* 🌶️ | とうがらし | tōgarashi | chile | rojo
+* 🍚 | ごはん | gohan | arroz | 
+@intro Hablas desde el primer día. Las letras entran de pocas en pocas mientras ya entiendes, dices y lees frases.
+# Primer contacto | Saludar, presentarte y decir qué te gusta. | Preséntate en voz alta durante un minuto sin mirar nada. Grábate y escúchate.
+= saludos | escena | calle | Hola y hasta luego | Saludar y despedirte
+L Hana | こんにちは！ | Konnichiwa! | ¡Hola!
+L Tú | こんにちは！ | Konnichiwa! | ¡Hola!
+L Hana | おげんき です か。 | O-genki desu ka. | ¿Cómo estás?
+L Tú | はい、げんき です。 | Hai, genki desu. | Sí, estoy bien.
+L Hana | じゃあ、また！ | Jā, mata! | ¡Bueno, nos vemos!
+W おはよう ございます | ohayō gozaimasu | buenos días
+W こんばんは | konbanwa | buenas noches (al llegar)
+W ありがとう ございます | arigatō gozaimasu | muchas gracias
+W すみません | sumimasen | perdón, disculpe
+W おやすみなさい | oyasuminasai | buenas noches (al dormir)
+T La sílaba か al final convierte una frase en pregunta. No cambia el orden de las palabras.
+Q Son las ocho de la noche y llega una amiga. ¿Qué le dices? | こんばんは | konbanwa | おやすみなさい | oyasuminasai | おはよう ございます | ohayō gozaimasu | Konbanwa se usa al encontrarse. Oyasuminasai es para irse a dormir.
+= presentarse | escena | cafe | Mucho gusto | Decir tu nombre y de dónde eres
+L Ken | はじめまして。ケン です。 | Hajimemashite. Ken desu. | Mucho gusto. Soy Ken.
+L Tú | はじめまして。ソル です。 | Hajimemashite. Soru desu. | Mucho gusto. Soy Sol.
+L Ken | おくに は どちら です か。 | O-kuni wa dochira desu ka. | ¿De qué país eres?
+L Tú | ドミニカ きょうわこく です。 | Dominika kyōwakoku desu. | De República Dominicana.
+L Ken | よろしく おねがいします。 | Yoroshiku onegaishimasu. | Encantado de conocerte.
+W わたし | watashi | yo
+W なまえ | namae | nombre
+W くに | kuni | país
+W ともだち | tomodachi | amigo, amiga
+W かいしゃいん | kaishain | empleado de empresa
+T En japonés se omite lo que ya se entiende. No hace falta decir «yo»: basta el nombre y desu.
+Q Alguien te dice «Hajimemashite». ¿Qué respondes? | はじめまして。ソル です。 | Hajimemashite. Soru desu. | じゃあ、また！ | Jā, mata! | いくら です か。 | Ikura desu ka. | Se devuelve el mismo saludo y se dice el nombre.
+= es-un | patron | casa | A es B | Decir qué es cada cosa o persona
+F わたし は {} です。 | Watashi wa {} desu. | Soy {}.
+X がくせい | gakusei | estudiante
+X エンジニア | enjinia | ingeniero, ingeniera
+X せんせい | sensei | profesor, profesora
+X ドミニカじん | Dominikajin | de República Dominicana
+X りょこうしゃ | ryokōsha | turista
+X ソル | Soru | Sol
+T は se escribe con la letra «ha», pero aquí suena «wa». Marca el tema: «en cuanto a mí…».
+Q ¿Cómo dices que eres turista? | わたし は りょこうしゃ です。 | Watashi wa ryokōsha desu. | わたし は せんせい です。 | Watashi wa sensei desu. | りょこうしゃ です か。 | Ryokōsha desu ka. | La última es una pregunta: termina en ka.
+= me-gusta | patron | cafe | Me gusta… | Hablar de tus gustos
+F {} が すき です。 | {} ga suki desu. | Me gusta: {}.
+X まんが | manga | el manga
+X おんがく | ongaku | la música
+X すし | sushi | el sushi
+X コーヒー | kōhī | el café
+X えいが | eiga | el cine
+X いぬ | inu | los perros
+X にほん | Nihon | Japón
+T Lo que te gusta va antes de が. Para preguntar, añade か al final: まんが が すき です か。
+Q ¿Cómo preguntas a alguien si le gusta el cine? | えいが が すき です か。 | Eiga ga suki desu ka. | えいが が すき です。 | Eiga ga suki desu. | えいが です か。 | Eiga desu ka. | Es la misma frase con ka al final.
+= historia-hana | historia | casa | Hana y el gato | Entender tu primera historia
+L | わたし は ハナ です。 | Watashi wa Hana desu. | Soy Hana.
+L | がくせい です。 | Gakusei desu. | Soy estudiante.
+L | ねこ が すき です。 | Neko ga suki desu. | Me gustan los gatos.
+L | ねこ の なまえ は モチ です。 | Neko no namae wa Mochi desu. | El nombre del gato es Mochi.
+L | モチ は すし が すき です！ | Mochi wa sushi ga suki desu! | ¡A Mochi le gusta el sushi!
+W ねこ | neko | gato
+W の | no | de (une dos cosas: «ねこ の なまえ»)
+T の une dos palabras al revés que en español: «gato の nombre» es «el nombre del gato».
+Q ¿Quién es Mochi? | ねこ | neko | がくせい | gakusei | せんせい | sensei | Neko no namae wa Mochi desu: el gato se llama Mochi.
+# Señalar y pedir | Preguntar qué es algo, dónde está y pedirlo. | Señala diez cosas de tu casa y pídelas en japonés, una por una.
+= que-es | escena | tienda | ¿Qué es esto? | Preguntar por algo que no conoces
+L Tú | すみません。これ は なん です か。 | Sumimasen. Kore wa nan desu ka. | Disculpe. ¿Qué es esto?
+L Señora | それ は まっちゃ です。 | Sore wa matcha desu. | Eso es matcha.
+L Tú | まっちゃ？ | Matcha? | ¿Matcha?
+L Señora | はい、おちゃ です。おいしい です よ。 | Hai, ocha desu. Oishii desu yo. | Sí, es té. Está rico.
+L Tú | じゃあ、これ を ください。 | Jā, kore o kudasai. | Entonces, deme esto.
+W これ | kore | esto (cerca de mí)
+W それ | sore | eso (cerca de ti)
+W あれ | are | aquello (lejos de los dos)
+W おちゃ | ocha | té
+W おいしい | oishii | rico, delicioso
+T Kore, sore, are: cerca de mí, cerca de ti, lejos de los dos. Igual que esto, eso y aquello.
+Q La vendedora tiene algo en la mano. ¿Cómo preguntas qué es? | それ は なん です か。 | Sore wa nan desu ka. | これ は なん です か。 | Kore wa nan desu ka. | それ を ください。 | Sore o kudasai. | Está cerca de la otra persona, así que es sore.
+= no-entiendo | escena | calle | Otra vez, por favor | Seguir hablando aunque no entiendas
+L Señor | どこ へ いきます か。 | Doko e ikimasu ka. | ¿Adónde va?
+L Tú | すみません、わかりません。 | Sumimasen, wakarimasen. | Perdón, no entiendo.
+L Tú | もう いちど、おねがいします。 | Mō ichido, onegaishimasu. | Otra vez, por favor.
+L Señor | ど・こ・へ・いきます・か。 | Do-ko-e-ikimasu-ka. | ¿A-dón-de-va?
+L Tú | あ、わかりました！ | A, wakarimashita! | ¡Ah, ya entendí!
+W わかりません | wakarimasen | no entiendo
+W わかりました | wakarimashita | entendido
+W ゆっくり | yukkuri | despacio
+W もう いちど | mō ichido | otra vez
+W えいご | eigo | inglés
+T Estas frases valen oro: mantienen viva la conversación. «ゆっくり おねがいします» pide que hablen más despacio.
+Q Hablan muy rápido. ¿Qué pides? | ゆっくり おねがいします。 | Yukkuri onegaishimasu. | わかりました。 | Wakarimashita. | おいしい です。 | Oishii desu. | Yukkuri es «despacio».
+= quiero-esto | patron | restaurante | …, por favor | Pedir cualquier cosa
+F {} を ください。 | {} o kudasai. | {}, por favor.
+X みず | mizu | agua
+X メニュー | menyū | el menú
+X ビール | bīru | una cerveza
+X きっぷ | kippu | un boleto
+X これ | kore | esto
+X レシート | reshīto | el recibo
+X ふくろ | fukuro | una bolsa
+X ラーメン | rāmen | un ramen
+T を suena «o» y marca lo que recibe la acción. Con señalar y decir «これ を ください» ya puedes comprar.
+Q Quieres agua. | みず を ください。 | Mizu o kudasai. | みず が すき です。 | Mizu ga suki desu. | みず です か。 | Mizu desu ka. | Kudasai pide que te den algo.
+= donde-esta | patron | estacion | ¿Dónde está…? | Encontrar cualquier lugar
+F {} は どこ です か。 | {} wa doko desu ka. | ¿Dónde está {}?
+X トイレ | toire | el baño
+X えき | eki | la estación
+X でぐち | deguchi | la salida
+X ホテル | hoteru | el hotel
+X コンビニ | konbini | la tienda 24 horas
+X バスてい | basutei | la parada de autobús
+X ぎんこう | ginkō | el banco
+T Empieza con «すみません» para llamar la atención con educación, y luego pregunta.
+Q Necesitas el baño. | トイレ は どこ です か。 | Toire wa doko desu ka. | トイレ を ください。 | Toire o kudasai. | トイレ が すき です。 | Toire ga suki desu. | Doko pregunta por el lugar.
+= historia-bolsa | historia | tienda | La bolsa misteriosa | Seguir una historia con これ y それ
+L | これ は ふくろ です。 | Kore wa fukuro desu. | Esto es una bolsa.
+L | だれ の ふくろ です か。 | Dare no fukuro desu ka. | ¿De quién es la bolsa?
+L | ケン の ふくろ です。 | Ken no fukuro desu. | Es la bolsa de Ken.
+L | なか は なん です か。 | Naka wa nan desu ka. | ¿Qué hay dentro?
+L | あ！モチ です！ | A! Mochi desu! | ¡Ah! ¡Es Mochi!
+W だれ | dare | quién
+W なか | naka | dentro
+T だれ の pregunta «¿de quién?». Es dare («quién») con el の que ya conoces.
+Q ¿De quién es la bolsa? | ケン の ふくろ です。 | Ken no fukuro desu. | ハナ の ふくろ です。 | Hana no fukuro desu. | モチ の ふくろ です。 | Mochi no fukuro desu. | Mochi está dentro, pero la bolsa es de Ken.
+# Números, dinero y hora | Entender precios, cantidades y horarios. | Di en japonés la hora cada vez que mires el reloj durante un día entero.
+= cuanto-cuesta | escena | tienda | ¿Cuánto es? | Preguntar un precio y pagar
+L Tú | これ は いくら です か。 | Kore wa ikura desu ka. | ¿Cuánto cuesta esto?
+L Señor | せんごひゃく えん です。 | Sen gohyaku en desu. | Son 1.500 yenes.
+L Tú | カード で いい です か。 | Kādo de ii desu ka. | ¿Puedo pagar con tarjeta?
+L Señor | すみません、げんきん だけ です。 | Sumimasen, genkin dake desu. | Lo siento, solo efectivo.
+L Tú | はい。にせん えん です。 | Hai. Nisen en desu. | Bien. Aquí tiene 2.000 yenes.
+W いくら | ikura | cuánto cuesta
+W ひゃく | hyaku | cien
+W せん | sen | mil
+W いちまん | ichiman | diez mil
+W げんきん | genkin | efectivo
+T Se cuenta de 10.000 en 10.000 (まん), no de mil en mil. 20.000 es «dos man»: にまん.
+Q Oyes «sanzen en». ¿Cuánto es? | 3.000 | san-zen | 300 | san-byaku | 30.000 | san-man | Sen cambia a zen después de san.
+= que-hora | escena | estacion | ¿A qué hora sale? | Preguntar la hora y los horarios
+L Tú | すみません、いま なんじ です か。 | Sumimasen, ima nanji desu ka. | Disculpe, ¿qué hora es?
+L Mujer | くじ はん です。 | Kuji han desu. | Son las nueve y media.
+L Tú | でんしゃ は なんじ です か。 | Densha wa nanji desu ka. | ¿A qué hora es el tren?
+L Mujer | じゅうじ です。 | Jūji desu. | A las diez.
+L Tú | ありがとう ございます。 | Arigatō gozaimasu. | Muchas gracias.
+W いま | ima | ahora
+W なんじ | nanji | qué hora
+W はん | han | y media
+W でんしゃ | densha | tren
+W ごぜん | gozen | de la mañana
+W ごご | gogo | de la tarde
+T La hora es el número más じ: いちじ, にじ, さんじ. Tres son especiales: よじ (4), しちじ (7) y くじ (9).
+Q ¿Cómo se dice «las cuatro»? | よじ | yoji | しじ | shiji | よんじ | yonji | El cuatro con la hora siempre es yo-ji.
+= cuantos | patron | restaurante | Uno, dos, tres | Pedir cantidades
+F ビール を {} ください。 | Bīru o {} kudasai. | Deme {}, por favor. (cervezas)
+X ひとつ | hitotsu | una
+X ふたつ | futatsu | dos
+X みっつ | mittsu | tres
+X よっつ | yottsu | cuatro
+X いつつ | itsutsu | cinco
+T Japón tiene muchos contadores según la forma del objeto. Con hitotsu, futatsu, mittsu te entienden casi siempre.
+Q Quieres dos. | ふたつ ください。 | Futatsu kudasai. | に ください。 | Ni kudasai. | みっつ ください。 | Mittsu kudasai. | Para pedir cosas se usa futatsu, no el número solo.
+= a-tal-hora | patron | casa | Mi horario | Contar a qué hora haces algo
+F {} おきます。 | {} okimasu. | Me levanto {}.
+X ろくじ に | rokuji ni | a las seis
+X しちじ に | shichiji ni | a las siete
+X はちじ はん に | hachiji han ni | a las ocho y media
+X まいにち ろくじ に | mainichi rokuji ni | todos los días a las seis
+X あした ごじ に | ashita goji ni | mañana a las cinco
+T に clava la acción en un punto del tiempo, como «a» en «a las seis». Mañana y todos los días van sin に.
+Q ¿Cómo dices que te levantas a las siete? | しちじ に おきます。 | Shichiji ni okimasu. | しちじ を おきます。 | Shichiji o okimasu. | しちじ です か。 | Shichiji desu ka. | La hora lleva ni.
+= historia-tarde | historia | estacion | Ken llega tarde | Seguir una historia con horas
+L | いま くじ です。 | Ima kuji desu. | Son las nueve.
+L | でんしゃ は くじ ごふん です。 | Densha wa kuji gofun desu. | El tren es a las nueve y cinco.
+L | ケン は どこ です か。 | Ken wa doko desu ka. | ¿Dónde está Ken?
+L | ケン は いえ です！ | Ken wa ie desu! | ¡Ken está en casa!
+L | ケン は じゅうじ に おきます。 | Ken wa jūji ni okimasu. | Ken se levanta a las diez.
+W いえ | ie | casa
+W ごふん | gofun | cinco minutos
+T No confundas いえ (casa) con いいえ (no): el segundo tiene la i larga. El largo de la vocal cambia la palabra.
+Q ¿Ken alcanza el tren? | いいえ | iie | はい | hai | わかりません | wakarimasen | El tren sale a las 9:05 y él se levanta a las 10.
+# Lo que haces cada día | Contar tu día, afirmar, negar e invitar. | Cuenta tu día completo en seis frases, de la mañana a la noche.
+= invitar | escena | calle | ¿Tomamos un café? | Invitar y aceptar una invitación
+L Hana | ソルさん、コーヒー を のみます か。 | Soru-san, kōhī o nomimasu ka. | Sol, ¿tomas café?
+L Tú | はい、のみます。まいにち のみます。 | Hai, nomimasu. Mainichi nomimasu. | Sí. Tomo todos los días.
+L Hana | じゃあ、いっしょ に のみません か。 | Jā, issho ni nomimasen ka. | Entonces, ¿tomamos uno juntos?
+L Tú | いい です ね！いきましょう。 | Ii desu ne! Ikimashō. | ¡Qué bien! Vamos.
+W のみます | nomimasu | beber
+W いっしょ に | issho ni | juntos
+W いい です ね | ii desu ne | qué bien, buena idea
+W まいにち | mainichi | todos los días
+W ちょっと… | chotto… | es que… (para rechazar con suavidad)
+T «〜ません か» parece negativo, pero invita: «¿no tomas…?». Para decir que no, basta un «ちょっと…» y dejar la frase en el aire.
+Q No puedes ir y quieres sonar amable. | すみません、ちょっと… | Sumimasen, chotto… | いいえ。 | Iie. | いきましょう。 | Ikimashō. | Un «no» directo suena seco. Chotto… se entiende como un no.
+= accion | patron | casa | Hago… | Hablar de tus acciones
+F わたし は {}。 | Watashi wa {}. | Yo {}.
+X ごはん を たべます | gohan o tabemasu | como arroz
+X みず を のみます | mizu o nomimasu | bebo agua
+X ほん を よみます | hon o yomimasu | leo un libro
+X えいが を みます | eiga o mimasu | veo una película
+X おんがく を ききます | ongaku o kikimasu | escucho música
+X にほんご を べんきょうします | nihongo o benkyō shimasu | estudio japonés
+X しごと を します | shigoto o shimasu | trabajo
+T El verbo va siempre al final. Primero la cosa con を y después la acción.
+Q ¿Cuál es el orden correcto? | ほん を よみます | hon o yomimasu | よみます を ほん | yomimasu o hon | を ほん よみます | o hon yomimasu | Cosa, luego o, y el verbo al final.
+= no-hago | patron | casa | No hago… | Negar una acción
+F {}。 | {}. | {}.
+X にく を たべません | niku o tabemasen | no como carne
+X おさけ を のみません | osake o nomimasen | no bebo alcohol
+X テレビ を みません | terebi o mimasen | no veo televisión
+X たばこ を すいません | tabako o suimasen | no fumo
+X きょう は いきません | kyō wa ikimasen | hoy no voy
+T Cambia ます por ません y la frase queda negada. Sirve para todos los verbos.
+Q No comes carne. | にく を たべません。 | Niku o tabemasen. | にく を たべます。 | Niku o tabemasu. | にく を たべましょう。 | Niku o tabemashō. | Masen niega. Mashō propone: «comamos».
+= cafe-pedido | escena | cafe | En la cafetería | Pedir una bebida a tu gusto
+L Empleada | いらっしゃいませ！ | Irasshaimase! | ¡Bienvenido!
+L Tú | アイスコーヒー を ひとつ ください。 | Aisu kōhī o hitotsu kudasai. | Un café helado, por favor.
+L Empleada | サイズ は？ | Saizu wa? | ¿Qué tamaño?
+L Tú | エム で おねがいします。 | Emu de onegaishimasu. | Mediano, por favor.
+L Empleada | てんない です か、おもちかえり です か。 | Tennai desu ka, omochikaeri desu ka. | ¿Para tomar aquí o para llevar?
+L Tú | おもちかえり で。 | Omochikaeri de. | Para llevar.
+W いらっしゃいませ | irasshaimase | bienvenido (en tiendas)
+W てんない | tennai | dentro del local
+W おもちかえり | omochikaeri | para llevar
+W つめたい | tsumetai | frío (al tacto)
+W あたたかい | atatakai | caliente, tibio
+T A «いらっしゃいませ» no hay que responder. Basta con sonreír o inclinar la cabeza.
+Q Quieres tomarlo allí mismo. | てんない で おねがいします。 | Tennai de onegaishimasu. | おもちかえり で。 | Omochikaeri de. | いらっしゃいませ。 | Irasshaimase. | Tennai es «dentro del local».
+= historia-dia | historia | casa | El día de Mochi | Leer una rutina entera
+L | モチ は はちじ に おきます。 | Mochi wa hachiji ni okimasu. | Mochi se levanta a las ocho.
+L | さかな を たべます。 | Sakana o tabemasu. | Come pescado.
+L | テレビ を みます。 | Terebi o mimasu. | Ve la televisión.
+L | べんきょうしません。しごと も しません。 | Benkyō shimasen. Shigoto mo shimasen. | No estudia. Tampoco trabaja.
+L | そして、また ねます。 | Soshite, mata nemasu. | Y después se vuelve a dormir.
+W さかな | sakana | pescado
+W も | mo | también, tampoco
+W そして | soshite | y después
+W ねます | nemasu | dormir
+T も reemplaza a は o を y significa «también». Con un verbo negativo significa «tampoco».
+Q ¿Qué no hace Mochi? | しごと | shigoto | おきます | okimasu | たべます | tabemasu | Shigoto mo shimasen: tampoco trabaja.
+# Moverte | Ir a cualquier parte en tren, metro, autobús o a pie. | Elige dos lugares en un mapa del metro de Tokio y explica la ruta en japonés.
+= anden | escena | tren | ¿Este tren va a Shibuya? | Subir al tren correcto
+L Tú | すみません、しぶや へ いきたい です。 | Sumimasen, Shibuya e ikitai desu. | Disculpe, quiero ir a Shibuya.
+L Empleado | にばんせん です。 | Nibansen desu. | Es el andén dos.
+L Tú | この でんしゃ は しぶや へ いきます か。 | Kono densha wa Shibuya e ikimasu ka. | ¿Este tren va a Shibuya?
+L Mujer | いいえ、つぎ の でんしゃ です。 | Iie, tsugi no densha desu. | No, es el próximo.
+L Tú | つぎ です ね。ありがとう ございます。 | Tsugi desu ne. Arigatō gozaimasu. | El próximo, entendido. Gracias.
+W にばんせん | nibansen | andén 2
+W つぎ | tsugi | próximo, siguiente
+W この | kono | este, esta (con un nombre)
+W のりかえ | norikae | transbordo
+W ちかてつ | chikatetsu | metro
+T これ va solo: «esto». この necesita un nombre detrás: «この でんしゃ», este tren.
+Q Oyes «tsugi wa Shinjuku». ¿Qué significa? | La próxima es Shinjuku. | tsugi | Estamos en Shinjuku. | ima | Este tren no va a Shinjuku. | ikimasen | Tsugi es «próximo». Lo oirás en cada estación.
+= ir-a | patron | tren | Voy a… | Decir adónde vas
+F {} へ いきます。 | {} e ikimasu. | Voy a {}.
+X とうきょう | Tōkyō | Tokio
+X きょうと | Kyōto | Kioto
+X くうこう | kūkō | el aeropuerto
+X ホテル | hoteru | el hotel
+X ともだち の いえ | tomodachi no ie | casa de un amigo
+X トイレ | toire | el baño
+X コンビニ | konbini | la tienda 24 horas
+T へ se escribe «he», pero aquí suena «e» y marca la dirección. También oirás に en el mismo lugar.
+Q El taxista pregunta «Doko e ikimasu ka». | くうこう へ いきます。 | Kūkō e ikimasu. | くうこう を ください。 | Kūkō o kudasai. | くうこう が すき です。 | Kūkō ga suki desu. | Pregunta adónde vas: destino, e, ikimasu.
+= en-transporte | patron | tren | Voy en… | Decir cómo te mueves
+F {} いきます。 | {} ikimasu. | Voy {}.
+X でんしゃ で | densha de | en tren
+X バス で | basu de | en autobús
+X タクシー で | takushī de | en taxi
+X ちかてつ で | chikatetsu de | en metro
+X しんかんせん で | shinkansen de | en tren bala
+X あるいて | aruite | a pie
+T で marca el medio con que haces algo: en tren, con tarjeta, con palillos. Ir a pie es la excepción: あるいて.
+Q ¿Cómo pagas con tarjeta? | カード で | kādo de | カード を | kādo o | カード へ | kādo e | De sirve para el medio: con tarjeta, en tren.
+= hay | patron | calle | ¿Hay… cerca? | Preguntar si hay algo
+F ちかく に {} が あります か。 | Chikaku ni {} ga arimasu ka. | ¿Hay {} cerca?
+X えき | eki | una estación
+X やっきょく | yakkyoku | una farmacia
+X レストラン | resutoran | un restaurante
+X エーティーエム | ētīemu | un cajero
+X スーパー | sūpā | un supermercado
+X こうばん | kōban | un puesto de policía
+T あります es para cosas y lugares. Para personas y animales se usa います: «ねこ が います».
+Q Hay un gato. | ねこ が います。 | Neko ga imasu. | ねこ が あります。 | Neko ga arimasu. | ねこ です か。 | Neko desu ka. | Los seres vivos usan imasu.
+= direcciones | escena | calle | Derecha, izquierda | Seguir indicaciones
+L Tú | すみません、えき は どこ です か。 | Sumimasen, eki wa doko desu ka. | Disculpe, ¿dónde está la estación?
+L Señora | まっすぐ いって ください。 | Massugu itte kudasai. | Vaya recto.
+L Señora | つぎ の しんごう を みぎ です。 | Tsugi no shingō o migi desu. | En el próximo semáforo, a la derecha.
+L Tú | みぎ です ね。とおい です か。 | Migi desu ne. Tōi desu ka. | A la derecha, bien. ¿Está lejos?
+L Señora | いいえ、あるいて ごふん です。 | Iie, aruite gofun desu. | No, son cinco minutos a pie.
+W まっすぐ | massugu | recto
+W みぎ | migi | derecha
+W ひだり | hidari | izquierda
+W しんごう | shingō | semáforo
+W とおい | tōi | lejos
+W ちかい | chikai | cerca
+T Repite lo que entendiste con «〜です ね». Así confirmas y la otra persona te corrige si te equivocaste.
+Q Oyes «hidari desu». ¿Hacia dónde vas? | izquierda | hidari | derecha | migi | recto | massugu | Hidari es izquierda.
+# Querer, poder y pedir permiso | Decir qué quieres hacer, preguntar si puedes y pasar el aeropuerto. | Escribe cinco cosas que quieres hacer en Japón y dilas sin leer.
+= migracion | escena | aeropuerto | Control de pasaportes | Responder en migración
+L Oficial | パスポート を おねがいします。 | Pasupōto o onegaishimasu. | Su pasaporte, por favor.
+L Tú | はい、どうぞ。 | Hai, dōzo. | Sí, aquí tiene.
+L Oficial | もくてき は なん です か。 | Mokuteki wa nan desu ka. | ¿Cuál es el motivo?
+L Tú | かんこう です。 | Kankō desu. | Turismo.
+L Oficial | どのぐらい います か。 | Donogurai imasu ka. | ¿Cuánto tiempo se queda?
+L Tú | にしゅうかん です。 | Nishūkan desu. | Dos semanas.
+W かんこう | kankō | turismo
+W もくてき | mokuteki | motivo, propósito
+W どのぐらい | donogurai | cuánto tiempo
+W いっしゅうかん | isshūkan | una semana
+W どうぞ | dōzo | aquí tiene, adelante
+T Con la palabra clave y desu basta: «Kankō desu», «Nishūkan desu». Respuestas cortas y claras.
+Q Te preguntan «Donogurai imasu ka». | にしゅうかん です。 | Nishūkan desu. | かんこう です。 | Kankō desu. | ドミニカ です。 | Dominika desu. | Donogurai pregunta por la duración.
+= aduana | escena | aeropuerto | Aduana y maletas | Pasar la aduana y reclamar una maleta
+L Oficial | しんこく する もの は あります か。 | Shinkoku suru mono wa arimasu ka. | ¿Tiene algo que declarar?
+L Tú | いいえ、ありません。 | Iie, arimasen. | No, nada.
+L Oficial | これ は なん です か。 | Kore wa nan desu ka. | ¿Qué es esto?
+L Tú | おみやげ です。コーヒー です。 | Omiyage desu. Kōhī desu. | Es un regalo. Es café.
+L Tú | すみません、わたし の にもつ が ありません。 | Sumimasen, watashi no nimotsu ga arimasen. | Disculpe, mi maleta no está.
+W にもつ | nimotsu | equipaje
+W おみやげ | omiyage | regalo de viaje
+W ぜいかん | zeikan | aduana
+W ありません | arimasen | no hay, no tengo
+W もの | mono | cosa
+T あります también significa «tener». «ありません» sirve para «no hay» y «no tengo».
+Q No tienes nada que declarar. | いいえ、ありません。 | Iie, arimasen. | はい、あります。 | Hai, arimasu. | わかりません。 | Wakarimasen. | Arimasen: no tengo.
+= quiero-hacer | patron | calle | Quiero… | Decir lo que quieres hacer
+F {}たい です。 | {}tai desu. | Quiero {}.
+X にほん へ いき | Nihon e iki | ir a Japón
+X すし を たべ | sushi o tabe | comer sushi
+X おちゃ を のみ | ocha o nomi | beber té
+X まんが を よみ | manga o yomi | leer manga
+X ふじさん を み | Fujisan o mi | ver el monte Fuji
+X にほんご を はなし | nihongo o hanashi | hablar japonés
+X やすみ | yasumi | descansar
+T Quita ます al verbo y pon たい: たべます, たべたい. Es la llave para decir cualquier deseo.
+Q Quieres beber algo: のみます → | のみたい です | nomitai desu | のみます たい です | nomimasu tai desu | のみ ません | nomimasen | Se quita masu y se añade tai.
+= permiso | patron | tienda | ¿Puedo…? | Pedir permiso
+F {} も いい です か。 | {} mo ii desu ka. | ¿Puedo {}?
+X しゃしん を とって | shashin o totte | tomar una foto
+X ここ に すわって | koko ni suwatte | sentarme aquí
+X はいって | haitte | entrar
+X きて みて | kite mite | probármelo
+X たべて | tabete | comer
+X これ を つかって | kore o tsukatte | usar esto
+T La forma en て une acciones. Con «も いい です か» pides permiso. Si te contestan «ちょっと…», es que no.
+Q Quieres sacar una foto en un templo. | しゃしん を とって も いい です か。 | Shashin o totte mo ii desu ka. | しゃしん を とります。 | Shashin o torimasu. | しゃしん を ください。 | Shashin o kudasai. | Te mo ii desu ka pide permiso.
+= restaurante | escena | restaurante | Mesa para dos | Entrar, pedir y pagar en un restaurante
+L Empleado | いらっしゃいませ。なんめいさま です か。 | Irasshaimase. Nanmei-sama desu ka. | Bienvenidos. ¿Cuántos son?
+L Tú | ふたり です。 | Futari desu. | Somos dos.
+L Tú | おすすめ は なん です か。 | Osusume wa nan desu ka. | ¿Qué recomienda?
+L Empleado | とんかつ です。 | Tonkatsu desu. | El cerdo empanizado.
+L Tú | じゃあ、それ を ふたつ ください。 | Jā, sore o futatsu kudasai. | Entonces, dos de eso.
+L Tú | おかいけい を おねがいします。 | O-kaikei o onegaishimasu. | La cuenta, por favor.
+W ひとり | hitori | una persona
+W ふたり | futari | dos personas
+W おすすめ | osusume | recomendación
+W おかいけい | o-kaikei | la cuenta
+W いただきます | itadakimasu | se dice antes de comer
+W ごちそうさまでした | gochisōsama deshita | se dice al terminar de comer
+T Muchas veces se paga en la caja al salir. En Japón no se deja propina.
+Q ¿Cómo dices que vienes solo o sola? | ひとり です。 | Hitori desu. | ひとつ です。 | Hitotsu desu. | ふたり です。 | Futari desu. | Las personas se cuentan hitori y futari. Hitotsu es para cosas.
+# Describir y comparar | Decir cómo son las cosas, elegir y quejarte con educación. | Describe tu cuarto y a dos personas de tu familia con ocho adjetivos.
+= es-adjetivo | patron | tienda | Es grande, es caro | Describir cualquier cosa
+F これ は {} です。 | Kore wa {} desu. | Esto es {}.
+X おおきい | ōkii | grande
+X ちいさい | chiisai | pequeño
+X たかい | takai | caro
+X やすい | yasui | barato
+X あたらしい | atarashii | nuevo
+X ふるい | furui | viejo
+X きれい | kirei | bonito, limpio
+X べんり | benri | práctico
+T Casi todos terminan en い. Unos pocos, como きれい y べんり, son de otro grupo: antes de un nombre piden な.
+Q Es demasiado caro para ti. | たかい です。 | Takai desu. | やすい です。 | Yasui desu. | ちいさい です。 | Chiisai desu. | Takai es «caro» y también «alto».
+= no-es | patron | tienda | No es caro | Negar una descripción
+F {} です。 | {} desu. | {}.
+X たかくない | takakunai | no es caro
+X おおきくない | ōkikunai | no es grande
+X おいしくない | oishikunai | no está rico
+X むずかしくない | muzukashikunai | no es difícil
+X よくない | yokunai | no es bueno
+T Cambia la い final por くない. いい es la rebelde: su negativo es よくない.
+Q Negativo de «yasui». | やすくない | yasukunai | やすいない | yasuinai | やすません | yasumasen | La i final cambia a kunai.
+= ropa | escena | tienda | ¿Tiene uno más grande? | Comprar ropa
+L Tú | この シャツ、きて みて も いい です か。 | Kono shatsu, kite mite mo ii desu ka. | ¿Puedo probarme esta camisa?
+L Empleada | はい、どうぞ。 | Hai, dōzo. | Sí, adelante.
+L Tú | ちょっと ちいさい です。 | Chotto chiisai desu. | Es un poco pequeña.
+L Tú | もっと おおきい の は あります か。 | Motto ōkii no wa arimasu ka. | ¿Tiene una más grande?
+L Empleada | はい。くろ と あお が あります。 | Hai. Kuro to ao ga arimasu. | Sí. Hay en negro y en azul.
+L Tú | あお を ください。 | Ao o kudasai. | Deme la azul.
+W もっと | motto | más
+W ちょっと | chotto | un poco
+W あか | aka | rojo
+W あお | ao | azul
+W くろ | kuro | negro
+W しろ | shiro | blanco
+T «おおきい の» es «uno grande»: の reemplaza al objeto para no repetirlo.
+Q Lo quieres más barato. | もっと やすい の は あります か。 | Motto yasui no wa arimasu ka. | もっと たかい の は あります か。 | Motto takai no wa arimasu ka. | やすくない です。 | Yasukunai desu. | Motto más el adjetivo, y no por el objeto.
+= hotel | escena | hotel | Llegar al hotel | Registrarte y resolver un problema
+L Recepción | いらっしゃいませ。ごよやく は？ | Irasshaimase. Go-yoyaku wa? | Bienvenido. ¿Tiene reserva?
+L Tú | はい、よやく が あります。ソル です。 | Hai, yoyaku ga arimasu. Soru desu. | Sí, tengo reserva. Soy Sol.
+L Recepción | ろっかい です。かぎ を どうぞ。 | Rokkai desu. Kagi o dōzo. | Es el sexto piso. Aquí tiene la llave.
+L Tú | すみません、エアコン が うごきません。 | Sumimasen, eakon ga ugokimasen. | Disculpe, el aire no funciona.
+L Recepción | もうしわけ ございません。すぐ いきます。 | Mōshiwake gozaimasen. Sugu ikimasu. | Lo sentimos mucho. Vamos enseguida.
+W よやく | yoyaku | reserva
+W かぎ | kagi | llave
+W へや | heya | habitación
+W あさごはん | asagohan | desayuno
+W うごきません | ugokimasen | no funciona
+W すぐ | sugu | enseguida
+T Con «〜 が うごきません» avisas de cualquier aparato averiado. «すみません» delante hace que suene amable.
+Q La televisión no funciona. | テレビ が うごきません。 | Terebi ga ugokimasen. | テレビ を みません。 | Terebi o mimasen. | テレビ が すき です。 | Terebi ga suki desu. | Ugokimasen es «no se mueve, no funciona».
+= historia-casa | historia | casa | La casa nueva de Ken | Leer descripciones
+L | ケン の いえ は あたらしい です。 | Ken no ie wa atarashii desu. | La casa de Ken es nueva.
+L | でも、とても ちいさい です。 | Demo, totemo chiisai desu. | Pero es muy pequeña.
+L | えき から とおい です。 | Eki kara tōi desu. | Está lejos de la estación.
+L | でも、たかくない です。 | Demo, takakunai desu. | Pero no es cara.
+L | そして、モチ が います。 | Soshite, Mochi ga imasu. | Y además está Mochi.
+W でも | demo | pero
+W とても | totemo | muy
+W から | kara | desde
+T でも al empezar la frase es «pero». Con でも y そして ya puedes hilar una historia.
+Q ¿Qué ventaja tiene la casa? | たかくない です。 | Takakunai desu. | えき から ちかい です。 | Eki kara chikai desu. | おおきい です。 | Ōkii desu. | Es pequeña y queda lejos, pero no es cara.
+# Contar lo que pasó | Hablar del pasado y narrar una anécdota. | Cuenta tu último fin de semana en ocho frases, con un antes y un después.
+= hice | patron | casa | Hice… | Hablar del pasado
+F きのう {}。 | Kinō {}. | Ayer {}.
+X えいが を みました | eiga o mimashita | vi una película
+X すし を たべました | sushi o tabemashita | comí sushi
+X とうきょう へ いきました | Tōkyō e ikimashita | fui a Tokio
+X ほん を かいました | hon o kaimashita | compré un libro
+X ともだち に あいました | tomodachi ni aimashita | me encontré con un amigo
+X なに も しません でした | nani mo shimasen deshita | no hice nada
+T ます pasa a ました. En negativo, ません でした. No hay verbos irregulares en esta forma.
+Q Pasado de «nomimasu». | のみました | nomimashita | のみません | nomimasen | のみたい | nomitai | Masu cambia a mashita.
+= fue | patron | restaurante | Estuvo rico | Opinar sobre algo que pasó
+F {} です。 | {} desu. | {}.
+X おいしかった | oishikatta | estaba rico
+X たのしかった | tanoshikatta | fue divertido
+X さむかった | samukatta | hacía frío
+X たかかった | takakatta | era caro
+X よかった | yokatta | qué bueno, estuvo bien
+X おもしろかった | omoshirokatta | fue interesante
+T Con los adjetivos en い, el pasado está en el adjetivo: い cambia a かった. El です no cambia.
+Q La película fue divertida. | たのしかった です | tanoshikatta desu | たのしい でした | tanoshii deshita | たのしく ました | tanoshiku mashita | El pasado va dentro del adjetivo: katta.
+= fin-de-semana | escena | cafe | ¿Qué tal el fin de semana? | Conversar sobre lo que hiciste
+L Hana | しゅうまつ は なに を しました か。 | Shūmatsu wa nani o shimashita ka. | ¿Qué hiciste el fin de semana?
+L Tú | ケンさん と きょうと へ いきました。 | Ken-san to Kyōto e ikimashita. | Fui a Kioto con Ken.
+L Hana | いい です ね！どう でした か。 | Ii desu ne! Dō deshita ka. | ¡Qué bien! ¿Qué tal?
+L Tú | とても たのしかった です。でも、さむかった です。 | Totemo tanoshikatta desu. Demo, samukatta desu. | Muy divertido. Pero hacía frío.
+L Hana | おてら を みました か。 | O-tera o mimashita ka. | ¿Vieron los templos?
+L Tú | はい、たくさん みました。 | Hai, takusan mimashita. | Sí, vimos muchos.
+W しゅうまつ | shūmatsu | fin de semana
+W どう でした か | dō deshita ka | ¿qué tal estuvo?
+W と | to | con (una persona), y
+W たくさん | takusan | mucho, muchos
+W おてら | o-tera | templo budista
+T Para que la charla siga, devuelve la pregunta: «ハナさん は？» («¿y tú, Hana?»).
+Q ¿Cómo devuelves la pregunta a Hana? | ハナさん は？ | Hana-san wa? | ハナさん です。 | Hana-san desu. | ハナさん を ください。 | Hana-san o kudasai. | El nombre con wa y tono de pregunta basta.
+= perdido | escena | estacion | Perdí mi teléfono | Explicar qué perdiste y dónde
+L Tú | すみません、けいたい を なくしました。 | Sumimasen, keitai o nakushimashita. | Disculpe, perdí mi celular.
+L Empleado | どこ で なくしました か。 | Doko de nakushimashita ka. | ¿Dónde lo perdió?
+L Tú | でんしゃ の なか です。 | Densha no naka desu. | Dentro del tren.
+L Empleado | なにいろ です か。 | Naniiro desu ka. | ¿De qué color es?
+L Tú | くろ です。ちいさい です。 | Kuro desu. Chiisai desu. | Es negro. Es pequeño.
+L Empleado | これ です か。 | Kore desu ka. | ¿Es este?
+L Tú | はい！よかった！ | Hai! Yokatta! | ¡Sí! ¡Qué alivio!
+W なくしました | nakushimashita | perdí
+W けいたい | keitai | celular
+W さいふ | saifu | cartera
+W なにいろ | naniiro | de qué color
+W わすれました | wasuremashita | olvidé
+T En las estaciones hay oficina de objetos perdidos: わすれもの. Pregunta por ella antes de darlo por perdido.
+Q Perdiste la cartera. | さいふ を なくしました。 | Saifu o nakushimashita. | さいふ を かいました。 | Saifu o kaimashita. | さいふ が あります か。 | Saifu ga arimasu ka. | Nakushimashita: perdí.
+= historia-lluvia | historia | calle | Un día de lluvia | Leer una anécdota en pasado
+L | きのう は あめ でした。 | Kinō wa ame deshita. | Ayer llovió.
+L | ハナ は かさ を わすれました。 | Hana wa kasa o wasuremashita. | Hana olvidó el paraguas.
+L | コンビニ で かさ を かいました。 | Konbini de kasa o kaimashita. | Compró un paraguas en la tienda.
+L | でも、でんしゃ に わすれました。 | Demo, densha ni wasuremashita. | Pero lo olvidó en el tren.
+L | そして、また あめ でした… | Soshite, mata ame deshita… | Y volvió a llover…
+W あめ | ame | lluvia
+W かさ | kasa | paraguas
+W また | mata | otra vez
+T で también marca el lugar donde ocurre la acción: «コンビニ で かいました», compré en la tienda.
+Q ¿Dónde quedó el paraguas nuevo? | でんしゃ | densha | コンビニ | konbini | いえ | ie | Lo compró en la tienda y lo olvidó en el tren.
+# Pedir ayuda y dar detalles | Explicar cómo te sientes, qué está pasando y pedir ayuda. | Simula una llamada: di qué te pasa, dónde estás y qué necesitas.
+= por-favor-haz | patron | calle | ¿Puede…, por favor? | Pedir que alguien haga algo
+F {} ください。 | {} kudasai. | Por favor, {}.
+X まって | matte | espere
+X みせて | misete | muéstreme
+X おしえて | oshiete | dígame, enséñeme
+X かいて | kaite | escríbalo
+X てつだって | tetsudatte | ayúdeme
+X きて | kite | venga
+X とめて | tomete | pare
+T La forma en て más ください pide una acción. Con un nombre y を pedías una cosa. Con て pides que hagan algo.
+Q Quieres que te lo escriban. | かいて ください。 | Kaite kudasai. | かきます。 | Kakimasu. | かいて も いい です か。 | Kaite mo ii desu ka. | Te kudasai pide a la otra persona que lo haga.
+= esta-pasando | patron | cafe | Estoy…-ndo | Decir qué está pasando ahora
+F いま {} います。 | Ima {} imasu. | Ahora mismo estoy {}.
+X たべて | tabete | comiendo
+X まって | matte | esperando
+X ほん を よんで | hon o yonde | leyendo un libro
+X でんわ を して | denwa o shite | hablando por teléfono
+X えき へ むかって | eki e mukatte | yendo hacia la estación
+X さがして | sagashite | buscando
+T て más います es la acción en marcha. Con algunos verbos describe un estado: «しって います», lo sé.
+Q Estás esperando a Ken. | まって います。 | Matte imasu. | まって ください。 | Matte kudasai. | まちました。 | Machimashita. | Te imasu es la acción que está ocurriendo.
+= clinica | escena | clinica | Me duele aquí | Explicar un malestar
+L Farmacéutica | どう しました か。 | Dō shimashita ka. | ¿Qué le pasa?
+L Tú | あたま が いたい です。 | Atama ga itai desu. | Me duele la cabeza.
+L Farmacéutica | ねつ は あります か。 | Netsu wa arimasu ka. | ¿Tiene fiebre?
+L Tú | はい、すこし あります。 | Hai, sukoshi arimasu. | Sí, un poco.
+L Farmacéutica | アレルギー は？ | Arerugī wa? | ¿Alergias?
+L Tú | ありません。 | Arimasen. | No tengo.
+L Farmacéutica | この くすり を いちにち さんかい のんで ください。 | Kono kusuri o ichinichi sankai nonde kudasai. | Tome esta medicina tres veces al día.
+W いたい | itai | duele
+W あたま | atama | cabeza
+W おなか | onaka | barriga
+W ねつ | netsu | fiebre
+W くすり | kusuri | medicina
+W さんかい | sankai | tres veces
+T Parte del cuerpo, が y いたい です. Si no sabes la palabra, señala: «ここ が いたい です», me duele aquí.
+Q Te duele la barriga. | おなか が いたい です。 | Onaka ga itai desu. | おなか を ください。 | Onaka o kudasai. | おなか が すき です。 | Onaka ga suki desu. | Parte del cuerpo más ga itai desu.
+= emergencia | escena | calle | ¡Ayuda! | Pedir auxilio y entender avisos
+L Tú | たすけて ください！ | Tasukete kudasai! | ¡Ayúdeme!
+L Policía | どう しました か。 | Dō shimashita ka. | ¿Qué pasó?
+L Tú | パスポート を なくしました。 | Pasupōto o nakushimashita. | Perdí mi pasaporte.
+L Policía | だいじょうぶ です。ここ に かいて ください。 | Daijōbu desu. Koko ni kaite kudasai. | Tranquilo. Escriba aquí.
+L Tú | えいご が わかる ひと は います か。 | Eigo ga wakaru hito wa imasu ka. | ¿Hay alguien que entienda inglés?
+W たすけて | tasukete | auxilio, ayúdame
+W けいさつ | keisatsu | policía (teléfono 110)
+W きゅうきゅうしゃ | kyūkyūsha | ambulancia (teléfono 119)
+W じしん | jishin | terremoto
+W あぶない | abunai | peligro, cuidado
+W だいじょうぶ | daijōbu | está bien, no pasa nada
+T En Japón, el 110 es la policía y el 119 la ambulancia y los bomberos. Apréndelos como dos palabras más.
+Q Alguien grita «Abunai!». ¿Qué haces? | Te apartas: hay peligro. | abunai | Le das las gracias. | arigatō | Te sientas. | suwatte | Abunai avisa de un peligro inmediato.
+= historia-perdidos | historia | calle | Mochi no está | Leer una historia con acciones en marcha
+L | ハナ は モチ を さがして います。 | Hana wa Mochi o sagashite imasu. | Hana está buscando a Mochi.
+L | へや に いません。 | Heya ni imasen. | No está en la habitación.
+L | ケン に でんわ を しました。 | Ken ni denwa o shimashita. | Llamó por teléfono a Ken.
+L | 「モチ は いま、わたし の すし を たべて います！」 | "Mochi wa ima, watashi no sushi o tabete imasu!" | «¡Mochi se está comiendo mi sushi!»
+L | 「よかった！」と ハナ は いいました。 | "Yokatta!" to Hana wa iimashita. | «¡Qué alivio!», dijo Hana.
+W さがします | sagashimasu | buscar
+W いいました | iimashita | dijo
+W でんわ | denwa | teléfono
+T と cierra lo que alguien dice, como unas comillas habladas: «…» と いいました.
+Q ¿Qué está haciendo Mochi? | すし を たべて います。 | Sushi o tabete imasu. | ねて います。 | Nete imasu. | あそんで います。 | Asonde imasu. | Tabete imasu: está comiendo.
+# Opinar y conectar ideas | Dar razones, hacer planes y entender el habla informal del manga. | Mantén una conversación de cinco minutos sobre tus planes y explica por qué.
+= creo-que | patron | cafe | Creo que… | Dar tu opinión
+F {} と おもいます。 | {} to omoimasu. | Creo que {}.
+X いい | ii | está bien
+X おもしろい | omoshiroi | es interesante
+X むずかしい | muzukashii | es difícil
+X あした は あめ だ | ashita wa ame da | mañana lloverá
+X ケンさん は くる | Ken-san wa kuru | Ken viene
+X そう だ | sō da | es así
+T Antes de と おもいます se usa la forma corta: だ en vez de です, くる en vez de きます.
+Q Crees que es interesante. | おもしろい と おもいます。 | Omoshiroi to omoimasu. | おもしろい を おもいます。 | Omoshiroi o omoimasu. | おもしろい です か。 | Omoshiroi desu ka. | To encierra lo que piensas.
+= porque | patron | casa | Porque… | Explicar una razón
+F {} から、いきません。 | {} kara, ikimasen. | No voy porque {}.
+X いそがしい です | isogashii desu | tengo trabajo, ando ocupado
+X たかい です | takai desu | es caro
+X あめ です | ame desu | llueve
+X つかれました | tsukaremashita | me cansé
+X おかね が ありません | okane ga arimasen | no tengo dinero
+X あした しごと が あります | ashita shigoto ga arimasu | mañana trabajo
+T La razón va primero, luego から, y al final el resultado. Es el orden contrario al español.
+Q «Como llueve, no voy». | あめ です から、いきません。 | Ame desu kara, ikimasen. | いきません から、あめ です。 | Ikimasen kara, ame desu. | あめ から いきます。 | Ame kara ikimasu. | Primero la razón con kara y después el resultado.
+= planes | escena | cafe | Planes para mañana | Quedar con alguien
+L Ken | あした ひま です か。 | Ashita hima desu ka. | ¿Mañana estás libre?
+L Tú | ごぜん は いそがしい です。ごご は だいじょうぶ です。 | Gozen wa isogashii desu. Gogo wa daijōbu desu. | En la mañana tengo cosas. En la tarde puedo.
+L Ken | まんが の みせ へ いきません か。 | Manga no mise e ikimasen ka. | ¿Vamos a una tienda de manga?
+L Tú | いきたい です！なんじ に あいましょう か。 | Ikitai desu! Nanji ni aimashō ka. | ¡Quiero ir! ¿A qué hora nos vemos?
+L Ken | さんじ に えき の まえ で。 | Sanji ni eki no mae de. | A las tres delante de la estación.
+L Tú | わかりました。たのしみ です！ | Wakarimashita. Tanoshimi desu! | De acuerdo. ¡Qué ganas!
+W ひま | hima | libre, sin nada que hacer
+W いそがしい | isogashii | ocupado
+W みせ | mise | tienda
+W まえ | mae | delante, antes
+W たのしみ | tanoshimi | algo que esperas con ilusión
+W あいましょう | aimashō | veámonos
+T 〜ましょう propone: «hagámoslo». Con か al final lo consultas: «¿lo hacemos?».
+Q ¿A qué hora quedan? | さんじ | sanji | ごぜん | gozen | えき | eki | Sanji ni eki no mae de: a las tres frente a la estación.
+= informal | escena | escuela | Así hablan en el manga | Entender el habla entre amigos
+L Hana | おはよう、ケン！ | Ohayō, Ken! | ¡Buenas, Ken!
+L Ken | おう。なに してる の？ | Ō. Nani shiteru no? | Ey. ¿Qué haces?
+L Hana | まんが よんでる。ケン も よむ？ | Manga yonderu. Ken mo yomu? | Leo manga. ¿Tú también lees?
+L Ken | うん、よむ！ | Un, yomu! | ¡Sí, leo!
+L Hana | これ、すごく おもしろい よ。 | Kore, sugoku omoshiroi yo. | Esto es buenísimo.
+L Ken | まじ？かして！ | Maji? Kashite! | ¿En serio? ¡Préstamelo!
+W うん | un | sí (informal)
+W ううん | uun | no (informal)
+W すごい | sugoi | increíble
+W まじ？ | maji? | ¿en serio?
+W かして | kashite | préstame
+W やった！ | yatta! | ¡lo logré!, ¡bien!
+T Entre amigos se cae です y desaparecen は y を. Tú puedes seguir con です y ます: con desconocidos es lo correcto.
+Q En un manga lees «なに してる の？». | ¿Qué haces? | nani shiteru no | ¿Dónde estás? | doko | ¿Quién eres? | dare | Es la versión corta de «Nani o shite imasu ka».
+= historia-viaje | historia | aeropuerto | La carta de Hana | Leer un texto completo
+L | ソルさん、にほん へ ようこそ！ | Soru-san, Nihon e yōkoso! | ¡Sol, te damos la bienvenida a Japón!
+L | くうこう から でんしゃ で きて ください。 | Kūkō kara densha de kite kudasai. | Ven en tren desde el aeropuerto.
+L | えき の まえ で まって います。 | Eki no mae de matte imasu. | Te espero delante de la estación.
+L | おいしい ラーメン を たべましょう。 | Oishii rāmen o tabemashō. | Comamos un ramen rico.
+L | モチ も まって います から、はやく きて ね！ | Mochi mo matte imasu kara, hayaku kite ne! | Mochi también te espera, ¡así que ven pronto!
+W ようこそ | yōkoso | bienvenido, bienvenida
+W はやく | hayaku | rápido, pronto
+W くうこう | kūkō | aeropuerto
+T Ya lees una carta entera: destino con へ, medio con で, lugar con で, razón con から. Todo lo que practicaste está aquí.
+Q ¿Dónde espera Hana? | えき の まえ | eki no mae | くうこう | kūkō | いえ | ie | Eki no mae de matte imasu.
+# Dar, recibir y hacer favores | Hablar de regalos y de lo que alguien hace por ti. | Cuenta en voz alta tres favores que te hicieron esta semana y da las gracias por cada uno.
+= regalo | escena | casa | Un regalo para ti | Dar y recibir un regalo con educación
+L Hana | これ、どうぞ。プレゼント です。 | Kore, dōzo. Purezento desu. | Toma, es un regalo.
+L Tú | えっ、私 に？ ありがとう ございます！ | E, watashi ni? Arigatō gozaimasu! | ¿Eh, para mí? ¡Muchas gracias!
+L Hana | たいした もの じゃ ない です が。 | Taishita mono ja nai desu ga. | No es gran cosa.
+L Tú | 開けて も いい です か。 | Akete mo ii desu ka. | ¿Puedo abrirlo?
+L Hana | もちろん。気に入る と いい です。 | Mochiron. Ki ni iru to ii desu. | Claro. Espero que te guste.
+L Tú | わあ、すてき です ね。大切 に します。 | Wā, suteki desu ne. Taisetsu ni shimasu. | ¡Qué bonito! Lo cuidaré mucho.
+W プレゼント | purezento | regalo
+W お土産 | o-miyage | recuerdo de viaje
+W 誕生日 | tanjōbi | cumpleaños
+W 大切 | taisetsu | importante, valioso
+T Desde aquí verás algunos kanji de tus tarjetas dentro de las frases. Si no reconoces uno, la pronunciación te ayuda.
+Q Te dan un regalo envuelto. ¿Qué dices antes de abrirlo? | 開けて も いい です か。 | Akete mo ii desu ka. | 閉めて も いい です か。 | Shimete mo ii desu ka. | もう 食べました か。 | Mō tabemashita ka. | Akete viene de abrir. Pedir permiso antes de abrirlo es un gesto de cortesía.
+= me-dio | patron | casa | Me dio… | Decir qué te regaló alguien
+F 友達 が {} を くれました。 | Tomodachi ga {} o kuremashita. | Mi amigo me dio {}.
+X 花 | hana | flores
+X お菓子 | o-kashi | dulces
+X 本 | hon | un libro
+X 時計 | tokei | un reloj
+X 手紙 | tegami | una carta
+X チケット | chiketto | una entrada
+T くれる es «dar» cuando el que recibe eres tú o alguien tuyo. Si tú das a otra persona, usa あげる.
+Q Tú le diste flores a Hana. ¿Cómo lo dices? | ハナさん に 花 を あげました。 | Hana-san ni hana o agemashita. | ハナさん が 花 を くれました。 | Hana-san ga hana o kuremashita. | ハナさん に 花 を もらいました。 | Hana-san ni hana o moraimashita. | Ageru va hacia otros. Kureru viene hacia ti y morau es recibir.
+= hizo-por-mi | patron | calle | Me hizo el favor de… | Agradecer lo que alguien hizo por ti
+F 駅員さん が {} くれました。 | Ekiin-san ga {} kuremashita. | El empleado de la estación {}.
+X 道 を 教えて | michi o oshiete | me explicó el camino
+X 荷物 を 持って | nimotsu o motte | me llevó el equipaje
+X 地図 を かいて | chizu o kaite | me dibujó un mapa
+X 一緒 に 来て | issho ni kite | vino conmigo
+X 写真 を 撮って | shashin o totte | me tomó una foto
+X 助けて | tasukete | me ayudó
+T Verbo en forma て más くれる: alguien lo hizo por ti. Decirlo así ya expresa gratitud.
+Q ¿Cuál frase dice que alguien te hizo un favor? | 助けて くれました。 | Tasukete kuremashita. | 助けました。 | Tasukemashita. | 助けて ください。 | Tasukete kudasai. | La segunda solo dice que alguien ayudó y la tercera pide ayuda.
+= pedir-favor | escena | escuela | ¿Me harías un favor? | Pedir algo delicado sin sonar brusco
+L Tú | ケンさん、今、ちょっと いい です か。 | Ken-san, ima, chotto ii desu ka. | Ken, ¿tienes un momento?
+L Ken | うん、どう した の？ | Un, dō shita no? | Sí, ¿qué pasa?
+L Tú | この 漢字 を 教えて もらえません か。 | Kono kanji o oshiete moraemasen ka. | ¿Me podrías explicar este kanji?
+L Ken | いい よ。これ は「もり」。木 が 三つ ある から、もり。 | Ii yo. Kore wa «mori». Ki ga mittsu aru kara, mori. | Claro. Este es «bosque». Tiene tres árboles, por eso es bosque.
+L Tú | なるほど！ 助かりました。 | Naruhodo! Tasukarimashita. | ¡Ya entiendo! Me salvaste.
+L Ken | また いつでも 聞いて。 | Mata itsudemo kiite. | Pregunta cuando quieras.
+W 漢字 | kanji | caracteres chinos
+W 教える | oshieru | enseñar, explicar
+W なるほど | naruhodo | ya veo, claro
+W いつでも | itsudemo | cuando sea
+T 〜て もらえません か es más suave que 〜て ください: pregunta si podrías recibir el favor.
+Q ¿Cuál suena más amable con alguien que casi no conoces? | 教えて もらえません か。 | Oshiete moraemasen ka. | 教えて。 | Oshiete. | 教えなさい。 | Oshienasai. | La forma corta es para amigos. La que termina en nasai suena a orden de padres o maestros.
+= historia-grulla | historia | casa | La grulla agradecida | Leer un cuento sobre un favor devuelto
+L | 昔、おじいさん が 雪 の 中 で 鶴 を 助けました。 | Mukashi, ojiisan ga yuki no naka de tsuru o tasukemashita. | Hace mucho, un anciano salvó a una grulla en la nieve.
+L | その 夜、女 の 人 が 家 に 来ました。 | Sono yoru, onna no hito ga ie ni kimashita. | Esa noche, una mujer llegó a la casa.
+L | 女 の 人 は きれい な 布 を 作って くれました。 | Onna no hito wa kirei na nuno o tsukutte kuremashita. | La mujer les hizo una tela preciosa.
+L | 「部屋 を 見ない で ください。」 | «Heya o minai de kudasai.» | «Por favor, no miren en el cuarto.»
+L | でも、おじいさん は 見て しまいました。 | Demo, ojiisan wa mite shimaimashita. | Pero el anciano miró.
+L | 部屋 の 中 に は、鶴 が いました。 | Heya no naka ni wa, tsuru ga imashita. | Dentro del cuarto había una grulla.
+W 昔 | mukashi | hace mucho tiempo
+W 雪 | yuki | nieve
+W 鶴 | tsuru | grulla
+W 布 | nuno | tela
+T Los cuentos japoneses suelen empezar con 昔, como nuestro «había una vez». Este es muy conocido y aquí va resumido con frases propias.
+Q ¿Por qué la mujer hizo la tela? | おじいさん が 鶴 を 助けた から。 | Ojiisan ga tsuru o tasuketa kara. | お金 が 好き だから。 | O-kane ga suki da kara. | 雪 が 好き だから。 | Yuki ga suki da kara. | Ella era la grulla y devolvía el favor.
+# Experiencias y consejos | Contar lo que has vivido y aconsejar. | Cuenta cinco cosas que has hecho en tu vida y da un consejo sobre cada una.
+= alguna-vez | patron | cafe | He…, alguna vez | Contar experiencias
+F {} こと が あります。 | {} koto ga arimasu. | He {} alguna vez.
+X 日本 に 行った | Nihon ni itta | ido a Japón
+X 納豆 を 食べた | nattō o tabeta | comido nattō
+X 富士山 を 見た | Fujisan o mita | visto el monte Fuji
+X 温泉 に 入った | onsen ni haitta | entrado en aguas termales
+X 着物 を 着た | kimono o kita | usado kimono
+X 日本 の 映画 を 見た | Nihon no eiga o mita | visto una película japonesa
+T El verbo va en pasado corto: 行った, 食べた, 見た. Para «nunca he…», cambia あります por ありません.
+Q ¿Cómo dices que nunca has comido nattō? | 納豆 を 食べた こと が ありません。 | Nattō o tabeta koto ga arimasen. | 納豆 を 食べません。 | Nattō o tabemasen. | 納豆 を 食べました。 | Nattō o tabemashita. | «No como nattō» habla de costumbre. Con koto ga arimasen hablas de experiencia.
+= mejor-que | patron | calle | Es mejor que… | Dar un consejo
+F {} ほう が いい です よ。 | {} hō ga ii desu yo. | Es mejor {}.
+X 早く 行った | hayaku itta | ir temprano
+X 傘 を 持って いった | kasa o motte itta | llevar un paraguas
+X 少し 休んだ | sukoshi yasunda | descansar un poco
+X 予約 した | yoyaku shita | reservar
+X 水 を 飲んだ | mizu o nonda | beber agua
+X 行かない | ikanai | no ir
+T Consejo positivo: verbo en pasado corto. Consejo negativo: forma en ない, como 行かない ほう が いい.
+Q Va a llover. ¿Qué le aconsejas a tu amiga? | 傘 を 持って いった ほう が いい です よ。 | Kasa o motte itta hō ga ii desu yo. | 傘 を 持った こと が あります。 | Kasa o motta koto ga arimasu. | 傘 が すき です。 | Kasa ga suki desu. | Hō ga ii significa que esa opción es la mejor.
+= onsen | escena | hotel | En las aguas termales | Entender las reglas de un onsen
+L Tú | 温泉 は 初めて なん です。 | Onsen wa hajimete nan desu. | Es mi primera vez en un onsen.
+L Hana | じゃあ、入る 前 に 体 を 洗って ください ね。 | Jā, hairu mae ni karada o aratte kudasai ne. | Entonces lávate el cuerpo antes de entrar.
+L Tú | タオル は お湯 に 入れて も いい です か。 | Taoru wa o-yu ni irete mo ii desu ka. | ¿Puedo meter la toalla en el agua?
+L Hana | いいえ、入れない ほう が いい です。 | Iie, irenai hō ga ii desu. | No, es mejor no meterla.
+L Tú | わかりました。熱い です か。 | Wakarimashita. Atsui desu ka. | Entendido. ¿Está caliente?
+L Hana | 熱い けど、気持ち いい です よ。 | Atsui kedo, kimochi ii desu yo. | Está caliente, pero es muy agradable.
+W 初めて | hajimete | primera vez
+W 体 | karada | cuerpo
+W 洗う | arau | lavar
+W 気持ち いい | kimochi ii | agradable, que da gusto
+T 〜前 に significa «antes de». El verbo delante queda en su forma de diccionario: 入る 前 に.
+Q ¿Qué se hace antes de entrar al agua? | 体 を 洗います。 | Karada o araimasu. | タオル を 入れます。 | Taoru o iremasu. | 写真 を 撮ります。 | Shashin o torimasu. | Uno se lava primero. La toalla no toca el agua y no se toman fotos.
+= entre-otras | patron | casa | Cosas como… | Contar varias actividades sin orden
+F 休み の 日 は {} します。 | Yasumi no hi wa {} shimasu. | En mi día libre hago cosas como {}.
+X 本 を 読んだり、寝たり | hon o yondari, netari | leer y dormir
+X 走ったり、泳いだり | hashittari, oyoidari | correr y nadar
+X 料理 したり、掃除 したり | ryōri shitari, sōji shitari | cocinar y limpiar
+X 友達 と 話したり、飲んだり | tomodachi to hanashitari, nondari | hablar y beber con amigos
+X ゲーム を したり、漫画 を 読んだり | gēmu o shitari, manga o yondari | jugar y leer manga
+T Pasado corto más り en cada verbo, y する al final. Da ejemplos, no una lista completa.
+Q ¿Qué frase da ejemplos de lo que haces? | 本 を 読んだり、寝たり します。 | Hon o yondari, netari shimasu. | 本 を 読んで、寝ました。 | Hon o yonde, nemashita. | 本 を 読みません。 | Hon o yomimasen. | La segunda cuenta dos acciones en orden: leí y luego dormí.
+= historia-consejo | historia | cafe | El consejo de la abuela | Leer consejos dentro de una historia
+L | ケン は 新しい 仕事 の こと で 悩んで いました。 | Ken wa atarashii shigoto no koto de nayande imashita. | Ken estaba preocupado por su nuevo trabajo.
+L | 「会社 を やめた ほう が いい かな。」 | «Kaisha o yameta hō ga ii ka na.» | «¿Será mejor dejar la empresa?»
+L | おばあさん は お茶 を 出して くれました。 | Obāsan wa o-cha o dashite kuremashita. | La abuela le sirvió té.
+L | 「石 の 上 に も 三年。私 も やめたい と 思った こと が ある よ。」 | «Ishi no ue ni mo san-nen. Watashi mo yametai to omotta koto ga aru yo.» | «Hasta la piedra se calienta en tres años. Yo también quise dejarlo alguna vez.»
+L | ケン は もう 少し がんばる こと に しました。 | Ken wa mō sukoshi ganbaru koto ni shimashita. | Ken decidió esforzarse un poco más.
+W 仕事 | shigoto | trabajo
+W 悩む | nayamu | preocuparse, dudar
+W やめる | yameru | dejar, renunciar
+W がんばる | ganbaru | esforzarse
+T 石 の 上 に も 三年 es un refrán: con paciencia, hasta una piedra fría se calienta. こと に する significa «decidir».
+Q ¿Qué decidió Ken? | もう 少し がんばる。 | Mō sukoshi ganbaru. | 会社 を やめる。 | Kaisha o yameru. | お茶 を 買う。 | O-cha o kau. | Koto ni shimashita marca su decisión: seguir un poco más.
+# Si pasa esto… | Poner condiciones, hacer hipótesis y reaccionar a cambios. | Planea un día con tres «si…»: si llueve, si te pierdes y si te sobra dinero.
+= si-tara | patron | calle | Si… | Decir qué harás si algo pasa
+F {}、家 に います。 | {}, ie ni imasu. | {}, me quedo en casa.
+X 雨 が 降ったら | Ame ga futtara | Si llueve
+X 寒かったら | Samukattara | Si hace frío
+X 休み だったら | Yasumi dattara | Si es día libre
+X お金 が なかったら | O-kane ga nakattara | Si no hay dinero
+X 疲れて いたら | Tsukarete itara | Si tengo cansancio
+X 熱 が あったら | Netsu ga attara | Si tengo fiebre
+T Pasado corto más ら: 降った se vuelve 降ったら. También sirve para «cuando»: 着いたら、電話 します, «cuando llegue, llamo».
+Q ¿Cómo dices «si llueve»? | 雨 が 降ったら | ame ga futtara | 雨 が 降った | ame ga futta | 雨 が 降って | ame ga futte | Sin ra es solo pasado: llovió.
+= si-pulsas | patron | estacion | Al hacer esto… | Entender resultados que siempre ocurren
+F {} と、駅 が あります。 | {} to, eki ga arimasu. | {}, está la estación.
+X まっすぐ 行く | Massugu iku | Si sigues recto
+X 右 に 曲がる | Migi ni magaru | Si doblas a la derecha
+X 橋 を 渡る | Hashi o wataru | Si cruzas el puente
+X 公園 を 出る | Kōen o deru | Al salir del parque
+X 信号 を 過ぎる | Shingō o sugiru | Al pasar el semáforo
+T と indica un resultado seguro. Por eso aparece en direcciones y máquinas: ボタン を 押す と、水 が 出ます.
+Q ¿Cuál explica cómo funciona una máquina? | ボタン を 押す と、お茶 が 出ます。 | Botan o osu to, o-cha ga demasu. | ボタン を 押したい です。 | Botan o oshitai desu. | ボタン を 押しました。 | Botan o oshimashita. | Con to, cada vez que pulsas sale el té.
+= tren-parado | escena | estacion | El tren no sale | Cambiar de plan cuando hay retrasos
+L Tú | すみません、電車 は まだ 来ません か。 | Sumimasen, densha wa mada kimasen ka. | Disculpe, ¿todavía no viene el tren?
+L Empleado | 事故 で 遅れて います。一時間 ぐらい かかります。 | Jiko de okurete imasu. Ichi-jikan gurai kakarimasu. | Va con retraso por un accidente. Tardará cerca de una hora.
+L Tú | 空港 に 行きたい ん です。どう すれば いい です か。 | Kūkō ni ikitai n desu. Dō sureba ii desu ka. | Quiero ir al aeropuerto. ¿Qué debo hacer?
+L Empleado | 急ぐ なら、バス の ほう が 早い です よ。 | Isogu nara, basu no hō ga hayai desu yo. | Si tiene prisa, el autobús es más rápido.
+L Tú | 間に合います か。 | Ma ni aimasu ka. | ¿Llegaré a tiempo?
+L Empleado | 今 乗れば、大丈夫 です。 | Ima noreba, daijōbu desu. | Si sube ahora, no hay problema.
+W 事故 | jiko | accidente
+W 遅れる | okureru | retrasarse
+W 急ぐ | isogu | tener prisa
+W 間に合う | ma ni au | llegar a tiempo
+T どう すれば いい です か es una frase salvavidas: «¿qué debo hacer?». Sirve en cualquier problema.
+Q Algo salió mal y no sabes qué hacer. ¿Qué preguntas? | どう すれば いい です か。 | Dō sureba ii desu ka. | いくら です か。 | Ikura desu ka. | だれ です か。 | Dare desu ka. | Literalmente: «¿cómo, si lo hago, estará bien?».
+= aunque | patron | calle | Aunque… | Decir que algo no cambia tu decisión
+F {}、行きます。 | {}, ikimasu. | {}, voy.
+X 雨 が 降って も | Ame ga futte mo | Aunque llueva
+X 遠くて も | Tōkute mo | Aunque esté lejos
+X 高くて も | Takakute mo | Aunque sea caro
+X 忙しくて も | Isogashikute mo | Aunque esté ocupado
+X 一人 でも | Hitori demo | Aunque sea solo
+T Forma て más も. Con sustantivos es でも: 子供 でも わかります, «hasta un niño lo entiende».
+Q ¿Qué frase dice que irás pase lo que pase? | 雨 が 降って も、行きます。 | Ame ga futte mo, ikimasu. | 雨 が 降ったら、行きません。 | Ame ga futtara, ikimasen. | 雨 だから、行きません。 | Ame da kara, ikimasen. | Temo significa que la lluvia no cambia el plan.
+= historia-loteria | historia | casa | Si gano la lotería | Leer una hipótesis con final inesperado
+L | ハナ は 宝くじ を 一枚 買いました。 | Hana wa takarakuji o ichi-mai kaimashita. | Hana compró un billete de lotería.
+L | 「一億円 当たったら、何 を する？」と ケン が 聞きました。 | «Ichi-oku en atattara, nani o suru?» to Ken ga kikimashita. | «Si ganas cien millones de yenes, ¿qué harás?», preguntó Ken.
+L | 「猫 の ホテル を 作る！」 | «Neko no hoteru o tsukuru!» | «¡Hago un hotel para gatos!»
+L | 次 の 日、番号 を 見る と、三百円 当たって いました。 | Tsugi no hi, bangō o miru to, san-byaku en atatte imashita. | Al día siguiente miró los números: había ganado trescientos yenes.
+L | ハナ は モチ に 魚 を 買って あげました。 | Hana wa Mochi ni sakana o katte agemashita. | Hana le compró un pescado a Mochi.
+L | 「小さい けど、ここ が 猫 の ホテル です。」 | «Chiisai kedo, koko ga neko no hoteru desu.» | «Es pequeño, pero este es el hotel para gatos.»
+W 宝くじ | takarakuji | lotería
+W 当たる | ataru | acertar, tocar un premio
+W 番号 | bangō | número
+W 次 の 日 | tsugi no hi | el día siguiente
+T 億 son cien millones. En japonés se cuenta de diez mil en diez mil: 万 y luego 億.
+Q ¿Cuánto ganó Hana? | 三百円 | san-byaku en | 一億円 | ichi-oku en | 三万円 | san-man en | San-byaku son trescientos. Le alcanzó para un pescado.
+# Reglas y obligaciones | Decir qué hay que hacer, qué no hace falta y qué está prohibido. | Explica las reglas de tu casa a una visita con seis frases.
+= tengo-que | patron | casa | Tengo que… | Expresar una obligación
+F {} なければ なりません。 | {}nakereba narimasen. | Tengo que {}.
+X 薬 を 飲ま | Kusuri o noma | tomar la medicina
+X 早く 起き | Hayaku oki | levantarme temprano
+X お金 を 払わ | O-kane o harawa | pagar
+X パスポート を 見せ | Pasupōto o mise | mostrar el pasaporte
+X 切符 を 買わ | Kippu o kawa | comprar el boleto
+X もう 帰ら | Mō kaera | irme ya
+T Parte de la forma en ない: 飲まない pasa a 飲まなければ なりません. Al hablar se acorta a 飲まなきゃ.
+Q Un amigo dice «Kaeranakya!». ¿Qué quiere decir? | もう 帰らなければ なりません。 | Mō kaeranakereba narimasen. | 帰りたくない です。 | Kaeritakunai desu. | もう 帰りました。 | Mō kaerimashita. | Nakya es la forma corta de nakereba narimasen: tiene que irse.
+= no-hace-falta | patron | tienda | No hace falta… | Decir que algo no es necesario
+F {} なくて も いい です。 | {}nakute mo ii desu. | No hace falta {}.
+X 急が | Isoga | darse prisa
+X 予約 し | Yoyaku shi | reservar
+X 靴 を 脱が | Kutsu o nuga | quitarse los zapatos
+X 全部 食べ | Zenbu tabe | comérselo todo
+X 心配 し | Shinpai shi | preocuparse
+X 袋 に 入れ | Fukuro ni ire | meterlo en una bolsa
+T Es lo contrario de なければ なりません. Literalmente: «aunque no lo hagas, está bien».
+Q La dependienta dice «Yoyaku shinakute mo ii desu». ¿Qué significa? | 予約 は いりません。 | Yoyaku wa irimasen. | 予約 して ください。 | Yoyaku shite kudasai. | 予約 が できません。 | Yoyaku ga dekimasen. | Irimasen es «no se necesita». Puedes ir sin reserva.
+= prohibido | patron | tren | No se puede… | Entender y explicar prohibiciones
+F ここ で {} は いけません。 | Koko de {} wa ikemasen. | Aquí no se puede {}.
+X 写真 を 撮って | shashin o totte | tomar fotos
+X たばこ を 吸って | tabako o sutte | fumar
+X 電話 を して | denwa o shite | hablar por teléfono
+X 食べて | tabete | comer
+X 走って | hashitte | correr
+X 泳いで | oyoide | nadar
+T 〜て は いけません es una prohibición clara. Hablando se convierte en 〜ちゃ だめ: 食べちゃ だめ!
+Q En un templo ves 撮影禁止. ¿Qué regla es? | 写真 を 撮って は いけません。 | Shashin o totte wa ikemasen. | 写真 を 撮って ください。 | Shashin o totte kudasai. | 写真 を 撮って も いい です。 | Shashin o totte mo ii desu. | 禁止 (kinshi) siempre indica prohibición.
+= basura | escena | casa | El día de la basura | Entender las reglas de un edificio
+L Vecina | あのう、すみません。今日 は 燃える ごみ の 日 です よ。 | Anō, sumimasen. Kyō wa moeru gomi no hi desu yo. | Eh, disculpe. Hoy toca la basura que se quema.
+L Tú | えっ、ペットボトル は だめ です か。 | E, pettobotoru wa dame desu ka. | ¿Eh? ¿Las botellas de plástico no valen?
+L Vecina | はい、分けなければ なりません。ペットボトル は 水曜日 です。 | Hai, wakenakereba narimasen. Pettobotoru wa suiyōbi desu. | No, hay que separar. Las botellas son los miércoles.
+L Tú | すみません、知りません でした。 | Sumimasen, shirimasen deshita. | Perdón, no lo sabía.
+L Vecina | 大丈夫 です よ。最初 は みんな 間違えます から。 | Daijōbu desu yo. Saisho wa minna machigaemasu kara. | No pasa nada. Al principio todos se equivocan.
+L Tú | 教えて くださって、ありがとう ございます。 | Oshiete kudasatte, arigatō gozaimasu. | Gracias por explicármelo.
+W ごみ | gomi | basura
+W 燃える | moeru | arder, quemarse
+W 分ける | wakeru | separar, dividir
+W 間違える | machigaeru | equivocarse
+T Ojo con はい tras una pregunta negativa: confirma la frase. «だめ です か。はい» quiere decir «sí, no se puede».
+Q Rompiste una regla sin querer. ¿Qué dices? | すみません、知りません でした。 | Sumimasen, shirimasen deshita. | はい、知って います。 | Hai, shitte imasu. | もう 一度、言いません。 | Mō ichido, iimasen. | Reconocer que no lo sabías y disculparte resuelve casi todo.
+= historia-biblioteca | historia | escuela | La biblioteca silenciosa | Leer un texto con muchas reglas
+L | この 図書館 に は、ルール が 三つ あります。 | Kono toshokan ni wa, rūru ga mittsu arimasu. | Esta biblioteca tiene tres reglas.
+L | 一つ目、大きい 声 で 話して は いけません。 | Hitotsu-me, ōkii koe de hanashite wa ikemasen. | La primera: no se puede hablar en voz alta.
+L | 二つ目、本 は 二週間 で 返さなければ なりません。 | Futatsu-me, hon wa ni-shūkan de kaesanakereba narimasen. | La segunda: hay que devolver los libros en dos semanas.
+L | 三つ目、猫 を 起こして は いけません。 | Mittsu-me, neko o okoshite wa ikemasen. | La tercera: no se puede despertar al gato.
+L | 猫？ 私 は 後ろ を 見ました。 | Neko? Watashi wa ushiro o mimashita. | ¿El gato? Miré hacia atrás.
+L | 一番 大きい 椅子 で、モチ が 寝て いました。 | Ichiban ōkii isu de, Mochi ga nete imashita. | En la silla más grande dormía Mochi.
+W 図書館 | toshokan | biblioteca
+W 声 | koe | voz
+W 返す | kaesu | devolver
+W 起こす | okosu | despertar a alguien
+T 一つ目, 二つ目, 三つ目: el sufijo 目 convierte la cantidad en orden: primero, segundo, tercero.
+Q ¿Cuándo hay que devolver los libros? | 二週間 で | ni-shūkan de | 三週間 で | san-shūkan de | 二日 で | futsuka de | Ni-shūkan son dos semanas. Futsuka son dos días.
+# Capacidad y cambio | Decir qué puedes hacer y cómo cambian las cosas. | Cuenta cinco cosas que ahora puedes hacer en japonés y antes no podías.
+= puedo | patron | cafe | Puedo… | Hablar de lo que sabes o puedes hacer
+F {}。 | {}. | Puedo {}.
+X 漢字 が 少し 読めます | Kanji ga sukoshi yomemasu | leer algunos kanji
+X 日本語 が 話せます | Nihongo ga hanasemasu | hablar japonés
+X 辛い もの が 食べられます | Karai mono ga taberaremasu | comer picante
+X 一人 で 行けます | Hitori de ikemasu | ir sin compañía
+X カード で 払えます | Kādo de haraemasu | pagar con tarjeta
+X 明日 来られます | Ashita koraremasu | venir mañana
+T 話す pasa a 話せる, 読む a 読める, 食べる a 食べられる. Lo que puedes hacer suele ir con が en vez de を.
+Q ¿Cómo preguntas si puedes pagar con tarjeta? | カード で 払えます か。 | Kādo de haraemasu ka. | カード を 払います か。 | Kādo o haraimasu ka. | カード が すき です か。 | Kādo ga suki desu ka. | Haraemasu es la forma de «poder pagar».
+= se-puso | patron | calle | Se puso… | Describir un cambio
+F {} なりました。 | {} narimashita. | {}.
+X 寒く | Samuku | Empezó a hacer frío
+X 暗く | Kuraku | Oscureció
+X 日本語 が 上手 に | Nihongo ga jōzu ni | Mejoró su japonés
+X 元気 に | Genki ni | Se recuperó
+X 春 に | Haru ni | Llegó la primavera
+X 友達 に | Tomodachi ni | Nos hicimos amigos
+T Adjetivos en い: 寒い pasa a 寒く なる. Los demás adjetivos y los sustantivos llevan に: 元気 に なる.
+Q ¿Cómo dices que algo se encareció? | 高く なりました。 | Takaku narimashita. | 高い でした。 | Takai deshita. | 高い に なりました。 | Takai ni narimashita. | Takai cambia su i final por ku antes de naru.
+= ya-puedo | patron | escuela | Ahora ya… | Contar un progreso o un hábito nuevo
+F {} ように なりました。 | {} yō ni narimashita. | Ahora ya {}.
+X 一人 で 注文 できる | Hitori de chūmon dekiru | puedo pedir por mi cuenta
+X ニュース が わかる | Nyūsu ga wakaru | entiendo las noticias
+X 早く 起きる | Hayaku okiru | me levanto temprano
+X 漫画 が 読める | Manga ga yomeru | puedo leer manga
+X 毎日 走る | Mainichi hashiru | corro todos los días
+T ように なる marca el paso de «antes no» a «ahora sí». Va muy bien con verbos de poder.
+Q Antes no entendías manga y ahora sí. ¿Qué dices? | 漫画 が 読める ように なりました。 | Manga ga yomeru yō ni narimashita. | 漫画 を 読んで ください。 | Manga o yonde kudasai. | 漫画 が 読めません。 | Manga ga yomemasen. | Yō ni narimashita resalta el cambio logrado.
+= entrevista | escena | cafe | Una charla de trabajo | Hablar de tus habilidades
+L Jefa | 日本語 は どのくらい できます か。 | Nihongo wa dono kurai dekimasu ka. | ¿Cuánto japonés sabe?
+L Tú | 日常会話 なら できます。漢字 は まだ 勉強中 です。 | Nichijō kaiwa nara dekimasu. Kanji wa mada benkyō-chū desu. | Conversación diaria, sí. Los kanji aún los estudio.
+L Jefa | どうして 日本語 を 始めた ん です か。 | Dōshite Nihongo o hajimeta n desu ka. | ¿Por qué empezó con el japonés?
+L Tú | 漫画 を 日本語 で 読みたかった から です。 | Manga o Nihongo de yomitakatta kara desu. | Porque quería leer manga en japonés.
+L Jefa | いい です ね。ほか に 何 が できます か。 | Ii desu ne. Hoka ni nani ga dekimasu ka. | Qué bien. ¿Qué más sabe hacer?
+L Tú | スペイン語 と 英語 が 話せます。 | Supeingo to eigo ga hanasemasu. | Hablo español e inglés.
+W 日常会話 | nichijō kaiwa | conversación diaria
+W 勉強中 | benkyō-chū | estudiando, en proceso
+W スペイン語 | supeingo | español (idioma)
+W ほか に | hoka ni | además, aparte
+T El sufijo 中 indica que algo está en marcha: 勉強中, 仕事中, 営業中. Aquí se lee «chū».
+Q ¿Cómo dices que solo dominas la conversación diaria? | 日常会話 なら できます。 | Nichijō kaiwa nara dekimasu. | 何 も できません。 | Nani mo dekimasen. | 全部 できます。 | Zenbu dekimasu. | Nara limita: «si se trata de eso, sí puedo».
+= historia-mochi-salta | historia | casa | Mochi aprende a abrir puertas | Leer un cambio paso a paso
+L | 前 は、モチ は ドア が 開けられません でした。 | Mae wa, Mochi wa doa ga akeraremasen deshita. | Antes, Mochi no podía abrir la puerta.
+L | 毎日、ハナ の 手 を よく 見て いました。 | Mainichi, Hana no te o yoku mite imashita. | Cada día miraba con atención la mano de Hana.
+L | 先週、初めて 開けられる ように なりました。 | Senshū, hajimete akerareru yō ni narimashita. | La semana pasada, por primera vez, logró abrirla.
+L | それから、冷蔵庫 も 開けられる ように なりました。 | Sorekara, reizōko mo akerareru yō ni narimashita. | Después también aprendió a abrir el refrigerador.
+L | 今、モチ は 少し 重く なりました。 | Ima, Mochi wa sukoshi omoku narimashita. | Ahora Mochi pesa un poco más.
+W 前 | mae | antes, delante
+W 先週 | senshū | la semana pasada
+W 冷蔵庫 | reizōko | refrigerador
+W 重い | omoi | pesado
+T Fíjate en el final: no dice que comió de más. El japonés suele dejar que el lector lo deduzca.
+Q ¿Por qué pesa más Mochi? | 冷蔵庫 の もの を 食べた から。 | Reizōko no mono o tabeta kara. | 毎日 走った から。 | Mainichi hashitta kara. | ドア が 重い から。 | Doa ga omoi kara. | El texto no lo dice, pero abrir el refrigerador da la pista.
+# Suponer y contar lo que oíste | Hablar de lo que parece, lo que quizá pase y lo que te dijeron. | Mira por la ventana y di cinco suposiciones sobre la gente que pasa.
+= parece | patron | tienda | Tiene pinta de… | Decir lo que algo parece a simple vista
+F これ は {} です ね。 | Kore wa {} desu ne. | Esto parece {}.
+X おいしそう | oishisō | rico
+X 高そう | takasō | caro
+X 難しそう | muzukashisō | difícil
+X 古そう | furusō | viejo
+X 便利そう | benrisō | práctico
+X 重そう | omosō | pesado
+T Quita la い final y añade そう: おいしい pasa a おいしそう. Solo sirve para impresiones: no digas «bonito» así, porque eso ya se ve.
+Q Ves un pastel en la vitrina, sin probarlo. ¿Qué dices? | おいしそう です ね。 | Oishisō desu ne. | おいしかった です ね。 | Oishikatta desu ne. | おいしい と 聞きました。 | Oishii to kikimashita. | Oishikatta es para después de comerlo. Con sō hablas de la apariencia.
+= dicen-que | patron | cafe | Dicen que… | Pasar una información que oíste
+F {} そう です。 | {} sō desu. | Dicen que {}.
+X 明日 は 雪 だ | Ashita wa yuki da | mañana nieva
+X あの 店 は おいしい | Ano mise wa oishii | esa tienda es muy buena
+X ケンさん が 結婚 する | Ken-san ga kekkon suru | Ken se casa
+X 電車 が 止まって いる | Densha ga tomatte iru | el tren está parado
+X 来月 から 高く なる | Raigetsu kara takaku naru | sube de precio el mes que viene
+T No lo confundas con el anterior: おいしそう es «parece rico»; おいしい そう es «dicen que es rico».
+Q ¿Cuál significa «dicen que es rico»? | おいしい そう です。 | Oishii sō desu. | おいしそう です。 | Oishisō desu. | おいしい です。 | Oishii desu. | Con la palabra completa delante de sō, cuentas lo que oíste.
+= quizas | patron | calle | Puede que… | Expresar una posibilidad
+F {} かもしれません。 | {} kamoshiremasen. | Puede que {}.
+X 雨 が 降る | Ame ga furu | llueva
+X 道 を 間違えた | Michi o machigaeta | me haya equivocado de camino
+X もう 閉まって いる | Mō shimatte iru | ya esté cerrado
+X 彼 は 来ない | Kare wa konai | él no venga
+X ホテル に 忘れた | Hoteru ni wasureta | lo haya olvidado en el hotel
+T Con amigos se acorta a かも: 雨 かも, «igual llueve». Úsalo también para opinar sin imponer.
+Q ¿Cómo dirías a un amigo «quizá me equivoqué de camino»? | 道、間違えた かも。 | Michi, machigaeta kamo. | 道 を 教えて。 | Michi o oshiete. | 道 が 好き。 | Michi ga suki. | Kamo es la versión corta de kamoshiremasen.
+= detective | escena | hotel | ¿Quién se comió el pudín? | Seguir una deducción
+L Ken | 冷蔵庫 の プリン が ない！ | Reizōko no purin ga nai! | ¡No está el pudín del refrigerador!
+L Tú | ハナさん が 食べた の かも しれません ね。 | Hana-san ga tabeta no kamo shiremasen ne. | Puede que se lo comiera Hana.
+L Ken | いや、ハナ は 甘い もの が 苦手 な はず だ。 | Iya, Hana wa amai mono ga nigate na hazu da. | No, a Hana no deberían gustarle los dulces.
+L Tú | じゃあ、だれ でしょう。あ、モチ の 顔 を 見て！ | Jā, dare deshō. A, Mochi no kao o mite! | Entonces, ¿quién será? ¡Ah, mira la cara de Mochi!
+L Ken | 口 に 何か ついて いる…。 | Kuchi ni nanika tsuite iru… | Tiene algo pegado en la boca…
+L Tú | 犯人 は モチ に 違いない です ね。 | Hannin wa Mochi ni chigainai desu ne. | El culpable es Mochi, sin duda.
+W 甘い | amai | dulce
+W 苦手 | nigate | que se te da mal o no te gusta
+W 顔 | kao | cara
+W 犯人 | hannin | culpable
+T Escala de certeza: かもしれない (quizá), でしょう (probablemente), はず (debería ser), に 違いない (seguro).
+Q ¿Cuál expresa más seguridad? | モチ に 違いない。 | Mochi ni chigainai. | モチ かもしれない。 | Mochi kamoshirenai. | モチ でしょう。 | Mochi deshō. | Ni chigainai significa que no hay error posible.
+= historia-vecino | historia | casa | El vecino misterioso | Leer suposiciones que resultan falsas
+L | 隣 の 人 は、夜 だけ 出かけます。 | Tonari no hito wa, yoru dake dekakemasu. | El vecino solo sale de noche.
+L | いつも 黒い 服 を 着て います。 | Itsumo kuroi fuku o kite imasu. | Siempre viste de negro.
+L | 「忍者 かもしれない。」と ケン は 言いました。 | «Ninja kamoshirenai.» to Ken wa iimashita. | «Puede que sea un ninja», dijo Ken.
+L | ある 日、隣 の 人 が ドア を ノック しました。 | Aru hi, tonari no hito ga doa o nokku shimashita. | Un día, el vecino llamó a la puerta.
+L | 「夜 の パン屋 で 働いて います。これ、どうぞ。」 | «Yoru no pan'ya de hataraite imasu. Kore, dōzo.» | «Trabajo de noche en una panadería. Tomen esto.»
+L | パン は まだ 温かかった です。 | Pan wa mada atatakakatta desu. | El pan aún estaba caliente.
+W 隣 | tonari | de al lado, vecino
+W 黒い | kuroi | negro
+W 働く | hataraku | trabajar
+W 温かい | atatakai | caliente, cálido
+T ある 日 («un día») anuncia que algo va a cambiar en la historia.
+Q ¿En qué trabaja el vecino? | パン屋 で 働いて います。 | Pan'ya de hataraite imasu. | 忍者 です。 | Ninja desu. | 先生 です。 | Sensei desu. | Lo de ninja era solo una suposición con kamoshirenai.
+# Contar bien una historia | Unir acciones, expresar lamentos y contar lo que te hicieron. | Cuenta una anécdota divertida con «cuando», «mientras» y un final inesperado.
+= cuando | patron | casa | Cuando… | Situar algo en un momento
+F {} とき、日本語 を 勉強 します。 | {} toki, Nihongo o benkyō shimasu. | {}, estudio japonés.
+X 暇 な | Hima na | Cuando tengo tiempo libre
+X 電車 に 乗って いる | Densha ni notte iru | Cuando voy en tren
+X 眠れない | Nemurenai | Cuando no puedo dormir
+X 朝 早い | Asa hayai | Cuando es temprano
+X 一人 の | Hitori no | Cuando no hay nadie conmigo
+T とき se une según la palabra: 暇 な とき, 一人 の とき, 眠れない とき. Detrás va lo que pasa en ese momento.
+Q ¿Cómo dices «cuando era niño»? | 子供 の とき | kodomo no toki | 子供 と | kodomo to | 子供 だから | kodomo da kara | Los sustantivos se unen a toki con no.
+= mientras | patron | cafe | Mientras… | Hacer dos cosas a la vez
+F {} ながら、コーヒー を 飲みます。 | {} nagara, kōhī o nomimasu. | Tomo café mientras {}.
+X 音楽 を 聞き | Ongaku o kiki | escucho música
+X 漫画 を 読み | Manga o yomi | leo manga
+X 友達 と 話し | Tomodachi to hanashi | hablo con un amigo
+X 仕事 を し | Shigoto o shi | trabajo
+X 外 を 見 | Soto o mi | miro afuera
+T Quita ます y añade ながら: 聞きます, 聞きながら. La acción principal va al final.
+Q ¿Cómo dices «camino mientras hablo»? | 話しながら 歩きます。 | Hanashinagara arukimasu. | 話して から 歩きます。 | Hanashite kara arukimasu. | 話す 前 に 歩きます。 | Hanasu mae ni arukimasu. | Kara es «después de» y mae ni es «antes de».
+= me-lo-hicieron | patron | tren | Me lo hicieron | Contar algo que te pasó por culpa de otro
+F {}。 | {}. | {}.
+X 財布 を 盗まれました | Saifu o nusumaremashita | Me robaron la cartera
+X 足 を 踏まれました | Ashi o fumaremashita | Me pisaron el pie
+X 雨 に 降られました | Ame ni furaremashita | Me cayó la lluvia encima
+X 先生 に ほめられました | Sensei ni homeraremashita | Me felicitó el profesor
+X 名前 を 呼ばれました | Namae o yobaremashita | Me llamaron por mi nombre
+X 猫 に ケーキ を 食べられました | Neko ni kēki o taberaremashita | El gato se me comió el pastel
+T Es la voz pasiva: 盗む pasa a 盗まれる. En japonés se usa mucho para contar que algo te afectó. Quien lo hace lleva に.
+Q Alguien te pisó en el tren. ¿Cómo lo cuentas? | 足 を 踏まれました。 | Ashi o fumaremashita. | 足 を 踏みました。 | Ashi o fumimashita. | 足 が 痛い です。 | Ashi ga itai desu. | Fumimashita diría que tú pisaste a alguien.
+= se-me-olvido | escena | aeropuerto | ¡Se me olvidó! | Contar un descuido y arreglarlo
+L Tú | どうしよう！ 傘 を 電車 に 忘れて しまいました。 | Dō shiyō! Kasa o densha ni wasurete shimaimashita. | ¡Qué hago! Se me olvidó el paraguas en el tren.
+L Hana | 落ち着いて。どの 電車 だった か 覚えて いる？ | Ochitsuite. Dono densha datta ka oboete iru? | Tranquilo. ¿Recuerdas qué tren era?
+L Tú | 九時 に 着いた 電車 です。一番 前 の 車両 でした。 | Ku-ji ni tsuita densha desu. Ichiban mae no sharyō deshita. | El que llegó a las nueve. Era el primer vagón.
+L Hana | じゃあ、忘れ物センター に 聞いて みよう。 | Jā, wasuremono sentā ni kiite miyō. | Entonces preguntemos en objetos perdidos.
+L Tú | 見つかる と いい です が…。 | Mitsukaru to ii desu ga… | Ojalá aparezca…
+L Hana | 日本 で は、よく 見つかる から 大丈夫 だ よ。 | Nihon de wa, yoku mitsukaru kara daijōbu da yo. | En Japón suelen aparecer, ya verás.
+W 忘れ物 | wasuremono | objeto olvidado
+W 落ち着く | ochitsuku | calmarse
+W 覚える | oboeru | recordar, memorizar
+W 見つかる | mitsukaru | aparecer, encontrarse
+T 〜て しまう añade «por desgracia» o «sin querer». 〜て みる significa «probar a»: 聞いて みよう, «probemos a preguntar».
+Q ¿Qué frase expresa que lo lamentas? | 忘れて しまいました。 | Wasurete shimaimashita. | 忘れました か。 | Wasuremashita ka. | 忘れない で ください。 | Wasurenai de kudasai. | Te shimau añade el tono de «qué pena, ya pasó».
+= historia-espejo | historia | hotel | La habitación 404 | Leer un cuento de misterio
+L | ホテル に 着いた とき、もう 夜 でした。 | Hoteru ni tsuita toki, mō yoru deshita. | Cuando llegué al hotel, ya era de noche.
+L | 部屋 で 本 を 読みながら、音 を 聞きました。 | Heya de hon o yominagara, oto o kikimashita. | Mientras leía en el cuarto, oí un ruido.
+L | だれか に 名前 を 呼ばれました。 | Dareka ni namae o yobaremashita. | Alguien me llamó por mi nombre.
+L | ドア を 開ける と、だれも いません でした。 | Doa o akeru to, dare mo imasen deshita. | Al abrir la puerta, no había nadie.
+L | 下 を 見る と、小さい 紙 が ありました。 | Shita o miru to, chiisai kami ga arimashita. | Al mirar abajo, vi un papelito.
+L | 「鍵 を 落とされました よ。フロント」 | «Kagi o otosaremashita yo. Furonto» | «Se le cayó la llave. Recepción»
+W 音 | oto | sonido, ruido
+W 紙 | kami | papel
+W 鍵 | kagi | llave
+W 落とす | otosu | dejar caer, perder
+T La nota usa 落とされました: aquí no es «me lo hicieron», sino una forma respetuosa del verbo. El contexto lo aclara.
+Q ¿Quién llamó a la puerta? | ホテル の フロント の 人 | hoteru no furonto no hito | 隣 の 猫 | tonari no neko | 警察 | keisatsu | La nota está firmada por recepción: le devolvían la llave.
+# Hablar con respeto | Entender y usar el japonés cortés de tiendas, hoteles y trabajo. | Ensaya una llamada para reservar mesa, de «moshi moshi» a «shitsurei shimasu».
+= frases-tienda | patron | tienda | Lo que dicen en la tienda | Entender las preguntas corteses de siempre
+F {}。 | {}. | {}
+X いらっしゃいませ | Irasshaimase | Bienvenido.
+X 少々 お待ち ください | Shōshō o-machi kudasai | Espere un momento, por favor.
+X 袋 は ご利用 です か | Fukuro wa go-riyō desu ka | ¿Quiere bolsa?
+X お弁当 は 温めます か | O-bentō wa atatamemasu ka | ¿Le caliento la comida?
+X ポイントカード は お持ち です か | Pointo kādo wa o-mochi desu ka | ¿Tiene tarjeta de puntos?
+X 千円 お預かり します | Sen-en o-azukari shimasu | Recibo mil yenes.
+T A いらっしゃいませ no se responde: basta un gesto. A las demás, はい、お願いします o いいえ、大丈夫 です.
+Q En la tienda preguntan «Fukuro wa go-riyō desu ka». No quieres bolsa. ¿Qué dices? | いいえ、大丈夫 です。 | Iie, daijōbu desu. | はい、お願いします。 | Hai, onegai shimasu. | いらっしゃいませ。 | Irasshaimase. | Daijōbu desu también sirve para rechazar con amabilidad.
+= verbos-respeto | patron | hotel | Preguntas con respeto | Reconocer los verbos especiales
+F {} か。 | {} ka. | ¿{}?
+X 何 を 召し上がります | Nani o meshiagarimasu | Qué desea comer
+X どちら へ いらっしゃいます | Dochira e irasshaimasu | Adónde va usted
+X もう ご覧 に なりました | Mō goran ni narimashita | Ya lo ha visto
+X お名前 は 何 と おっしゃいます | O-namae wa nan to osshaimasu | Cómo se llama usted
+X 何時 に お帰り に なります | Nan-ji ni o-kaeri ni narimasu | A qué hora regresa
+T Son para otros, nunca para ti: 食べる es 召し上がる, 行く y いる son いらっしゃる, 見る es ご覧 に なる, 言う es おっしゃる.
+Q El camarero dice «Nani o meshiagarimasu ka». ¿Qué te pregunta? | 何 を 食べます か。 | Nani o tabemasu ka. | 何 を 見ます か。 | Nani o mimasu ka. | どこ へ 行きます か。 | Doko e ikimasu ka. | Meshiagaru es la forma respetuosa de comer o beber.
+= humildad | patron | escuela | Hablar de ti con humildad | Presentarte en una reunión
+F {}。 | {}. | {}.
+X ソル と 申します | Soru to mōshimasu | Me llamo Sol
+X ドミニカ共和国 から 参りました | Dominika kyōwakoku kara mairimashita | Vengo de República Dominicana
+X エンジニア を して おります | Enjinia o shite orimasu | Trabajo en ingeniería
+X お手伝い します | O-tetsudai shimasu | Le ayudo
+X 後ほど ご連絡 いたします | Nochihodo go-renraku itashimasu | Me pondré en contacto más tarde
+X お先 に 失礼します | O-saki ni shitsurei shimasu | Con permiso, me retiro antes
+T Con respeto subes al otro; con humildad te bajas tú. 言う es 申す, 行く y 来る son 参る, する es いたす.
+Q En una reunión formal, ¿cómo dices tu nombre? | ソル と 申します。 | Soru to mōshimasu. | ソル と おっしゃいます。 | Soru to osshaimasu. | ソル だ よ。 | Soru da yo. | Ossharu es para el nombre de otros. La última es para amigos.
+= llamada | escena | restaurante | Reservar por teléfono | Hacer una reserva completa
+L Restaurante | お電話 ありがとう ございます。さくら で ございます。 | O-denwa arigatō gozaimasu. Sakura de gozaimasu. | Gracias por llamar. Restaurante Sakura.
+L Tú | もしもし、予約 を お願い したい の です が。 | Moshi moshi, yoyaku o onegai shitai no desu ga. | Hola, quisiera hacer una reserva.
+L Restaurante | はい、何名様 でしょう か。 | Hai, nan-mei-sama deshō ka. | Sí, ¿para cuántas personas?
+L Tú | 金曜日 の 七時 に、四人 で お願いします。 | Kin'yōbi no shichi-ji ni, yo-nin de onegai shimasu. | El viernes a las siete, para cuatro.
+L Restaurante | かしこまりました。お名前 を お願い いたします。 | Kashikomarimashita. O-namae o onegai itashimasu. | Muy bien. ¿Su nombre, por favor?
+L Tú | ソル と 申します。よろしく お願いします。失礼します。 | Soru to mōshimasu. Yoroshiku onegai shimasu. Shitsurei shimasu. | Me llamo Sol. Muchas gracias. Hasta luego.
+W もしもし | moshi moshi | hola (por teléfono)
+W 予約 | yoyaku | reserva
+W かしこまりました | kashikomarimashita | entendido (muy cortés)
+W 失礼します | shitsurei shimasu | con permiso, hasta luego
+T Terminar en の です が… deja la petición abierta y suena amable: el otro completa la idea.
+Q ¿Con qué frase se cierra una llamada formal? | 失礼します。 | Shitsurei shimasu. | もしもし。 | Moshi moshi. | いただきます。 | Itadakimasu. | Moshi moshi abre la llamada e itadakimasu se dice antes de comer.
+= historia-primer-dia | historia | escuela | El primer día de Ken | Leer una situación de oficina
+L | ケン の 初めて の 会議 でした。 | Ken no hajimete no kaigi deshita. | Era la primera reunión de Ken.
+L | 「ケン と 申します。よろしく お願い いたします。」 | «Ken to mōshimasu. Yoroshiku onegai itashimasu.» | «Me llamo Ken. Es un placer.»
+L | 社長 は 静か に うなずきました。 | Shachō wa shizuka ni unazukimashita. | El presidente asintió en silencio.
+L | ケン は 緊張 して、「社長 が 参りました」と 言って しまいました。 | Ken wa kinchō shite, «Shachō ga mairimashita» to itte shimaimashita. | Con los nervios, Ken usó la forma humilde para hablar del presidente.
+L | みんな が 笑いました。社長 も 笑いました。 | Minna ga waraimashita. Shachō mo waraimashita. | Todos se rieron. El presidente también.
+L | 「敬語 は 私 も 難しい と 思う よ。」 | «Keigo wa watashi mo muzukashii to omou yo.» | «El lenguaje cortés también a mí me parece difícil.»
+W 会議 | kaigi | reunión
+W 社長 | shachō | presidente de la empresa
+W 緊張 する | kinchō suru | ponerse nervioso
+W 敬語 | keigo | lenguaje de respeto
+T El error de Ken: 参る rebaja a quien lo hace. Para el presidente tocaba いらっしゃいました.
+Q ¿Qué debió decir Ken? | 社長 が いらっしゃいました。 | Shachō ga irasshaimashita. | 社長 が 来ちゃった。 | Shachō ga kichatta. | 社長 が 申しました。 | Shachō ga mōshimashita. | Irassharu sube a la otra persona; es la forma de respeto.
+# Noticias y temas del mundo | Entender avisos, el tiempo y noticias sencillas. | Lee un titular japonés sencillo y explícalo con tres frases tuyas.
+= frases-largas | patron | calle | La persona que… | Describir algo con una frase entera
+F これ は {} です。 | Kore wa {} desu. | Aquí está {}.
+X 昨日 買った 本 | kinō katta hon | el libro que compré ayer
+X 母 が 作った 料理 | haha ga tsukutta ryōri | el plato que hizo mi madre
+X 日本 で 撮った 写真 | Nihon de totta shashin | la foto que tomé en Japón
+X 私 が 住んで いる 町 | watashi ga sunde iru machi | el pueblo donde vivo
+X 一番 好き な 歌 | ichiban suki na uta | la canción que más me gusta
+X ずっと 探して いた 店 | zutto sagashite ita mise | la tienda que llevaba tiempo buscando
+T En japonés no existe el «que»: la descripción completa va delante del sustantivo. Lee primero el final y luego vuelve atrás.
+Q ¿Qué es «kinō katta hon»? | 昨日 買った 本 | kinō katta hon | 昨日 本 を 買った 人 | kinō hon o katta hito | 本 を 買った 昨日 | hon o katta kinō | El sustantivo final manda: hon, un libro. Lo anterior lo describe.
+= clima | escena | casa | El pronóstico | Entender el tiempo en la televisión
+L Televisión | 明日 の 天気 です。東京 は 晴れ のち 雨 でしょう。 | Ashita no tenki desu. Tōkyō wa hare nochi ame deshō. | El tiempo de mañana. En Tokio, sol y después lluvia.
+L Tú | 「のち」は どういう 意味？ | «Nochi» wa dō iu imi? | ¿Qué significa «nochi»?
+L Hana | 「その 後」という 意味。朝 は 晴れて、午後 は 雨。 | «Sono ato» to iu imi. Asa wa harete, gogo wa ame. | Quiere decir «después». Sol por la mañana y lluvia por la tarde.
+L Televisión | 気温 は 昨日 より 五度 低く なる 見込み です。 | Kion wa kinō yori go-do hikuku naru mikomi desu. | Se prevén cinco grados menos que ayer.
+L Tú | 上着 が いる ね。 | Uwagi ga iru ne. | Hará falta una chaqueta.
+L Hana | 傘 も ね。台風 も 近づいて いる らしい よ。 | Kasa mo ne. Taifū mo chikazuite iru rashii yo. | Y paraguas. Parece que se acerca un tifón.
+W 天気 | tenki | tiempo, clima
+W 晴れ | hare | cielo despejado
+W 気温 | kion | temperatura
+W 台風 | taifū | tifón
+T という 意味 es «quiere decir…». Con どういう 意味 です か preguntas el significado de cualquier palabra.
+Q El pronóstico dice «ame nochi hare». ¿Cómo será el día? | 雨 の 後 で 晴れます。 | Ame no ato de haremasu. | 一日中 雨 です。 | Ichinichi-jū ame desu. | 晴れ の 後 で 雨 です。 | Hare no ato de ame desu. | Primero lluvia (ame) y después (nochi) sol.
+= segun | patron | casa | Según… | Citar la fuente de una información
+F {} に よる と、来週 は 寒く なる そう です。 | {} ni yoru to, raishū wa samuku naru sō desu. | Según {}, la próxima semana hará frío.
+X ニュース | Nyūsu | las noticias
+X 天気予報 | Tenki yohō | el pronóstico
+X 新聞 | Shinbun | el periódico
+X 友達 の 話 | Tomodachi no hanashi | un amigo
+X この 記事 | Kono kiji | este artículo
+T に よる と abre la fuente y そう です la cierra. En las noticias, esta pareja aparece todo el tiempo.
+Q ¿Qué parte te dice de dónde sale la información? | ニュース に よる と | nyūsu ni yoru to | 寒く なる | samuku naru | 来週 は | raishū wa | Ni yoru to significa «según».
+= terremoto | escena | hotel | Aviso de terremoto | Actuar bien ante una alerta
+L Aviso | 地震 です。落ち着いて 行動 して ください。 | Jishin desu. Ochitsuite kōdō shite kudasai. | Terremoto. Actúen con calma.
+L Tú | 揺れて いる！ どう すれば いい です か。 | Yurete iru! Dō sureba ii desu ka. | ¡Se mueve! ¿Qué hago?
+L Empleado | 机 の 下 に 入って、頭 を 守って ください。 | Tsukue no shita ni haitte, atama o mamotte kudasai. | Métase bajo la mesa y protéjase la cabeza.
+L Tú | エレベーター は 使って も いい です か。 | Erebētā wa tsukatte mo ii desu ka. | ¿Puedo usar el ascensor?
+L Empleado | 使わない で ください。止まる かもしれません。 | Tsukawanai de kudasai. Tomaru kamoshiremasen. | No lo use. Puede detenerse.
+L Empleado | 津波 の 心配 は ありません。安心 して ください。 | Tsunami no shinpai wa arimasen. Anshin shite kudasai. | No hay riesgo de tsunami. Tranquilos.
+W 地震 | jishin | terremoto
+W 揺れる | yureru | temblar, moverse
+W 守る | mamoru | proteger
+W 避難 する | hinan suru | evacuar
+T Dos palabras que debes reconocer al oírlas: 避難 (evacuación) y 津波 (tsunami). Si oyes 避難 して ください, sigue al personal.
+Q El altavoz dice «Hinan shite kudasai». ¿Qué haces? | 安全 な 場所 へ 行きます。 | Anzen na basho e ikimasu. | 部屋 で 寝ます。 | Heya de nemasu. | エレベーター に 乗ります。 | Erebētā ni norimasu. | Hinan es evacuar: ir a un lugar seguro, por las escaleras.
+= historia-noticia | historia | estacion | El gato jefe de estación | Leer una noticia corta
+L | 小さい 駅 の 新しい 駅長 が 話題 に なって います。 | Chiisai eki no atarashii ekichō ga wadai ni natte imasu. | El nuevo jefe de una estación pequeña está en boca de todos.
+L | 駅長 は、五歳 の 猫 です。 | Ekichō wa, go-sai no neko desu. | El jefe es un gato de cinco años.
+L | この 駅 は、客 が 減って、閉まる 予定 でした。 | Kono eki wa, kyaku ga hette, shimaru yotei deshita. | La estación perdía viajeros e iba a cerrar.
+L | 猫 が 来て から、毎日 たくさん の 人 が 来る ように なりました。 | Neko ga kite kara, mainichi takusan no hito ga kuru yō ni narimashita. | Desde que llegó el gato, viene mucha gente cada día.
+L | 町 の 人 に よる と、店 も 増えた そう です。 | Machi no hito ni yoru to, mise mo fueta sō desu. | Según los vecinos, también hay más tiendas.
+L | 駅長 は、今日 も 窓 の そば で 仕事 を して います。 | Ekichō wa, kyō mo mado no soba de shigoto o shite imasu. | Hoy también, el jefe trabaja junto a la ventana.
+W 駅長 | ekichō | jefe de estación
+W 客 | kyaku | cliente, pasajero
+W 減る | heru | disminuir
+W 増える | fueru | aumentar
+T En las noticias busca primero tres cosas: quién, qué cambió y por qué. El resto se entiende después.
+Q ¿Por qué no cerró la estación? | 猫 を 見 に 来る 人 が 増えた から。 | Neko o mi ni kuru hito ga fueta kara. | 新しい 電車 を 買った から。 | Atarashii densha o katta kara. | 客 が 減った から。 | Kyaku ga hetta kara. | Que hubiera menos viajeros era el problema; el gato atrajo gente.
+# Como habla la gente | Conversar con naturalidad, reaccionar, discutir ideas y leer manga. | Habla diez minutos con alguien japonés sin cambiar de idioma. Después anota tres frases nuevas que oíste.
+= contracciones | patron | calle | Japonés de la calle | Entender las formas cortas al hablar
+F {}。 | {}. | {}.
+X もう 食べちゃった | Mō tabechatta | Ya me lo comí
+X 何 してる の | Nani shiteru no | Qué estás haciendo
+X 行かなきゃ | Ikanakya | Tengo que irme
+X 見とく ね | Mitoku ne | Lo miro para tenerlo visto
+X やばい、遅れる | Yabai, okureru | Ay, voy a llegar tarde
+X そう じゃん | Sō jan | Pues claro que sí
+T Las claves: て しまった es ちゃった, て いる es てる, なければ es なきゃ, て おく es とく y じゃ ない es じゃん.
+Q ¿Cuál es la forma completa de «tabechatta»? | 食べて しまった | tabete shimatta | 食べて いる | tabete iru | 食べなければ | tabenakereba | Te shimatta se comprime en chatta.
+= reacciones | escena | cafe | El arte de reaccionar | Mantener viva una conversación
+L Hana | ねえ、聞いて。昨日、すごい こと が あった の。 | Nē, kiite. Kinō, sugoi koto ga atta no. | Oye, escucha. Ayer me pasó algo increíble.
+L Tú | えっ、何 何？ | E, nani nani? | ¿Qué, qué?
+L Hana | 電車 で、好き な 漫画家 の 隣 に 座った の！ | Densha de, suki na mangaka no tonari ni suwatta no! | ¡En el tren me senté al lado de mi mangaka favorito!
+L Tú | うそ！ 本当 に？ で、どう した の？ | Uso! Hontō ni? De, dō shita no? | ¡No me digas! ¿De verdad? ¿Y qué hiciste?
+L Hana | 緊張 しちゃって、何 も 言えなかった…。 | Kinchō shichatte, nani mo ienakatta… | Me puse nerviosa y no pude decir nada…
+L Tú | わかる！ 私 でも そう なる と 思う。 | Wakaru! Watashi demo sō naru to omou. | ¡Te entiendo! A mí me pasaría igual.
+W すごい | sugoi | increíble
+W うそ | uso | mentira, no me digas
+W 本当 | hontō | verdad
+W 漫画家 | mangaka | autor de manga
+T Reaccionar es media conversación. Alterna えっ, へえ, なるほど, うそ, わかる. En Japón el silencio total parece desinterés.
+Q Una amiga te cuenta algo sorprendente. ¿Qué respondes para que siga? | うそ！ で、どう した の？ | Uso! De, dō shita no? | 失礼します。 | Shitsurei shimasu. | いくら です か。 | Ikura desu ka. | Uso aquí no acusa a nadie: es «¡no me digas!».
+= sonidos-manga | patron | casa | Los sonidos del manga | Entender las onomatopeyas más comunes
+F {} する。 | {} suru. | {}.
+X ドキドキ | Dokidoki | Me late fuerte el corazón
+X ワクワク | Wakuwaku | Estoy emocionado
+X イライラ | Iraira | Estoy irritado
+X キラキラ | Kirakira | Brilla
+X ペコペコ | Pekopeko | Hace reverencias sin parar
+X ニコニコ | Nikoniko | Sonríe contento
+T Muchas repiten dos sílabas y describen emociones, no solo ruidos. En manga van grandes, fuera de los globos.
+Q En una viñeta el héroe espera el resultado del examen con «ドキドキ». ¿Cómo está? | 緊張 して いる | kinchō shite iru | 眠い | nemui | お腹 が いっぱい | onaka ga ippai | Dokidoki es el corazón latiendo fuerte por nervios o emoción.
+= debate | escena | escuela | No estoy del todo de acuerdo | Opinar y disentir con tacto
+L Ken | 紙 の 漫画 の ほう が 絶対 いい と 思う。 | Kami no manga no hō ga zettai ii to omou. | Creo que el manga en papel es mejor, sin duda.
+L Tú | 確か に、紙 は いい けど、電子書籍 も 便利 だ と 思う よ。 | Tashika ni, kami wa ii kedo, denshi shoseki mo benri da to omou yo. | Es verdad que el papel está bien, pero el digital también es práctico.
+L Ken | でも、紙 なら 友達 に 貸せる じゃない？ | Demo, kami nara tomodachi ni kaseru ja nai? | Pero en papel se lo puedes prestar a un amigo, ¿no?
+L Tú | それ は そう だ ね。ただ、旅行 の とき は 重い かな。 | Sore wa sō da ne. Tada, ryokō no toki wa omoi ka na. | Eso es cierto. Solo que, para viajar, pesa.
+L Ken | うーん、つまり、場合 に よる って こと？ | Ūn, tsumari, baai ni yoru tte koto? | Mmm, o sea, ¿que depende del caso?
+L Tú | そう そう。両方 ある の が 一番 いい！ | Sō sō. Ryōhō aru no ga ichiban ii! | Eso es. ¡Lo mejor es tener los dos!
+W 確か に | tashika ni | es verdad que, ciertamente
+W 便利 | benri | práctico, cómodo
+W 場合 に よる | baai ni yoru | depende del caso
+W 両方 | ryōhō | ambos
+T Disentir sin chocar: primero 確か に (te doy la razón en algo), luego けど y tu punto de vista. Cierra con と 思う o かな.
+Q ¿Cómo empiezas si no estás del todo de acuerdo? | 確か に、そう だ けど…。 | Tashika ni, sō da kedo… | 違う！ | Chigau! | もう いい。 | Mō ii. | Reconocer algo primero hace que te escuchen. Chigau a secas suena muy directo.
+= historia-final | historia | aeropuerto | Hasta la próxima | Leer un texto largo y natural
+L | 空港 の 窓 から、富士山 が 小さく 見えた。 | Kūkō no mado kara, Fujisan ga chiisaku mieta. | Desde la ventana del aeropuerto se veía el Fuji, pequeñito.
+L | 初めて 来た とき は、「すみません」しか 言えなかった。 | Hajimete kita toki wa, «Sumimasen» shika ienakatta. | La primera vez que vine, solo sabía decir «sumimasen».
+L | 道 に 迷って、助けられて、たくさん 笑った。 | Michi ni mayotte, tasukerarete, takusan waratta. | Me perdí, me ayudaron y me reí mucho.
+L | 間違えて も、だれか が 必ず 待って くれた。 | Machigaete mo, dareka ga kanarazu matte kureta. | Aunque me equivocara, siempre hubo alguien que me esperó.
+L | 言葉 は、人 に 会う ため の 切符 な の かもしれない。 | Kotoba wa, hito ni au tame no kippu na no kamoshirenai. | Quizá un idioma sea el boleto para encontrarse con la gente.
+L | 「また 来る ね。」今度 は、辞書 を 見ない で 言えた。 | «Mata kuru ne.» Kondo wa, jisho o minai de ieta. | «Volveré.» Esta vez lo dije sin mirar el diccionario.
+W 迷う | mayou | perderse, dudar
+W 必ず | kanarazu | sin falta, siempre
+W 言葉 | kotoba | palabra, idioma
+W 辞書 | jisho | diccionario
+T Está en estilo corto, como los libros y el manga: 見えた en vez de 見えました. Ya puedes leer así.
+Q ¿Qué ha cambiado desde el primer viaje? | 日本語 が 話せる ように なった。 | Nihongo ga hanaseru yō ni natta. | 富士山 が 小さく なった。 | Fujisan ga chiisaku natta. | 辞書 を 買った。 | Jisho o katta. | Antes solo decía «sumimasen» y ahora se despide sin diccionario.
+! Hiragana
+あ a Una antena con un lazo: ¡aah!
+い i Dos hilos colgando, uno al lado del otro
+う u Una uña doblada con una marca encima
+え e Un elegante que corre con sombrero
+お o Una ola con una gota al lado
+か ka Un karateka lanza una patada, y salta una chispa
+き ki Una llave antigua: en inglés, key
+く ku El pico abierto de un cucú
+け ke Un barril de costado, visto con su aro
+こ ko Dos cojines, uno sobre otro
+さ sa Una sartén con el mango cruzado
+し shi Un anzuelo en silencio: shhh
+す su Un columpio que gira y sube
+せ se Una boca de lado con dientes: sé hablar
+そ so Un zigzag de hilo para coser
+た ta La t y la a casi escritas juntas
+ち chi Un cinco al que le falta la cabeza: chico
+つ tsu La ola de un tsunami
+て te Una mesa de té vista de lado
+と to Un dedo del pie con una espina
+な na Un nudo junto a una cruz
+に ni Una rodilla y dos rayas: ni una más
+ぬ nu Fideos enredados con un nudo final
+ね ne Un gato enroscado junto a un poste: neko
+の no Una señal redonda de prohibido: no
+は ha Un poste y un lazo: ¡ja!, ya lo até
+ひ hi Una sonrisa ancha: ji, ji
+ふ fu El monte Fuji echando humo
+へ he Una loma baja, sin dificultad
+ほ ho Como は, pero con un techo más
+ま ma Una mamá con dos collares
+み mi Un veintiuno torcido: a mí me tocó
+む mu Una vaca con el rabo enroscado: mu
+め me Un ojo maquillado, y ojo se dice me
+も mo Un anzuelo con dos lombrices más
+や ya Un yak con cuernos
+ゆ yu Un pez raro que nada en agua caliente: yu
+よ yo Un yoyó colgando de un dedo
+ら ra Una rana sentada, vista de lado
+り ri Dos juncos junto al río
+る ru Una ruta que acaba en rotonda
+れ re Alguien que se arrodilla y estira la pierna
+ろ ro La misma ruta, pero sin rotonda
+わ wa Un poste y una barriga redonda: ¡guau!
+を o Alguien mete el pie en el agua: ¡oh!
+ん n Una n escrita a mano, muy inclinada
+! Hiragana con marcas
+が ga か con dos rayitas: k pasa a g
+ぎ gi き con dos rayitas
+ぐ gu く con dos rayitas
+げ ge け con dos rayitas
+ご go こ con dos rayitas
+ざ za さ con dos rayitas: s pasa a z
+じ ji し con dos rayitas
+ず zu す con dos rayitas
+ぜ ze せ con dos rayitas
+ぞ zo そ con dos rayitas
+だ da た con dos rayitas: t pasa a d
+ぢ ji ち con dos rayitas; suena igual que じ y se usa poco
+づ zu つ con dos rayitas; suena igual que ず
+で de て con dos rayitas
+ど do と con dos rayitas
+ば ba は con dos rayitas: h pasa a b
+び bi ひ con dos rayitas
+ぶ bu ふ con dos rayitas
+べ be へ con dos rayitas
+ぼ bo ほ con dos rayitas
+ぱ pa は con un circulito: h pasa a p
+ぴ pi ひ con un circulito
+ぷ pu ふ con un circulito
+ぺ pe へ con un circulito
+ぽ po ほ con un circulito
+! Hiragana en pareja
+きゃ kya き más una や pequeña: un solo golpe de voz
+きゅ kyu き más una ゆ pequeña
+きょ kyo き más una よ pequeña
+しゃ sha し más una や pequeña
+しゅ shu し más una ゆ pequeña
+しょ sho し más una よ pequeña
+ちゃ cha ち más una や pequeña
+ちゅ chu ち más una ゆ pequeña
+ちょ cho ち más una よ pequeña
+にゃ nya Como maúlla un gato japonés
+にゅ nyu に más una ゆ pequeña
+にょ nyo に más una よ pequeña
+ひゃ hya ひ más una や pequeña
+ひゅ hyu ひ más una ゆ pequeña
+ひょ hyo ひ más una よ pequeña
+みゃ mya み más una や pequeña
+みゅ myu み más una ゆ pequeña
+みょ myo み más una よ pequeña
+りゃ rya り más una や pequeña
+りゅ ryu り más una ゆ pequeña
+りょ ryo り más una よ pequeña
+ぎゃ gya ぎ más una や pequeña
+ぎゅ gyu ぎ más una ゆ pequeña
+ぎょ gyo ぎ más una よ pequeña
+じゃ ja じ más una や pequeña
+じゅ ju じ más una ゆ pequeña
+じょ jo じ más una よ pequeña
+びゃ bya び más una や pequeña
+びゅ byu び más una ゆ pequeña
+びょ byo び más una よ pequeña
+ぴゃ pya ぴ más una や pequeña
+ぴゅ pyu ぴ más una ゆ pequeña
+ぴょ pyo ぴ más una よ pequeña
+! Katakana
+ア a Un hacha afilada: ¡aah!
+イ i Un caballete de pintor
+ウ u う con ángulos rectos
+エ e Una viga de acero para un edificio
+オ o Un cantante de ópera con el brazo abierto
+カ ka か sin la chispa
+キ ki き sin la parte de abajo
+ク ku Una gorra de cocinero vista de lado
+ケ ke Una K inclinada
+コ ko Dos lados de una caja
+サ sa Una silla con dos patas y un travesaño
+シ shi Una cara que sonríe mirando hacia arriba
+ス su Una percha para el suéter
+セ se せ con menos trazos
+ソ so Una aguja y su hilo, que cae
+タ ta ク con una raya más, como una etiqueta
+チ chi Un pollito con las alas abiertas: chic
+ツ tsu Tres gotas que caen de la ola
+テ te Un poste de teléfono
+ト to Un tótem con una rama
+ナ na Un cuchillo, y cuchillo se dice naifu
+ニ ni Dos rayas: dos se dice ni
+ヌ nu Palillos que atrapan un fideo
+ネ ne Un árbol de Navidad con nieve
+ノ no Una sola raya: no hay más
+ハ ha Un sombrero abierto en dos
+ヒ hi Una silla baja con respaldo
+フ fu La vela de un barco: fuu, sopla el viento
+ヘ he La misma loma que en hiragana
+ホ ho Una cruz que brilla: hosanna
+マ ma Una cabeza inclinada que llama a mamá
+ミ mi Tres misiles en fila
+ム mu Un músculo doblado
+メ me Una equis: la marca de un mapa
+モ mo も sin la curva
+ヤ ya や con esquinas
+ユ yu Un submarino con periscopio
+ヨ yo Una E al revés
+ラ ra Una rana con una hoja encima
+リ ri り con líneas rectas
+ル ru Dos raíces de un árbol
+レ re Un relámpago hacia abajo
+ロ ro Una caja cuadrada
+ワ wa Una copa de vino
+ヲ o Casi no se usa; suena como を
+ン n Un ojo que guiña, con la raya hacia arriba
+! Katakana para nombres y marcas
+ガ ga カ con dos rayitas
+ギ gi キ con dos rayitas
+グ gu ク con dos rayitas
+ゲ ge ケ con dos rayitas
+ゴ go コ con dos rayitas
+ザ za サ con dos rayitas
+ジ ji シ con dos rayitas
+ズ zu ス con dos rayitas
+ゼ ze セ con dos rayitas
+ゾ zo ソ con dos rayitas
+ダ da タ con dos rayitas
+デ de テ con dos rayitas
+ド do ト con dos rayitas
+バ ba ハ con dos rayitas
+ビ bi ヒ con dos rayitas
+ブ bu フ con dos rayitas
+ベ be ヘ con dos rayitas
+ボ bo ホ con dos rayitas
+パ pa ハ con un circulito
+ピ pi ヒ con un circulito
+プ pu フ con un circulito
+ペ pe ヘ con un circulito
+ポ po ホ con un circulito
+ティ ti Una イ pequeña cambia te por ti: パーティー
+ファ fa Una ア pequeña cambia fu por fa: ソファ
+チェ che Una エ pequeña cambia chi por che: チェック
+カー kā La raya alarga la vocal
+! Kanji de letreros
+入口 iriguchi entrada
+出口 deguchi salida
+駅 eki estación
+東 higashi este
+西 nishi oeste
+南 minami sur
+北 kita norte
+右 migi derecha
+左 hidari izquierda
+円 en yen
+男 otoko hombre, baño de hombres
+女 onna mujer, baño de mujeres
+水 mizu agua
+お湯 o-yu agua caliente
+開 hiraku abrir
+閉 shimaru cerrar
+押す osu empujar
+引く hiku tirar, halar
+禁止 kinshi prohibido
+危険 kiken peligro
+非常口 hijōguchi salida de emergencia
+空港 kūkō aeropuerto
+到着 tōchaku llegadas
+出発 shuppatsu salidas
+税関 zeikan aduana
+地下鉄 chikatetsu metro
+電車 densha tren
+新幹線 shinkansen tren bala
+指定席 shiteiseki asiento reservado
+自由席 jiyūseki asiento libre
+営業中 eigyōchū abierto, en servicio
+薬局 yakkyoku farmacia
+病院 byōin hospital
+交番 kōban puesto de policía
+神社 jinja santuario
+寺 tera templo budista
+大人 otona adulto
+子供 kodomo niño, niña
+! Kanji para leer
+日本 Nihon Japón
+人 hito persona
+私 watashi yo
+名前 namae nombre
+友達 tomodachi amigo, amiga
+今日 kyō hoy
+明日 ashita mañana
+昨日 kinō ayer
+今 ima ahora
+何 nani qué
+食べる taberu comer
+飲む nomu beber
+見る miru ver
+読む yomu leer
+話す hanasu hablar
+行く iku ir
+来る kuru venir
+買う kau comprar
+好き suki que gusta
+本 hon libro
+猫 neko gato
+家 ie casa
+大きい ōkii grande
+小さい chiisai pequeño
+高い takai caro, alto
+安い yasui barato
+新しい atarashii nuevo
+古い furui viejo
+面白い omoshiroi interesante
+美味しい oishii rico, delicioso
+! Kanji de las personas y el día
+朝 asa mañana
+昼 hiru mediodía
+夜 yoru noche
+年 toshi año
+母 haha mi madre
+父 chichi mi padre
+町 machi pueblo, barrio
+店 mise tienda
+道 michi camino
+外 soto fuera
+中 naka dentro
+上 ue arriba
+下 shita abajo
+手 te mano
+足 ashi pie, pierna
+目 me ojo
+口 kuchi boca
+顔 kao cara
+声 koe voz
+! Kanji de acciones
+聞く kiku escuchar, preguntar
+書く kaku escribir
+言う iu decir
+思う omou pensar
+知る shiru saber, conocer
+教える oshieru enseñar
+待つ matsu esperar
+歩く aruku caminar
+走る hashiru correr
+乗る noru subir a un vehículo
+着く tsuku llegar
+帰る kaeru volver a casa
+寝る neru dormir
+起きる okiru levantarse
+働く hataraku trabajar
+使う tsukau usar
+作る tsukuru hacer, crear
+忘れる wasureru olvidar
+覚える oboeru recordar
+笑う warau reír
+! Kanji para leer noticias y manga
+天気 tenki tiempo, clima
+雨 ame lluvia
+雪 yuki nieve
+地震 jishin terremoto
+会社 kaisha empresa
+仕事 shigoto trabajo
+学校 gakkō escuela
+新聞 shinbun periódico
+写真 shashin foto
+旅行 ryokō viaje
+予約 yoyaku reserva
+漢字 kanji caracteres chinos
+言葉 kotoba palabra, idioma
+漫画 manga cómic japonés
+本当 hontō verdad
+大切 taisetsu importante
+大丈夫 daijōbu está bien
+元気 genki con energía, bien de salud

@@ -2,6 +2,7 @@
 import { computed, onMounted, ref } from 'vue'
 import { useMemberStore } from '@/stores/member'
 import SeatRing from '../components/SeatRing.vue'
+import TeamMission from '../components/TeamMission.vue'
 import { SEAT_COUNT } from '../types'
 
 const member = useMemberStore()
@@ -21,6 +22,7 @@ onMounted(() => member.check())
     <p class="min-h-[28px] text-center text-[17px]" role="status">
       <template v-if="picked">Silla {{ picked }}: {{ shown ? shown.name : 'libre' }}{{ picked === member.me.seat ? ', eres tú' : '' }}.</template>
     </p>
+    <TeamMission />
     <div class="flex flex-wrap justify-center gap-2">
       <RouterLink to="/partida" class="btn-ghost">Mi silla</RouterLink>
       <RouterLink to="/admin" class="btn-ghost">Administrar la mesa</RouterLink>

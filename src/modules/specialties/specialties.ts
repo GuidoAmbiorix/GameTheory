@@ -10,6 +10,8 @@ export interface Specialty {
   applied?: string[]
   /** Solo para adultos: no sale en la portada como acción del día. */
   adult?: boolean
+  /** Se aprende con cursos, no con libros: su avance viene de las lecciones. */
+  courses?: boolean
   /** Trazos del emblema en una caja de 24×24. */
   icon: string
 }
@@ -48,6 +50,7 @@ export const SPECIALTIES: readonly Specialty[] = [
   { id: 'mente', name: 'Mente', trains: 'Memoria, atención, aprendizaje y hábitos.', books: ['make-it-stick', 'atomic-habits', 'a-mind-for-numbers', 'peak', 'moonwalking-with-einstein', 'deep-work', 'attention-span'], icon: 'M2 12c5-8 15-8 20 0-5 8-15 8-20 0zM9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0' },
   { id: 'logica', name: 'Lógica', trains: 'Argumentos, falacias y probabilidad.', books: ['rulebook-for-arguments', 'how-to-solve-it', 'the-art-of-statistics', 'forall-x', 'introduction-to-probability', 'the-book-of-why'], icon: 'M12 3l9 17H3zM12 10v5M7.500 15h9' },
   { id: 'historia', name: 'Historia', trains: 'Estrategia militar, diplomacia e imperios.', books: ['art-of-war', 'the-prince', 'strategy-a-history', 'on-war', 'peloponnesian-war', 'strategy-liddell-hart', 'diplomacy'], icon: 'M12 2l2.500 12h-5zM6 14h12M12 14v8' },
+  { id: 'idiomas', name: 'Idiomas', trains: 'Hablar, entender y leer otro idioma desde el primer día.', books: [], courses: true, icon: 'M3 4h11v8H8l-3 3v-3H3zM16 9h5v8h-2v3l-3-3h-6v-3' },
   ...(adultArea ? [adultArea.specialty] : []),
 ]
 
@@ -61,11 +64,12 @@ export interface Seat extends Specialty {
   share: number
 }
 
-export function seatsFrom(progress: { book: { slug: string }; read: number; total: number }[]): Seat[] {
+/** `extra` trae lo hecho en las especializaciones que no se miden en capítulos. */
+export function seatsFrom(progress: { book: { slug: string }; read: number; total: number }[], extra: Record<string, { read: number; total: number }> = {}): Seat[] {
   return SPECIALTIES.map((s) => {
     const mine = progress.filter((p) => s.books.includes(p.book.slug))
-    const read = mine.reduce((n, p) => n + p.read, 0)
-    const total = mine.reduce((n, p) => n + p.total, 0)
+    const read = mine.reduce((n, p) => n + p.read, extra[s.id]?.read ?? 0)
+    const total = mine.reduce((n, p) => n + p.total, extra[s.id]?.total ?? 0)
     return { ...s, read, total, share: total ? read / total : 0 }
   })
 }

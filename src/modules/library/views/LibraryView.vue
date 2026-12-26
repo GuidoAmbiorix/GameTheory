@@ -9,7 +9,7 @@ import BookTile from '../components/BookTile.vue'
 
 const progress = useLive(booksProgress, [])
 const groups = computed(() =>
-  SPECIALTIES.map((s) => {
+  SPECIALTIES.filter((s) => !s.courses).map((s) => {
     const planned = new Set([...s.books, ...(s.applied ?? []), ...(PATHS[s.id] ?? []).flatMap((l) => l.readings.map((r) => r.book))])
     return { ...s, items: [...planned].map((slug) => ({ slug, info: progress.value.find((p) => p.book.slug === slug) })) }
   }),

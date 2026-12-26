@@ -3,7 +3,7 @@ import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import {
   IconHome, IconRoute, IconBooks, IconBulb, IconPencil, IconNotes, IconSearch, IconLock,
-  IconUserBolt, IconPuzzle, IconDots, IconX, IconArmchair, IconUsersGroup,
+  IconUserBolt, IconPuzzle, IconDots, IconX, IconArmchair, IconUsersGroup, IconCalendar,
 } from '@tabler/icons-vue'
 import { useLayoutStore } from '@/stores/layout'
 import { useMemberStore } from '@/stores/member'
@@ -11,6 +11,7 @@ import PlayerChip from '@/modules/rpg/components/PlayerChip.vue'
 import RpgToasts from '@/modules/rpg/components/RpgToasts.vue'
 import SealMark from '@/modules/shared/components/SealMark.vue'
 import { useSyncStore } from '@/stores/sync'
+import { useTeamStore } from '@/stores/team'
 
 const layout = useLayoutStore()
 const member = useMemberStore()
@@ -21,6 +22,7 @@ const q = ref('')
 const nav = [
   { to: '/', label: 'Inicio', icon: IconHome },
   { to: '/mesa', label: 'La mesa', icon: IconUsersGroup },
+  { to: '/calendario', label: 'Calendario', icon: IconCalendar },
   { to: '/especializacion', label: 'Especialización', short: 'Ruta', icon: IconRoute },
   { to: '/biblioteca', label: 'Biblioteca', icon: IconBooks },
   { to: '/personaje', label: 'Personaje', icon: IconUserBolt },
@@ -42,7 +44,11 @@ function search() {
 watch(() => route.fullPath, () => (layout.sidebarOpen = false))
 
 const sync = useSyncStore()
-onMounted(() => sync.start())
+const team = useTeamStore()
+onMounted(() => {
+  sync.start()
+  team.start()
+})
 const link = computed(() =>
   sync.status === 'off' ? { text: 'Progreso solo en este dispositivo', dot: 'bg-muted' }
   : sync.status === 'error' ? { text: 'Sin sincronizar', dot: 'bg-red' }

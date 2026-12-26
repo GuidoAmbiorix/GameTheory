@@ -6,7 +6,7 @@ import { adultArea } from '@/content/adult'
 import { SPECIALTIES } from '@/modules/specialties/specialties'
 
 describe('rutas por especialización', () => {
-  const others = SPECIALTIES.filter((s) => s.id !== 'estrategia')
+  const others = SPECIALTIES.filter((s) => s.id !== 'estrategia' && !s.courses)
   it('todas tienen diez niveles', () => {
     expect(curriculum.levels.length).toBeGreaterThanOrEqual(PATH_LEVELS)
     expect(Object.keys(PATHS).sort()).toEqual(others.map((s) => s.id).sort())

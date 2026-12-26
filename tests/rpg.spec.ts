@@ -36,9 +36,17 @@ describe('estrellas', () => {
 })
 
 describe('racha', () => {
+  it('perdona un día libre por semana, no dos', () => {
+    const at = (d: string) => `${d}T10:00:00`
+    const now = new Date('2026-12-25T15:00:00') // viernes
+    expect(streakDays(['2026-12-25', '2026-12-24', '2026-12-22', '2026-12-21'].map(at), now)).toBe(4)
+    expect(streakDays(['2026-12-25', '2026-12-23', '2026-12-21'].map(at), now)).toBe(2)
+    // Domingo y miércoles libres: son semanas distintas.
+    expect(streakDays(['2026-12-25', '2026-12-24', '2026-12-22', '2026-12-21', '2026-12-19'].map(at), now)).toBe(5)
+  })
   it('cuenta días seguidos hasta hoy o ayer', () => {
     const today = new Date('2026-12-21T15:00:00')
-    expect(streakDays(['2026-12-21T08:00:00', '2026-12-20T22:00:00', '2026-12-19T10:00:00', '2026-12-17T10:00:00'], today)).toBe(3)
+    expect(streakDays(['2026-12-21T08:00:00', '2026-12-20T22:00:00', '2026-12-19T10:00:00', '2026-12-16T10:00:00'], today)).toBe(3)
     expect(streakDays(['2026-12-20T10:00:00'], today)).toBe(1)
     expect(streakDays(['2026-12-18T10:00:00'], today)).toBe(0)
     expect(streakDays([], today)).toBe(0)

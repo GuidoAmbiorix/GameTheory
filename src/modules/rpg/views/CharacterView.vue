@@ -74,6 +74,7 @@ const totalStars = computed(() => c.value.branches.reduce((s, b) => s + b.stars,
         <span class="flex items-center gap-2 rounded-xl border border-line bg-bg px-3 py-2 font-mono text-[13px]">
           <IconFlame :size="18" class="text-teal" /> {{ c.streak }} {{ c.streak === 1 ? 'día' : 'días' }} de racha
         </span>
+        <span class="text-[13px] text-muted">Tienes un día libre por semana.</span>
         <span class="flex items-center gap-2 rounded-xl border border-line bg-bg px-3 py-2 font-mono text-[13px]">
           <span class="text-teal">★</span> {{ totalStars }} / {{ c.branches.length * 3 }} estrellas
         </span>

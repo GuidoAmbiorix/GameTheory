@@ -188,10 +188,11 @@ describe('progreso', () => {
     expect((await save('PUT', doc('2026-01-01'))).status).toBe(401)
   })
 
-  it('el código GT- anterior sigue entregando su progreso', async () => {
+  it('el código GT- anterior sigue entregando su progreso, pero no deja escribir', async () => {
     const h = { 'x-partida': 'GT-AAAA-BBBB-CCCC' }
-    expect((await save('PUT', doc('2026-01-01'), h)).status).toBe(200)
-    expect((await save('GET', undefined, h)).data).toMatchObject({ records: { progress: [{ bookSlug: 'b' }] } })
+    await kv.set(`partida:${await sha256(h['x-partida'])}`, doc('2026-01-01'))
+    expect((await save('PUT', doc('2026-02-01'), h)).status).toBe(405)
+    expect((await save('GET', undefined, h)).data).toMatchObject({ records: { progress: [{ bookSlug: 'b', readAt: '2026-01-01' }] } })
   })
 
   it('cada miembro tiene el suyo, y una clave nueva no lo borra', async () => {

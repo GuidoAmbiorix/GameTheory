@@ -61,9 +61,12 @@ export interface MissionRow {
 export type GameId = 'nim' | 'hex' | 'poker' | 'domino' | 'chess'
 export type GymId = 'relampago' | 'visual' | 'regla' | 'calibracion' | 'dilema' | 'niebla' | 'trenes' | 'subasta' | 'mentiroso'
 /** Resultado de un juego. id: `juego:lesson:<lección>`, `juego:guess:<lección>:<paso>` o `juego:match:<uuid>`. */
+/** Cursos de idiomas: `idioma-japones`. */
+export type CourseGameId = `idioma-${string}`
 export interface GameRecordRow {
   id: string
-  game: GameId | GymId
+  /** `mesa`: misiones ganadas en equipo. */
+  game: GameId | GymId | CourseGameId | 'mesa'
   kind: 'lesson' | 'guess' | 'match'
   ref: string
   result: 'done' | 'win' | 'loss' | 'draw'
@@ -74,6 +77,53 @@ export interface GameRecordRow {
   score?: number
   /** Detalle numérico del ejercicio. */
   data?: Record<string, number>
+}
+/** Repaso espaciado de una tarjeta. id: `japones:letra:あ` o `japones:frase:…`. */
+export interface ReviewRow {
+  id: string
+  /** Escalón: cuanto más alto, más días hasta el próximo repaso. */
+  box: number
+  /** Día en que toca (AAAA-MM-DD). */
+  due: string
+  /** Día en que se vio por primera vez. */
+  since: string
+  at: string
+}
+export type StudyKind = 'idioma' | 'libro' | 'ruta' | 'libre'
+/** Bloque del calendario, de una vez o repetido por semanas. */
+export interface EventRow {
+  uid: string
+  title: string
+  kind: StudyKind
+  /** Curso, libro o especialización. */
+  ref?: string
+  /** Capítulo elegido; sin él, toca el siguiente sin leer. */
+  chapter?: number
+  day: string
+  time: string
+  minutes: number
+  /** Días de la semana en que se repite (0 = domingo). Vacío: una sola vez. */
+  weekdays: number[]
+  until?: string
+  /** Días en que esta repetición se quitó o se movió. */
+  skip?: string[]
+  updatedAt: string
+}
+/** Bloque cumplido. id: `${uid}|${día}`. */
+export interface EventDoneRow {
+  id: string
+  at: string
+}
+export interface GoalRow {
+  uid: string
+  title: string
+  kind: StudyKind
+  ref?: string
+  /** Nivel que hay que terminar, en idiomas y especializaciones. */
+  level?: number
+  day: string
+  doneAt?: string
+  updatedAt: string
 }
 export interface ProfileRow {
   key: string
@@ -94,7 +144,7 @@ export interface MetaRow {
 
 /** Tablas de contenido: se reconstruyen al sembrar. Las de usuario (progress, notes, bookmarks) nunca se tocan al sembrar. */
 export const CONTENT_TABLES = ['books', 'chapters', 'concepts', 'conceptLinks', 'exercises', 'meta'] as const
-export const USER_TABLES = ['progress', 'notes', 'bookmarks', 'readingPos', 'missions', 'profile', 'tombstones', 'gameRecords'] as const
+export const USER_TABLES = ['progress', 'notes', 'bookmarks', 'readingPos', 'missions', 'profile', 'tombstones', 'gameRecords', 'reviews', 'events', 'eventDone', 'goals'] as const
 
 export class GTDatabase extends Dexie {
   books!: Table<BookRow, string>
@@ -111,6 +161,10 @@ export class GTDatabase extends Dexie {
   profile!: Table<ProfileRow, string>
   tombstones!: Table<TombstoneRow, string>
   gameRecords!: Table<GameRecordRow, string>
+  reviews!: Table<ReviewRow, string>
+  events!: Table<EventRow, string>
+  eventDone!: Table<EventDoneRow, string>
+  goals!: Table<GoalRow, string>
 
   constructor(name = 'game-theory') {
     super(name)
@@ -141,6 +195,7 @@ export class GTDatabase extends Dexie {
         await tx.table('bookmarks').toCollection().modify((b: BookmarkRow) => { b.uid ??= newUid() })
       })
     this.version(4).stores({ gameRecords: 'id,game,kind' })
+    this.version(5).stores({ reviews: 'id,due', events: 'uid', eventDone: 'id', goals: 'uid,day' })
     // Toda nota o marcador nuevo (incluidos los de un respaldo) recibe su uid.
     this.notes.hook('creating', (_k, obj) => { obj.uid ??= newUid() })
     this.bookmarks.hook('creating', (_k, obj) => { obj.uid ??= newUid() })

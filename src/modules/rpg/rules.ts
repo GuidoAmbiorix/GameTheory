@@ -45,17 +45,27 @@ export function starsFor(booksDone: number, booksTotal: number, missions: number
 
 const dayKey = (d: Date) => `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`
 
-/** Días seguidos con actividad que terminan hoy o ayer (hora local). */
+/**
+ * Días de estudio encadenados hasta hoy o ayer (hora local). Cada semana, de lunes a domingo, perdona un día libre:
+ * castigar una sola falta hace abandonar. El día libre no suma, solo no rompe.
+ */
 export function streakDays(dates: string[], now = new Date()) {
   const days = new Set(dates.map((s) => dayKey(new Date(s))))
   const cur = new Date(now)
   if (!days.has(dayKey(cur))) cur.setDate(cur.getDate() - 1)
   let n = 0
-  while (days.has(dayKey(cur))) {
-    n++
+  const rested = new Set<string>()
+  for (;;) {
+    if (days.has(dayKey(cur))) n++
+    else {
+      const monday = new Date(cur)
+      monday.setDate(cur.getDate() - ((cur.getDay() + 6) % 7))
+      const week = dayKey(monday)
+      if (rested.has(week)) return n
+      rested.add(week)
+    }
     cur.setDate(cur.getDate() - 1)
   }
-  return n
 }
 
 export interface CharacterInput {
@@ -64,7 +74,9 @@ export interface CharacterInput {
   read: { bookSlug: string; chapter: number; readAt: string }[]
   positions: { bookSlug: string; chapter: number; maxRatio: number; pagesEq: number; updatedAt: string }[]
   missions: { level: number; doneAt: string }[]
-  games?: (GameResult & { at: string })[]
+  games?: (GameResult & { at: string; game?: string })[]
+  /** Otras fechas con estudio: repasos y bloques del calendario. Cuentan para la racha. */
+  study?: string[]
 }
 
 export interface Branch {
@@ -86,6 +98,8 @@ export interface Character {
   stats: { pages: number; chapters: number; books: number; missions: number; gameXp: number }
   branches: Branch[]
   streak: number
+  /** Fechas con cualquier estudio, para la misión de la semana. */
+  dates: string[]
 }
 
 export function computeCharacter(input: CharacterInput, now = new Date()): Character {
@@ -113,6 +127,7 @@ export function computeCharacter(input: CharacterInput, now = new Date()): Chara
     }
   })
 
-  const dates = [...input.read.map((r) => r.readAt), ...input.positions.map((p) => p.updatedAt), ...input.missions.map((m) => m.doneAt), ...(input.games ?? []).map((g) => g.at)]
-  return { xp, ...lv, title: titleFor(lv.level), stats, branches, streak: streakDays(dates, now) }
+  // El premio de la mesa no es estudio: no cuenta como día.
+  const dates = [...input.read.map((r) => r.readAt), ...input.positions.map((p) => p.updatedAt), ...input.missions.map((m) => m.doneAt), ...(input.games ?? []).filter((g) => g.game !== 'mesa').map((g) => g.at), ...(input.study ?? [])]
+  return { xp, ...lv, title: titleFor(lv.level), stats, branches, streak: streakDays(dates, now), dates }
 }
