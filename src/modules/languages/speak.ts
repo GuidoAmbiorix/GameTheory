@@ -14,10 +14,45 @@ const pick = (lang: string) => {
   return near.find((v) => /natural|neural|premium|enhanced|google/i.test(v.name)) ?? near[0]
 }
 export const hasVoice = (lang: string) => !!pick(lang)
-export const stopSpeaking = () => synth?.cancel()
+
+// Frases ya grabadas: tienen preferencia sobre la voz del dispositivo, que queda de respaldo.
+const clips = ref<Record<string, string>>({})
+const bare = (text: string) => text.replace(/\s/g, '')
+export const setClips = (map: Record<string, string>, base: string) => { clips.value = Object.fromEntries(Object.entries(map).map(([t, f]) => [t, `${base}${f}.m4a`])) }
+export const canSay = (text: string, lang: string) => bare(text) in clips.value || hasVoice(lang)
+// Un solo reproductor: el iPhone solo deja sonar sin tocar al que ya sonó con un toque.
+let player: HTMLAudioElement | undefined
+let ended: (() => void) | undefined
+export function stopSpeaking() {
+  synth?.cancel()
+  player?.pause()
+  ended?.()
+  ended = undefined
+}
+function playClip(src: string, rate: number): Promise<boolean> {
+  const p = (player ??= new Audio())
+  return new Promise((done) => {
+    ended = () => done(true)
+    p.onended = () => done(true)
+    p.onerror = () => done(false)
+    p.src = src
+    p.defaultPlaybackRate = p.playbackRate = rate
+    p.play().catch((e) => done(e?.name === 'AbortError'))
+  })
+}
 
 /** Lee en voz alta y avisa al terminar. Los espacios entre palabras son ayuda visual: en japonés cortarían la entonación. */
 export function speak(text: string, lang: string, rate = 0.95): Promise<void> {
+  const clip = clips.value[bare(text)]
+  if (clip) {
+    stopSpeaking()
+    // La grabación ya va pausada: solo se frena cuando se pide despacio.
+    return playClip(clip, rate < 0.8 ? 0.75 : 1).then((ok) => (ok ? undefined : speakLive(text, lang, rate)))
+  }
+  player?.pause()
+  return speakLive(text, lang, rate)
+}
+function speakLive(text: string, lang: string, rate: number): Promise<void> {
   const voice = pick(lang)
   if (!synth || !voice) return Promise.resolve()
   synth.cancel()

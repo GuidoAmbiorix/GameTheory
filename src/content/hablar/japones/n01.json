@@ -1,0 +1,1487 @@
+{
+ "level": 1,
+ "title": "Primer contacto",
+ "pools": {
+  "gustos": [
+   {
+    "t": "まんが",
+    "r": "manga",
+    "es": "el manga"
+   },
+   {
+    "t": "おんがく",
+    "r": "ongaku",
+    "es": "la música"
+   },
+   {
+    "t": "すし",
+    "r": "sushi",
+    "es": "el sushi"
+   },
+   {
+    "t": "コーヒー",
+    "r": "kōhī",
+    "es": "el café"
+   },
+   {
+    "t": "えいが",
+    "r": "eiga",
+    "es": "el cine"
+   },
+   {
+    "t": "いぬ",
+    "r": "inu",
+    "es": "los perros"
+   },
+   {
+    "t": "ねこ",
+    "r": "neko",
+    "es": "los gatos"
+   },
+   {
+    "t": "にほん",
+    "r": "Nihon",
+    "es": "Japón"
+   },
+   {
+    "t": "ラーメン",
+    "r": "rāmen",
+    "es": "el ramen"
+   },
+   {
+    "t": "アニメ",
+    "r": "anime",
+    "es": "el anime"
+   },
+   {
+    "t": "ゲーム",
+    "r": "gēmu",
+    "es": "los videojuegos"
+   },
+   {
+    "t": "サッカー",
+    "r": "sakkā",
+    "es": "el fútbol"
+   },
+   {
+    "t": "やきゅう",
+    "r": "yakyū",
+    "es": "el béisbol"
+   },
+   {
+    "t": "ほん",
+    "r": "hon",
+    "es": "los libros"
+   },
+   {
+    "t": "おちゃ",
+    "r": "ocha",
+    "es": "el té"
+   },
+   {
+    "t": "うみ",
+    "r": "umi",
+    "es": "el mar"
+   }
+  ],
+  "paises": [
+   {
+    "t": "ドミニカ きょうわこく",
+    "r": "Dominika kyōwakoku",
+    "es": "República Dominicana"
+   },
+   {
+    "t": "メキシコ",
+    "r": "Mekishiko",
+    "es": "México"
+   },
+   {
+    "t": "コロンビア",
+    "r": "Koronbia",
+    "es": "Colombia"
+   },
+   {
+    "t": "ベネズエラ",
+    "r": "Benezuera",
+    "es": "Venezuela"
+   },
+   {
+    "t": "プエルトリコ",
+    "r": "Puerutoriko",
+    "es": "Puerto Rico"
+   },
+   {
+    "t": "スペイン",
+    "r": "Supein",
+    "es": "España"
+   },
+   {
+    "t": "アルゼンチン",
+    "r": "Aruzenchin",
+    "es": "Argentina"
+   },
+   {
+    "t": "ペルー",
+    "r": "Perū",
+    "es": "Perú"
+   },
+   {
+    "t": "キューバ",
+    "r": "Kyūba",
+    "es": "Cuba"
+   },
+   {
+    "t": "アメリカ",
+    "r": "Amerika",
+    "es": "Estados Unidos"
+   }
+  ],
+  "trabajos": [
+   {
+    "t": "エンジニア",
+    "r": "enjinia",
+    "es": "la ingeniería"
+   },
+   {
+    "t": "がくせい",
+    "r": "gakusei",
+    "es": "los estudios"
+   },
+   {
+    "t": "せんせい",
+    "r": "sensei",
+    "es": "la enseñanza"
+   },
+   {
+    "t": "かいしゃいん",
+    "r": "kaishain",
+    "es": "una empresa"
+   },
+   {
+    "t": "いしゃ",
+    "r": "isha",
+    "es": "la medicina"
+   },
+   {
+    "t": "プログラマー",
+    "r": "puroguramā",
+    "es": "la programación"
+   },
+   {
+    "t": "かんごし",
+    "r": "kangoshi",
+    "es": "la enfermería"
+   },
+   {
+    "t": "デザイナー",
+    "r": "dezainā",
+    "es": "el diseño"
+   }
+  ]
+ },
+ "talks": [
+  {
+   "id": "saludo",
+   "title": "Un encuentro en la calle",
+   "intro": "Te cruzas con Rei. Salúdalo, dile cómo estás y despídete.",
+   "start": "a",
+   "turns": {
+    "a": {
+     "say": [
+      {
+       "t": "あ、こんにちは！おげんき です か。",
+       "r": "A, konnichiwa! O-genki desu ka.",
+       "es": "¡Ah, hola! ¿Cómo estás?"
+      },
+      {
+       "t": "こんにちは！げんき です か。",
+       "r": "Konnichiwa! Genki desu ka.",
+       "es": "¡Hola! ¿Estás bien?"
+      },
+      {
+       "t": "ひさしぶり！おげんき です か。",
+       "r": "Hisashiburi! O-genki desu ka.",
+       "es": "¡Cuánto tiempo! ¿Cómo estás?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "はい、げんき です。",
+       "r": "Hai, genki desu.",
+       "es": "Sí, estoy bien.",
+       "also": [
+        "げんき です",
+        "とても げんき です"
+       ],
+       "reply": [
+        {
+         "t": "よかった！",
+         "r": "Yokatta!",
+         "es": "¡Me alegro!"
+        },
+        {
+         "t": "いい です ね。わたし も げんき です。",
+         "r": "Ii desu ne. Watashi mo genki desu.",
+         "es": "Qué bien. Yo también estoy bien."
+        }
+       ],
+       "go": "b"
+      },
+      {
+       "t": "まあまあ です。",
+       "r": "Māmā desu.",
+       "es": "Más o menos.",
+       "also": [
+        "まあまあ"
+       ],
+       "reply": [
+        {
+         "t": "そう です か。がんばって！",
+         "r": "Sō desu ka. Ganbatte!",
+         "es": "Ya veo. ¡Ánimo!"
+        }
+       ],
+       "go": "b"
+      },
+      {
+       "t": "つかれました。",
+       "r": "Tsukaremashita.",
+       "es": "Tengo cansancio.",
+       "also": [
+        "つかれた",
+        "ちょっと つかれました"
+       ],
+       "reply": [
+        {
+         "t": "そう です か。ゆっくり やすんで ください。",
+         "r": "Sō desu ka. Yukkuri yasunde kudasai.",
+         "es": "Ya veo. Descansa bien."
+        }
+       ],
+       "go": "b"
+      }
+     ]
+    },
+    "b": {
+     "scene": "Ahora pregúntale tú cómo está.",
+     "answers": [
+      {
+       "t": "おげんき です か。",
+       "r": "O-genki desu ka.",
+       "es": "¿Cómo estás?",
+       "also": [
+        "げんき です か",
+        "レイ さん は げんき です か"
+       ],
+       "reply": [
+        {
+         "t": "はい、げんき です。ありがとう！",
+         "r": "Hai, genki desu. Arigatō!",
+         "es": "Sí, estoy bien. ¡Gracias!"
+        },
+        {
+         "t": "ちょっと ねむい です。",
+         "r": "Chotto nemui desu.",
+         "es": "Tengo un poco de sueño."
+        }
+       ],
+       "go": "c"
+      }
+     ]
+    },
+    "c": {
+     "say": [
+      {
+       "t": "これ、どうぞ。おちゃ です。",
+       "r": "Kore, dōzo. Ocha desu.",
+       "es": "Toma, para ti. Es té."
+      },
+      {
+       "t": "コーヒー、どうぞ。",
+       "r": "Kōhī, dōzo.",
+       "es": "Un café, toma."
+      }
+     ],
+     "answers": [
+      {
+       "t": "ありがとう ございます。",
+       "r": "Arigatō gozaimasu.",
+       "es": "Muchas gracias.",
+       "also": [
+        "ありがとう",
+        "どうも ありがとう ございます",
+        "どうも"
+       ],
+       "reply": [
+        {
+         "t": "どういたしまして。",
+         "r": "Dō itashimashite.",
+         "es": "De nada."
+        },
+        {
+         "t": "いえいえ。",
+         "r": "Ie ie.",
+         "es": "No es nada."
+        }
+       ],
+       "go": "d"
+      }
+     ]
+    },
+    "d": {
+     "say": [
+      {
+       "t": "あ、もう じかん です。じゃあ、また！",
+       "r": "A, mō jikan desu. Jā, mata!",
+       "es": "Uy, ya es hora. ¡Nos vemos!"
+      },
+      {
+       "t": "じゃあ、また あした！",
+       "r": "Jā, mata ashita!",
+       "es": "¡Bueno, hasta mañana!"
+      }
+     ],
+     "answers": [
+      {
+       "t": "じゃあ、また！",
+       "r": "Jā, mata!",
+       "es": "¡Nos vemos!",
+       "also": [
+        "また ね",
+        "また あした",
+        "さようなら",
+        "バイバイ"
+       ],
+       "reply": [
+        {
+         "t": "また ね！",
+         "r": "Mata ne!",
+         "es": "¡Hasta luego!"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mucho-gusto",
+   "title": "La primera presentación",
+   "intro": "Nadie te conoce todavía. Di tu nombre y de dónde vienes.",
+   "start": "a",
+   "turns": {
+    "a": {
+     "say": [
+      {
+       "t": "はじめまして。レイ です。",
+       "r": "Hajimemashite. Rei desu.",
+       "es": "Mucho gusto. Soy Rei."
+      }
+     ],
+     "answers": [
+      {
+       "t": "はじめまして。",
+       "r": "Hajimemashite.",
+       "es": "Mucho gusto.",
+       "go": "b"
+      }
+     ]
+    },
+    "b": {
+     "say": [
+      {
+       "t": "おなまえ は なん です か。",
+       "r": "O-namae wa nan desu ka.",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "t": "おなまえ は？",
+       "r": "O-namae wa?",
+       "es": "¿Tu nombre?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "{} です。",
+       "r": "… desu.",
+       "es": "Di tu nombre y «desu».",
+       "open": true,
+       "reply": [
+        {
+         "t": "いい なまえ です ね！",
+         "r": "Ii namae desu ne!",
+         "es": "¡Qué buen nombre!"
+        },
+        {
+         "t": "はじめまして！",
+         "r": "Hajimemashite!",
+         "es": "¡Mucho gusto!"
+        }
+       ],
+       "go": "c"
+      }
+     ]
+    },
+    "c": {
+     "say": [
+      {
+       "t": "おくに は どちら です か。",
+       "r": "O-kuni wa dochira desu ka.",
+       "es": "¿De qué país eres?"
+      },
+      {
+       "t": "どちら から です か。",
+       "r": "Dochira kara desu ka.",
+       "es": "¿De dónde vienes?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "{} です。",
+       "r": "{} desu.",
+       "es": "De {}.",
+       "also": [
+        "{} から きました",
+        "{} から です",
+        "{}じん です"
+       ],
+       "pool": "paises",
+       "keep": "pais",
+       "reply": [
+        {
+         "t": "{} です か。いい です ね！",
+         "r": "{} desu ka. Ii desu ne!",
+         "es": "¿De {}? ¡Qué bien!"
+        },
+        {
+         "t": "わあ、{}！とおい です ね。",
+         "r": "Wā, {}! Tōi desu ne.",
+         "es": "¡Vaya, {}! Qué lejos."
+        }
+       ],
+       "go": "d"
+      }
+     ]
+    },
+    "d": {
+     "say": [
+      {
+       "t": "よろしく おねがいします。",
+       "r": "Yoroshiku onegaishimasu.",
+       "es": "Un gusto conocerte."
+      }
+     ],
+     "answers": [
+      {
+       "t": "よろしく おねがいします。",
+       "r": "Yoroshiku onegaishimasu.",
+       "es": "Un gusto conocerte.",
+       "also": [
+        "よろしく",
+        "こちらこそ よろしく おねがいします"
+       ],
+       "go": "e"
+      }
+     ]
+    },
+    "e": {
+     "say": [
+      {
+       "t": "ともだち です ね！",
+       "r": "Tomodachi desu ne!",
+       "es": "¡Ya somos amigos!"
+      }
+     ],
+     "answers": [
+      {
+       "t": "はい、ともだち です。",
+       "r": "Hai, tomodachi desu.",
+       "es": "Sí, somos amigos.",
+       "also": [
+        "はい",
+        "ともだち です"
+       ],
+       "reply": [
+        {
+         "t": "うれしい です。",
+         "r": "Ureshii desu.",
+         "es": "Me alegra."
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "quien-eres",
+   "title": "¿A qué te dedicas?",
+   "intro": "Rei cree que eres estudiante. Cuéntale la verdad.",
+   "start": "a",
+   "turns": {
+    "a": {
+     "say": [
+      {
+       "t": "がくせい です か。",
+       "r": "Gakusei desu ka.",
+       "es": "¿Eres estudiante?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "はい、がくせい です。",
+       "r": "Hai, gakusei desu.",
+       "es": "Sí, soy estudiante.",
+       "also": [
+        "はい",
+        "がくせい です"
+       ],
+       "reply": [
+        {
+         "t": "べんきょう、がんばって！",
+         "r": "Benkyō, ganbatte!",
+         "es": "¡Ánimo con el estudio!"
+        }
+       ],
+       "go": "c"
+      },
+      {
+       "t": "いいえ、ちがいます。",
+       "r": "Iie, chigaimasu.",
+       "es": "No, no es así.",
+       "also": [
+        "いいえ",
+        "ちがいます",
+        "がくせい じゃない です"
+       ],
+       "reply": [
+        {
+         "t": "あ、すみません！",
+         "r": "A, sumimasen!",
+         "es": "¡Ay, perdón!"
+        }
+       ],
+       "go": "b"
+      }
+     ]
+    },
+    "b": {
+     "say": [
+      {
+       "t": "おしごと は なん です か。",
+       "r": "O-shigoto wa nan desu ka.",
+       "es": "¿En qué trabajas?"
+      },
+      {
+       "t": "おしごと は？",
+       "r": "O-shigoto wa?",
+       "es": "¿Y tu trabajo?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "{} です。",
+       "r": "{} desu.",
+       "es": "Me dedico a esto: {}.",
+       "pool": "trabajos",
+       "keep": "trabajo",
+       "reply": [
+        {
+         "t": "{} です か。すごい！",
+         "r": "{} desu ka. Sugoi!",
+         "es": "¿{}? ¡Increíble!"
+        },
+        {
+         "t": "{} です か。たいへん です ね。",
+         "r": "{} desu ka. Taihen desu ne.",
+         "es": "¿{}? Debe de ser duro."
+        }
+       ],
+       "go": "c"
+      }
+     ]
+    },
+    "c": {
+     "say": [
+      {
+       "t": "りょこうしゃ です か。",
+       "r": "Ryokōsha desu ka.",
+       "es": "¿Eres turista?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "はい、りょこうしゃ です。",
+       "r": "Hai, ryokōsha desu.",
+       "es": "Sí, soy turista.",
+       "also": [
+        "はい",
+        "りょこうしゃ です"
+       ],
+       "reply": [
+        {
+         "t": "いい です ね！",
+         "r": "Ii desu ne!",
+         "es": "¡Qué bien!"
+        }
+       ],
+       "go": "d"
+      },
+      {
+       "t": "いいえ。",
+       "r": "Iie.",
+       "es": "No.",
+       "also": [
+        "いえ",
+        "ちがいます"
+       ],
+       "reply": [
+        {
+         "t": "そう です か。",
+         "r": "Sō desu ka.",
+         "es": "Ah, ya veo."
+        }
+       ],
+       "go": "d"
+      }
+     ]
+    },
+    "d": {
+     "say": [
+      {
+       "t": "にほん は はじめて です か。",
+       "r": "Nihon wa hajimete desu ka.",
+       "es": "¿Es tu primera vez en Japón?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "はい、はじめて です。",
+       "r": "Hai, hajimete desu.",
+       "es": "Sí, es la primera vez.",
+       "also": [
+        "はい",
+        "はじめて です"
+       ],
+       "reply": [
+        {
+         "t": "ようこそ！",
+         "r": "Yōkoso!",
+         "es": "¡Te doy la bienvenida!"
+        }
+       ],
+       "go": "e"
+      },
+      {
+       "t": "いいえ、にかいめ です。",
+       "r": "Iie, nikaime desu.",
+       "es": "No, es la segunda vez.",
+       "also": [
+        "いいえ",
+        "にかいめ です"
+       ],
+       "reply": [
+        {
+         "t": "すごい！",
+         "r": "Sugoi!",
+         "es": "¡Increíble!"
+        }
+       ],
+       "go": "e"
+      }
+     ]
+    },
+    "e": {
+     "scene": "Pregúntale a Rei si es profesor.",
+     "answers": [
+      {
+       "t": "せんせい です か。",
+       "r": "Sensei desu ka.",
+       "es": "¿Eres profesor?",
+       "also": [
+        "レイ さん は せんせい です か"
+       ],
+       "reply": [
+        {
+         "t": "はい、せんせい です！",
+         "r": "Hai, sensei desu!",
+         "es": "¡Sí, soy profesor!"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "gustos",
+   "title": "Lo que te gusta",
+   "intro": "Rei quiere conocerte mejor. También te toca preguntar.",
+   "start": "a",
+   "turns": {
+    "a": {
+     "say": [
+      {
+       "t": "なに が すき です か。",
+       "r": "Nani ga suki desu ka.",
+       "es": "¿Qué te gusta?"
+      },
+      {
+       "t": "すき な もの は なん です か。",
+       "r": "Suki na mono wa nan desu ka.",
+       "es": "¿Qué cosas te gustan?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "{} が すき です。",
+       "r": "{} ga suki desu.",
+       "es": "Me gusta: {}.",
+       "also": [
+        "{} が だいすき です"
+       ],
+       "pool": "gustos",
+       "keep": "gusto",
+       "reply": [
+        {
+         "t": "{} です か。わたし も すき です！",
+         "r": "{} desu ka. Watashi mo suki desu!",
+         "es": "¿{}? ¡A mí también me gusta!"
+        },
+        {
+         "t": "{}！いい です ね。",
+         "r": "{}! Ii desu ne.",
+         "es": "¡{}! Qué bien."
+        }
+       ],
+       "go": "b"
+      }
+     ]
+    },
+    "b": {
+     "say": [
+      {
+       "t": "{} が すき です か。",
+       "r": "{} ga suki desu ka.",
+       "es": "¿Te gusta? {}."
+      },
+      {
+       "t": "{} は どう です か。すき です か。",
+       "r": "{} wa dō desu ka. Suki desu ka.",
+       "es": "¿Y esto: {}? ¿Te gusta?"
+      }
+     ],
+     "pool": "gustos",
+     "answers": [
+      {
+       "t": "はい、すき です。",
+       "r": "Hai, suki desu.",
+       "es": "Sí, me gusta.",
+       "also": [
+        "はい",
+        "すき です",
+        "はい、だいすき です"
+       ],
+       "reply": [
+        {
+         "t": "わたし も すき です！",
+         "r": "Watashi mo suki desu!",
+         "es": "¡A mí también me gusta!"
+        },
+        {
+         "t": "いい です ね！",
+         "r": "Ii desu ne!",
+         "es": "¡Qué bien!"
+        }
+       ],
+       "go": "c"
+      },
+      {
+       "t": "いいえ。",
+       "r": "Iie.",
+       "es": "No.",
+       "also": [
+        "いえ",
+        "すき じゃない です",
+        "すき では ありません"
+       ],
+       "reply": [
+        {
+         "t": "そう です か。",
+         "r": "Sō desu ka.",
+         "es": "Ah, ya veo."
+        }
+       ],
+       "go": "c"
+      }
+     ]
+    },
+    "c": {
+     "scene": "Pregúntale si le gusta el café.",
+     "answers": [
+      {
+       "t": "コーヒー が すき です か。",
+       "r": "Kōhī ga suki desu ka.",
+       "es": "¿Te gusta el café?",
+       "reply": [
+        {
+         "t": "はい、だいすき です！",
+         "r": "Hai, daisuki desu!",
+         "es": "¡Sí, me encanta!"
+        },
+        {
+         "t": "いいえ。おちゃ が すき です。",
+         "r": "Iie. Ocha ga suki desu.",
+         "es": "No. Me gusta el té."
+        }
+       ],
+       "go": "d"
+      }
+     ]
+    },
+    "d": {
+     "scene": "Pregúntale qué le gusta.",
+     "answers": [
+      {
+       "t": "なに が すき です か。",
+       "r": "Nani ga suki desu ka.",
+       "es": "¿Qué te gusta?",
+       "also": [
+        "レイ さん は なに が すき です か"
+       ],
+       "reply": [
+        {
+         "t": "まんが が すき です。",
+         "r": "Manga ga suki desu.",
+         "es": "Me gusta el manga."
+        },
+        {
+         "t": "ラーメン が すき です。",
+         "r": "Rāmen ga suki desu.",
+         "es": "Me gusta el ramen."
+        }
+       ],
+       "go": "e"
+      }
+     ]
+    },
+    "e": {
+     "say": [
+      {
+       "t": "いっしょ です ね！",
+       "r": "Issho desu ne!",
+       "es": "¡Somos iguales!"
+      },
+      {
+       "t": "おもしろい です ね！",
+       "r": "Omoshiroi desu ne!",
+       "es": "¡Qué interesante!"
+      }
+     ],
+     "answers": [
+      {
+       "t": "そう です ね。",
+       "r": "Sō desu ne.",
+       "es": "Así es.",
+       "also": [
+        "はい",
+        "そう です"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "el-gato",
+   "title": "El gato de Hana",
+   "intro": "Rei cuida un gato que no es suyo. Averigua de quién es y cómo se llama.",
+   "start": "a",
+   "turns": {
+    "a": {
+     "say": [
+      {
+       "t": "みて！ねこ です。",
+       "r": "Mite! Neko desu.",
+       "es": "¡Mira! Un gato."
+      }
+     ],
+     "answers": [
+      {
+       "t": "わあ、かわいい！",
+       "r": "Wā, kawaii!",
+       "es": "¡Ay, qué lindo!",
+       "also": [
+        "かわいい",
+        "かわいい です ね",
+        "かわいい です"
+       ],
+       "reply": [
+        {
+         "t": "かわいい です ね！",
+         "r": "Kawaii desu ne!",
+         "es": "¿Verdad que es lindo?"
+        }
+       ],
+       "go": "b"
+      }
+     ]
+    },
+    "b": {
+     "scene": "Pregúntale si es su gato.",
+     "answers": [
+      {
+       "t": "レイ さん の ねこ です か。",
+       "r": "Rei-san no neko desu ka.",
+       "es": "¿Es tu gato?",
+       "also": [
+        "あなた の ねこ です か",
+        "の ねこ です か"
+       ],
+       "reply": [
+        {
+         "t": "いいえ。ハナ さん の ねこ です。",
+         "r": "Iie. Hana-san no neko desu.",
+         "es": "No. Es el gato de Hana."
+        }
+       ],
+       "go": "c"
+      }
+     ]
+    },
+    "c": {
+     "scene": "Pregúntale cómo se llama el gato.",
+     "answers": [
+      {
+       "t": "なまえ は なん です か。",
+       "r": "Namae wa nan desu ka.",
+       "es": "¿Cómo se llama?",
+       "also": [
+        "おなまえ は なん です か",
+        "おなまえ は",
+        "ねこ の なまえ は なん です か"
+       ],
+       "reply": [
+        {
+         "t": "モチ です。",
+         "r": "Mochi desu.",
+         "es": "Se llama Mochi."
+        }
+       ],
+       "go": "d"
+      }
+     ]
+    },
+    "d": {
+     "say": [
+      {
+       "t": "ねこ が すき です か。",
+       "r": "Neko ga suki desu ka.",
+       "es": "¿Te gustan los gatos?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "はい、すき です。",
+       "r": "Hai, suki desu.",
+       "es": "Sí, me gusta.",
+       "also": [
+        "はい",
+        "すき です",
+        "はい、だいすき です"
+       ],
+       "reply": [
+        {
+         "t": "モチ も うれしい です！",
+         "r": "Mochi mo ureshii desu!",
+         "es": "¡Mochi también se alegra!"
+        }
+       ],
+       "go": "e"
+      },
+      {
+       "t": "いいえ。",
+       "r": "Iie.",
+       "es": "No.",
+       "also": [
+        "いえ",
+        "すき じゃない です",
+        "すき では ありません"
+       ],
+       "reply": [
+        {
+         "t": "モチ は かなしい です…",
+         "r": "Mochi wa kanashii desu…",
+         "es": "Mochi se pone triste…"
+        }
+       ],
+       "go": "e"
+      }
+     ]
+    },
+    "e": {
+     "scene": "Pregúntale qué le gusta a Mochi.",
+     "answers": [
+      {
+       "t": "モチ は なに が すき です か。",
+       "r": "Mochi wa nani ga suki desu ka.",
+       "es": "¿Qué le gusta a Mochi?",
+       "also": [
+        "なに が すき です か"
+       ],
+       "reply": [
+        {
+         "t": "モチ は すし が すき です！",
+         "r": "Mochi wa sushi ga suki desu!",
+         "es": "¡A Mochi le gusta el sushi!"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "questions": [
+  {
+   "say": [
+    {
+     "t": "きょう は げんき です か。",
+     "r": "Kyō wa genki desu ka.",
+     "es": "¿Hoy estás bien?"
+    }
+   ],
+   "answers": [
+    {
+     "t": "はい、げんき です。",
+     "r": "Hai, genki desu.",
+     "es": "Sí, estoy bien.",
+     "also": [
+      "げんき です",
+      "とても げんき です"
+     ],
+     "reply": [
+      {
+       "t": "よかった！",
+       "r": "Yokatta!",
+       "es": "¡Me alegro!"
+      },
+      {
+       "t": "いい です ね。わたし も げんき です。",
+       "r": "Ii desu ne. Watashi mo genki desu.",
+       "es": "Qué bien. Yo también estoy bien."
+      }
+     ]
+    },
+    {
+     "t": "まあまあ です。",
+     "r": "Māmā desu.",
+     "es": "Más o menos.",
+     "also": [
+      "まあまあ"
+     ],
+     "reply": [
+      {
+       "t": "そう です か。がんばって！",
+       "r": "Sō desu ka. Ganbatte!",
+       "es": "Ya veo. ¡Ánimo!"
+      }
+     ]
+    },
+    {
+     "t": "つかれました。",
+     "r": "Tsukaremashita.",
+     "es": "Tengo cansancio.",
+     "also": [
+      "つかれた",
+      "ちょっと つかれました"
+     ],
+     "reply": [
+      {
+       "t": "そう です か。ゆっくり やすんで ください。",
+       "r": "Sō desu ka. Yukkuri yasunde kudasai.",
+       "es": "Ya veo. Descansa bien."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "t": "なに が すき です か。",
+     "r": "Nani ga suki desu ka.",
+     "es": "¿Qué te gusta?"
+    }
+   ],
+   "answers": [
+    {
+     "t": "{} が すき です。",
+     "r": "{} ga suki desu.",
+     "es": "Me gusta: {}.",
+     "also": [
+      "{} が だいすき です"
+     ],
+     "pool": "gustos",
+     "keep": "gusto",
+     "reply": [
+      {
+       "t": "{} です か。わたし も すき です！",
+       "r": "{} desu ka. Watashi mo suki desu!",
+       "es": "¿{}? ¡A mí también me gusta!"
+      },
+      {
+       "t": "{}！いい です ね。",
+       "r": "{}! Ii desu ne.",
+       "es": "¡{}! Qué bien."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "t": "おくに は どちら です か。",
+     "r": "O-kuni wa dochira desu ka.",
+     "es": "¿De qué país eres?"
+    }
+   ],
+   "answers": [
+    {
+     "t": "{} です。",
+     "r": "{} desu.",
+     "es": "De {}.",
+     "also": [
+      "{} から きました",
+      "{} から です",
+      "{}じん です"
+     ],
+     "pool": "paises",
+     "keep": "pais",
+     "reply": [
+      {
+       "t": "{} です か。いい です ね！",
+       "r": "{} desu ka. Ii desu ne!",
+       "es": "¿De {}? ¡Qué bien!"
+      },
+      {
+       "t": "わあ、{}！とおい です ね。",
+       "r": "Wā, {}! Tōi desu ne.",
+       "es": "¡Vaya, {}! Qué lejos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "t": "おしごと は なん です か。",
+     "r": "O-shigoto wa nan desu ka.",
+     "es": "¿En qué trabajas?"
+    }
+   ],
+   "answers": [
+    {
+     "t": "{} です。",
+     "r": "{} desu.",
+     "es": "Me dedico a esto: {}.",
+     "pool": "trabajos",
+     "keep": "trabajo",
+     "reply": [
+      {
+       "t": "{} です か。すごい！",
+       "r": "{} desu ka. Sugoi!",
+       "es": "¿{}? ¡Increíble!"
+      },
+      {
+       "t": "{} です か。たいへん です ね。",
+       "r": "{} desu ka. Taihen desu ne.",
+       "es": "¿{}? Debe de ser duro."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "t": "{} が すき です か。",
+     "r": "{} ga suki desu ka.",
+     "es": "¿Te gusta? {}."
+    }
+   ],
+   "pool": "gustos",
+   "answers": [
+    {
+     "t": "はい、すき です。",
+     "r": "Hai, suki desu.",
+     "es": "Sí, me gusta.",
+     "also": [
+      "はい",
+      "すき です",
+      "はい、だいすき です"
+     ],
+     "reply": [
+      {
+       "t": "わたし も すき です！",
+       "r": "Watashi mo suki desu!",
+       "es": "¡A mí también me gusta!"
+      },
+      {
+       "t": "いい です ね！",
+       "r": "Ii desu ne!",
+       "es": "¡Qué bien!"
+      }
+     ]
+    },
+    {
+     "t": "いいえ。",
+     "r": "Iie.",
+     "es": "No.",
+     "also": [
+      "いえ",
+      "すき じゃない です",
+      "すき では ありません"
+     ],
+     "reply": [
+      {
+       "t": "そう です か。",
+       "r": "Sō desu ka.",
+       "es": "Ah, ya veo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "t": "にほん が すき です か。",
+     "r": "Nihon ga suki desu ka.",
+     "es": "¿Te gusta Japón?"
+    }
+   ],
+   "answers": [
+    {
+     "t": "はい、すき です。",
+     "r": "Hai, suki desu.",
+     "es": "Sí, me gusta.",
+     "also": [
+      "はい",
+      "すき です",
+      "はい、だいすき です"
+     ],
+     "reply": [
+      {
+       "t": "わたし も すき です！",
+       "r": "Watashi mo suki desu!",
+       "es": "¡A mí también me gusta!"
+      },
+      {
+       "t": "いい です ね！",
+       "r": "Ii desu ne!",
+       "es": "¡Qué bien!"
+      }
+     ]
+    },
+    {
+     "t": "いいえ。",
+     "r": "Iie.",
+     "es": "No.",
+     "also": [
+      "いえ",
+      "すき じゃない です",
+      "すき では ありません"
+     ],
+     "reply": [
+      {
+       "t": "そう です か。",
+       "r": "Sō desu ka.",
+       "es": "Ah, ya veo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "t": "にほん の まんが が すき です か。",
+     "r": "Nihon no manga ga suki desu ka.",
+     "es": "¿Te gusta el manga japonés?"
+    }
+   ],
+   "answers": [
+    {
+     "t": "はい、すき です。",
+     "r": "Hai, suki desu.",
+     "es": "Sí, me gusta.",
+     "also": [
+      "はい",
+      "すき です",
+      "はい、だいすき です"
+     ],
+     "reply": [
+      {
+       "t": "わたし も すき です！",
+       "r": "Watashi mo suki desu!",
+       "es": "¡A mí también me gusta!"
+      },
+      {
+       "t": "いい です ね！",
+       "r": "Ii desu ne!",
+       "es": "¡Qué bien!"
+      }
+     ]
+    },
+    {
+     "t": "いいえ。",
+     "r": "Iie.",
+     "es": "No.",
+     "also": [
+      "いえ",
+      "すき じゃない です",
+      "すき では ありません"
+     ],
+     "reply": [
+      {
+       "t": "そう です か。",
+       "r": "Sō desu ka.",
+       "es": "Ah, ya veo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "t": "いぬ が すき です か、ねこ が すき です か。",
+     "r": "Inu ga suki desu ka, neko ga suki desu ka.",
+     "es": "¿Te gustan los perros o los gatos?"
+    }
+   ],
+   "answers": [
+    {
+     "t": "いぬ が すき です。",
+     "r": "Inu ga suki desu.",
+     "es": "Me gustan los perros.",
+     "also": [
+      "いぬ です"
+     ],
+     "reply": [
+      {
+       "t": "いぬ は やさしい です ね。",
+       "r": "Inu wa yasashii desu ne.",
+       "es": "Los perros son cariñosos."
+      }
+     ]
+    },
+    {
+     "t": "ねこ が すき です。",
+     "r": "Neko ga suki desu.",
+     "es": "Me gustan los gatos.",
+     "also": [
+      "ねこ です"
+     ],
+     "reply": [
+      {
+       "t": "ねこ は かわいい です ね。",
+       "r": "Neko wa kawaii desu ne.",
+       "es": "Los gatos son lindos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "t": "コーヒー です か、おちゃ です か。",
+     "r": "Kōhī desu ka, ocha desu ka.",
+     "es": "¿Café o té?"
+    }
+   ],
+   "answers": [
+    {
+     "t": "コーヒー が すき です。",
+     "r": "Kōhī ga suki desu.",
+     "es": "Me gusta el café.",
+     "also": [
+      "コーヒー です",
+      "コーヒー おねがいします"
+     ],
+     "reply": [
+      {
+       "t": "いい です ね！",
+       "r": "Ii desu ne!",
+       "es": "¡Qué bien!"
+      }
+     ]
+    },
+    {
+     "t": "おちゃ が すき です。",
+     "r": "Ocha ga suki desu.",
+     "es": "Me gusta el té.",
+     "also": [
+      "おちゃ です",
+      "おちゃ おねがいします"
+     ],
+     "reply": [
+      {
+       "t": "わたし も すき です！",
+       "r": "Watashi mo suki desu!",
+       "es": "¡A mí también me gusta!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "t": "にほんご は むずかしい です か。",
+     "r": "Nihongo wa muzukashii desu ka.",
+     "es": "¿Es difícil el japonés?"
+    }
+   ],
+   "answers": [
+    {
+     "t": "はい、むずかしい です。",
+     "r": "Hai, muzukashii desu.",
+     "es": "Sí, es difícil.",
+     "also": [
+      "はい",
+      "むずかしい です"
+     ],
+     "reply": [
+      {
+       "t": "だいじょうぶ！じょうず です よ。",
+       "r": "Daijōbu! Jōzu desu yo.",
+       "es": "¡No pasa nada! Lo haces bien."
+      }
+     ]
+    },
+    {
+     "t": "いいえ、おもしろい です。",
+     "r": "Iie, omoshiroi desu.",
+     "es": "No, es interesante.",
+     "also": [
+      "いいえ",
+      "おもしろい です",
+      "たのしい です"
+     ],
+     "reply": [
+      {
+       "t": "すごい！",
+       "r": "Sugoi!",
+       "es": "¡Increíble!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

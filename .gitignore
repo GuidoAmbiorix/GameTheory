@@ -3,3 +3,6 @@ dist
 *.local
 .vite
 work/
+# Voces grabadas: no se suben hasta confirmar que los audios sueltos se pueden repartir
+public/voz/
+src/content/hablar/*/voz.json

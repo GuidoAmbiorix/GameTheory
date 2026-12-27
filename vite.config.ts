@@ -37,6 +37,8 @@ export default defineConfig({
         runtimeCaching: [
           // Motor de ajedrez: se guarda la primera vez que se usa.
           { urlPattern: /\/stockfish\/.*\.wasm$/, handler: 'CacheFirst', options: { cacheName: 'stockfish', cacheableResponse: { statuses: [200] } } },
+          // Frases grabadas de «Hablar»: cada una se guarda al oírla.
+          { urlPattern: /\/voz\/.*\.m4a$/, handler: 'CacheFirst', options: { cacheName: 'voz', cacheableResponse: { statuses: [200] }, rangeRequests: true } },
           {
             urlPattern: /^https:\/\/fonts\.(googleapis|gstatic)\.com\/.*/i,
             handler: 'CacheFirst',
@@ -52,6 +54,6 @@ export default defineConfig({
   // El contenido de los libros va en su propio archivo para no mezclarlo con el código de la app.
   build: {
     chunkSizeWarningLimit: 6000,
-    rollupOptions: { output: { manualChunks: (id) => (id.includes('/src/content/') && !id.includes('/idiomas/') ? 'content' : undefined) } },
+    rollupOptions: { output: { manualChunks: (id) => (id.includes('/src/content/') && !/\/(idiomas|hablar)\//.test(id) ? 'content' : undefined) } },
   },
 })
