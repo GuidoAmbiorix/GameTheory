@@ -256,13 +256,16 @@ export function planBasic(base: BaseCourse, id: string, memory: Memory, rand: Ra
   ]
 }
 
+/** Lo que se pregunta en un turno: las charlas llevan copias de los turnos sueltos. */
+export const askedIn = (t: Turn) => JSON.stringify([t.scene, t.scenes, t.say])
+
 /** Charla sin fin con las clases elegidas: antes de repetir una pregunta salen todas las demás. */
 export function* endless(base: BaseCourse, ids: string[], rand: Rand = Math.random): Generator<Beat> {
   const classes = base.classes.filter((c) => ids.includes(c.id))
   const bags = new Map<string, Turn[]>()
   let order: TalkClass[] = []
   let talks: Talk[] = []
-  let last: Turn | undefined
+  let last = ''
   for (;;) {
     if (!order.length) order = shuffled(classes, rand)
     const c = order.pop()!
@@ -272,17 +275,18 @@ export function* endless(base: BaseCourse, ids: string[], rand: Rand = Math.rand
       // Los turnos con muchas piezas o situaciones salen más, porque cambian cada vez.
       if (!bag?.length) bags.set(c.id, (bag = shuffled(c.turns.flatMap((t) => (t.pool ? [t, t] : [t])), rand)))
       let turn = bag.pop()!
-      if (turn === last && bag.length) { bag.unshift(turn); turn = bag.pop()! }
+      if (askedIn(turn) === last && bag.length) { bag.unshift(turn); turn = bag.pop()! }
       // Si al barajar quedaron juntas las dos copias, no se repite: se pasa al tema siguiente.
-      if (turn === last) continue
-      last = turn
+      if (askedIn(turn) === last) continue
+      last = askedIn(turn)
       yield { part: 'Conversa', turn }
     }
     if (rand() < 0.4) {
       if (!talks.length) talks = shuffled(classes.flatMap((x) => x.talks), rand)
       const talk = talks.pop()
-      if (talk) {
-        last = undefined
+      if (talk && askedIn(talk.turns[talk.start]) !== last) {
+        const all = Object.values(talk.turns)
+        last = askedIn(all[all.length - 1])
         yield { part: 'Conversa', turn: talk.turns[talk.start], talk }
       }
     }

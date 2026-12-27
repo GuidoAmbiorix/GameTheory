@@ -7,7 +7,7 @@ import voz from '@/content/hablar/japones/voz.json'
 import japones from '@/content/idiomas/japones.json'
 import type { Course } from '@/modules/languages/course'
 import { lookup } from '@/modules/languages/lookup'
-import { answersOf, askOf, baseLevel, dealTurn, EMPTY_MEMORY, endless, fillSlot, judge, planBasic, planClass, readNumber, remember, sound, validateTalks, type Answer, type BaseCourse, type Beat, type TalkLevel, type Teacher, type Turn } from '@/modules/languages/talk'
+import { answersOf, askedIn, askOf, baseLevel, dealTurn, EMPTY_MEMORY, endless, fillSlot, judge, planBasic, planClass, readNumber, remember, sound, validateTalks, type Answer, type BaseCourse, type Beat, type TalkLevel, type Teacher, type Turn } from '@/modules/languages/talk'
 
 const level = content as unknown as TalkLevel
 const teacher = prof as unknown as Teacher
@@ -137,9 +137,20 @@ describe('clases de Hablar', () => {
   it('la charla sin fin da para horas sin repetir seguido', () => {
     const talk = endless(base, base.classes.map((c) => c.id), seeded(9))
     const beats: Beat[] = Array.from({ length: 1000 }, () => talk.next().value as Beat)
-    const asked = beats.map((b) => { const d = dealTurn(b.turn, base.pools); return `${d.scene}|${d.say?.[0].t}` })
+    const deal = seeded(5)
+    const asked = beats.map((b) => { const d = dealTurn(b.turn, base.pools, deal); return `${d.scene}|${d.say?.[0].t}` })
     expect(new Set(asked).size).toBeGreaterThan(450)
-    asked.forEach((x, i) => { if (i) expect(x).not.toBe(asked[i - 1]) })
+    // Con muchos comienzos distintos: nunca la misma pregunta dos veces seguidas, tampoco al entrar o salir de una charla.
+    const end = (b: Beat) => { const all = b.talk && Object.values(b.talk.turns); return askedIn(all ? all[all.length - 1] : b.turn) }
+    for (let s = 1; s <= 40; s++) for (const ids of [base.classes.map((c) => c.id), ['hola'], ['hola', 'gracias']]) {
+      const gen = endless(base, ids, seeded(s * 77))
+      let before = ''
+      for (let i = 0; i < 300; i++) {
+        const b = gen.next().value as Beat
+        expect(askedIn(b.turn)).not.toBe(before)
+        before = end(b)
+      }
+    }
     const one = endless(base, ['hola'], seeded(4))
     for (let i = 0; i < 60; i++) expect(base.classes[0].turns.concat(base.classes[0].talks[0].turns.t0)).toContainEqual((one.next().value as Beat).turn)
   })
