@@ -1,0 +1,772 @@
+@ rei | japones | Rei, el que perdió las palabras | Aliento
+# 1 | Piedra | いしこれた
+W | こい | koi | ven
+W | いし | ishi | piedra
+W | これ | kore | esto
+W | いたい | itai | duele
+W | したい | shitai | cadáver
+W | した | shita | abajo
+W | れい | Rei | Rei, su nombre
+V | cumbre | Cumbre nevada bajo la tormenta. Rei, de unos 40 años, de espaldas, con la capa de maestro rota.
+N | Dicen que fui un monstruo.
+N | Se quedan cortos.
+V | nueve | Nueve siluetas lo rodean en la nieve, con sellos rojos encendidos en los brazos.
+N | Nueve discípulos. Les enseñé palabras capaces de partir montañas.
+V | nueve@30,30,2 | Detalle de una de las siluetas: una mano firme, sin temblar.
+N | Hoy las usan contra mí.
+V | cero | Un puño cerrado con luz roja entre los dedos. La mano se abre: en la palma arde un cero.
+N | Había previsto ocho traiciones. Me equivoqué por una.
+N | Me queda una técnica, el Cero: volver a empezar. El precio son todas mis palabras.
+V | - | Oscuridad.
+V | ojo | Un ojo gris se abre en el barro.
+N | Funcionó.
+V | mina | Mina inmensa: andamios, antorchas diminutas y cientos de esclavos encadenados.
+N | Estoy vivo. Soy joven. Y soy propiedad de alguien.
+V | guardia | Un guardia enorme grita hacia Rei con la mano extendida.
+G | Guardia | こい！ | Koi! | ¡Ven!
+V | rei-frio | Primer plano de Rei, cubierto de barro, sin expresión.
+N | Oigo sonidos. No significan nada.
+N | Yo, que hice arder una ciudad con una sola sílaba.
+V | guardia@50,22,1.3 | El guardia grita otra vez, más cerca.
+G | Guardia | こい！ こい！ | Koi! Koi! | ¡Ven! ¡Ven!
+V | fila | Los demás esclavos corren hacia el guardia arrastrando cadenas.
+N | Todos corren hacia él. Entonces ese sonido significa «ven».
+V | tinta | El grito deja en el aire dos marcas de tinta roja que solo Rei puede ver.
+N | Y entonces lo veo. El sonido deja una marca. Nadie más la mira.
+T | こい
+V | brazo | Dos sellos rojos arden en el antebrazo derecho de Rei.
+N | Las perdí todas. Pero puedo recuperarlas, una por una.
+V | roca | El guardia golpea una roca con el bastón.
+G | Guardia | いし！ これ！ | Ishi! Kore! | ¡Piedra! ¡Esta!
+V | rei-calcula | Rei entrecierra los ojos, calculando.
+N | Dos sonidos. Uno es el nombre de la cosa. El otro solo la señala. ¿Cuál es cuál?
+V | roca@70,60,1.8 | El bastón golpea otra piedra, más pequeña.
+N | Otra piedra. Y repite uno solo.
+G | Guardia | いし！ | Ishi! | ¡Piedra!
+T | し
+V | martillo | El guardia le tira un martillo a los pies.
+N | Esto no es una piedra. Así que ahora usará el otro.
+G | Guardia | これ！ | Kore! | ¡Esto!
+T | れ
+V | rei-trabaja | Rei levanta el martillo entre los demás esclavos.
+N | Tres palabras en una mañana. Un niño tarda meses. Yo no tengo meses.
+V | guardia@50,22,1.3 | El guardia le señala algo y grita. Los otros esclavos lo miran.
+N | Si no entiendo a la primera, me golpeará.
+R | これ | kore | esto | koi | ishi
+V | preso | Un preso viejo cae bajo su carga y se agarra la pierna.
+G | Preso | いたい… いたい… | Itai… itai… | Me duele… me duele…
+T | た
+V | guardia-aparta | El guardia gira la cara, incómodo.
+N | El guardia aparta la vista. No soporta oír esa palabra. Anotado.
+V | arrastran | Dos hombres arrastran el cuerpo inmóvil del preso.
+N | Al mediodía, el viejo dejó de quejarse.
+G | Guardia | したい。 | Shitai. | Un cadáver.
+V | esclavos | Los esclavos bajan la cabeza. Uno murmura.
+G | Esclavo | したい… | Shitai… | Un cadáver…
+V | rei-frio@50,40,1.6 | Los ojos de Rei, quietos.
+N | Aquí, cuando un hombre deja de moverse, le cambian el nombre.
+N | No pienso aprender esa palabra desde dentro.
+V | piedra-late | Entre los escombros, una piedra del tamaño de un puño late en rojo.
+N | Al caer la tarde la encuentro. Una piedra que late como un corazón.
+G | Rei | いし… | Ishi… | Una piedra…
+V | guardia-acerca | El guardia se acerca. Su sombra cubre a Rei, que tapa la piedra con la mano.
+G | Guardia | これ… いし？ | Kore… ishi? | ¿Esto es… una piedra?
+N | Si la entrego, gano su confianza. Si la escondo, gano poder. ¿Qué vale más hoy?
+D | いたい！ | Itai! | ¡Me duele! | Te agarras la pierna y gritas. El guardia aparta la vista, como siempre. La piedra ya está en tu manga. | これ。 | Kore. | Esto. | Le entregas otra piedra, una cualquiera, con la cabeza baja. Se va satisfecho: desde hoy eres el esclavo obediente. Nadie registra a los obedientes.
+V | celda | Noche. Una celda de roca con hombres dormidos. Rei, despierto y encadenado.
+N | Doce hombres duermen. Yo no.
+V | mano-oscura | Rei extiende la mano hacia la piedra, al otro lado de la celda.
+G | Rei | いし… こい… | Ishi… koi… | Piedra… ven…
+V | - | Silencio.
+N | Nada.
+N | Dudé. Una palabra dicha con duda no es una palabra.
+V | rei-calcula@50,35,1.6 | Rei cierra los ojos y vuelve a abrirlos.
+N | Otra vez. Primero, su nombre.
+R | いし | ishi | piedra | kore | shita
+V | piedra-late@50,50,1.8 | La piedra se eleva un palmo del suelo, encendida.
+N | Ahora, la orden.
+R | こい | koi | ven | ishi | itai
+V | cadena | La piedra vuela hacia su mano. La cadena estalla en eslabones.
+G | Rei | いし！ こい！ | Ishi! Koi! | ¡Piedra! ¡Ven!
+V | - | Un eslabón rueda por el suelo hasta detenerse.
+V | guardia-puerta | El guardia abre la puerta de golpe, bastón en alto.
+G | Guardia | こい！ したい！ | Koi! Shitai! | ¡Ven! ¡Eres cadáver!
+V | rei-sonrie | Media sonrisa de Rei. La piedra gira sobre su palma.
+N | Ven. Esta mañana yo no conocía esa palabra. Ahora la conocemos los dos.
+G | Rei | こい。 | Koi. | Ven.
+V | golpe | La piedra cruza la celda en una línea roja. El bastón del guardia se parte.
+G | Guardia | いたい！ いたい！ | Itai! Itai! | ¡Me duele! ¡Me duele!
+V | grieta | El suelo de la celda se agrieta bajo la onda. Debajo solo hay negro.
+N | El suelo cede. Y de abajo sube una voz.
+R | した | shita | abajo | ishi | kore
+V | pozo | Un pozo negro sin fondo. Muy abajo, un punto de luz roja.
+G | Voz | した… した… | Shita… shita… | Abajo… abajo…
+V | rei-borde | Rei al borde del pozo. Detrás, antorchas que se acercan.
+N | Arriba, cincuenta guardias. Abajo, alguien que me espera.
+V | pozo@50,65,2.2 | El punto de luz roja parpadea, como un ojo.
+G | Voz | した… れい… | Shita… Rei… | Abajo… Rei…
+V | rei-ojos | Los ojos de Rei, abiertos de par en par por primera vez.
+N | Nadie en esta vida sabe mi nombre.
+# 2 | Nombre | なまえかの
+W | なまえ | namae | nombre
+W | いいえ | iie | no
+W | たかい | takai | caro
+W | の | no | de: une al dueño con lo suyo
+W | いま | ima | ahora
+W | なか | naka | adentro
+W | なかま | nakama | compañero
+W | かえれ | kaere | vuélvete
+V | caida | Rei cae por un pozo negro, agarrado a su cadena rota. La única luz es su brazo.
+N | La voz me llamó por mi nombre.
+N | Puedo huir de quien lo sabe. O averiguar cuánto más sabe.
+V | fondo | Rei de pie en un túnel inundado, el agua negra hasta los tobillos.
+N | Quien conoce tu nombre tiene una mano en tu cuello.
+V | puerta | Una puerta de hierro cubierta de sellos apagados. En una ranura, dos ojos viejos.
+G | Voz | れい。 | Rei. | Rei.
+V | 1:rei-calcula@50,35,1.6 | Rei entrecierra los ojos.
+N | No contesto. Contestar es firmar.
+V | puerta@50,40,2 | Los ojos de la ranura se estrechan, divertidos.
+G | Voz | なまえ？ | Namae? | ¿Nombre?
+V | dedo | Un dedo huesudo sale por la ranura y apunta al pecho de Rei.
+G | Voz | なまえ。 れい。 | Namae. Rei. | Nombre: Rei.
+V | 1:tinta | El sonido deja en el aire marcas de tinta roja.
+N | Un sonido nuevo, y después el mío. Está nombrando los nombres.
+T | なまえ
+V | senala | Rei apunta con el dedo a los ojos de la ranura.
+N | Un nombre por otro. Es lo justo.
+R | なまえ | namae | nombre | shitai | kore
+V | puerta@50,40,2.4 | Los ojos ríen y se mueven de lado a lado.
+G | Voz | いいえ。 いいえ。 | Iie. Iie. | No. No.
+V | piedra | Rei muestra la piedra roja delante de la ranura. La luz baña la puerta.
+N | «No». Me acaba de regalar una palabra para negarme otra.
+G | Rei | いし。 | Ishi. | Una piedra.
+V | codicia | Los ojos viejos, muy abiertos, con el reflejo rojo de la piedra.
+G | Voz | これ… たかい… たかい… | Kore… takai… takai… | Esto… es caro… caro…
+V | codicia@50,45,1.8 | Una pupila tiembla.
+N | No ha dicho «bonita». Así solo se mira un precio.
+T | か
+V | regateo | Una mano arrugada sale a coger la piedra. Rei la aparta en el último instante.
+G | Rei | いいえ。 たかい。 | Iie. Takai. | No. Es cara.
+V | viejo-senala | El dedo señala la piedra, y después a Rei.
+G | Voz | れいの いし。 れいの なまえ。 | Rei no ishi. Rei no namae. | La piedra de Rei. El nombre de Rei.
+V | - | Oscuridad.
+N | Un sonido diminuto entre la piedra y yo. Entre mi nombre y yo.
+N | Une al dueño con lo suyo. Quien lo domina puede quitar cosas.
+T | の
+V | 1:brazo | Los sellos arden en el antebrazo de Rei.
+N | Lo que es mío, que lo diga yo.
+R | れいの | Rei no | de Rei | Rei wa | kore no
+V | antorchas | Arriba, en la boca del pozo, un círculo de antorchas. Bajan cuerdas.
+G | Guardia | いま！ こい！ | Ima! Koi! | ¡Ahora! ¡Ven!
+V | cuerdas | Guardias descuelgan por las paredes. El primero golpea el agua con el bastón.
+G | Guardia | いま！ いま！ | Ima! Ima! | ¡Ahora! ¡Ahora!
+V | rendija | La puerta se abre un palmo. Dentro, oscuridad total.
+G | Voz | なか！ いま！ なか！ | Naka! Ima! Naka! | ¡Adentro! ¡Ahora! ¡Adentro!
+V | entre-dos | Rei entre las antorchas que bajan y la puerta entreabierta.
+N | «Ahora» la gritan los dos. La otra solo la dice el viejo.
+R | なか | naka | adentro | nama | kana
+V | entre-dos@50,45,1.8 | La cara de Rei, mitad naranja, mitad negra.
+N | El guardia quiere matarme. El viejo quiere usarme. Al segundo le conviene que viva.
+D | なか。 | Naka. | Adentro. | Entras de un salto y la puerta se cierra. Le debes un favor al viejo, y él lo sabe. | いいえ。 | Iie. | No. | Te plantas. La piedra sale sola y le rompe el bastón al primero. Después entras caminando, sin deberle nada a nadie. El viejo toma nota.
+V | viejo | Un viejo enorme y consumido, encadenado a la pared. Cientos de sellos apagados le cubren la piel.
+G | Viejo | なかま。 | Nakama. | Compañero.
+V | viejo-gesto | El viejo se señala a sí mismo, y luego a Rei.
+G | Viejo | れいの なかま。 | Rei no nakama. | Compañero de Rei.
+V | 1:rei-frio | Rei lo mira sin expresión.
+G | Rei | なかま？ | Nakama? | ¿Compañero?
+V | 1:nueve | Nueve siluetas en la nieve, con los sellos encendidos.
+N | Nueve personas me llamaron así.
+V | 1:rei-frio@50,40,1.6 | Los ojos de Rei, helados.
+G | Rei | いいえ。 | Iie. | No.
+V | puerta-golpe | La puerta de hierro se abomba por los golpes. Entra luz naranja por las grietas.
+G | Guardia | いま！ | Ima! | ¡Ahora!
+V | palma-puerta | El viejo apoya la palma en la puerta, sin prisa.
+G | Viejo | かえれ。 | Kaere. | Vuélvete.
+V | guardias-giran | Al otro lado, los guardias dan media vuelta a la vez, con los ojos vacíos.
+G | Guardia | かえれ… かえれ… | Kaere… kaere… | Vuélvete… vuélvete…
+N | No los ha empujado. Les ha dicho que vuelvan. Y vuelven.
+V | sello-muere | En el pecho del viejo, un sello se deshace en ceniza.
+N | Una de sus letras se apaga para siempre. Así que eso es lo que cuesta.
+V | viejo-ofrece | El viejo abre la mano: sobre ella flota la palabra, en rojo.
+N | Me la ofrece. Si la leo bien, será mía. Si dudo, me echará a mí.
+R | かえれ | kaere | vuélvete | nakama | takai
+V | rei-sienta | Rei se sienta frente al viejo, de igual a igual. Diez sellos brillan en su brazo.
+N | Vacía un pasillo con una palabra. Entonces, ¿por qué sigue encadenado?
+G | Rei | いまの なまえ。 | Ima no namae. | Tu nombre de ahora.
+V | viejo-cero | El viejo levanta la mano derecha. En la palma tiene la misma cicatriz: un cero.
+G | Viejo | なまえ… いいえ。 | Namae… iie. | Nombre… no.
+V | 1:rei-ojos | Los ojos de Rei, abiertos de par en par.
+N | Creía que solo yo conocía la técnica del Cero.
+V | - | Oscuridad.
+N | Él también volvió a empezar. ¿Quién lo traicionó a él?
+# 3 | No moriré | はあせんに
+W | せんせい | sensei | maestro
+W | なに | nani | qué
+W | あれ | are | aquello
+W | は | wa | marca de qué se habla. Se escribe «ha»
+W | あなた | anata | tú
+W | あん | An | An, su nombre
+W | はなせ | hanase | suelta
+W | にせ | nise | falso
+W | はい | hai | sí
+W | しにません | shinimasen | no moriré
+V | rendija-an | Por una grieta de la pared se cuela An, una joven de la edad de Rei, con un cuenco en la mano.
+N | El viejo tiene visitas.
+G | An | せんせい！ | Sensei! | ¡Maestro!
+V | 2:viejo | El viejo inclina la cabeza, como quien recibe a un alumno.
+N | No lo llama por su nombre. Lo llama por lo que le debe.
+T | せん
+V | an-cuchillo | An descubre a Rei. El cuenco cae al suelo; en su mano hay un cuchillo.
+G | An | なに！？ あれは なに！？ | Nani!? Are wa nani!? | ¿¡Qué!? ¿¡Qué es aquello!?
+V | viejo-rie | El viejo ríe sin ruido.
+G | Viejo | あれは れい。 | Are wa Rei. | Aquello es Rei.
+V | 1:rei-calcula | Rei, inmóvil ante el cuchillo.
+N | Me llama «aquello». Bien. Nadie vigila a una cosa.
+T | あに
+V | an-cuchillo@50,40,1.7 | La punta del cuchillo, a un palmo de la cámara.
+N | Me señala y repite la pregunta.
+R | あれ | are | aquello | kore | rei
+V | polvo-ha | El dedo del viejo dibuja una letra en el polvo.
+N | Se dibuja «ha». Pero cuando señala de quién se habla, suena «wa».
+N | Hasta las letras mienten aquí.
+T | は
+V | an-duda | An baja un poco el cuchillo. Tiene los ojos de quien duerme poco.
+G | An | あなたは… なに？ | Anata wa… nani? | Tú… ¿qué eres?
+V | cara-a-cara | Rei y An, de perfil, con el cuchillo entre los dos.
+G | Rei | れい。 あなたは？ | Rei. Anata wa? | Rei. ¿Y tú?
+G | An | あん。 | An. | An.
+V | 1:rei-frio | Rei la observa.
+N | Da su nombre sin pedir nada a cambio.
+N | O es tonta, o es valiente. Aún no sé cuál de las dos dura menos.
+V | puerta-revienta | La puerta revienta. Entran el capataz, con abrigo largo, y diez guardias.
+N | Los que se fueron han vuelto. Con alguien que no obedece a los viejos.
+V | an-presa | Un guardia agarra a An por el brazo. Ella forcejea.
+G | An | はなせ！ はなせ！ | Hanase! Hanase! | ¡Suelta! ¡Suelta!
+G | An | せんせい！ | Sensei! | ¡Maestro!
+V | capataz | El capataz sostiene la cadena rota de Rei entre dos dedos.
+G | Capataz | これは なに？ | Kore wa nani? | ¿Qué es esto?
+V | an-mira | An, sujeta, mira a Rei sin querer.
+N | Busca a quien rompió la cadena. Y An no sabe mentir: ya me está mirando.
+V | frasco | El capataz destapa un frasco. El humo negro baja en vez de subir.
+N | La prueba de la mina. Quien tiene poder sobrevive al veneno. A los demás los entierran.
+V | dos-piedras | Detrás de su espalda, el viejo muestra dos piedras rojas idénticas.
+G | Viejo | これは いし。 あれは… にせ。 | Kore wa ishi. Are wa… nise. | Esta es una piedra. Aquella… es falsa.
+G | Rei | にせ？ | Nise? | ¿Falsa?
+G | Viejo | はい。 にせ。 | Hai. Nise. | Sí. Falsa.
+V | dos-piedras@50,45,1.6 | Las dos piedras laten a la vez.
+N | Una me protege. La otra no. Y al hablar, ha mirado la izquierda un instante de más.
+V | 1:rei-calcula@50,35,1.6 | Rei entrecierra los ojos.
+N | Si me quiere vivo, mira la buena. Si quiere mi cero, mira la falsa. ¿Qué gana conmigo muerto?
+D | これ。 | Kore. | Esta. | Coges la que miraba. Era la buena: te necesita vivo. Ahora sabes cuánto vales para él. | あれ。 | Are. | Aquella. | Coges la otra, y se deshace en tu mano: era la falsa. El viejo no te avisa. Te estaba midiendo, y ahora tú a él.
+V | capataz-dedo | El capataz recorre la celda con el dedo y se detiene en An.
+G | Capataz | あなた。 | Anata. | Tú.
+V | an-miedo | An niega con la cabeza, sin voz.
+G | An | いいえ… | Iie… | No…
+V | rei-avanza | Rei da un paso y se pone entre los dos.
+G | Rei | はい。 | Hai. | Sí.
+N | Si bebe ella, muere, y el viejo pierde a la única que puede salir. Si bebo yo, sabré qué valen mis letras.
+N | No es valentía. Son cuentas.
+V | bebe | Rei vacía el frasco de un trago, mirando al capataz.
+V | - | Negro total.
+N | El veneno no busca el cuerpo. Busca la duda.
+V | 1:nueve@50,30,1.5 | Las nueve siluetas, más cerca que nunca.
+N | «Te equivocaste por uno.»
+V | sellos-apagan | En su brazo, los sellos se apagan uno detrás de otro.
+N | Las estoy perdiendo. No. Es una mano que aprieta. Y a una mano se le puede dar una orden.
+R | はなせ | hanase | suelta | nakama | sensei
+V | rodilla | Rei con una rodilla en tierra. El humo negro le sale por la boca.
+G | Rei | はなせ。 | Hanase. | Suelta.
+V | 1:ojo | Un ojo gris se abre.
+N | Y ahora, la única frase que importa.
+R | しにません | shinimasen | no moriré | iie | nani
+V | onda | Una onda roja nace de Rei y barre la celda. Los guardias salen despedidos.
+G | Rei | しにません！ | Shinimasen! | ¡No moriré!
+V | - | Cae polvo. Nadie habla.
+V | capataz-suelo | El capataz, en el suelo, sin sombrero, con la cadena rota sobre el pecho.
+G | Capataz | なに… | Nani… | ¿Qué…?
+V | an-asombro | An, libre, mira a Rei con miedo y con algo que no es miedo.
+G | An | しにません…？ | Shinimasen…? | ¿No mueres…?
+V | rei-quince | Rei se pone en pie. Quince sellos le arden del codo a la muñeca.
+G | Rei | はい。 しにません。 | Hai. Shinimasen. | Sí. No moriré.
+V | an-inclina | An inclina la cabeza.
+G | An | せんせい。 | Sensei. | Maestro.
+V | viejo-borra | Detrás, el viejo borra algo en el polvo con el pie.
+N | An no miraba al viejo cuando lo dijo. Él también se dio cuenta.
+V | polvo-nombre | En el polvo quedan trazos a medio borrar.
+N | Había un nombre escrito. No le dio tiempo a borrarlo entero.
+V | 1:rei-ojos@50,50,1.3 | Los ojos de Rei, muy abiertos.
+N | Era el de uno de mis nueve.
+# 4 | Mentira | うそてとす
+W | うそ | uso | mentira
+W | まて | mate | espera
+W | とまれ | tomare | alto
+W | そと | soto | afuera
+W | うえ | ue | arriba
+W | すこし | sukoshi | un poco
+W | て | te | mano
+V | 3:polvo-nombre | Trazos a medio borrar en el polvo.
+N | Sé leer lo que falta de un nombre. Llevo dos vidas haciéndolo.
+V | rei-polvo | Rei señala el polvo. El viejo mira a otro lado.
+G | Rei | なまえは？ | Namae wa? | ¿Y el nombre?
+G | Viejo | なまえ？ いいえ。 | Namae? Iie. | ¿Nombre? No.
+V | an-susurra | An, junto a Rei, mueve apenas los labios.
+G | An | うそ。 | Uso. | Mentira.
+V | 1:tinta | El susurro deja tinta roja en el aire.
+N | No la conozco. Pero conozco la cara que se pone al decirla.
+T | うそ
+V | 2:viejo@50,30,1.8 | El viejo sostiene la mirada de Rei.
+N | Quien miente con una palabra de poder la pierde. El viejo ha mentido con palabras corrientes. Sabe hacerlo.
+R | うそ | uso | mentira | soto | ue
+V | rei-cerca | Rei acerca su cara a la del viejo.
+G | Rei | せんせい。 うそ。 | Sensei. Uso. | Maestro. Mentira.
+V | viejo-asiente | El viejo cierra los ojos y asiente.
+G | Viejo | はい。 すこし。 | Hai. Sukoshi. | Sí. Un poco.
+V | an-dedos | An junta dos dedos hasta casi tocarse.
+G | An | すこし？ | Sukoshi? | ¿Un poco?
+N | Entre los dedos de An cabe un grano de arroz. En esa mentira cabe un hombre.
+T | す
+V | 3:capataz-suelo | El capataz se levanta apoyándose en la pared.
+G | Capataz | とまれ！ | Tomare! | ¡Alto!
+V | silbato | El capataz sopla un silbato de hueso. Arriba responden otros diez.
+G | Guardia | とまれ！ とまれ！ | Tomare! Tomare! | ¡Alto! ¡Alto!
+T | とて
+V | viejo-techo | El viejo señala el techo con la barbilla.
+G | Viejo | うえ… いいえ。 | Ue… iie. | Arriba… no.
+V | viejo-pared | Luego señala una pared de roca, igual que las demás.
+G | Viejo | そと。 | Soto. | Afuera.
+V | 1:rei-calcula | Rei calcula.
+N | Arriba, veinte guardias. Y detrás de esa pared, si no miente, el mundo.
+R | そと | soto | afuera | uso | mate
+V | viejo-cadena | El viejo levanta las manos encadenadas.
+G | Viejo | れい。 て。 | Rei. Te. | Rei. Las manos.
+G | Rei | て？ | Te? | ¿Las manos?
+V | cadena-vieja | La cadena del viejo: cada eslabón lleva una palabra grabada.
+N | Este es el precio. Yo lo suelto, él abre la pared. ¿Y si cobra y no paga?
+D | まて。 | Mate. | Espera. | Primero la pared. El viejo sonríe con la mitad de la boca, y la roca se abre un palmo. Ahora paga cada uno un poco cada vez. | て。 | Te. | La mano. | Rompes la cadena primero. El viejo podría irse solo. No se va, y eso te preocupa más que si se fuera.
+V | cadena-rota | Los eslabones caen. Las palabras grabadas se apagan una a una.
+G | Viejo | そと… そと… | Soto… soto… | Afuera… afuera…
+V | pared-abre | La roca se abre como una boca. Sopla un aire tibio.
+G | An | まて！ うえ！ うえ！ | Mate! Ue! Ue! | ¡Espera! ¡Arriba! ¡Arriba!
+V | techo-cae | El techo se desploma entre ellos y los guardias.
+G | Rei | て！ | Te! | ¡La mano!
+V | mano-an | La mano de An agarrada a la muñeca de Rei.
+N | La he cogido sin pensarlo. Es la primera vez que hago algo sin pensarlo.
+R | まて | mate | espera | tomare | sensei
+V | - | Oscuridad. Alguien tose.
+V | tunel | Un túnel tan alto que la luz no llega al techo. El viejo camina delante.
+G | An | すこし… まて… | Sukoshi… mate… | Espera… un poco…
+R | すこし | sukoshi | un poco | soto | shitai
+V | an-oido | An se acerca al oído de Rei, sin dejar de mirar al viejo.
+G | An | せんせいの なまえ… うそ。 | Sensei no namae… uso. | El nombre del maestro… es mentira.
+V | 1:rei-ojos | Los ojos de Rei.
+N | Llevo tres días con un hombre sin nombre. Y la única que me avisa es la que no sabe mentir.
+V | tunel-fondo | Al fondo del túnel, algo grande respira.
+G | An | とまれ… | Tomare… | Alto…
+R | とまれ | tomare | alto | mate | soto
+# 5 | Grande | くさきけお
+W | おおきい | ookii | grande
+W | くさい | kusai | apesta
+W | きて | kite | ven, por favor
+W | たすけて | tasukete | ayúdame
+W | あけて | akete | abre
+W | おきて | okite | despierta
+W | いく | iku | ir
+V | respira | Una pared del túnel se hincha y se deshincha, muy despacio.
+N | Las paredes no respiran.
+V | an-nariz | An se tapa la nariz con la manga.
+G | An | くさい… くさい！ | Kusai… kusai! | Apesta… ¡apesta!
+V | 1:tinta | Marcas rojas en el aire podrido.
+T | くさ
+V | 1:rei-frio@50,40,1.6 | Rei respira por la boca.
+N | La manga en la nariz lo explica todo. Hay palabras que se entienden antes de aprenderlas.
+R | くさい | kusai | apesta | ishi | uso
+V | viejo-serio | El viejo, por primera vez, no sonríe.
+G | Viejo | おおきい。 | Ookii. | Es grande.
+V | viejo-brazos | Abre los brazos todo lo que puede. No le bastan.
+G | Viejo | おおきい… おおきい。 | Ookii… ookii. | Grande… muy grande.
+T | おき
+V | 1:rei-frio | Rei no se mueve.
+N | Un hombre que vacía pasillos tiene miedo de lo que hay ahí. Eso no es miedo. Es información.
+R | おおきい | ookii | grande | kusai | itai
+V | puerta-piedra | Una puerta de piedra enorme. Al otro lado, golpes débiles y voces.
+G | Voces | たすけて… たすけて… | Tasukete… tasukete… | Ayuda… ayuda…
+V | an-corre | An corre hacia la puerta y apoya la frente.
+G | Voces | たすけて！ あけて！ あけて！ | Tasukete! Akete! Akete! | ¡Ayuda! ¡Abran! ¡Abran!
+T | け
+V | an-suplica | An tira de la manga de Rei.
+G | An | れい！ きて！ きて！ | Rei! Kite! Kite! | ¡Rei! ¡Ven, por favor! ¡Ven!
+N | «Ven», otra vez. Pero esta no es una orden. Suena a deberle algo a alguien.
+V | viejo-niega | El viejo niega.
+G | Viejo | いいえ。 いく。 | Iie. Iku. | No. Vamos.
+V | tres-caminos | Un túnel sigue recto. Al lado, la puerta. Entre los dos, la pared que respira.
+N | El viejo dice «ir» y mira el túnel. An dice «ayuda» y mira la puerta.
+R | たすけて | tasukete | ayúdame | okite | akete
+V | 1:rei-calcula@50,35,1.6 | Rei entrecierra los ojos.
+N | Doce hombres débiles hacen ruido. Eso los vuelve inútiles.
+N | O los vuelve perfectos, si lo que respira caza por el oído.
+D | あけて。 | Akete. | Abre. | Los sacas porque un grupo grande se come despacio. An te mira como si fueras bueno. No la corriges. | いく。 | Iku. | Vamos. | Das tres pasos por el túnel. An no te sigue. Sin ella no sabes volver, así que regresas. Aprendes lo que vale: exactamente tres pasos.
+V | puerta-palabra | En la piedra hay una palabra grabada, sin brillo.
+N | Una cerradura que solo pide que la lean.
+R | あけて | akete | abre | kaere | mate
+V | puerta-abierta | La puerta gira. Doce esclavos flacos retroceden ante la luz.
+G | Esclavo | そと？ | Soto? | ¿Afuera?
+G | An | はい！ きて！ | Hai! Kite! | ¡Sí! ¡Vengan!
+V | nina-dormida | Un muchacho no se levanta. An le sacude el hombro.
+G | An | おきて… おきて… おきて！ | Okite… okite… okite! | Despierta… despierta… ¡despierta!
+V | muchacho-ojos | El muchacho abre los ojos y mira por encima de An.
+G | Muchacho | おおきい… | Ookii… | Es grande…
+V | pared-ojo | La pared se abre por la mitad. No es una pared. Es un párpado.
+N | Debajo no hay un ojo. Hay una cicatriz.
+V | - | Silencio absoluto.
+N | Está ciega. Entonces caza por el oído.
+V | rei-callar | Rei se lleva un dedo a los labios. Doce hombres dejan de respirar.
+V | cuenco | El cuenco de An, colgado de su cinturón, golpea contra la roca.
+N | Un sonido. Uno solo.
+R | おきて | okite | despierta | kite | tomare
+V | bestia | Una bestia blanca, sin ojos, se desenrolla del muro. Llena el túnel entero.
+G | An | きて！ いく！ | Kite! Iku! | ¡Vengan! ¡Vamos!
+V | huyen | Quince siluetas corren hacia una grieta de luz pálida.
+G | Esclavo | くさい！ | Kusai! | ¡Apesta!
+N | Incluso ahora. La gente siempre dice lo que menos falta hace.
+# 6 | Luna | りるらよつ
+W | よる | yoru | noche
+W | つき | tsuki | luna
+W | つよい | tsuyoi | fuerte
+W | くる | kuru | viene
+W | いる | iru | está ahí
+W | くすり | kusuri | medicina
+W | さよなら | sayonara | adiós
+V | caverna | Una caverna redonda. Muy arriba, un agujero, y en él la luna llena.
+N | La primera luz que no es de fuego en no sé cuántos años.
+V | esclavos-luna | Los esclavos miran hacia arriba con la boca abierta.
+G | Esclavo | つき… つき… | Tsuki… tsuki… | La luna… la luna…
+V | an-luna | La cara de An, blanca de luna.
+G | An | よる… よる… | Yoru… yoru… | La noche… es de noche…
+N | Nació aquí abajo. Sabía la palabra, pero nunca la había visto.
+T | つよる
+V | tunel-oido | La oreja de Rei, pegada a la roca.
+G | An | いる？ いる？ | Iru? Iru? | ¿Está ahí? ¿Está?
+G | Rei | いる。 | Iru. | Está ahí.
+V | bestia-sombra | Una sombra blanca cruza la boca del túnel, sin prisa.
+G | Viejo | くる… くる… | Kuru… kuru… | Viene… viene…
+R | くる | kuru | viene | iru | yoru
+V | 1:rei-calcula | Rei cuenta en silencio.
+N | Quince personas. Una salida, a treinta metros de altura. Y cualquier palabra nos mata.
+V | viejo-herido | El viejo se aparta la túnica. Tiene un corte largo en el costado.
+G | An | せんせい！ くすり… くすり！ | Sensei! Kusuri… kusuri! | ¡Maestro! Medicina… ¡medicina!
+V | an-boca | An se tapa la boca. Demasiado tarde.
+T | り
+V | bestia-cara | La cara sin ojos de la bestia, a un palmo de ellos.
+N | No respires. No pienses en respirar.
+V | - | Nada se mueve.
+V | gota | Una gota cae del techo. La bestia gira la cabeza hacia el sonido.
+N | No nos busca a nosotros. Busca el último ruido.
+R | いる | iru | está ahí | iku | uso
+V | piedra-lejos | Rei lanza la piedra roja al otro extremo de la caverna.
+G | Rei | いし。 いく。 | Ishi. Iku. | Piedra. Va.
+V | bestia-salta | La bestia se lanza contra el ruido y arranca media pared.
+G | Muchacho | つよい… | Tsuyoi… | Es fuerte…
+V | cuerda-viva | Los esclavos trepan unos sobre otros, formando una escalera hacia la luna.
+N | Alguien tiene que quedarse abajo haciendo ruido. Todos lo saben. Nadie lo dice.
+V | esclavo-viejo | Un esclavo mayor, el de la barba gris, baja de la escalera.
+G | Barba gris | よる… つき… | Yoru… tsuki… | La noche… la luna…
+N | Se la bebe con los ojos. Ya tiene lo que quería.
+V | barba-martillo | Coge un martillo y se aleja hacia la oscuridad.
+G | Barba gris | さよなら。 | Sayonara. | Adiós.
+T | ら
+V | an-grita | An abre la boca para gritar. La mano de Rei se la tapa.
+G | Rei | いいえ。 | Iie. | No.
+N | Si lo llama, muere él y morimos todos. Si calla, muere él.
+D | さよなら。 | Sayonara. | Adiós. | Lo dices tan bajo que solo él lo oye. Se vuelve una vez. No sabes por qué lo has dicho: no sirve de nada. | つよい。 | Tsuyoi. | Es fuerte. | Es un cálculo, y también es verdad. El hombre sonríe como si le hubieras pagado.
+V | martillazos | Lejos, en la oscuridad, golpes de martillo. Firmes. Alegres casi.
+N | Uno. Dos. Tres. Cuatro.
+V | - | Los golpes se detienen.
+R | さよなら | sayonara | adiós | tsuyoi | tasukete
+V | suben | Rei sube el último. Debajo, la caverna vacía y la luna en un charco.
+G | An | つよい… つよい… | Tsuyoi… tsuyoi… | Fuerte… era fuerte…
+N | No habla de la bestia.
+V | an-llora | An llora sin hacer ruido. Ha aprendido rápido.
+G | An | さよなら… | Sayonara… | Adiós…
+R | つよい | tsuyoi | fuerte | kusai | takai
+V | viejo-luna | El viejo aprieta la herida y mira a Rei, no a la luna.
+G | Viejo | くすり… いいえ。 れい、くる。 | Kusuri… iie. Rei, kuru. | Medicina… no. Rei, algo viene.
+V | humo | Por el agujero de arriba, sobre la luna, empieza a entrar humo.
+R | くすり | kusuri | medicina | kuru | tsuki
+# 7 | Vida | もみちひ
+W | ひ | hi | fuego
+W | みて | mite | mira
+W | みち | michi | camino
+W | ひと | hito | persona
+W | ひとり | hitori | una persona sola
+W | もう | mō | ya
+W | いのち | inochi | vida
+W | ちから | chikara | poder
+V | fuego | Los túneles de arriba arden. El capataz camina entre las llamas con un pañuelo en la boca.
+N | No baja a buscarnos. Quema su propia mina para que salgamos.
+V | an-fuego | An señala el resplandor.
+G | An | ひ！ みて！ ひ！ みて！ | Hi! Mite! Hi! Mite! | ¡Fuego! ¡Mira! ¡Fuego! ¡Mira!
+T | ひみ
+V | 1:rei-frio | El fuego en los ojos de Rei.
+N | Ayer yo habría hecho lo mismo. Eso me ayuda a saber qué hará después.
+R | みて | mite | mira | mate | kite
+V | bifurcacion | El túnel se divide. A la izquierda, aire limpio. A la derecha, humo.
+G | An | みち… みち？ | Michi… michi? | El camino… ¿qué camino?
+T | ち
+V | viejo-derecha | El viejo señala el humo.
+G | Viejo | みち。 | Michi. | El camino.
+N | El aire limpio es una invitación. El capataz ha dejado una puerta abierta para ver quién la cruza.
+V | esclavos-dudan | Los esclavos miran el aire limpio.
+G | Esclavo | いいえ！ ひ！ | Iie! Hi! | ¡No! ¡Fuego!
+V | rei-divide | Rei, entre los dos caminos.
+N | Si van todos por el humo, viven todos. Pero nadie irá primero.
+R | みち | michi | camino | inochi | tsuki
+V | rei-entra | Rei entra solo en el humo, sin mirar atrás.
+G | Esclavo | ひとり…？ ひとり…？ | Hitori…? Hitori…? | ¿Solo…? ¿Él solo…?
+V | an-entra | An entra detrás.
+G | An | いいえ。 ひとり… いいえ。 | Iie. Hitori… iie. | No. Solo… no.
+V | todos-entran | Uno a uno, los demás la siguen.
+N | Nadie me ha seguido a mí. La han seguido a ella. Anotado.
+V | humo-denso | Siluetas en el humo, cada una con la mano en el hombro de la anterior.
+G | An | ひと… ひと… ひと… | Hito… hito… hito… | Una persona… una persona… una persona…
+N | Los toca uno por uno. Así que esa era la palabra.
+R | ひとり | hitori | una persona sola | futari | kusuri
+V | 3:capataz | El capataz los espera a la salida, solo, con el látigo enrollado.
+G | Capataz | もう… いく？ | Mō… iku? | ¿Ya… se van?
+T | も
+V | latigo | El látigo se cierra en el cuello del muchacho.
+G | Capataz | いのち。 | Inochi. | Una vida.
+V | capataz-ofrece | El capataz enseña la otra palma, vacía, hacia Rei.
+G | Capataz | あなたの ちから。 | Anata no chikara. | Tu poder.
+N | Una vida por mi poder. Cree que la oferta es difícil.
+V | muchacho-mira | El muchacho no suplica. Solo mira.
+G | Muchacho | れい… いのち… | Rei… inochi… | Rei… la vida…
+V | 1:rei-calcula@50,35,1.6 | Rei calcula.
+N | El muchacho no vale nada. Pero trece personas están mirando cuánto vale para mí.
+D | いのち。 | Inochi. | La vida. | Entregas tu brazo. Los sellos pasan al látigo… y con ellos la palabra «suelta», que ya no te obedece solo a ti. El látigo se abre. Un buen veneno se da a beber como un regalo. | ちから。 | Chikara. | El poder. | «Quédatelo», dices con los ojos, y sonríes. El capataz duda si de verdad no te importa. Esa duda le abre los dedos, y a ti te bastan.
+V | latigo-suelta | El látigo se desenrosca como una serpiente asustada.
+G | Rei | はなせ。 | Hanase. | Suelta.
+V | capataz-cae | El capataz retrocede hacia sus propias llamas.
+G | Capataz | ちから… ちから… | Chikara… chikara… | Ese poder… ese poder…
+R | ちから | chikara | poder | inochi | tsuyoi
+V | muchacho-tose | El muchacho respira, abrazado por An.
+G | An | もう すこし… もう すこし… | Mō sukoshi… mō sukoshi… | Ya falta poco… ya falta poco…
+G | Muchacho | みて… | Mite… | Mira…
+N | No me da las gracias. Señala algo a mi espalda.
+R | もう | mō | ya | mite | michi
+V | puerta-blanca | Al final del túnel, una puerta de luz blanca.
+G | An | そと… | Soto… | Afuera…
+R | いのち | inochi | vida | uso | hitori
+# 8 | Nieve | わやめゆ
+W | ゆき | yuki | nieve
+W | つめたい | tsumetai | frío al tacto
+W | やま | yama | montaña
+W | わたし | watashi | yo
+W | わかりません | wakarimasen | no entiendo
+W | わすれた | wasureta | lo olvidé
+W | ゆめ | yume | sueño
+W | やめて | yamete | basta, para
+V | salida | Trece figuras diminutas salen a un mundo entero de nieve.
+N | Había olvidado el tamaño de las cosas.
+V | an-copo | Un copo se deshace en la palma de An.
+G | An | つめたい！ | Tsumetai! | ¡Está frío!
+V | muchacho-nieve | El muchacho recoge un puñado y ríe.
+G | Muchacho | ゆき！ つめたい！ | Yuki! Tsumetai! | ¡Nieve! ¡Está fría!
+G | An | ゆき… | Yuki… | Nieve…
+T | ゆめ
+V | rei-montana | Rei mira una montaña partida en dos.
+G | Rei | やま… やま… | Yama… yama… | La montaña… esa montaña…
+N | La conozco. La partí yo. Pero en la grieta ha crecido un bosque.
+T | や
+V | bosque-grieta | Árboles centenarios en la herida de la montaña.
+N | Un bosque así tarda.
+R | やま | yama | montaña | yume | yuki
+V | rei-pregunta | Rei agarra al viejo del brazo y señala el bosque.
+G | Rei | せんせい。 いま… なに？ | Sensei. Ima… nani? | Maestro. Ahora… ¿qué es ahora?
+V | viejo-rayas | El viejo dibuja rayas en la nieve. Una por invierno. No para.
+G | Viejo | ゆき。 ゆき。 ゆき。 | Yuki. Yuki. Yuki. | Nieve. Nieve. Nieve.
+V | rayas | Sesenta rayas en la nieve.
+N | Sesenta inviernos.
+N | El Cero no me devolvió atrás. Me dejó caer hacia delante.
+V | 1:rei-ojos | Los ojos de Rei.
+N | Todos los que me conocían tienen sesenta años más. O están muertos. O mandan.
+V | an-pregunta | An, tiritando, se señala el pecho.
+G | An | わたし、あん。 あなたは？ | Watashi, An. Anata wa? | Yo, An. ¿Y tú?
+T | わ
+V | rei-calla | Rei abre la boca. No sale nada.
+N | Quiere saber quién soy. Hasta hace un minuto, yo también lo sabía.
+D | わたしは れい。 | Watashi wa Rei. | Yo soy Rei. | Lo dices, y es lo más peligroso que has dicho en dos vidas. An asiente, como si no pesara nada. | わすれた。 | Wasureta. | Lo olvidé. | No es del todo mentira, y la palabra no se quema. An te pone su manta por encima. No la pediste.
+V | 1:rei-calcula@50,35,1.6 | Rei mira a An.
+N | «Yo». Una palabra tan corta, y hay que llenarla entera.
+R | わたし | watashi | yo | anata | wasureta
+V | cueva-noche | Una cueva poco honda. Doce dormidos y una hoguera. Rei cierra los ojos.
+V | 1:nueve@50,30,1.5 | Las nueve siluetas.
+G | Silueta | せんせい… わすれた？ | Sensei… wasureta? | Maestro… ¿lo olvidaste?
+G | Rei | やめて… | Yamete… | Basta…
+V | silueta-cara | Una de las siluetas se acerca. No tiene cara: tiene nieve.
+G | Silueta | わすれた… わすれた… | Wasureta… wasureta… | Lo olvidaste… lo olvidaste…
+G | Rei | やめて！ やめて！ | Yamete! Yamete! | ¡Basta! ¡Basta!
+R | やめて | yamete | basta, para | yume | akete
+V | an-despierta | An lo sacude por los hombros.
+G | An | れい！ おきて！ ゆめ… ゆめ。 | Rei! Okite! Yume… yume. | ¡Rei! ¡Despierta! Es un sueño… un sueño.
+G | Rei | ゆめ… | Yume… | Un sueño…
+V | an-tranquila | An se queda sentada a su lado, sin preguntar.
+G | An | わたし… わかりません。 | Watashi… wakarimasen. | Yo… no entiendo.
+N | Es la frase más honrada que he oído desde que desperté.
+G | Rei | わかりません。 | Wakarimasen. | No entiendo.
+R | わかりません | wakarimasen | no entiendo | shinimasen | wasureta
+V | amanecer | Amanece. Frente a la cueva, tapado por la niebla, algo inmenso.
+G | An | れい。 わかりません… あれは… やま？ | Rei. Wakarimasen… are wa… yama? | Rei. No entiendo… ¿eso es… una montaña?
+V | estatua | La niebla se abre. Es una estatua del tamaño de una montaña: un hombre con el brazo levantado.
+N | No es una montaña.
+V | estatua-cara | La cara de la estatua, con la barbilla alta.
+N | Le enseñé a leer cuando tenía siete años. Lloraba con la letra «nu».
+V | estatua-pie | Al pie de la estatua, cientos de personas de rodillas en la nieve.
+G | Viejo | つめたい… | Tsumetai… | Qué fría…
+R | ゆめ | yume | sueño | yuki | michi
+# 9 | Dos | ほろむふ
+W | ほんとう | hontō | verdad
+W | うしろ | ushiro | detrás
+W | くろい | kuroi | negro
+W | しろい | shiroi | blanco
+W | くろ | Kuro | Kuro, su nombre
+W | ふたり | futari | dos personas
+W | むかし | mukashi | hace mucho tiempo
+W | むり | muri | imposible
+V | multitud | Rei, An y el viejo, encapuchados, entre la multitud arrodillada.
+N | La mejor forma de esconder trece personas es entre mil.
+V | procesion | Una comitiva blanca avanza sobre la nieve. En el centro, un solo hombre vestido de negro.
+G | Mujer | しろい… しろい… くろい！ | Shiroi… shiroi… kuroi! | Blanco… blanco… ¡negro!
+G | Hombre | くろ… くろ… | Kuro… Kuro… | Kuro… Kuro…
+T | ろ
+V | kuro | Kuro: unos setenta años, erguido como una lanza, ojos de quien no parpadea.
+N | Kuro. El primero que encontré. El primero que sacó el sello, aquella noche.
+R | くろ | Kuro | Kuro, su nombre | shiro | rokuro
+V | anciana | Una anciana levanta la cabeza un palmo.
+G | Anciana | くろ… むり… むり… | Kuro… muri… muri… | Kuro… es imposible… imposible…
+V | kuro-mira | Kuro se detiene y la mira. Nada más.
+G | Kuro | むり？ | Muri? | ¿Imposible?
+T | む
+V | anciana-cae | La anciana mueve los labios, pero no le sale la voz.
+N | Quiere decir «no». No puede. Aquí nadie puede.
+N | Eso es lo que me robó: el «no» de los demás.
+R | むり | muri | imposible | mukashi | kusuri
+V | an-tiembla | An aprieta el brazo de Rei.
+G | An | ほんとう？ | Hontō? | ¿Es verdad?
+G | Viejo | ほんとう。 | Hontō. | Es verdad.
+T | ほ
+V | rei-capucha | Rei baja la cabeza bajo la capucha. Solo se le ven los ojos.
+N | An no pregunta si es verdad. Pregunta si tiene que tener miedo.
+R | ほんとう | hontō | verdad | uso | watashi
+V | kuro-pasa | Las botas negras de Kuro pasan por delante de los tres.
+V | botas | Las botas se paran.
+G | Kuro | うしろ。 | Ushiro. | Detrás.
+V | guardias-blancos | Dos guardias blancos se colocan detrás de Rei.
+G | Guardia | うしろ！ うしろ！ | Ushiro! Ushiro! | ¡Detrás! ¡Detrás!
+V | kuro-dos | Kuro mira a Rei y al viejo, uno después del otro.
+G | Kuro | ふたり… | Futari… | Dos…
+T | ふ
+G | Kuro | ふたりの ひと。 | Futari no hito. | Dos personas.
+V | kuro-cerca | Kuro se agacha hasta la altura del viejo.
+G | Kuro | むかし… むかし… | Mukashi… mukashi… | Hace mucho… hace mucho tiempo…
+V | viejo-rostro | El viejo no baja la mirada.
+G | Viejo | むかし。 | Mukashi. | Hace mucho.
+N | Se conocen.
+R | ふたり | futari | dos personas | hitori | hikari
+V | rei-capucha@50,40,1.6 | Los ojos de Rei, sin levantar la cabeza.
+N | El viejo conoce a Kuro. Kuro conoce al viejo. Y el nombre del polvo era el de uno de mis nueve.
+N | Me sobra una pieza. O me falta valor para ponerla.
+V | kuro-rei | Kuro levanta la barbilla de Rei con un dedo.
+G | Kuro | あなたは？ | Anata wa? | ¿Y tú?
+N | No me reconoce. Pero algo en él se ha puesto de pie.
+D | わかりません。 | Wakarimasen. | No entiendo. | Eres un esclavo que no entiende. Es verdad casi del todo. Kuro te suelta la barbilla y se limpia el dedo. | わたしは ひと。 | Watashi wa hito. | Soy una persona. | Mil cabezas se levantan un palmo. Kuro sonríe por primera vez en años, y eso es mucho peor.
+V | kuro-ordena | Kuro se vuelve hacia la estatua.
+G | Kuro | ふたり。 うえ。 | Futari. Ue. | Los dos. Arriba.
+V | an-detras | An intenta seguirlos. Un guardia la aparta.
+G | An | まて！ むり！ | Mate! Muri! | ¡Espera! ¡Es imposible!
+V | an-dice | Todos la miran. Acaba de decirle que no a Kuro, y le ha salido la voz.
+G | An | ほんとう！ | Hontō! | ¡Es verdad!
+N | La única persona que ha podido. La que no sabe mentir.
+V | kuro-an | Kuro se gira hacia ella, muy despacio.
+G | Kuro | しろい… くろい… | Shiroi… kuroi… | Blanco… negro…
+V | campana | En lo alto de la estatua, una campana negra.
+R | くろい | kuroi | negro | shiroi | takai
+G | Viejo | しろい ゆき。 くろい… | Shiroi yuki. Kuroi… | Nieve blanca. Negra…
+V | rei-an-dos | Rei y An, separados por la nieve, se miran.
+N | Tengo diez pasos para decidir qué salvo. Es la primera vez que la cuenta no me sale.
+R | むかし | mukashi | hace mucho tiempo | ushiro | shitai
+# 10 | La campana | ねへぬを
+W | かね | kane | campana
+W | を | o | marca lo que recibe la acción. Se escribe «wo»
+W | へ | e | hacia. Se escribe «he»
+W | とれ | tore | toma; también, quita
+W | いぬ | inu | perro
+W | しぬ | shinu | morir
+W | へん | hen | raro
+V | escalera | Rei y el viejo suben por dentro de la estatua. Miles de escalones.
+N | Kuro sube delante, dándonos la espalda. O confía en su miedo, o quiere que lo intente.
+V | campana-cerca | La campana negra, alta como una casa, cubierta de palabras muertas.
+G | Kuro | かね。 | Kane. | La campana.
+G | Kuro | かね… むかしの かね。 | Kane… mukashi no kane. | La campana… de hace mucho tiempo.
+T | ね
+V | palabras-campana | En el bronce, miles de veces, la misma palabra raspada hasta borrarla: «no».
+N | Aquí las guarda. Cada «no» que le quitó a alguien.
+R | かね | kane | campana | naka | tore
+V | perros | Abajo, perros blancos rodean a los esclavos.
+G | Muchacho | いぬ！ いぬ！ | Inu! Inu! | ¡Perros! ¡Perros!
+G | An | いぬ… おおきい いぬ… | Inu… ookii inu… | Perros… perros grandes…
+T | ぬ
+V | estatua-pie-an | An, delante de los demás, con el cuchillo corto.
+N | Le enseñé esa letra a Kuro. Lloró tres días. Y yo le dije que llorar era de perros.
+V | 1:rei-frio | Rei mira la nuca de Kuro.
+N | Hay cosas que uno siembra sin darse cuenta.
+R | いぬ | inu | perro | shinu | ima
+V | kuro-martillo | Kuro le tiende a Rei un mazo enorme.
+G | Kuro | とれ。 これを とれ。 | Tore. Kore o tore. | Toma. Toma esto.
+T | を
+N | Una letra que solo sirve para una cosa: señalar a quién le toca recibir el golpe.
+V | kuro-senala-viejo | Señala al viejo, y luego la campana.
+G | Kuro | いのちを とれ。 | Inochi o tore. | Toma su vida.
+V | viejo-sereno | El viejo se arrodilla solo, tranquilo.
+G | Viejo | はい。 | Hai. | Sí.
+N | «Sí.» Lo dice como quien lleva sesenta años ensayándolo.
+V | viejo-palma | El viejo abre la palma del cero ante Rei.
+G | Viejo | せんせい。 | Sensei. | Maestro.
+N | No me llama «Rei». Nadie en esta vida me había llamado así.
+V | 1:nueve | Nueve siluetas en la nieve.
+N | Había previsto ocho.
+V | viejo-joven | Una de las siluetas, de cerca: joven, temblando. Tiene los ojos del viejo.
+N | Este era el noveno.
+R | これを | kore o | esto, como objeto de la acción | kore wa | kore no
+V | rei-mazo | Rei levanta el mazo. No se sabe hacia quién.
+G | Viejo | わたし… しぬ。 はい。 | Watashi… shinu. Hai. | Yo… muero. Sí.
+G | Kuro | しぬ。 しぬ。 | Shinu. Shinu. | Morirá. Morirá.
+V | 1:rei-calcula@50,35,1.6 | Rei calcula.
+N | Se arrepintió. Los otros ocho lo encadenaron. Usó el Cero, pero dudando, y por eso sigue viejo.
+N | Muerto no me sirve. Vivo, me debe sesenta años.
+D | なかま。 | Nakama. | Compañero. | Lo dices en voz alta, y el viejo llora. Kuro se ríe: cree que es sentimiento. Tú también lo creerías si no te conocieras. | いいえ。 | Iie. | No. | Se lo dices a Kuro, a la cara. La palabra sale. Es la primera vez en sesenta años que alguien se la dice aquí arriba.
+V | mazo-campana | El mazo no cae sobre el viejo. Golpea la campana.
+V | onda-campana | El sonido baja por la montaña como una ola. Las palabras raspadas arden en rojo.
+N | Y a cada uno le devuelve la suya.
+V | multitud-pie | Abajo, mil personas se ponen de pie.
+G | Anciana | いいえ！ | Iie! | ¡No!
+G | Hombre | いいえ！ いいえ！ | Iie! Iie! | ¡No! ¡No!
+V | kuro-miedo | Kuro retrocede un paso. Mira sus manos.
+G | Kuro | へん… へん… | Hen… hen… | Qué raro… qué raro…
+N | Está aprendiendo una palabra nueva. La que se siente cuando los demás dejan de tenerte miedo.
+T | へ
+V | an-abajo | An señala el valle con el cuchillo.
+G | An | そとへ！ みちへ！ | Soto e! Michi e! | ¡Hacia afuera! ¡Hacia el camino!
+V | perros-huyen | Los perros blancos huyen ladera abajo, delante de la gente.
+G | Muchacho | へん… いぬ！ | Hen… inu! | Qué raros… ¡los perros!
+R | へん | hen | raro | kane | mukashi
+V | salto | Rei y el viejo saltan desde la mano de la estatua hacia la nieve.
+G | Rei | そとへ。 | Soto e. | Hacia afuera.
+V | - | Blanco.
+V | camino | Un camino en el valle. Rei, An, el viejo y el muchacho. Al fondo, las luces de una ciudad.
+G | An | あれを みて。 | Are o mite. | Mira eso.
+N | Cuarenta y seis letras. Creo que son todas. Aún no entiendo casi ninguna palabra.
+R | しぬ | shinu | morir | iku | inu
+V | kuro-campana | En lo alto, Kuro pasa los dedos por la grieta de la campana.
+G | Kuro | ひとり… ふたり… | Hitori… futari… | Uno… dos…
+V | cero-campana | En el bronce, el golpe ha dejado una marca perfecta: un cero.
+G | Kuro | れい。 | Rei. | Rei.

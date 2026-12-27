@@ -8,6 +8,11 @@ import { useCourse } from '../useCourse'
 const { id, course, missing, state } = useCourse()
 const kinds = { escena: 'Escena', patron: 'Patrón', historia: 'Historia' }
 const pending = computed(() => (state.value ? state.value.due + state.value.fresh : 0))
+const arcs = computed(() => {
+  const list = course.value?.comic?.chapters ?? []
+  return [...new Set(list.map((x) => x.arc))].map((title) => ({ title, list: list.filter((x) => x.arc === title) }))
+})
+const nextChapter = computed(() => course.value?.comic?.chapters.find((x) => !state.value?.done.has(x.id)))
 const openLevel = computed(() => (state.value?.next?.level ?? 1) - 1)
 </script>
 
@@ -38,6 +43,22 @@ const openLevel = computed(() => (state.value?.next?.level ?? 1) - 1)
         <RouterLink v-if="course.letters.length" :to="`/idiomas/${id}/letras`" class="text-teal underline underline-offset-4">Ver todas las letras</RouterLink>
         <RouterLink :to="{ path: '/calendario', query: { plan: `idioma:${id}` } }" class="text-teal underline underline-offset-4">Ponerle fechas y horario</RouterLink>
       </p>
+    </section>
+
+    <section v-if="course.comic" class="flex flex-col gap-3" aria-labelledby="manhwa">
+      <h2 id="manhwa" class="text-[26px]">{{ course.comic.title }}</h2>
+      <p class="text-muted">Un manhwa que se lee desde cero. Rei perdió todas sus palabras: las recuperas con él, dentro de la historia.</p>
+      <RouterLink v-if="nextChapter" :to="`/idiomas/${id}/manhwa/${nextChapter.id}`" class="btn-primary self-start">{{ nextChapter.n === 1 ? 'Empezar' : 'Seguir' }}: capítulo {{ nextChapter.n }}, {{ nextChapter.title }}</RouterLink>
+      <details v-for="(a, i) in arcs" :key="a.title" class="card !p-0" :open="a.title === (nextChapter?.arc ?? arcs[0].title)">
+        <summary class="flex min-h-14 cursor-pointer items-center justify-between gap-3 px-5 py-3"><span class="font-display text-xl font-semibold">{{ i + 1 }}. {{ a.title }}</span><span class="text-muted">{{ a.list.filter((x) => state!.done.has(x.id)).length }} de {{ a.list.length }}</span></summary>
+        <ol class="grid gap-x-6 px-5 pb-4 md:grid-cols-2">
+          <li v-for="x in a.list" :key="x.id">
+            <RouterLink :to="`/idiomas/${id}/manhwa/${x.id}`" class="flex min-h-12 items-baseline gap-3 border-t border-line py-2.5 hover:text-teal">
+              <span class="w-8 text-right text-muted">{{ x.n }}</span><span class="font-semibold">{{ x.title }}</span><span v-if="state.done.has(x.id)" class="ml-auto text-muted">leído</span>
+            </RouterLink>
+          </li>
+        </ol>
+      </details>
     </section>
 
     <section class="flex flex-col gap-3">

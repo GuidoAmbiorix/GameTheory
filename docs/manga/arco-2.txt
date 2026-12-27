@@ -1,0 +1,572 @@
+@ rei | japones | Rei, el que perdió las palabras | Eco
+
+# 11 | La puerta | が + ぎぐげご
+W | まち | machi | ciudad
+W | おねがい | onegai | te lo pido
+W | かぎ | kagi | llave
+W | ごめん | gomen | perdón
+W | すぐ | sugu | enseguida
+W | が | ga | marca el sujeto: quién hace algo, o qué
+W | ひとつ | hitotsu | una cosa
+W | そら | Sora | Sora, su nombre. También significa cielo
+V | muralla | Una ciudad amurallada con mil luces. Encima, el cielo más ancho que han visto.
+G | An | まち！ おおきい まち！ | Machi! Ookii machi! | ¡Una ciudad! ¡Una ciudad grande!
+N | Tres días andando. El viejo no ha dicho su nombre, y yo no he preguntado dos veces.
+V | muchacho-cielo | El muchacho camina con la cara vuelta hacia arriba.
+G | An | そら。 | Sora. | Cielo.
+N | Se lo dice al cielo. Luego se lo dice a él. El muchacho no tenía nombre. Ahora sí.
+G | Sora | そら… わたしは そら！ | Sora… watashi wa Sora! | Sora… ¡Yo soy Sora!
+V | portero | Una puerta enorme y una mesa diminuta. Detrás, un portero con cien frascos de cristal.
+G | Portero | ひとつ。 ひとつ、おねがい。 | Hitotsu. Hitotsu, onegai. | Una. Una, por favor.
+V | frascos | Dentro de cada frasco flota una palabra encendida.
+N | No cobra monedas. Cobra palabras. Entras, y dejas una para siempre.
+T | が
+V | mujer-paga | Una mujer susurra dentro de un frasco. Al apartarse, frunce el ceño, buscando algo que ya no está.
+G | Mujer | かぎ… かぎ… かぎ… | Kagi… kagi… kagi… | La llave… la llave… la llave…
+V | mujer-llave | Tiene la llave en la mano. La mira sin saber qué es.
+N | La ha dicho por última vez. Sigue teniendo la llave. Ya no tiene la puerta.
+R | かぎ | kagi | llave | kaki | kane
+V | sora-asustado | Sora se esconde detrás de An.
+G | Sora | わたしが… ひとつ…？ | Watashi ga… hitotsu…? | ¿Yo… una…?
+G | An | いいえ。 わたしが。 | Iie. Watashi ga. | No. Yo lo hago.
+N | Un sonido pequeño, y de pronto se sabe quién da el paso adelante.
+V | an-frasco | An inclina la cabeza sobre un frasco y dice algo que no se oye.
+G | Portero | はい。 | Hai. | Bien.
+V | rei-calcula | Rei observa el frasco de An.
+N | No sé qué ha entregado. Me fijo en que ahora mira al viejo sin miedo.
+V | portero-rei | El portero empuja un frasco vacío hacia Rei.
+G | Portero | おねがい。 すぐ。 | Onegai. Sugu. | Por favor. Enseguida.
+N | La gente da la palabra que menos usa. Yo voy a dar la que más daño puede hacerme.
+D | ごめん。 | Gomen. | Perdón. | La dejas en el frasco. No la has dicho nunca, así que no pierdes nada. Eso crees. | いたい。 | Itai. | Me duele. | La dejas en el frasco. Un hombre que no sabe decir que le duele parece invencible. También se desangra en silencio.
+V | frasco-rei | La palabra de Rei arde más que las otras. El cristal se raja.
+G | Portero | ごめん！ すぐ！ すぐ！ | Gomen! Sugu! Sugu! | ¡Perdón! ¡Enseguida! ¡Enseguida!
+V | puerta-ciudad | La puerta se abre.
+N | Me ha pedido perdón a mí. Quien pide perdón antes de saber por qué ya tiene dueño.
+R | すぐ | sugu | enseguida | suku | mizu
+V | viejo-puerta | El viejo pasa el último. El portero no le ofrece ningún frasco.
+G | Portero | ごめん… | Gomen… | Perdón…
+V | portero-cabeza | El portero agacha la cabeza ante el viejo hasta tocar la mesa.
+G | Viejo | まちが… おおきい。 | Machi ga… ookii. | La ciudad… es grande.
+N | Lo dice como quien vuelve a una casa y encuentra más habitaciones.
+R | まちが | machi ga | la ciudad, como sujeto | machi wa | michi ga
+V | estante | En el estante más alto, un frasco cubierto de polvo. Lleva dentro el mismo cero de la palma del viejo.
+G | An | おねがい、せんせい… なまえは？ | Onegai, sensei… namae wa? | Por favor, maestro… ¿su nombre?
+N | El viejo no contesta. Mira el frasco.
+
+# 12 | Agua | ざ + じずぜぞ
+W | みず | mizu | agua
+W | いくら | ikura | cuánto cuesta
+W | ほしい | hoshii | lo quiero
+W | じかん | jikan | tiempo
+W | しずか | shizuka | tranquilo, silencioso
+W | しずかに | shizuka ni | en silencio: así se pide que callen
+W | ひざ | hiza | rodilla
+W | かぜ | kaze | viento
+W | いりません | irimasen | no hace falta, no lo quiero
+V | plaza | Una plaza seca. En medio, un pozo con una cola de doscientas personas.
+G | Hombre | みず… みず… | Mizu… mizu… | Agua… agua…
+N | El agua sale una hora al día. La cola dura cuatro.
+V | sora-labios | Sora, con los labios agrietados.
+G | Sora | みずが ほしい… | Mizu ga hoshii… | Quiero agua…
+G | An | いくら？ | Ikura? | ¿Cuánto cuesta?
+V | precio | El guardián del pozo levanta diez dedos y se ríe de su ropa.
+N | No tenemos diez de nada.
+V | 11:rei-calcula | Rei mira la cola, no el pozo.
+N | Todos miran el agua. Nadie mira lo que sobra aquí: gente que espera.
+V | mercader-cola | Un mercader gordo suda en el puesto ciento noventa.
+G | Mercader | じかん… じかんが… | Jikan… jikan ga… | El tiempo… el tiempo…
+N | Tiene dinero y le falta tiempo. El que está delante tiene tiempo y le falta dinero. Entre los dos hay un hueco con mi forma.
+T | ざ
+V | rei-rodilla | Rei se deja caer sobre una rodilla, agotado, en el tercer puesto de la cola.
+G | Mujer | ひざ… ひざ… ひざが… | Hiza… hiza… hiza ga… | La rodilla… la rodilla… su rodilla…
+N | Una rodilla en el suelo abre más filas que una espada.
+R | ひざ | hiza | rodilla | hisa | kaze
+V | mujer-aparta | La mujer le cede su sitio. Rei se levanta sin cojear.
+V | rei-frio | Rei hace una seña al mercader.
+G | Rei | じかん。 いくら？ | Jikan. Ikura? | Tiempo. ¿Cuánto pagas?
+V | mercader-paga | El mercader vacía su bolsa en las manos de Rei y ocupa el tercer puesto.
+G | Mercader | ほしい！ ほしい！ | Hoshii! Hoshii! | ¡Lo quiero! ¡Lo quiero!
+N | Acabo de vender un sitio que me regalaron. Ahora viene lo bueno.
+R | いくら | ikura | cuánto cuesta | inochi | itai
+V | viento | El viento levanta polvo sobre el pozo. Las banderas cambian de lado.
+G | Viejo | かぜ。 | Kaze. | Viento.
+G | Rei | かぜが くる。 | Kaze ga kuru. | Viene viento.
+V | cola-murmura | La cola entera mira al cielo y murmura.
+G | Hombre | かぜ？ みずは？ | Kaze? Mizu wa? | ¿Viento? ¿Y el agua?
+N | No he dicho que el pozo vaya a secarse. Lo han dicho ellos. Uno solo tiene que mirar al cielo un poco preocupado.
+V | puja | Cien manos levantan monedas hacia los primeros de la fila.
+G | Hombre | いくら！？ いくら！？ | Ikura!? Ikura!? | ¿¡Cuánto!? ¿¡Cuánto!?
+R | かぜ | kaze | viento | kase | kazu
+V | guardian-duda | El guardián del pozo, asustado, le tiende a Rei un cubo lleno para que calle.
+G | Guardián | しずかに！ しずかに！ しずかに、おねがい！ | Shizuka ni! Shizuka ni! Shizuka ni, onegai! | ¡Silencio! ¡Silencio! ¡Silencio, por favor!
+N | Quiere pagarme para que no diga lo que nunca he dicho.
+D | いりません。 | Irimasen. | No hace falta. | Rechazas el cubo. El guardián palidece y trae tres. Quien no quiere nada da mucho más miedo. | ほしい。 | Hoshii. | Lo quiero. | Coges el cubo y dejas de mirar al cielo. La plaza se calma. Has aprendido lo que cuesta tu silencio: un cubo.
+V | sora-bebe | Sora bebe con los ojos cerrados.
+G | Sora | みず… | Mizu… | Agua…
+V | an-reparte | An reparte agua entre los últimos de la cola.
+G | Anciana | いりません… いくら…？ | Irimasen… ikura…? | No hace falta… ¿cuánto es…?
+G | An | いりません。 | Irimasen. | No hace falta nada.
+N | La está regalando. Yo he tardado una hora en convertirla en algo caro.
+V | 11:rei-calcula@50,35,1.6 | Rei mira cómo la gente sonríe a An.
+N | Mañana a ella le darán agua sin pedirla. A mí me la cobrarán doble. Tengo que pensar en eso.
+V | noche-plaza | De noche, la plaza vacía. Dos siluetas idénticas en un balcón.
+G | Voz | しずか… しずか。 | Shizuka… shizuka. | Qué tranquilo… qué tranquilo.
+G | Otra voz | しずか。 じかん。 | Shizuka. Jikan. | Tranquilo. Es la hora.
+R | しずか | shizuka | tranquilo, silencioso | sugata | shikata
+
+# 13 | El precio | だ + ぢづでど
+W | おにぎり | onigiri | bola de arroz
+W | ください | kudasai | deme, por favor
+W | です | desu | es, son
+W | か | ka | convierte la frase en pregunta
+W | どれ | dore | cuál
+W | だめ | dame | no se puede, está mal
+W | だれ | dare | quién
+W | それ | sore | eso
+V | puestos | Un mercado lleno de vapor y faroles. Ningún puesto tiene precios escritos.
+V | an-monedas | An cuenta cuatro monedas en su palma.
+N | Le he dado cuatro monedas y una misión: volver con comida para cuatro. Quiero ver cómo piensa.
+V | puesto-arroz | Una vendedora con la cara llena de arrugas y diez bolas de arroz.
+G | An | おにぎり！ | Onigiri! | ¡Bolas de arroz!
+G | Vendedora | だめ。 | Dame. | No.
+V | an-otra | An lo intenta con las monedas por delante.
+G | An | おにぎり… ほしい！ | Onigiri… hoshii! | ¡Quiero… bolas de arroz!
+G | Vendedora | だめ！ だめ！ | Dame! Dame! | ¡No! ¡No!
+T | だ
+V | precio-sube | La vendedora escribe un ocho con carbón. Tacha y escribe un dieciséis.
+N | Cada vez que An habla mal, sube el precio. Aquí la cortesía es la moneda.
+R | だめ | dame | no se puede, está mal | tame | dare
+V | nino-compra | Un niño se pone de puntillas ante el puesto.
+G | Niño | おにぎりを ください。 | Onigiri o kudasai. | Deme una bola de arroz, por favor.
+V | nino-moneda | La vendedora le da dos y le acaricia la cabeza.
+N | Una moneda. Dos bolas. Y la única diferencia cabía en una palabra.
+V | an-escucha | An mueve los labios, repitiendo al niño en silencio.
+G | An | ください… ください… | Kudasai… kudasai… | Deme, por favor… deme…
+R | ください | kudasai | deme, por favor | kusai | onegai
+V | an-tercera | An vuelve al puesto y junta las manos.
+G | An | それを ください。 | Sore o kudasai. | Deme eso, por favor.
+G | Vendedora | どれ？ これ？ | Dore? Kore? | ¿Cuál? ¿Esta?
+G | An | それです。 いくらですか？ | Sore desu. Ikura desu ka? | Esa es. ¿Cuánto cuesta?
+V | carbon-cae | A la vendedora se le cae el carbón. Todo el mercado calla.
+N | Ha preguntado un precio con una pregunta entera. Nadie en esta ciudad hace eso. Miro las caras: no es sorpresa, es miedo.
+V | vendedora-susurra | La vendedora se inclina hasta el oído de An.
+G | Vendedora | だれ… だれですか？ | Dare… dare desu ka? | ¿Quién… quién eres?
+G | An | あんです。 | An desu. | Soy An.
+N | Una letrita al final, y una frase se convierte en un anzuelo.
+R | いくらですか | ikura desu ka | cuánto cuesta | ikura desu | dare desu ka
+V | cartel | En el muro, un cartel con dos caras iguales y una boca tapada.
+N | Preguntar un precio está prohibido. Los precios los ponen ellos. Se llevaron las preguntas y dejaron las cifras.
+V | dos-guardias | Dos cobradores con máscaras idénticas se acercan entre los puestos.
+G | Cobrador | だれですか？ どれ？ | Dare desu ka? Dore? | ¿Quién ha sido? ¿Cuál?
+V | rei-mano-an | Rei aparece junto a An y le baja la mano.
+D | これです。 | Kore desu. | Es esto. | Les señalas las bolas de arroz, como si hubieran preguntado por la comida. Se miran entre sí. No saben qué hacer con un malentendido. | だめです。 | Dame desu. | No se puede. | Lo dices con el tono de sus jefes, seco, sin mirarlos. Se cuadran y se van. Nadie comprueba una voz que suena a orden.
+V | cobradores-van | Los cobradores se alejan. An respira.
+G | An | れい… ごめん。 | Rei… gomen. | Rei… perdona.
+V | cuatro-bolas | An abre el pañuelo: ocho bolas de arroz y las cuatro monedas.
+G | Rei | おにぎり… いくら？ | Onigiri… ikura? | Las bolas de arroz… ¿cuánto?
+G | An | いりません。 | Irimasen. | No hizo falta nada.
+N | La mandé con cuatro monedas para medirla. Ha vuelto con las cuatro. No sé medir eso.
+V | nota | Dentro de la última bola de arroz hay un papel doblado.
+G | An | それは… どれ…？ だれ…？ | Sore wa… dore…? Dare…? | ¿Eso… cuál…? ¿Quién…?
+V | nota-cerca | En el papel, dos caras iguales dibujadas a pluma, y una puerta.
+N | Una invitación. Han tardado menos de un día.
+R | どれ | dore | cuál | tore | dare
+
+# 14 | Los Gemelos | ば + びぶべぼ
+W | みぎ | migi | derecha
+W | ひだり | hidari | izquierda
+W | ことば | kotoba | palabra
+W | とびら | tobira | puerta
+W | いつも | itsumo | siempre
+W | たぶん | tabun | quizá
+W | どうぞ | dōzo | adelante, por favor
+V | salon | Un salón partido en dos por una línea blanca como el hueso. A cada lado, un trono y el mismo hombre.
+G | Gemelo | みぎです。 | Migi desu. | Soy Derecha.
+G | Gemelo | ひだりです。 | Hidari desu. | Soy Izquierda.
+N | Los acogí el mismo día. Nunca supe cuál era cuál. Ellos lo tomaron como una ofensa. Debí tomarlo como un aviso.
+V | dos-puertas | Detrás de los tronos, dos puertas iguales.
+G | Gemelo | とびら。 みぎの とびら。 ひだりの とびら。 | Tobira. Migi no tobira. Hidari no tobira. | Puertas. La puerta de Derecha. La puerta de Izquierda.
+G | Gemelo | ひとりは うそ。 いつも うそ。 | Hitori wa uso. Itsumo uso. | Uno miente. Siempre miente.
+G | Gemelo | いつも、いつも。 | Itsumo, itsumo. | Siempre, siempre.
+N | Uno siempre miente. El otro nunca. Una puerta deja salir, la otra no. Es un juego viejo.
+N | Se lo enseñé yo.
+T | ば
+V | vela | Uno de los Gemelos enciende una vela muy corta.
+G | Gemelo | ことば、ひとつ。 ことばは ひとつ。 | Kotoba, hitotsu. Kotoba wa hitotsu. | Una palabra. Solo una palabra.
+N | Una pregunta para los dos. Y mi japonés cabe en un bolsillo.
+R | ことば | kotoba | palabra | kotowa | tobira
+V | an-prueba | An da un paso hacia el de la derecha.
+G | An | みぎの とびらですか？ | Migi no tobira desu ka? | ¿Es la puerta de la derecha?
+G | Gemelo | たぶん。 | Tabun. | Quizá.
+V | gemelo-rie | Los dos sonríen con la misma mitad de la boca.
+G | Gemelo | たぶん、たぶん。 | Tabun, tabun. | Quizá, quizá.
+N | «Quizá» no es verdad ni mentira. Es el sitio donde se esconden los que ya han decidido.
+V | 11:rei-calcula | Rei calcula.
+N | Si pregunto a uno qué diría el otro, la mentira pasa siempre una vez por la respuesta. Una sola vez, venga de quien venga.
+N | Entonces la respuesta siempre es falsa. Y una respuesta que siempre es falsa vale tanto como la verdad.
+R | とびら | tobira | puerta | tokage | itsumo
+V | rei-senala-otro | Rei mira a Derecha y señala a Izquierda.
+G | Rei | ひだりの ことばは？ どれですか？ | Hidari no kotoba wa? Dore desu ka? | ¿Las palabras de Izquierda? ¿Cuál diría?
+V | vela-tiembla | La vela tiembla. Derecha tarda en contestar.
+G | Gemelo | …ひだり。 | …Hidari. | …La izquierda.
+N | El otro me mandaría a la izquierda. Así que no es la izquierda.
+R | ひだり | hidari | izquierda | hitori | hikari
+V | pasillo-dos | Rei ante las dos puertas.
+D | みぎ。 | Migi. | Derecha. | Abres la de la derecha sin mirar atrás. Aire fresco, una escalera y la calle. Los Gemelos dejan de sonreír a la vez. | ひだり。 | Hidari. | Izquierda. | Abres la mala a propósito. Dentro hay una sala llena de libros de deudas. Miras lo justo, cierras, y sales por la buena. Ahora sabes qué guardan.
+V | gemelos-pie | Los dos Gemelos se han puesto en pie. Es la primera vez que no lo hacen a la vez.
+G | Gemelo | だれ…？ | Dare…? | ¿Quién…?
+N | Una décima de segundo. Uno se ha levantado antes que el otro. Ahí está la grieta.
+V | rei-puerta | Rei, desde el umbral, sin volverse.
+G | Rei | どうぞ、どうぞ。 | Dōzo, dōzo. | Adelante, adelante.
+G | Gemelo | どうぞ… どうぞ。 | Dōzo… dōzo. | Adelante… adelante.
+V | escalera-calle | En la escalera, An se detiene.
+G | An | れい、だれですか？ いつも… うそですか？ | Rei, dare desu ka? Itsumo… uso desu ka? | Rei, ¿quién eres? ¿Siempre… mientes?
+V | 12:rei-frio | Rei no se gira.
+G | Rei | たぶん。 | Tabun. | Quizá.
+N | Es la segunda vez que me lo pregunta. No habrá muchas más.
+R | たぶん | tabun | quizá | tamun | dame
+
+# 15 | La subasta | っ
+W | もっと | motto | más
+W | まって | matte | espera, por favor
+W | かった | katta | lo compré; gané
+W | やった | yatta | ¡lo logré!
+W | いち | ichi | uno
+W | に | ni | dos; pegada a otra palabra, «en» o «a»
+W | さん | san | tres
+W | はこ | hako | caja
+V | subasta | Un teatro lleno de máscaras. En el escenario, una caja de hierro.
+G | Subastador | はこです。 はこ、ひとつ。 | Hako desu. Hako, hitotsu. | Una caja. Una sola caja.
+N | Nadie sabe qué hay dentro. Es lo que mejor se vende.
+V | caja | En la tapa, un sello raspado. Rei reconoce la mano que lo escribió: la suya.
+N | Es mía. Dentro hay un cuaderno con el nombre de mis nueve y lo que teme cada uno. Yo escribía muy claro.
+V | gemelos-palco | Los Gemelos, en palcos opuestos.
+G | Gemelo | いち！ | Ichi! | ¡Uno!
+G | Gemelo | に！ | Ni! | ¡Dos!
+G | Gemelo | さん！ | San! | ¡Tres!
+N | Pujan el uno contra el otro. Curioso, en dos hombres que comparten la bolsa.
+T | っ
+N | Esta letra no suena. Es un hueco. Un instante de silencio en medio de la palabra.
+N | He conocido a gente así.
+V | sala-sube | Las máscaras se contagian. Se levantan brazos por todas partes.
+G | Mujer | もっと！ | Motto! | ¡Más!
+G | Hombre | もっと！ もっと！ | Motto! Motto! | ¡Más! ¡Más!
+R | もっと | motto | más | moto | matte
+V | an-asustada | An mira a Rei con los ojos muy abiertos.
+G | An | いくらですか…？ | Ikura desu ka…? | ¿Por cuánto va…?
+N | Por más de lo que vale. Siempre es así. Gana el que más se equivoca al alza.
+V | 11:rei-calcula@50,35,1.6 | Rei mira de palco a palco.
+N | No tengo dinero para ganar. Tengo una mano para levantar.
+V | rei-levanta | Rei levanta el brazo.
+G | Rei | もっと。 | Motto. | Más.
+V | gemelo-inquieto | Izquierda se inclina sobre la barandilla.
+G | Gemelo | まって。 だれ？ | Matte. Dare? | Espera. ¿Quién es ese?
+G | Gemelo | もっと！ | Motto! | ¡Más!
+N | Izquierda ha pedido esperar. Derecha no ha esperado.
+V | vende-duda | El subastador levanta el martillo.
+G | Subastador | いち… に… | Ichi… ni… | A la una… a las dos…
+D | もっと。 | Motto. | Más. | Pujas otra vez, con dinero que no existe. Derecha lo cubre sin pensar. Ha pagado un barrio entero por no parecerse a su hermano. | まって。 | Matte. | Espera. | Levantas la mano y la bajas, como si supieras algo. Derecha cree que quieres asustarlo y sube él solo. Se ha ganado a sí mismo.
+V | martillo-cae | El martillo golpea.
+G | Subastador | さん！ | San! | ¡Y a las tres!
+G | Gemelo | かった！ やった！ | Katta! Yatta! | ¡La gané! ¡Lo logré!
+V | gemelo-solo | Derecha celebra. Izquierda no aplaude.
+G | Gemelo | かった… いくら…？ | Katta… ikura…? | La compraste… ¿por cuánto…?
+N | Ha hecho una pregunta de precio. Delante de todos. En su propia ciudad.
+R | かった | katta | lo compré; gané | kata | yatta
+V | caja-abierta | Derecha abre la caja. Está vacía.
+G | Gemelo | はこ… はこが… | Hako… hako ga… | La caja… la caja está…
+V | sora-cuaderno | En un callejón, Sora saca un cuaderno de debajo de la camisa.
+G | Sora | やった！ やった！ | Yatta! Yatta! | ¡Lo logré! ¡Lo logré!
+N | La caja estuvo toda la tarde en un carro sin vigilancia. Todos los guardias estaban dentro, vigilando la subasta.
+G | Rei | かった。 | Katta. | Hemos ganado.
+V | cuaderno | El cuaderno, abierto. Escritura apretada. Rei pasa el dedo por una página.
+N | Mi letra. No entiendo más que palabras sueltas. Soy el único hombre al que le han robado su propia letra.
+V | pagina-nueve | La última página: ocho nombres. El noveno está recortado.
+G | An | まって… いち、に… | Matte… ichi, ni… | Espera… uno, dos…
+G | An | さん… もっと ください。 | San… motto kudasai. | Tres… dame más.
+N | Los cuenta. Ella también ha visto que falta uno.
+R | まって | matte | espera, por favor | mate | motto
+
+# 16 | La deuda | ぱ + ぴぷぺぽ
+W | いっぱい | ippai | lleno, muchísimo
+W | しんぱい | shinpai | preocupación
+W | しっぱい | shippai | fracaso
+W | おかね | okane | dinero
+W | あした | ashita | mañana
+W | かして | kashite | préstame
+W | ありません | arimasen | no hay, no tengo
+V | prestamista | Una oficina estrecha. Un prestamista con lupa y un gato encima de las cuentas.
+G | Rei | かして。 おかねを かして ください。 | Kashite. Okane o kashite kudasai. | Présteme. Présteme dinero, por favor.
+V | prestamista-mira | El prestamista mira las botas rotas de Rei.
+G | Prestamista | おかね？ いくら？ | Okane? Ikura? | ¿Dinero? ¿Cuánto?
+V | rei-brazos | Rei abre los brazos.
+G | Rei | いっぱい。 | Ippai. | Muchísimo.
+N | Si debes diez monedas, tienes un problema. Si debes diez mil, el problema lo tiene otro.
+T | ぱ
+V | prestamista-rie | El prestamista ríe hasta que se le cae la lupa.
+G | Prestamista | いっぱい！ いっぱい！ | Ippai! Ippai! | ¡Muchísimo! ¡Muchísimo, dice!
+R | いっぱい | ippai | lleno, muchísimo | itai | shippai
+V | cuaderno-mesa | Rei deja en la mesa el cuaderno, cerrado. Sobre su propio sello, un lacre con la máscara de los Gemelos.
+N | No hace falta abrirlo. Basta con que lo reconozca.
+V | prestamista-suda | El prestamista deja de reír.
+G | Prestamista | これは… まって ください。 | Kore wa… matte kudasai. | Esto es… espere, por favor.
+V | sacos | Seis sacos de monedas sobre la mesa.
+G | Prestamista | あした！ あした、おかね！ | Ashita! Ashita, okane! | ¡Mañana! ¡Mañana, el dinero de vuelta!
+G | Rei | あした。 | Ashita. | Mañana.
+G | Prestamista | かして… しっぱい…？ | Kashite… shippai…? | Prestarle… ¿un error…?
+V | an-sacos | En la calle, An carga con un saco.
+G | An | しんぱい… れい、しんぱい… | Shinpai… Rei, shinpai… | Me preocupa… Rei, me preocupa…
+N | No sabe que hemos visitado a otros cuatro.
+R | しんぱい | shinpai | preocupación | shippai | shinimasen
+V | reparto | Rei reparte los sacos entre los puestos del mercado. Nadie entiende nada.
+G | Vendedora | おかね…？ いりません… | Okane…? Irimasen… | ¿Dinero…? No hace falta…
+G | Rei | あした。 | Ashita. | Mañana.
+N | He prestado a cien personas el dinero que me prestaron cinco. Mañana esas cien necesitarán que yo siga vivo.
+V | - | Noche. Ruido de puertas.
+V | cinco-prestamistas | Al amanecer, cinco prestamistas con matones rodean a Rei.
+G | Prestamista | おかね！ | Okane! | ¡El dinero!
+V | bolsillos | Rei se vuelve los bolsillos del revés.
+G | Rei | ありません。 | Arimasen. | No hay.
+G | Prestamista | ありません！？ | Arimasen!? | ¿¡Cómo que no hay!?
+V | cuchillo-cuello | Un cuchillo en el cuello de Rei.
+N | Ahora es cuando hacen la cuenta. Muerto, pierden todo. Vivo, quizá cobren. Tardan más de lo que esperaba.
+D | しっぱい。 | Shippai. | Fracaso. | Lo dices tú antes que ellos, mirándolos uno a uno. Es de ellos de quien hablas. El cuchillo baja despacio. | あした。 | Ashita. | Mañana. | Lo repites con calma. Solo un hombre que va a pagar está tan tranquilo. O uno que ya ha ganado.
+V | prestamistas-discuten | Los cinco discuten entre ellos.
+G | Prestamista | しっぱい… しっぱい… | Shippai… shippai… | Un fracaso… un fracaso…
+G | Otro prestamista | しんぱい… | Shinpai… | Qué preocupación…
+V | escolta | Los mismos matones caminan ahora alrededor de Rei, de espaldas a él, mirando a la calle.
+N | Desde hoy tengo doce guardaespaldas. Los pagan los hombres a los que debo.
+R | しっぱい | shippai | fracaso | shinpai | ippai
+V | viejo-moneda | El viejo hace girar una moneda sobre la mesa.
+G | Viejo | おかね、ありません。 あした… ありません。 | Okane, arimasen. Ashita… arimasen. | Dinero, no hay. Mañana… no hay.
+N | Me está advirtiendo de algo. La moneda cae de canto y no se mueve.
+R | ありません | arimasen | no hay, no tengo | irimasen | shinimasen
+
+# 17 | La posada | しゃ ちゃ + しゅ しょ ちゅ ちょ
+W | おちゃ | ocha | té
+W | いっしょに | issho ni | juntos
+W | ちょっと | chotto | un momento, un poco
+W | へや | heya | habitación
+W | ねる | neru | dormir
+W | しゃべる | shaberu | charlar
+W | ゆうべ | yūbe | anoche
+V | posada | Una posada bajo la lluvia. En la puerta, una mujer con una bandeja y una sonrisa perfecta.
+G | Posadera | おちゃを どうぞ。 | Ocha o dōzo. | Tomen un té, por favor.
+V | an-huele-te | An sostiene la taza con las dos manos.
+G | An | おちゃ… いくらですか？ | Ocha… ikura desu ka? | El té… ¿cuánto cuesta?
+G | Posadera | いりません、いりません。 | Irimasen, irimasen. | No hace falta, no hace falta.
+N | Nada es gratis en esta ciudad. Si no sé el precio, es que ya lo estoy pagando.
+T | しゃ ちゃ
+V | mesa-larga | Una mesa larga llena de viajeros que ríen.
+G | Viajero | しゃべる！ いっしょに しゃべる！ | Shaberu! Issho ni shaberu! | ¡A charlar! ¡A charlar juntos!
+R | おちゃ | ocha | té | okane | ocho
+V | viajero-pregunta | Un viajero de barba roja le tiende la mano a Sora por segunda vez.
+G | Viajero | だれですか？ | Dare desu ka? | ¿Quién eres?
+G | Sora | そらです… ちょっと… | Sora desu… chotto… | Soy Sora… un momento…
+N | Se han presentado hace una hora. Los he visto.
+V | pared-rayas | En la pared, junto a la cama, cientos de rayas hechas con la uña. La última, fresca.
+N | Alguien lleva la cuenta de las noches. Yo dormiría en esta cama por primera vez.
+V | una-rei | La uña de Rei tiene cal de la pared.
+N | Entonces ¿por qué tengo cal en la uña?
+V | rei-ojos | Los ojos de Rei.
+N | No es nuestra primera noche aquí.
+V | an-cama | An se frota los ojos en la puerta de la habitación.
+G | An | へや… ねる… | Heya… neru… | La habitación… a dormir…
+G | Rei | ちょっと まって。 ゆうべは？ | Chotto matte. Yūbe wa? | Espera un momento. ¿Y anoche?
+G | An | ゆうべ…？ | Yūbe…? | ¿Anoche…?
+V | an-vacia | An busca en su cabeza y no encuentra nada.
+N | El té se lleva la noche. Cada mañana la posada vuelve a cobrarles la primera estancia.
+R | ちょっと | chotto | un momento, un poco | motto | chikara
+V | rayas-cuenta | Rei cuenta las rayas con el dedo.
+N | Once. Once noches. Los prestamistas, los Gemelos, el cuaderno. Once días que alguien ha usado y yo no.
+V | rei-taza | La posadera deja una taza humeante delante de Rei y espera.
+G | Posadera | いっしょに、どうぞ。 | Issho ni, dōzo. | Con los demás, adelante.
+D | おちゃ。 | Ocha. | Té. | Te lo bebes… y lo dejas en la manga. La posadera ve lo que quiere ver. Has aprendido a mentir con la garganta. | ちょっと。 | Chotto. | Es que… | Dejas la frase a medias, con una sonrisa incómoda. Ella espera el resto. No llega nunca. Aquí un «es que…» es un «no» que nadie puede discutir.
+V | rei-finge | A oscuras, Rei finge dormir. La puerta se desliza.
+G | Posadera | ねる… ねる… | Neru… neru… | A dormir… a dormir…
+V | viejo-pasillo | En el pasillo, una segunda sombra. El viejo.
+G | Posadera | おちゃは？ | Ocha wa? | ¿Y su té?
+G | Viejo | ゆうべの へや。 ちょっと しゃべる。 | Yūbe no heya. Chotto shaberu. | La habitación de anoche. Voy a hablar un poco.
+N | «La de anoche.» Él sí recuerda. Las once noches.
+R | しゃべる | shaberu | charlar | taberu | neru
+V | an-despierta-ventana | An, junto a la ventana, con su taza intacta en el alféizar.
+N | No estaba dormida. Mira hacia la puerta por donde ha salido el viejo. Y coge su abrigo.
+V | an-ventana | An salta a la calle mojada.
+G | An | れい… へや。 いっしょに… だめ。 | Rei… heya. Issho ni… dame. | Rei… tú, a la habitación. Juntos… no.
+N | Es la primera vez que me da una orden. Lo raro es que la cumplo.
+R | いっしょに | issho ni | juntos | shizuka ni | ippai
+
+# 18 | An, sola | きょ りょ + きゃ きゅ りゃ りゅ
+W | きょう | kyō | hoy
+W | きのう | kinō | ayer
+W | どこ | doko | dónde
+W | ここ | koko | aquí
+W | りょうり | ryōri | comida, plato
+W | みせ | mise | tienda
+W | きゅうに | kyū ni | de repente
+W | も | mo | también
+W | しってる | shitteru | lo conozco, lo sé
+V | an-tejado | An sigue al viejo por los tejados mojados.
+N | (An) Rei piensa con la cabeza. Yo no. Yo miro los pies.
+N | (An) El maestro cojea siempre. Esta noche no cojea.
+V | viejo-calle | El viejo camina deprisa entre puestos cerrados.
+G | An | どこ…？ | Doko…? | ¿Adónde va…?
+V | tienda-noche | Una casa de comidas con una sola luz encendida.
+G | An | みせ… りょうりの みせ… | Mise… ryōri no mise… | Una tienda… una casa de comidas…
+T | きょ りょ
+V | cocinera | Una cocinera muy anciana deja caer el cucharón al ver al viejo.
+G | Cocinera | きょう… きょうですか…！ | Kyō… kyō desu ka…! | Hoy… ¡así que es hoy…!
+G | Viejo | きょう。 | Kyō. | Hoy.
+N | (An) Lo dice como si llevara años esperando esta fecha.
+R | きょう | kyō | hoy | kinō | kiyō
+V | plato | La cocinera sirve un plato humeante. El viejo no lo toca.
+G | Cocinera | りょうり、どうぞ。 きのう… きのうの… いいえ、むかしの りょうり。 | Ryōri, dōzo. Kinō… kinō no… iie, mukashi no ryōri. | Coma, por favor. El de ayer… el plato de ayer… no, el de hace mucho.
+V | an-barril | An, escondida detrás de un barril, a dos pasos.
+G | Cocinera | なまえは… ここ。 | Namae wa… koko. | El nombre está… aquí.
+V | frasco-cocina | La cocinera saca un frasco de debajo del fogón. Dentro, una palabra dormida.
+N | (An) Es el del estante de la puerta. El que tenía el cero. Alguien lo ha comprado para él.
+R | どこ | doko | dónde | koko | toko
+V | viejo-llora | El viejo acaricia el frasco sin abrirlo.
+G | Viejo | しってる… ここに… しってる。 | Shitteru… koko ni… shitteru. | Lo sé… aquí está… lo sé.
+G | Cocinera | れいは？ しってる？ | Rei wa? Shitteru? | ¿Y Rei? ¿Lo sabe?
+V | an-tapa | An se tapa la boca.
+N | (An) Han dicho su nombre. Y no hablan del Rei de ahora.
+G | Viejo | いいえ。 | Iie. | No.
+V | gato | De repente, un gato salta sobre el barril.
+G | An | きゅうに…！ | Kyū ni…! | ¡Así, de repente…!
+V | cocinera-mira | Los dos se vuelven a la vez.
+G | Cocinera | きゅうに… だれ？ | Kyū ni… dare? | De repente… ¿quién anda ahí?
+N | (An) Rei se inventaría algo. Yo no sé hacer eso.
+D | ここです。 | Koko desu. | Estoy aquí. | Sales con las manos a la vista. El viejo no se enfada. Aparta la silla de al lado y te acerca el plato. | りょうり… どこ？ | Ryōri… doko? | La comida… ¿dónde está? | Dices que tenías hambre. Es verdad, y por eso te sale bien. El viejo sabe que no es toda la verdad. Te acerca el plato igual.
+V | an-come | An come. El viejo la mira comer.
+G | An | きゅうに… ごめん。 | Kyū ni… gomen. | Así, de repente… perdón.
+G | Viejo | わたしも… きのう… わたしも そら。 わたしも あん。 | Watashi mo… kinō… watashi mo Sora. Watashi mo An. | Yo también… ayer… yo también fui Sora. Yo también fui An.
+N | (An) Tardo en entenderlo. Alguien lo recogió. Alguien le dio un nombre. Y a ese alguien le hizo algo.
+R | りょうり | ryōri | comida, plato | kyūri | ryokō
+V | an-frasco-mano | El viejo pone el frasco en las manos de An y le cierra los dedos.
+G | Viejo | しずかに。 きょうは… しずかに。 | Shizuka ni. Kyō wa… shizuka ni. | En silencio. Por hoy… en silencio.
+V | an-regresa | An vuelve bajo la lluvia con el frasco escondido en el abrigo.
+N | (An) No sé mentir. Pero nadie me ha preguntado nada todavía.
+V | rei-umbral | Rei la espera en el umbral de la posada.
+G | Rei | どこ？ | Doko? | ¿Dónde estabas?
+G | An | みせ。 りょうりの みせです。 | Mise. Ryōri no mise desu. | En una tienda. En una casa de comidas.
+N | (An) Es verdad. Entera, no. Ahora sé cómo se siente él todo el tiempo.
+R | しってる | shitteru | lo conozco, lo sé | neteru | shaberu
+
+# 19 | Uno contra uno | じゅ ぎゃ + じゃ じょ ぎゅ ぎょ
+W | じゅう | jū | diez
+W | ぎゃく | gyaku | al revés
+W | きょうだい | kyōdai | hermanos
+W | じゃあ | jā | entonces
+W | はんぶん | hanbun | la mitad
+W | だけ | dake | solo, nada más
+W | だいじょうぶ | daijōbu | no pasa nada, estoy bien
+W | じょうず | jōzu | se te da bien
+W | と | to | y, junto con
+V | balanza | Rei coloca dos sobres idénticos sobre una balanza.
+N | Dos hombres que comparten todo solo tienen un secreto: cuál de los dos cree que pone más.
+V | sobre-derecha | Derecha abre su sobre, solo, en su palco.
+G | Gemelo | ひだりは… じゅう。 | Hidari wa… jū. | Izquierda se queda… diez.
+V | sobre-izquierda | Izquierda abre el suyo, en el palco opuesto.
+G | Gemelo | みぎは… じゅう。 | Migi wa… jū. | Derecha se queda… diez.
+N | La misma nota. Con el nombre cambiado. No he escrito ni una mentira: cada uno roba diez al otro. Lo ponía en mi cuaderno.
+T | じゅ ぎゃ
+V | gemelos-mesa | Los Gemelos cenan frente a frente. Ninguno prueba el vino.
+G | Gemelo | はんぶん？ いつも はんぶん？ | Hanbun? Itsumo hanbun? | ¿A medias? ¿Siempre a medias?
+G | Gemelo | はんぶん。 いつも。 | Hanbun. Itsumo. | A medias. Siempre.
+R | じゅう | jū | diez | juku | gyū
+V | espejo | Se miran como quien mira un espejo que ha parpadeado solo.
+G | Gemelo | きょうだい… | Kyōdai… | Hermano…
+G | Gemelo | きょうだい。 | Kyōdai. | Hermano.
+N | Cuando dos personas repiten una palabra tan seguido, es que se está gastando.
+V | rei-visita | Rei visita a Derecha, a solas.
+G | Gemelo | ひとりだけ？ れいだけ？ | Hitori dake? Rei dake? | ¿Tú solo? ¿Solo Rei?
+G | Rei | ひとりだけです。 | Hitori dake desu. | Yo solo.
+N | A los dos les ofrezco lo mismo. Si uno habla y el otro calla, el que habla se queda la ciudad. Si callan los dos, no pasa nada.
+N | Callar es lo mejor para ambos. Por eso no va a callar nadie.
+V | an-duda-plan | An, en el pasillo, con los dos sobres vacíos.
+G | An | ぎゃく… これは ぎゃくです。 | Gyaku… kore wa gyaku desu. | Al revés… esto está al revés.
+G | An | きょうだいです。 | Kyōdai desu. | Son hermanos.
+G | Rei | じゃあ、だいじょうぶ。 だいじょうぶ。 | Jā, daijōbu. Daijōbu. | Entonces no pasa nada. No pasa nada.
+G | An | だいじょうぶ…？ | Daijōbu…? | ¿No pasa nada…?
+N | Si se fían el uno del otro, mi plan no hace nada. Yo solo pongo la pregunta.
+R | ぎゃく | gyaku | al revés | kyaku | jaku
+V | visita-izquierda | Rei visita a Izquierda.
+G | Gemelo | みぎと しゃべる？ | Migi to shaberu? | ¿Hablas con Derecha?
+D | はい。 | Hai. | Sí. | Es la verdad. Izquierda deja la copa con mucho cuidado. Nada asusta tanto como una respuesta sencilla. | じょうず。 | Jōzu. | Qué hábil. | «Se le da bien preguntar», dices, y no contestas. Izquierda entiende lo peor. Tú no has afirmado nada.
+V | gemelo-escribe | Izquierda escribe una lista de delitos. Los de su hermano.
+V | gemelo-escribe-2 | Derecha escribe otra lista, con la misma letra.
+G | Gemelo | じゃあ… じゅうだけ… | Jā… jū dake… | Entonces… solo pondré diez…
+N | Han hablado los dos. A la vez, claro. Siguen siendo gemelos.
+V | plaza-listas | En la plaza, las dos listas clavadas en la misma puerta. La ciudad entera las lee.
+G | Hombre | はんぶん、うそ？ | Hanbun, uso? | ¿La mitad es mentira?
+G | Vendedora | ぎゃく！ はんぶん、ほんとう！ | Gyaku! Hanbun, hontō! | ¡Al revés! ¡La mitad es verdad!
+V | gemelos-linea | Los Gemelos, cada uno a un lado de la línea blanca, espalda contra espalda.
+G | Gemelo | きょうだいと… いっしょに… | Kyōdai to… issho ni… | Con mi hermano… juntos…
+G | Gemelo | じゃあ、だれ？ | Jā, dare? | Entonces, ¿quién?
+V | linea-rompe | La línea blanca del suelo se vuelve roja, se parte y se levanta como un muro de fuego.
+N | Se han hecho una pregunta de verdad. Su técnica no aguanta eso.
+R | はんぶん | hanbun | la mitad | hanashi | tabun
+V | viejo-aplaude | Entre la gente, el viejo aplaude tres veces, sin alegría.
+G | Viejo | じょうず。 れい、じょうずです。 | Jōzu. Rei, jōzu desu. | Se te da bien. Rei, se te da muy bien.
+G | Viejo | むかしの れいと… きょうの れい… | Mukashi no Rei to… kyō no Rei… | El Rei de hace mucho… y el Rei de hoy…
+V | 12:rei-frio | Rei deja de sonreír.
+N | No era un cumplido.
+R | きょうだい | kyōdai | hermanos | kyō dake | jōzu
+
+# 20 | Por qué | ひゃ + ひゅ ひょ にゃ にゅ にょ みゃ みゅ みょ びゃ びゅ びょ ぴゃ ぴゅ ぴょ
+W | ひゃく | hyaku | cien
+W | どうして | dōshite | por qué
+W | おしえて | oshiete | dímelo, enséñame
+W | しつもん | shitsumon | pregunta
+W | ただ | tada | gratis
+W | せかい | sekai | mundo
+W | みんな | minna | todos
+V | mercado-muro | El muro de fuego corta el mercado en dos. A cada lado, media ciudad.
+G | Vendedora | みんな！ みんなは どこ！？ | Minna! Minna wa doko!? | ¡Todos! ¿¡Dónde están todos!?
+N | Cuando dos hombres dejan de fiarse, siempre arde el barrio de otro.
+V | gemelos-gritan | Los Gemelos gritan precios, uno contra otro.
+G | Gemelo | ひゃく！ | Hyaku! | ¡Cien!
+G | Gemelo | ひゃく！ ひゃく！ | Hyaku! Hyaku! | ¡Cien! ¡Cien!
+V | objetos-pesan | Con cada grito, las cosas pesan más. Un hombre cae aplastado bajo su propio cesto.
+N | Cobran lo que dicen. Y han olvidado cómo se para.
+T | ひゃ
+V | an-corre-muro | An corre hacia el muro.
+G | An | れい！ どうして！？ | Rei! Dōshite!? | ¡Rei! ¿¡Por qué!?
+N | Esa palabra no la había oído. Ella tampoco sabía que la tenía. Se le ha escapado de algún frasco roto.
+R | どうして | dōshite | por qué | dō shita | soshite
+V | 11:rei-calcula | Rei mira a los Gemelos, y a la gente en el suelo.
+N | Mi plan ha funcionado. Los Gemelos se destruyen. Quedan doscientas personas debajo.
+N | No estaban en la cuenta. Miro la cuenta otra vez. Es que no las había puesto.
+V | rei-muro | Rei se planta entre los dos, delante del fuego.
+G | Rei | しつもん！ | Shitsumon! | ¡Una pregunta!
+V | silencio-plaza | Todo se detiene. Hace sesenta años que nadie dice esa palabra en voz alta aquí.
+G | Gemelo | しつもん…？ | Shitsumon…? | ¿Una pregunta…?
+D | どうして、きょうだい？ | Dōshite, kyōdai? | ¿Por qué, hermanos? | Se lo preguntas en serio. No lo sabes. Ellos abren la boca, y descubren que tampoco. | おしえて。 | Oshiete. | Enséñenme. | El maestro les pide a sus alumnos que le enseñen. Los dos se callan. Es lo que esperaron oír toda su infancia.
+V | gemelos-ninos | Por un instante, en su sitio, dos niños iguales de seis años.
+G | Gemelo | せんせい… わたしは… だれ？ | Sensei… watashi wa… dare? | Maestro… ¿quién soy yo…?
+N | Nunca supe cuál era cuál. Nunca se lo pregunté.
+V | muro-apaga | El muro de fuego se apaga. Las cosas vuelven a pesar lo suyo.
+G | Vendedora | ただ…？ きょうは ただ！ | Tada…? Kyō wa tada! | ¿Gratis…? ¡Hoy es gratis!
+G | Hombre | ただ！ みんな、ただ！ | Tada! Minna, tada! | ¡Gratis! ¡Todos, es gratis!
+R | ひゃく | hyaku | cien | kyaku | byōki
+V | preguntas | De los frascos rotos salen miles de palabras encendidas. Todas acaban en la misma letra: か.
+G | Niño | しつもん！ しつもん！ | Shitsumon! Shitsumon! | ¡Tengo una pregunta! ¡Una pregunta!
+G | Niña | おしえて！ おしえて！ せかいは どこ？ | Oshiete! Oshiete! Sekai wa doko? | ¡Dime! ¡Dime! ¿Dónde está el mundo?
+N | Una ciudad entera preguntando a la vez. Es insoportable. Es lo primero que me gusta de este sitio.
+V | an-sangre | An se mira el brazo. Una quemadura larga.
+G | Sora | あん！ だいじょうぶ？ | An! Daijōbu? | ¡An! ¿Estás bien?
+G | An | だいじょうぶ、だいじょうぶ。 | Daijōbu, daijōbu. | Estoy bien, estoy bien.
+V | an-rei | An mira a Rei. No está enfadada. Es peor.
+G | An | れい。 みんなは…？ どうして？ | Rei. Minna wa…? Dōshite? | Rei. ¿Y todos ellos…? ¿Por qué?
+N | Quiere una respuesta. Tengo cuatro. Ninguna es la que busca.
+R | だいじょうぶ | daijōbu | no pasa nada, estoy bien | dai jōzu | tada
+V | mapa-mundo | El viejo extiende un mapa enorme sobre los adoquines.
+G | Viejo | せかい。 おおきい せかい。 | Sekai. Ookii sekai. | El mundo. Un mundo grande.
+G | Viejo | ここ。 | Koko. | Aquí.
+V | dedo-hierro | El dedo señala una mancha negra al norte. Está escrita con unas letras rectas, de ángulos duros.
+N | No es mi escritura. No se parece a nada que yo enseñara.
+V | tren | Al otro lado de la muralla, un grito de metal. Una columna de humo atraviesa la noche.
+G | Sora | どうして… おおきい…？ | Dōshite… ookii…? | ¿Por qué… es tan grande…?
+N | Una bestia de hierro que corre sobre dos líneas. Sesenta años. ¿Qué más me he perdido?
+R | しつもん | shitsumon | pregunta | hitotsu | shinpai

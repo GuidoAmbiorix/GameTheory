@@ -31,9 +31,13 @@ export const lessonCards = (course: string, l: Lesson): Card[] =>
 
 /** Todo lo que puedes repasar: las letras del idioma y las frases de lecciones terminadas, sin repetir. */
 export function cardsOf(c: Course, done: Set<string>): Card[] {
-  const letters: Card[] = c.letters.flatMap((d) => d.items.map((x) => ({ id: `${c.id}:letra:${x.t}`, type: 'letra' as const, t: x.t, r: x.r, es: x.hint })))
+  // Primero las letras del manhwa, en su orden: con pocas ya se leen palabras.
+  const first = c.comic?.chapters.flatMap((x) => x.letters) ?? []
+  const rank = (t: string) => (first.includes(t) ? first.indexOf(t) : first.length)
+  const letters: Card[] = c.letters.flatMap((d) => d.items).sort((a, b) => rank(a.t) - rank(b.t)).map((x) => ({ id: `${c.id}:letra:${x.t}`, type: 'letra' as const, t: x.t, r: x.r, es: x.hint }))
+  const comic: Card[] = (c.comic?.chapters ?? []).filter((x) => done.has(x.id)).flatMap((x) => x.words.map((w) => ({ id: `${c.id}:frase:${plain(w.t)}`, type: 'frase' as const, ...w })))
   const phrases = c.levels.flatMap((l) => l.lessons).filter((l) => done.has(l.id)).flatMap((l) => lessonCards(c.id, l))
-  return [...new Map([...phrases, ...letters].map((x) => [x.id, x])).values()]
+  return [...new Map([...comic, ...phrases, ...letters].map((x) => [x.id, x])).values()]
 }
 
 /** Lo que toca hoy: primero lo vencido, del más atrasado al más nuevo; después lo nuevo, mezclando frases y letras. */

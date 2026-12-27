@@ -1,0 +1,978 @@
+@ rei | japones | Rei, el que perdió las palabras | Hierro
+
+# 21 | El tren | トイレホーム
+W | でんしゃ | densha | tren
+W | ホーム | hōmu | andén
+W | トイレ | toire | baño
+W | すみません | sumimasen | disculpe
+W | から | kara | desde
+W | まで | made | hasta
+W | いきます | ikimasu | voy, va
+W | ありがとう | arigatō | gracias
+V | tren-frente | Una locomotora negra, alta como un templo, frena entre chorros de vapor. La multitud retrocede a la vez.
+N | Pasa cada noche desde hace años. Y nadie en la ciudad sabe decir cómo se llama.
+G | Sora | あれは なに…？ | Are wa nani…? | ¿Qué es aquello…?
+V | tren-frente@20,75,2 | Vecinos con faroles señalan la máquina sin acercarse. Una vendedora abre la boca y no encuentra la palabra.
+G | Vendedora | わかりません… なまえが… ありません… | Wakarimasen… namae ga… arimasen… | No sé… no… no tiene nombre…
+N | A lo que no tiene nombre nadie le pone precio, ni puertas, ni multas. Es la mejor manera de cruzar un país.
+V | revisor | Un revisor flaco, de bigote blanco y uniforme impecable, baja de un vagón mirando su reloj de bolsillo.
+G | Revisor | でんしゃ。 でんしゃです。 | Densha. Densha desu. | Un tren. Es un tren.
+N | Lo dice sin levantar la vista. Lleva corrigiendo a la misma gente toda la vida.
+V | guardias-blancos-muralla | Sobre la muralla, seis guardias blancos con perros blancos bajan por una escalera hacia las vías.
+N | Kuro. Ha tardado cuatro días en dejar de contar «dos» y empezar a contar «cuatro».
+G | Guardia | ひとり… ふたり… | Hitori… futari… | Uno… dos…
+V | 11:rei-calcula | Rei mira a los guardias, y luego el reloj del revisor.
+N | Los guardias obedecen a Kuro. El revisor solo obedece a esa cosa redonda. Tengo que conseguir que se conozcan.
+V | plataforma | El revisor golpea con el tacón una plataforma de piedra que corre a lo largo del tren.
+G | Revisor | ホーム！ ホームへ どうぞ！ | Hōmu! Hōmu e dōzo! | ¡El andén! ¡Pasen al andén!
+V | palabra-hierro | La palabra cae al suelo como una herramienta: tres letras rectas, de hierro frío, echando chispas.
+N | No sale en tinta. Sale en metal. Letras de lima, no de pincel.
+G | An | ほ… む…？ | Ho… mu…? | ¿Ho… mu…?
+N | A An se le deshace en la boca. A la gente de aquí le quitaron hasta el molde.
+T | ホーム
+V | plataforma@30,60,1.7 | La gente mira los pies del revisor sin entender adónde tiene que ir.
+N | La raya no suena. Alarga lo de antes. Hay que aguantar el golpe un tiempo más.
+R | ホーム | hōmu | andén | homu | hōmo
+V | suben-tren | Los cuatro suben al último vagón. Sora toca la chapa como si fuera el lomo de un animal.
+G | Sora | でんしゃ… でんしゃ…！ | Densha… densha…! | Un tren… ¡un tren…!
+V | guardias-suben | Por la otra puerta suben dos guardias blancos con un perro. El tren arranca.
+G | Revisor | でんしゃが いきます！ | Densha ga ikimasu! | ¡El tren se va!
+N | Cuatro contra dos y un perro. Y tres vagones de largo. Podría pelear. Haría ruido, y no sé quién manda aquí en el ruido.
+V | puerta-estrecha | Al final del pasillo, una puerta estrecha con un letrero de hierro.
+G | Revisor | トイレ。 トイレです。 | Toire. Toire desu. | El baño. Eso es el baño.
+N | El revisor lo aclara antes de que nadie pregunte. Todos los que suben sin pagar se esconden ahí.
+T | トイレ
+V | rei-oido-an | Rei le dice algo al oído a An. Ella mira la ventanilla, la nieve que pasa volando, y su brazo vendado.
+N | Le explico la mitad del plan. La otra mitad la ha visto ella sola, en mi cara.
+G | An | …はい。 | …Hai. | …Sí.
+R | トイレ | toire | baño | tōre | tore
+V | an-pregunta-alto | An, en medio del vagón, levanta la voz. Todos los pasajeros se vuelven. Los guardias también.
+G | An | すみません！ トイレは どこですか？ | Sumimasen! Toire wa doko desu ka? | ¡Disculpe! ¿Dónde está el baño?
+N | La pregunta más útil del mundo. Con ella se llega a cualquier sitio, y hoy también se puede traer a alguien.
+V | puerta-estrecha@50,50,1.5 | An entra y cierra. Los dos guardias corren detrás y meten al perro primero.
+G | Guardia | こい！ | Koi! | ¡Ven!
+V | an-ventanilla | Por fuera del tren, An cuelga del marco de la ventanilla con un solo brazo. La nieve pasa por debajo.
+N | Es el brazo de la quemadura. Conté las ventanas, los pasos y los segundos. Eso se me pasó.
+V | rei-cierra | Rei echa el pestillo de la puerta estrecha por fuera y se sienta enfrente, con las manos en las rodillas.
+N | El tren repite siempre el mismo golpe. Mi dedo lo sigue solo sobre la rodilla. Una costumbre vieja.
+V | revisor@50,30,1.6 | El revisor abre la puerta estrecha con su llave. Dentro, dos guardias y un perro, apretados.
+G | Revisor | すみません。 どこから？ どこまで？ | Sumimasen. Doko kara? Doko made? | Disculpen. ¿Desde dónde? ¿Hasta dónde?
+G | Guardia | くろの… まちから… | Kuro no… machi kara… | De la ciudad… de Kuro…
+G | Revisor | どこまで？ | Doko made? | ¿Hasta dónde?
+V | guardias-nieve | Dos guardias y un perro ruedan por la nieve mientras el tren se aleja.
+N | No tenían billete. Al revisor no le importa quién es Kuro. Le importa que iban dos minutos tarde.
+V | an-vuelve | An entra por la puerta del fondo con el pelo blanco de escarcha y se sujeta el brazo. Sora le hace sitio.
+G | An | すみません… すみません… | Sumimasen… sumimasen… | Perdón… con permiso…
+G | Sora | あん！ だいじょうぶ？ | An! Daijōbu? | ¡An! ¿Estás bien?
+G | An | だいじょうぶ。 ありがとう。 | Daijōbu. Arigatō. | Estoy bien. Gracias.
+N | Se lo dice a él. Es una palabra que no conocía. Se da a cambio de algo. A mí no me la ha dado.
+V | revisor-rei | La sombra del revisor cubre a Rei. La perforadora se abre y se cierra en el aire.
+G | Revisor | ありがとう。 | Arigatō. | Gracias.
+N | Vio quién echó el pestillo. No por eso guarda la perforadora.
+G | Revisor | どこから？ どこまで いきますか？ | Doko kara? Doko made ikimasu ka? | ¿Desde dónde? ¿Hasta dónde va?
+N | Tampoco tenemos billete. Y ya sé cómo baja la gente de este tren.
+D | トイレまで。 | Toire made. | Hasta el baño. | Lo dices muy serio. El revisor mira la puerta, te mira a ti, y el bigote le tiembla. No hay tarifa para un trayecto tan corto. Escribe algo en su libreta y sigue. | でんしゃは どこまで いきますか？ | Densha wa doko made ikimasu ka? | ¿Hasta dónde va el tren? | Contestas con otra pregunta. Nadie se la había hecho nunca. Te recita las diecinueve paradas de memoria, con los ojos brillantes, y se le olvida cobrarte.
+V | viejo-ventana | El viejo, junto a la ventana, ve pasar una montaña partida en dos.
+G | Viejo | ありがとう… ごめん。 | Arigatō… gomen. | Gracias… perdón.
+N | Lo murmura contra el cristal, a alguien que no está en este vagón. Va hacia esa montaña como quien vuelve a pagar algo.
+V | montana-hierro | El tren corre hacia una montaña cubierta de chimeneas. En la ladera se abre un portón del tamaño de una catedral.
+G | Revisor | ここまでです！ ホームへ！ | Koko made desu! Hōmu e! | ¡Hasta aquí llega! ¡Al andén!
+R | どこまで | doko made | hasta dónde | doko kara | doko made ka
+V | porton-letras | Encima del portón, tres letras de hierro rojo, cada una más alta que una casa.
+N | Tres letras rectas. La primera la acabo de aprender en un letrero de baño. La segunda, también.
+R | レイ | Rei | Rei, su nombre | Ire | Toi
+V | 17:rei-ojos | Los ojos de Rei, con el resplandor del hierro dentro.
+N | Es mi nombre. Mi nombre, y una letra más que no conozco.
+
+# 22 | El peso | ラアカス + ガズド
+W | レイラ | Reira | Reira, su nombre
+W | ドア | doa | puerta moderna
+W | ガラス | garasu | vidrio
+W | カード | kādo | tarjeta
+W | おもい | omoi | pesado
+W | かるい | karui | ligero
+W | ご | go | cinco
+W | よん | yon | cuatro
+W | ね | ne | ¿verdad?
+V | gente-encorvada | Por el portón sale una fila de hombres y mujeres de uniforme gris, doblados hasta casi tocar el suelo. Llevan el uniforme cubierto de placas de hierro.
+N | En esta montaña se sabe quién manda por la espalda. Cuanto más arriba, más torcida.
+V | 21:porton-letras@50,40,1.6 | Las tres letras de hierro sobre el portón.
+G | Voces | レイラ！ レイラ！ | Reira! Reira! | ¡Reira! ¡Reira!
+N | La tercera letra. No dice mi nombre. Lo lleva dentro.
+T | ラ
+V | nina-reira | Recuerdo: una niña de ocho años, pálida, con una trenza y un abrigo de otro país, se inclina ante la capa de un maestro sin cara.
+N | Entró en mi casa sin saber una palabra. Salió hablando mejor que yo. Es la tercera de mis nueve.
+R | レイラ | Reira | Reira, su nombre | Reina | Raira
+V | explanada | Ante el portón, cuatrocientos aspirantes tiritan en una cola. Una balanza de dos platos, alta como un árbol, les cierra el paso.
+G | Sora | おおきいね… | Ookii ne… | Qué grande, ¿verdad…?
+V | instructora | La Instructora: una mujer enorme con más de ochenta placas cosidas al abrigo. Anda como quien carga una casa.
+G | Instructora | ガラス。 | Garasu. | Vidrio.
+V | placa-cae | La palabra cae al plato de la balanza convertida en una plancha de hierro. El suelo tiembla.
+G | Instructora | ガラス、ご。 おもい。 | Garasu, go. Omoi. | Vidrio, cinco. Pesa.
+N | Una palabra de fuera. Aquí las dicen, y se vuelven cosas. Repites una, te la cuelgan, y si sigues de pie, entras.
+T | アカス
+V | hombre-ansioso | Un aspirante corpulento repite palabras a gritos. Las placas le caen encima una tras otra.
+G | Aspirante | ガラス！ カード！ ガラス！ | Garasu! Kādo! Garasu! | ¡Vidrio! ¡Tarjeta! ¡Vidrio!
+V | hombre-aplastado | El aspirante, de rodillas, con ocho placas sobre la espalda, no puede levantar ni la cara.
+G | Instructora | ガラス、ご。 ガラス、ご。 | Garasu, go. Garasu, go. | Vidrio, cinco. Vidrio, cinco.
+G | Aspirante | おもい… おもい… | Omoi… omoi… | Pesa… pesa…
+N | Quería impresionar. Una palabra que no necesitas es solo peso.
+R | ガラス | garasu | vidrio | karasu | gāsu
+V | cola-tarjetas | Los siguientes van sobre seguro. Todos piden la misma placa, la más fina.
+G | Mujer | カード！ | Kādo! | ¡Tarjeta!
+G | Hombre | カード。 カード、かるいね。 | Kādo. Kādo, karui ne. | Tarjeta. La tarjeta es ligera, ¿verdad?
+G | Instructora | カード、よん。 かるい。 | Kādo, yon. Karui. | Tarjeta, cuatro. Ligera.
+V | puerta-lateral | Los que llevan la placa fina pasan por una puerta lateral. Al otro lado les dan una escoba.
+N | Todos eligen lo ligero porque es lo sensato. Por eso allí ya sobran trescientos sensatos.
+R | カード | kādo | tarjeta | kāto | gādo
+V | 11:rei-calcula@50,35,1.6 | Rei mira una placa enorme apoyada contra el muro. Tiene polvo de años.
+N | Y luego está esa. Nadie la pide. Vale cien veces lo que las otras. No hay cola para llegar a ella.
+V | placa-enorme | La placa del muro: del tamaño de un portón pequeño, oxidada, con una manija grabada.
+G | Instructora | ドア。 ドア、ひゃく。 | Doa. Doa, hyaku. | Puerta. Puerta, cien.
+G | Instructora | むり。 | Muri. | Imposible.
+N | Ha usado la palabra de Kuro. Buena señal. Significa que nadie ha hecho la división.
+V | rei-dedos | Rei levanta cuatro dedos.
+G | Rei | ひとりは むり。 よん。 | Hitori wa muri. Yon. | Uno solo, imposible. Cuatro.
+R | ドア | doa | puerta moderna | toa | dora
+V | cuatro-cargan | Rei, An, Sora y el viejo levantan la placa enorme, cada uno por una esquina.
+G | An | おもい…！ | Omoi…! | ¡Cómo pesa…!
+G | Sora | ドア… おもいね… | Doa… omoi ne… | La puerta… pesa, ¿verdad…?
+V | viejo-placa | La esquina del viejo se hunde: el hierro atraviesa sus manos como si fueran humo. Las mira, sin sorpresa.
+N | Las palabras no se le quedan. Ninguna. Así que cargamos tres, y a uno le toca el doble.
+V | sora-esquina | Sora aprieta los dientes bajo la esquina que cruje.
+N | Lo he puesto a él ahí. Es el más joven, y es el que menos se queja. Las dos cosas eran datos.
+V | instructora@50,30,1.7 | La Instructora se inclina hasta la cara de Rei. Las placas tintinean.
+G | Instructora | おもい？ | Omoi? | ¿Pesa?
+N | Si digo que sí, me pregunta para qué la quiero. Si digo que no, me pone otra encima.
+D | おもいです。 | Omoi desu. | Pesa. | Lo dices sin bajar los ojos. La Instructora se queda quieta. En veinte años es el primero que se lo reconoce. Se endereza un dedo, y le cuesta. | かるいです。 | Karui desu. | Es ligera. | No tiembla la voz, tiemblan las piernas. La Instructora las mira y sonríe. Alguien que miente tan bien le sirve para algo.
+V | porton-abre | El portón gigante se abre solo, sin que nadie lo empuje, ante los cuatro y su placa.
+N | Quien carga con la palabra «puerta» no tiene que esperar a que le abran.
+G | Instructora | ドア… よん… ひゃく… | Doa… yon… hyaku… | La puerta… entre cuatro… cien…
+V | hombro-sora | Dentro, la placa se deshace en polvo de hierro. An aparta el cuello de la camisa de Sora: tiene el hombro en carne viva.
+G | An | そら… どうして…？ | Sora… dōshite…? | Sora… ¿por qué no dijiste…?
+G | Sora | かるい、かるい。 | Karui, karui. | No es nada, no pesaba.
+V | 12:rei-frio | Rei mira el hombro y después el techo.
+N | Repartí cien entre cuatro. Me dio veinticinco. An mira ese hombro como si yo supiera dividir y no supiera nada más.
+V | sala-cajones | Una sala sin final con las paredes llenas de cajones diminutos, del suelo a la bóveda. Una mujer con manguitos negros espera tras un escritorio.
+G | Escribana | なまえ。 | Namae. | Nombre.
+N | Diez mil cajones. Y en cada uno, algo que alguien ya no lleva encima.
+
+# 23 | Nadie | テロセッノ + ゼデ
+W | テスト | tesuto | examen
+W | セット | setto | juego de cosas, conjunto
+W | ノート | nōto | cuaderno
+W | ゼロ | zero | cero
+W | ばん | ban | número: indica el orden
+W | ろく | roku | seis
+W | なな | nana | siete
+W | はち | hachi | ocho
+W | きゅう | kyū | nueve
+V | cajon-nombre | Un hombre se inclina sobre un cajón abierto y susurra. Algo luminoso cae dentro. El cajón se cierra solo.
+N | No te preguntan el nombre para saberlo. Te lo preguntan para guardárselo.
+V | hermano-llama | El mismo hombre se aleja con uniforme gris. Desde la cola, su hermano lo llama con la mano en alto. No se gira.
+G | Escribana | ろくばん。 | Rokuban. | Número seis.
+G | Seis | …はい。 ろくばんです。 | …Hai. Rokuban desu. | …Sí. Soy el número seis.
+N | Era el que gritaba «vidrio». Hace un minuto tenía familia.
+V | 11:rei-calcula | Rei, en la cola, cuenta los pasos hasta el escritorio.
+N | Si doy mi nombre, Reira me tiene en un cajón. Si doy otro, miento con lo único que no puedo gastar. Necesito una verdad que nadie entienda.
+V | pupitres | Antes del escritorio, cien pupitres de hierro en filas perfectas. La Instructora reparte hojas.
+G | Instructora | テスト！ しずかに！ テストです！ | Tesuto! Shizuka ni! Tesuto desu! | ¡Examen! ¡Silencio! ¡Es un examen!
+T | テ
+V | an-lapiz | An coge el lápiz al revés, mira al de al lado y le da la vuelta. Luego lee la hoja moviendo los labios.
+R | テスト | tesuto | examen | tesudo | nesuto
+V | dos-escaleras | Al fondo, dos escaleras. Por la que sube van los que entregan hojas llenas. Por la que baja, los que entregan hojas con huecos.
+N | Arriba los miran. Abajo les dan una fregona. A nadie se le ocurre vigilar a una fregona.
+V | hoja-blanca | Rei deja el lápiz sobre su hoja, intacta, y se cruza de brazos.
+N | El examen más fácil de mi vida. Solo hay que no querer parecer listo. A la mayoría le resulta imposible.
+V | siete | En el pupitre de al lado, una joven de sonrisa torcida y pelo corto baraja su goma y su lápiz como si fueran cartas. Mira la hoja en blanco de Rei y silba.
+G | Recluta siete | テスト… ゼロ？ | Tesuto… zero? | Examen… ¿cero?
+T | ロセッ
+V | uniforme-doblado | Un paquete atado con cordel: uniforme, placa vacía, cuchara. La Escribana lo empuja hacia la joven.
+G | Escribana | ななばん。 ななばんの セット。 どうぞ。 | Nanaban. Nanaban no setto. Dōzo. | Número siete. El juego del número siete. Tenga.
+G | Recluta siete | セット、ありがとう。 | Setto, arigatō. | Gracias por el juego.
+N | Diez reclutas hacen un equipo. Diez cosas hacen un recluta. Aquí todo viene en paquetes, para que se note enseguida lo que falta.
+R | セット | setto | juego de cosas, conjunto | seto | netto
+V | an-cajon | An, ante el escritorio, aprieta los labios. Un cajón la espera, abierto.
+G | Escribana | なまえは？ | Namae wa? | ¿Nombre?
+G | An | あんです。 | An desu. | Soy An.
+V | cajon-an | Del pecho de An sale un hilo de luz que entra en el cajón. Ella cierra el puño y se queda con la punta entre los dedos.
+G | Escribana | はちばん。 テスト、じゅう。 セットを どうぞ。 | Hachiban. Tesuto, jū. Setto o dōzo. | Número ocho. Examen, diez. Aquí tiene su juego.
+N | Diez. De diez. Lleva cinco días viendo esas letras. Lo apunto donde apunto las cosas que no me gustan.
+G | Sora | そら。 そらです。 | Sora. Sora desu. | Sora. Soy Sora.
+G | Escribana | きゅうばん。 | Kyūban. | Número nueve.
+V | viejo-escritorio | El viejo ante el escritorio. La Escribana tiene la pluma en alto y no escribe.
+G | Escribana | なまえは？ | Namae wa? | ¿Nombre?
+G | Viejo | ありません。 | Arimasen. | No tengo.
+V | viejo-expulsado | Dos guardias de gris acompañan al viejo hacia la nieve. Camina con las manos en los bolsillos, sin protestar.
+G | An | せんせい！ れい、せんせいが…！ | Sensei! Rei, sensei ga…! | ¡Maestro! ¡Rei, el maestro…!
+N | Un hombre sin nombre no cabe en un cajón. Me quedo sin mi mejor informador, y no levanto la mano. An sí la había levantado.
+V | escribana-registro | La Escribana registra a Rei y le saca el cuaderno de debajo de la camisa.
+G | Escribana | ノート？ だれの ノート？ | Nōto? Dare no nōto? | ¿Un cuaderno? ¿De quién es este cuaderno?
+T | ノ
+V | 15:pagina-nueve@50,50,1.3 | Una página del cuaderno: ocho líneas de escritura apretada, y tres de ellas en letras rectas, distintas de las demás.
+N | En mi propia letra hay letras de hierro. Las escribí yo, y no sé qué dicen.
+R | ノート | nōto | cuaderno | notto | rōto
+V | escribana-registro@55,55,1.8 | Los dedos manchados de tinta siguen las líneas de la página, una a una.
+N | Ocho nombres y lo que teme cada uno. Uno de ellos es su dueña. Si sabe leer lo mío, muero en este escritorio.
+D | わたしの ノートです。 | Watashi no nōto desu. | Es mi cuaderno. | Es la verdad, y la dices aburrido. Ella mira tu examen en blanco, mira esa letra tan fea, y te cree. Un idiota que hace garabatos. Te lo tira al pecho. | いりません。 | Irimasen. | No lo necesito. | Te encoges de hombros. Lo que nadie defiende no puede valer nada. Lo suelta en tus brazos con dos dedos, para que lo tires tú.
+V | escribana-pluma | La Escribana moja la pluma. Los diez huecos del equipo ya están llenos.
+G | Escribana | はちばん… きゅうばん… じゅう… あなたは？ なまえは？ | Hachiban… kyūban… jū… anata wa? Namae wa? | Ocho… nueve… diez… ¿Y tú? ¿Nombre?
+V | 12:rei-frio | Rei la mira a los ojos.
+N | Una verdad que nadie entienda. Voy a probar con la más corta.
+G | Rei | れい。 | Rei. | Rei.
+V | circulo-tinta | La Escribana mira el examen en blanco, suelta una carcajada y dibuja un círculo en el registro.
+G | Escribana | れい！ ゼロ！ ゼロばん！ | Rei! Zero! Zeroban! | ¡Cero! ¡Cero! ¡El número cero!
+N | Un círculo. El mismo que llevo quemado en la mano.
+V | 1:cero@50,55,1.8 | La palma derecha de Rei, con la cicatriz en forma de cero.
+N | En sus cuentas, «rei» quiere decir nada. Llevo dos vidas con ese nombre. Nadie me avisó. O todos lo sabían y nadie se atrevió.
+R | ゼロ | zero | cero | sero | zenro
+V | cajon-cero | El cajón de Rei se cierra. Dentro solo hay un círculo de tinta, y aire.
+N | He dicho mi nombre en voz alta en casa de mi enemiga. Y se han guardado un agujero.
+V | rei-uniforme | Rei, con el uniforme gris y una placa redonda y vacía en el pecho. No sonríe, pero casi.
+G | Recluta siete | ろく、なな、はち、きゅう… ゼロ！ | Roku, nana, hachi, kyū… zero! | Seis, siete, ocho, nueve… ¡y cero!
+V | cajon-grande | En lo más alto de la pared, un cajón cien veces mayor que los otros. Está abierto. Tiene las bisagras engrasadas y una etiqueta de hierro.
+N | Todos los cajones están cerrados, menos uno. Alguien le quita el polvo cada día.
+R | レイ | Rei | Rei, su nombre | Reira | Ireru
+V | cajon-grande@50,45,2 | El interior del cajón abierto: terciopelo rojo, vacío.
+N | Lleva sesenta años con la boca abierta. Esperándome.
+
+# 24 | La hora que falta | ルタクン + ダグ
+W | なんじ | nanji | qué hora
+W | じ | ji | la hora en punto: ろくじ, las seis; れいじ, las cero
+W | はん | han | y media
+W | ルール | rūru | regla
+W | レッスン | ressun | clase
+W | スタート | sutāto | empieza
+W | ロック | rokku | cerrado con llave
+W | はやい | hayai | rápido, temprano
+W | おそい | osoi | lento, tarde
+V | dormitorio-grito | Un dormitorio a oscuras con cien literas. Todos los reclutas, sentados a la vez, gritan con los ojos cerrados.
+G | Reclutas | れい！ れい！ れい！ | Rei! Rei! Rei! | ¡Cero! ¡Cero! ¡Cero!
+N | Me despierto con mil voces gritando mi nombre. Tardo medio segundo en no matar a nadie.
+V | reloj-torre | Al fondo de la nave, un reloj del tamaño de una plaza, incrustado en la roca. Las dos agujas apuntan arriba.
+G | Recluta siete | れいじ。 れいじです、ゼロ。 | Reiji. Reiji desu, Zero. | Las cero horas. Es medianoche, Cero.
+N | A medianoche, aquí, son las cero. Me llaman todas las noches, y no saben a quién.
+V | pared-normas | La Instructora golpea con una vara una lista clavada en la pared.
+G | Instructora | ルール！ ルールは ひとつ！ | Rūru! Rūru wa hitotsu! | ¡La regla! ¡Solo hay una regla!
+G | Instructora | おそい ひとは だめ。 | Osoi hito wa dame. | No se admite a quien llega tarde.
+T | ルタ
+V | filas-corren | Al sonar un timbre, mil reclutas echan a andar a la vez, con el mismo pie.
+G | Instructora | スタート！ | Sutāto! | ¡Empieza!
+N | Nadie mira a la Instructora. Todos miran el reloj. Ella también.
+V | filas-corren@60,60,1.8 | Sora sale con el pie cambiado. Toda la fila lo empuja sin mirarlo, como el agua a una piedra.
+G | Sora | はやい！ はやい！ | Hayai! Hayai! | ¡Muy rápido! ¡Van muy rápido!
+G | Recluta siete | ルール、ルール。 | Rūru, rūru. | La regla, la regla.
+R | ルール | rūru | regla | rūmu | rure
+V | sala-clase | Un aula con bancos de hierro. Una aguja enorme se ve por la ventana.
+G | Instructora | レッスンは ろくじから はちじまで。 | Ressun wa rokuji kara hachiji made. | La clase es de seis a ocho.
+G | An | なんじですか？ | Nanji desu ka? | ¿Qué hora es?
+G | Sora | ろくじ。 レッスン、スタート。 | Rokuji. Ressun, sutāto. | Las seis. Empieza la clase.
+T | クン
+V | filas-corren@50,3,2 | La aguja larga cae sobre las doce con un golpe que se nota en los dientes.
+R | スタート | sutāto | empieza | sutōtto | tasāto
+V | seis-corre | El recluta seis corre por el pasillo con una bota en la mano. La puerta del aula se está cerrando.
+G | Seis | まって！ まって！ | Matte! Matte! | ¡Esperen! ¡Esperen!
+V | seis-puerta | La puerta de hierro se cierra ante su cara. Una luz blanca le pasa por encima, como el haz de un faro.
+G | Instructora | ロック！ おそい。 ロック。 | Rokku! Osoi. Rokku. | ¡Cerrado! Tarde. Cerrado.
+V | seis-canas | El recluta seis se mira en el metal de la puerta. Tiene un mechón blanco y dos arrugas que no estaban.
+N | Un minuto tarde. Un año menos. El reloj no castiga. Cobra.
+R | ロック | rokku | cerrado con llave | roku | rokkō
+V | comedor-hora | Un comedor inmenso. Mil cucharas suben y bajan al mismo ritmo, todas las caras vueltas hacia la aguja.
+G | Instructora | はちじから はちじはんまで！ スタート！ | Hachiji kara hachijihan made! Sutāto! | ¡De ocho a ocho y media! ¡Empiecen!
+V | plato-caliente | Una tapa de hierro cae sobre el plato de Rei, todavía lleno y humeante.
+G | Instructora | ロック！ レッスン！ | Rokku! Ressun! | ¡Cerrado! ¡A clase!
+N | Han pasado once minutos. Lo he contado con el dedo. Aquí llaman media hora a lo que conviene.
+V | sora-reloj | Sora, con la oreja pegada a la pared bajo el gran reloj. Cuenta con los dedos.
+G | Sora | へん… れい、へん。 | Hen… Rei, hen. | Qué raro… Rei, esto es raro.
+G | Sora | ごじはん… ろくじ。 はやい！ | Gojihan… rokuji. Hayai! | Las cinco y media… las seis. ¡Demasiado rápido!
+N | Ha oído algo que mil personas no oyen: el reloj se salta un trozo.
+V | agujas-salto | Detalle de la esfera: la aguja larga, en la media. Una vibración, y ya está en las doce.
+N | De cinco y media a seis no hay nada. Media hora que falta cada madrugada. Alguien se la queda.
+R | レッスン | ressun | clase | resun | rassen
+V | litera-rei | De noche, Rei despierto en su litera, con los ojos fijos en el reloj.
+N | Todos obedecen al reloj. Nadie se pregunta a quién obedece él.
+G | Seis | なんじ…？ | Nanji…? | ¿Qué hora es…?
+G | Recluta siete | ごじ… はん。 | Goji… han. | Las cinco… y media.
+V | gota-quieta | Una gota de agua, detenida en el aire a un palmo del suelo. Detrás, la recluta siete con la boca abierta a medio bostezo.
+N | El ruido se apaga entero, como una vela.
+V | nave-quieta | La nave inmóvil: mil personas quietas como estatuas grises. Solo Rei está de pie.
+N | El reloj cuenta a los que guarda en cajones. En el mío no hay nadie. Al cero no lo suma ni lo resta.
+N | Media hora cada noche, y el mundo entero de espaldas. He ganado guerras con menos.
+V | seis-tropieza | El recluta seis, paralizado a medio paso, a tres metros de su puesto. Cuando vuelva el tiempo, llegará tarde otra vez.
+N | Arrastrarlo me cuesta cuatro minutos de treinta. Es fuerte, es torpe, y ya ha pagado un año.
+D | おもい。 | Omoi. | Cómo pesa. | Lo agarras por los brazos y tiras. Pesa como un armario. Cuando despierte creerá que ha tenido suerte. Tú sabes que la suerte tenía dolor de espalda. | いきます。 | Ikimasu. | Me voy. | Pasas a su lado sin tocarlo. Son cuatro minutos, y tú tienes un plan. Al volver le verás otro mechón blanco. Lo apuntas en la columna de los costes, y la columna empieza a ser larga.
+V | escalera-engranajes | Rei sube por una escalera de caracol entre ruedas dentadas quietas, grandes como carros.
+N | Detrás del reloj hay una puerta. Sin guardia. ¿Quién iba a venir, a una hora que no existe?
+R | ごじはん | gojihan | las cinco y media | gojū han | rokujihan
+V | esfera-dentro | La esfera del reloj vista desde dentro, traslúcida. A contraluz, una mujer alta de espaldas, con el pelo plateado y corto y un abrigo largo de botones. Se mueve.
+N | Se mueve. Alguien más camina en la hora que falta.
+V | esfera-dentro@70,45,1.5 | La mano enguantada de la mujer acaricia la aguja quieta. En la otra, un reloj de bolsillo abierto.
+G | Reira | なんじ…？ | Nanji…? | ¿Qué hora es…?
+V | 17:rei-ojos@50,50,1.3 | Los ojos de Rei tras un engranaje. No respira.
+G | Reira | おそい… おそい、せんせい。 | Osoi… osoi, sensei. | Tarde… Llega tarde, maestro.
+N | No me ha visto. Se lo dice al reloj. Se lo ha dicho cada noche, veintidós mil noches.
+
+# 25 | La cocina | ナフハヒコ + バビブボパピプポゴ
+W | ナイフ | naifu | cuchillo de mesa
+W | ハム | hamu | jamón cocido
+W | パン | pan | pan
+W | スープ | sūpu | sopa
+W | コーヒー | kōhī | café
+W | おいしい | oishii | está rico
+W | まずい | mazui | está malo
+W | いただきます | itadakimasu | se dice antes de comer
+W | にも | ni mo | también para, también a
+V | cuchara-suelo | Una cuchara gira en el suelo de una cocina. Al lado, la mano abierta de un hombre caído.
+N | Era el catador. Es el tercero de esta semana.
+V | cocina | Una cocina enorme: fogones como hornos de fundición, ollas donde cabría un caballo. Diez reclutas con delantal, pegados a la pared.
+N | Me mandaron aquí por entregar un examen en blanco. Desde aquí sube, cada noche, la única bandeja que entra en el cuarto de Reira.
+V | cocinero | El Cocinero, un gigante callado de brazos quemados, corta con un cuchillo finísimo.
+G | Cocinero | ナイフ。 ナイフを。 | Naifu. Naifu o. | Cuchillo. El cuchillo.
+T | ナフ
+G | Cocinero | ナイフを ください。 おおきい ナイフを。 | Naifu o kudasai. Ookii naifu o. | Deme un cuchillo. Un cuchillo grande.
+V | cocinero@85,72,1.5 | Rei le alcanza el cuchillo por el mango. El Cocinero lo mira un instante de más.
+R | ナイフ | naifu | cuchillo de mesa | nairu | haifu
+V | bandeja | Sobre una bandeja negra, lo que cenará Reira: lonchas rosadas, una hogaza, un cuenco humeante, una taza oscura.
+G | Cocinero | ハム。 パン。 スープ。 | Hamu. Pan. Sūpu. | Jamón. Pan. Sopa.
+T | ハ
+V | bandeja@30,40,2 | Las lonchas rosadas, brillantes, cortadas tan finas que se ve el plato.
+R | ハム | hamu | jamón cocido | hāmu | homu
+V | bandeja@75,55,2 | La taza negra. Sube un hilo de humo que huele a quemado y a madrugada.
+G | Cocinero | コーヒー。 おいしい コーヒー。 | Kōhī. Oishii kōhī. | Café. Un café rico.
+G | Recluta siete | わたしにも コーヒー、おねがい。 | Watashi ni mo kōhī, onegai. | Un café también para mí, por favor.
+T | ヒコ
+V | 23:siete@50,40,1.5 | La recluta siete huele la taza, cierra los ojos y pone cara de estar en otro sitio.
+N | Dos rayas en una palabra tan corta. No se puede decir con prisa. Debe de ser una bebida para gente con tiempo.
+R | コーヒー | kōhī | café | kohī | kōhi
+V | cocinero-busca | El Cocinero levanta la cuchara del muerto y recorre la fila de reclutas con ella.
+G | Cocinero | スープです。 だれ？ | Sūpu desu. Dare? | Es la sopa. ¿Quién la prueba?
+G | Seis | おねがい… わたしは だめ… | Onegai… watashi wa dame… | Por favor… yo no…
+V | olla-pan | Sin esperar respuesta, el Cocinero arranca un trozo de pan, lo moja en la olla y se lo come.
+G | Cocinero | おいしい。 | Oishii. | Está rica.
+N | Come de la misma olla. Y sigue de pie. Entonces no es la olla.
+V | 23:rei-uniforme | Rei se agacha junto al catador caído, le mira las uñas, la lengua, la frente.
+N | Ni manchas ni olor. Solo la frente arrugada. Este hombre no murió envenenado. Murió pensando que lo estaba.
+V | 3:frasco@50,45,1.6 | El humo negro de un frasco que baja en vez de subir.
+N | Aquí la comida se hace con palabras. Y una palabra que se toma con duda se vuelve contra ti. Cada catador muere porque murió el anterior.
+N | No hay asesino. Hay una sospecha, y come tres veces al día.
+R | スープ | sūpu | sopa | supū | sūbu
+V | rei-paso | Rei da un paso adelante y coge la cuchara. Los demás se apartan de él como si ya estuviera frío.
+G | Rei | わたしにも ください。 | Watashi ni mo kudasai. | Deme a mí también.
+N | La solución es sencilla: comer sin dudar. Llevo dos vidas sin aceptar un vaso de agua de nadie.
+V | cuenco-cara | La cara de Rei reflejada en la sopa.
+N | No necesito fiarme del cocinero. Me basta con fiarme de mi cuenta. Sé que no hay veneno. Lo sé.
+D | いただきます。 | Itadakimasu. | Gracias por la comida. | Juntas las manos, como hacen ellos. Es una palabra que no pregunta nada: solo da las gracias por adelantado. El Cocinero deja de cortar. | まずい。 | Mazui. | Está mala. | Lo dices antes de tragar, y la cocina entera deja de respirar. El Cocinero prueba, frunce el ceño y echa sal. Veinte años diciéndole que estaba rica, y nadie le había dicho la verdad.
+V | rei-traga | Rei traga. La cuchara se le escapa de la mano izquierda, que cuelga muerta.
+N | Medio cuerpo no me responde. He calculado bien. Es que calcular no es lo mismo que no dudar.
+G | Seis | まずい… まずい…？ | Mazui… mazui…? | ¿Está mala… está mala…?
+V | an-cesta | An entra con una cesta de pan recién hecho, tarareando. Ve el cuenco a medias.
+G | An | スープ！ わたしにも！ いただきます！ | Sūpu! Watashi ni mo! Itadakimasu! | ¡Sopa! ¡Para mí también! ¡Que aproveche!
+V | an-sopa | An, con el cuenco en alto, se lo bebe entero ante diez reclutas horrorizados.
+G | An | おいしい！ パン、いただきます！ | Oishii! Pan, itadakimasu! | ¡Está rica! ¡Y el pan, que aproveche!
+N | Ni siquiera ha preguntado. Han muerto tres hombres por esa sopa, y a ella le ha sentado bien.
+V | reclutas-comen | Los reclutas, uno a uno, alargan los cuencos.
+G | Seis | わたしにも… ハム… | Watashi ni mo… hamu… | Para mí también… jamón…
+G | Recluta siete | ハム！ パン！ おいしい！ | Hamu! Pan! Oishii! | ¡Jamón! ¡Pan! ¡Qué rico!
+N | Yo sabía la verdad y se me durmió un brazo. Ella no sabía nada y los ha curado a todos. No encuentro el error en la cuenta.
+R | おいしい | oishii | está rico | oshii | ookii
+V | taza-blanca | El Cocinero coloca en la bandeja una última cosa: una taza blanca, con algo blanco y espeso dentro.
+G | Rei | それは なに？ | Sore wa nani? | ¿Qué es eso?
+G | Cocinero | なまえが… ありません。 | Namae ga… arimasen. | No tiene… nombre.
+V | tazas-lavadas | Un estante con cientos de tazas blancas, limpias, idénticas.
+G | Cocinero | しろい。 まずい。 いつも… しろい。 | Shiroi. Mazui. Itsumo… shiroi. | Es blanco. No sabe bien. Siempre… blanco.
+N | La pide cada noche, sin decir qué es. La devuelve cada noche, sin tocarla. Hasta la dueña de todas las palabras ha perdido una.
+V | montaplatos | Un montacargas de hierro se traga la bandeja y se cierra. En la puerta hay una ranura fina, del tamaño de un naipe.
+N | Sube directo a su cuarto. Solo falta con qué abrirlo.
+V | siete-carta | La recluta siete, apoyada en el marco, hace bailar entre los dedos una tarjeta de hierro.
+G | Recluta siete | カード。 ほしい？ | Kādo. Hoshii? | Una tarjeta. ¿La quieres?
+N | Se la ha sacado de la manga. En la otra mano tiene una baraja entera.
+
+# 26 | Cartas marcadas | ケキヤマ + ゲギ
+W | ナナ | Nana | Nana, su nombre
+W | ゲーム | gēmu | juego
+W | マーク | māku | marca, símbolo
+W | ダイヤ | daiya | diamantes; también, horario de trenes
+W | ハート | hāto | corazones
+W | キング | kingu | rey
+W | ポケット | poketto | bolsillo
+W | かち | kachi | victoria
+W | まけ | make | derrota
+V | vagon-equipaje | Medianoche. Un vagón de equipajes abandonado, una lámpara y dos cajas a modo de mesa. Siete reparte cartas sin mirarlas.
+G | Recluta siete | いいえ、ナナです。 ナナ。 | Iie, Nana desu. Nana. | No, siete no. Soy Nana. Nana.
+N | Le quitaron el nombre y le pusieron un número que suena igual. Es la única de la montaña que ha estafado al cajón.
+V | cartas-abanico | Las cartas, en abanico. Rombos rojos, corazones rojos, y un hombre con corona.
+G | Nana | ダイヤ。 ハート。 キング。 | Daiya. Hāto. Kingu. | Diamantes. Corazones. Rey.
+G | Nana | キングは かち。 ダイヤは まけ。 | Kingu wa kachi. Daiya wa make. | El rey gana. El diamante pierde.
+N | Una carta boca abajo cada uno. Gana la más alta. Un juego tan sencillo que solo puede estar trucado.
+T | キヤ
+V | cartas-abanico@75,40,2 | El hombre de la corona mira de lado, como si también escondiera algo.
+R | キング | kingu | rey | kangu | kinku
+V | dorso-carta | El dorso de una carta. En la esquina, un rasguño fino como un pelo.
+N | Uno en los diamantes. Dos en los corazones. Tres en los reyes. Los ha hecho con la uña.
+T | ケマ
+V | 23:rei-uniforme@50,35,1.7 | Rei mira la carta, y mira a otro sitio.
+N | Marcas. Ella sabe lo que llevo antes que yo. Pero no sabe que lo sé. Lo segundo vale más.
+R | マーク | māku | marca, símbolo | maku | mākū
+V | apuestas | Sobre la caja, la tarjeta de hierro de Nana. Enfrente, un hueco vacío.
+G | Nana | ゲーム、いくら？ | Gēmu, ikura? | ¿Cuánto te juegas?
+N | No tengo dinero, ni placas, ni nombre. Miro lo que me queda.
+V | rei-senala-sora | Rei señala con la barbilla hacia la puerta del vagón. Sora vigila, sentado en el escalón, con una lámpara.
+G | Rei | きゅうばん。 | Kyūban. | El número nueve.
+V | nana-seria | A Nana se le borra la sonrisa. Mira la espalda del chico.
+G | Nana | ひと…？ カードと、ひと？ | Hito…? Kādo to, hito? | ¿Una persona…? ¿Una tarjeta contra una persona?
+N | Si pierdo, Sora hace los turnos de Nana en la caldera. Un mes. No voy a perder, así que no estoy apostando nada. Eso me digo.
+V | sora-espalda | La espalda de Sora, muy quieta. La lámpara le tiembla un poco.
+N | La puerta está abierta.
+G | Nana | …ゲーム、スタート。 | …Gēmu, sutāto. | …Empieza el juego.
+V | primera-mano | Dos cartas se vuelven. Rombo bajo contra corazón alto.
+G | Nana | ハート！ わたしの かち！ | Hāto! Watashi no kachi! | ¡Corazones! ¡Gano yo!
+G | Rei | …まけ。 | …Make. | …Derrota.
+N | La primera se pierde siempre. Sirve para que el otro elija cómo va a perder la última.
+V | rei-baraja | Rei baraja, torpe, con las dos manos. Se le caen dos cartas. Las recoge una a una, por las esquinas.
+N | Una marca es información. ¿Y si la llevan todas? Tres rasguños en cada carta. Cincuenta y dos cartas. Parezco muy torpe.
+V | rei-baraja@55,65,2 | La uña de Rei contra la esquina de una carta.
+R | ゲーム | gēmu | juego | kēmu | gemū
+V | nana-cartas | Nana acaricia el dorso de su carta con el pulgar. Se para. Prueba con otra. Y con otra.
+G | Nana | マーク… マークが… | Māku… māku ga… | La marca… las marcas…
+G | Rei | マーク？ どれ？ | Māku? Dore? | ¿Marcas? ¿Cuáles?
+N | Ahora todas las cartas son reyes. Ella no puede quejarse sin confesar. Es la primera vez que juega de verdad, y se le nota en las manos.
+V | dos-boca-abajo | Dos cartas boca abajo sobre la caja. La lámpara oscila con el paso de un tren.
+G | Nana | ダイヤ？ ハート？ | Daiya? Hāto? | ¿Diamantes? ¿Corazones?
+N | Me pide que diga qué creo que tiene. Lo que conteste no es sobre la carta. Es sobre ella.
+D | ダイヤ。 | Daiya. | Diamantes. | Crees que juega por lo que brilla. Nana ríe por la nariz y mira hacia la puerta, hacia el chico. Te has equivocado con ella. Es raro que te alegre. | ハート。 | Hāto. | Corazones. | Crees que juega con el corazón. Nana mira la espalda de Sora un segundo entero. Has acertado, y te preguntas por qué eso se puede acertar en ella y no en ti.
+V | nana-manga | La mano de Nana baja hacia el costado del uniforme, rápida como un pez.
+N | Ahí está. Quien no puede leer sus marcas vuelve a lo que no falla: una carta de más.
+G | Rei | ポケット。 | Poketto. | El bolsillo.
+R | ポケット | poketto | bolsillo | poketo | boketto
+V | rey-bolsillo | Del bolsillo de Nana asoma una corona. Ella la deja caer en la mesa, despacio.
+G | Nana | ポケットの キング… わたしの まけ。 | Poketto no kingu… watashi no make. | El rey del bolsillo… He perdido.
+G | Rei | かち。 | Kachi. | Gano.
+V | sora-puerta | Sora se ha levantado. La luz de la lámpara le da en la cara desde abajo.
+G | Sora | れい。 わたしは… カード？ | Rei. Watashi wa… kādo? | Rei. ¿Yo soy… una carta?
+G | Rei | かち。 だいじょうぶ。 | Kachi. Daijōbu. | He ganado. No pasa nada.
+G | Sora | …しってる。 | …Shitteru. | …Ya lo sé.
+N | No era una pregunta sobre el resultado. Lo entiendo cuando ya ha salido.
+V | nana-paga | Nana le tira la tarjeta de hierro. Rei la mira y no la recoge. Señala el otro bolsillo.
+G | Rei | みぎの ポケット。 | Migi no poketto. | El bolsillo derecho.
+N | La tarjeta la enseñó en la cocina. Nadie enseña lo bueno. Durante la partida se tocó el otro bolsillo cuatro veces.
+V | papel-doblado | Un papel gastado, doblado en ocho: columnas de números, líneas de hierro, una hora por fila.
+G | Nana | これも ダイヤ。 でんしゃの ダイヤ。 | Kore mo daiya. Densha no daiya. | Esto también es un «diamante». El horario de los trenes.
+N | La misma palabra para una piedra y para un horario. En esta montaña vale más el segundo.
+R | ダイヤ | daiya | diamantes; también, horario de trenes | taiya | daita
+V | papel-doblado@50,70,2 | Una fila del horario, subrayada muchas veces con la uña.
+N | Cuarenta trenes al día. Los conozco todos, menos uno. Sale cada madrugada.
+R | ごじはん | gojihan | las cinco y media | rokujihan | gojippun
+V | 24:nave-quieta@50,8,2 | El gran reloj, parado en las cinco y media.
+N | Hay un tren que sale a la hora que no existe.
+G | Nana | ゼロ… ゲームは ここまで。 | Zero… gēmu wa koko made. | Cero… el juego se acaba aquí.
+
+# 27 | An, la que sabe | シツソメモ + ジゾファ
+W | シーツ | shītsu | sábana
+W | ソース | sōsu | salsa
+W | ソファ | sofa | sofá
+W | メモ | memo | nota escrita
+W | いちど | ichido | una vez; もう いちど, otra vez
+W | できる | dekiru | sé hacerlo, puedo
+W | おなじ | onaji | igual
+W | ちがう | chigau | distinto, no es eso
+W | レイ | Rei | Rei, su nombre
+V | an-placas | An camina erguida por un pasillo con doce placas de hierro en el pecho. A su lado, los veteranos se arrastran con seis.
+N | (An) Dicen que pesan. A mí me suenan, como campanillas.
+N | (An) Cada palabra nueva es una cosa que ya puedo pedir. No entiendo por qué los demás las cargan en vez de usarlas.
+V | lavanderia | Una lavandería inmensa, llena de vapor. Cientos de telas blancas cuelgan del techo como velas de barco.
+G | An | シーツ！ シーツ！ | Shītsu! Shītsu! | ¡Sábanas! ¡Sábanas!
+V | rei-tubos | Rei, con el agua por los tobillos, ante dos palancas con letreros de hierro. Un tubo gotea agua. El otro, algo marrón.
+G | Seis | シーツと… ソース。 | Shītsu to… sōsu. | Sábanas y… salsa.
+N | (An) El agua de las sábanas y la salsa de la cocina bajan por la misma pared. Solo cambia lo que pone encima.
+V | rei-tubos@50,25,2 | Los dos letreros, casi idénticos, brillando entre el vapor.
+G | Rei | おなじ。 | Onaji. | Es lo mismo.
+G | An | ちがう。 | Chigau. | No es lo mismo.
+T | シツソ
+V | rei-tubos@35,50,1.4 | Rei adelanta la mano hacia una palanca. La retira. La adelanta otra vez.
+N | (An) Nunca lo había visto hacer eso. Él no duda delante de la gente.
+G | Rei | …おなじ。 | …Onaji. | …Son iguales.
+V | salsa-explota | Rei tira de una palanca. Un chorro de salsa marrón revienta contra cien sábanas blancas.
+G | Seis | ソース！ ソースが！ | Sōsu! Sōsu ga! | ¡La salsa! ¡La salsa!
+V | rei-salsa | Rei, cubierto de salsa de la cabeza a los pies, sin mover un músculo de la cara.
+N | (An) El hombre que siempre tiene razón. No me río. Bueno, un poco.
+R | シーツ | shītsu | sábana | tsūshi | sōtsu
+V | an-vapor-dedo | An dibuja con el dedo en un cristal empañado dos caritas: una mira hacia arriba, la otra hacia abajo.
+G | An | ちがう。 シ… ツ。 | Chigau. Shi… tsu. | Son distintas. Shi… tsu.
+N | (An) Una levanta la cara desde el suelo. La otra mira caer la lluvia. Es la misma cara, mirando a sitios distintos.
+G | An | ソ… ン。 ちがう。 | So… n. Chigau. | So… n. También son distintas.
+N | (An) Y con una gota menos, igual: una cae, la otra sube.
+R | ソース | sōsu | salsa | nsū | sosū
+V | cartel-puesto | En el pasillo, un tubo de cristal con papeles enrollados y una multitud de reclutas debajo.
+G | Instructora | メモです。 レイラの メモ。 テストは きょう！ | Memo desu. Reira no memo. Tesuto wa kyō! | Son las notas. Las notas de Reira. ¡El examen es hoy!
+N | (An) Buscan a alguien que lleve los mensajes arriba. A su puerta.
+T | メモ
+V | rei-pide | Rei, todavía con salsa en el pelo, detiene a An en una esquina.
+G | Rei | あん。 わたしが いきます。 おねがい。 | An. Watashi ga ikimasu. Onegai. | An. Voy yo. Por favor.
+N | (An) Quiere el puesto. Y me está pidiendo que pierda. Es la primera vez que me dice «por favor», y es para eso.
+R | メモ | memo | nota escrita | momo | meno
+V | examen-dos | Una tarima. Rei y An, frente a frente. La Instructora levanta dos placas tapadas.
+G | Instructora | もう いちど！ どれが シ？ | Mō ichido! Dore ga shi? | ¡Otra vez! ¿Cuál es «shi»?
+V | dedo-rei | El dedo índice de Rei golpea el borde de la mesa: un golpe por sonido. También golpea cuando no suena nada.
+N | (An) Lo hace siempre que alguien lee. No se da cuenta. Un golpe para cada trozo, y otro para el silencio.
+N | (An) Yo lo copio desde el tren. Por eso no me salto los huecos.
+V | examen-dos@30,40,1.6 | Las dos placas, destapadas. Rei las mira. El dedo se le para.
+G | Rei | …これ？ | …Kore? | ¿…Esta?
+G | Instructora | ちがう！ はちばん、できる？ | Chigau! Hachiban, dekiru? | ¡No! Número ocho, ¿tú sabes?
+V | examen-dos@70,40,1.6 | Todos miran a An. Rei también. Es la primera vez que la mira como a un rival.
+N | (An) Sé la respuesta. Y sé lo que me ha pedido.
+D | できる。 | Dekiru. | Sí que sé. | Señalas la buena sin mirarlo a él. La sala aplaude. En la mina aprendiste a no levantar la cabeza, y acabas de levantarla delante de mil personas. | わかりません。 | Wakarimasen. | No lo sé. | Lo dices por él. Te arde la cara. Entonces Rei alarga la mano hacia la placa equivocada, la que quema a quien duda. «¡Esa no!», se te escapa. No sabes mentir. Ni siquiera a favor.
+V | an-puesto | La Instructora cuelga del cuello de An un tubo de cristal con una correa.
+G | Instructora | メモは はちばん。 うえの ソファへ。 | Memo wa hachiban. Ue no sofa e. | Las notas, la número ocho. Al sofá de arriba.
+N | (An) Rei no dice «bien». Tampoco dice «traidora». Se mira el dedo.
+V | lavanderia-noche | De noche, la lavandería vacía. Una sola silueta sentada en el suelo mojado, escribiendo con el dedo.
+G | Rei | シ… ちがう。 もう いちど。 | Shi… chigau. Mō ichido. | Shi… no. Otra vez.
+G | Rei | もう いちど。 もう いちど。 | Mō ichido. Mō ichido. | Otra vez. Otra vez.
+N | (An) Lleva horas. Nadie lo obliga. Se lo dice a sí mismo con una voz que me da miedo, como si hubiera dos.
+V | an-sienta-suelo | An se sienta en el suelo mojado, a su lado.
+G | Rei | …おしえて。 | …Oshiete. | …Enséñame.
+N | (An) Sé lo que le ha costado. Más que el examen, más que la salsa.
+G | An | できる。 いっしょに。 もう いちど。 | Dekiru. Issho ni. Mō ichido. | Puedes. Juntos. Otra vez.
+V | antesala | Al día siguiente. An sale de un ascensor a una antesala alfombrada. Un mueble largo y mullido, como una cama a la que le han salido brazos.
+G | Guardia | メモ？ ソファへ どうぞ。 | Memo? Sofa e dōzo. | ¿Una nota? Al sofá, por favor.
+G | An | おおきい ソファ… | Ookii sofa… | Qué sofá tan grande…
+R | ソファ | sofa | sofá | sufa | safo
+V | memo-negro | En el tubo, entre los papeles grises, hay uno blanco, sellado con cera negra. An lo levanta a la luz.
+G | Memo | レイが いる。 — くろ | Rei ga iru. — Kuro | Rei está ahí. — Kuro
+R | レイ | Rei | Rei, su nombre | Era | Rai
+V | an-esconde | An, en el sofá, aprieta el papel blanco. En el bolsillo del uniforme ya asoma el cuello de un frasco.
+N | (An) Si lo entrego, lo matan. Si se lo cuento a él, hará un plan. Y de cada plan suyo, alguien sale con un brazo quemado o un hombro roto.
+N | (An) Lo guardo con el frasco. Ya tengo dos secretos. Empiezan a hacer ruido.
+V | dedo-an | El dedo de An golpea el brazo del sofá. Un golpe, otro, un silencio, otro.
+N | (An) No me doy cuenta de que lo hago.
+V | puerta-ojo | La puerta del fondo está entornada. En la rendija, un ojo claro no mira a An. Mira su dedo.
+G | Reira | おなじ… | Onaji… | Es igual…
+
+# 28 | El hotel | ヘチエ + ベペチェ
+W | ホテル | hoteru | hotel
+W | チェックイン | chekkuin | registro de entrada
+W | ベッド | beddo | cama
+W | エアコン | eakon | aire acondicionado, calefacción
+W | ヘルプ | herupu | ayuda
+W | さむい | samui | hace frío
+W | あたたかい | atatakai | cálido, caliente
+W | おやすみ | oyasumi | buenas noches
+W | いきましょう | ikimashō | vamos, vámonos
+V | recepcion | Dentro de una caverna, una recepción perfecta: alfombra roja, lámpara de araña, un mostrador pulido y un timbre dorado.
+G | Recepcionista | ホテルです。 どうぞ、どうぞ。 | Hoteru desu. Dōzo, dōzo. | Es un hotel. Pasen, pasen.
+N | Nana nos trajo por los túneles de la caldera. Me habló de desertores. Imaginé hambre y cuchillos. Hay un florero.
+V | recepcion@50,45,1.8 | El recepcionista, de pelo engominado y guantes blancos, ofrece un libro abierto.
+G | Recepcionista | チェックイン、どうぞ。 | Chekkuin, dōzo. | El registro, por favor.
+G | An | チェックイン…？ | Chekkuin…? | ¿Registro…?
+T | チエ
+V | vagones-apilados | Decenas de vagones viejos apilados contra la roca, con cortinas y luz en las ventanas. En cada uno, alguien en bata.
+G | Nana | ベッド！ ベッドです！ | Beddo! Beddo desu! | ¡Camas! ¡Son camas!
+G | Desertor | チェックイン？ どうぞ！ ここは あたたかい。 | Chekkuin? Dōzo! Koko wa atatakai. | ¿Vienen a registrarse? ¡Pasen! Aquí se está caliente.
+N | Cuarenta personas huyeron de Reira. Llegaron hasta la planta de abajo, y se acostaron.
+V | viejo-butaca | En una butaca junto a la estufa, con una manta en las rodillas y una taza, el viejo.
+G | An | せんせい！ | Sensei! | ¡Maestro!
+G | Viejo | おそい。 | Osoi. | Llegan tarde.
+V | an-abraza | An lo abraza con tanta fuerza que se derrama el té. El viejo no sabe qué hacer con las manos.
+N | Lo echaron a la nieve sin nada. Ha llegado antes que yo, por su cuenta, y con zapatillas.
+V | rejilla | Una rejilla en la pared, con una máquina que ronronea y sopla aire tibio. Las cortinas se mueven.
+G | Recepcionista | エアコンです。 あたたかいね。 | Eakon desu. Atatakai ne. | Es la calefacción. Se está bien, ¿verdad?
+R | エアコン | eakon | aire acondicionado, calefacción | eakkon | iakon
+V | rei-mostrador | Rei, de pie sobre el mostrador, ante cuarenta batas y cuarenta tazas.
+G | Rei | いきましょう。 そとへ。 | Ikimashō. Soto e. | Vámonos. Afuera.
+N | Necesito cuarenta personas para lo que viene. Les ofrezco la salida. Es lo que quería cualquier preso que yo haya conocido.
+V | desertores-ventana | Los desertores se miran unos a otros. Uno se tapa mejor con la manta.
+G | Desertor | そと？ さむい。 そとは さむい。 | Soto? Samui. Soto wa samui. | ¿Afuera? Hace frío. Afuera hace frío.
+G | Desertora | おやすみ。 | Oyasumi. | Buenas noches.
+V | vagones-apilados@50,50,1.3 | Las luces de los vagones se apagan una a una.
+G | Desertores | おやすみ… おやすみ… | Oyasumi… oyasumi… | Buenas noches… buenas noches…
+N | Tres imperios se rindieron ante mis discursos. A estos les he dado sueño.
+V | papel-pared | Detrás de un cuadro torcido, el papel de la pared está rasgado. Debajo, una palabra arañada en la roca.
+N | Alguien arrancó esto con las uñas y otro lo tapó con flores.
+T | ヘ
+V | papel-pared@50,55,1.8 | La palabra, de cerca. Los trazos se hunden más hacia el final, como si quien la escribió tuviera prisa.
+R | ヘルプ | herupu | ayuda | herubu | hirupu
+V | recepcion@25,60,1.8 | El recepcionista pone el cuadro derecho sin dejar de sonreír.
+G | An | ヘルプ…？ だれが…？ | Herupu…? Dare ga…? | ¿Ayuda…? ¿Quién lo…?
+G | Recepcionista | おやすみ、おやすみ。 | Oyasumi, oyasumi. | Buenas noches, buenas noches.
+V | dedo-ceniza | El dedo del viejo dibuja en la ceniza de la estufa una sola letra: un tejado, un monte, un trazo que sube y baja.
+G | Viejo | へ… ヘ。 おなじ。 | He… he. Onaji. | He… he. Es igual.
+N | La de aquí y la de fuera. La misma. Reira cerró con llave todas las letras rectas, y esta se le quedó a los dos lados de la puerta.
+N | Una letra que significa «hacia». Lo guardo. Todavía no sé para qué.
+V | sabanas-hotel | Rei, a solas, da la vuelta a una sábana. En el dobladillo, una mancha marrón de salsa, vieja, mal lavada.
+N | Conozco esta mancha. La hice yo, hace cuatro días, tres pisos más arriba.
+V | recepcion@50,60,2.4 | Bajo la chaqueta del recepcionista, el borde de una placa de hierro.
+N | Las sábanas, el pan, el té. Todo baja del mismo sitio. Reira sabe dónde están. Reira les paga la calefacción.
+V | cuaderno-nieve | Recuerdo: una mano de tinta escribe en un cuaderno, junto a una ventana nevada. Una niña con trenza lo lee por encima del hombro.
+N | Si cierras la jaula, buscan la puerta. Si la calientas, dejan de buscar. Es brillante. Es mío. Se lo enseñé cuando tenía doce años.
+R | チェックイン | chekkuin | registro de entrada | chekkuan | chikkuin
+V | recepcion@50,70,1.8 | El libro de registro, abierto. Todas las filas tienen hora de llegada. La columna de salida está en blanco.
+N | Cuarenta entradas. Ninguna salida. Y la tinta de la portada es la de la Escribana.
+R | ホテル | hoteru | hotel | hōteru | hotaru
+V | mano-palanca | La mano de Rei sobre la palanca de la máquina que ronronea.
+N | No hay que convencer a nadie. Basta con quitar lo que los convence de quedarse.
+V | rejilla@50,50,1.8 | La rejilla. El ronroneo se corta. La cortina deja de moverse.
+V | escarcha | La escarcha sube por las ventanas de los vagones. Se encienden luces. Alguien tose.
+G | Desertor | さむい… エアコンが！ エアコン！ | Samui… eakon ga! Eakon! | Qué frío… ¡la calefacción! ¡La calefacción!
+G | Desertora | ヘルプ！ ヘルプ！ | Herupu! Herupu! | ¡Ayuda! ¡Ayuda!
+V | an-acusa | An, con una manta en cada brazo, se detiene ante Rei. El aliento le sale blanco.
+G | An | さむい… だれ？ だれが…？ | Samui… dare? Dare ga…? | Qué frío… ¿Quién? ¿Quién ha sido…?
+D | わたしです。 | Watashi desu. | Yo. | Lo dices sin adornarlo. An asiente muy despacio, como quien recibe una noticia que ya tenía. Te pone una manta en las manos: «entonces, reparte». | わかりません。 | Wakarimasen. | No lo sé. | Es una mentira corriente, de las que no queman ningún sello. An mira la palanca. Mira la grasa en tu palma. Se va a repartir mantas sin contestarte.
+V | anciana-cama | Una mujer muy vieja no se levanta de su cama. Tiene los labios azules.
+G | Nana | おきて！ ベッド… だめ！ おきて！ | Okite! Beddo… dame! Okite! | ¡Despierta! ¡En la cama no! ¡Despierta!
+N | Cuarenta entre los que repartir el frío. No miré las edades. Estaban en el libro de registro, en la segunda columna.
+V | abrigo-an | An se quita el abrigo y envuelve a la anciana. De un bolsillo asoma el cuello de un frasco. La mano del viejo lo empuja adentro, sin una palabra.
+G | Anciana | あたたかい… | Atatakai… | Está calentito…
+N | An y el viejo se miran. Hay algo ahí que yo no sé, y los dos saben que me he dado cuenta.
+V | desertores-pie | Cuarenta personas en bata, con mantas al hombro, de pie en la alfombra roja.
+G | Desertor | ホテルは もう いりません。 いきましょう。 | Hoteru wa mō irimasen. Ikimashō. | Ya no nos hace falta el hotel. Vamos.
+G | Nana | いきましょう！ | Ikimashō! | ¡Vamos!
+G | Recepcionista | ホテルは… ホテルは… | Hoteru wa… hoteru wa… | El hotel… mi hotel…
+N | Me siguen. No los he convencido. Los he dejado sin un sitio donde estar.
+R | ベッド | beddo | cama | bedo | petto
+V | viejo-butaca@50,40,1.7 | El viejo, el último en levantarse, dobla su manta con cuidado.
+G | Viejo | むかしと おなじ。 | Mukashi to onaji. | Igual que hace mucho.
+V | tubo-voz | En la pared, un embudo de cobre cruje. Todos se quedan quietos.
+G | Voz | おやすみ、あん。 | Oyasumi, An. | Buenas noches, An.
+N | Tiene mi tono, mi cansancio y mi manera de cortar las frases. Es mi voz. Yo no he abierto la boca.
+
+# 29 | La máquina que imita voces | ニネオ
+W | こえ | koe | voz
+W | まね | mane | imitación
+W | マイク | maiku | micrófono
+W | モニター | monitā | pantalla
+W | ネジ | neji | tornillo
+W | ラジオ | rajio | radio
+W | ボタン | botan | botón
+W | いいません | iimasen | no lo dice
+V | embudos-pasillo | Un pasillo larguísimo con cien embudos de cobre en el techo. Todos vibran a la vez.
+G | Voz | かえれ。 みんな、かえれ。 | Kaere. Minna, kaere. | Vuelvan. Vuelvan todos.
+N | Mi voz lleva diez minutos dando órdenes sin mí. Y le salen mejor que a mí.
+V | batas-vuelven | Los cuarenta desertores en bata dan media vuelta, confundidos. Rei los llama y ellos miran al techo, no a él.
+G | Desertor | れいの こえ… かえれ…？ | Rei no koe… kaere…? | La voz de Rei… ¿que volvamos…?
+G | Rei | いいえ！ まって！ | Iie! Matte! | ¡No! ¡Esperen!
+N | Dos horas para levantarlos. Tres palabras para volver a acostarlos. Me he derrotado en un pasillo.
+V | an-pasillo | An, sola en un cruce de pasillos, con la mano en la correa del tubo de mensajes. Un embudo cuelga justo encima.
+G | Voz | あん。 きて。 | An. Kite. | An. Ven.
+V | trampilla | Dos pasos más allá, una trampilla abierta en el suelo, oscura. An no la ha visto. Avanza.
+G | Voz | ありがとう、あん。 | Arigatō, An. | Gracias, An.
+V | an-pasillo@50,35,2 | An se para en seco. Frunce el ceño.
+G | An | ありがとう…？ うそ。 | Arigatō…? Uso. | ¿Gracias…? Mentira.
+G | An | れいは… いいません。 いつも、いいません。 | Rei wa… iimasen. Itsumo, iimasen. | Rei… no dice eso. Nunca lo dice.
+V | 12:rei-frio@50,40,1.6 | Rei, al otro lado de la esquina. Lo ha oído todo.
+N | Una palabra amable, y ha sabido que no era yo. Le ha salvado la vida conocerme. Tardo un rato en decidir si es un cumplido.
+V | caja-sonora | Sora ha arrancado un embudo de la pared. Detrás hay una caja de madera con rejilla que sisea.
+G | Sora | これは… なまえは？ | Kore wa… namae wa? | Y esto… ¿cómo se llama?
+G | Caja | ラジオ。 こえの ラジオ。 | Rajio. Koe no rajio. | Radio. Una radio de voces.
+N | Contesta ella misma. Con la voz de Sora.
+T | オ
+V | caja-sonora@50,55,1.8 | La caja sisea, como si pensara lo que va a decir.
+G | Sora | ラジオ…！ じょうず！ | Rajio…! Jōzu! | ¡Una radio…! ¡Qué bien lo hace!
+N | Sora le sonríe a una caja. A mí lleva días sin sonreírme.
+R | ラジオ | rajio | radio | rajo | razuo
+V | cable-abajo | Un cable negro baja de la caja y se hunde en el suelo, por el hueco de la trampilla.
+G | An | まね… だれが…？ | Mane… dare ga…? | Una imitación… ¿Quién la hace?
+N | Bajamos los tres. Detrás de una voz robada hay siempre alguien con mucho tiempo. Y aquí el tiempo también lo roban.
+V | sala-cilindros | Una sala redonda en el fondo del reloj. Miles de cilindros de cera en estantes, y en el centro una máquina de ruedas, membranas y un tubo con rejilla en la punta.
+G | Sora | おおきい… じょうず… | Ookii… jōzu… | Es enorme… qué bien hecha…
+N | Aquí van las medias horas. La máquina se las come, y con ellas tiene tiempo de aprender cada voz.
+V | maquina-imita | Las membranas tiemblan. La máquina habla con tres voces a la vez.
+G | Máquina | わたしは そら。 わたしは あん。 わたしは れい。 | Watashi wa Sora. Watashi wa An. Watashi wa Rei. | Yo soy Sora. Yo soy An. Yo soy Rei.
+G | An | やめて！ まねは やめて！ | Yamete! Mane wa yamete! | ¡Basta! ¡Deja de imitarnos!
+V | maquina-tornillo | En el eje de la máquina, un tornillo de bronce medio salido vibra con cada palabra.
+G | Rei | そら。 ネジ。 ネジを とれ。 | Sora. Neji. Neji o tore. | Sora. El tornillo. Quita el tornillo.
+N | Sin eso, se rompe entera. Tres segundos de trabajo.
+T | ニネ
+V | maquina-tornillo@50,50,1.9 | El tornillo, a punto de caer.
+R | ネジ | neji | tornillo | nejii | meji
+V | sora-llave | Sora, con la mano en el tornillo. No lo saca.
+G | Sora | …いいえ。 ネジが… ちょっと… | …Iie. Neji ga… chotto… | …No. El tornillo está… un poco…
+G | Rei | とれ。 | Tore. | Quítalo.
+G | Sora | わたしは カード？ ちがう。 | Watashi wa kādo? Chigau. | ¿Yo soy una carta? No.
+N | Lo aprieta. Una vuelta, otra, otra. No está rompiendo la máquina. La está curando.
+V | boton-hueso | Un botón de hueso, gastado por el centro de tanto usarlo. Al lado, un cilindro más viejo que los demás.
+G | Máquina | ボタンを どうぞ。 | Botan o dōzo. | El botón, adelante.
+G | Sora | ボタン…？ ボタンは ひとつだけ。 | Botan…? Botan wa hitotsu dake. | ¿El botón…? Hay un botón solo.
+V | sora-boton | Sora pulsa. El cilindro gira. Un crujido de nieve, y luego una voz de hombre, grave, sin prisa.
+G | Voz grave | もう いちど。 | Mō ichido. | Otra vez.
+N | No la reconozco. Después la reconoce mi estómago.
+V | 1:cumbre | La cumbre nevada, y un hombre de espaldas con la capa de maestro.
+N | Es la mía. La de antes. Sesenta años en un trozo de cera.
+G | Voz grave | もう いちど。 もう いちど。 | Mō ichido. Mō ichido. | Otra vez. Otra vez.
+V | 22:nina-reira@50,45,1.7 | La niña de la trenza, inclinada, con los puños cerrados.
+N | Detrás de la voz, una niña repite una palabra. Sin acento. Otra vez, sin acento. Otra vez, y ya no se le oye de dónde venía.
+N | Reira ha pulsado este botón hasta gastarlo. Quería oírme decir otra cosa. No hay otra cosa grabada.
+V | tubo-rejilla | El tubo con rejilla de la máquina gira despacio hacia la cara de Rei y se queda esperando.
+G | Máquina | マイク。 マイクへ どうぞ。 | Maiku. Maiku e dōzo. | El micrófono. Hable al micrófono, por favor.
+G | Sora | マイクが… ほんとうの こえを… | Maiku ga… hontō no koe o… | El micrófono… quiere tu voz de verdad…
+D | ありがとう。 | Arigatō. | Gracias. | «Solo es una prueba», piensas. Suena torcida, como una bota nueva. Sora se vuelve a mirarte. La máquina la repite, perfecta. La tuya es peor. La tuya es la que Sora se guarda. | もう いちど。 | Mō ichido. | Otra vez. | Lo dices tú, y el cilindro lo dice contigo: dos voces, sesenta años, una sola frase. En el piso de arriba, una mujer de pelo plateado levanta la cabeza.
+V | maquina-corregida | La máquina, con el tornillo en su sitio, ronronea. Los estantes de cera se encienden de abajo arriba.
+G | Máquina | これは まねです。 もう うそは いいません。 | Kore wa mane desu. Mō uso wa iimasen. | Esto es una imitación. Ya no digo mentiras.
+N | La oye toda la montaña, con mi voz. Curada, no sabe mentir. A Sora no se le había ocurrido otra forma de arreglar algo.
+V | cristales | Una pared de cristales oscuros se ilumina. En cada uno, una cara distinta de la secta.
+G | Sora | なに？ なまえは？ | Nani? Namae wa? | ¿Qué es? ¿Cómo se llama?
+G | Máquina | モニターです。 レイラの モニター。 | Monitā desu. Reira no monitā. | Son pantallas. Las pantallas de Reira.
+G | Sora | モニター… | Monitā… | Pantallas…
+R | モニター | monitā | pantalla | monita | nomitā
+V | kuro-cristal | Todas las caras se borran a la vez. En su lugar, repetido en cien cristales, Kuro.
+G | Kuro | レイラ。 れいが いる。 あなたの でんしゃ。 | Reira. Rei ga iru. Anata no densha. | Reira. Rei está ahí. En tu tren.
+G | Reira | …せんせいが？ ここ…？ | …Sensei ga? Koko…? | ¿…El maestro? ¿Aquí…?
+G | Kuro | メモを みて。 あした、ろくじ。 わたしの でんしゃが いく。 | Memo o mite. Ashita, rokuji. Watashi no densha ga iku. | Mira mi nota. Mañana, a las seis. Va mi tren.
+N | Una nota. Reira no contesta, porque no sabe de qué nota le habla. Yo tampoco. Miro a la mensajera.
+V | an-culpa | La cara de An, iluminada de azul por cien Kuros. No está sorprendida.
+G | An | れい… ごめん。 | Rei… gomen. | Rei… perdona.
+N | Lo sabía. Lo sabía desde hace días, y ha callado con toda la cara. Me pregunto quién le habrá enseñado.
+
+# 30 | Una costumbre | サミリ + ザティ
+W | パーティー | pātī | fiesta
+W | リスト | risuto | lista
+W | サイン | sain | firma
+W | ミス | misu | error
+W | テーブル | tēburu | mesa
+W | ゆび | yubi | dedo
+W | ひさしぶり | hisashiburi | cuánto tiempo sin verte
+W | はじめましょう | hajimemashō | empecemos
+V | mesa-once | Una mesa larguísima bajo una cúpula de cristal. Once cubiertos, once copas, once velas. Una silla en la cabecera, de espaldas a la noche.
+N | Una invitación con mi número escrito a mano. Una fiesta para los once que llegamos el mismo día.
+V | reira | Reira: alta, cerca de ochenta años, pelo plateado y corto, abrigo negro con dos filas de botones, guantes, un reloj de bolsillo abierto en la palma.
+G | Reira | パーティーです。 テーブルへ どうぞ。 | Pātī desu. Tēburu e dōzo. | Es una fiesta. Pasen a la mesa.
+N | La última vez que la vi, me sostenía la capa para que no arrastrara por la nieve. Una hora después me la rompió.
+V | papel-largo | Un papel larguísimo cuelga de la mano de Reira hasta el suelo: once líneas.
+G | Reira | リストです。 ひとりは… せんせい。 | Risuto desu. Hitori wa… sensei. | Es la lista. Uno de ustedes… es el maestro.
+G | Reira | パーティーを はじめましょう。 | Pātī o hajimemashō. | Empecemos la fiesta.
+T | リ
+V | once-caras | Once reclutas de gris sentados a la mesa, muy tiesos. Seis suda. Nana cuenta las salidas. An mira su plato. Rei mira su copa.
+G | Guardia | リスト… ろくばん、ななばん、はちばん… | Risuto… rokuban, nanaban, hachiban… | La lista… número seis, número siete, número ocho…
+N | Tengo la espalda hundida, la boca abierta y las manos torpes. Llevo diez días ensayando a este idiota.
+R | リスト | risuto | lista | ritsuto | rasuto
+V | tintero | Un tintero y una pluma pasan de mano en mano alrededor de la mesa.
+G | Reira | サイン、おねがい。 はじめましょう。 | Sain, onegai. Hajimemashō. | Una firma, por favor. Empecemos.
+G | Seis | サイン… サイン… | Sain… sain… | Una firma… una firma…
+T | サミ
+V | tintero@50,50,1.8 | La pluma gotea sobre el mantel blanco.
+N | La letra delata más que la cara. Reira copió la mía durante once años.
+R | サイン | sain | firma | saen | shain
+V | firma-izquierda | La mano izquierda de Rei traza un círculo tembloroso en el papel.
+N | Con la izquierda, y mal. Un cero lo hace cualquiera.
+V | reira@50,30,1.7 | Los ojos claros de Reira pasan por once firmas y se paran en una.
+G | Reira | ミス。 ミスが ひとつ。 | Misu. Misu ga hitotsu. | Un error. Hay un error.
+V | seis-temblor | La firma del recluta seis está llena de borrones. Le tiembla todo el brazo. Dos guardias se colocan detrás de su silla.
+G | Seis | いいえ！ わたしは… ミスは… おねがい！ | Iie! Watashi wa… misu wa… onegai! | ¡No! Yo… el error… ¡por favor!
+N | Tiembla porque es inocente. Los culpables se entrenan. Si se lo llevan a él, gano una noche. No digo nada.
+V | an-mira-rei | An, al otro lado de la mesa, mira a Rei. Espera. Él sigue mirando su copa.
+N | La cuenta me sale. Ella me mira como si estuviera corrigiéndola.
+R | ミス | misu | error | mizu | mitsu
+V | libro-an | Reira levanta una mano. Los guardias sueltan a Seis. Ella pone un libro de tapas de hierro delante de An.
+G | Reira | はちばん。 はじめましょう。 | Hachiban. Hajimemashō. | Número ocho. Empecemos.
+G | An | ホテル… ポケット… ベッド… | Hoteru… poketto… beddo… | Hotel… bolsillo… cama…
+N | Lee bien. Demasiado bien. Todos le miran la boca.
+V | reira-mira-manos | Reira no le mira la boca. Ha bajado los ojos hacia el mantel.
+V | 27:dedo-an | El dedo de An, junto al plato. Un golpe por sonido. Y en mitad de la palabra, donde no suena nada, otro golpe.
+G | Reira | …ゆび。 | …Yubi. | …El dedo.
+N | Al silencio de en medio no le da un golpe nadie. En ninguna escuela. Solo en una.
+V | reira-an | Reira se inclina sobre An. La sombra le cubre el plato entero.
+G | Reira | ゆび… それは だれの まね？ | Yubi… sore wa dare no mane? | El dedo… ¿a quién imitas con eso?
+G | An | わたしの… わたしの ゆびです。 | Watashi no… watashi no yubi desu. | Es mío… es mi dedo.
+N | Yo le enseñé eso sin saber que lo enseñaba. Ella lo aprendió porque me miraba. Nadie más me mira tanto. Nadie más iba a costarme tanto.
+V | reira-lee | Reira cierra los ojos, coge el libro y lee ella misma, dejando en cada hueco un silencio larguísimo.
+G | Reira | ポケット。 ベッド。 ロック。 | Poketto. Beddo. Rokku. | Bolsillo. Cama. Cerrojo.
+V | dedo-mantel | Un golpe seco, en mitad del silencio, en la otra punta de la mesa. El dedo índice de Rei, sobre el mantel.
+N | He sido yo. No: ha sido mi dedo. Media vida enseñando, y ni siquiera es este dedo. La costumbre ha cruzado el Cero conmigo.
+V | - | Nadie respira.
+V | reloj-cierra | Reira cierra el reloj de bolsillo. El chasquido suena como una puerta.
+G | Reira | もう リストは いりません。 パーティーは ここまで。 | Mō risuto wa irimasen. Pātī wa koko made. | Ya no me hace falta la lista. La fiesta termina aquí.
+R | パーティー | pātī | fiesta | patī | pāti
+V | sillas-vacias | La mesa vacía, diez sillas apartadas. Quedan dos personas, una en cada extremo de un mantel larguísimo.
+G | Reira | ひさしぶり、せんせい。 | Hisashiburi, sensei. | Cuánto tiempo, maestro.
+G | Rei | …ひさしぶり。 | …Hisashiburi. | …Cuánto tiempo.
+N | Repito el sonido. No sé qué dice. Por cómo le tiembla la barbilla, es algo que se dice una sola vez en la vida.
+V | reira-cerca | Reira arrastra la silla hasta sentarse a su lado. De cerca, bajo el pelo de plata, está la niña de la trenza.
+G | Reira | ひさしぶり… わかりませんか？ | Hisashiburi… wakarimasen ka? | «Cuánto tiempo»… ¿no lo entiende?
+N | Se ha dado cuenta. El hombre que le quitó todas sus palabras no tiene ninguna.
+G | Reira | おしえて ください。 …せんせい？ | Oshiete kudasai. …Sensei? | «Enséñeme, por favor». ¿…Maestro?
+N | No me está preguntando. Me está diciendo la frase que quiere oír. Lleva sesenta años esperando que yo la diga.
+D | おしえて ください。 | Oshiete kudasai. | Enséñeme, por favor. | Se la dices. Es cara, y la pagas. Reira se queda con la boca abierta, sin nada que hacer con ella. Lo que más quería no pesa nada. Se levanta deprisa para que no la veas. | いりません。 | Irimasen. | No hace falta. | Reira asiente, casi aliviada. «Igual que siempre», dicen sus hombros. Odiar a alguien que no cambia es mucho más cómodo.
+V | puerta-reloj | Reira abre una puerta redonda: detrás están las ruedas del gran reloj. Dos guardias empujan a Rei adentro.
+G | Reira | テーブルは みぎ。 テーブルと… じかん。 | Tēburu wa migi. Tēburu to… jikan. | La mesa, a la derecha. Una mesa y… tiempo.
+G | Reira | ろくじ。 くろの でんしゃが くる。 | Rokuji. Kuro no densha ga kuru. | A las seis. Llega el tren de Kuro.
+V | puerta-reloj@50,45,1.8 | El cerrojo redondo gira por fuera.
+G | Reira | おやすみ、せんせい。 | Oyasumi, sensei. | Buenas noches, maestro.
+V | pared-golpes | A oscuras, Rei apoya la cabeza en la pared. Desde el otro lado, golpes suaves. Uno. Uno. Uno. Y uno más, casi sin fuerza.
+N | Ella. Me está hablando con mi propia costumbre.
+N | Cuento los trozos. Go. Ji. Ha. N. Cuatro golpes, y una hora.
+V | esfera-cinco@50,25,1.2 | Las agujas del gran reloj, vistas desde dentro. Falta media hora para la hora que no existe.
+N | Reira tenía toda la montaña para encerrarme. Me ha metido dentro del reloj.
+
+# 31 | A la hora exacta | ワウユ
+W | ワイヤー | waiyā | cable de acero
+W | カウントダウン | kauntodaun | cuenta atrás
+W | ユーターン | yūtān | cambio de sentido
+W | レール | rēru | raíl
+W | ブレーキ | burēki | freno
+W | ストップ | sutoppu | alto, para
+W | いそいで | isoide | date prisa
+V | 30:esfera-cinco | La esfera traslúcida del gran reloj, desde dentro. Las agujas marcan las cinco en punto.
+N | Cinco en punto. En una hora llega el tren de Kuro. En media, sale el que no existe.
+V | mesa-horario | Rei despliega el horario gastado sobre una mesa pequeña, a la luz de la esfera.
+N | Ese tren baja cada madrugada, cargado con las palabras del día, por dentro de la media hora robada. Nadie lo ve. Nadie puede pararlo.
+N | A menos que la media hora no se salte.
+V | dedo-tuberia | El dedo de Rei golpea una tubería. Lejos, otro dedo contesta.
+N | Cinco y cuatro. Mi dedo me entregó. Ahora trabaja para pagar la deuda. An reparte lo que oye: a Nana, a Seis, a cuarenta personas en bata.
+V | nana-bobina | En un túnel, Nana y los desertores tiran de una bobina de cable de acero más alta que ellos.
+G | Nana | ワイヤー！ いそいで！ いそいで！ | Waiyā! Isoide! Isoide! | ¡El cable! ¡Deprisa! ¡Deprisa!
+G | Seis | おもい！ ワイヤーが おもい！ | Omoi! Waiyā ga omoi! | ¡Pesa! ¡El cable pesa!
+T | ワ
+V | reloj-fuera | Por fuera de la esfera gigante, a cien metros del suelo, una figura diminuta trepa por el borde con una cuerda a la cintura.
+N | Cinco y once. Solo hay uno que sepa dónde duele ese reloj.
+R | ワイヤー | waiyā | cable de acero | waiya | wairā
+V | sora-cristal | La cara de Sora aparece al otro lado del cristal, boca abajo. No sonríe.
+G | Sora | れい。 ワイヤー、ここ？ | Rei. Waiyā, koko? | Rei. ¿El cable, aquí?
+G | Rei | ここ。 | Koko. | Aquí.
+N | Sujeta la aguja, y a las cinco y media no saltará. El tiempo que falta tendrá que pasar, como cualquier otro.
+V | muescas-eje | En el eje de la aguja, miles de muescas finísimas. Una por noche. Las últimas, brillantes.
+N | Aquí está la cuenta. Sesenta años de medias horas. Cuatrocientos cincuenta y seis días.
+N | Y el reloj no perdona. Cobra. Se los cobrará de golpe a quien esté tocando la aguja.
+V | sora-cristal@50,60,1.8 | La mano de Sora, apoyada en la aguja de hierro.
+N | Tiene unos trece años. Puedo decírselo y buscar a otro. No hay tiempo para otro. Son dos frases, y las dos son verdad.
+D | だめ。 まって。 | Dame. Matte. | No. Espera. | Se lo cuentas con las manos: la aguja, el pelo blanco de Seis, él. Sora lo entiende. Mira abajo, a la gente en bata. «Soy Sora, no una carta», dice, y aprieta más fuerte. Lo ha elegido él. | いそいで。 | Isoide. | Date prisa. | Sora asiente y ata el cable. Luego ve las muescas. Las mira, te mira, y comprende que tú ya las habías contado. No suelta la aguja. Tampoco te quita los ojos de encima.
+V | anden-montana | El andén interior de la montaña. El revisor, firme como un poste, cierra el paso a An y a treinta personas en bata.
+G | Revisor | ルールです。 ごじはん… でんしゃは ありません。 | Rūru desu. Gojihan… densha wa arimasen. | Es la regla. A las cinco y media… no hay ningún tren.
+G | An | すみません。 ダイヤを みて ください。 | Sumimasen. Daiya o mite kudasai. | Disculpe. Mire el horario, por favor.
+V | dos-relojes | El revisor pone su reloj de bolsillo junto al papel. Le tiembla el bigote.
+G | Revisor | はん… おそい… わたしの でんしゃは… いつも おそい…？ | Han… osoi… watashi no densha wa… itsumo osoi…? | Media hora… tarde… ¿Mis trenes… siempre han llegado tarde…?
+N | Desde la esfera lo veo quitarse la gorra. No le hemos hablado de libertad. Le hemos dicho que alguien le roba treinta minutos al día. Hay hombres para los que eso es peor.
+V | palanca-via | El revisor se escupe en las manos y agarra una palanca de vía cubierta de óxido.
+G | Revisor | レールへ！ みんな、レールへ！ いそいで！ | Rēru e! Minna, rēru e! Isoide! | ¡A los raíles! ¡Todos a los raíles! ¡Rápido!
+T | ウユ
+V | mesa-horario@70,65,2.2 | En una esquina del horario, una línea de tinta que sale, se dobla como una horquilla y vuelve por donde vino.
+N | Una vía vieja, de cuando los trenes salían. Si la abren, lo que iba a hundirse en la montaña dará la vuelta y saldrá al mundo.
+G | Revisor | ユーターンの レール… むかしの レール… | Yūtān no rēru… mukashi no rēru… | La vía de dar la vuelta… la vía de antes…
+R | ユーターン | yūtān | cambio de sentido | yutān | wātān
+V | mil-reclutas | La nave de los dormitorios. Mil reclutas despiertos, de pie entre las literas, mirando la aguja. Nadie les ha dado la orden.
+G | Instructora | カウントダウン…？ だめ！ ルール… | Kauntodaun…? Dame! Rūru… | ¿Una cuenta atrás…? ¡No! La regla…
+G | An | みんな、カウントダウン！ | Minna, kauntodaun! | ¡Todos, la cuenta atrás!
+R | カウントダウン | kauntodaun | cuenta atrás | kauntadon | kontodaun
+V | mil-reclutas@50,40,1.6 | Mil bocas abiertas a la vez.
+G | Reclutas | じゅう！ きゅう！ はち！ なな！ ろく！ | Jū! Kyū! Hachi! Nana! Roku! | ¡Diez! ¡Nueve! ¡Ocho! ¡Siete! ¡Seis!
+G | Reclutas | ご！ よん！ さん！ に！ いち！ | Go! Yon! San! Ni! Ichi! | ¡Cinco! ¡Cuatro! ¡Tres! ¡Dos! ¡Uno!
+V | aguja-tensa | La aguja tiembla sobre la media. El cable, tenso como una cuerda de violín. Dos manos pequeñas agarradas al hierro.
+G | Reclutas | れい！ | Rei! | ¡Cero!
+N | Mil voces. Esta vez sí me llaman a mí.
+V | - | Un tictac. Otro. La hora que no existía empieza a pasar.
+V | tren-oculto | De un túnel tapiado sale una locomotora roja de óxido, con los vagones repletos de letras de hierro encendidas.
+G | Reclutas | でんしゃ！ でんしゃが！ | Densha! Densha ga! | ¡Un tren! ¡Hay un tren!
+N | Sesenta años pasando por debajo de sus camas. Lo ven por primera vez.
+V | sora-crece | Sora, en la aguja, encogido. Las mangas se le han quedado por el codo. El pelo le cae sobre los hombros.
+G | Sora | だいじょうぶ… カウントダウン… ゼロ… | Daijōbu… kauntodaun… zero… | Estoy bien… la cuenta atrás… cero…
+N | Le ha cambiado la voz a mitad de la frase. Trepó un niño. Baja alguien que ya no lo es del todo.
+V | via-horquilla | El tren rojo entra en la curva entre chispas. Nana cuelga de una palanca en el último vagón.
+G | Nana | ブレーキ！ ブレーキ！ | Burēki! Burēki! | ¡Frenos! ¡Frenos!
+G | Revisor | ユーターン！ ユーターン！ | Yūtān! Yūtān! | ¡Da la vuelta! ¡Da la vuelta!
+R | ブレーキ | burēki | freno | bureki | purēki
+V | cristal-roto | La esfera de cristal salta en pedazos. Rei cae con ellos hacia el techo del tren que pasa.
+N | Cinco y cuarenta y uno. Todo exacto. Me gustan los planes que se dejan contar.
+V | cabina | Rei abre la puerta de la cabina. Reira está sentada junto a la caldera, con las piernas cruzadas y el reloj en la mano.
+G | Reira | おそい、せんせい。 | Osoi, sensei. | Llega tarde, maestro.
+N | Se sabía este plan. Claro que se lo sabía. Fue mi mejor alumna de estrategia.
+V | faro-blanco | Por el cristal delantero, en la misma vía, una luz blanca que crece.
+N | El tren de Kuro. Llega veinte minutos antes. También a él le enseñé yo que quien llega a la hora ya llega tarde.
+G | Rei | ストップ！ ストップ！ | Sutoppu! Sutoppu! | ¡Para! ¡Para!
+V | cabina@55,65,2 | Reira abre el guante. Dentro, una palanca partida en dos.
+G | Reira | ストップ？ ブレーキは… ありません。 | Sutoppu? Burēki wa… arimasen. | ¿Que pare? Freno… no hay.
+V | locomotoras-frente | Dos locomotoras frente a frente en la nieve, una roja y una blanca. Entre los faros caben tres segundos.
+N | Dos trenes. Un solo raíl.
+G | Revisor | レールが…！ | Rēru ga…! | ¡Los raíles…!
+
+# 32 | Las palabras de fuera | ヌヨ + ヲ
+W | カヌー | kanū | canoa
+W | ヨーグルト | yōguruto | yogur
+W | ママ | mama | mamá
+W | おはよう | ohayō | buenos días
+W | トーナメント | tōnamento | torneo
+W | いってきます | ittekimasu | me voy, hasta la vuelta
+W | いってらっしゃい | itterasshai | que te vaya bien: lo dice quien se queda
+V | palmo | Las dos locomotoras, detenidas a un palmo una de otra. Las chispas cuelgan en el aire. Un copo de nieve, quieto, entre los dos faros.
+N | El mundo se ha parado en el último palmo.
+V | reira-via | Reira se ha sentado en el raíl, entre los dos trenes. Tiene el reloj de bolsillo abierto. Solo ella y Rei se mueven.
+G | Reira | はん。 ひとつだけ。 | Han. Hitotsu dake. | Media hora. Solo me queda una.
+N | Se había guardado una, para esto. Podía dejar que chocáramos. Prefiere hablar antes.
+G | Reira | せんせい。 どうして？ | Sensei. Dōshite? | Maestro. ¿Por qué?
+V | rei-cuaderno-via | Rei, de pie en la nieve, saca el cuaderno. El viento está quieto y las páginas no se mueven.
+N | No sé por qué. Pero sé quién lo escribió. Llevo once días esperando saber leer esta página.
+V | 15:pagina-nueve@50,30,1.8 | La página del cuaderno. La tercera línea, en letras rectas.
+N | Creía que era la lista de lo que ella teme. Le puse un título. Dice: «Prohibido».
+T | ヌヨ
+V | canoa-mar | Recuerdo: una canoa diminuta en un mar gris. Una mujer rema. En la proa, una niña con trenza.
+R | カヌー | kanū | canoa | kasū | kanu
+V | reira-via@50,35,1.8 | La cara de Reira, atenta, vacía. Mira la boca de Rei como quien mira una puerta cerrada.
+G | Rei | カヌー。 | Kanū. | Canoa.
+G | Reira | …なに？ もう いちど。 | …Nani? Mō ichido. | ¿…Qué? Otra vez.
+N | No la oye. Se la hice repetir hasta que dejó de ser suya. Y ahora es ella quien me pide otra vez.
+G | Rei | カヌー。 カヌー。 | Kanū. Kanū. | Canoa. Canoa.
+V | taza-nina | Recuerdo: dos manos de niña alrededor de una taza blanca. Enfrente, la manga de un maestro la aparta.
+N | La segunda. La pidió la primera mañana, en mi mesa. Le dije que en mi casa las cosas se pedían con mis palabras. No volvió a desayunar.
+R | ヨーグルト | yōguruto | yogur | yoguruto | yūgoruto
+V | 25:taza-blanca | La taza blanca del Cocinero, intacta.
+N | Una taza cada noche durante sesenta años. No se la dejaba porque no le gustara. Es que no sabía cómo se llamaba.
+G | Rei | ヨーグルト。 | Yōguruto. | Yogur.
+V | reira-via@50,45,2.2 | Los labios de Reira se mueven sin sonido. Se quita un guante. Le tiembla la mano.
+G | Reira | しろい… ヨ… ヨーグルト…？ | Shiroi… yo… yōguruto…? | Blanco… yo… ¿yogur…?
+N | Queda una. La más corta. La taché dos veces.
+V | trenza-noche | Recuerdo: un dormitorio frío. Una niña despierta en la oscuridad, tapándose la boca con las dos manos para que nadie la oiga.
+N | La decía dormida. Se lo prohibí también.
+R | ママ | mama | mamá | mame | māma
+V | 12:rei-frio@50,40,1.6 | Rei no levanta los ojos de la página.
+N | Pensé que me quitaron las palabras los nueve. A la tercera se las quité yo primero.
+G | Rei | ママ。 | Mama. | Mamá.
+V | reira-nina | En el raíl, por un instante, con el abrigo enorme cayéndole de los hombros, la niña de la trenza.
+G | Reira | ママ… ママ… | Mama… mama… | Mamá… mamá…
+N | Me mira y espera. Hay una frase para esto. La busco. Donde debería estar, hay un hueco.
+D | わたしの ミスです。 | Watashi no misu desu. | El error fue mío. | Una palabra de fuera, de las suyas, para decir una cosa que nunca dijiste con las tuyas. Reira la sopesa como una placa. No perdona. Pero la guarda. | もう いちど、どうぞ。 | Mō ichido, dōzo. | Otra vez, adelante. | Es la misma frase con la que se las borraste. Esta vez es permiso. Reira la dice otra vez, y otra, hasta que ya no la dice para ti.
+V | vagon-letra | La puerta del primer vagón rojo. En el cerrojo, una sola letra: un tejado, un trazo que sube y baja.
+N | La única que se dejó a los dos lados. Una letra que quiere decir «hacia». Ya sé para qué la guardaba.
+G | Rei | そとへ。 | Soto e. | Hacia afuera.
+V | letras-cielo | La puerta se abre. Miles de letras de hierro al rojo salen volando sobre los dos trenes quietos, como una bandada, y se van apagando hasta volverse tinta.
+G | Reira | …そとへ。 | …Soto e. | …Hacia afuera.
+V | trenes-cruzan | El copo cae. El tren rojo, vacío, ligero como una caja de cartón, salta a la vía de al lado. El blanco pasa rozándolo y entra en la montaña a toda velocidad.
+G | Sora | レール！ レールを…！ やった！ | Rēru! Rēru o…! Yatta! | ¡El raíl! ¡El raíl…! ¡Lo logré!
+N | Sora, en la palanca. Ha necesitado los dos brazos nuevos.
+V | trenes-cruzan@70,45,2.2 | Por las ventanillas del tren blanco, doscientos guardias y un asiento de terciopelo negro en el centro. Vacío.
+N | Kuro no venía. Ha mandado un tren entero para no tener que venir. Eso es nuevo en él.
+V | 28:recepcion | La recepción del hotel. La lámpara de araña, otra vez encendida. Un timbre.
+G | Nana | チェックイン、どうぞ！ ここは あたたかい！ | Chekkuin, dōzo! Koko wa atatakai! | ¡El registro, por favor! ¡Aquí se está caliente!
+N | Doscientos guardias con frío. Nadie sale de ese hotel. Es un buen hotel.
+V | placas-caen | En la nave, mil placas de hierro se sueltan de mil pechos y caen al suelo. La Instructora se endereza, vértebra a vértebra. Es altísima.
+G | Instructora | かるい… かるい…！ | Karui… karui…! | Ligera… ¡qué ligera…!
+V | cajones-abiertos | Diez mil cajones abiertos de golpe. Hilos de luz cruzan la sala, cada uno hacia un pecho.
+G | Seis | わたしの なまえ…！ おはよう！ おはよう！ | Watashi no namae…! Ohayō! Ohayō! | ¡Mi nombre…! ¡Buenos días! ¡Buenos días!
+N | Las seis. La primera vez en sesenta años que son las seis de verdad.
+V | mundo-palabras | En la ciudad del mercado, al amanecer, cae tinta como nieve. Un panadero mira su pan. Un niño baila con las piernas cruzadas delante de una puerta.
+G | Panadero | パン！ これは パン！ | Pan! Kore wa pan! | ¡Pan! ¡Esto es pan!
+G | Niño | トイレ！ トイレは どこ！？ | Toire! Toire wa doko!? | ¡Baño! ¿¡Dónde está el baño!?
+N | Así vuelven las palabras al mundo. No con un himno. Con un desayuno y una urgencia.
+V | desayuno | La mesa larga, llena de gente en bata y de gris. El Cocinero deja una taza blanca delante de Reira y no se mueve de allí.
+G | Reira | …ヨーグルト。 いただきます。 | …Yōguruto. Itadakimasu. | …Yogur. Gracias por la comida.
+G | Reira | おいしい。 おはよう、ママ。 | Oishii. Ohayō, mama. | Está rico. Buenos días, mamá.
+V | viejo-reira | El viejo se detiene ante la mesa. Reira levanta la cara. Se le para la cuchara en el aire.
+G | Viejo | ひさしぶり。 | Hisashiburi. | Cuánto tiempo.
+G | Reira | …なまえ… あなたの なまえが… | …Namae… anata no namae ga… | …Tu nombre… tu nombre…
+N | Ella también le puso una cadena. Lo mira como si buscara algo que ha perdido en su propia casa. An se lleva la mano al bolsillo y no la saca.
+V | desayuno@50,75,2 | Entre las tazas, un sobre pesado. En la solapa, un mazo y una balanza estampados en negro.
+G | Reira | トーナメント。 かった ひとが… レイ。 | Tōnamento. Katta hito ga… Rei. | Un torneo. El que gane… será Rei.
+N | Lo organiza el cuarto de los nueve. El premio es quién hereda mi nombre. Llevan sesenta años sin ponerse de acuerdo sobre quién soy.
+G | Rei | トーナメント… いきます。 | Tōnamento… ikimasu. | Al torneo… voy.
+R | トーナメント | tōnamento | torneo | tonamento | tōnomento
+V | anden-despedida | El andén al sol. Sora, ya tan alto como An, con la gorra del revisor y las manos negras de grasa.
+G | Sora | わたしは ここ。 でんしゃと、ネジと、ナナと。 | Watashi wa koko. Densha to, neji to, Nana to. | Yo me quedo aquí. Con los trenes, los tornillos y Nana.
+G | An | トーナメントは…？ そら… いっしょに… | Tōnamento wa…? Sora… issho ni… | ¿Y el torneo…? Sora… juntos…
+G | Sora | いってらっしゃい、あん。 いってらっしゃい、れい。 | Itterasshai, An. Itterasshai, Rei. | Que te vaya bien, An. Que te vaya bien, Rei.
+N | Lo recogimos sin nombre. Ahora tiene uno, un oficio y mil relojes que lo esperan. Es el primero que me deja sin traicionarme. No sabía que se podía.
+V | anden-despedida@30,40,1.6 | An abraza a Sora. Ya no tiene que agacharse.
+G | An | いってきます… いってきます！ | Ittekimasu… ittekimasu! | Me voy… ¡hasta la vuelta!
+G | Nana | いってらっしゃい！ | Itterasshai! | ¡Que les vaya bien!
+G | Rei | …いってきます。 | …Ittekimasu. | …Hasta la vuelta.
+N | Esa palabra lleva la vuelta dentro. La digo antes de darme cuenta.
+V | rei-lee-tren | En el tren, junto a la ventanilla, Rei pasa las páginas del cuaderno. Los labios se le mueven.
+N | Leo las redondas. Leo las rectas. Media página. Media vida. Lo que leo no me gusta.
+V | pagina-dibujos | La otra mitad del cuaderno: líneas llenas de signos enredados, como jaulas, árboles y casas.
+N | La otra mitad no son letras. Son dibujos. Y no recuerdo haber sabido dibujar.
+V | pagina-dibujos@50,40,2.4 | Uno de los signos, de cerca: dos trazos nada más, como dos piernas abiertas echando a andar.
+N | El primero parece un hombre solo. Está al lado de un nombre recortado.

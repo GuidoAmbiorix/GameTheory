@@ -1,0 +1,1516 @@
+@ rei | japones | Rei, el que perdió las palabras | Camino
+
+# 51 | Un mapa que cambia al mirarlo | 道 北 南
+W | 道 | michi | camino
+W | 北 | kita | norte
+W | 南 | minami | sur
+W | ちず | chizu | mapa
+W | いきたい | ikitai | quiero ir
+W | 見て | mite | mira
+W | 見ないで | minaide | no mires
+W | で | de | en (donde pasa algo); con (aquello que usas)
+V | cartel-busca | Un cartel clavado en un árbol seco: la cara de Rei dibujada a tinta y, debajo, una cifra enorme.
+N | Los ojos de tinta me siguen, como en todos. Les doy la espalda y leo la cifra.
+N | Con lo que pagan por mi cabeza, un pueblo come un año. Yo también me entregaría.
+V | cruce | Un cruce en un páramo. Cinco caminos y cinco postes con las tablas en blanco. El viejo y Rei, con una mano vendada, solos.
+G | Viejo | ここで まって。 | Koko de matte. | Espera aquí.
+N | La capital está al norte. Hay cinco caminos y ninguno dice adónde va.
+V | campesino | Un campesino con un carro vacío levanta el brazo para señalar, con la boca abierta y sin voz.
+G | Rei | 道を おしえて ください。 | Michi o oshiete kudasai. | Dígame el camino, por favor.
+G | Campesino | 道は… 道は… | Michi wa… michi wa… | El camino está… el camino…
+N | El brazo se le cae solo. Hace este viaje todas las mañanas. Sabe ir. Lo que no puede es decirlo.
+T | 道
+V | 11:rei-calcula | Rei mira los postes en blanco.
+N | Uno me robó el «no». Otros, los precios. Esta vez alguien se ha llevado las direcciones.
+R | 道 | michi | camino | machi | mizu
+V | viejo-mojon | El viejo, sentado en un mojón, se frota la pierna mala.
+G | Viejo | 北へ いきたい？ | Kita e ikitai? | ¿Quieres ir al norte?
+G | Rei | 北へ いきたい。 あなたは？ | Kita e ikitai. Anata wa? | Quiero ir al norte. ¿Y tú?
+G | Viejo | …いきたい。 | …Ikitai. | …Quiero.
+N | Ha tardado. Desde que An se fue, el viejo tarda en todo.
+T | 北
+V | buhonera | Una buhonera con sombrero de paja y la cara en sombra reparte rollos de papel a una fila de cazadores que cruza el páramo. Rei se baja la capucha.
+G | Buhonera | ちず。 ちずは いりませんか？ | Chizu. Chizu wa irimasen ka? | Mapas. ¿No necesitan un mapa?
+G | Rei | いくらですか？ | Ikura desu ka? | ¿Cuánto cuesta?
+G | Buhonera | ただです。 | Tada desu. | Es gratis.
+N | La última vez que algo fue gratis, me costó once noches. Lo cojo igual. Todos los que me buscan llevan uno, y quiero ver lo que ven.
+V | mapa-abierto | Los cazadores se han ido. Rei abre su mapa sobre una roca. La tinta está fresca. Un punto rojo marca el cruce, y de él sale una línea ancha hacia arriba.
+G | Rei | 北の 道… ここです。 | Kita no michi… koko desu. | El camino del norte… es este.
+V | mapa-cambia | La línea se encoge como un gusano y desaparece. Otra nace en otro sitio.
+N | Parpadeo. El camino ya no está.
+G | Rei | 道が へんです。 | Michi ga hen desu. | El camino está raro.
+R | 北 | kita | norte | kite | kata
+V | sin-huellas | El lugar donde estaba la buhonera: nieve lisa, sin una sola huella.
+N | Quiero preguntarle a la mujer. Los cazadores han dejado huellas. Ella no.
+V | viejo-tapa | La mano del viejo cae sobre el mapa y lo cubre.
+G | Viejo | 見ないで。 見ないで ください。 | Minaide. Minaide kudasai. | No mires. No lo mires, por favor.
+G | Rei | どうして？ | Dōshite? | ¿Por qué?
+V | viejo-mira-mapa | El viejo aparta la mano y mira él. En el papel nace un camino hacia abajo, hacia el lado contrario.
+G | Viejo | 見て。 南です。 南の 道です。 | Mite. Minami desu. Minami no michi desu. | Mira. Es el sur. Es el camino del sur.
+N | Dijo que quería ir al norte. El papel dice otra cosa.
+T | 南
+V | 11:rei-calcula@50,35,1.6 | Rei entrecierra los ojos.
+N | No enseña dónde están los caminos. Enseña adónde quiere ir quien lo mira.
+N | Y si el papel lo sabe, lo sabe quien lo dibujó.
+V | puntos | En el mapa, dos puntos rojos juntos en el cruce. Lejos, un punto negro avanza en línea recta, sin usar caminos.
+G | Rei | これは だれですか？ | Kore wa dare desu ka? | ¿Quién es este?
+G | Viejo | きょうだい。 むかしの きょうだい。 | Kyōdai. Mukashi no kyōdai. | Una hermana. De hace mucho.
+N | La quinta. De joven no miraba a la cara. Contaba pasos.
+N | Cuanto más miro, más cerca está. Bien. Vamos a darle algo que leer.
+D | 南へ いきたい。 | Minami e ikitai. | Quiero ir al sur. | Lo repites mirando el papel hasta que casi es cierto. Nace un camino hacia el sur y el punto negro gira. Se ha creído tu mentira porque, durante un momento, la has querido de verdad. | 見ないで。 | Minaide. | No mires. | Se lo dices al viejo y doblas el mapa a ciegas. Ella ya no sabe adónde van. Tú tampoco, pero tú estás acostumbrado.
+V | rodadas | Rei, agachado, mide con los dedos la hondura de unas rodadas en el barro.
+N | Los carros suben vacíos a la capital y vuelven cargados. Estas rodadas son hondas hacia acá. El norte es hacia allá.
+R | 南 | minami | sur | minna | mimi
+V | rei-camina | Rei echa a andar con el mapa doblado bajo el brazo. El viejo lo sigue.
+G | Rei | 道は ここです。 ちずは いりません。 | Michi wa koko desu. Chizu wa irimasen. | El camino es este. El mapa no hace falta.
+G | Viejo | じょうずです。 | Jōzu desu. | Se te da bien.
+N | Sigue sin sonar a cumplido.
+V | hoguera-arbol | Noche. Una hoguera pequeña junto a un árbol. El mapa, doblado, bajo una piedra.
+G | Viejo | ここで ねる。 れい、ちずを 見ないで。 | Koko de neru. Rei, chizu o minaide. | Dormimos aquí. Rei, no mires el mapa.
+V | - | La hoguera se apaga.
+V | rei-levanta-piedra | Rei, a oscuras, levanta la piedra. El papel brilla un poco.
+N | Solo una vez. Para saber dónde está ella. Eso me digo.
+G | Mapa | 見て。 見て。 | Mite. Mite. | Mira. Mira.
+V | mapa-an | En el papel nace una línea fina que no va al norte. Al final hay un punto diminuto, y junto a él se escriben dos letras.
+G | Mapa | あん。 | An. | An.
+N | He mirado pensando en el norte. Casi todo el rato.
+V | punto-gira | El punto negro se detiene, gira y toma la línea nueva.
+G | Mapa | 北で まって。 | Kita de matte. | Espérame en el norte.
+V | 17:rei-ojos | Los ojos de Rei, con la tinta reflejada.
+N | Ya no viene por mí.
+
+# 52 | Pedir permiso para vivir | 入口 町 店
+W | 入口 | iriguchi | entrada
+W | 町 | machi | ciudad, pueblo
+W | 店 | mise | tienda
+W | すみません | sumimasen | disculpe
+W | 入って | haitte | entrar: 入っても いい es «se puede entrar»; 入っては だめ, «no se puede»
+W | いい | ii | bien, permitido
+W | して | shite | hacer
+W | いきて | ikite | vivir
+W | 今日も | kyō mo | hoy también
+W | に | ni | a, en: marca el sitio donde entras o llegas
+V | cola-manos | Cien personas ante una muralla, cada una con una mano levantada. Nadie habla.
+N | Cien personas con la mano en alto. No preguntan nada. Esperan turno para preguntar.
+N | An pasó por aquí. El punto negro pasará. Tengo que cruzar esta ciudad antes de que se haga de noche.
+V | puerta-estrecha | Una puerta estrecha con dos letras encima. Un guardia lleva un sello de madera colgado del cinturón.
+G | Guardia | 入口です。 入口は ここです。 | Iriguchi desu. Iriguchi wa koko desu. | Es la entrada. La entrada es aquí.
+T | 入口
+V | lanzas | Rei da un paso y dos lanzas se cruzan ante su cuello.
+G | Guardia | だめ！ 町に 入っては だめ！ | Dame! Machi ni haitte wa dame! | ¡No! ¡No se puede entrar en la ciudad!
+V | hombre-reverencia | El hombre de delante se inclina hasta las rodillas.
+G | Hombre | すみません。 町に 入っても いいですか？ | Sumimasen. Machi ni haitte mo ii desu ka? | Disculpe. ¿Puedo entrar en la ciudad?
+G | Guardia | はい、いいです。 | Hai, ii desu. | Sí, puede.
+N | La misma puerta y el mismo guardia. La diferencia es que él ha pedido permiso.
+R | 入口 | iriguchi | entrada | higuchi | inochi
+V | 12:rei-frio | Rei, con la mandíbula apretada.
+G | Rei | すみません。 入っても いいですか？ | Sumimasen. Haitte mo ii desu ka? | Disculpe. ¿Puedo entrar?
+N | He dicho palabras que costaban sangre. Esta me ha costado más.
+V | calle-manos | Una calle llena de gente inmóvil con la mano en alto: para sentarse, para beber, para cruzar.
+G | Mujer | すみません。 店に 入っても いいですか？ | Sumimasen. Mise ni haitte mo ii desu ka? | Disculpe. ¿Puedo entrar en la tienda?
+G | Tendero | いいです。 店へ どうぞ。 | Ii desu. Mise e dōzo. | Puede. Pase a la tienda.
+G | Tendero | いい 町です。 | Ii machi desu. | Es una buena ciudad.
+T | 町 店
+V | nino-estornudo | Un niño con la cara roja aguanta un estornudo, con la mano levantada.
+G | Niño | すみません… 店で… いいですか…？ | Sumimasen… mise de… ii desu ka…? | Disculpe… en la tienda… ¿puedo…?
+R | 店 | mise | tienda | mite | mine
+V | 11:rei-calcula | Rei observa la calle.
+N | Si la ley prohíbe una cosa, te quita una cosa. Si lo prohíbe todo y lo perdona de una en una, te tiene entero.
+V | plaza-mesa | Una plaza con una mesa altísima. Un funcionario ojeroso sella manos sin levantar la vista. La cola da tres vueltas.
+G | Funcionario | いいです。 だめです。 いいです。 | Ii desu. Dame desu. Ii desu. | Puede. No puede. Puede.
+N | Un solo hombre para toda la ciudad. Tiene los dedos en carne viva.
+V | anciana-cola | Una anciana diminuta tiende la mano, llena de sellos viejos.
+G | Anciana | すみません。 今日も いきても いいですか？ | Sumimasen. Kyō mo ikite mo ii desu ka? | Disculpe. ¿Hoy también puedo vivir?
+V | sello-mano | El sello cae sobre la mano arrugada.
+G | Funcionario | 今日も いいです。 | Kyō mo ii desu. | Hoy también puede.
+N | Viene cada mañana. Le sellan la mano y vive hasta la mañana siguiente.
+N | He condenado a gente con menos papeleo.
+V | tinta-muralla | Al otro lado de la muralla, una línea negra cruza los campos hacia la ciudad.
+G | Viejo | れい。 町の 入口を 見て。 | Rei. Machi no iriguchi o mite. | Rei. Mira la entrada de la ciudad.
+N | Para salir también hace falta permiso. El turno llega en nueve días. An no tiene nueve días.
+V | 11:rei-calcula@50,35,1.6 | Rei entrecierra los ojos.
+N | Una ley así no se puede romper. Pero se puede obedecer demasiado.
+V | rei-mano | Rei levanta la mano en mitad de la plaza.
+G | Rei | すみません。 しつもんしても いいですか？ | Sumimasen. Shitsumon shite mo ii desu ka? | Disculpe. ¿Puedo hacer una pregunta?
+G | Funcionario | …いいです。 | …Ii desu. | …Puede.
+V | rei-mano@50,30,1.7 | Rei no baja la mano.
+G | Rei | もう ひとつ、しつもんしても いいですか？ | Mō hitotsu, shitsumon shite mo ii desu ka? | ¿Puedo hacer otra pregunta?
+N | Preguntar necesita permiso. Y pedir permiso es preguntar. No hace falta que nadie más lo entienda. Basta con que lo copien.
+V | plaza-contagia | Toda la plaza levanta la otra mano. Mil voces a la vez.
+G | Mujer | しつもんしても いいですか？ | Shitsumon shite mo ii desu ka? | ¿Puedo hacer una pregunta?
+G | Hombre | まっても いいですか？ 見ても いいですか？ | Matte mo ii desu ka? Mite mo ii desu ka? | ¿Puedo esperar? ¿Puedo mirar?
+V | sello-rueda | El funcionario sella tan deprisa que la madera echa humo. El sello se le escapa y rueda hasta los pies de Rei.
+N | Un hombre que decide por todos cae cuando todos le piden algo a la vez. Ahora el sello lo tengo yo.
+D | いいです。 | Ii desu. | Está permitido. | Sellas el suelo de la plaza, una sola vez. Tarda un momento en entenderse: está permitido todo lo que ocurra encima. | だめです。 | Dame desu. | No está permitido. | Sellas la frente del funcionario. Prohibido prohibir. El hombre apoya la cabeza en la mesa y, por primera vez en años, se duerme.
+V | manos-bajan | Mil manos bajan poco a poco. El niño estornuda por fin.
+G | Niño | いい 町！ | Ii machi! | ¡Qué buena ciudad!
+N | Una ciudad libre en una tarde. Ni siquiera era lo que buscaba.
+R | 町 | machi | ciudad, pueblo | michi | mushi
+V | registro | El libro de la mesa, abierto. Una firma pequeña, y debajo una brújula sin aguja.
+N | An. Hace dos días, hacia el lago, con cinco personas más.
+N | Debajo hay otra firma. Es de esta mañana.
+V | anciana-alba | Amanecer en la puerta de salida. La anciana espera a Rei con la mano tendida.
+G | Anciana | すみません。 今日も… いきても いいですか？ | Sumimasen. Kyō mo… ikite mo ii desu ka? | Disculpe. ¿Hoy también… puedo vivir?
+V | - | Nadie contesta.
+N | Les quité al hombre de la mesa. No pensé en qué poner en su sitio.
+V | mano-anciana | Rei le cierra los dedos sobre el sello viejo.
+G | Rei | いきて ください。 | Ikite kudasai. | Viva, por favor.
+G | Anciana | いい…？ ほんとうに？ | Ii…? Hontō ni? | ¿Puedo…? ¿De verdad?
+N | Es una orden, me digo. Las órdenes se me dan bien.
+V | lago-niebla | Un lago blanco de niebla. En la orilla, una barca grande, llena de gente callada. No tiene remos.
+N | El camino de An acaba en el agua.
+
+# 53 | El barco sin remos | 東 西 出発
+W | 東 | higashi | este
+W | 西 | nishi | oeste
+W | 出発 | shuppatsu | salida, en marcha
+W | ふね | fune | barco
+W | 人 | hito | persona
+W | 私は | watashi wa | yo (hablo de mí)
+W | どっち | docchi | cuál de los dos, hacia qué lado
+W | うごきません | ugokimasen | no se mueve
+W | よ | yo | al final de la frase: «te lo digo yo»
+V | muelle | Un muelle en la niebla. El barquero agita una campanilla junto a la barca sin remos.
+G | Barquero | 東へ いきたい 人！ 東へ いきたい 人は どうぞ！ | Higashi e ikitai hito! Higashi e ikitai hito wa dōzo! | ¡Quien quiera ir al este! ¡Quien quiera ir al este, adelante!
+N | Nadie pregunta cómo se mueve. Yo tampoco. Primer error.
+T | 東
+V | barca-doce | Doce pasajeros en dos bancos, sin mirarse. Rei y el viejo se sientan los últimos.
+G | Barquero | 出発！ 東へ 出発！ | Shuppatsu! Higashi e shuppatsu! | ¡En marcha! ¡Rumbo al este!
+T | 出発
+V | barca-quieta | La barca, a cien pasos de la orilla. El agua no hace ni una onda.
+G | Niño | …うごきません。 ふねが うごきません。 | …Ugokimasen. Fune ga ugokimasen. | …No se mueve. El barco no se mueve.
+V | barca-quieta@50,40,1.6 | La misma barca, el mismo sitio. Ahora es de noche.
+N | Dos días. Hemos avanzado lo mismo que una piedra.
+R | 出発 | shuppatsu | salida, en marcha | shippai | shinpai
+V | barquero-pecho | El barquero se toca el pecho, y luego señala el de cada pasajero.
+G | Barquero | みんなの ふねです。 | Minna no fune desu. | Es el barco de todos.
+G | Barquero | みんな、東。 じゃあ、出発。 | Minna, higashi. Jā, shuppatsu. | Si todos quieren el este, salimos.
+G | Barquero | ひとりは 西。 じゃあ、うごきません。 | Hitori wa nishi. Jā, ugokimasen. | Si uno solo quiere el oeste, no se mueve.
+N | No tiene remos porque va adonde quieren todos. Todos. Basta uno para clavarla en el agua.
+T | 西
+V | galletas | Tres galletas sobre un pañuelo. Catorce pares de ojos.
+G | Barquero | 西へ いきたい 人？ だれ？ だれですか？ | Nishi e ikitai hito? Dare? Dare desu ka? | ¿Quién quiere ir al oeste? ¿Quién? ¿Quién es?
+N | Nadie contesta. Uno miente, y los demás prefieren el hambre a señalar.
+V | banco-preguntas | Rei recorre el banco, agachado, de uno en uno.
+G | Rei | どっち？ どっちへ いきたいですか？ | Docchi? Docchi e ikitai desu ka? | ¿Hacia qué lado? ¿Hacia dónde quiere ir?
+G | Mujer | 東ですよ。 | Higashi desu yo. | Al este, hombre.
+G | Niño | 東！ | Higashi! | ¡Al este!
+V | cazador | Un hombre ancho, con abrigo de piel y una mano siempre en el bolsillo.
+G | Rei | どっちですか？ | Docchi desu ka? | ¿Hacia cuál?
+G | Cazador | …東です。 | …Higashi desu. | …Al este.
+V | barca-retrocede | La barca cruje y retrocede un palmo.
+N | La barca no sabe mentir.
+R | 西 | nishi | oeste | nise | mushi
+V | bolsillo | Del bolsillo del abrigo asoma una esquina de papel: un ojo dibujado a tinta. El de Rei.
+N | En el oeste está el puesto donde pagan por mi cabeza. El peso que nos clava en el agua soy yo.
+V | 11:rei-calcula | Rei calcula.
+N | Doce personas con derecho a veto. Si lo tiro al agua, los demás me querrán tirar a mí.
+N | No hay que cambiar lo que va a hacer. Hay que cambiar lo que quiere.
+V | rei-junto-cazador | Rei se sienta a su lado y se baja la capucha.
+G | Rei | 見て。 私は ここですよ。 | Mite. Watashi wa koko desu yo. | Mira. Estoy aquí.
+G | Cazador | あなたは…！ | Anata wa…! | ¡Tú eres…!
+D | おかねは 東ですよ。 | Okane wa higashi desu yo. | El dinero está en el este. | Se lo dices como quien comenta el tiempo. En la otra orilla también hay puestos de cobro, y más cerca. No es mentira: los hay en todas partes. Eres muy popular. | 私は 東へ いくよ。 | Watashi wa higashi e iku yo. | Yo voy al este. | Solo eso. El hombre hace la cuenta despacio, moviendo los labios: si la cabeza va al este, el dinero va al este.
+V | cazador@50,25,2.2 | Los ojos del cazador se encienden.
+G | Cazador | 東… 東！ | Higashi… higashi! | Al este… ¡al este!
+V | barca-salta | La barca sale disparada y abre la niebla en dos.
+G | Niño | ふねが 出発！ | Fune ga shuppatsu! | ¡El barco arranca!
+G | Barquero | 東へ 出発！ | Higashi e shuppatsu! | ¡Rumbo al este!
+N | Acabo de convertir a mi verdugo en remero.
+R | 東 | higashi | este | hidari | hikari
+V | orilla-este | La otra orilla. Los pasajeros saltan a tierra y corren sin despedirse.
+G | Mujer | 東です！ やった！ | Higashi desu! Yatta! | ¡El este! ¡Lo logramos!
+V | mano-hombro | A bordo quedan Rei y el cazador. Una mano enorme cae sobre el hombro de Rei. En la otra hay una cuerda.
+G | Cazador | 私は 西へ いくよ。 いっしょに。 | Watashi wa nishi e iku yo. Issho ni. | Yo me vuelvo al oeste. Contigo.
+V | rei-orilla | Rei se deja caer hacia atrás, a la arena. La barca ya está temblando.
+N | Un barco que obedece a quien va dentro. Y dentro ya solo queda uno.
+V | cazador-lejos | La barca se lleva al cazador a toda velocidad por donde vinieron.
+G | Cazador | まって！ 東！ 東！ | Matte! Higashi! Higashi! | ¡Espera! ¡Al este! ¡Al este!
+G | Rei | 西へ どうぞ。 | Nishi e dōzo. | Al oeste, adelante.
+N | Grita una cosa y quiere otra. A la barca no le importan los gritos.
+V | viejo-arena | El viejo, sentado en la arena, mira a Rei.
+G | Viejo | れい。 あなたは どっち？ | Rei. Anata wa docchi? | Rei. ¿Y tú, hacia dónde?
+N | No contesto. Hemos pasado dos días parados por un hombre que no decía lo que quería.
+N | Se me ocurre que a lo mejor éramos dos.
+V | - | Solo el agua.
+V | cuenco-roto | En la arena, el cuenco de An, partido en dos.
+N | Ese cuenco sobrevivió a una mina. An no lo deja atrás por gusto.
+V | huellas-montana | Huellas de adultos hacia una garganta estrecha. Todas de ida. Ninguna de vuelta.
+G | Viejo | 西の 人… 東の 人… みんな、ここへ。 | Nishi no hito… higashi no hito… minna, koko e. | La gente del oeste… la del este… todos, hacia aquí.
+N | A la entrada hay un cartel rojo. Todavía no sé leerlo. El color ya lo entiendo.
+
+# 54 | Prohibido mirar atrás | 禁止 行く
+W | 禁止 | kinshi | prohibido
+W | 行く | iku | ir
+W | 行って | itte | ve, camina
+W | まえ | mae | delante
+W | こわい | kowai | da miedo
+W | 手 | te | mano
+W | なかないで | nakanaide | no llores
+W | もも | Momo | Momo, su nombre
+V | garganta | Una garganta de roca. En las paredes, cientos de personas de tamaño natural pintadas con tinta, todas con la cabeza vuelta hacia atrás.
+N | Ya he visto gente de tinta, en la puerta del torneo. Aquella estaba muerta de vergüenza. Esta está quieta de otra manera.
+V | garganta@70,45,2.2 | Detalle de una de las figuras: una mujer con un fardo.
+N | Una parpadea.
+V | cartel-rojo | El cartel rojo: dos letras y, debajo, un ojo tachado.
+G | Viejo | これは「禁止」。 うしろを 見ては だめ。 | Kore wa «kinshi». Ushiro o mite wa dame. | Aquí pone «prohibido». No se puede mirar atrás.
+T | 禁止
+V | suelo-borra | Rei apoya un pie en la garganta. Tras él, el suelo se deshace en papel blanco.
+N | El camino se borra detrás de quien lo pisa. Si te vuelves, miras algo que ya no existe. Y te quedas ahí, con ello.
+G | Rei | まえは？ | Mae wa? | ¿Y hacia delante?
+G | Viejo | まえは いいです。 まえへ 行く。 | Mae wa ii desu. Mae e iku. | Hacia delante se puede. Vamos hacia delante.
+G | Rei | じゃあ、行く。 | Jā, iku. | Entonces, vamos.
+R | 禁止 | kinshi | prohibido | kinjo | tenshi
+V | espalda-rei | Rei entra el primero. El viejo se coloca detrás. Solo se ve la nuca de Rei.
+N | Uno tiene que ir detrás. Se ofrece el viejo.
+N | Hace sesenta inviernos también iba detrás de mí.
+T | 行く
+V | pies | Dos pares de pies sobre un camino que desaparece.
+G | Viejo | 行って。 まえへ 行って。 | Itte. Mae e itte. | Camina. Hacia delante.
+N | Mientras lo oiga, sé que está. Es un trato sencillo. No me gusta depender de un trato sencillo.
+V | niebla-nuca | Una niebla con forma de boca, pegada a la oreja de Rei.
+G | Voz | れい… まって… | Rei… matte… | Rei… espera…
+N | La voz de An. Un trabajo perfecto, con un solo fallo: An ya no me pide que la espere.
+R | 行く | iku | ir | iru | miku
+V | sudor | Una gota de sudor baja por la sien de Rei. No se gira.
+G | Voz | こわい… れい、こわい… | Kowai… Rei, kowai… | Tengo miedo… Rei, tengo miedo…
+V | niebla-tras | Desde delante: Rei camina solo. Detrás de él hay niebla y nadie.
+N | El viejo lleva once pasos sin hablar.
+G | Rei | せんせい？ | Sensei? | ¿Maestro?
+V | - | Nadie contesta.
+V | 1:nueve@50,30,1.5 | Las nueve siluetas en la nieve.
+N | «Te equivocaste por uno.» Y a ese lo llevo a la espalda.
+V | 11:rei-calcula | Rei aprieta los dientes.
+N | Si sigue ahí, girarme nos mata a los dos. Si no sigue, ya estoy muerto. En ningún caso me sirve mirar.
+N | Nunca he odiado tanto una cuenta correcta.
+D | 手！ | Te! | ¡La mano! | Echas la mano sana hacia atrás, abierta, sin mirar. Es la postura más estúpida que conoces: así se ofrece un hombre para que lo maten. | 行って！ | Itte! | ¡Camina! | Lo ordenas, y nadie responde. Tres pasos después, la mano se te va hacia atrás sola. No le habías dado permiso.
+V | mano-atras | La mano de Rei tendida hacia la niebla. Unos dedos se cierran sobre ella.
+N | Unos dedos fríos. Y demasiado pequeños.
+V | 17:rei-ojos | Los ojos de Rei, mirando al frente.
+G | Voz | 手… 手… こわい… | Te… te… kowai… | Una mano… una mano… tengo miedo…
+N | No es el viejo. No suena a nadie que yo haya querido salvar. Por eso me la creo.
+V | mano-atras@50,50,1.7 | La mano grande aprieta la pequeña.
+G | Rei | なかないで。 まえへ 行って。 | Nakanaide. Mae e itte. | No llores. Camina hacia delante.
+R | 行って | itte | ve, camina | kite | matte
+V | boca-luz | La salida de la garganta, blanca de luz. Tres siluetas en fila, cogidas de la mano.
+V | nina | Una niña de seis años, con los ojos apretados y la cara sucia de lágrimas.
+G | Niña | もう 見ても いい？ | Mō mite mo ii? | ¿Ya puedo mirar?
+G | Rei | いい。 | Ii. | Ya puedes.
+G | Niña | 私は もも。 | Watashi wa Momo. | Yo soy Momo.
+G | Momo | うしろは 禁止。 禁止。 まっては… だめ？ | Ushiro wa kinshi. Kinshi. Matte wa… dame? | Atrás está prohibido. Prohibido. ¿Esperar… tampoco se puede?
+N | Le dijeron que no mirara atrás. Se perdió, y se quedó un día entero de pie, con los ojos cerrados. Nadie le dijo cuándo parar.
+V | viejo-sale | El viejo sale el último, cogido de la otra mano de la niña.
+G | Viejo | なかないで… なかないで。 | Nakanaide… nakanaide. | No llores… no llores.
+N | Se calló para no asustarla. Yo conté once pasos de traición.
+V | momo-cuenco | Momo saca del bolsillo un trozo del cuenco roto.
+G | Momo | これは あんの。 あんは やまへ 行く。 | Kore wa An no. An wa yama e iku. | Esto es de An. An va hacia la montaña.
+V | 11:rei-calcula@50,35,1.6 | Rei mira a la niña.
+N | Sabe dónde está An. Y An volverá a buscarla. Esta niña vale más que un mapa.
+V | momo-mano | Momo camina a su lado. No le ha soltado la mano.
+N | Ya no hace falta que me la coja. Se lo podría decir.
+V | cresta | En lo alto de una cresta, una mujer con sombrero de paja y una sombrilla camina hacia la montaña.
+N | Está más cerca de An que yo.
+
+# 55 | An viaja con otros | 旅行 歩く 天気
+W | 旅行 | ryokō | viaje
+W | 歩く | aruku | caminar
+W | 歩いて | aruite | camina; caminando
+W | 天気 | tenki | el tiempo que hace
+W | 行きたい | ikitai | quiero ir
+W | はる | Haru | Haru, su nombre
+W | ありがとう | arigatō | gracias
+W | しりません | shirimasen | no lo sé
+W | ね | ne | al final de la frase: ¿verdad?
+V | pan-seis | Las manos de An parten un pan en seis trozos sobre una manta. Alrededor hay cinco personas.
+N | (An) Seis trozos. Cinco personas. Cuento otra vez.
+N | (An) Falta Momo.
+V | caravana | Un prado de montaña. Haru, una cartera con un saco enorme de cartas; Tobi y Nagi, de la mano; una viuda con una jaula de gallinas.
+G | Haru | ももは どこ？ | Momo wa doko? | ¿Dónde está Momo?
+G | Tobi | しりません… しりません… | Shirimasen… shirimasen… | No lo sé… no lo sé…
+N | (An) Los dos músicos se quedaron tocando en una boda. Con la despedida, cada uno creyó que Momo iba con otro. Así se pierde a alguien entre gente buena.
+V | haru-saco | Haru deja caer el saco. Las cartas se desparraman por la hierba.
+G | Haru | 旅行は いっしょに。 いつも… いっしょに 歩く。 | Ryokō wa issho ni. Itsumo… issho ni aruku. | Los viajes, juntos. Siempre… se camina juntos.
+N | (An) Lleva veinte años andando y nunca ha perdido una carta.
+T | 旅行 歩く
+V | garganta-salida | La boca de la garganta, vista desde fuera. El suelo termina en papel blanco.
+G | Viuda | むりです。 うしろは 禁止です。 | Muri desu. Ushiro wa kinshi desu. | Es imposible. Hacia atrás está prohibido.
+V | votan | Los cinco, en círculo. Manos levantadas.
+G | Viuda | 歩く？ まえへ 歩く？ | Aruku? Mae e aruku? | ¿Caminamos? ¿Seguimos hacia delante?
+N | (An) Votan. Ganan los de seguir, por uno. Lo dicen llorando, y me dan el trozo de Momo.
+N | (An) Tobi quiere venir conmigo. Nagi le aprieta la mano. Acaba de recuperarlo. Le digo que no con la cabeza.
+N | (An) Rei habría hecho la misma cuenta. Él no habría llorado. No sé cuál de las dos cosas me da más miedo.
+R | 歩く | aruku | caminar | haru | naku
+V | an-bolsa | An se echa la bolsa al hombro.
+G | An | 私は 行く。 歩いて 行く。 | Watashi wa iku. Aruite iku. | Yo voy. Voy andando.
+G | Haru | 天気が わるいです。 歩いては だめ！ | Tenki ga warui desu. Aruite wa dame! | El tiempo está muy mal. ¡No se puede andar!
+T | 天気
+V | niebla-prado | La niebla cae de golpe. An no se ve ni las manos.
+V | mujer-sombrilla | Donde no había nadie hay una mujer mayor con sombrilla y sombrero de paja. Tiene tinta debajo de las uñas.
+G | Cartógrafa | いい 天気ですね。 旅行ですか？ | Ii tenki desu ne. Ryokō desu ka? | Hace buen tiempo, ¿verdad? ¿Está de viaje?
+G | An | いい 天気…？ | Ii tenki…? | ¿Buen tiempo…?
+N | (An) No se ve a tres pasos. Y dice que hace buen tiempo.
+R | 天気 | tenki | el tiempo que hace | denki | genki
+V | mujer-sombrilla@50,30,1.8 | La mujer sonríe con la boca. Los ojos miden.
+G | Cartógrafa | どこへ 行きたいですか？ | Doko e ikitai desu ka? | ¿Adónde quiere ir?
+G | An | ももは… どこですか？ | Momo wa… doko desu ka? | ¿Dónde está… Momo?
+G | Cartógrafa | だれと 旅行ですか？ | Dare to ryokō desu ka? | ¿Con quién viaja?
+G | An | はると… みんなと。 | Haru to… minna to. | Con Haru… con todos.
+G | Cartógrafa | れいは？ | Rei wa? | ¿Y Rei?
+V | an-quieta | An deja de respirar un instante.
+N | (An) Yo no le he dicho ese nombre.
+N | (An) Rei se inventaría algo. Yo solo sé buscar la verdad más pequeña que tenga.
+D | しりません。 | Shirimasen. | No lo sé. | Es verdad: no sabes dónde está. Tampoco quieres saberlo. Eso segundo no lo dices, porque no estás segura. | どうしてですか？ | Dōshite desu ka? | ¿Por qué lo pregunta? | La mujer parpadea. Hace mucho que nadie le pregunta nada. Durante un segundo parece que va a contestar.
+V | linea-palma | La mujer toma la mano de An y dibuja una línea en su palma con la uña.
+G | Cartógrafa | ももは ここ。 歩いて ください。 | Momo wa koko. Aruite kudasai. | Momo está aquí. Camine, por favor.
+G | An | …ありがとう。 | …Arigatō. | …Gracias.
+N | (An) La línea se mueve como una hormiga. Tira de mí.
+V | an-niebla-sigue | An camina por la niebla con la palma abierta. Detrás de ella, la hierba se vuelve negra a cada paso.
+N | (An) Es un camino demasiado fácil. El maestro cojea cuando lo siguen y anda derecho cuando no.
+N | (An) Pruebo a cojear. Detrás de mí, algo aminora el paso.
+R | 歩いて | aruite | camina | naite | haite
+V | - | La niebla se abre.
+V | ladera | En la ladera de enfrente, Momo. La lleva de la mano un hombre joven, de pelo negro.
+N | (An) Ahí está Momo. Y la mano que la trae es la de él.
+V | cien-pasos | An y Rei, a cien pasos, se miran.
+N | (An) En el torneo me vendió con esa misma cara. No sé cuál tengo yo.
+V | momo-corre | Momo corre cuesta abajo con los brazos abiertos.
+G | Momo | あん！ いっしょに 行きたい！ | An! Issho ni ikitai! | ¡An! ¡Quiero ir contigo!
+V | tinta-hierba | Entre los pies de An, la tinta la adelanta y corre hacia Rei.
+G | Cartógrafa | ありがとう。 いい 旅行ですね。 | Arigatō. Ii ryokō desu ne. | Gracias. Un buen viaje, ¿verdad?
+N | (An) No me traía hasta Momo. Yo la he traído hasta él.
+R | 旅行 | ryokō | viaje | ryōri | ryokan
+V | cien-pasos@25,40,1.8 | An grita con todo el cuerpo.
+G | An | れい！ 行って！ 行って！ | Rei! Itte! Itte! | ¡Rei! ¡Vete! ¡Vete!
+V | rei-se-va | Rei da media vuelta y corre. El viejo se inclina ante An antes de seguirlo.
+N | (An) No ha preguntado nada. Siempre ha calculado rápido.
+V | abrazo-momo | An, de rodillas, abraza a Momo.
+G | Momo | あん、なかないで。 | An, nakanaide. | An, no llores.
+G | An | …ありがとう。 ね？ | …Arigatō. Ne? | …Gracias. ¿Vale?
+N | (An) Se lo he dicho para salvarlo. O para que se fuera. No sé mentir, y esta vez no sé cuál de las dos es verdad.
+V | linea-queda | La palma de An, abierta. La línea negra sigue ahí, moviéndose.
+G | Cartógrafa | どこへ 行きたい？ | Doko e ikitai? | ¿Adónde quieres ir?
+N | (An) La mujer ya no está. La pregunta, sí.
+
+# 56 | El puente que cobra recuerdos | 円 来る
+W | 円 | en | yen, moneda
+W | 来る | kuru | venir
+W | はし | hashi | puente
+W | おもいで | omoide | recuerdo
+W | はらって | haratte | paga; pagar
+W | わたって | watatte | cruza; cruzar
+W | 高い | takai | caro; alto
+W | 安い | yasui | barato
+W | ぜんぶ | zenbu | todo
+V | abismo | Un abismo sin fondo. Un solo puente de cuerda y, a la entrada, una taquilla.
+G | Viejo | 高い はしです。 | Takai hashi desu. | Es un puente muy alto.
+N | Detrás, una línea negra sube la ladera y no se cansa. Delante hay un puente y un hombre dormido.
+V | cobrador | Un cobrador minúsculo, con gafas redondas y un ábaco. A su espalda, cientos de discos de cristal.
+G | Cobrador | はしですか？ ひゃく円です。 | Hashi desu ka? Hyaku en desu. | ¿El puente? Son cien yenes.
+G | Rei | ひゃく円？ 高いです。 | Hyaku en? Takai desu. | ¿Cien yenes? Es caro.
+T | 円
+V | discos | Dentro de cada disco se mueve una escena diminuta: una boda, un perro, una cocina.
+G | Cobrador | おかねは だめ。 おもいで。 おもいでを はらって ください。 | Okane wa dame. Omoide. Omoide o haratte kudasai. | Dinero, no. Recuerdos. Pague con recuerdos.
+N | Otra puerta que cobra por dentro. Al menos esta tiene tarifa.
+R | 円 | en | yen, moneda | in | an
+V | 11:rei-calcula | Rei calcula.
+N | Se paga con lo que ya pasó. Llevo encima una vida entera de victorias. Me sobran.
+V | plato-batalla | Rei apoya la palma en un plato de cobre. Nace un disco: una batalla, banderas, humo.
+G | Cobrador | いち円。 安い。 | Ichi en. Yasui. | Un yen. Barato.
+V | plato-diez | Diez discos iguales, apilados como platos sucios.
+G | Cobrador | 安い… 安い… ぜんぶ… じゅう円。 | Yasui… yasui… zenbu… jū en. | Barato… barato… Todo junto… diez yenes.
+N | Diez guerras, diez monedas. Una cumbre entera, al precio de un bollo.
+V | cobrador@50,40,1.8 | El cobrador lo mira por encima de las gafas.
+G | Rei | どうして 安いですか？ | Dōshite yasui desu ka? | ¿Por qué es barato?
+G | Cobrador | この おもいで… ほしいですか？ | Kono omoide… hoshii desu ka? | Este recuerdo… ¿lo quiere?
+G | Rei | いいえ。 | Iie. | No.
+G | Cobrador | じゃあ、安い。 | Jā, yasui. | Entonces es barato.
+V | viejo-disco | El viejo pone la mano en el plato. Sale un disco negro que tiembla: nieve y nueve siluetas.
+G | Viejo | これを… ぜんぶ はらっても いいですか？ | Kore o… zenbu haratte mo ii desu ka? | ¿Puedo pagar… con todo esto?
+G | Cobrador | だめ。 それは 来る。 いつも 来る。 | Dame. Sore wa kuru. Itsumo kuru. | No. Ese vuelve. Siempre vuelve.
+T | 来る
+V | 12:rei-frio | Rei mira el disco negro y luego al viejo.
+N | Quería dejar aquí la noche en que me traicionó. Hay recuerdos que nadie compra.
+N | No digo nada. Él sabe que lo he visto.
+V | linea-ladera | La línea negra ha llegado a la mitad de la ladera. Al final se ve una sombrilla.
+G | Viejo | れい、来る！ | Rei, kuru! | ¡Rei, ya viene!
+R | 来る | kuru | venir | iku | kiru
+V | disco-feria | Bajo la mano de Rei nace un disco de todos los colores: farolillos, un molinillo de papel. Se oye una risa.
+G | Cobrador | 高い！ これは… だめ！ | Takai! Kore wa… dame! | ¡Caro! ¡Este… no!
+N | Lo tapa con las dos manos. Me enseña el cajón vacío: no tiene cambio. Para eso no tiene cambio nadie.
+V | disco-hoguera | El siguiente disco es cálido, dorado: una cueva, una hoguera y An sentada a su lado.
+G | Cobrador | 高い… 高い！ ひゃく円！ これを はらって ください！ | Takai… takai! Hyaku en! Kore o haratte kudasai! | Caro… ¡caro! ¡Cien yenes! ¡Pague con este, por favor!
+N | No lo he elegido yo. Una cueva. Alguien que se sienta a mi lado y no pregunta nada.
+N | Vale lo mismo que cien guerras. Nadie debería enterarse de algo así en una taquilla.
+D | これは だめです。 | Kore wa dame desu. | Este no. | Retiras la mano. Lo pagas con guerras, de una en una, hasta cien. Olvidas cómo las ganaste. No notas la diferencia, y eso es lo que da miedo. | はい、どうぞ。 | Hai, dōzo. | Sí, adelante. | Se lo das. El cobrador te devuelve una copia borrosa, por ley. Sabes que aquello ocurrió. Ya no sabes si hacía calor.
+V | puente-cruzan | Rei y el viejo cruzan. Las tablas suenan a hueso.
+G | Rei | わたっても いいですか？ | Watatte mo ii desu ka? | ¿Podemos cruzar?
+G | Cobrador | はい。 はしを わたって ください。 | Hai. Hashi o watatte kudasai. | Sí. Crucen el puente.
+V | cartografa-plato | La mujer de la sombrilla, ante la taquilla, apoya la mano en el plato. El disco sale vacío, transparente.
+G | Cobrador | はしは… だめ。 わたっては だめ。 おもいでが… ぜんぶ、ありません。 | Hashi wa… dame. Watatte wa dame. Omoide ga… zenbu, arimasen. | El puente… no. No puede cruzar. Los recuerdos… no le queda ninguno.
+N | Ha cruzado tantas veces que ya no tiene con qué pagar.
+V | cartografa-pluma | No se enfada. Saca una pluma larga y la moja en su propia sombra.
+V | puente-tinta | Un segundo puente, negro y brillante, crece en paralelo al primero, tabla a tabla.
+N | No necesita que la dejen pasar. Dibuja otro sitio por donde pasar.
+V | puente-cruzan@50,60,1.8 | Rei corre. El viento arranca páginas del libro de la taquilla y las lanza al abismo.
+G | Viejo | 行って！ はしを わたって！ | Itte! Hashi o watatte! | ¡Corre! ¡Cruza el puente!
+R | わたって | watatte | cruza | haratte | matte
+V | recibo | Una de las páginas se le pega al pecho a Rei. Es un recibo amarillento.
+N | Mi nombre. Mi letra. Una fecha de hace más de sesenta inviernos.
+G | Rei | ひゃく円… ひゃく円… ひゃく円… | Hyaku en… hyaku en… hyaku en… | Cien yenes… cien yenes… cien yenes…
+N | La cifra llena la hoja por las dos caras.
+V | - | El viento.
+N | Ya había estado aquí. Vendí un recuerdo, uno solo, y me pagaron una fortuna.
+V | 17:rei-ojos | Los ojos de Rei.
+N | No sé cuál. En eso consiste el trato.
+V | viejo-recibo | El viejo mira la hoja y aparta la cara.
+G | Rei | これは なに？ しってる？ | Kore wa nani? Shitteru? | ¿Qué es esto? ¿Lo sabes?
+G | Viejo | …見ないで。 もう ありません。 | …Minaide. Mō arimasen. | …No lo mires. Eso ya no existe.
+N | Él sí sabe cuál.
+
+# 57 | Nieve sobre las vías | 雪 電車 乗る
+W | 雪 | yuki | nieve
+W | 電車 | densha | tren
+W | 乗る | noru | subir (a un vehículo)
+W | 乗って | notte | sube; subir
+W | ふって | futte | caer (lluvia, nieve)
+W | います | imasu | está: ふって います es «está cayendo»
+W | さむい | samui | hace frío
+W | てつだって | tetsudatte | ayuda, échame una mano
+W | ストーブ | sutōbu | estufa
+V | tren-enterrado | Un paso de alta montaña. Un tren enterrado en la nieve hasta las ventanas. Un hilo de humo sale de una chimenea.
+G | Maquinista | 電車が… 電車が うごきません！ | Densha ga… densha ga ugokimasen! | El tren… ¡el tren no se mueve!
+N | La tinta tarda un día en secarse. Este tren es la única ventaja que tengo. Y está enterrado.
+T | 電車
+V | revisora | Una revisora con gorra y bufanda abre la puerta a palmos.
+G | Revisora | 雪が ふって います！ 乗って ください！ | Yuki ga futte imasu! Notte kudasai! | ¡Está nevando! ¡Suban, por favor!
+G | Rei | 乗っても いいですか？ | Notte mo ii desu ka? | ¿Podemos subir?
+G | Viejo | 乗る。 さむい。 | Noru. Samui. | Yo subo. Hace frío.
+N | Hace dos ciudades no preguntaba. Se me ha pegado.
+T | 雪 乗る
+V | vagon-estufa | Cuarenta pasajeros apretados alrededor de una estufa. En la pared, veinte palas colgadas.
+G | Pasajero | さむい… さむい… | Samui… samui… | Qué frío… qué frío…
+N | Cuarenta personas y veinte palas. En tres horas estaríamos en marcha. Todos miran la estufa.
+R | 電車 | densha | tren | denki | kensha
+V | maquinista-pide | El maquinista, con hielo en el bigote, descuelga una pala y la ofrece.
+G | Maquinista | てつだって ください。 おねがい。 | Tetsudatte kudasai. Onegai. | Ayúdenme, por favor. Se lo pido.
+G | Pasajero | ちょっと… さむいです… | Chotto… samui desu… | Es que… hace frío…
+G | Pasajera | あした… あした… | Ashita… ashita… | Mañana… mañana…
+N | Todos quieren que salga alguien. Cada uno ha decidido que «alguien» es otro.
+V | carbon-ultimo | El cajón del carbón. Quedan seis trozos.
+N | Queda para esta noche. Mañana habrá aquí cuarenta estatuas muy educadas.
+R | 雪 | yuki | nieve | yume | iki
+V | 11:rei-calcula | Rei mira las palas y luego la estufa.
+N | El primero en salir se congela por los demás. El último lo encuentra todo hecho. Así que no hay primero.
+N | Un discurso levantaría a tres. Una amenaza, a diez. Hace falta que quedarse sentado sea peor que salir.
+V | rei-ventanas | Rei abre las ventanas del vagón, una detrás de otra. La nieve entra a puñados.
+G | Pasajero | さむい！ ストーブが！ ストーブが！ | Samui! Sutōbu ga! Sutōbu ga! | ¡Qué frío! ¡La estufa! ¡La estufa!
+V | cubo-nieve | Rei, ante la estufa, con un cubo lleno de nieve.
+D | ストーブは いりません。 | Sutōbu wa irimasen. | La estufa no hace falta. | Vuelcas el cubo. El fuego muere con un silbido largo. Cuarenta personas te miran como mirabas tú al guardia de la mina. | てつだって ください。 | Tetsudatte kudasai. | Ayúdenme, por favor. | Lo pides con una reverencia impecable mientras vuelcas el cubo. Es la frase más amable que han oído nunca. También la más odiada.
+V | estufa-muerta | La estufa, apagada. Cuarenta caras blancas alrededor.
+G | Pasajera | ストーブ… | Sutōbu… | La estufa…
+N | Ahora hace el mismo frío dentro que fuera. Pero fuera, al menos, hay algo que hacer.
+V | palas-veinte | Veinte personas cavan con furia bajo la nevada. Otras veinte esperan su turno.
+G | Maquinista | てつだって！ みんな、てつだって！ | Tetsudatte! Minna, tetsudatte! | ¡Ayuden! ¡Todos, ayuden!
+N | Me odian. El odio calienta más que el carbón.
+V | rei-pala | Rei cava en mangas de camisa. La nieve se le deshace en los hombros.
+G | Pasajera | 雪が ふって います… さむいですよ… | Yuki ga futte imasu… samui desu yo… | Está nevando… Tiene que hacerle frío…
+V | nina-bufanda | Una niña con una bufanda larguísima se planta delante de Rei.
+G | Niña | さむい？ | Samui? | ¿Tienes frío?
+G | Rei | いいえ。 | Iie. | No.
+N | Le castañetean los dientes a alguien. La niña mira los míos.
+V | abrigo-viejo | Dentro del vagón, el viejo tirita dormido bajo el abrigo de Rei.
+N | El viejo temblaba. Si se muere, me quedo sin la única persona que sabe qué vendí. Un abrigo es un gasto razonable.
+V | - | Solo se oyen las palas.
+V | rail-negro | Bajo la nieve aparece el raíl. La pala lo roza y se mancha.
+N | No es hierro. Es una línea de tinta. Todavía está húmeda.
+R | 乗る | noru | subir (a un vehículo) | neru | nuru
+V | tren-solo | El tren da un tirón. El maquinista enseña las manos vacías.
+G | Maquinista | 電車が…！ 乗って！ みんな、乗って！ | Densha ga…! Notte! Minna, notte! | ¡El tren…! ¡Suban! ¡Todos, suban!
+V | todos-suben | Los pasajeros saltan a los estribos con las palas en la mano.
+G | Pasajero | 乗る！ 乗る！ | Noru! Noru! | ¡Subo! ¡Subo!
+V | rei-estribo | Rei corre el último y se agarra al estribo. Está empapado y pálido.
+N | Toso. Una sola vez. Es el aire de la montaña.
+V | ventana-tinta | Por la ventana, delante de la locomotora, la vía se va dibujando sola sobre la nieve.
+G | Viejo | 見て。 ふって います。 くろい 雪です。 | Mite. Futte imasu. Kuroi yuki desu. | Mira. Está cayendo. Es nieve negra.
+V | 17:rei-ojos | Los ojos de Rei, reflejados en el cristal.
+N | Cuarenta personas han cavado tres horas para ponerme en la vía que ella quería.
+N | Y las he convencido yo.
+
+# 58 | La Cartógrafa los adelanta | 駅 到着 着く
+W | 駅 | eki | estación
+W | 到着 | tōchaku | llegada
+W | 着く | tsuku | llegar
+W | 着いて | tsuite | llegar: 着いて います es «ya ha llegado»
+W | おりて | orite | baja; bajar
+W | おりないで | orinaide | no bajes
+W | つぎ | tsugi | siguiente
+W | はやい | hayai | rápido; temprano
+W | びょうき | byōki | enfermedad, enfermo
+V | anden-tinta | Un andén perfecto en mitad de la nada. Las columnas gotean un poco. El tren frena solo.
+G | Revisora | つぎは… つぎの 駅は… | Tsugi wa… tsugi no eki wa… | La próxima… la próxima estación es…
+N | La revisora repasa su lista con el dedo. La repasa otra vez. Esta parada no existe.
+T | 駅
+V | tablero | Un tablero de estación. Las letras se escriben solas.
+G | Altavoz | 到着。 到着です。 到着。 到着です。 | Tōchaku. Tōchaku desu. Tōchaku. Tōchaku desu. | Llegada. Llegada. Llegada. Llegada.
+N | No informa. Insiste.
+G | Pasajero | 着く？ もう 駅に 着く？ | Tsuku? Mō eki ni tsuku? | ¿Llegamos? ¿Ya llegamos a la estación?
+T | 到着 着く
+V | banco-te | En un banco del andén, la Cartógrafa sirve té en dos tazas. Se ha quitado el sombrero: trenza gris, uñas negras.
+G | Cartógrafa | はやいですね。 でも、私は もう 着いて います。 | Hayai desu ne. Demo, watashi wa mō tsuite imasu. | Qué rápido viene. Pero yo ya he llegado.
+V | tazas | La segunda taza humea.
+N | La ha servido hace un minuto. No sabía solo el lugar. Sabía el minuto.
+R | 駅 | eki | estación | iki | aki
+V | rei-escalon | Rei, en el último escalón del vagón. No pone el pie en el andén.
+G | Cartógrafa | おりて ください、せんせい。 | Orite kudasai, sensei. | Baje, por favor, maestro.
+N | «Maestro». No lo dice con odio. Lo dice como quien lee una etiqueta.
+V | bandeja-mapa | En la bandeja del té, un mapa del tamaño de una mano. Una línea fina avanza por él. Junto a ella, el nombre de An.
+G | Cartógrafa | あんは はやい。 でも、つぎの 道は… ありません。 | An wa hayai. Demo, tsugi no michi wa… arimasen. | An va deprisa. Pero, después de este, camino… no hay.
+N | Me ofrece un trato sin nombrarlo. Yo bajo, y la línea de An sigue teniendo suelo.
+V | 11:rei-calcula | Rei mide la distancia hasta el andén.
+N | Es un buen trato. Por eso no me fío. Ella siempre mueve primero, y quien mueve primero ya ha contado con mi respuesta.
+V | viejo-escalon | El viejo asoma detrás de Rei. Mira a la Cartógrafa.
+G | Viejo | みち… | Michi… | Michi…
+N | «Camino», creo. Lo dice muy bajo, como si pidiera algo.
+V | taza-tiembla | En la mano de la Cartógrafa, la taza tintinea contra el plato.
+N | A ella sí le ha dicho algo.
+V | pasajeros-maletas | En el pasillo, los pasajeros hacen cola con sus maletas.
+G | Pasajera | もう 着いて いますか？ おりても いいですか？ | Mō tsuite imasu ka? Orite mo ii desu ka? | ¿Ya hemos llegado? ¿Se puede bajar?
+G | Pasajero | 到着！ やった！ おりて、おりて！ | Tōchaku! Yatta! Orite, orite! | ¡Llegada! ¡Por fin! ¡Bajen, bajen!
+V | columna-piedra | Una columna borrosa. Cuando una mujer acerca el pie al andén, la columna se vuelve de piedra.
+N | Estaba a medio hacer. Le ha bastado un pie.
+V | columna-piedra@50,75,1.9 | La mujer duda y retira el pie. La piedra vuelve a gotear.
+R | 到着 | tōchaku | llegada | shuppatsu | tōkyaku
+V | 11:rei-calcula@50,35,1.6 | Rei entrecierra los ojos.
+N | Ella no llega antes que nosotros. Dibuja una llegada y espera a que alguien la pise. Si no llega nadie, esto no es una estación. Es una mancha.
+D | おりないで！ | Orinaide! | ¡No bajen! | Lo gritas. Ayer les apagaste la estufa y hoy les prohíbes el suelo. Se quedan quietos por puro miedo a lo que venga después. | つぎの 駅です。 | Tsugi no eki desu. | Es la próxima estación. | Lo dices con la voz aburrida de un revisor. Cuarenta personas suspiran y vuelven a su asiento. Nadie discute con un hombre aburrido.
+V | revisora-brazos | La revisora entiende y cruza los brazos en la puerta.
+G | Revisora | おりないで ください！ つぎです、つぎ！ | Orinaide kudasai! Tsugi desu, tsugi! | ¡No bajen, por favor! ¡Es la próxima, la próxima!
+G | Viejo | おりないで。 | Orinaide. | No bajen.
+V | anden-destine | El andén se destiñe como una acuarela bajo la lluvia. El banco flota en el blanco.
+G | Cartógrafa | はやい。 せんせいは… いつも はやい。 | Hayai. Sensei wa… itsumo hayai. | Rápido. Usted… siempre fue rápido.
+V | cartografa-taza | No está enfadada. Bebe un sorbo.
+G | Cartógrafa | でも、びょうきです。 | Demo, byōki desu. | Pero está enfermo.
+R | 着く | tsuku | llegar | tsuki | tsukau
+V | cartografa-taza@50,30,2 | Los ojos de la Cartógrafa, que miden.
+G | Cartógrafa | びょうきの 人は… 歩いて、歩いて… ひとりで 着く。 私は いつも、もう 着いて います。 | Byōki no hito wa… aruite, aruite… hitori de tsuku. Watashi wa itsumo, mō tsuite imasu. | Un enfermo camina, camina… y llega él solo. Yo siempre he llegado ya.
+V | - | Blanco.
+N | No ha venido a cogerme. Ha venido a medirme.
+V | manga-roja | Rei se mira la manga. Un sello del antebrazo gotea tinta roja.
+G | Viejo | れい… びょうき？ | Rei… byōki? | Rei… ¿estás enfermo?
+V | mano-frente | Rei se toca la frente. El tren entra en un túnel de nieve.
+N | Quema.
+N | Es la primera cosa que ella sabe de mí antes que yo.
+
+# 59 | Un pueblo que no sale en el mapa | 寺 引く
+W | 寺 | tera | templo
+W | 引く | hiku | tirar, jalar
+W | 引いて | hiite | tira, jala
+W | この | kono | este, esta
+W | でも | demo | pero
+W | むら | mura | aldea
+W | あぶない | abunai | peligroso
+W | かくれて | kakurete | escóndete; escondido
+W | とまって | tomatte | quedarse a dormir
+V | mapa-hueco | El mapa abierto bajo la ventisca. En el centro, un hueco blanco. La tinta se aparta de él como el agua del aceite.
+N | Ha dibujado hasta los hormigueros. Aquí no hay nada.
+N | No es que lo haya olvidado. Es que lo rodea.
+V | ventisca | Rei camina inclinado contra la ventisca. El viejo lo sujeta por el cinturón.
+G | Viejo | れい、この 道は あぶない。 | Rei, kono michi wa abunai. | Rei, este camino es peligroso.
+N | Cuento pasos para no contar otras cosas. Tengo frío por fuera y fuego por dentro. Es incómodo no ponerse de acuerdo ni con uno mismo.
+V | puerta-roca | Una puerta de roca en la montaña. La piedra está hundida a la altura de los hombros.
+G | Rei | この とびら… うごきません。 | Kono tobira… ugokimasen. | Esta puerta… no se mueve.
+N | Son marcas de hombros. Muchos hombros. Sesenta años de soldados empujando.
+V | placa | Abajo, casi a ras de nieve, una placa del tamaño de un dedo con una palabra.
+N | Está donde solo la ve quien ya se ha caído. Yo me acabo de caer.
+G | Placa | 引く。 | Hiku. | Tirar.
+T | 引く
+V | rei-tira | Rei, de rodillas, engancha dos dedos en la ranura.
+G | Viejo | 引く…？ じゃあ、引いて。 | Hiku…? Jā, hiite. | ¿Tirar…? Pues tira.
+G | Rei | 引く。 | Hiku. | Tirar.
+R | 引く | hiku | tirar, jalar | iku | kiku
+V | puerta-suave | La puerta gira sin ruido hacia fuera. Sale aire tibio que huele a pan.
+N | No había cerradura. Solo había gente con prisa que no leía.
+V | aldea | Un valle redondo y escondido. Tejados con humo, huertos bajo cristal y un templo. La campana tiene el badajo envuelto en trapos.
+G | Viejo | むら… かくれて います。 寺も。 寺です。 | Mura… kakurete imasu. Tera mo. Tera desu. | Una aldea… Está escondida. Y un templo. Es un templo.
+T | 寺
+V | aldeanos | Cincuenta personas con azadas. Una mujer empuja a sus hijos detrás de una puerta.
+G | Aldeana | かくれて！ かくれて！ | Kakurete! Kakurete! | ¡Escóndanse! ¡Escóndanse!
+G | Rei | この むらは どこですか？ | Kono mura wa doko desu ka? | ¿Dónde está esta aldea?
+G | Aldeano | この むらは… ここです。 | Kono mura wa… koko desu. | Esta aldea… está aquí.
+N | No tiene nombre. Nadie puede preguntar por un sitio que no se llama de ninguna manera.
+R | 寺 | tera | templo | tara | kara
+V | abadesa | Una abadesa menuda, apoyada en un bastón más alto que ella.
+G | Abadesa | とびらを 引いて… 入って… じょうずですね。 | Tobira o hiite… haitte… jōzu desu ne. | Tiró de la puerta… y entró… Qué hábil.
+N | Doscientas personas guardan un secreto. Basta con que hable una. Llevan sesenta años y no ha hablado ninguna.
+N | Según todas mis cuentas, este sitio no puede existir.
+V | an-entre-gente | Entre los aldeanos, An. Momo se agarra a su abrigo.
+N | Por eso tardo tanto en ver la única cara que conozco. Tobi y Nagi no están con ella. Ellos ya tenían un tejado, aunque torcido.
+V | abadesa-bastan | El bastón de la abadesa señala a Rei, pero ella mira a An.
+G | Abadesa | あん。 この 人は… あぶない 人ですか？ | An. Kono hito wa… abunai hito desu ka? | An. Este hombre… ¿es peligroso?
+N | An no sabe mentir. Por una vez, me vendría bien que aprendiera.
+V | an-mira59 | An mira a Rei. No aparta los ojos.
+G | An | はい。 あぶない 人です。 | Hai. Abunai hito desu. | Sí. Es un hombre peligroso.
+V | azadas | Cincuenta azadas se levantan a la vez.
+G | Aldeano | とまっては だめ！ | Tomatte wa dame! | ¡Aquí no se queda a dormir!
+V | - | Nadie se mueve.
+V | an-paso | An da un paso y se queda entre las azadas y Rei.
+G | An | でも… でも、この 人は びょうきです。 | Demo… demo, kono hito wa byōki desu. | Pero… pero este hombre está enfermo.
+N | No ha dicho «es mi compañero». No ha dicho «yo respondo por él». Ha puesto en la mesa las dos cosas ciertas y ha dejado que pesen solas.
+V | abadesa@50,30,1.8 | La abadesa lo piensa.
+G | Abadesa | あぶない。 でも、びょうき… 寺に とまって ください。 | Abunai. Demo, byōki… tera ni tomatte kudasai. | Peligroso. Pero enfermo… Quédese a dormir en el templo.
+D | とまっても いいですか？ | Tomatte mo ii desu ka? | ¿Puedo quedarme? | Pides permiso cuando ya te lo han dado. An te mira raro. Nunca te había oído pedir algo sin un plan detrás. Tú tampoco. | いりません。 | Irimasen. | No hace falta. | Das media vuelta con mucha dignidad. Das cuatro pasos. Al quinto te recogen entre tres.
+V | templo-dentro | Dentro del templo, una estera y un cuenco de sopa. An lo deja lejos, donde Rei tenga que estirarse.
+G | Rei | あん… | An… | An…
+G | An | しずかに。 寺です。 | Shizuka ni. Tera desu. | Silencio. Esto es un templo.
+V | palma-an | La palma de An, rozada en carne viva. Queda una sombra negra que se está borrando sola.
+N | Se ha frotado hasta hacerse daño. Aquí la tinta no agarra. Alguien se aseguró de eso.
+V | muro-dibujo | En el muro del templo, un dibujo infantil a carbón: casas, árboles y caminos. Junto a cada camino, un número.
+G | Rei | これは だれの…？ | Kore wa dare no…? | ¿De quién es…?
+G | Abadesa | この むらの 人です。 むかしの 人です。 とびらを 引いて… さよなら。 | Kono mura no hito desu. Mukashi no hito desu. Tobira o hiite… sayonara. | De alguien de esta aldea. Hace mucho tiempo. Tiró de la puerta… y adiós.
+R | 引いて | hiite | tira, jala | kiite | niite
+V | muro-dibujo@60,40,2 | Los números junto a los caminos: son pasos.
+N | Conozco a alguien que contaba pasos. Se me escapa quién.
+N | La fiebre se ha sentado justo delante del nombre.
+
+# 60 | El médico y la mentira útil | 薬局 病院
+W | 薬局 | yakkyoku | farmacia
+W | 病院 | byōin | hospital
+W | いしゃ | isha | médico
+W | 飲んで | nonde | bebe, tómatelo
+W | なおります | naorimasu | se curará
+W | にがい | nigai | amargo
+W | ねつ | netsu | fiebre
+W | せき | seki | tos
+W | いって | itte | di; decir
+V | gota-roja | Un hombre de bata remendada echa una gota de tinta roja en una botella de agua, la agita y le pega una etiqueta.
+N | El médico de la aldea está haciendo medicina.
+N | Agua, una gota de color y buena letra. Es el primer mentiroso profesional que me cae bien.
+V | dos-letreros | Una sola habitación con dos puertas. Encima de cada una, un letrero.
+G | Rei | 薬局ですか？ 病院ですか？ いしゃは どこですか？ | Yakkyoku desu ka? Byōin desu ka? Isha wa doko desu ka? | ¿Es la farmacia? ¿Es el hospital? ¿Dónde está el médico?
+G | Médico | 薬局は ここです。 病院も ここです。 いしゃも ここです。 | Yakkyoku wa koko desu. Byōin mo koko desu. Isha mo koko desu. | La farmacia está aquí. El hospital también está aquí. Y el médico también.
+T | 薬局 病院
+V | campesina-tos | Una campesina entra doblada por la tos.
+G | Médico | せきですね。 薬局の くすりです。 飲んで ください。 | Seki desu ne. Yakkyoku no kusuri desu. Nonde kudasai. | Tos, ¿verdad? Es medicina de la farmacia. Tómesela.
+V | campesina-bebe | La campesina bebe y arruga la cara entera.
+G | Campesina | にがい！ にがい！ | Nigai! Nigai! | ¡Qué amarga! ¡Qué amarga!
+G | Médico | なおります。 | Naorimasu. | Se curará.
+N | Es agua. Le sabe amarga porque lo que cura siempre le ha sabido amargo.
+V | campesina-recta | La campesina sale derecha, cargando un saco de nabos.
+N | Ya no tose. Vuelvo a mirar la botella. Agua.
+R | 薬局 | yakkyoku | farmacia | yakusoku | kyoku
+V | consulta | El médico apoya dos dedos en la frente de Rei y los retira como si quemara.
+G | Médico | ねつですね。 せきは？ | Netsu desu ne. Seki wa? | Tiene fiebre. ¿Y tos?
+G | Rei | せきも。 すこし。 | Seki mo. Sukoshi. | También tos. Un poco.
+V | brazo-corrido | La manga de Rei, levantada. Los sellos del antebrazo se han corrido como letras mojadas.
+G | Médico | これは… ことばの びょうきです。 | Kore wa… kotoba no byōki desu. | Esto es… una enfermedad de palabras.
+N | Pagué todas mis letras para volver a nacer y las he ido recuperando por la fuerza. Mi cuerpo no las reconoce. Las está echando.
+R | 病院 | byōin | hospital | biyōin | byōki
+V | vaso-rojo | El médico le tiende un vaso de agua roja.
+G | Médico | 飲んで。 なおります。 | Nonde. Naorimasu. | Bébaselo. Se curará.
+G | Rei | うそです。 | Uso desu. | Es mentira.
+V | medico-triste | El médico no se ofende. Se bebe él el vaso.
+G | Médico | はい。 うそです。 でも、みんな なおります。 | Hai. Uso desu. Demo, minna naorimasu. | Sí. Es mentira. Pero todos se curan.
+N | La medicina falsa cura a quien se fía. Conmigo no tiene nada que hacer.
+V | sello-medico | El médico se sube la manga. Un solo sello, gris, casi ceniza.
+G | Médico | くすり。 ひとつだけ。 | Kusuri. Hitotsu dake. | «Medicina». Solo queda una.
+N | Mentir con una palabra de poder la gasta. Lleva cuarenta años mintiendo con la misma, y le queda un uso. Uno de verdad.
+G | Médico | あした、病院で 飲んで ください。 | Ashita, byōin de nonde kudasai. | Mañana, en el hospital, tómesela.
+V | an-tras-puerta | Al otro lado de la puerta de papel, la sombra de An. No se decide a llamar.
+V | 11:rei-calcula | Rei mira la sombra.
+N | Si An sabe que me muero, se quedará por lástima. La lástima es una deuda que no controlo.
+N | Hasta mañana. Solo hace falta que no lo sepa hasta mañana.
+V | rei-susurra-medico | Rei se inclina hacia el médico y baja la voz.
+G | Rei | 「だいじょうぶ」と いって ください。 | «Daijōbu» to itte kudasai. | Dígale que estoy bien.
+G | Médico | いっては だめ。 | Itte wa dame. | Eso no se puede decir.
+D | いって ください。 おねがい。 | Itte kudasai. Onegai. | Dígalo. Se lo pido. | Un favor pequeño, entre mentirosos. El médico mira la sombra de la puerta mucho rato. Luego se baja la manga. | おかねは？ いくらですか？ | Okane wa? Ikura desu ka? | ¿Y dinero? ¿Cuánto es? | El médico te mira como a un paciente que está peor de lo que pensaba. No quiere dinero. Quiere que te calles y descanses, así que cede.
+V | medico-an | El médico abre la puerta. An tiene las manos apretadas.
+G | An | ねつは？ いしゃの ことばで いって ください。 | Netsu wa? Isha no kotoba de itte kudasai. | ¿Y la fiebre? Dígamelo con palabras de médico.
+G | Médico | だいじょうぶ。 くすりで… なおります。 | Daijōbu. Kusuri de… naorimasu. | Está bien. Con medicina… se curará.
+V | ceniza-suelo | Un hilo de ceniza le cae de la manga al médico.
+V | - | La ceniza toca el suelo.
+N | An le ha pedido palabras de médico. Él le ha dado la suya. La última.
+V | medico-brazo | El antebrazo del médico, liso. Se lo mira como quien ha perdido un anillo.
+G | Médico | くすりが… ありません。 | Kusuri ga… arimasen. | Medicina… ya no hay.
+N | Llevaba cuarenta años guardándola para un enfermo de verdad. La he gastado en que no se note que lo soy.
+R | 飲んで | nonde | bebe, tómatelo | tonde | yonde
+V | an-mira-suelo | An mira la ceniza, el brazo del médico y, al final, a Rei.
+G | An | …にがい うそですね。 | …Nigai uso desu ne. | …Qué mentira tan amarga.
+V | rei-de-pie | Rei abre la boca para contestar. La habitación está torcida.
+G | Rei | ねつだけ… せきだけ… | Netsu dake… seki dake… | Solo fiebre… solo tos…
+V | suelo-sube | El suelo de madera sube hacia la cámara.
+N | He visto caer a mucha gente. Nunca me había fijado en lo despacio que se cae.
+
+# 61 | Rei enferma | 雨
+W | 雨 | ame | lluvia
+W | かさ | kasa | paraguas
+W | 名前 | namae | nombre
+W | あつい | atsui | quema; hace calor
+W | あたま | atama | cabeza
+W | ねて | nete | duerme
+W | いわないで | iwanaide | no lo digas
+W | きこえません | kikoemasen | no oigo; no se oye
+V | gotera | Techo de madera visto desde el suelo. Una gota cuelga de una viga, justo encima de la cámara.
+N | Cae una gota.
+N | Sé cómo se llama eso. Ayer lo sabía.
+V | viejo-paraguas | El viejo, sentado junto a la estera, sostiene un paraguas abierto dentro de la habitación.
+G | Viejo | 雨です。 かさ。 これは かさ。 ね？ かさ。 | Ame desu. Kasa. Kore wa kasa. Ne? Kasa. | Es lluvia. Paraguas. Esto es un paraguas. ¿Ves? Paraguas.
+N | Un paraguas dentro de una casa. No consigo decidir si es la fiebre.
+T | 雨
+V | brazo-rio | El brazo de Rei. La tinta roja se le escapa en hilos hacia la muñeca y gotea en un cubo.
+N | Se van en orden, de la última a la primera. Medicina. Templo. Estación. Nieve.
+N | Cada una hace un ruido distinto al caer en el cubo.
+R | 雨 | ame | lluvia | umi | ima
+V | an-pano | An le pone un paño mojado en la frente. El paño humea.
+G | An | あつい… あたまが あつい… | Atsui… atama ga atsui… | Quema… Le arde la cabeza…
+G | An | ねて。 ねて ください。 | Nete. Nete kudasai. | Duerme. Duérmete, por favor.
+V | muneca | Rei le agarra la muñeca.
+G | Rei | 名前… いわないで。 | Namae… iwanaide. | Mi nombre… no lo digas.
+G | An | 名前？ | Namae? | ¿Tu nombre?
+G | Rei | いわないで… いわないで… | Iwanaide… iwanaide… | No lo digas… no lo digas…
+N | Si alguien lo dice en voz alta, lo oirá el mapa. Doscientas personas, sesenta años de silencio. Y yo.
+N | Sobre todo yo. Conviene ser sincero con cuarenta de fiebre.
+V | papeles-flechas | Alrededor de la estera, papeles llenos de flechas que se ramifican.
+N | Lo dejé todo previsto. Qué hacer si muero. Qué hacer si no muero. Qué hacer si An se va, si se queda, si me vende.
+V | papeles-flechas@50,50,2.2 | La escritura se retuerce y se corre.
+N | Es mi letra. No entiendo nada.
+V | - | Una gota.
+V | nina-lluvia | Rei, de pie en un campo de lluvia. Una niña de espaldas camina contando con los dedos.
+G | Niña | いち… に… さん… 雨… | Ichi… ni… san… ame… | Uno… dos… tres… lluvia…
+G | Niña | せんせい、名前は？ | Sensei, namae wa? | Maestro, ¿y el nombre?
+N | Me pregunta el suyo. No lo sé. O lo supe, y lo vendí.
+V | nueve-paraguas | Nueve siluetas bajo la lluvia, cada una con un paraguas abierto. Falta sitio para una más.
+G | Silueta | 雨ですね。 せんせいの かさは？ | Ame desu ne. Sensei no kasa wa? | Llueve, ¿verdad? ¿Y su paraguas, maestro?
+V | 1:mina | La mina inmensa, las antorchas diminutas.
+G | Guardia | あたま！ あたま！ | Atama! Atama! | ¡La cabeza! ¡La cabeza!
+N | Alguien grita. Estoy en el barro. Son sonidos, y no significan nada.
+V | 10:viejo-joven | El noveno discípulo, joven, inclinado sobre él.
+G | Joven | せんせい、ねて ください。 | Sensei, nete kudasai. | Maestro, duerma.
+N | Aquella noche me dijo lo mismo, antes de clavarme el sello. Me acuerdo de que se lo agradecí.
+V | an-habla-muda | La cara de An muy cerca. Mueve la boca y no se oye.
+G | Rei | きこえません… 雨が… きこえません… | Kikoemasen… ame ga… kikoemasen… | No oigo… la lluvia… no oigo…
+G | An | 私の 声… きこえませんか？ | Watashi no koe… kikoemasen ka? | Mi voz… ¿no la oyes?
+R | 名前 | namae | nombre | nakama | nagame
+V | mano-aire | La mano de Rei busca algo en el aire. La de An está a un palmo.
+D | たすけて。 | Tasukete. | Ayúdame. | Lo dices. No se lo habías dicho a nadie en dos vidas. An se queda muy quieta, como si se le hubiera posado un pájaro encima. | だいじょうぶ。 | Daijōbu. | Estoy bien. | Lo dices con la mano temblando en el aire. «Mentira», contesta An, sin enfadarse. Te coge la mano y no la suelta.
+V | sombras-papel | Tras la pared de papel, sombras que discuten: el médico, la abadesa, el viejo.
+G | Médico | あつい。 あたまが… だめです。 | Atsui. Atama ga… dame desu. | Está ardiendo. La cabeza… No hay nada que hacer.
+G | Sombra | ねて… きこえません。 もう、きこえません。 | Nete… kikoemasen. Mō, kikoemasen. | Duerme… No oye. Ya no oye.
+V | cubo-rojo | El cubo, casi lleno de tinta roja. Cae una gota más.
+N | Dos sellos. El primero que aprendí y el segundo.
+N | Ahora uno.
+R | いわないで | iwanaide | no lo digas | minaide | iranaide
+V | gotera@50,30,2 | La gota de la viga se suelta y se queda parada en el aire.
+N | Siempre pensé que me mataría un error de cálculo. No una gotera.
+V | an-boca | La boca de An forma una palabra corta. Tiene los ojos rojos.
+G | An | れい！ れい！ | Rei! Rei! | ¡Rei! ¡Rei!
+V | 1:ojo | Un ojo gris, a medio cerrar.
+N | Oigo un sonido. Es corto. Lo repite.
+N | No significa nada.
+V | - | Negro.
+N | Qué lástima. Lo dice como si fuera de alguien.
+
+# 62 | An decide por él | 非常口 押す
+W | 非常口 | hijōguchi | salida de emergencia
+W | 押す | osu | empujar
+W | 押して | oshite | empuja
+W | 私が | watashi ga | yo (la que lo hace)
+W | きめます | kimemasu | decido
+W | いいます | iimasu | digo
+W | はやく | hayaku | deprisa
+W | にげて | nigete | huye
+V | an-oido-pecho | An tiene la oreja apoyada en el pecho de Rei. Fuera llueve.
+N | (An) Una hora antes de que él dejara de oír, su corazón ya se estaba equivocando.
+N | (An) Late. Luego tarda. Luego se acuerda.
+V | cuenco-pincel | El médico enseña un cuenco vacío y un pincel.
+G | Médico | くすりは ありません。 でも… 名前が くすりです。 | Kusuri wa arimasen. Demo… namae ga kusuri desu. | Medicina no hay. Pero… el nombre es la medicina.
+N | (An) Queda una cura, la más vieja: llamar al enfermo por su nombre verdadero, para que el cuerpo recuerde de quién es.
+V | rei-labios | Los labios de Rei, secos, no se mueven.
+N | (An) Tiene que dar permiso él. Y él no puede ni abrir la boca.
+V | viejo-niega62 | El viejo cierra el paraguas. Niega con la cabeza.
+G | Viejo | いわないで。 ちずが 来る。 | Iwanaide. Chizu ga kuru. | No lo digas. Vendrá el mapa.
+G | An | だれが いいますか？ れいは… きこえません。 | Dare ga iimasu ka? Rei wa… kikoemasen. | ¿Y quién lo dice? Rei… ya no oye.
+N | (An) Rei me pidió lo mismo que el viejo. Es lo último que me ha pedido.
+V | campana-trapos | La campana del templo, con el badajo envuelto en trapos. La abadesa la mira.
+G | Abadesa | ここは みんなの むらです。 だれが きめますか？ | Koko wa minna no mura desu. Dare ga kimemasu ka? | Esta aldea es de todos. ¿Quién decide?
+N | (An) Él decidiría solo y me lo contaría después. Yo no quiero parecerme.
+V | an-puertas | An corre bajo la lluvia de puerta en puerta.
+G | An | 名前を いっても いいですか？ | Namae o itte mo ii desu ka? | ¿Puedo decir su nombre?
+G | Aldeano | だめです。 | Dame desu. | No.
+G | Aldeana | いいです。 はやく！ | Ii desu. Hayaku! | Sí. ¡Deprisa!
+V | an-puertas@30,50,1.8 | Otra puerta. Y otra.
+N | (An) La mitad dice que sí. La mitad dice que no. Los que dicen que no me dan una manta.
+N | (An) Rei diría que un empate es un permiso. Yo creo que un empate significa que nadie va a cargar con esto por mí.
+V | an-plaza-lluvia | An, sola en la plaza, empapada.
+G | An | 私が… 私が きめます。 | Watashi ga… watashi ga kimemasu. | Yo… Decido yo.
+D | 私が いいます。 | Watashi ga iimasu. | Lo digo yo. | Se lo dices a la abadesa a la cara, para que después nadie tenga que buscar culpables. Ella asiente. No te perdona: toma nota. | にげて ください。 | Nigete kudasai. | Huyan, por favor. | Primero avisas, casa por casa. Pierdes unos minutos que él no tiene. Rei no los habría gastado. Por eso los gastas.
+V | 61:an-boca | La boca de An forma una palabra corta. Tiene los ojos rojos.
+N | (An) No es mío. No me lo ha prestado. Me pidió que no.
+G | An | いいます。 | Iimasu. | Lo digo.
+G | An | れい！ れい！ | Rei! Rei! | ¡Rei! ¡Rei!
+R | いいます | iimasu | digo | imasu | iimasen
+V | tinta-regresa | La tinta sube del cubo en hilos rojos y vuelve al brazo de Rei. Los sellos se encienden uno detrás de otro.
+N | (An) No he dudado. Eso no se lo pienso contar.
+V | mapa-lejos | Lejos, sobre un mapa inmenso, un punto rojo se enciende en mitad del hueco blanco. Una pluma cae al suelo.
+G | Cartógrafa | …ここ。 | …Koko. | …Aquí.
+V | campana-suena | La abadesa arranca los trapos. La campana suena por primera vez en sesenta años.
+G | Abadesa | にげて！ みんな、にげて！ | Nigete! Minna, nigete! | ¡Huyan! ¡Huyan todos!
+N | (An) Es una campana preciosa. La he estrenado yo.
+V | fondo-hospital | Al fondo del hospital, una puerta verde con tres letras y una figura que corre.
+G | Médico | 非常口！ 非常口は ここです！ はやく！ | Hijōguchi! Hijōguchi wa koko desu! Hayaku! | ¡La salida de emergencia! ¡La salida de emergencia está aquí! ¡Deprisa!
+T | 非常口
+V | fondo-hospital@50,30,2 | El letrero verde parpadea en la oscuridad del pasillo.
+R | 非常口 | hijōguchi | salida de emergencia | iriguchi | hijōshiki
+V | an-tira | An, con Rei a la espalda, tira de la puerta con todas sus fuerzas.
+G | An | 引いて… 引いて… 非常口が うごきません！ | Hiite… hiite… hijōguchi ga ugokimasen! | Tiro… y tiro… ¡La salida de emergencia no se mueve!
+G | Momo | あん、これは「押す」！ 押す！ | An, kore wa «osu»! Osu! | An, aquí pone «empujar». ¡Empujar!
+T | 押す
+V | puerta-verde | La puerta se abre de golpe al frío. Fuera hay un carro de heno.
+G | An | 押す！ もも、押して！ 押して！ | Osu! Momo, oshite! Oshite! | ¡Empujar! ¡Momo, empuja! ¡Empuja!
+V | carro-ladera | El carro baja la ladera con Rei tumbado en el heno. Haru, el viejo, An y Momo empujan.
+G | Haru | 押して！ はやく！ はやく！ | Oshite! Hayaku! Hayaku! | ¡Empujen! ¡Deprisa! ¡Deprisa!
+R | 押す | osu | empujar | uso | otsu
+V | cartografa-umbral | A lo lejos, la Cartógrafa ante la puerta de roca abierta. La punta de su bota está a un dedo del umbral.
+N | (An) Miro atrás. Ha llegado. Solo tiene que dar un paso.
+N | (An) No lo da.
+V | cartografa-umbral@50,25,2.2 | La cara de la Cartógrafa bajo la lluvia.
+N | (An) No mira las casas como quien caza. Las mira como yo miré la luna la primera vez.
+V | - | La lluvia se va parando.
+V | rei-heno | Amanece. Rei abre los ojos en el heno.
+G | Rei | …だれが？ | …Dare ga? | …¿Quién ha sido?
+G | An | 私が。 | Watashi ga. | Yo.
+G | Rei | …どうして？ | …Dōshite? | …¿Por qué?
+G | An | いきて います。 | Ikite imasu. | Estás vivo.
+V | an-rei-heno | An y Rei no se miran. Entre los dos, la mano de Rei sobre el heno, con los sellos rojos otra vez.
+N | (An) No me ha dado las gracias. Yo no le he pedido perdón. Me parece que está empatado.
+V | camino-bultos | En el camino, detrás del carro, doscientas personas con mantas, gallinas y ollas a la espalda.
+G | Abadesa | あん。 つぎは… だれが きめますか？ | An. Tsugi wa… dare ga kimemasu ka? | An. Y ahora… ¿quién decide?
+N | (An) Doscientas personas sin casa.
+N | (An) Eso también lo he decidido yo.
+
+# 63 | Izquierda o derecha | 右 左
+W | 右 | migi | derecha
+W | 左 | hidari | izquierda
+W | まっすぐ | massugu | recto
+W | まがって | magatte | gira
+W | かど | kado | esquina
+W | コイン | koin | moneda
+W | えらんで | erande | elige
+W | しんじて | shinjite | créeme, confía
+V | mil-esquinas | Una ciudad en ruinas vista desde arriba: miles de calles estrechas que se cruzan. En una, un carro diminuto.
+N | La ciudad de las mil esquinas. Haru se llevó a la gente de la aldea por el valle. Nosotros hacemos de cebo.
+V | muro-tinta | Al fondo de la calle, un muro de tinta fresca con una brújula sin aguja.
+N | Tercera esquina. Tercera vez que ella ya está.
+G | An | かどです。 右？ 左？ | Kado desu. Migi? Hidari? | Una esquina. ¿Derecha? ¿Izquierda?
+T | 右 左
+V | rei-carro | Rei, envuelto en mantas dentro del carro, con la cara hundida.
+N | No puedo andar. Lo único que me funciona es la cabeza, y es justo lo que ella lee.
+G | Rei | つぎの かどを 左に まがって ください。 | Tsugi no kado o hidari ni magatte kudasai. | En la próxima esquina, gira a la izquierda, por favor.
+V | muro-tinta@50,50,1.7 | Otro muro de tinta. Todavía gotea.
+N | Elegí la izquierda porque ella esperaría la derecha. Estaba en la izquierda.
+G | Rei | 右に まがって ください。 | Migi ni magatte kudasai. | Gira a la derecha, por favor.
+V | muro-puerta | Otro muro. En este ha dibujado una puerta, por burla.
+N | Elegí la derecha porque ella sabría que yo sabía. Estaba en la derecha.
+N | El método se lo enseñé yo: llegar un pensamiento más lejos que el otro. Siempre fue buena alumna.
+R | 右 | migi | derecha | mizu | miki
+V | an-empuja | An empuja el carro, sin aliento.
+G | An | まっすぐは？ | Massugu wa? | ¿Y recto?
+G | Rei | まっすぐは だめ。 | Massugu wa dame. | Recto, no.
+G | An | どうして？ | Dōshite? | ¿Por qué?
+N | Porque recto es lo que elegiría An, y a An ya la ha estudiado. No se lo digo. Debería.
+V | an-empuja@60,60,2 | Las manos de An en la vara del carro, llenas de ampollas.
+G | Rei | あんの 手… | An no te… | Tus manos…
+G | An | まえを 見て。 | Mae o mite. | Mira hacia delante.
+V | an-bolsillo | An saca una moneda vieja del bolsillo.
+G | An | コイン。 これで えらんで ください。 | Koin. Kore de erande kudasai. | Una moneda. Elige con esto, por favor.
+N | Es una de las cuatro que le di en el mercado. La ha guardado.
+G | Rei | コイン？ いいえ。 | Koin? Iie. | ¿Una moneda? No.
+N | Dejar una decisión al azar es cosa de quien no sabe decidir.
+N | También es lo único que ella no puede leer. An lo ha visto antes que yo.
+V | moneda-aire | La moneda gira en el aire, entre las casas rotas.
+G | Viejo | コインは… 右！ | Koin wa… migi! | La moneda dice… ¡derecha!
+G | An | つぎの かど！ 右に まがって！ | Tsugi no kado! Migi ni magatte! | ¡La próxima esquina! ¡Gira a la derecha!
+R | 左 | hidari | izquierda | higashi | hikari
+V | muro-hora | Un muro de tinta. Lleva escrita la hora a la que llegarían.
+N | Estaba.
+V | 11:rei-calcula | Rei mira la moneda en la mano de An.
+N | La moneda no quería ir a ningún sitio. Pero yo la he visto caer, y al instante he querido la derecha. El papel no lee la moneda. Me lee a mí.
+N | Mientras yo sepa adónde vamos, lo sabrá ella. El agujero del plan soy yo.
+V | panuelo | An se quita el pañuelo del cuello y lo sostiene delante de los ojos de Rei.
+G | An | 見ないで。 しんじて。 | Minaide. Shinjite. | No mires. Confía en mí.
+V | 12:rei-frio | Rei no se mueve.
+N | En el torneo, la que confió fue ella. Los dos nos acordamos de cómo terminó.
+D | …しんじても いいですか？ | …Shinjite mo ii desu ka? | …¿Puedo confiar? | An se lo piensa. Se lo piensa de verdad, y tú lo ves. «No lo sé», contesta. Es la mejor garantía que te han dado nunca. | えらんで ください。 | Erande kudasai. | Elige tú. | Cierras los ojos antes de que llegue el pañuelo. An aprieta el nudo más de lo necesario.
+V | - | Negro.
+N | El carro se mueve. No sé hacia dónde.
+G | An | まっすぐ。 まっすぐ。 | Massugu. Massugu. | Recto. Recto.
+G | An | かど… まがって！ | Kado… magatte! | Una esquina… ¡gira!
+N | No dice hacia qué lado. Lo hace a propósito. Bien.
+V | pluma-parada | La Cartógrafa ante su mapa. El punto rojo salta de calle en calle como una pulga. La pluma no sabe dónde bajar.
+G | Cartógrafa | 右… 左… まっすぐ…？ | Migi… hidari… massugu…? | Derecha… izquierda… ¿recto…?
+G | Cartógrafa | …どこ？ | …Doko? | …¿Dónde?
+V | rei-vendado | Rei, con los ojos vendados, en el carro. La cabeza ladeada, escuchando las ruedas.
+N | Cuento los giros sin querer. Nueve. Diez. Si los cuento, los sé.
+N | Dejo de contar. Me cuesta más que la fiebre.
+R | まがって | magatte | gira | sagatte | matte
+V | campo-abierto | El pañuelo cae. Un campo abierto, amarillo de sol. Las ruinas quedan atrás.
+G | An | もう いいですよ。 見て。 | Mō ii desu yo. Mite. | Ya está. Mira.
+V | mano-vacia | Rei le abre la mano a An. Está vacía.
+G | Rei | コインは？ | Koin wa? | ¿Y la moneda?
+G | An | ありません。 私が えらんで… 私が まがって… | Arimasen. Watashi ga erande… watashi ga magatte… | No la tengo. Yo elegía… y yo giraba…
+N | La perdió en la segunda esquina. Las otras catorce las ha elegido ella, una a una, sin consultárselo a nadie.
+N | La mejor lectora de mi escuela no sabe leer a An. Me tranquilizaría si yo supiera.
+V | an-dobla-panuelo | An dobla el pañuelo sin mirarlo.
+G | Rei | しんじて… | Shinjite… | Confiar…
+G | An | 私は だめ。 コインを しんじて ください。 | Watashi wa dame. Koin o shinjite kudasai. | En mí, no. Confía en la moneda.
+V | huellas-tres | Detrás del carro, tres pares de huellas. Uno se separa de los otros y vuelve hacia las ruinas.
+G | An | せんせいは…？ | Sensei wa…? | ¿Y el maestro…?
+N | Iba con nosotros. Yo llevaba los ojos vendados. An, no, y tampoco lo ha visto irse.
+
+# 64 | El que persigue también huye | 走る
+W | 走る | hashiru | correr
+W | 走って | hashitte | corre; corriendo
+W | 家 | ie | casa
+W | かえりたい | kaeritai | quiero volver a casa
+W | ずっと | zutto | todo el tiempo, sin parar
+W | かいて | kaite | dibuja; dibujar (escribir suena igual)
+W | おぼえて | oboete | recordar: おぼえて いますか es «¿se acuerda?»
+W | わすれました | wasuremashita | lo olvidé
+V | huellas-rectas | Las huellas del viejo cruzan un llano nevado al anochecer. Son largas y rectas.
+G | An | せんせいが… 走って います。 | Sensei ga… hashitte imasu. | El maestro… va corriendo.
+N | Un cojo que corre. An no parece sorprendida. Lo apunto.
+T | 走る
+V | an-rei-corren | An y Rei cruzan el llano. Rei va detrás, sujetándose el costado.
+G | An | 走る？ だいじょうぶ？ | Hashiru? Daijōbu? | ¿Corremos? ¿Podrás?
+G | Rei | 走る。 | Hashiru. | Corremos.
+V | fuego-dos-viejos | En mitad del llano, una hoguera pequeña. El viejo y la Cartógrafa, sentados frente a frente, se calientan las manos.
+N | Esperaba encontrar una traición. Encuentro a dos ancianos con frío.
+N | Puede que sean la misma cosa.
+R | 走る | hashiru | correr | hajiru | hakaru
+V | tras-roca | An y Rei, tendidos detrás de una roca.
+G | Viejo | みち。 | Michi. | Michi.
+N | «Camino», otra vez. Tampoco ahora señala ninguno.
+G | Cartógrafa | ずっと 走って… ずっと かいて… | Zutto hashitte… zutto kaite… | Siempre corriendo… siempre dibujando…
+V | manos-tinta | Las manos de la Cartógrafa junto al fuego. La tinta le llega a los codos.
+G | Cartógrafa | 私は… 家が ありません。 | Watashi wa… ie ga arimasen. | Yo… no tengo casa.
+G | Viejo | かえりたい？ | Kaeritai? | ¿Quieres volver?
+G | Cartógrafa | …かえりたい。 | …Kaeritai. | …Quiero volver.
+V | tras-roca@70,40,1.8 | An mira a Rei. Espera.
+N | Espera que diga algo humano. Yo estaba contando armas. Hay una tetera.
+V | 11:rei-calcula | Rei, tras la roca.
+N | Persigue a un hombre por las nueve cumbres y en todo el mapa solo evita un punto. No me está buscando. Está huyendo, y yo soy la excusa.
+N | Con las excusas se puede negociar.
+V | rei-al-fuego | Rei sale a la luz de la hoguera con las manos vacías.
+G | Rei | 家に かえりたいですか？ | Ie ni kaeritai desu ka? | ¿Quiere volver a su casa?
+V | fuego-negro | El fuego se vuelve negro. La Cartógrafa se pone en pie.
+G | Cartógrafa | おぼえて いますか？ せんせい、おぼえて いますか？ | Oboete imasu ka? Sensei, oboete imasu ka? | ¿Se acuerda? Maestro, ¿se acuerda?
+V | 12:rei-frio | Rei no contesta.
+N | No sé de qué tengo que acordarme. Y ella acaba de verlo.
+V | nina-dibuja | Recuerdo: una niña dibuja su aldea en el suelo. Detrás, un hombre con capa de maestro.
+G | Maestro | かいて。 家を かいて。 | Kaite. Ie o kaite. | Dibuja. Dibuja tu casa.
+N | Lo cuenta con la punta del pie, sobre la nieve. Una casa. Un camino. Al lado del camino, los pasos.
+N | Después dibuja lanzas. Muchas. Siguiendo el camino.
+V | nina-borra | Recuerdo: de noche, la niña frota el dibujo con las dos manos hasta agujerear el papel. Fuera pasan antorchas.
+N | El maestro no quería un dibujo. Quería un mapa para su ejército. Ella lo borró la noche antes. Los soldados no encontraron nada.
+N | Ella tampoco, nunca más.
+R | 家 | ie | casa | iie | ue
+V | 56:recibo | El recibo amarillento, con la cifra repetida por las dos caras.
+N | Lo saco del bolsillo. Mi letra. Mi fecha. Cien yenes por cabeza, y muchas cabezas.
+N | Ya sé qué vendí en aquel puente. Con ese recuerdo pagué el paso del ejército. Me pareció barato.
+D | わすれました。 | Wasuremashita. | Lo olvidé. | Es la primera verdad entera que le dices a uno de los nueve. Suena exactamente igual que una mentira. | おしえて ください。 | Oshiete kudasai. | Cuéntemelo, por favor. | Lo pides de verdad. Ella suelta una risa seca: el hombre que lo hizo quiere que se lo explique la niña a la que se lo hizo.
+V | cartografa-grito | La Cartógrafa grita. Las estrellas se corren como tinta mojada.
+G | Cartógrafa | わすれました？ わすれました！？ | Wasuremashita? Wasuremashita!? | ¿Lo olvidó? ¿¡Lo olvidó!?
+N | Un hombre que lleva dos vidas mintiendo dice la verdad una noche. Nadie está obligado a notarlo.
+V | ola-tinta | El suelo se levanta en una ola negra.
+G | Viejo | 走って！ れい、走って！ | Hashitte! Rei, hashitte! | ¡Corre! ¡Rei, corre!
+R | 走って | hashitte | corre | haratte | shitte
+V | - | Pasos en la nieve.
+V | viejo-frente-ola | El viejo se queda quieto ante la ola. La ola se parte en dos y no lo toca.
+G | Viejo | みち。 家は… おぼえて います。 | Michi. Ie wa… oboete imasu. | Michi. Tu casa… yo sí me acuerdo.
+V | corre-hacia-atras | La Cartógrafa corre sola por el llano, de espaldas a todos, con la sombrilla rota.
+G | Cartógrafa | 走る… ずっと 走る… | Hashiru… zutto hashiru… | Correr… correr siempre…
+N | Miro atrás una vez. Ella también corre. Hacia el otro lado.
+V | sombrilla-dentro | An recoge un trozo de la sombrilla. Por dentro, la tela está llena de números diminutos.
+N | Son pasos. Los mismos que en el muro del templo.
+V | caminos-doblados | Amanece. Todos los caminos del llano se curvan hacia un mismo punto: una escalera que baja.
+G | An | 道が… ぜんぶ、ここ。 | Michi ga… zenbu, koko. | Los caminos… Todos acaban aquí.
+N | Se acabó medirme. Ha doblado el mundo para que solo quede una puerta.
+
+# 65 | La estación vacía | 地下鉄 出口 開 閉
+W | 地下鉄 | chikatetsu | metro
+W | 出口 | deguchi | salida
+W | ドア | doa | puerta
+W | あきます | akimasu | se abre
+W | しまります | shimarimasu | se cierra
+W | のりかえ | norikae | transbordo
+W | おなじ | onaji | igual, el mismo
+W | いません | imasen | no hay nadie; no está
+V | escalera-abajo | Una escalera infinita bajo el llano, con una lámpara cada cien peldaños.
+N | Todos los caminos del mundo acaban en esta escalera. Bajar es la única dirección que queda.
+V | anden-azulejos | Un andén larguísimo de azulejos blancos. Relojes sin agujas. Ni un alma.
+G | An | だれも いません。 | Dare mo imasen. | No hay nadie.
+G | Viejo | 地下鉄です。 地下鉄の 駅… | Chikatetsu desu. Chikatetsu no eki… | Es el metro. Una estación de metro…
+T | 地下鉄
+V | cartel-salida | Un cartel amarillo cuelga del techo, con dos letras y una flecha hacia arriba.
+G | Viejo | 出口は うえです。 | Deguchi wa ue desu. | La salida está arriba.
+T | 出口
+V | misma-estacion | Los tres salen de una escalera, jadeando, a un andén de azulejos blancos con relojes sin agujas.
+G | An | おなじ… おなじ 駅です！ 出口は？ 出口は どこ？ | Onaji… onaji eki desu! Deguchi wa? Deguchi wa doko? | Es la misma… ¡es la misma estación! ¿Y la salida? ¿Dónde está la salida?
+N | Subimos cuatro veces. Llegamos cuatro veces abajo.
+R | 出口 | deguchi | salida | iriguchi | heguchi
+V | metro-vacio | Un metro sin conductor se detiene. Dentro no hay nadie.
+G | Altavoz | ドアが あきます。 | Doa ga akimasu. | Se abren las puertas.
+G | An | だれも いません。 地下鉄に 乗っても… いい？ | Dare mo imasen. Chikatetsu ni notte mo… ii? | No hay nadie. ¿Podemos subir… al metro?
+R | 地下鉄 | chikatetsu | metro | chikamichi | chitetsu
+V | botones | Junto a la puerta, dos botones con una letra cada uno. Uno es una puerta con sitio para pasar. El otro, una puerta tachada.
+N | Uno abre y otro cierra. An ya está dentro, y apoya el codo sin mirar.
+T | 開 閉
+V | codo-boton | El codo de An sobre uno de los botones, que se enciende.
+N | Leo tarde. Medio segundo.
+R | 閉 | shimaru | cerrar | hiraku | tomaru
+V | puerta-entre | Las puertas se cierran entre An y Rei. Las dos manos quedan en el cristal, una a cada lado.
+G | Altavoz | ドアが しまります。 | Doa ga shimarimasu. | Se cierran las puertas.
+G | An | れい！ | Rei! | ¡Rei!
+V | tunel-luces | Las luces del tren se hacen pequeñas en el túnel.
+G | Altavoz | のりかえは… ありません。 | Norikae wa… arimasen. | No hay… transbordo.
+V | 11:rei-calcula | Rei, solo en el andén. El viejo se ha quedado dormido en un banco.
+N | No puedo avisarla. Solo puedo adivinar adónde irá. An buscará el sitio donde nos perdimos: volverá aquí.
+N | Pero An sabe que yo no espero. Así que irá a donde crea que voy yo. Cojo el siguiente.
+V | dos-metros | Dos metros se cruzan en el túnel en sentidos contrarios. En uno, An. En el otro, Rei. Se ven un instante.
+G | An | れい！ どこへ！？ | Rei! Doko e!? | ¡Rei! ¿¡Adónde vas!?
+N | Yo iba a su estación. Ella venía a la mía.
+V | dos-metros@50,50,1.6 | Otra vez. Los dos trenes, los dos cristales, las dos caras.
+G | Altavoz | おなじ 駅です。 のりかえ… のりかえ… | Onaji eki desu. Norikae… norikae… | Es la misma estación. Transbordo… transbordo…
+N | Y otra vez. Los dos pensamos muy bien. Ese es el problema.
+V | banco-rei65 | Rei, sentado en el andén vacío, bajo un reloj sin agujas.
+N | Dos personas que se buscan a la vez pueden no encontrarse nunca. Una de las dos tiene que quedarse quieta.
+N | Quedarse quieto es dar por hecho que te buscan. Repaso los motivos que tiene An para buscarme. Acabo pronto.
+D | ここで まって います。 | Koko de matte imasu. | Espero aquí. | Se lo dices al andén. Suena ridículo, y el eco lo repite para que no te quepa duda. Te sientas sobre las manos para no levantarte. | だれも いません。 | Dare mo imasen. | No hay nadie. | Lo dices para que conste. Te quedas igual, convencido de que esperas a nadie. Es un tipo de espera que no conocías.
+V | dedo-rail | El dedo de Rei golpea el raíl. Dos golpes. Una pausa. Dos golpes.
+N | Un golpe por sonido. Dos golpes. No es un mensaje. Es solo su nombre.
+V | - | El raíl vibra. Nada más.
+V | reloj-sin-agujas | El reloj, sin agujas.
+N | No sé cuánto tiempo. Es un reloj muy honrado.
+V | an-baja | Un metro se detiene. Se abre una puerta. An está en el umbral, despeinada, con el dedo todavía apoyado en el metal.
+G | Altavoz | ドアが あきます。 | Doa ga akimasu. | Se abren las puertas.
+G | An | どうして… ここ？ | Dōshite… koko? | ¿Por qué… estás aquí?
+G | Rei | …のりかえです。 | …Norikae desu. | …Haciendo transbordo.
+N | Ha tardado cuatro trenes. No le digo que los he contado.
+V | cartel-salida@50,50,2 | El cartel amarillo, de cerca. La tinta de la primera letra es más gruesa por abajo.
+N | «Salida». Lo he mirado veinte veces y las veinte lo he creído.
+N | A esa letra le han añadido trazos. Debajo hay otra, más sencilla, abierta como dos piernas.
+R | 入口 | iriguchi | entrada | deguchi | inochi
+V | pared-puerta | Rei arranca el cartel. Detrás hay una puerta pequeña, con un solo botón apagado.
+N | No hay salida porque no la dibujó. Solo hay una entrada disfrazada. Y por una entrada, si nadie mira, también se sale.
+G | An | ドア！ れい、ドアです！ あきますか？ | Doa! Rei, doa desu! Akimasu ka? | ¡Una puerta! ¡Rei, es una puerta! ¿Se abre?
+R | 開 | hiraku | abrir | shimaru | hiku
+V | calle-farol | Los tres salen a una calle nevada, de noche. Un pueblo de frontera, faroles, olor a sopa.
+G | Altavoz | …ドアが しまります。 しまります。 | …Doa ga shimarimasu. Shimarimasu. | …Se cierran las puertas. Se cierran.
+N | El frío nunca me había parecido una buena noticia.
+V | haru-carta | Bajo un farol rojo, Haru, la cartera, tiembla con un sobre en la mano.
+G | Haru | れい…ですか？ | Rei… desu ka? | ¿Es usted… Rei?
+N | Trae una carta. Hace un minuto, ni nosotros sabíamos que íbamos a estar aquí.
+
+# 66 | Una carta sin remite | 交番 営業中
+W | 交番 | kōban | puesto de policía
+W | 営業中 | eigyōchū | abierto (una tienda)
+W | おまわりさん | omawarisan | agente, policía (trato amable)
+W | てがみ | tegami | carta
+W | よんで | yonde | lee
+W | かきました | kakimashita | escribió
+W | ちかい | chikai | cerca; corto (un camino)
+W | とおい | tooi | lejos; largo (un camino)
+W | 行かないで | ikanaide | no vayas
+V | sobre | Un sobre gris en la mano enguantada de Haru. Solo lleva dos letras. No tiene remite.
+G | Haru | てがみです。 れいへ… てがみです。 | Tegami desu. Rei e… tegami desu. | Una carta. Para Rei… una carta.
+N | Dice que apareció en su saco. Lleva veinte años repartiendo cartas, y es la primera que la ha encontrado a ella.
+V | caseta-roja | Una caseta diminuta con una luz roja. Dentro, un policía duerme sentado.
+G | Haru | おまわりさん！ 交番の おまわりさん！ | Omawarisan! Kōban no omawarisan! | ¡Agente! ¡Agente del puesto!
+G | Policía | はい！ 交番です！ …道ですか？ すみません。 わかりません。 | Hai! Kōban desu! …Michi desu ka? Sumimasen. Wakarimasen. | ¡Sí! ¡Puesto de policía! …¿Buscan un camino? Disculpen. No lo sé.
+N | Un hombre que cobra por indicar caminos en un mundo sin direcciones. Lleva años pidiendo perdón en turnos de ocho horas.
+T | 交番
+V | gorra-cartel | Detrás del policía, un cartel de búsqueda. La gorra colgada tapa justo la cara.
+G | Policía | おまわりさんは… 交番に います。 いつも。 | Omawarisan wa… kōban ni imasu. Itsumo. | El agente… está en el puesto. Siempre.
+N | Mide lo mismo que yo, dice el cartel. Hablamos un rato del tiempo.
+R | 交番 | kōban | puesto de policía | kanban | koban
+V | casa-fideos | Una casa de fideos con la puerta empañada y un letrero luminoso.
+G | Dueña | 営業中ですよ！ どうぞ、どうぞ！ | Eigyōchū desu yo! Dōzo, dōzo! | ¡Está abierto! ¡Pasen, pasen!
+G | An | 営業中… いい ことばですね。 | Eigyōchū… ii kotoba desu ne. | «Abierto»… Qué buena palabra.
+T | 営業中
+V | mesa-cuatro | An, el viejo, Rei y Haru alrededor de una mesa pequeña. Cuatro cuencos y un sobre en medio.
+G | An | れい、よんで。 よんで ください。 | Rei, yonde. Yonde kudasai. | Rei, léela. Léela, por favor.
+V | carta-abierta | La carta desplegada: tres líneas de letra cuidada.
+G | Carta | 「ちかい 道は だめです。 行かないで ください。」 | «Chikai michi wa dame desu. Ikanaide kudasai.» | «El camino corto, no. No vayan, por favor.»
+G | Carta | 「いぬが 見て います。」 | «Inu ga mite imasu.» | «Los perros vigilan.»
+V | carta-abierta@55,65,2.4 | Una sola letra tiene una mancha: el papel está arrugado, como si se hubiera mojado y secado.
+N | Buena mano, trazo firme. Menos en una letra. En la «nu», la pluma ha temblado.
+R | 行かないで | ikanaide | no vayas | minaide | iwanaide
+V | palillos-ruta | La dueña cruza dos palillos en la mesa: uno corto y otro largo.
+G | Dueña | これは ちかい。 これは… とおい、とおい。 | Kore wa chikai. Kore wa… tooi, tooi. | Este es corto. Este es… largo, larguísimo.
+N | No puede decir hacia dónde van. Puede decir cuánto cuestan. Por el paso, dos días. Por la costa, nueve.
+N | En nueve días la Cartógrafa habrá cerrado la capital.
+V | 11:rei-calcula | Rei, con la carta en la mano.
+N | Si la ha escrito un amigo, hay que hacerle caso. No tengo amigos que escriban.
+N | Si la ha escrito ella, quiere que vaya por el largo, así que conviene el corto. A menos que sepa que voy a pensar eso.
+N | Este pasillo ya lo conozco. Tiene mil esquinas y no lleva a ninguna parte.
+V | 15:pagina-nueve | La página del cuaderno con los ocho nombres.
+N | Los ocho tienen buena letra. Me encargué yo. Ninguno tiene motivos para avisarme de nada. Los tacho a los ocho.
+V | mesa-cuatro@30,50,1.7 | An le echa a Rei un trozo de nabo en el cuenco sin mirarlo.
+N | Cuatro personas cenando. Quien mirase por la ventana creería otra cosa.
+V | an-mira-letra | An mira la mancha de la carta. Se lleva la mano al bolsillo del abrigo y la aparta enseguida.
+N | Nadie se toca un bolsillo vacío.
+D | だれが かきましたか？ | Dare ga kakimashita ka? | ¿Quién la escribió? | Se lo preguntas a la mesa entera, pero miras a An. Haru deja de sorber. El viejo se interesa mucho por un nabo. | あん、よんで ください。 | An, yonde kudasai. | An, lee tú, por favor. | Le das la carta para ver dónde tropieza. No tropieza. Lee perfectamente, y al terminar te mira: se ha dado cuenta de que la estabas midiendo.
+V | an-palillos | An deja los palillos sobre la mesa, muy rectos.
+G | Rei | あんが かきました？ | An ga kakimashita? | ¿La escribiste tú?
+G | An | いいえ。 でも… この「ぬ」… しってる。 | Iie. Demo… kono «nu»… shitteru. | No. Pero… conozco… esta «nu».
+G | Rei | だれが かきました？ | Dare ga kakimashita? | ¿Quién la escribió?
+G | An | 「いわないで」… れいの ことばです。 | «Iwanaide»… Rei no kotoba desu. | «No lo digas»… Son palabras tuyas.
+N | An me dice a la cara que me oculta algo. Es su manera de no mentir.
+N | Lo sumo en la columna de la trampa. Pesa mucho.
+V | - | Nadie sorbe.
+V | viejo-vela | El viejo acerca la carta a la vela. Su dedo se para sobre la letra manchada.
+G | Viejo | この「ぬ」… むかしの「ぬ」です。 | Kono «nu»… mukashi no «nu» desu. | Esta «nu»… es una «nu» de hace mucho.
+N | Mira una letra más tiempo del que necesita. Lo apunto como vista cansada.
+R | 営業中 | eigyōchū | abierto (una tienda) | jugyōchū | sagyōchū
+V | mesa-cazadores | En la mesa del fondo, seis hombres con abrigos de piel despliegan un cartel nuevo. La cifra se ha doblado.
+G | Dueña | え… 営業中です… どうぞ… | E… eigyōchū desu… dōzo… | Eh… está abierto… pasen…
+N | El tiempo también ha votado.
+V | calle-decide | En la calle nevada. Rei señala con la barbilla la grieta oscura entre dos montañas.
+G | Rei | ちかい 道へ 行く。 | Chikai michi e iku. | Vamos por el camino corto.
+G | An | てがみは？ とおい 道が いいです！ | Tegami wa? Tooi michi ga ii desu! | ¿Y la carta? ¡Es mejor el camino largo!
+N | Un consejo sin firma es una trampa con buena letra.
+V | carta-cuaderno | Rei dobla la carta y la guarda entre las páginas del cuaderno.
+N | No la quemo. Las trampas bien escritas son raras.
+V | haru-despide | Haru se queda bajo el farol. Aprieta el saco contra el pecho.
+G | Haru | 行かないで… 行かないで ください。 | Ikanaide… ikanaide kudasai. | No vayan… no vayan, por favor.
+N | An ha dejado de discutir. Camina a mi lado con la mano en el bolsillo. Me habría gustado más que gritara.
+V | perros-cresta | La entrada del paso. En lo alto, una fila de perros blancos, quietos. No ladran.
+G | An | いぬ… | Inu… | Perros…
+N | «Los perros vigilan.» Una frase de tres ya era verdad.
+N | Sigo andando.
+
+# 67 | La trampa del camino corto | 危険 地震
+W | 危険 | kiken | peligro
+W | 地震 | jishin | terremoto
+W | ちかみち | chikamichi | atajo
+W | もどって | modotte | vuelve atrás
+W | 押さないで | osanaide | no empujes
+W | ゆれて | yurete | temblar: ゆれて います es «está temblando»
+W | おちる | ochiru | caerse
+W | つかまって | tsukamatte | agárrate
+W | 私の | watashi no | mío
+V | atasco | El paso, entre dos paredes de roca, repleto: carros, familias, vendedores, cazadores. Nadie avanza.
+N | He traído a mi gente por un paso secreto. Hay atasco.
+G | Hombre | ちかみち！ ここは ちかみちです！ | Chikamichi! Koko wa chikamichi desu! | ¡El atajo! ¡Por aquí está el atajo!
+N | Cuatrocientas personas han hecho la misma cuenta que yo. Un camino corto deja de serlo en cuanto lo sabe todo el mundo.
+V | cartel-nieve | Un niño limpia con la manga un cartel medio enterrado en la nieve.
+G | Niño | これは…「危険」？ 危険…？ | Kore wa… «kiken»? Kiken…? | Aquí pone… ¿«peligro»? ¿Peligro…?
+G | Madre | だいじょうぶ。 ちかみちです。 | Daijōbu. Chikamichi desu. | No pasa nada. Es un atajo.
+T | 危険
+V | raya-monte | Una raya perfectamente recta cruza el suelo, sube por la roca y parte la montaña. A cada lado, el bosque es distinto.
+N | La montaña no encaja consigo misma. A la izquierda, pinos. A la derecha, abedules. En medio, una raya hecha con regla.
+R | 危険 | kiken | peligro | kikan | kigen
+V | 11:rei-calcula | Rei mira la raya.
+N | Esto no es un paso. Es un pliegue. Ha doblado el mapa para que dos sitios lejanos se toquen.
+N | Y un papel doblado se puede desdoblar. Con la gente encima.
+V | nadie-vuelve | Rei, contra la corriente, con los brazos abiertos. La gente lo rodea como a un poste.
+G | Rei | もどって！ もどって ください！ 危険です！ | Modotte! Modotte kudasai! Kiken desu! | ¡Vuelvan! ¡Vuelvan atrás, por favor! ¡Es peligroso!
+G | Mujer | 押さないで！ 私の はこ！ | Osanaide! Watashi no hako! | ¡No empujen! ¡Mi caja!
+N | Grito la verdad con todas mis fuerzas. No la compra nadie. Me suena de algo.
+V | piedras-bailan | Las piedrecitas del suelo saltan solas.
+G | Viejo | ゆれて います。 やまが… ゆれて います。 | Yurete imasu. Yama ga… yurete imasu. | Está temblando. La montaña… está temblando.
+G | Niño | ゆれて… 地震？ | Yurete… jishin? | Tiembla… ¿un terremoto?
+V | - | Los pájaros se van todos a la vez.
+V | pliegue-abre | La raya se abre como una boca. Las dos mitades del paso empiezan a separarse.
+G | Hombre | 地震！ 地震です！ | Jishin! Jishin desu! | ¡Terremoto! ¡Es un terremoto!
+G | Mujer | 押さないで！ 押さないで！ | Osanaide! Osanaide! | ¡No empujen! ¡No empujen!
+T | 地震
+V | carro-borde | Un carro con una familia se inclina sobre la grieta.
+G | Madre | おちる！ おちる！ | Ochiru! Ochiru! | ¡Se cae! ¡Se cae!
+R | 地震 | jishin | terremoto | jikan | jishaku
+V | diez-pasos | Rei al borde de la grieta. Al otro lado, a diez pasos, un camino limpio y las luces lejanas de la capital.
+N | Diez pasos. Si salto ahora, gano una semana. La grieta crece un paso cada vez que lo pienso.
+N | Detrás hay cuatrocientas personas a las que nadie avisó. Corrijo: alguien avisó a una. Por escrito.
+D | つかまって！ | Tsukamatte! | ¡Agárrense! | Sueltas el borde bueno y te tiras hacia el carro. No es valentía: te molesta deberle algo a una carta. Eso te dices mientras tiras de la rueda. | もどって！ | Modotte! | ¡Atrás! | Te subes a una roca, te quitas la capucha y dejas que vean la cara del cartel. Ahora sí te miran cuatrocientas personas. Ahora sí corren hacia donde señalas.
+V | an-cuerda | An ya tiene una cuerda atada a la cintura y tira de alguien. No ha mirado la otra orilla ni una vez.
+G | An | つかまって！ 私の 手に つかまって！ | Tsukamatte! Watashi no te ni tsukamatte! | ¡Agárrate! ¡Agárrate a mi mano!
+N | Ella no ha hecho la cuenta. Cuando yo termino la mía, An ya lleva tres personas fuera.
+V | cazador-cuelga | De la grieta cuelga un hombre ancho con abrigo de piel: el cazador de la barca. Rei lo sujeta por la muñeca.
+G | Cazador | あなたは…！ | Anata wa…! | ¡Tú eres…!
+G | Rei | つかまって。 | Tsukamatte. | Agárrate.
+N | Pesa muchísimo. Más o menos, lo que pagan por mí.
+V | viejo-montana | El viejo, de rodillas, con una mano en cada lado de la grieta. Un sello arde en su pecho.
+G | Viejo | まて。 | Mate. | Espera.
+N | No me lo dice a mí. Se lo dice a la montaña. Y la montaña espera.
+V | fila-atras | La gente retrocede en fila, cogida de los hombros.
+G | Hombre | 押さないで… もどって… もどって… | Osanaide… modotte… modotte… | No empujen… atrás… atrás…
+V | sello-viejo67 | Del pecho del viejo cae ceniza. Le quedan muy pocos sellos.
+N | Los que le quedan se cuentan con una mano. No sabía que los estuviera contando.
+V | valle-inmenso | La grieta termina de abrirse. Donde había diez pasos hay un valle de muchos kilómetros. Las luces de la capital se alejan como un barco.
+G | Niño | おちる…？ | Ochiru…? | ¿Se cae…?
+G | Madre | いいえ。 もう だいじょうぶ。 | Iie. Mō daijōbu. | No. Ya no pasa nada.
+N | Hemos perdido el camino corto. El largo también. Están todos vivos. No sé por qué lo pongo en la misma frase.
+V | manos-cuerda | Las manos de An, quemadas por la cuerda. Rei está de pie delante.
+G | An | てがみは… くろの てがみです。 | Tegami wa… Kuro no tegami desu. | La carta… es de Kuro.
+N | Lo sabía desde la mesa. Se calló porque, si me lo decía, yo iba a hacer lo contrario. Tenía razón. Y callando, lo hice igual.
+V | rei-manos-an | Rei mira la carta y luego las manos de An.
+N | Podría explicarle que con aquellos datos el razonamiento era correcto. Lo era.
+G | Rei | …私の しっぱいです。 | …Watashi no shippai desu. | …Ha sido un error mío.
+G | An | はい。 あなたの しっぱいです。 | Hai. Anata no shippai desu. | Sí. Ha sido un error tuyo.
+N | No es una disculpa. Los dos sabemos qué falta. Ninguno lo nombra.
+R | つかまって | tsukamatte | agárrate | tsukatte | atsumatte
+V | perros-pasillo | Los perros blancos bajan de la cresta y forman dos filas. Entre ellas queda un pasillo limpio en la nieve.
+G | Viejo | いぬが… 道を… | Inu ga… michi o… | Los perros… el camino…
+V | hombre-negro | Al final del pasillo, una escalera helada sube hacia unas torres entre nubes. En ella, un hombre vestido de negro.
+N | Más viejo. Más delgado. Solo.
+N | No nos ordena que nos arrodillemos. Nos mira y espera.
+
+# 68 | Kuro regresa | 空港 税関
+W | 空港 | kūkō | aeropuerto
+W | 税関 | zeikan | aduana
+W | パスポート | pasupōto | pasaporte
+W | にもつ | nimotsu | equipaje
+W | 開けて | akete | abre
+W | 何ですか | nan desu ka | ¿qué es?
+W | あります | arimasu | hay; tengo (cosas)
+W | 来て | kite | ven
+V | puerto-nubes | Un puerto sobre un mar de nubes. Barcos voladores amarrados y cubiertos de hielo. No hay nadie.
+G | An | 空港…？ | Kūkō…? | ¿Un aeropuerto…?
+G | Viejo | 空港です。 むかしの 空港。 | Kūkō desu. Mukashi no kūkō. | Es un aeropuerto. Un aeropuerto de antes.
+N | De aquí salía todo lo que iba a la capital. Es la única puerta que la Cartógrafa no ha doblado. Ahora sé por qué: ya tiene portero.
+T | 空港
+V | bola-nieve | Una bola de nieve revienta en la nuca de Kuro. Un niño de los del paso se ríe a cinco metros.
+N | Hizo callar a mil personas con mirarlas. El niño ni siquiera echa a correr.
+V | bola-nieve@50,35,1.8 | Kuro se sacude la nieve del cuello. No se vuelve.
+N | Sus doscientos guardias siguen en un hotel, en bata. Los Nueve le quitaron la estatua. Le han dado un mostrador.
+V | sala-aduana | Una sala larguísima y vacía. Al fondo, un mostrador con un sello, una lámpara y Kuro sentado muy recto.
+G | Kuro | 税関です。 ここは 税関です。 つぎの 人。 | Zeikan desu. Koko wa zeikan desu. Tsugi no hito. | Aduana. Esto es la aduana. El siguiente.
+N | No hay siguiente. Somos los únicos.
+T | 税関
+V | sala-aduana@50,45,1.8 | Tres personas cruzan la sala vacía. Los pasos resuenan.
+N | Doscientos pasos hasta el mostrador. Los hizo construir así él, para que la gente llegara cansada. Hoy el que espera es él.
+R | 空港 | kūkō | aeropuerto | kōkū | kōban
+V | kuro-mostrador | Kuro, de cerca: gorra de uniforme demasiado grande, el mismo abrigo negro, remendado en los codos.
+G | Kuro | パスポートは？ パスポート、ありますか？ | Pasupōto wa? Pasupōto, arimasu ka? | ¿Pasaporte? ¿Tiene pasaporte?
+G | Rei | パスポートは ありません。 | Pasupōto wa arimasen. | No tengo pasaporte.
+G | Kuro | 名前は あります。 | Namae wa arimasu. | Nombre sí tiene.
+V | - | El tictac de la lámpara.
+G | Rei | …れい。 | …Rei. | …Rei.
+N | Dar el nombre es dar poder. El mío ya lo tiene medio mundo. A él nunca se lo había dado yo.
+V | sello-kuro | Kuro escribe el nombre en un formulario, despacio, con buena letra.
+G | Kuro | 旅行ですか？ | Ryokō desu ka? | ¿Viaja por turismo?
+G | Rei | 旅行です。 | Ryokō desu. | De viaje.
+N | Dos hombres que han querido matarse, hablando como en una ventanilla. No recuerdo un combate más largo.
+R | 税関 | zeikan | aduana | zeikin | jikan
+V | bolsa-mostrador | La bolsa de Rei sobre el mostrador.
+G | Kuro | にもつは これだけ？ にもつを 開けて ください。 | Nimotsu wa kore dake? Nimotsu o akete kudasai. | ¿Este es todo su equipaje? Abra el equipaje, por favor.
+V | cosas-fila | En fila: el cuaderno, un recibo amarillo, media carta gris y un palito de madera. Kuro no mira la carta. Señala el palito.
+G | Kuro | これは 何ですか？ | Kore wa nan desu ka? | ¿Qué es esto?
+G | Rei | …おもいでです。 | …Omoide desu. | …Un recuerdo.
+N | An mira el palito del molinillo. Creo que pensaba que lo había tirado.
+V | kuro-mostrador@60,75,2 | Las manos de Kuro alinean el sello con la lámpara, y la lámpara con el borde.
+N | A los siete años alineaba piedras. Lo hacía cuando tenía miedo. Miro alrededor, por si hay algo que temer. Solo estamos nosotros.
+V | bolsa-an | Kuro señala el abrigo de An. An tarda en meter la mano en el bolsillo.
+G | Kuro | つぎの にもつ。 何ですか？ 開けて ください。 | Tsugi no nimotsu. Nan desu ka? Akete kudasai. | El siguiente equipaje. ¿Qué es? Ábralo, por favor.
+G | An | 開けては だめ。 …名前です。 | Akete wa dame. …Namae desu. | No se puede abrir. …Es un nombre.
+V | bolsa-an@50,50,2 | Kuro ve lo que hay en la mano de An. Le cierra los dedos.
+G | Kuro | …いいです。 | …Ii desu. | …Está bien.
+N | El frasco del cero. Siempre he dado por hecho que hablaba de mí.
+N | Kuro lo ha mirado, y después ha mirado a alguien. No era yo.
+V | 11:rei-calcula | Rei mira la sala vacía.
+N | No tiene guardias. No tiene miedo que repartir. Entonces, ¿con qué nos está reteniendo?
+N | Con nada. Podríamos irnos. Por eso no encuentro la trampa.
+V | ventanas-tinta | Las ventanas se oscurecen de abajo arriba. Tinta.
+G | An | 来る… ちずの 人が 来る！ | Kuru… chizu no hito ga kuru! | Viene… ¡viene la del mapa!
+G | Kuro | しつもんが あります。 ひとつ、あります。 | Shitsumon ga arimasu. Hitotsu, arimasu. | Tengo una pregunta. Solo una.
+V | gorra-mostrador | Kuro se quita la gorra y la deja sobre el mostrador.
+G | Kuro | いっしょに 来て。 来て… ください。 | Issho ni kite. Kite… kudasai. | Vengan conmigo. Vengan… por favor.
+N | La última vez que me dio una orden fue con un mazo. Tardo en reconocer lo que oigo. Lo está pidiendo.
+D | どこへ？ | Doko e? | ¿Adónde? | Kuro mira hacia arriba, donde la escalera se pierde en la nieve. No lo dice. Le da vergüenza, y no sabías que eso se le pudiera notar. | いいえ。 | Iie. | No. | Se lo dices a la cara. Kuro no retrocede. Asiente despacio, como si le hubieras devuelto algo que era suyo. Y vuelve a pedirlo, igual de mal.
+V | an-abrigo68 | An se abrocha el abrigo.
+G | An | 行く。 れいも 来て。 | Iku. Rei mo kite. | Yo voy. Ven tú también.
+N | Ha vuelto a decidir por mí. Empieza a ser una costumbre. Las hay peores.
+R | 来て | kite | ven | kiite | kitte
+V | llave-aduana | Kuro cierra la aduana con llave y le da el sello al niño de la bola de nieve.
+G | Kuro | 税関は… もう ありません。 | Zeikan wa… mō arimasen. | La aduana… ya no existe.
+G | Niño | これ、何ですか？ | Kore, nan desu ka? | ¿Esto qué es?
+V | escalera-roca | Una escalera tallada en la roca, estrecha y vieja. Kuro sube delante. Les da la espalda.
+N | También subió delante aquella vez. Entonces pensé que confiaba en su miedo. Hoy no le queda ninguno, y tampoco se vuelve.
+V | escalon-nu | En un escalón, bajo la nieve, una letra grabada con mano de niño. En el siguiente, la misma. En todos.
+N | La misma letra, torcida, cientos de veces. Una «nu».
+N | A partir de aquí subo yo más despacio que él.
+
+# 69 | Lo que Kuro temía | 神社
+W | 神社 | jinja | santuario
+W | 小さい | chiisai | pequeño
+W | ななさい | nanasai | siete años
+W | ないて | naite | llorar: ないても いい es «se puede llorar»
+W | さびしい | sabishii | solo, triste por estar solo
+W | きいて | kiite | escucha
+W | ゆるしません | yurushimasen | no perdono
+W | とおって | tootte | pasa; pasar
+V | santuario | Un arco rojo despintado y un santuario del tamaño de una caseta, al borde del precipicio. Perros blancos dormidos en la nieve.
+G | Kuro | 神社です。 小さい、小さい 神社。 | Jinja desu. Chiisai, chiisai jinja. | Es un santuario. Un santuario pequeño, muy pequeño.
+N | Lo encontré aquí. Descalzo, dormido en medio de los perros para no helarse.
+T | 神社
+V | 8:estatua | La estatua del tamaño de una montaña, con el brazo levantado.
+N | De aquel niño, él hizo esto. Tenía mucho sitio que llenar.
+V | letra-piedra | Rei sostiene la carta junto a la letra grabada en el arco. La misma «nu», con el mismo temblor.
+G | Rei | あなたの てがみは… ほんとう。 どうして？ | Anata no tegami wa… hontō. Dōshite? | Tu carta… era verdad. ¿Por qué?
+G | Kuro | きいて ください。 せんせい、きいて。 | Kiite kudasai. Sensei, kiite. | Escúcheme, por favor. Maestro, escúcheme.
+R | 神社 | jinja | santuario | jinji | jisha
+V | kuro-perro | Kuro se arrodilla y apoya la mano en un perro viejísimo.
+G | Kuro | この 神社は 私の 家。 私は ななさい。 小さい いぬと、いっしょに。 | Kono jinja wa watashi no ie. Watashi wa nanasai. Chiisai inu to, issho ni. | Este santuario es mi casa. Tengo siete años. Estoy aquí, con un perro pequeño.
+N | Lo cuenta como si ocurriera ahora. A lo mejor no ha dejado de ocurrir.
+V | nino-nu | Recuerdo: un niño escribe la misma letra en la nieve con un palo. Tiene los dedos morados. Ante él, el borde de una capa.
+G | Niño | せんせい… ないても いいですか？ | Sensei… naite mo ii desu ka? | Maestro… ¿puedo llorar?
+V | capa-espalda | Recuerdo: la capa, de espaldas. El maestro mira un mapa y no se vuelve.
+G | Maestro | だめ。 ないては だめ。 | Dame. Naite wa dame. | No. No se puede llorar.
+N | Tenía prisa. Había una guerra. Siempre había una. Recuerdo haberlo dicho, y recuerdo no haber vuelto a pensarlo.
+R | ないて | naite | llorar | kaite | naide
+V | 12:rei-frio@50,40,1.6 | Los ojos de Rei.
+N | Fue el primer «no» de su vida. Se pasó sesenta años quitándoselo a los demás para no oírlo otra vez.
+N | Yo lo llamaba ambición.
+V | kuro-manos | Kuro se mira las manos, vacías.
+G | Kuro | ななさい… ななさいの 私は、いま、ここに います。 | Nanasai… nanasai no watashi wa, ima, koko ni imasu. | Siete años… El yo de siete años está aquí, ahora mismo.
+G | Kuro | さびしい。 ずっと… さびしい。 | Sabishii. Zutto… sabishii. | Me siento solo. Siempre… me he sentido solo.
+G | Kuro | さびしいです、せんせい。 | Sabishii desu, sensei. | Me siento solo, maestro.
+N | Mil personas de rodillas, y ninguna sentada a su lado.
+V | tinta-escalera | Abajo, una línea negra empieza a subir la escalera. Se para en cada escalón, como si leyera.
+G | An | 来る… れい、はやく。 | Kuru… Rei, hayaku. | Ya viene… Rei, deprisa.
+V | kuro-pregunta | Kuro levanta la cabeza. Tiene los ojos del niño.
+G | Kuro | しつもんです。 せんせい… 私を おぼえて いますか？ | Shitsumon desu. Sensei… watashi o oboete imasu ka? | Esta es la pregunta. Maestro… ¿se acuerda de mí?
+N | Esto era lo que temía. No que yo volviera. Que volviera y no me acordara de él.
+V | 11:rei-calcula | Rei abre la boca y no dice nada.
+N | Sé qué quiere oír. Sé lo que vale: nos abre la puerta. Podría decirlo sin fallar una sílaba, y él sabe que podría.
+N | Por eso no sirve. Tengo la llave en la mano y no entra en ninguna cerradura.
+D | おぼえて います。 | Oboete imasu. | Me acuerdo. | Lo dices, y es verdad, y le cuentas lo de los dedos morados. Kuro escucha buscando el truco. No lo encuentra. Tampoco deja de buscarlo. | きいて います。 | Kiite imasu. | Te escucho. | No contestas a la pregunta. Te sientas en la nieve, a su altura. Es la primera vez que no lo miras desde arriba.
+V | an-se-sienta | An se sienta en la nieve, al otro lado de Kuro. El perro viejo le pone la cabeza en las rodillas.
+G | An | ないても いいです。 | Naite mo ii desu. | Puede llorar.
+V | - | Nieva.
+V | kuro-cara-seca | La cara de Kuro se arruga como la de un niño de siete años. Abre la boca. Se toca las mejillas.
+G | Kuro | ないて… いいですか… | Naite… ii desu ka… | ¿Puedo… llorar?
+G | An | いいですよ。 | Ii desu yo. | Claro que puede.
+G | Kuro | …ありません。 | …Arimasen. | …No hay nada.
+N | Está seca. Tiene permiso, por fin. Lo que no tiene es costumbre.
+V | perros-aullan | Los perros blancos levantan la cabeza, uno a uno, y aúllan.
+N | Lloran ellos por él. Llevan toda la vida haciéndolo. Yo creía que vigilaban.
+V | cartografa-escalon | A mitad de la escalera, la Cartógrafa se ha quedado quieta. Ha bajado la pluma.
+N | Se oye en todo el valle. De niña, ella dormía en la cama de al lado. Sabe perfectamente quién no está llorando.
+R | さびしい | sabishii | solo, triste por estar solo | sabashii | kibishii
+V | kuro-de-pie | Kuro se pone en pie. Tiene la espalda menos recta y le sienta mejor.
+G | Kuro | ゆるしません。 せんせいを ゆるしません。 | Yurushimasen. Sensei o yurushimasen. | No lo perdono. Maestro, no lo perdono.
+G | Rei | …はい。 | …Hai. | …Sí.
+N | Es justo. No pregunto si hay rebaja.
+V | puerta-tras-santuario | Detrás del santuario, una verja vieja. Al otro lado, un sendero baja a un valle con dos raíles.
+G | Kuro | ゆるしません。 でも、とおっても いいです。 とおって。 | Yurushimasen. Demo, tootte mo ii desu. Tootte. | No lo perdono. Pero pueden pasar. Pasen.
+R | とおって | tootte | pasa; pasar | totte | matte
+V | kuro-senala-hueco | Kuro despliega el mapa de Rei y apoya el dedo en el único hueco blanco.
+G | Kuro | ひは ここだけ。 ここだけ。 | Hi wa koko dake. Koko dake. | El fuego, solo aquí. Solo aquí.
+N | Se sabe el truco desde hace años. La tinta no arde. El papel, sí. Y a este mapa solo le queda un trozo de papel sin tinta.
+V | dos-hermanos | Kuro y el viejo, frente a frente. Dos ancianos muy tiesos.
+G | Kuro | きょうだい。 名前は？ | Kyōdai. Namae wa? | Hermano. ¿Cómo te llamas?
+G | Viejo | わすれました。 とおっても いい？ | Wasuremashita. Tootte mo ii? | Lo olvidé. ¿Puedo pasar?
+G | Kuro | …小さい 道です。 どうぞ。 | …Chiisai michi desu. Dōzo. | …Es un camino pequeño. Adelante.
+N | An se ha llevado la mano al bolsillo otra vez. Empiezo a saberme ese gesto.
+V | bajada-valle | Rei, An y el viejo bajan por la nieve hacia los raíles. Arriba, un hombre de negro sentado entre perros.
+N | No se ha venido con nosotros. No se ha ido con ella. Se ha quedado en su casa.
+V | silbato | Muy lejos, en la boca de un túnel, una luz redonda. Un silbato: corto, corto, largo.
+N | Corto, corto, largo. Solo conozco a una persona capaz de saludar a un tren haciéndolo sonar así de mal.
+
+# 70 | Quemar el mapa | 新幹線 指定席 自由席 帰る
+W | 新幹線 | shinkansen | tren bala
+W | 指定席 | shiteiseki | asiento reservado
+W | 自由席 | jiyūseki | asiento libre, sin reserva
+W | 帰る | kaeru | volver a casa
+W | 帰って | kaette | vuelve; volver
+W | あいて | aite | libre: ここ、あいて いますか es «¿está libre?»
+W | もやして | moyashite | quémalo
+W | ただいま | tadaima | ya estoy en casa
+W | おかえり | okaeri | bienvenido a casa
+V | tren-blanco | Un tren blanco y larguísimo, de morro afilado, sale del túnel partiendo la nieve. Está hecho de piezas de muchos trenes distintos.
+N | He visto bestias más pequeñas y con mejor carácter.
+V | sora-gorra | Sora, tan alto como An, asoma por la cabina con la gorra de revisor y un silbato entre los dientes.
+G | Sora | 新幹線です！ 私の 新幹線です！ | Shinkansen desu! Watashi no shinkansen desu! | ¡Es un tren bala! ¡Es mi tren bala!
+T | 新幹線
+V | abrazo-sora | An y Sora se abrazan. Se manchan los dos de grasa.
+G | Sora | おかえり！ あん、おかえり！ | Okaeri! An, okaeri! | ¡Bienvenida a casa! ¡An, bienvenida!
+G | An | ただいま、そら！ ただいま！ | Tadaima, Sora! Tadaima! | ¡Ya estoy en casa, Sora! ¡Ya estoy en casa!
+G | Sora | れいも。 おかえり。 | Rei mo. Okaeri. | Y tú también, Rei. Bienvenido.
+G | Rei | …ただいま。 | …Tadaima. | …Ya estoy en casa.
+N | En el andén de su montaña dije la palabra que lleva la vuelta dentro. No había caído en que luego hay que volver.
+V | billetes-mano | Sora reparte billetes, orgullosísimo. Cada uno lleva un nombre, un asiento y un destino.
+G | Sora | 指定席です！ みんな、指定席です！ | Shiteiseki desu! Minna, shiteiseki desu! | ¡Asientos reservados! ¡Para todos, asientos reservados!
+T | 指定席
+V | billetes-mano@50,55,2.2 | En el billete de Rei, la tinta del destino se mueve.
+N | Nombre, asiento, destino. Cuatro mapas del tamaño de un dedo.
+G | Rei | だめ。 指定席は だめです。 | Dame. Shiteiseki wa dame desu. | No. Asientos reservados, no.
+R | 指定席 | shiteiseki | asiento reservado | jiyūseki | shitetsu
+V | vagon-libre | Un vagón de bancos corridos, lleno de gente con mantas y gallinas: los aldeanos, la abadesa, Momo, Haru.
+G | Sora | じゃあ… 自由席！ みんな、自由席です！ | Jā… jiyūseki! Minna, jiyūseki desu! | Pues entonces… ¡asientos libres! ¡Todos, asientos libres!
+N | En los asientos libres nadie sabe quién se sienta dónde. Nosotros tampoco. Un hombre pasa dos vidas buscando la invisibilidad, y era una tarifa.
+T | 自由席
+V | abadesa-asiento | La abadesa señala con el bastón un hueco junto a An.
+G | Abadesa | 自由席ですね。 ここ、あいて いますか？ | Jiyūseki desu ne. Koko, aite imasu ka? | Son asientos libres, ¿verdad? ¿Está libre este?
+G | An | はい、あいて います。 どうぞ。 | Hai, aite imasu. Dōzo. | Sí, está libre. Adelante.
+R | 自由席 | jiyūseki | asiento libre, sin reserva | shiteiseki | jūseki
+V | valle-papel | Delante, el valle se cubre de papel. Las vías se vuelven dos líneas de tinta que acaban de golpe en el blanco.
+G | Sora | 新幹線、出発！ …え？ | Shinkansen, shuppatsu! …E? | ¡El tren bala, en marcha! …¿Eh?
+G | Sora | 道が ありません！ 道が！ | Michi ga arimasen! Michi ga! | ¡No hay camino! ¡El camino!
+N | Veinte segundos de vía. Los cuento porque es lo que hago cuando no sé qué hacer.
+V | estufa-tren | Rei, arrodillado ante la estufa del vagón, con el mapa en la mano. La portezuela está abierta.
+N | Me lo dio gratis en un cruce de caminos. Es un trozo del suyo. Lo que arda aquí arderá allí.
+N | Solo el hueco blanco. Un palmo de papel, y se acaba la persecución.
+G | Rei | もやして… | Moyashite… | Quemarlo…
+V | cartografa-pasillo | Al fondo del vagón, la Cartógrafa. Nadie la ha visto subir. Tiende la mano, sin fuerza.
+G | Cartógrafa | もやして… いいですよ。 どうぞ。 | Moyashite… ii desu yo. Dōzo. | Quémelo… No me importa. Adelante.
+V | cartografa-pasillo@50,30,2.2 | Ve qué esquina del mapa está más cerca del fuego.
+G | Cartógrafa | そ… それは だめ！ 家です！ 私の 家です！ | So… sore wa dame! Ie desu! Watashi no ie desu! | ¡E… eso no! ¡Es una casa! ¡Es mi casa!
+N | No haberla dibujado es lo único que le queda de ella.
+V | 11:rei-calcula@50,35,1.6 | Rei, con el papel a un dedo de las brasas.
+N | Tengo el fuego, el papel y catorce segundos. En la mina no habría buscado una cuarta cosa.
+N | Yo le pedí que dibujara su casa. Si la quemo también, lo habré hecho entero.
+V | abadesa-asiento@40,30,1.8 | La abadesa se ha puesto en pie. Se le cae el bastón.
+G | Abadesa | みち…？ みちですか？ | Michi…? Michi desu ka? | ¿Michi…? ¿Eres Michi?
+N | No pregunta por ningún camino. La está llamando.
+N | Se llama así. Michi. «Camino». El viejo llevaba semanas diciéndomelo, y yo buscaba un camino.
+V | an-mano-ventana | An se pone delante de la Cartógrafa y habla despacio, señalando con la mano.
+G | An | まっすぐ 行って… 右に まがって… とびらを 引いて ください。 | Massugu itte… migi ni magatte… tobira o hiite kudasai. | Siga recto… gire a la derecha… y tire de la puerta.
+N | An ha estado allí, y las palabras le salen a trozos. El mapa se las quiere quitar. No la suelta.
+V | 64:nina-dibuja@40,60,1.8 | Por un instante, en el pasillo, una niña con las manos negras de carbón.
+G | Abadesa | 帰る？ いっしょに 帰る？ | Kaeru? Issho ni kaeru? | ¿Vuelves? ¿Volvemos juntas?
+T | 帰る
+V | estufa-tren@60,40,1.8 | El mapa, la portezuela abierta y las brasas. Siete segundos.
+D | 帰っても いいです。 | Kaette mo ii desu. | Puede volver a casa. | Se lo dices tú, que fuiste quien le quitó el sitio. No te corresponde dar ese permiso. Ella lo sabe, y aun así llevaba sesenta años esperándolo. | どうぞ。 | Dōzo. | Adelante. | Le pones el mapa en las manos y te apartas de la estufa. Es la decisión más cara que has soltado nunca, y no pesa lo que creías.
+V | cartografa-estufa | La Cartógrafa acerca ella misma el hueco blanco a las brasas.
+G | Cartógrafa | もやして… 帰る。 | Moyashite… kaeru. | Lo quemo… y vuelvo a casa.
+R | 帰る | kaeru | volver a casa | kaere | kawaru
+V | - | Un punto de luz.
+V | mapa-arde | El mapa arde desde el centro. Las líneas se sueltan del papel y echan a volar como una bandada negra.
+V | 51:campesino | En un cruce de caminos, un campesino con un carro levanta el brazo. Esta vez no se le cae.
+G | Campesino | 北です！ まっすぐ！ 北は まっすぐです！ | Kita desu! Massugu! Kita wa massugu desu! | ¡Es el norte! ¡Recto! ¡El norte es todo recto!
+G | Policía | 駅は 右です！ つぎの かどを、左！ | Eki wa migi desu! Tsugi no kado o, hidari! | ¡La estación está a la derecha! ¡En la próxima esquina, a la izquierda!
+N | Medio mundo está dando indicaciones a la vez. Casi todas, mal. Se les ha olvidado cómo se hace, y no quieren parar.
+V | rail-hierro | Bajo el morro del tren, la tinta se vuelve hierro. Las ruedas gritan y agarran.
+R | 新幹線 | shinkansen | tren bala | shinkasen | kansen
+V | umbral-pies | Una parada en la nieve, ante la puerta de roca. Los aldeanos entran con sus gallinas. Las botas de la Cartógrafa se detienen en el umbral, junto a la placa diminuta.
+G | Cartógrafa | …引く。 | …Hiku. | …Tirar.
+N | Esa placa la escribió ella, a los siete años. Para que solo entrara quien se fijase.
+V | umbral-pies@50,60,1.8 | Una bota al otro lado.
+G | Cartógrafa | …ただいま。 | …Tadaima. | …Ya estoy en casa.
+G | Abadesa | おかえり、みち。 | Okaeri, Michi. | Bienvenida a casa, Michi.
+V | 62:cartografa-umbral@50,25,2.2 | Desde el umbral, la Cartógrafa mira a Rei una última vez.
+G | Cartógrafa | せんせいも… 帰って ください。 | Sensei mo… kaette kudasai. | Usted también… vuelva a su casa.
+N | Lo dice sin rencor. Ha sido lo peor de todo el viaje. No sé qué dirección darle a eso.
+V | tres-asientos | El vagón, casi vacío. An, junto a la ventana. Rei, de pie en el pasillo. Enfrente, el viejo duerme.
+G | Rei | ここ… あいて いますか？ | Koko… aite imasu ka? | ¿Está… libre este sitio?
+G | An | …あいて います。 | …Aite imasu. | …Está libre.
+N | Me siento. Entre los dos queda un asiento vacío. No lo ha pedido ninguno, y ninguno lo ocupa.
+N | Yo la vendí sin avisar. Ella me salvó sin preguntar. Vamos en el mismo tren. De momento, eso es todo.
+V | capital-alba | Amanece sobre una ciudad inmensa de tejados dorados. El tren entra echando nieve y chispas.
+G | Sora | 到着！ 帰っても いいですよ。 …だめ？ じゃあ、行って！ | Tōchaku! Kaette mo ii desu yo. …Dame? Jā, itte! | ¡Llegada! Podemos volver, si quieren. …¿No? Pues entonces, ¡adelante!
+V | anden-reverencias | Un andén abarrotado. Cientos de personas con mangas hasta el suelo se inclinan unas ante otras. Nadie mira el tren.
+N | Acaba de entrar en su estación un tren hecho con los restos de otros tres, con un silbato que suena a cabra. No se ha vuelto ni una cabeza.
+G | Rei | すみません！ 出口は どこですか？ | Sumimasen! Deguchi wa doko desu ka? | ¡Disculpen! ¿Dónde está la salida?
+V | anden-reverencias@50,60,2 | Un hombre pasa a un palmo de la ventanilla de Rei. Sus ojos lo atraviesan.
+N | El mundo entero ha recuperado las direcciones. Aquí no me han contestado, y no es que no quieran.
+N | Hemos llegado a la capital.
+N | La capital no se ha enterado.

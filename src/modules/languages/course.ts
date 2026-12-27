@@ -1,3 +1,5 @@
+import type { Chapter } from './comic'
+
 // Curso de un idioma. El método es común: cada idioma solo aporta su contenido (src/content/idiomas/<id>.json).
 
 export interface Phrase {
@@ -52,6 +54,8 @@ export interface Course {
   secret: { questions: (Phrase & { id: string })[]; items: (Phrase & { icon: string; yes: string[] })[] }
   letters: { title: string; items: Letter[] }[]
   levels: CourseLevel[]
+  /** Manhwa del idioma, si tiene. Se añade al cargar el curso. */
+  comic?: { id: string; title: string; chapters: Chapter[] }
 }
 
 /** Llena el hueco del patrón con una pieza. */

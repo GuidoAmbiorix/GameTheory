@@ -1,11 +1,13 @@
 import { shallowRef } from 'vue'
 import { db, type CourseGameId } from '@/db/database'
 import { dayOf } from '@/modules/shared/day'
+import { joinComics, parseComic } from './comic'
 import { lessonsOf, type Course } from './course'
 import { cardsOf, dueCards, grade, type Card, type Grade } from './srs'
 
 // Cada archivo de src/content/idiomas es un idioma: basta con añadirlo para que aparezca.
 const files = import.meta.glob<Course>('/src/content/idiomas/*.json', { import: 'default' })
+const comics = import.meta.glob<string>('/docs/manga/*.txt', { query: '?raw', import: 'default' })
 const idOf = (path: string) => path.split('/').pop()!.replace('.json', '')
 const loaded = new Map<string, Promise<Course>>()
 
@@ -19,7 +21,11 @@ export function loadCourse(id: string): Promise<Course> | undefined {
 /** Cursos ya cargados. Las consultas en vivo los leen de aquí: esperar un archivo a mitad de consulta la desconecta de la base. */
 export const courses = shallowRef<Course[]>([])
 export async function loadCourses() {
-  if (!courses.value.length) courses.value = await Promise.all(COURSE_IDS.map((id) => loadCourse(id)!))
+  if (!courses.value.length) {
+    const [list, texts] = await Promise.all([Promise.all(COURSE_IDS.map((id) => loadCourse(id)!)), Promise.all(Object.values(comics).map((f) => f()))])
+    const all = joinComics(texts.map(parseComic))
+    courses.value = list.map((c) => ({ ...c, comic: all.find((x) => x.lang === c.id) }))
+  }
   return courses.value
 }
 export const courseById = (id: string) => courses.value.find((c) => c.id === id)

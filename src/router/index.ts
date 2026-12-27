@@ -25,6 +25,7 @@ const router = createRouter({
       children: [...curriculumRoutes, ...libraryRoutes, ...conceptsRoutes, ...exercisesRoutes, ...notesRoutes, ...searchRoutes, ...rpgRoutes, ...syncRoutes, ...gamesRoutes, ...gymRoutes, ...specialtiesRoutes, ...languagesRoutes, ...calendarRoutes, ...membersRoutes],
     },
     { path: '/admin', name: 'admin', component: () => import('@/modules/members/views/AdminView.vue'), meta: { title: 'Administrar la mesa', open: true } },
+    { path: '/idiomas/:id/manhwa/:chapter', name: 'comic', component: () => import('@/modules/languages/views/ComicView.vue'), meta: { title: 'Manhwa' } },
     { path: '/a-oscuras/:slug/:chapter', name: 'dark', component: () => import('@/modules/immersion/DarkView.vue'), meta: { title: 'A oscuras' } },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
