@@ -9,7 +9,7 @@
  "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
  "intro": "Resolver problemas es una habilidad que se practica con buenas preguntas. Pólya propone cuatro fases, comprender, planear, ejecutar y revisar, y un repertorio de estrategias para cuando te atascas.",
  "whyItMatters": "El método nació en las matemáticas y sirve para cualquier problema difícil. Enseña qué hacer cuando no sabes qué hacer.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -158,8 +158,7 @@
      "title": "¿Usaste todos los datos?",
      "simple": "Un dato sin usar suele ser la pista que falta.",
      "lesson": "Repasa la lista.",
-     "life": "Relee el informe y subraya lo que tu explicación no aprovecha.",
-     "crossRef": "Es seguir la confusión, de Galef."
+     "life": "Relee el informe y subraya lo que tu explicación no aprovecha."
     },
     {
      "title": "Repasar lo que sabes hacer",

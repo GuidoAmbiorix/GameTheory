@@ -9,6 +9,8 @@ import { getChapter, getReadingPos, listChapters, missionsOf, saveReadingPos, to
 import BookReader from '@/modules/reader/BookReader.vue'
 import ExerciseItem from '@/modules/exercises/components/ExerciseItem.vue'
 import ChapterNotes from '@/modules/notes/components/ChapterNotes.vue'
+import RetiredBook from '../components/RetiredBook.vue'
+import { catalog } from '@/content/catalog'
 
 const route = useRoute()
 const { big, toggle: toggleBig } = useBigReader()
@@ -109,6 +111,7 @@ function onMission(idea: number, done: boolean) {
       <div class="mt-4"><ChapterNotes :book-slug="slug" :chapter="n" /></div>
     </details>
   </article>
+  <RetiredBook v-else-if="!catalog[slug]" :slug="slug" />
   <p v-else class="font-mono text-[13px] text-teal">abriendo el libro…</p>
 </template>
 

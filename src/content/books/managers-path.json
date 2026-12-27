@@ -8,7 +8,7 @@
  "whyItMatters": "Es el manual de tu transición profesional: describe exactamente qué se espera en cada paso y cómo hacerlo bien.",
  "level": 5,
  "order": 19,
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 0,
@@ -1287,8 +1287,7 @@
      "title": "Valores y políticas",
      "simple": "Fournier recomienda definir valores centrales para el área de ingeniería y luego aplicarlos de forma concreta: en cómo se contrata, cómo se evalúa, cómo se decide. Los valores sirven cuando ayudan a tomar decisiones difíciles. Por ejemplo, si un valor es la responsabilidad sobre lo que se construye, entonces los equipos atienden sus propios sistemas en producción. Las políticas culturales convierten los valores en reglas prácticas. En resumen: Escribe tus valores y úsalos para decidir de verdad: contratar, evaluar y organizar.",
      "lesson": "Los valores importan solo cuando guían decisiones concretas.",
-     "life": "Elige un valor de tu equipo y revisa si se refleja en cómo contratan y evalúan. Si no, ajusta.",
-     "crossRef": "Complexity of Cooperation, cap. 3: normas y mecanismos."
+     "life": "Elige un valor de tu equipo y revisa si se refleja en cómo contratan y evalúan. Si no, ajusta."
     },
     {
      "title": "La escalera de carrera",

@@ -9,7 +9,7 @@
  "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
  "intro": "Ericsson dedicó su carrera a estudiar a los mejores. Encontró que su diferencia principal es una clase especial de práctica: con meta precisa, esfuerzo en el límite, respuesta inmediata y, si se puede, un maestro.",
  "whyItMatters": "Hacer algo muchos años no te vuelve experto; te vuelve cómodo. Saber practicar permite seguir mejorando a cualquier edad en lo que de verdad te importa.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -172,8 +172,7 @@
      "title": "Medirla",
      "simple": "Puedes comprobar la tuya explicando sin mirar o reconstruyendo de memoria.",
      "lesson": "Los huecos aparecen.",
-     "life": "Cierra este capítulo y dibuja el círculo de la regla con un ejemplo propio.",
-     "crossRef": "Son los bloques de A Mind for Numbers."
+     "life": "Cierra este capítulo y dibuja el círculo de la regla con un ejemplo propio."
     }
    ],
    "leaderChecks": [],

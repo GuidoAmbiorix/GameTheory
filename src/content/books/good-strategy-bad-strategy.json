@@ -8,7 +8,7 @@
  "order": 20,
  "intro": "Rumelt distingue la estrategia de verdad de las metas vacías y los lemas. Una buena estrategia tiene un núcleo: un diagnóstico, una política guía y acciones coherentes. Luego explica las fuentes de poder: apalancamiento, objetivos próximos, sistemas encadenados, diseño, foco, ventaja y dinámica.",
  "whyItMatters": "Te enseña a escribir y defender la estrategia de un equipo o un área: exactamente lo que se espera de un líder técnico. Complementa la teoría de juegos con la estrategia organizacional.",
- "version": 4,
+ "version": 5,
  "chapters": [
   {
    "number": 0,
@@ -1498,7 +1498,7 @@
      "simple": "No basta con pensar qué hará el otro: hay que pensar qué cree el otro que harás tú y cómo se preparará para eso. Ignorarlo lleva a estrategias que el rival ya tenía previstas.",
      "lesson": "En conflicto directo, el error más caro es no modelar el razonamiento del rival sobre ti.",
      "life": "En una negociación de contrato, pregúntate qué cree el proveedor que tú harás si él se demora. Si cree que no harás nada, se demorará.",
-     "crossRef": "Pensamiento de segundo orden y conocimiento interactivo (Bonanno, cap. 8). Ver también Dictator's Handbook, cap. 9, sobre la sensibilidad de las democracias a las bajas."
+     "crossRef": "Pensamiento de segundo orden. Ver también Dictator's Handbook, cap. 9, sobre la sensibilidad de las democracias a las bajas."
     },
     {
      "title": "Lo que ya está decidido",
@@ -3053,7 +3053,7 @@
      "simple": "Ser excelente en algo no te hace excelente en todo. Una empresa que domina una tecnología no tiene por qué dominar el negocio que la usa, y meterse en el terreno de otro, donde él es el fuerte, suele salir mal.",
      "lesson": "Empuja donde tienes ventaja y esquiva las situaciones donde no la tienes; explota las debilidades del rival y no abras con las tuyas.",
      "life": "Si tu equipo es excelente construyendo backend, no asuman también diseño de experiencia de usuario porque sí. Busquen un aliado en lo que no dominan.",
-     "crossRef": "Juego de selección: elegir en qué juego participar es parte de la estrategia (Thinking Strategically)."
+     "crossRef": "Juego de selección: elegir en qué juego participar es parte de la estrategia."
     },
     {
      "title": "Cuando la ventaja es del otro",
@@ -4494,7 +4494,7 @@
      "simple": "Cuando producir una unidad adicional casi no cuesta (como enviar un dato más por una red ya construida) y hay varios competidores con capacidad, el precio tiende a ese casi nada.",
      "lesson": "El costo depende de la decisión que se compara; con competencia, el precio cae al costo marginal.",
      "life": "En servicios de software, el costo de un usuario más suele ser muy bajo. Si tu único diferencial es la capacidad, la competencia te llevará el precio al piso. Busca otra fuente de valor.",
-     "crossRef": "Competencia de Bertrand: con productos idénticos y competencia en precios, el equilibrio es precio igual a costo marginal (Osborne y Games of Strategy).",
+     "crossRef": "Competencia de Bertrand: con productos idénticos y competencia en precios, el equilibrio es precio igual a costo marginal (Games of Strategy).",
      "diagram": {
       "type": "table",
       "caption": "Distintos «costos» según la decisión (ejemplo del capítulo)",
@@ -4617,7 +4617,7 @@
      "simple": "Si un grupo solo mira lo que dicen sus propios miembros, nadie puede ver si están equivocados. Para detectar errores hay que contrastar con evidencia externa al círculo.",
      "lesson": "Para romper un círculo cerrado hay que traer conocimiento externo: datos, historia, principios.",
      "life": "Si tu equipo mide su éxito con métricas que él mismo genera (tickets cerrados, puntos de historia), puede creer que va bien mientras el negocio va mal. Trae una medida externa: satisfacción del usuario, ingresos, incidentes.",
-     "crossRef": "Conocimiento común y creencias en grupo (Bonanno, caps. 8 y 9)."
+     "crossRef": "Conocimiento común y creencias en grupo."
     },
     {
      "title": "El crédito fácil",
@@ -4638,7 +4638,7 @@
      "simple": "Todos creemos que somos la excepción. La estadística dice que casi nunca lo somos.",
      "lesson": "Contrasta siempre tu caso con la tasa de casos parecidos (la visión desde fuera).",
      "life": "Al estimar un proyecto, no partas de tu plan ideal: mira cuánto tardaron proyectos parecidos en tu empresa. Esa es la estimación más honesta.",
-     "crossRef": "Sesgos de pronóstico (cap. 17). Regla de Bayes: la tasa base es el punto de partida antes de los datos del caso (Bonanno, cap. 9)."
+     "crossRef": "Sesgos de pronóstico (cap. 17). Regla de Bayes: la tasa base es el punto de partida antes de los datos del caso."
     },
     {
      "title": "La historia ya lo había mostrado",

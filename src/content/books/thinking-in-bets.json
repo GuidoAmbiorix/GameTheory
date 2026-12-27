@@ -8,7 +8,7 @@
  "whyItMatters": "Es la base de todo lo demás: antes de jugar contra otros, hay que aprender a decidir bien con incertidumbre. Para un líder técnico, cambia cómo se evalúan proyectos, errores y personas.",
  "level": 1,
  "order": 1,
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 1,
@@ -55,7 +55,7 @@
      "simple": "En el ajedrez toda la información está a la vista y casi no hay azar: si pierdes, jugaste peor. En el póker hay cartas ocultas y suerte: puedes jugar bien y perder. La vida se parece al póker, y por eso cuesta tanto aprender de los resultados.",
      "lesson": "La calidad de vida es la suma de la calidad de las decisiones más la suerte, y la información oculta hace difícil aprender de los resultados.",
      "life": "La mayoría de las decisiones de liderazgo (contratar, priorizar, estimar) son póker: información incompleta y azar. No esperes certeza de ajedrez para decidir.",
-     "crossRef": "Juegos de información incompleta (Osborne y Gibbons): no conoces el tipo del otro ni todos los movimientos de la naturaleza."
+     "crossRef": "Juegos de información incompleta: no conoces el tipo del otro ni todos los movimientos de la naturaleza."
     },
     {
      "title": "«No estoy segura»: usar la incertidumbre a nuestro favor",
@@ -293,7 +293,7 @@
      "simple": "Cuando el premio llega siempre que haces algo, aprendes rápido si funciona. Cuando llega solo a veces, es muy difícil saber si lo que haces sirve, y es fácil seguir haciéndolo por costumbre. La suerte y la información oculta nos dan espacio para engañarnos.",
      "lesson": "La suerte e información oculta nos dan espacio para engañarnos sobre por qué ganamos o perdemos.",
      "life": "Las prácticas que «a veces funcionan» (horas extra, presión al equipo) son las más difíciles de abandonar. Mídelas en muchos casos, no en el último.",
-     "crossRef": "Juegos repetidos con ruido (Complexity of Cooperation): el ruido complica saber si el otro desertó o fue un error."
+     "crossRef": "Juegos repetidos con ruido: el ruido complica saber si el otro desertó o fue un error."
     },
     {
      "title": "El sesgo de autoservicio",
@@ -306,15 +306,13 @@
      "title": "Cómo juzgamos a los demás",
      "simple": "Con los demás aplicamos el sesgo al revés: si a otro le va mal, es su culpa; si le va bien, tuvo suerte. Observar a otros es una forma barata de aprender, pero la desperdiciamos porque distorsionamos lo que vemos para sentirnos mejores que ellos.",
      "lesson": "Observar a otros es valioso, pero lo distorsionamos para sentirnos mejor que ellos.",
-     "life": "Cuando otro equipo falle, analiza qué harías tú en su lugar con la información que tenían. Cuando otro equipo triunfe, busca qué hicieron bien en vez de llamarlo suerte.",
-     "crossRef": "Comparación social y envidia (48 Laws, ley 46)."
+     "life": "Cuando otro equipo falle, analiza qué harías tú en su lugar con la información que tenían. Cuando otro equipo triunfe, busca qué hicieron bien en vez de llamarlo suerte."
     },
     {
      "title": "Lo que les pasa a otros se refleja en nosotros",
      "simple": "Nos importa más estar por encima de los demás que estar bien en términos absolutos: muchos prefieren ganar menos si los demás ganan todavía menos. Esa comparación constante con los pares nos lleva a interpretar mal tanto sus éxitos como sus fracasos.",
      "lesson": "La competencia con los pares es una fuente de sesgo que hay que reconocer.",
-     "life": "Cuando un colega ascienda, en vez de buscar razones para restarle mérito, pregúntate qué habilidad mostró que tú podrías desarrollar.",
-     "crossRef": "Preferencias por la posición relativa (48 Laws, ley 46)."
+     "life": "Cuando un colega ascienda, en vez de buscar razones para restarle mérito, pregúntate qué habilidad mostró que tú podrías desarrollar."
     },
     {
      "title": "Cambiar el hábito",
@@ -441,8 +439,7 @@
      "title": "El grupo premia la precisión",
      "simple": "El cerebro busca la aprobación del grupo. Si el grupo aprueba la precisión, la autocrítica y la incertidumbre bien expresada, empezamos a sentirnos bien por hacerlo, incluso cuando estamos solos. Las normas del grupo se vuelven hábitos personales.",
      "lesson": "Interiorizamos la aprobación del grupo y repetimos las conductas que la ganan.",
-     "life": "Reconoce en público a quien admite un error temprano o cambia de opinión con datos. Esa conducta se volverá norma del equipo.",
-     "crossRef": "Complexity of Cooperation: las normas se sostienen por aprobación y sanción del grupo."
+     "life": "Reconoce en público a quien admite un error temprano o cambia de opinión con datos. Esa conducta se volverá norma del equipo."
     },
     {
      "title": "Rendir cuentas mejora el juicio",
@@ -581,8 +578,7 @@
      "title": "Universalismo: no dispares al mensaje",
      "simple": "Una buena idea es buena aunque la diga alguien que no te cae bien, y una mala idea es mala aunque venga de un aliado. Evaluar las ideas por su mérito exige separarlas conscientemente de quien las propone.",
      "lesson": "Evaluar las ideas por su mérito exige separarlas de quien las propone.",
-     "life": "En una revisión de propuestas técnicas, presenta las opciones sin nombre del autor cuando sea posible, y juzga primero los argumentos.",
-     "crossRef": "Ley 9 de Greene: el ego en las discusiones; aquí el antídoto es el universalismo."
+     "life": "En una revisión de propuestas técnicas, presenta las opciones sin nombre del autor cuando sea posible, y juzga primero los argumentos."
     },
     {
      "title": "Desinterés: todos tenemos conflictos de interés",
@@ -707,8 +703,7 @@
      "title": "El tilt: decidir en caliente",
      "simple": "Juzgamos los resultados según el punto de referencia más reciente, no según el balance real. Y cuando un mal resultado nos molesta, entramos en un estado emocional que hace peores las decisiones siguientes. Hay que reconocer ese estado y parar antes de seguir decidiendo.",
      "lesson": "Las emociones de un resultado reciente contaminan las decisiones siguientes.",
-     "life": "Después de una reunión difícil o un incidente grave, no tomes decisiones importantes en la siguiente hora. Pon la regla por escrito para tu equipo.",
-     "crossRef": "Ley 39 de Greene: la calma como ventaja."
+     "life": "Después de una reunión difícil o un incidente grave, no tomes decisiones importantes en la siguiente hora. Pon la regla por escrito para tu equipo."
     },
     {
      "title": "Comprometerse por adelantado",
@@ -736,7 +731,7 @@
      "simple": "Mirar el futuro desde el presente distorsiona. Es mejor imaginarse al final: suponer que el proyecto salió bien y preguntar cómo (backcasting), o que fracasó y preguntar por qué (premortem). Y cuando ocurra algo, recordar que los otros caminos también eran posibles evita el sesgo retrospectivo.",
      "lesson": "Trabajar hacia atrás desde el futuro mejora la planificación, y conservar el árbol completo evita el sesgo retrospectivo.",
      "life": "Haz un premortem al inicio de cada proyecto importante: diez minutos para que cada persona escriba por qué podría fracasar. Guarda las probabilidades que estimaron para revisarlas al final.",
-     "crossRef": "Inducción hacia atrás (Ley 29 de Greene y Art of Strategy): razonar desde el final del juego."
+     "crossRef": "Inducción hacia atrás (The Art of Strategy): razonar desde el final del juego."
     }
    ],
    "case": {

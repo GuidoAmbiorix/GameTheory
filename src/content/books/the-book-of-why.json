@@ -9,7 +9,7 @@
  "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
  "intro": "Durante un siglo la estadística evitó hablar de causas. Pearl ofrece un lenguaje para hacerlo: diagramas con flechas, una escalera de tres peldaños y reglas para saber cuándo los datos pueden contestar «¿qué pasaría si…?».",
  "whyItMatters": "Las decisiones dependen de causas y no de coincidencias. Dibujar lo que crees que causa qué evita controlar lo que no debes y muestra qué te falta por medir.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -504,8 +504,7 @@
      "title": "Aprender",
      "simple": "Los contrafactuales permiten corregir sin repetir el desastre.",
      "lesson": "Son imaginación con reglas.",
-     "life": "Escribe tras un proyecto un cambio pequeño y su efecto probable.",
-     "crossRef": "Compáralo con las historias alternativas de Taleb."
+     "life": "Escribe tras un proyecto un cambio pequeño y su efecto probable."
     }
    ],
    "leaderChecks": [],

@@ -9,7 +9,7 @@
  "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
  "intro": "Discutir bien no es pelear: es lograr que alguien quiera cambiar de ánimo, de idea o de conducta. Heinrichs lleva la retórica clásica a la cocina, la oficina y la política.",
  "whyItMatters": "Todos argumentamos cada día, casi siempre sin saber qué queremos conseguir. Conocer los recursos te vuelve más convincente y, sobre todo, más difícil de engañar.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -610,8 +610,7 @@
      "title": "Ver la apertura",
      "simple": "Una mala experiencia reciente, un cambio de jefe o una duda expresada abren un momento.",
      "lesson": "Espera o créalo.",
-     "life": "Anota las señales de que tu jefatura está receptiva y guarda tu petición para entonces.",
-     "crossRef": "Pre-Suasion estudia ese instante previo."
+     "life": "Anota las señales de que tu jefatura está receptiva y guarda tu petición para entonces."
     },
     {
      "title": "Elegir el canal",

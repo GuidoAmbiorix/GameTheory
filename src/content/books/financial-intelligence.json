@@ -9,7 +9,7 @@
  "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle.",
  "intro": "Las cuentas de una empresa contienen reglas y también juicios. El libro enseña a leer el estado de resultados, el balance y el flujo de efectivo, a usar razones financieras y a evaluar inversiones.",
  "whyItMatters": "Quien no entiende los números depende de quien se los cuenta. Leerlos te permite proponer, defender y decidir con el lenguaje de la dirección.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -354,8 +354,7 @@
      "title": "Los supuestos deciden",
      "simple": "Pequeños cambios en ventas o plazo cambian el resultado.",
      "lesson": "Prueba el caso malo.",
-     "life": "Presenta siempre tres escenarios y di cuál supuesto pesa más.",
-     "crossRef": "Es el rango de Decisive."
+     "life": "Presenta siempre tres escenarios y di cuál supuesto pesa más."
     },
     {
      "title": "Dinero en el tiempo",

@@ -8,7 +8,7 @@
  "intro": "Explica cómo manejar las conversaciones donde hay mucho en juego, opiniones opuestas y emociones fuertes: empezar por lo que de verdad quieres, notar cuándo se pierde la seguridad, controlar tus propias historias, expresar tu punto sin imponerlo y convertir el diálogo en acción.",
  "whyItMatters": "Las decisiones más importantes de un equipo se juegan en conversaciones difíciles. Para un líder, dominarlas evita que los problemas se pudran en silencio o exploten.",
  "slug": "crucial-conversations",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -170,8 +170,7 @@
      "title": "Trabajar primero en uno mismo",
      "simple": "El único que puedes controlar en una conversación eres tú. Antes de intentar cambiar a los demás, hay que revisar las propias intenciones y emociones, porque son las que más influyen en cómo saldrá la conversación.",
      "lesson": "Empieza por cambiarte a ti mismo.",
-     "life": "Antes de una conversación difícil, dedica unos minutos a revisar qué sientes y qué quieres lograr.",
-     "crossRef": "Conecta con dominar las emociones de Greene."
+     "life": "Antes de una conversación difícil, dedica unos minutos a revisar qué sientes y qué quieres lograr."
     },
     {
      "title": "Cuando el objetivo cambia",

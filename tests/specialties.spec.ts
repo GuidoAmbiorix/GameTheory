@@ -8,10 +8,13 @@ import { actionOfDay, pickOfDay } from '@/modules/specialties/action'
 
 describe('especializaciones', () => {
   const open = SPECIALTIES.filter((s) => s.id !== adultArea?.specialty.id && !s.courses)
-  it('las publicadas son nueve y cada libro de la ruta está en una sola', () => {
+  it('las publicadas son nueve, cada libro está en una sola y el temario no nombra otros', () => {
     expect(open).toHaveLength(9)
-    const mine = open.flatMap((s) => s.books).sort()
-    expect(mine).toEqual(curriculum.levels.flatMap((l) => l.books).sort())
+    const mine = open.flatMap((s) => s.books)
+    expect(new Set(mine).size).toBe(mine.length)
+    const listed = curriculum.levels.flatMap((l) => l.books)
+    expect(new Set(listed).size).toBe(listed.length)
+    expect(listed.filter((b) => !mine.includes(b))).toEqual([])
   })
   it('ningún asiento está vacío: tiene libros o cursos', () => {
     expect(SPECIALTIES.filter((s) => !s.books.length && !s.courses)).toEqual([])

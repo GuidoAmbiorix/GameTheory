@@ -9,7 +9,7 @@
  "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas; puede faltar algún detalle.",
  "intro": "Los cambios grandes salen de mejoras pequeñas y repetidas. El libro da un sistema de cuatro leyes para crear un hábito y su inverso para dejarlo.",
  "whyItMatters": "Una estrategia que depende de la voluntad de cada día falla. Los hábitos la convierten en conducta automática.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -84,8 +84,7 @@
      "title": "La identidad también frena",
      "simple": "«Soy malo con los números» dirige tu conducta igual.",
      "lesson": "Revisa tus etiquetas.",
-     "life": "Cambia «no soy bueno en esto» por «todavía estoy aprendiendo».",
-     "crossRef": "Coincide con llevar la identidad ligera, de Galef."
+     "life": "Cambia «no soy bueno en esto» por «todavía estoy aprendiendo»."
     }
    ],
    "leaderChecks": [],
@@ -260,8 +259,7 @@
      "title": "Un lugar, un uso",
      "simple": "Mezclar actividades mezcla señales. Donde trabajas y descansas a la vez, gana lo más fácil.",
      "lesson": "Separa zonas.",
-     "life": "Usa una silla solo para leer. Si vas a mirar el teléfono, levántate.",
-     "crossRef": "Es el principio de Nudge."
+     "life": "Usa una silla solo para leer. Si vas a mirar el teléfono, levántate."
     }
    ],
    "leaderChecks": [],

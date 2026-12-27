@@ -48,12 +48,6 @@
   "definition": "Diferencia entre el costo total obtenido y el costo de haber jugado siempre la mejor acción fija en retrospectiva. Un algoritmo es sin arrepentimiento si esa diferencia promedio tiende a cero."
  },
  {
-  "slug": "asignacion-monotona",
-  "term": "Asignación monótona",
-  "english": "Monotone allocation rule",
-  "definition": "Regla en la que aumentar la oferta propia, con las demás fijas, nunca reduce lo que uno recibe."
- },
- {
   "slug": "auditoria-de-ruido",
   "term": "Auditoría de ruido",
   "english": "Noise audit",
@@ -82,12 +76,6 @@
   "term": "Bandido estacionario",
   "english": "Stationary bandit",
   "definition": "Idea de Mancur Olson: un gobernante que espera quedarse mucho tiempo tiene interés en que la gente produzca para seguir cobrándole, por lo que extrae menos y protege más que un bandido de paso."
- },
- {
-  "slug": "bienestar-social",
-  "term": "Bienestar social",
-  "english": "Social welfare",
-  "definition": "Suma de las valoraciones de los participantes por lo que reciben; un mecanismo que lo maximiza asigna cada bien a quien más lo valora."
  },
  {
   "slug": "calibracion-de-desempeno",
@@ -130,12 +118,6 @@
   "term": "Ciclo de refuerzo",
   "english": "Reinforcing feedback loop",
   "definition": "Ciclo de retroalimentación que amplifica el cambio: más produce más o menos produce menos, generando crecimiento exponencial o colapso."
- },
- {
-  "slug": "ciclos-de-maximo-intercambio",
-  "term": "Ciclos de máximo intercambio",
-  "english": "Top Trading Cycles",
-  "definition": "Algoritmo de intercambio sin dinero: cada persona apunta al dueño de su bien favorito, se ejecutan los ciclos formados y se repite. Es veraz y su resultado no puede mejorarse por ningún grupo que intercambie por su cuenta."
  },
  {
   "slug": "competencia-perfecta",
@@ -192,18 +174,6 @@
   "definition": "Capacidad de una organización de entregar software con rapidez y estabilidad, medida con cuatro métricas: tiempo de entrega, frecuencia de despliegue, tiempo de recuperación y tasa de fallos en cambios."
  },
  {
-  "slug": "desigualdad-del-profeta",
-  "term": "Desigualdad del profeta",
-  "english": "Prophet inequality",
-  "definition": "Resultado que garantiza que, al observar valores aleatorios en secuencia, una regla de un solo umbral obtiene en promedio al menos la mitad de lo que lograría alguien que conoce todos los valores de antemano."
- },
- {
-  "slug": "dinamica-de-mejor-respuesta",
-  "term": "Dinámica de mejor respuesta",
-  "english": "Best-response dynamics",
-  "definition": "Proceso en el que, mientras algún jugador pueda mejorar, uno de ellos cambia a su mejor estrategia dados los demás; en juegos de potencial siempre termina en un equilibrio de Nash puro."
- },
- {
   "slug": "diseno-de-mercados",
   "term": "Diseño de mercados",
   "english": "Market design",
@@ -252,28 +222,10 @@
   "definition": "Forma de decidir que considera cada decisión de riesgo como parte de un conjunto de decisiones similares, lo que reduce el peso de la aversión a la pérdida y mejora el resultado total."
  },
  {
-  "slug": "enrutamiento-egoista",
-  "term": "Enrutamiento egoísta",
-  "english": "Selfish routing",
-  "definition": "Modelo de red en el que cada unidad de tráfico elige la ruta de menor costo para ella; en equilibrio todas las rutas usadas tienen el mismo costo, que puede ser mayor que en el reparto óptimo."
- },
- {
   "slug": "entrega-continua",
   "term": "Entrega continua",
   "english": "Continuous delivery",
   "definition": "Conjunto de capacidades (control de versiones de todo, automatización de despliegues, integración continua, pruebas automatizadas, lotes pequeños) que permiten llevar cambios a producción de forma segura, rápida y sostenible."
- },
- {
-  "slug": "equilibrio-correlacionado",
-  "term": "Equilibrio correlacionado",
-  "english": "Correlated equilibrium",
-  "definition": "Distribución sobre perfiles de estrategias tal que, si un coordinador sortea un perfil y recomienda a cada jugador su parte, a nadie le conviene desobedecer su recomendación. Incluye a los equilibrios de Nash."
- },
- {
-  "slug": "equilibrio-fuerte",
-  "term": "Equilibrio fuerte",
-  "english": "Strong Nash equilibrium",
-  "definition": "Perfil de estrategias en el que ningún grupo de jugadores puede desviarse en conjunto de forma que todos sus miembros mejoren."
  },
  {
   "slug": "equipo-de-plataforma",
@@ -292,12 +244,6 @@
   "term": "Espesor del mercado",
   "english": "Market thickness",
   "definition": "Cantidad de participantes que están disponibles al mismo tiempo en un mercado. Un mercado espeso ofrece muchas opciones y facilita encontrar buenas coincidencias."
- },
- {
-  "slug": "estados-de-un-equipo",
-  "term": "Estados de un equipo",
-  "english": "Four states of a team",
-  "definition": "Modelo de Larson: un equipo puede estar quedándose atrás (contratar), a flote (consolidar), pagando deuda (dar tiempo) o innovando (mantener holgura); cada estado requiere una solución distinta."
  },
  {
   "slug": "estrategia-de-ingenieria",
@@ -438,18 +384,6 @@
   "definition": "Fenómeno por el que una persona prefiere una opción al evaluarla sola y la otra al compararlas lado a lado, porque cada modo de evaluación resalta aspectos distintos."
  },
  {
-  "slug": "juego-de-potencial",
-  "term": "Juego de potencial",
-  "english": "Potential game",
-  "definition": "Juego en el que existe una función global, el potencial, tal que cuando un jugador cambia de estrategia, el cambio en su costo es igual al cambio en el potencial. Siempre tiene al menos un equilibrio de Nash puro."
- },
- {
-  "slug": "juego-suave",
-  "term": "Juego suave",
-  "english": "Smooth game",
-  "definition": "Juego que cumple una desigualdad que acota la suma de los costos de desviarse cada uno hacia el resultado óptimo; garantiza una misma cota del precio de la anarquía para todos los conceptos de equilibrio, incluido el aprendizaje sin arrepentimiento."
- },
- {
   "slug": "juicio-mecanico",
   "term": "Juicio mecánico",
   "english": "Mechanical (algorithmic) prediction",
@@ -462,12 +396,6 @@
   "definition": "Juicio que pronostica algo verificable en el futuro, como el desempeño de un candidato; se distingue del juicio evaluativo, que asigna valor según criterios."
  },
  {
-  "slug": "lema-de-myerson",
-  "term": "Lema de Myerson",
-  "english": "Myerson's lemma",
-  "definition": "Resultado que dice que, en entornos de un solo parámetro, una regla de asignación se puede implementar con verdad dominante si y solo si es monótona, y que en ese caso los pagos que lo logran son únicos."
- },
- {
   "slug": "ley-de-los-pequenos-numeros",
   "term": "Ley de los pequeños números",
   "english": "Law of small numbers",
@@ -478,12 +406,6 @@
   "term": "Ley del menor esfuerzo",
   "english": "Law of least effort",
   "definition": "Tendencia a elegir, entre varias formas de lograr un objetivo, la que exige menos esfuerzo mental."
- },
- {
-  "slug": "libertades-positivas-y-negativas",
-  "term": "Libertades positivas y negativas",
-  "english": "Positive and negative freedoms",
-  "definition": "Una libertad positiva es la libertad de hacer algo; una negativa es la libertad de que algo no te ocurra. Conceder una libertad positiva a unos suele quitar una negativa a otros, y equilibrarlas es tarea de la gestión."
  },
  {
   "slug": "liderazgo-transformacional",
@@ -516,12 +438,6 @@
   "definition": "Sistema de asignación que da prioridad a quienes pusieron cada opción en primer lugar; castiga a quien pide lo que quiere y no lo obtiene, por lo que invita a mentir sobre las preferencias."
  },
  {
-  "slug": "mecanismo-vcg",
-  "term": "Mecanismo VCG",
-  "english": "Vickrey-Clarke-Groves mechanism",
-  "definition": "Mecanismo que elige el resultado que maximiza el bienestar total informado y cobra a cada participante la pérdida que su presencia causa a los demás; hace dominante decir la verdad en cualquier entorno."
- },
- {
   "slug": "mentalidad-abierta-activa",
   "term": "Mentalidad abierta activa",
   "english": "Actively open-minded thinking",
@@ -544,12 +460,6 @@
   "term": "Métricas de control",
   "english": "Baseline (countervailing) metrics",
   "definition": "Métricas que acompañan a una meta de mejora para proteger lo que no debe empeorar, por ejemplo la estabilidad cuando se busca acelerar los despliegues."
- },
- {
-  "slug": "migracion-tecnica",
-  "term": "Migración técnica",
-  "english": "Technical migration",
-  "definition": "Proceso de mover a todos los equipos de un sistema viejo a uno nuevo; según Larson, es la única forma escalable de pagar la deuda técnica y solo aporta valor cuando se completa y se retira el sistema viejo."
  },
  {
   "slug": "modelo-de-decision-en-tres-etapas",
@@ -594,12 +504,6 @@
   "definition": "Estructura que combina grupos organizados por función (especialidad) y grupos organizados por misión (producto o cliente), porque cada forma resuelve problemas distintos."
  },
  {
-  "slug": "paradoja-de-braess",
-  "term": "Paradoja de Braess",
-  "english": "Braess's paradox",
-  "definition": "Fenómeno en el que agregar un camino rápido a una red de tráfico empeora el tiempo de viaje de todos en el equilibrio, porque los conductores egoístas lo sobreusan."
- },
- {
   "slug": "paseo-aleatorio",
   "term": "Paseo aleatorio",
   "english": "Random walk",
@@ -630,22 +534,10 @@
   "definition": "Forma de analizar los problemas como sistemas de elementos interconectados, cuyo comportamiento surge de su estructura de stocks, flujos y ciclos de retroalimentación."
  },
  {
-  "slug": "pesos-multiplicativos",
-  "term": "Pesos multiplicativos",
-  "english": "Multiplicative weights",
-  "definition": "Algoritmo de aprendizaje que mantiene un peso por acción, lo reduce multiplicativamente según el costo observado y elige con probabilidad proporcional al peso; garantiza arrepentimiento bajo incluso contra un adversario."
- },
- {
   "slug": "planos-de-fractura",
   "term": "Planos de fractura",
   "english": "Fracture planes",
   "definition": "Líneas naturales por donde dividir un sistema de software para que cada parte la maneje un equipo, como el dominio de negocio, el cumplimiento regulatorio, la cadencia de cambio o el perfil de riesgo."
- },
- {
-  "slug": "pls-completitud",
-  "term": "PLS-completitud",
-  "english": "PLS-completeness",
-  "definition": "Propiedad de los problemas de búsqueda local más difíciles de su clase: siempre tienen solución y se puede verificar rápido, pero no se conoce un algoritmo rápido para encontrarla. Calcular equilibrios puros en juegos de congestión es PLS-completo."
  },
  {
   "slug": "poder-de-la-escasez",
@@ -660,28 +552,10 @@
   "definition": "Tendencia de un grupo que delibera a terminar en una posición más extrema que el promedio inicial de las opiniones de sus miembros."
  },
  {
-  "slug": "ppad-completitud",
-  "term": "PPAD-completitud",
-  "english": "PPAD-completeness",
-  "definition": "Propiedad de los problemas más difíciles de la clase PPAD, cuyas soluciones existen por un argumento de paridad en un grafo enorme. Calcular un equilibrio de Nash mixto, incluso con dos jugadores, es PPAD-completo."
- },
- {
   "slug": "senal-de-precios",
   "term": "Precio como señal",
   "english": "Price signal",
   "definition": "Función de los precios de resumir información dispersa sobre escasez y valor, para que cada persona ajuste sus decisiones sin conocer toda la información."
- },
- {
-  "slug": "precio-de-la-anarquia",
-  "term": "Precio de la anarquía",
-  "english": "Price of anarchy",
-  "definition": "Cociente entre el costo del peor equilibrio y el costo del resultado óptimo; mide cuánto se pierde cuando cada participante actúa por su cuenta."
- },
- {
-  "slug": "precio-de-la-estabilidad",
-  "term": "Precio de la estabilidad",
-  "english": "Price of stability",
-  "definition": "Cociente entre el costo del mejor equilibrio y el costo óptimo; mide la pérdida cuando se puede sugerir a los jugadores el equilibrio más conveniente."
  },
  {
   "slug": "priming",
@@ -694,12 +568,6 @@
   "term": "Principio de Peter",
   "english": "Peter principle",
   "definition": "Tendencia a ascender a las personas cada vez que rinden bien, hasta que llegan a un puesto donde ya no rinden; se evita ascendiendo según la capacidad para el nuevo rol."
- },
- {
-  "slug": "problema-de-exposicion",
-  "term": "Problema de exposición",
-  "english": "Exposure problem",
-  "definition": "Riesgo de quien quiere objetos complementarios y los puja por separado: puede ganar solo una parte a un precio alto que, sin el resto, no le sirve."
  },
  {
   "slug": "proposito-y-respeto-mutuo",
@@ -840,22 +708,10 @@
   "definition": "Un stock es una cantidad acumulada en un sistema (agua, dinero, conocimiento); los flujos son las entradas y salidas que lo aumentan o disminuyen. Un stock solo cambia a través de sus flujos."
  },
  {
-  "slug": "subasta-combinatoria",
-  "term": "Subasta combinatoria",
-  "english": "Combinatorial auction",
-  "definition": "Subasta de varios objetos en la que los participantes pueden valorar y ofrecer por paquetes, porque el valor de un objeto depende de qué otros consiguen."
- },
- {
   "slug": "subasta-por-lotes",
   "term": "Subasta por lotes",
   "english": "Frequent batch auction",
   "definition": "Mecanismo que reúne las órdenes durante un intervalo corto y las procesa todas juntas por precio, de modo que ser una fracción de segundo más rápido deja de dar ventaja."
- },
- {
-  "slug": "teorema-de-bulow-klemperer",
-  "term": "Teorema de Bulow-Klemperer",
-  "english": "Bulow-Klemperer theorem",
-  "definition": "Resultado según el cual una subasta de segundo precio sin reserva con un participante adicional rinde al menos tanto ingreso esperado como la subasta óptima con los participantes originales (en el caso simétrico y regular)."
  },
  {
   "slug": "teoria-de-las-perspectivas",
@@ -892,12 +748,6 @@
   "term": "Trayectorias de crecimiento",
   "english": "Growth trajectories (rock stars and superstars)",
   "definition": "Distinción de Kim Scott entre personas en crecimiento rápido, que buscan nuevos desafíos (superestrellas), y personas en crecimiento gradual, que buscan estabilidad y excelencia (estrellas de rock); ambas son valiosas y cambian con la vida."
- },
- {
-  "slug": "valoracion-virtual",
-  "term": "Valoración virtual",
-  "english": "Virtual valuation",
-  "definition": "Cantidad φ(v) = v − (1 − F(v))/f(v) que mide el ingreso que aporta en promedio un participante con valoración v; maximizar el ingreso esperado equivale a maximizar la suma de valoraciones virtuales de los ganadores."
  },
  {
   "slug": "ventaja-comparativa",
@@ -959,12 +809,6 @@
   "definition": "Anuncios de lo que de todos modos te convendría hacer. Informan, no manipulan."
  },
  {
-  "slug": "agenda-binaria",
-  "term": "Agenda binaria",
-  "english": "Binary agenda",
-  "definition": "Procedimiento de votación en etapas en el que cada votación es entre dos opciones y su resultado determina la siguiente votación o la decisión final."
- },
- {
   "slug": "agente-con-mandato",
   "term": "Agente con mandato",
   "english": "mandated agent",
@@ -986,12 +830,6 @@
   "slug": "aleatorizacion-coordinada",
   "term": "Aleatorización coordinada",
   "definition": "Usar una señal que ambos ven (como la lluvia) para repartirse los equilibrios sin chocar."
- },
- {
-  "slug": "algoritmo-genetico",
-  "term": "Algoritmo genético",
-  "english": "Genetic algorithm",
-  "definition": "Técnica de búsqueda de John Holland inspirada en la evolución: una población de soluciones se reproduce según su éxito, con cruce entre padres y mutaciones, y mejora generación tras generación."
  },
  {
   "slug": "alianza-estrategica",
@@ -1072,28 +910,10 @@
   "definition": "Prever aspectos predecibles del comportamiento de otros (clientes, rivales) o de tendencias en marcha para convertirlos en ventaja."
  },
  {
-  "slug": "anuncio-publico",
-  "term": "Anuncio público",
-  "english": "Public announcement",
-  "definition": "Información comunicada a todos a la vez, de modo que todos ven que los demás la reciben. Convierte un hecho en conocimiento común aunque cada uno ya lo supiera."
- },
- {
   "slug": "apalancamiento",
   "term": "Apalancamiento estratégico",
   "english": "Strategic leverage",
   "definition": "Según Rumelt, el poder que obtiene una estrategia al concentrar esfuerzo, en el momento justo, sobre un objetivo clave que desata una cascada de resultados. Nace de la anticipación, de identificar un punto de pivote y de la concentración."
- },
- {
-  "slug": "aprendizaje-desacoplado",
-  "term": "Aprendizaje desacoplado",
-  "english": "Uncoupled learning",
-  "definition": "Proceso de aprendizaje en el que cada jugador ajusta su conducta usando solo su propio pago, sin información sobre las estrategias o los pagos de los demás."
- },
- {
-  "slug": "aprendizaje-direccional",
-  "term": "Aprendizaje direccional",
-  "english": "Directional learning",
-  "definition": "Regla de ajuste en la que el jugador sigue cambiando su acción en la dirección que antes aumentó su pago y la invierte si el pago bajó. No requiere conocer el juego ni a los demás."
  },
  {
   "slug": "aprovechado",
@@ -1106,12 +926,6 @@
   "term": "Aptitud",
   "english": "Fitness",
   "definition": "Pago de un fenotipo en un juego evolutivo, medido como su éxito reproductivo o su tasa de imitación; los fenotipos de mayor aptitud crecen en la población."
- },
- {
-  "slug": "aptitud-biologica",
-  "term": "Aptitud biológica",
-  "english": "Fitness",
-  "definition": "Éxito reproductivo de un organismo, medido por el número esperado de descendientes; es el pago en los juegos evolutivos."
  },
  {
   "slug": "aptitud-inclusiva",
@@ -1195,12 +1009,6 @@
   "term": "Aversión al riesgo",
   "english": "Risk aversion",
   "definition": "Preferencia por un resultado seguro sobre una lotería con el mismo valor esperado. Se refleja en una utilidad que crece cada vez más despacio con el dinero."
- },
- {
-  "slug": "axioma-de-independencia",
-  "term": "Axioma de independencia",
-  "english": "Independence axiom",
-  "definition": "Si te da igual un resultado que cierta lotería, sustituir uno por otro dentro de cualquier lotería no cambia cuánto te gusta esa lotería. Es el axioma clave de la utilidad esperada."
  },
  {
   "slug": "ayuda-por-politicas",
@@ -1324,18 +1132,6 @@
   "definition": "Mensajes que no cuestan nada enviar y no comprometen a nada; por eso un receptor racional solo les cree cuando los intereses de ambos están alineados."
  },
  {
-  "slug": "chivo-expiatorio",
-  "term": "Chivo expiatorio",
-  "english": "Scapegoat",
-  "definition": "Persona a la que se le carga la culpa de un error ajeno para proteger la reputación del verdadero responsable. Funciona cuando los observadores no saben quién decidió; en grupos que se comunican, suele descubrirse y destruye la confianza."
- },
- {
-  "slug": "ciclo-superior-de-intercambio",
-  "term": "Ciclo superior de intercambio",
-  "english": "Top trading cycle procedure",
-  "definition": "Procedimiento en el que cada persona señala al dueño de su objeto favorito, se ejecutan los intercambios en los ciclos que se forman y se repite con quienes quedan; produce el único reparto del núcleo fuerte en el intercambio de casas."
- },
- {
   "slug": "cierre-prematuro",
   "term": "Cierre prematuro",
   "english": "Quick closure",
@@ -1346,12 +1142,6 @@
   "term": "Cisne Negro",
   "english": "Black Swan",
   "definition": "En Voss, información oculta e inesperada sobre la contraparte que, si se descubre, cambia por completo la negociación."
- },
- {
-  "slug": "clausula-de-cliente-mas-favorecido",
-  "term": "Cláusula de cliente más favorecido",
-  "english": "Most-favored-customer clause",
-  "definition": "Promesa de darle a ciertos clientes el mejor precio que se le dé a cualquiera; parece proteger al comprador, pero quita incentivos a dar descuentos selectivos y puede sostener precios altos."
  },
  {
   "slug": "cleptocracia",
@@ -1472,12 +1262,6 @@
   "definition": "Desacuerdo abierto sobre ideas y decisiones, con reglas y respeto, que mejora los resultados del grupo en lugar de dañar las relaciones."
  },
  {
-  "slug": "conjunto-de-ciclo-superior",
-  "term": "Conjunto de ciclo superior",
-  "english": "Top cycle set",
-  "definition": "Conjunto de alternativas que vencen por mayoría a todas las demás, de forma directa o a través de una cadena de victorias; contiene todo resultado posible del voto sofisticado en agendas binarias."
- },
- {
   "slug": "conjunto-de-informacion",
   "term": "Conjunto de información",
   "english": "Information set",
@@ -1490,34 +1274,10 @@
   "definition": "Todos lo saben, todos saben que todos lo saben, y así infinitamente."
  },
  {
-  "slug": "conocimiento-interactivo",
-  "term": "Conocimiento interactivo",
-  "english": "Interactive knowledge",
-  "definition": "Lo que cada individuo sabe sobre lo que saben los demás, en cadenas como «2 sabe que 1 sabe E». Se calcula componiendo los operadores de conocimiento de cada uno."
- },
- {
   "slug": "consideracion-positiva-incondicional",
   "term": "Consideración positiva incondicional",
   "english": "Unconditional positive regard",
   "definition": "Idea de Carl Rogers: aceptar a la persona tal como es, sin condiciones; solo así se siente segura para mostrarse y cambiar."
- },
- {
-  "slug": "consistencia-agm",
-  "term": "Consistencia AGM",
-  "english": "AGM-consistency",
-  "definition": "Propiedad de una evaluación cuando un orden de plausibilidad la explica: las acciones jugadas con probabilidad positiva son las que preservan la plausibilidad y las creencias ponen peso solo en las historias más plausibles de cada conjunto de información."
- },
- {
-  "slug": "consistencia-bayesiana",
-  "term": "Consistencia bayesiana",
-  "english": "Bayesian consistency",
-  "definition": "Requisito de que, dentro de cada nivel de un orden de plausibilidad, las creencias salgan por regla de Bayes de una sola distribución coherente con las estrategias: Bayes «mientras se pueda», también después de una sorpresa."
- },
- {
-  "slug": "consistencia-de-harsanyi",
-  "term": "Consistencia de Harsanyi",
-  "english": "Harsanyi consistency",
-  "definition": "Propiedad de las creencias de los tipos cuando existe un prior común sobre los perfiles de tipos del que cada creencia se obtiene condicionando en el propio tipo."
  },
  {
   "slug": "conteo-de-borda",
@@ -1637,12 +1397,6 @@
   "definition": "Según Rumelt, el crecimiento que resulta de una ventaja real: mejores productos, más eficiencia o una demanda que crece por méritos propios. Es la recompensa de competir bien, no un objetivo que se compra."
  },
  {
-  "slug": "crecimiento-superexponencial",
-  "term": "Crecimiento superexponencial",
-  "english": "Super-exponential growth",
-  "definition": "Crecimiento cuya tasa aumenta con el tiempo. Es insostenible y, en precios o expectativas, es señal de burbuja."
- },
- {
   "slug": "credibilidad",
   "term": "Credibilidad",
   "english": "Credibility",
@@ -1653,12 +1407,6 @@
   "term": "Creencia",
   "english": "Belief",
   "definition": "Estado mental parecido al conocimiento pero que puede ser falso: se cree E si todos los estados que se consideran posibles están en E, aunque el estado real no esté entre ellos."
- },
- {
-  "slug": "creencia-comun",
-  "term": "Creencia común",
-  "english": "Common belief",
-  "definition": "Todos creen E, todos creen que todos creen E, y así infinitamente. A diferencia del conocimiento común, puede referirse a algo falso."
  },
  {
   "slug": "creencia-en-un-mundo-justo",
@@ -1695,12 +1443,6 @@
   "term": "Delegación estratégica",
   "english": "Delegation",
   "definition": "Entregar la decisión, o parte de tu interés, a un agente con incentivos distintos (más duros o más firmes) para que tus amenazas o tu resistencia resulten creíbles."
- },
- {
-  "slug": "dependencia-de-la-trayectoria",
-  "term": "Dependencia de la trayectoria",
-  "english": "Path dependence",
-  "definition": "Situación en la que los resultados actuales dependen de decisiones o accidentes tempranos que quedaron fijados, aunque no fueran óptimos."
  },
  {
   "slug": "deposito-en-garantia",
@@ -1756,12 +1498,6 @@
   "definition": "Diferencia entre el precio al que un intermediario compra y el precio al que vende; mientras más información privada teme enfrentar, más amplio lo pone."
  },
  {
-  "slug": "dilema-de-los-rehenes",
-  "term": "Dilema de los rehenes",
-  "english": "Hostages' dilemma",
-  "definition": "Dilema del prisionero con muchas personas: todos ganarían actuando juntos contra quien los domina, pero nadie quiere ser el primero, porque el primero paga el castigo."
- },
- {
   "slug": "dilema-del-prisionero",
   "term": "Dilema del prisionero",
   "english": "Prisoners' dilemma",
@@ -1786,12 +1522,6 @@
   "definition": "Crear reglas e incentivos para que otros actúen o revelen información como te conviene."
  },
  {
-  "slug": "distribucion-acumulada",
-  "term": "Distribución acumulada",
-  "english": "Cumulative probability distribution",
-  "definition": "Función F que da, para cada número x, la probabilidad de obtener un valor menor o igual que x."
- },
- {
   "slug": "disuadir-y-obligar",
   "term": "Disuadir y obligar",
   "english": "deterrence, compellence",
@@ -1810,22 +1540,10 @@
   "definition": "Estudio de procedimientos para repartir bienes o tareas entre personas de modo que el resultado sea aceptable para todos, por ejemplo sin envidia: nadie prefiere la porción de otro."
  },
  {
-  "slug": "dominancia-debil",
-  "term": "Dominancia débil",
-  "english": "Weak domination",
-  "definition": "Una acción domina débilmente a otra si nunca es peor, sea lo que sea que hagan los demás, y es estrictamente mejor en al menos un caso. A diferencia de la estricta, una acción débilmente dominada puede aparecer en un equilibrio de Nash."
- },
- {
   "slug": "dominancia-por-mezcla",
   "term": "Dominancia por una estrategia mixta",
   "english": "Domination by a mixed strategy",
   "definition": "Situación en que una estrategia pura rinde menos que cierta combinación aleatoria de otras estrategias frente a cualquier acción del rival, aunque ninguna estrategia pura la domine por sí sola."
- },
- {
-  "slug": "duopolio-de-stackelberg",
-  "term": "Duopolio de Stackelberg",
-  "english": "Stackelberg duopoly",
-  "definition": "Modelo en el que una empresa elige su producción primero y la rival responde después de observarla; el líder suele producir y ganar más que en Cournot."
  },
  {
   "slug": "economia-conductual",
@@ -1958,12 +1676,6 @@
   "definition": "Asignación de parejas en la que nadie prefiere estar solo y ninguna pareja de personas se prefiere mutuamente a sus parejas actuales; es el núcleo de un juego de emparejamiento."
  },
  {
-  "slug": "emparejamiento-meritocratico",
-  "term": "Emparejamiento meritocrático",
-  "english": "Meritocratic matching",
-  "definition": "Mecanismo que forma grupos ordenando a los jugadores según su contribución, con una precisión β entre 0 (al azar) y 1 (los que aportan siempre juntos). Aumenta los incentivos a cooperar."
- },
- {
   "slug": "empatia-tactica",
   "term": "Empatía táctica",
   "english": "Tactical empathy",
@@ -1999,18 +1711,6 @@
   "definition": "Todos hacen lo mismo / cada tipo hace algo distinto / la acción da información a medias."
  },
  {
-  "slug": "equilibrio-bayesiano-de-nash",
-  "term": "Equilibrio bayesiano de Nash",
-  "english": "Bayesian Nash equilibrium",
-  "definition": "Equilibrio de Nash de un juego bayesiano: la acción de cada tipo de cada jugador maximiza su pago esperado, dada su creencia sobre el estado y las acciones de todos los tipos de los demás jugadores."
- },
- {
-  "slug": "equilibrio-bayesiano-perfecto",
-  "term": "Equilibrio bayesiano perfecto (PBE)",
-  "english": "Perfect Bayesian equilibrium",
-  "definition": "Evaluación (estrategias más creencias) que es secuencialmente racional, está racionalizada por un orden de plausibilidad y es bayesiana respecto a ese orden. Refina el equilibrio perfecto en subjuegos y es más débil que el equilibrio secuencial."
- },
- {
   "slug": "equilibrio-competitivo",
   "term": "Equilibrio competitivo",
   "english": "Competitive equilibrium",
@@ -2021,18 +1721,6 @@
   "term": "Equilibrio de Nash",
   "english": "Nash equilibrium",
   "definition": "Combinación de estrategias en la que ningún jugador gana cambiando solo la suya, dado lo que hacen los demás."
- },
- {
-  "slug": "equilibrio-de-nash-estricto",
-  "term": "Equilibrio de Nash estricto",
-  "english": "Strict Nash equilibrium",
-  "definition": "Equilibrio de Nash en el que cada jugador pierde estrictamente si cambia de acción: su acción es su única mejor respuesta."
- },
- {
-  "slug": "equilibrio-simetrico",
-  "term": "Equilibrio de Nash simétrico",
-  "english": "Symmetric Nash equilibrium",
-  "definition": "Equilibrio de Nash en el que todos los jugadores eligen la misma acción. Es el concepto relevante cuando los jugadores salen de una única población homogénea."
  },
  {
   "slug": "equilibrio-de-respuesta-cuantica",
@@ -2047,34 +1735,10 @@
   "definition": "Situación en que cada potencia puede destruir a la otra. Solo disuade de forma estable si ninguna puede, golpeando primero, destruir la capacidad de respuesta de la otra."
  },
  {
-  "slug": "equilibrio-k-fuerte",
-  "term": "Equilibrio k-fuerte",
-  "english": "k-strong equilibrium",
-  "definition": "Combinación de estrategias en la que ningún grupo de hasta k jugadores puede desviarse conjuntamente y mejorar a todos sus miembros. Con k = 1 es Nash; con k igual al total de jugadores, el equilibrio fuerte de Aumann."
- },
- {
-  "slug": "equilibrio-de-mano-temblorosa",
-  "term": "Equilibrio perfecto de mano temblorosa",
-  "english": "Trembling-hand perfect equilibrium",
-  "definition": "Refinamiento de Selten (1975) que exige que las estrategias sigan siendo óptimas cuando los rivales cometen pequeños errores con probabilidad positiva. Es más exigente que el equilibrio secuencial y elimina las estrategias débilmente dominadas."
- },
- {
   "slug": "equilibrio-perfecto-en-subjuegos",
   "term": "Equilibrio perfecto en subjuegos",
   "english": "Subgame perfect equilibrium",
   "definition": "Equilibrio de Nash que también es equilibrio en cada parte del juego; descarta amenazas no creíbles."
- },
- {
-  "slug": "equilibrio-secuencial",
-  "term": "Equilibrio secuencial",
-  "english": "Sequential equilibrium",
-  "definition": "Evaluación (estrategias más creencias) que es consistente y secuencialmente racional (Kreps y Wilson, 1982). Siempre existe en juegos finitos y su perfil de estrategias es perfecto en subjuegos."
- },
- {
-  "slug": "equilibrio-secuencial-debil",
-  "term": "Equilibrio secuencial débil",
-  "english": "Weak sequential equilibrium",
-  "definition": "Evaluación que cumple racionalidad secuencial y actualización bayesiana en los conjuntos de información alcanzables. Es equilibrio de Nash, pero puede no ser perfecto en subjuegos porque acepta cualquier creencia fuera del camino de equilibrio."
  },
  {
   "slug": "equilibrio-semiseparador",
@@ -2154,18 +1818,6 @@
   "definition": "Escuchar con toda la atención puesta en el otro, mostrando que lo entiendes, para que se sienta seguro y revele lo que piensa, quiere y necesita."
  },
  {
-  "slug": "espacio-de-estados",
-  "term": "Espacio de estados",
-  "english": "State space",
-  "definition": "Forma de representar la información incompleta con un conjunto de estados del mundo, una partición de información para cada jugador y creencias sobre cada celda; a cada estado se le asocia un juego. Es equivalente al espacio de tipos."
- },
- {
-  "slug": "espacio-de-tipos",
-  "term": "Espacio de tipos",
-  "english": "Type space",
-  "definition": "Forma de Harsanyi de representar la información incompleta: cada jugador tiene un conjunto de tipos, y cada tipo especifica sus pagos y su creencia sobre los tipos de los demás."
- },
- {
   "slug": "espejo",
   "term": "Espejo",
   "english": "Mirroring",
@@ -2188,12 +1840,6 @@
   "term": "Estado atractor",
   "english": "Attractor state",
   "definition": "Cómo funcionaría una industria si evolucionara hacia la máxima eficiencia para los compradores, dadas la tecnología y la demanda. Ejerce una atracción parecida a la gravedad, frenada por impedimentos y acelerada por efectos demostración."
- },
- {
-  "slug": "estado-del-mundo",
-  "term": "Estado del mundo",
-  "english": "State of the world",
-  "definition": "Descripción completa de todos los hechos relevantes de una situación. Las proposiciones se representan como conjuntos de estados (eventos) donde son verdaderas."
  },
  {
   "slug": "estandar-de-facto",
@@ -2220,12 +1866,6 @@
   "definition": "Estrategia que nunca es la primera en traicionar. En los torneos de Axelrod fue la propiedad que más separó a las reglas exitosas de las fracasadas."
  },
  {
-  "slug": "estrategia-burguesa",
-  "term": "Estrategia burguesa",
-  "english": "Bourgeois strategy",
-  "definition": "Pelear cuando eres el dueño del recurso y ceder cuando eres el intruso; es evolutivamente estable y resuelve disputas sin pelea."
- },
- {
   "slug": "estrategia-como-diseno",
   "term": "Estrategia como diseño",
   "english": "Design-type strategy",
@@ -2242,12 +1882,6 @@
   "term": "Estrategia continua",
   "english": "Continuous strategy",
   "definition": "Estrategia que puede tomar cualquier valor dentro de un rango, como un precio, una cantidad o un monto de gasto, en vez de elegirse de una lista corta de opciones."
- },
- {
-  "slug": "estrategia-de-comportamiento",
-  "term": "Estrategia de comportamiento",
-  "english": "Behavioral strategy",
-  "definition": "Lista de distribuciones de probabilidad, una por cada conjunto de información del jugador: aleatoriza decisión por decisión en vez de sortear un plan completo."
  },
  {
   "slug": "estrategia-de-plantilla",
@@ -2328,18 +1962,6 @@
   "definition": "Nombrar en voz alta la emoción que percibes en el otro con frases como «Parece que…» o «Suena a que…», y luego guardar silencio. Calma las emociones negativas y refuerza las positivas."
  },
  {
-  "slug": "evaluacion",
-  "term": "Evaluación (assessment)",
-  "english": "Assessment",
-  "definition": "Par (σ, µ) formado por un perfil de estrategias de comportamiento y un sistema de creencias. Es el objeto que se analiza en los equilibrios secuenciales: qué hace cada jugador y qué cree cuando le toca mover."
- },
- {
-  "slug": "evaluacion-consistente",
-  "term": "Evaluación consistente",
-  "english": "Consistent assessment",
-  "definition": "Evaluación (σ, µ) que es el límite de perfiles completamente mixtos y de sus creencias bayesianas. Extiende la regla de Bayes a situaciones de probabilidad cero tratándolas como el resultado de errores que tienden a desaparecer."
- },
- {
   "slug": "evitar-rendicion-de-cuentas",
   "term": "Evitar la rendición de cuentas",
   "english": "Avoidance of accountability",
@@ -2361,12 +1983,6 @@
   "slug": "externalidad",
   "term": "Externalidad",
   "definition": "Costo (o beneficio) que tu acción impone a otros sin que lo pagues tú, como un carro más en un atasco."
- },
- {
-  "slug": "externalidad-cruzada",
-  "term": "Externalidad cruzada",
-  "english": "Cross externality",
-  "definition": "Efecto que la formación de coaliciones en una esfera de cooperación tiene sobre el valor de las coaliciones en otra esfera, cuando los jugadores pertenecen a varias a la vez."
  },
  {
   "slug": "externalidad-o-efecto-secundario",
@@ -2423,12 +2039,6 @@
   "definition": "Representación de un juego como tabla, en la que cada jugador elige una estrategia completa y cada celda muestra los pagos resultantes. Un juego secuencial puede escribirse así si cada estrategia se entiende como un plan para todos los nodos."
  },
  {
-  "slug": "frustracion-de-alineamiento",
-  "term": "Frustración (en alineamientos)",
-  "english": "Frustration",
-  "definition": "Medida de la incomodidad de un actor por estar en el mismo bando que quienes prefiere oponer o en distinto bando que quienes prefiere acompañar, ponderada por el tamaño de los demás."
- },
- {
   "slug": "funcion-caracteristica",
   "term": "Función característica",
   "english": "Characteristic function",
@@ -2439,12 +2049,6 @@
   "term": "Función de mejor respuesta",
   "english": "Best-response function",
   "definition": "Regla que indica, para cada valor posible de la estrategia del rival, cuál es la estrategia que maximiza el pago propio. En juegos con estrategias continuas, el equilibrio de Nash está donde se cruzan las funciones de mejor respuesta."
- },
- {
-  "slug": "funcion-de-pagos",
-  "term": "Función de pagos",
-  "english": "Payoff function",
-  "definition": "Regla que asigna un número a cada resultado de modo que los resultados preferidos reciben números mayores. También llamada función de utilidad."
  },
  {
   "slug": "funcion-de-reaccion",
@@ -2494,18 +2098,6 @@
   "definition": "Capacidad de distinguir entre probabilidades cercanas (como 60% y 65%). En los torneos de Tetlock, una mayor granularidad se asoció con mayor precisión."
  },
  {
-  "slug": "grupo-latente",
-  "term": "Grupo latente",
-  "english": "Latent group",
-  "definition": "Grupo grande en el que la contribución de ningún miembro se nota; no provee voluntariamente su bien colectivo y solo puede movilizarse con incentivos selectivos."
- },
- {
-  "slug": "grupo-privilegiado",
-  "term": "Grupo privilegiado",
-  "english": "Privileged group",
-  "definition": "Grupo en el que al menos un miembro gana con el bien colectivo más de lo que cuesta proveerlo, por lo que le conviene pagarlo solo aunque los demás no contribuyan."
- },
- {
   "slug": "guerra-de-desgaste",
   "term": "Guerra de desgaste",
   "english": "War of attrition",
@@ -2535,22 +2127,10 @@
   "definition": "El punto de partida distinto de cada lado, dado por su alternativa fuera de la mesa."
  },
  {
-  "slug": "heterogeneidad-de-jugadores",
-  "term": "Heterogeneidad de jugadores",
-  "english": "Player heterogeneity",
-  "definition": "Existencia de distintos tipos de jugadores en una misma población (egoístas, prosociales, antisociales, inconsistentes), que responden de forma distinta a los mismos incentivos."
- },
- {
   "slug": "heuristica",
   "term": "Heurística (atajo mental)",
   "english": "Heuristic / judgmental shortcut",
   "definition": "Regla práctica que permite decidir rápido mirando una sola señal (precio, una razón, lo que hacen otros) en vez de analizar todo. Suele acertar, pero puede ser explotada."
- },
- {
-  "slug": "historia-terminal",
-  "term": "Historia terminal",
-  "english": "Terminal history",
-  "definition": "Secuencia completa de acciones, desde el inicio hasta el final, que puede ocurrir en un juego extensivo. Las preferencias de los jugadores se definen sobre ellas."
  },
  {
   "slug": "homo-economicus",
@@ -2663,12 +2243,6 @@
   "definition": "Ciclo de aprendizaje de hipótesis, datos, anomalía y nueva hipótesis, que va reemplazando la idea original por muchas ideas mejor ajustadas a la realidad."
  },
  {
-  "slug": "induccion-hacia-adelante",
-  "term": "Inducción hacia adelante",
-  "english": "Forward induction",
-  "definition": "Interpretar una desviación preguntando si el comportamiento pasado del jugador pudo ser racional, es decir, a qué tipo le convendría haberla hecho."
- },
- {
   "slug": "inercia-cultural",
   "term": "Inercia cultural",
   "english": "Cultural inertia",
@@ -2721,12 +2295,6 @@
   "term": "Información incompleta",
   "english": "Incomplete information",
   "definition": "Situación en la que algún elemento del juego, típicamente los pagos o preferencias de otro jugador, no es conocimiento común. Un jugador no sabe bien qué juego está jugando."
- },
- {
-  "slug": "informacion-perfecta",
-  "term": "Información perfecta",
-  "english": "Perfect information",
-  "definition": "Propiedad de un juego dinámico en la que, cada vez que a un jugador le toca mover, conoce todas las jugadas anteriores. El ajedrez y las damas son ejemplos."
  },
  {
   "slug": "informacion-privilegiada",
@@ -2813,12 +2381,6 @@
   "definition": "Situación con dos o más jugadores cuyas decisiones se afectan mutuamente."
  },
  {
-  "slug": "juego-bayesiano",
-  "term": "Juego bayesiano",
-  "english": "Bayesian game",
-  "definition": "Juego estratégico con información imperfecta: hay estados que nadie observa directamente, cada jugador recibe una señal privada sobre el estado y tiene una creencia (probabilidades) sobre los estados compatibles con su señal."
- },
- {
   "slug": "juego-cooperativo",
   "term": "Juego cooperativo",
   "english": "Cooperative game",
@@ -2831,12 +2393,6 @@
   "definition": "Quien actúa primero puede quedarse con todo, pero actuar antes de tiempo aumenta el riesgo de fallar."
  },
  {
-  "slug": "juego-de-asignacion",
-  "term": "Juego de asignación",
-  "english": "Assignment game",
-  "definition": "Juego cooperativo de Shapley y Shubik en el que compradores y vendedores forman parejas que generan un valor que se reparten. Su núcleo nunca está vacío."
- },
- {
   "slug": "juego-de-bienes-publicos",
   "term": "Juego de bienes públicos",
   "english": "Public goods game",
@@ -2847,12 +2403,6 @@
   "term": "Juego de coalición",
   "english": "Coalitional game",
   "definition": "Modelo que asigna acciones a cada grupo de jugadores, no solo a cada individuo, y estudia qué acuerdos de todos resisten a que algún grupo se separe."
- },
- {
-  "slug": "juego-de-confianza",
-  "term": "Juego de confianza",
-  "english": "Trust game",
-  "definition": "Un jugador decide si confía (entrega algo) y el otro decide si responde bien o se queda con todo. Sin reputación ni juego repetido, la confianza no es racional; con ellas, puede sostenerse."
  },
  {
   "slug": "juego-de-coordinacion",
@@ -2879,12 +2429,6 @@
   "definition": "Juego en el que los jugadores tienen a la vez intereses en conflicto e intereses comunes, como en una huelga, una guerra limitada o una negociación. Schelling lo llama también juego de negociación."
  },
  {
-  "slug": "juego-de-normas",
-  "term": "Juego de normas",
-  "english": "Norms game",
-  "definition": "Modelo de Axelrod en el que los agentes pueden romper una norma con beneficio propio y daño a otros, y quienes los ven pueden castigarlos a un costo. Sin otros mecanismos, la norma colapsa."
- },
- {
   "slug": "juego-de-suma-cero-o-constante",
   "term": "Juego de suma cero o constante",
   "definition": "Lo que gana uno lo pierde el otro; los pagos siempre suman lo mismo."
@@ -2894,12 +2438,6 @@
   "term": "Juego de suma variable",
   "english": "Variable-sum game (mixed-motive game)",
   "definition": "Juego en el que el total que reciben los jugadores no es fijo: hay resultados mejores o peores para todos a la vez, así que conviven el conflicto y el interés común."
- },
- {
-  "slug": "juego-del-ciempies",
-  "term": "Juego del ciempiés",
-  "english": "Centipede game",
-  "definition": "Juego en el que dos jugadores se turnan para parar o continuar un pastel creciente; la inducción hacia atrás predice parar de inmediato, pero en experimentos la gente continúa varias etapas."
  },
  {
   "slug": "juego-del-dictador",
@@ -2918,22 +2456,10 @@
   "definition": "Modelo con un conjunto de jugadores, un conjunto de acciones para cada uno y preferencias de cada jugador sobre los perfiles de acciones. Todos eligen una vez y a la vez, sin ver lo que eligen los demás."
  },
  {
-  "slug": "juego-estrictamente-competitivo",
-  "term": "Juego estrictamente competitivo",
-  "english": "Strictly competitive game",
-  "definition": "Juego de dos jugadores con preferencias diametralmente opuestas: siempre que uno prefiere un resultado a otro, el otro prefiere lo contrario. Con estrategias mixtas, equivale a poder escribir los pagos de modo que sumen cero."
- },
- {
   "slug": "juego-evolutivo",
   "term": "Juego evolutivo",
   "english": "Evolutionary game",
   "definition": "Modelo en el que las estrategias no se eligen por cálculo, sino que se propagan en una población según su éxito: las que rinden más se vuelven más comunes por selección o imitación."
- },
- {
-  "slug": "juego-con-movimientos-simultaneos",
-  "term": "Juego extensivo con movimientos simultáneos",
-  "english": "Extensive game with perfect information and simultaneous moves",
-  "definition": "Juego por etapas en el que, después de algunas historias, varios jugadores eligen a la vez conociendo todo lo ocurrido antes pero no la jugada simultánea de los demás."
  },
  {
   "slug": "halcon-paloma",
@@ -2954,12 +2480,6 @@
   "definition": "El mismo juego jugado muchas veces; el futuro permite premiar la cooperación y castigar la traición."
  },
  {
-  "slug": "resoluble-por-dominancia",
-  "term": "Juego resoluble por dominancia",
-  "english": "Dominance solvable game",
-  "definition": "Juego en el que, al eliminar en cada ronda todas las acciones débilmente dominadas de todos los jugadores, cada jugador queda indiferente entre todos los perfiles que sobreviven."
- },
- {
   "slug": "juego-secuencial",
   "term": "Juego secuencial",
   "english": "Sequential game",
@@ -2970,24 +2490,6 @@
   "term": "Juego simultáneo",
   "english": "Simultaneous game",
   "definition": "Los jugadores deciden a la vez, sin ver lo que eligen los demás."
- },
- {
-  "slug": "jugada-de-azar",
-  "term": "Jugada de azar (Naturaleza)",
-  "english": "Chance move (Nature)",
-  "definition": "Evento aleatorio dentro de un juego, modelado como las elecciones de un jugador ficticio llamado Naturaleza que elige con probabilidades conocidas y no tiene pagos."
- },
- {
-  "slug": "movimiento-de-la-naturaleza",
-  "term": "Jugada de la Naturaleza",
-  "english": "Chance move (move of Nature)",
-  "definition": "Nodo de un árbol de juego donde no decide ningún jugador sino el azar, con probabilidades conocidas. Sirve para modelar incertidumbre dentro del juego."
- },
- {
-  "slug": "jugador",
-  "term": "Jugador",
-  "english": "Player",
-  "definition": "Quien toma decisiones en un juego: una persona, empresa, país o equipo."
  },
  {
   "slug": "jugadores-detras-de-la-mesa",
@@ -3032,12 +2534,6 @@
   "definition": "Las organizaciones diseñan sistemas que reflejan sus propias estructuras de comunicación. Por eso la estructura de los equipos condiciona la arquitectura del software."
  },
  {
-  "slug": "ley-de-la-opacidad-creciente",
-  "term": "Ley de la opacidad creciente",
-  "english": "Law of Increasing Opaqueness",
-  "definition": "Cuando la colusión o la regulación fija las dimensiones más visibles de la competencia, la competencia se muda a dimensiones menos observables, como calidad, servicio o trabas administrativas."
- },
- {
   "slug": "libertades-civiles",
   "term": "Libertades civiles",
   "english": "Civil liberties",
@@ -3054,18 +2550,6 @@
   "term": "Lluvia de ideas",
   "english": "Brainstorming",
   "definition": "Técnica para generar muchas opciones en grupo sin criticarlas mientras se proponen; la evaluación se hace después."
- },
- {
-  "slug": "loteria",
-  "term": "Lotería",
-  "english": "Lottery",
-  "definition": "Resultado incierto: una lista de resultados posibles con la probabilidad de cada uno, que suman 1. Si los resultados son sumas de dinero, se llama lotería de dinero."
- },
- {
-  "slug": "loteria-compuesta",
-  "term": "Lotería compuesta",
-  "english": "Compound lottery",
-  "definition": "Lotería cuyos premios pueden ser otras loterías. Se reduce a una lotería simple multiplicando las probabilidades a lo largo de cada rama y sumándolas por resultado."
  },
  {
   "slug": "mala-estrategia",
@@ -3098,12 +2582,6 @@
   "definition": "Redibujar los límites de las circunscripciones electorales para concentrar o dispersar a los votantes opositores y asegurar la victoria del titular."
  },
  {
-  "slug": "marco-de-juego",
-  "term": "Marco de juego",
-  "english": "Game frame",
-  "definition": "Descripción de una situación interactiva que indica los jugadores, sus estrategias y el resultado de cada combinación de estrategias, pero no las preferencias de los jugadores. Al añadir cómo ordena cada uno los resultados, el marco se convierte en un juego."
- },
- {
   "slug": "masa-critica",
   "term": "Masa crítica",
   "definition": "La cantidad mínima de gente que debe cambiar para que el resto la siga sola."
@@ -3120,12 +2598,6 @@
   "definition": "Subir tu peor resultado posible / bajar el mejor resultado posible del rival."
  },
  {
-  "slug": "maxminimizacion",
-  "term": "Maxminimización",
-  "english": "Maxminimization",
-  "definition": "Criterio de decisión que escoge la estrategia cuyo peor resultado posible es el mejor. La estrategia maxminimizadora maximiza el pago que un jugador puede garantizarse sin importar lo que hagan los demás."
- },
- {
   "slug": "mecanismo-de-aislamiento",
   "term": "Mecanismo de aislamiento",
   "english": "Isolating mechanism",
@@ -3136,12 +2608,6 @@
   "term": "Mecanismo de mercado",
   "english": "Market mechanism",
   "definition": "Regla para intercambiar mediante precios, como la subasta doble, donde compradores y vendedores hacen ofertas y el precio se ajusta hasta igualar oferta y demanda."
- },
- {
-  "slug": "mecanismo-pivotal",
-  "term": "Mecanismo pivotal",
-  "english": "Pivotal (Clarke) mechanism",
-  "definition": "Regla para decidir un proyecto público según los beneficios que declara cada persona; quien con su declaración cambia la decisión que tomarían los demás (es pivotal) paga un impuesto igual al daño que causa a los demás. Hace que declarar la verdad sea una estrategia débilmente dominante (Clarke, 1971)."
  },
  {
   "slug": "medibilidad-de-eleccion",
@@ -3160,12 +2626,6 @@
   "term": "Mejor respuesta",
   "english": "Best response",
   "definition": "La estrategia que más le conviene a un jugador dado lo que hacen los demás."
- },
- {
-  "slug": "memoria-perfecta",
-  "term": "Memoria perfecta",
-  "english": "Perfect recall",
-  "definition": "Propiedad de un juego en el que ningún jugador olvida lo que sabía ni las acciones que él mismo tomó antes."
  },
  {
   "slug": "mensajes-en-cascada",
@@ -3198,22 +2658,10 @@
   "definition": "Mercado en el que las personas compran y venden contratos sobre eventos futuros; el precio refleja la probabilidad que el grupo asigna al evento. Suele predecir mejor que las opiniones individuales."
  },
  {
-  "slug": "metanorma",
-  "term": "Metanorma",
-  "english": "Metanorm",
-  "definition": "Norma de castigar no solo a quien rompe una norma, sino también a quien ve la infracción y no la castiga. Estabiliza las normas en las simulaciones de Axelrod."
- },
- {
   "slug": "metas-comunes",
   "term": "Metas comunes",
   "english": "Superordinate goals",
   "definition": "Objetivos que dos grupos solo pueden lograr cooperando. Convierten rivales en aliados, como en el campamento de Sherif o el aula rompecabezas."
- },
- {
-  "slug": "metodo-de-williams",
-  "term": "Método de Williams",
-  "english": "Williams's method",
-  "definition": "Atajo para juegos de suma cero de 2×2: restar los dos resultados de cada estrategia e invertir esas diferencias para obtener las proporciones de la mezcla óptima."
  },
  {
   "slug": "metodo-minimax",
@@ -3240,12 +2688,6 @@
   "definition": "Limitación de atención y juicio que nos hace ver solo lo inmediato. Para Rumelt, ser estratégico es ser menos miope que tu yo no deliberado y que tus rivales."
  },
  {
-  "slug": "modelado-basado-en-agentes",
-  "term": "Modelado basado en agentes",
-  "english": "Agent-based modeling",
-  "definition": "Simulación por computadora de muchos agentes que siguen reglas simples e interactúan entre sí, para observar propiedades que emergen a nivel de toda la sociedad."
- },
- {
   "slug": "modelo",
   "term": "Modelo",
   "english": "Model",
@@ -3258,28 +2700,10 @@
   "definition": "Sistema de regateo en el que abres con el 65 % de tu meta y subes a 85, 95 y 100 % solo después de que el otro se mueva, cerrando con una cifra precisa y un objeto no monetario para señalar que llegaste al límite."
  },
  {
-  "slug": "modelo-de-cultura-de-axelrod",
-  "term": "Modelo de difusión cultural de Axelrod",
-  "english": "Axelrod model of cultural dissemination",
-  "definition": "Modelo en el que vecinos interactúan con probabilidad igual a su similitud cultural y, al interactuar, uno copia un rasgo del otro. Produce convergencia local y regiones culturales estables y distintas."
- },
- {
   "slug": "ofertas-alternadas",
   "term": "Modelo de ofertas alternadas",
   "english": "Alternating-offers bargaining",
   "definition": "Modelo de negociación en que las partes se turnan para proponer repartos; se resuelve por inducción hacia atrás y premia la paciencia."
- },
- {
-  "slug": "modelo-de-tributo",
-  "term": "Modelo de tributo",
-  "english": "Tribute model",
-  "definition": "Simulación de Axelrod en la que actores en un círculo exigen tributo con la amenaza «paga o atente a las consecuencias» y desarrollan compromisos según su historia; de ahí emergen grupos que actúan como Estados."
- },
- {
-  "slug": "modelo-de-un-juego",
-  "term": "Modelo de un juego",
-  "english": "Model of a game",
-  "definition": "Un juego más una estructura de creencias: estados posibles, lo que cada jugador considera posible (y con qué probabilidad) en cada estado y la estrategia que cada uno juega en cada estado. Completa el juego para poder juzgar si las elecciones son racionales."
  },
  {
   "slug": "motivacion-intrinseca",
@@ -3293,22 +2717,10 @@
   "definition": "Acción previa que cambia el juego para lograr un mejor resultado para quien la hace."
  },
  {
-  "slug": "movimiento-de-azar",
-  "term": "Movimiento de azar",
-  "english": "Chance move",
-  "definition": "Nudo de un juego en el que la naturaleza elige una acción con probabilidades conocidas; los jugadores evalúan los resultados por su valor esperado."
- },
- {
   "slug": "movimiento-estrategico",
   "term": "Movimiento estratégico",
   "english": "Strategic move",
   "definition": "Acción que cambia el juego para alterar lo que esperan y hacen los demás: compromiso, amenaza o promesa."
- },
- {
-  "slug": "movimiento-incondicional",
-  "term": "Movimiento incondicional",
-  "english": "Unconditional move",
-  "definition": "Comprometerse a una acción fija antes de que el otro decida, sin importar lo que él haga; convierte un juego simultáneo en uno donde tú mueves primero."
  },
  {
   "slug": "mutualismo",
@@ -3340,12 +2752,6 @@
   "definition": "Método de Fisher y Ury que decide los temas por sus méritos: separa a las personas del problema, se enfoca en intereses, genera opciones de beneficio mutuo y usa criterios objetivos. Es suave con las personas y duro con el problema."
  },
  {
-  "slug": "negociacion-por-turnos",
-  "term": "Negociación por turnos",
-  "english": "Alternating-offers bargaining",
-  "definition": "Negociación en la que las partes se alternan haciendo ofertas mientras el valor en juego se reduce con cada ronda; razonando hacia atrás se predice que la primera oferta se acepta."
- },
- {
   "slug": "negociacion-silenciosa",
   "term": "Negociación silenciosa",
   "english": "Quiet negotiation",
@@ -3356,12 +2762,6 @@
   "term": "Negociación tácita",
   "english": "Tacit bargaining",
   "definition": "Negociación en la que la comunicación es incompleta o imposible: las partes se ponen de acuerdo con acciones y expectativas compartidas, no con palabras."
- },
- {
-  "slug": "neutralidad-al-riesgo",
-  "term": "Neutralidad al riesgo",
-  "english": "Risk neutrality",
-  "definition": "Actitud de quien considera una lotería de dinero tan buena como recibir con certeza su valor esperado; ordena las loterías solo por su promedio."
  },
  {
   "slug": "norma-de-lealtad",
@@ -3386,18 +2786,6 @@
   "term": "Núcleo de la estrategia",
   "english": "Kernel of strategy",
   "definition": "La estructura lógica mínima de una buena estrategia según Rumelt: un diagnóstico, una política guía y un conjunto de acciones coherentes."
- },
- {
-  "slug": "nucleo-fuerte",
-  "term": "Núcleo fuerte",
-  "english": "Strong core",
-  "definition": "Acuerdos que ninguna coalición puede cambiar mejorando a algunos de sus miembros sin empeorar a ninguno; es más exigente que el núcleo."
- },
- {
-  "slug": "nucleo-minimo",
-  "term": "Núcleo mínimo",
-  "english": "Least core",
-  "definition": "Subconjunto del núcleo formado por los repartos que maximizan el margen de estabilidad de la coalición más tentada a desviarse; suele interpretarse como el reparto más equitativo dentro del núcleo."
  },
  {
   "slug": "nuevo-pensamiento",
@@ -3430,12 +2818,6 @@
   "definition": "Objetivo lo bastante cercano y claro como para ser factible con los recursos y competencias actuales; sirve para coordinar acción y resolver problemas."
  },
  {
-  "slug": "observabilidad-e-irreversibilidad",
-  "term": "Observabilidad e irreversibilidad",
-  "english": "Observability and irreversibility",
-  "definition": "Las dos condiciones para que un juego sea de verdad por turnos: quien mueve después ve lo que se hizo antes, y lo hecho no se puede deshacer."
- },
- {
   "slug": "oferta-en-dos-tramos",
   "term": "Oferta en dos tramos",
   "english": "two-tiered tender offer",
@@ -3446,18 +2828,6 @@
   "term": "Ojo por ojo",
   "english": "Tit for tat",
   "definition": "Empezar cooperando y luego repetir la última jugada del otro."
- },
- {
-  "slug": "ojo-por-ojo-contrito",
-  "term": "Ojo por ojo contrito",
-  "english": "Contrite tit for tat",
-  "definition": "Variante de ojo por ojo que no responde a una represalia provocada por su propio error: acepta el castigo y vuelve a cooperar."
- },
- {
-  "slug": "ojo-por-ojo-generoso",
-  "term": "Ojo por ojo generoso",
-  "english": "Generous tit for tat",
-  "definition": "Variante de ojo por ojo que, tras una traición del otro, coopera con cierta probabilidad para romper los ciclos de represalia causados por errores."
  },
  {
   "slug": "ola-de-cambio",
@@ -3472,18 +2842,6 @@
   "definition": "Mercado con pocas empresas cuyas decisiones de precio o cantidad se afectan mutuamente. Las empresas ganarían más coludiendo, pero cada una tiene incentivo a desviarse del acuerdo."
  },
  {
-  "slug": "oligopolio-de-bertrand",
-  "term": "Oligopolio de Bertrand",
-  "english": "Bertrand oligopoly",
-  "definition": "Modelo en el que las empresas compiten eligiendo precios y todos los clientes compran a la más barata. Con productos idénticos y costos iguales, dos empresas bastan para llevar el precio al costo."
- },
- {
-  "slug": "oligopolio-de-cournot",
-  "term": "Oligopolio de Cournot",
-  "english": "Cournot oligopoly",
-  "definition": "Modelo en el que pocas empresas compiten eligiendo cuánto producir y el precio lo fija el mercado según la producción total. En equilibrio el precio supera el costo y se acerca a él a medida que aumenta el número de empresas."
- },
- {
   "slug": "opacidad-fiscal",
   "term": "Opacidad fiscal",
   "english": "Fiscal opacity",
@@ -3494,18 +2852,6 @@
   "term": "Opciones de beneficio mutuo",
   "english": "Options for mutual gain",
   "definition": "Alternativas de acuerdo diseñadas para satisfacer intereses de ambas partes, a menudo aprovechando que valoran cosas distintas. Se generan antes de decidir, separando la invención de la evaluación."
- },
- {
-  "slug": "operador-de-conocimiento",
-  "term": "Operador de conocimiento",
-  "english": "Knowledge operator",
-  "definition": "Función K que a cada evento E le asigna el evento KE: los estados donde el conjunto de información del individuo está contenido en E, es decir, donde sabe E."
- },
- {
-  "slug": "orden-de-plausibilidad",
-  "term": "Orden de plausibilidad",
-  "english": "Plausibility order",
-  "definition": "Ranking completo y transitivo de los estados según qué tan plausibles le parecen a un individuo. Una revisión de creencias es AGM si siempre se queda con los estados más plausibles de la información recibida."
  },
  {
   "slug": "pago",
@@ -3520,24 +2866,6 @@
   "definition": "Promedio de los pagos posibles ponderado por sus probabilidades. Es lo que un jugador maximiza cuando hay azar en el juego."
  },
  {
-  "slug": "pago-minmax",
-  "term": "Pago minmax",
-  "english": "Minmax payoff",
-  "definition": "Lo peor que los demás pueden imponerle a un jugador cuando él responde lo mejor posible: el mínimo, sobre las acciones de los demás, de su mejor pago."
- },
- {
-  "slug": "pago-transferible",
-  "term": "Pago transferible",
-  "english": "Transferable payoff",
-  "definition": "Caso en que lo que logra cada coalición se resume en un número, su valor v(S), que puede repartirse libremente entre sus miembros."
- },
- {
-  "slug": "pagos-factibles",
-  "term": "Pagos factibles",
-  "english": "Feasible payoffs",
-  "definition": "Todos los promedios ponderados de los perfiles de pagos de un juego; en un juego repetido con jugadores pacientes se pueden aproximar alternando resultados."
- },
- {
   "slug": "palanca",
   "term": "Palanca",
   "english": "Leverage",
@@ -3550,27 +2878,9 @@
   "definition": "Grupo imaginario de personas respetadas cuyas críticas y consejos se simulan mentalmente para cuestionar y mejorar las propias ideas."
  },
  {
-  "slug": "paradoja-de-allais",
-  "term": "Paradoja de Allais",
-  "english": "Allais paradox",
-  "definition": "Experimento de 1952 en que la mayoría prefiere una lotería arriesgada a otra en un par, pero la opción segura en otro par equivalente; esa combinación viola el axioma de independencia y muestra el atractivo de la certeza."
- },
- {
   "slug": "paradoja-de-condorcet",
   "term": "Paradoja de Condorcet",
   "definition": "Ciclo en el que cada opción pierde contra alguna otra por mayoría, así que ninguna gana a todas."
- },
- {
-  "slug": "paradoja-de-ellsberg",
-  "term": "Paradoja de Ellsberg",
-  "english": "Ellsberg paradox",
-  "definition": "Experimento con una urna de composición parcialmente desconocida en que muchas personas eligen apuestas que no son compatibles con ninguna probabilidad fija; muestra la aversión a la ambigüedad."
- },
- {
-  "slug": "paradoja-de-la-cadena-de-tiendas",
-  "term": "Paradoja de la cadena de tiendas",
-  "english": "Chain-store paradox",
-  "definition": "Por inducción hacia atrás, una cadena que enfrenta entrantes en muchos mercados debería aceptarlos a todos, aunque la intuición sugiere que combatir a los primeros crearía una reputación disuasoria."
  },
  {
   "slug": "paradoja-de-la-ventaja-estrategica",
@@ -3583,18 +2893,6 @@
   "term": "Parámetro de descuento (w)",
   "english": "Discount parameter",
   "definition": "Cuánto vale la próxima jugada comparada con la actual, entre 0 y 1. Baja porque la relación puede terminar y porque preferimos beneficios inmediatos."
- },
- {
-  "slug": "pares-o-nones",
-  "term": "Pares o nones",
-  "english": "Matching pennies",
-  "definition": "Juego de suma cero donde uno gana si coinciden las elecciones y el otro si no. No hay equilibrio en estrategias puras: lo óptimo es ser impredecible y elegir al azar."
- },
- {
-  "slug": "particion-de-informacion",
-  "term": "Partición de información",
-  "english": "Information partition",
-  "definition": "División del conjunto de estados en grupos que no se solapan; cada grupo reúne los estados que un individuo no puede distinguir entre sí."
  },
  {
   "slug": "patron-de-accion-fija",
@@ -3646,18 +2944,6 @@
   "term": "Perdón (indulgencia)",
   "english": "Forgiveness",
   "definition": "Propensión de una estrategia a volver a cooperar después de que el otro traicionó. TIT FOR TAT castiga una vez y luego perdona."
- },
- {
-  "slug": "estrategia-completamente-mixta",
-  "term": "Perfil completamente mixto",
-  "english": "Completely mixed strategy profile",
-  "definition": "Perfil de estrategias de comportamiento que asigna probabilidad positiva a todas las elecciones. Hace que todos los conjuntos de información se alcancen y que la regla de Bayes dé creencias únicas en todos."
- },
- {
-  "slug": "perfil-de-acciones",
-  "term": "Perfil de acciones",
-  "english": "Action profile",
-  "definition": "Lista con la acción de cada jugador; (bᵢ, a₋ᵢ) denota el perfil a en el que solo el jugador i cambió su acción a bᵢ."
  },
  {
   "slug": "pie-en-la-puerta",
@@ -3724,46 +3010,16 @@
   "definition": "Precio mínimo por debajo del cual el vendedor no vende el objeto."
  },
  {
-  "slug": "precio-gatillo",
-  "term": "Precio gatillo",
-  "english": "Trigger price",
-  "definition": "Umbral que usa un cártel: si el precio del mercado cae por debajo de él, se presume que alguien hizo trampa y se activa el castigo."
- },
- {
-  "slug": "preferencias",
-  "term": "Preferencias",
-  "english": "Preferences",
-  "definition": "Orden de un decisor sobre sus opciones: ante cada par sabe cuál prefiere o si le dan igual, y ese orden es transitivo (si prefiere a sobre b y b sobre c, prefiere a sobre c)."
- },
- {
   "slug": "preferencias-de-un-solo-pico",
   "term": "Preferencias de un solo pico",
   "english": "Single-peaked preferences",
   "definition": "Preferencias sobre opciones ordenadas en una línea en las que cada votante tiene un punto ideal y le gustan menos las opciones a medida que se alejan de él. Es la condición de Black, que elimina los ciclos de mayoría."
  },
  {
-  "slug": "preferencias-vnm",
-  "term": "Preferencias de von Neumann-Morgenstern",
-  "english": "vNM preferences",
-  "definition": "Preferencias sobre loterías que se pueden representar con el valor esperado de una función de pago (de Bernoulli) definida sobre los resultados seguros. Solo admiten transformaciones lineales crecientes."
- },
- {
-  "slug": "preferencias-ordinales",
-  "term": "Preferencias ordinales",
-  "english": "Ordinal preferences",
-  "definition": "Preferencias que solo indican el orden entre opciones, no la intensidad. Cualquier transformación creciente de una función de pagos ordinal representa las mismas preferencias."
- },
- {
   "slug": "preferencias-relativas",
   "term": "Preferencias por la posición relativa",
   "english": "Relative (positional) preferences",
   "definition": "Cuando a un jugador le importa no solo lo que obtiene sino cómo le va frente a otros. Con estas preferencias, la ganancia ajena se vive como pérdida propia, lo que explica la envidia y la disposición a dañar al otro aunque cueste."
- },
- {
-  "slug": "preferencias-sociales",
-  "term": "Preferencias sociales",
-  "english": "Social preferences",
-  "definition": "Preferencias que dependen también de los pagos de los demás: prosociales (valoran que otros ganen) o antisociales (valoran que otros ganen menos que uno)."
  },
  {
   "slug": "pregunta-orientada-al-no",
@@ -3843,22 +3099,10 @@
   "definition": "En un equilibrio mixto, cada jugador mezcla en proporciones que dejan al rival indiferente entre las acciones que este usa. Por eso tus probabilidades se calculan con los pagos del otro."
  },
  {
-  "slug": "principio-de-revelacion",
-  "term": "Principio de revelación",
-  "english": "Revelation principle",
-  "definition": "Todo equilibrio bayesiano de cualquier juego puede reproducirse con un mecanismo directo en el que a cada jugador le conviene reportar su tipo verdadero. Simplifica el diseño de mecanismos."
- },
- {
   "slug": "principio-kiss",
   "term": "Principio KISS",
   "english": "KISS principle (keep it simple, stupid)",
   "definition": "Regla de diseño de modelos: mantenerlos lo bastante simples para entender por qué producen sus resultados. Un modelo se juzga por lo que enseña, no por su realismo."
- },
- {
-  "slug": "prior-comun",
-  "term": "Prior común",
-  "english": "Common prior",
-  "definition": "Una sola distribución de probabilidad que, actualizada sobre la información de cada individuo, reproduce sus creencias. Si existe, los individuos son de la misma mentalidad (consistencia de Harsanyi)."
  },
  {
   "slug": "probabilidad-condicional",
@@ -3867,22 +3111,10 @@
   "definition": "Probabilidad de A sabiendo que ocurrió B: P(A|B) = P(A ∩ B) / P(B), con P(B) > 0. Es la fracción de B que también es A."
  },
  {
-  "slug": "problema-de-coase",
-  "term": "Problema de Coase",
-  "english": "Coase conjecture (durable-goods monopoly)",
-  "definition": "Un monopolista que vende bienes durables compite con su propio futuro: los clientes esperan rebajas, y eso lo empuja a bajar precios, salvo que se comprometa a no hacerlo, por ejemplo alquilando en vez de vender."
- },
- {
   "slug": "problema-de-retencion",
   "term": "Problema de retención (hold-up)",
   "english": "Hold-up problem",
   "definition": "Cuando una parte hace una inversión que solo sirve en esa relación, la otra puede aprovecharse y renegociar a su favor. El miedo a quedar atrapado hace que se invierta menos de lo que conviene."
- },
- {
-  "slug": "problema-principal-agente",
-  "term": "Problema principal-agente",
-  "english": "Principal-agent problem",
-  "definition": "Quien delega (principal) no puede ver todo lo que hace quien actúa por él (agente), y el agente puede perseguir sus propios intereses. Se mitiga con información, incentivos y supervisión."
  },
  {
   "slug": "principal-agente",
@@ -3921,22 +3153,10 @@
   "definition": "Expectativa que provoca conductas que hacen que se cumpla. Por ejemplo, si se cree que alguien es brillante, se le dan mejores oportunidades y termina luciendo brillante."
  },
  {
-  "slug": "promedio-descontado",
-  "term": "Promedio descontado",
-  "english": "Discounted average",
-  "definition": "La suma descontada de una corriente de pagos multiplicada por (1 − δ); una corriente constante c tiene promedio descontado c."
- },
- {
   "slug": "promesa",
   "term": "Promesa",
   "english": "Promise",
   "definition": "Anuncio de que premiarás al otro si hace lo que quieres."
- },
- {
-  "slug": "propiedad-de-una-desviacion",
-  "term": "Propiedad de una sola desviación",
-  "english": "One-deviation property",
-  "definition": "Un perfil es equilibrio perfecto en subjuegos si y solo si nadie gana cambiando su acción una sola vez tras alguna historia, manteniendo el resto de su estrategia."
  },
  {
   "slug": "proporcion-w-s",
@@ -4009,18 +3229,6 @@
   "term": "Racionalidad",
   "english": "Rationality",
   "definition": "Elegir lo que más te conviene según tus preferencias y lo que crees que harán los demás."
- },
- {
-  "slug": "racionalidad-bayesiana",
-  "term": "Racionalidad bayesiana",
-  "english": "Bayesian rationality",
-  "definition": "Un jugador es racional bayesiano si su elección maximiza su pago esperado dadas sus creencias probabilísticas sobre lo que hacen los demás. En juegos dinámicos su versión es la racionalidad secuencial."
- },
- {
-  "slug": "racionalidad-secuencial",
-  "term": "Racionalidad secuencial",
-  "english": "Sequential rationality",
-  "definition": "Requisito de que, en cada conjunto de información, la estrategia de un jugador maximice su pago esperado dadas sus creencias y las estrategias de los demás, considerando también cambios en sus decisiones posteriores."
  },
  {
   "slug": "racionalizabilidad",
@@ -4225,12 +3433,6 @@
   "definition": "Reuniones regulares a solas entre un gerente y cada persona de su equipo para crear relación, tratar problemas antes de que crezcan, dar retroalimentación y hablar de carrera. No deben ser solo reportes de estado."
  },
  {
-  "slug": "revision-de-creencias",
-  "term": "Revisión de creencias",
-  "english": "Belief revision",
-  "definition": "Cambiar las creencias ante una información que se consideraba imposible (probabilidad cero). La teoría AGM dice que debe hacerse eligiendo los estados más plausibles compatibles con la información."
- },
- {
   "slug": "riesgo-moral",
   "term": "Riesgo moral",
   "english": "Moral hazard",
@@ -4240,12 +3442,6 @@
   "slug": "robo-de-estrategia",
   "term": "Robo de estrategia",
   "definition": "Argumento que muestra que el primer jugador puede ganar copiando de antemano lo que haría el segundo."
- },
- {
-  "slug": "ruido-estrategico",
-  "term": "Ruido (en juegos repetidos)",
-  "english": "Noise",
-  "definition": "Errores de ejecución o de percepción: un jugador hace algo distinto de lo que quería o interpreta mal lo que hizo el otro. Con ruido, ojo por ojo genera ecos de represalia."
  },
  {
   "slug": "sabiduria-de-la-multitud",
@@ -4289,12 +3485,6 @@
   "definition": "Cuando la información oculta hace que lleguen justo los participantes menos deseados."
  },
  {
-  "slug": "seleccion-de-socios",
-  "term": "Selección de socios",
-  "english": "Partner selection",
-  "definition": "Elegir con quién interactuar en juegos repetidos. Como los pagos dependen de la conducta del otro y la reputación se contagia por asociación, escoger bien a los socios es tan importante como jugar bien."
- },
- {
   "slug": "seleccion-por-parentesco",
   "term": "Selección por parentesco",
   "english": "Kin selection",
@@ -4317,12 +3507,6 @@
   "term": "Señal",
   "english": "Signaling",
   "definition": "Acción costosa que revela información creíble sobre quién eres, porque a otro tipo de jugador no le convendría imitarla."
- },
- {
-  "slug": "serie-geometrica",
-  "term": "Serie geométrica",
-  "english": "Geometric series",
-  "definition": "Suma de la forma a + ar + ar² + ...; si −1 < r < 1, vale a/(1 − r). Es la base de los cálculos de descuento en juegos repetidos."
  },
  {
   "slug": "sesgo-cognitivo",
@@ -4377,12 +3561,6 @@
   "term": "Sistema 1 y Sistema 2",
   "english": "System 1 and System 2",
   "definition": "Modelo de Kahneman: el Sistema 1 piensa rápido, por instinto y emoción; el Sistema 2 piensa lento y con lógica. El primero alimenta y guía al segundo."
- },
- {
-  "slug": "sistema-de-creencias",
-  "term": "Sistema de creencias",
-  "english": "System of beliefs",
-  "definition": "Lista de distribuciones de probabilidad, una por conjunto de información, sobre los nodos de ese conjunto. Dice qué pensaría el jugador sobre lo ocurrido antes si le informaran que le toca mover allí."
  },
  {
   "slug": "sistema-de-eslabones",
@@ -4441,12 +3619,6 @@
   "term": "Subasta de compra / licitación",
   "english": "procurement auction",
   "definition": "Un comprador y muchos vendedores; gana quien cobra menos."
- },
- {
-  "slug": "subasta-de-primer-precio",
-  "term": "Subasta de primer precio",
-  "english": "First-price auction",
-  "definition": "Subasta en sobre cerrado en la que gana la oferta más alta y el ganador paga lo que ofreció. En equilibrio, los postores ofrecen menos que su valoración (con dos postores uniformes, la mitad)."
  },
  {
   "slug": "subasta-de-segundo-precio",
@@ -4543,24 +3715,6 @@
   "definition": "No existe un sistema de votación con tres o más opciones que cumpla a la vez todas las propiedades razonables."
  },
  {
-  "slug": "teorema-de-nash",
-  "term": "Teorema de Nash",
-  "english": "Nash's theorem",
-  "definition": "Resultado de John Nash (1951): todo juego con un número finito de estrategias puras y pagos cardinales tiene al menos un equilibrio de Nash en estrategias mixtas."
- },
- {
-  "slug": "teorema-del-acuerdo",
-  "term": "Teorema del acuerdo",
-  "english": "Agreement theorem",
-  "definition": "Resultado de Aumann (1976): si dos individuos tienen un prior común y sus probabilidades de un evento son conocimiento común, esas probabilidades son iguales. No pueden estar de acuerdo en discrepar."
- },
- {
-  "slug": "teorema-folk",
-  "term": "Teorema folk",
-  "english": "Folk theorem",
-  "definition": "Resultado según el cual, en un juego repetido con jugadores suficientemente pacientes, cualquier pago factible que dé a cada uno más que su minmax puede sostenerse como equilibrio."
- },
- {
   "slug": "teorema-minimax",
   "term": "Teorema minimax",
   "definition": "De von Neumann: en puro conflicto entre dos, lo mejor que uno se asegura coincide con lo mínimo a que el otro lo puede limitar."
@@ -4578,28 +3732,10 @@
   "definition": "Estudio de los juegos mediante experimentos con personas reales. Schelling sostiene que en los juegos de motivos mixtos es indispensable, porque lo que dos mentes pueden coordinar no se deduce solo con lógica."
  },
  {
-  "slug": "teoria-de-juegos-no-cooperativa",
-  "term": "Teoría de juegos no cooperativa",
-  "english": "Non-cooperative game theory",
-  "definition": "Rama de la teoría de juegos que modela situaciones en las que los jugadores no pueden comunicarse o, si pueden, no pueden firmar acuerdos vinculantes; cada uno decide por su cuenta. Se opone a la teoría cooperativa, que supone coaliciones y contratos que se hacen cumplir."
- },
- {
-  "slug": "teoria-del-paisaje",
-  "term": "Teoría del paisaje (de la agregación)",
-  "english": "Landscape theory of aggregation",
-  "definition": "Teoría de Axelrod y Bennett: cada par de actores tiene una propensión a aliarse u oponerse, y el sistema se mueve hacia configuraciones de bandos que minimizan la frustración total, ponderada por tamaño."
- },
- {
   "slug": "teoria-del-selectorado",
   "term": "Teoría del selectorado",
   "english": "Selectorate theory",
   "definition": "Teoría de Bueno de Mesquita, Smith, Siverson y Morrow: todo líder quiere llegar al poder y mantenerse en él, y su conducta depende del tamaño del selectorado (quiénes pueden elegirlo) y de la coalición ganadora (quiénes son imprescindibles para sostenerlo)."
- },
- {
-  "slug": "tipo-de-jugador",
-  "term": "Tipo de jugador",
-  "english": "Player type",
-  "definition": "Las características privadas de un jugador (sus preferencias, su paciencia, su orgullo) que el otro no ve directamente. En juegos con información incompleta, hay que estimar el tipo del rival antes de elegir estrategia."
  },
  {
   "slug": "torneo-de-incentivos",
@@ -4626,12 +3762,6 @@
   "definition": "Sobreexplotación de un recurso compartido porque cada uno gana usándolo más."
  },
  {
-  "slug": "transformacion-de-harsanyi",
-  "term": "Transformación de Harsanyi",
-  "english": "Harsanyi transformation",
-  "definition": "Método que convierte una situación de información incompleta en un juego con información imperfecta: la Naturaleza elige primero el estado (o los tipos) y cada jugador observa solo lo que le corresponde."
- },
- {
   "slug": "tipos-de-si",
   "term": "Tres tipos de «sí»",
   "english": "Counterfeit, confirmation and commitment yes",
@@ -4642,12 +3772,6 @@
   "term": "Última oportunidad clara",
   "english": "Last clear chance",
   "definition": "Doctrina legal que Schelling usa para explicar el compromiso: atarte a una posición deja al otro como el único que todavía puede evitar el desastre, y por eso tiene que ceder."
- },
- {
-  "slug": "utilidad-cardinal",
-  "term": "Utilidad cardinal (de von Neumann-Morgenstern)",
-  "english": "Cardinal (von Neumann-Morgenstern) utility",
-  "definition": "Función de utilidad que representa preferencias sobre loterías mediante la utilidad esperada. Es única salvo transformaciones aU + b con a > 0, así que importan las diferencias entre valores y no solo el orden."
  },
  {
   "slug": "utilidad-esperada",
@@ -4678,12 +3802,6 @@
   "term": "Valor de Shapley",
   "english": "Shapley value",
   "definition": "Reparto del valor de un juego cooperativo en el que cada jugador recibe su contribución marginal promedio, considerando todos los órdenes posibles de llegada a la coalición. Es el único reparto que cumple ciertos axiomas de equidad."
- },
- {
-  "slug": "valor-del-juego",
-  "term": "Valor del juego",
-  "english": "Value of the game",
-  "definition": "En un juego estrictamente competitivo donde máx mín = mín máx, ese número común: el pago que el jugador 1 puede garantizarse y al que el jugador 2 puede limitarlo. Coincide con el pago de equilibrio del jugador 1."
  },
  {
   "slug": "valor-esperado",
@@ -5025,40 +4143,10 @@
   "definition": "Anotar en el momento en qué se va el tiempo, para decidir con datos y no con la memoria."
  },
  {
-  "slug": "contribucion",
-  "term": "Contribución",
-  "english": "Contribution",
-  "definition": "Resultado que la organización necesita de ti, distinto de las tareas que haces."
- },
- {
-  "slug": "abandono-planificado",
-  "term": "Abandono planificado",
-  "english": "Planned abandonment",
-  "definition": "Dejar a propósito lo que ya no produce, para liberar gente y tiempo."
- },
- {
-  "slug": "condiciones-limite",
-  "term": "Condiciones límite",
-  "english": "Boundary conditions",
-  "definition": "Requisitos mínimos que una decisión debe cumplir para resolver el problema."
- },
- {
   "slug": "mentalidad-de-explorador",
   "term": "Mentalidad de explorador",
   "english": "Scout mindset",
   "definition": "Querer ver las cosas como son y no como te gustaría que fueran."
- },
- {
-  "slug": "mentalidad-de-soldado",
-  "term": "Mentalidad de soldado",
-  "english": "Soldier mindset",
-  "definition": "Usar el razonamiento para defender lo que ya crees y atacar lo contrario."
- },
- {
-  "slug": "prueba-del-doble-rasero",
-  "term": "Prueba del doble rasero",
-  "english": "Double standard test",
-  "definition": "Preguntarte si juzgarías igual a otra persona o a otro grupo en la misma situación."
  },
  {
   "slug": "prueba-del-statu-quo",
@@ -5097,12 +4185,6 @@
   "definition": "Instante en que la atención está puesta en una idea y el mensaje que encaja con ella gana fuerza."
  },
  {
-  "slug": "importancia-por-atencion",
-  "term": "Ilusión de importancia",
-  "english": "Focusing illusion",
-  "definition": "Creer que algo es importante solo porque lo estamos mirando."
- },
- {
   "slug": "apertura",
   "term": "Apertura",
   "english": "Opener",
@@ -5113,18 +4195,6 @@
   "term": "Unidad",
   "english": "Unity",
   "definition": "Influencia que nace de sentir que el otro es de los nuestros."
- },
- {
-  "slug": "senales-de-pertenencia",
-  "term": "Señales de pertenencia",
-  "english": "Belonging cues",
-  "definition": "Gestos repetidos que dicen: estás seguro aquí, importas y tenemos futuro juntos."
- },
- {
-  "slug": "bucle-de-vulnerabilidad",
-  "term": "Bucle de vulnerabilidad",
-  "english": "Vulnerability loop",
-  "definition": "Una persona muestra una duda o un límite, la otra responde igual y la confianza crece."
  },
  {
   "slug": "entorno-de-alto-proposito",
@@ -5143,12 +4213,6 @@
   "term": "Prueba en pequeño",
   "english": "Ooching",
   "definition": "Ensayar una opción a escala reducida antes de comprometerse."
- },
- {
-  "slug": "diez-diez-diez",
-  "term": "10/10/10",
-  "english": "10/10/10",
-  "definition": "Preguntar cómo verás la decisión en diez minutos, diez meses y diez años."
  },
  {
   "slug": "cable-trampa",
@@ -5193,12 +4257,6 @@
   "definition": "Partir de lo que se busca y preguntar qué haría falta para obtenerlo."
  },
  {
-  "slug": "modo-enfocado",
-  "term": "Modo enfocado",
-  "english": "Focused mode",
-  "definition": "Atención concentrada que sigue caminos conocidos."
- },
- {
   "slug": "modo-difuso",
   "term": "Modo difuso",
   "english": "Diffuse mode",
@@ -5209,12 +4267,6 @@
   "term": "Bloque de conocimiento",
   "english": "Chunk",
   "definition": "Piezas de información unidas por el significado que se manejan como una sola."
- },
- {
-  "slug": "pomodoro",
-  "term": "Pomodoro",
-  "english": "Pomodoro technique",
-  "definition": "Trabajar un rato fijo sin distracciones y descansar después."
  },
  {
   "slug": "devengo",
@@ -5259,88 +4311,16 @@
   "definition": "Mirar cómo funcionan las cosas de hecho y no cómo se imaginan."
  },
  {
-  "slug": "estilo-de-negociacion",
-  "term": "Estilo de negociación",
-  "english": "Bargaining style",
-  "definition": "Inclinación natural ante el conflicto: competir, colaborar, ceder a medias, evitar o complacer."
- },
- {
-  "slug": "palanca-normativa",
-  "term": "Palanca normativa",
-  "english": "Normative leverage",
-  "definition": "Fuerza que obtienes al apoyarte en reglas o principios que la otra parte ya aceptó."
- },
- {
-  "slug": "aspiracion-optimista",
-  "term": "Aspiración optimista",
-  "english": "Optimistic goal",
-  "definition": "La meta más alta que puedes defender con una razón presentable."
- },
- {
-  "slug": "tercera-historia",
-  "term": "La tercera historia",
-  "english": "The third story",
-  "definition": "Descripción del desacuerdo como la contaría un observador neutral."
- },
- {
   "slug": "sistema-de-contribucion",
   "term": "Sistema de contribución",
   "english": "Contribution system",
   "definition": "Conjunto de actos y omisiones de todos que produjo el problema."
  },
  {
-  "slug": "conversacion-de-identidad",
-  "term": "Conversación de identidad",
-  "english": "Identity conversation",
-  "definition": "Diálogo interno sobre lo que la situación parece decir de ti."
- },
- {
-  "slug": "preparacion-del-escenario",
-  "term": "Preparación del escenario",
-  "english": "Setup",
-  "definition": "Actos fuera de la mesa que fijan partes, intereses, alternativas, secuencia y proceso."
- },
- {
-  "slug": "diseno-del-trato",
-  "term": "Diseño del trato",
-  "english": "Deal design",
-  "definition": "Forma de un acuerdo pensada para crear valor duradero a partir de las diferencias."
- },
- {
   "slug": "mapa-hacia-atras",
   "term": "Mapa hacia atrás",
   "english": "Backward mapping",
   "definition": "Partir del acuerdo deseado y averiguar, paso a paso, qué apoyo previo hace probable cada sí."
- },
- {
-  "slug": "contrato-social-del-trato",
-  "term": "Contrato social",
-  "english": "Social contract",
-  "definition": "Expectativas no escritas sobre cómo trabajarán juntas las partes después de firmar."
- },
- {
-  "slug": "aprecio-sincero",
-  "term": "Aprecio sincero",
-  "english": "Honest appreciation",
-  "definition": "Reconocer algo verdadero y concreto en otra persona, sin buscar nada a cambio en ese momento."
- },
- {
-  "slug": "deseo-de-importancia",
-  "term": "Deseo de sentirse importante",
-  "english": "Desire to be important",
-  "definition": "Necesidad de que los demás reconozcan nuestro valor."
- },
- {
-  "slug": "narcisismo-funcional",
-  "term": "Narcisismo sano",
-  "english": "Healthy narcissism",
-  "definition": "Amor propio estable que permite volver la atención hacia los demás."
- },
- {
-  "slug": "sombra-personal",
-  "term": "Sombra",
-  "english": "The Shadow",
-  "definition": "Rasgos propios que negamos y que aparecen en exageraciones, estallidos o juicios."
  },
  {
   "slug": "senales-no-verbales",
@@ -5373,24 +4353,6 @@
   "definition": "Comprobar que cada quien sabe su parte haciéndole preguntas, en lugar de recitarle instrucciones."
  },
  {
-  "slug": "multiplicador",
-  "term": "Multiplicador",
-  "english": "Multiplier",
-  "definition": "Líder que usa y hace crecer la inteligencia de los demás."
- },
- {
-  "slug": "disminuidor-accidental",
-  "term": "Disminuidor accidental",
-  "english": "Accidental diminisher",
-  "definition": "Líder con buena intención cuyos hábitos reducen el aporte de otros."
- },
- {
-  "slug": "genio-nativo",
-  "term": "Genio nativo",
-  "english": "Native genius",
-  "definition": "Lo que una persona hace muy bien, con facilidad y sin que se lo pidan."
- },
- {
   "slug": "motivacion-extrinseca",
   "term": "Motivación extrínseca",
   "english": "Extrinsic motivation",
@@ -5415,34 +4377,10 @@
   "definition": "Concentración plena cuando el reto encaja con la habilidad."
  },
  {
-  "slug": "la-lucha",
-  "term": "La lucha",
-  "english": "The struggle",
-  "definition": "Etapa en que el proyecto parece hundirse y quien dirige duda de todo, incluso de sí mismo."
- },
- {
-  "slug": "director-de-paz-y-de-guerra",
-  "term": "Líder en paz y líder en guerra",
-  "english": "Peacetime and wartime CEO",
-  "definition": "Dos modos de mando: ampliar ventajas cuando hay margen y concentrarse en una sola cosa cuando peligra la existencia."
- },
- {
-  "slug": "deuda-de-gestion",
-  "term": "Deuda de gestión",
-  "english": "Management debt",
-  "definition": "Solución cómoda de corto plazo sobre personas o estructura que se paga después con intereses."
- },
- {
   "slug": "decision-por-reconocimiento",
   "term": "Decisión por reconocimiento",
   "english": "Recognition-primed decision",
   "definition": "Reconocer un tipo de situación, recordar una acción típica y probarla mentalmente antes de actuar."
- },
- {
-  "slug": "simulacion-mental",
-  "term": "Simulación mental",
-  "english": "Mental simulation",
-  "definition": "Imaginar paso a paso cómo pasó algo o cómo saldrá un plan."
  },
  {
   "slug": "decision-naturalista",
@@ -5491,42 +4429,6 @@
   "term": "Valor diagnóstico",
   "english": "Diagnosticity",
   "definition": "Capacidad de una evidencia para distinguir entre hipótesis."
- },
- {
-  "slug": "modelo-mental",
-  "term": "Modelo mental",
-  "english": "Mental model",
-  "definition": "Conjunto de supuestos con que interpretamos lo que llega."
- },
- {
-  "slug": "supuesto-clave",
-  "term": "Supuesto clave",
-  "english": "Linchpin assumption",
-  "definition": "Creencia que, de ser falsa, derrumba toda la conclusión."
- },
- {
-  "slug": "empujoncito",
-  "term": "Empujoncito",
-  "english": "Nudge",
-  "definition": "Cambio en la presentación que hace más probable una elección sin prohibir ni encarecer otras."
- },
- {
-  "slug": "arquitectura-de-decisiones",
-  "term": "Arquitectura de decisiones",
-  "english": "Choice architecture",
-  "definition": "Forma en que se organiza el contexto en que la gente elige."
- },
- {
-  "slug": "opcion-por-defecto",
-  "term": "Opción por defecto",
-  "english": "Default option",
-  "definition": "Lo que ocurre si la persona no hace nada."
- },
- {
-  "slug": "paternalismo-libertario",
-  "term": "Paternalismo libertario",
-  "english": "Libertarian paternalism",
-  "definition": "Orientar hacia lo que la persona consideraría mejor, dejando libertad fácil de elegir otra cosa."
  },
  {
   "slug": "lodo-administrativo",
@@ -5607,28 +4509,10 @@
   "definition": "Momento y lugar oportunos para persuadir."
  },
  {
-  "slug": "entimema",
-  "term": "Entimema",
-  "english": "Enthymeme",
-  "definition": "Razonamiento persuasivo que parte de lo probable o aceptado y suele callar una premisa conocida."
- },
- {
   "slug": "topicos",
   "term": "Tópicos",
   "english": "Topics",
   "definition": "Lugares donde buscar argumentos: esquemas generales útiles para cualquier tema."
- },
- {
-  "slug": "retorica-forense",
-  "term": "Retórica judicial",
-  "english": "Forensic rhetoric",
-  "definition": "Discurso sobre hechos pasados que busca establecer lo justo o injusto."
- },
- {
-  "slug": "retorica-epidictica",
-  "term": "Retórica de elogio",
-  "english": "Epideictic rhetoric",
-  "definition": "Discurso que alaba o censura y muestra qué valora una comunidad."
  },
  {
   "slug": "hilo-conductor",
@@ -5665,24 +4549,6 @@
   "term": "Unidad del texto",
   "english": "Unity",
   "definition": "Mantener la misma persona, tiempo y tono de principio a fin."
- },
- {
-  "slug": "estilo-clasico",
-  "term": "Estilo clásico",
-  "english": "Classic style",
-  "definition": "Escribir como si mostraras algo al lector, de igual a igual, en una conversación."
- },
- {
-  "slug": "arco-de-coherencia",
-  "term": "Coherencia",
-  "english": "Arc of coherence",
-  "definition": "Relación clara entre una oración y la siguiente que permite seguir el hilo."
- },
- {
-  "slug": "nominalizacion",
-  "term": "Sustantivo zombi",
-  "english": "Zombie noun",
-  "definition": "Verbo convertido en sustantivo abstracto que esconde quién hace qué."
  },
  {
   "slug": "frase-jardin",
@@ -5769,46 +4635,10 @@
   "definition": "Comprar por lo que se cree que otros pagarán y no por el valor del activo."
  },
  {
-  "slug": "pensamiento-de-segundo-nivel",
-  "term": "Pensamiento de segundo nivel",
-  "english": "Second-level thinking",
-  "definition": "Preguntar qué creen los demás, qué está ya incluido y en qué se equivoca el consenso."
- },
- {
-  "slug": "pendulo-del-mercado",
-  "term": "Péndulo del mercado",
-  "english": "Market pendulum",
-  "definition": "Oscilación del ánimo entre codicia y miedo que rara vez se detiene en el centro."
- },
- {
-  "slug": "perdida-permanente",
-  "term": "Pérdida permanente",
-  "english": "Permanent loss",
-  "definition": "Daño del que no te recuperas, distinto de una bajada pasajera."
- },
- {
   "slug": "celosia-de-modelos",
   "term": "Celosía de modelos",
   "english": "Latticework of mental models",
   "definition": "Conjunto de ideas de varias disciplinas conectadas entre sí para entender la realidad."
- },
- {
-  "slug": "inversion-del-problema",
-  "term": "Invertir el problema",
-  "english": "Inversion",
-  "definition": "Preguntar cómo se lograría el fracaso para evitarlo."
- },
- {
-  "slug": "circulo-de-competencia",
-  "term": "Círculo de competencia",
-  "english": "Circle of competence",
-  "definition": "Terreno que conoces lo bastante como para juzgar bien, con bordes que también conoces."
- },
- {
-  "slug": "efecto-lollapalooza",
-  "term": "Efecto lollapalooza",
-  "english": "Lollapalooza effect",
-  "definition": "Resultado extremo cuando varias fuerzas empujan en la misma dirección."
  },
  {
   "slug": "de-cero-a-uno",
@@ -5911,24 +4741,6 @@
   "term": "Atención cinética",
   "english": "Kinetic attention",
   "definition": "Atención que salta con rapidez entre pantallas, aplicaciones y tareas."
- },
- {
-  "slug": "autointerrupcion",
-  "term": "Autointerrupción",
-  "english": "Self-interruption",
-  "definition": "Dejar una tarea por impulso propio, sin que nadie llame."
- },
- {
-  "slug": "tipos-de-atencion",
-  "term": "Cuatro tipos de atención",
-  "english": "Types of attention",
-  "definition": "Enfocada, rutinaria, aburrida y frustrada, según interés y dificultad."
- },
- {
-  "slug": "metaconciencia",
-  "term": "Metaconciencia",
-  "english": "Meta-awareness",
-  "definition": "Darse cuenta de lo que uno hace mientras lo hace."
  },
  {
   "slug": "ciclo-ppdac",
@@ -6201,30 +5013,6 @@
   "definition": "Asumir más metas de las que permiten recursos, atención y apoyo."
  },
  {
-  "slug": "aproximacion-indirecta",
-  "term": "Aproximación indirecta",
-  "english": "Indirect approach",
-  "definition": "Avanzar por la línea menos esperada para desequilibrar antes de atacar."
- },
- {
-  "slug": "dislocacion",
-  "term": "Dislocación",
-  "english": "Dislocation",
-  "definition": "Pérdida del equilibrio físico y psicológico del contrario."
- },
- {
-  "slug": "linea-de-menor-expectativa",
-  "term": "Línea de menor expectativa",
-  "english": "Line of least expectation",
-  "definition": "Camino que el otro no prevé y para el que no está preparado."
- },
- {
-  "slug": "objetivos-alternativos",
-  "term": "Objetivos alternativos",
-  "english": "Alternative objectives",
-  "definition": "Amenazar varias metas para que el otro no sepa cuál defender."
- },
- {
   "slug": "gran-estrategia",
   "term": "Gran estrategia",
   "english": "Grand strategy",
@@ -6271,5 +5059,71 @@
   "term": "Diplomacia triangular",
   "english": "Triangular diplomacy",
   "definition": "Mejorar la relación con dos rivales que también desconfían entre sí."
+ },
+ {
+  "slug": "dopamina",
+  "term": "Dopamina",
+  "english": "Dopamine",
+  "definition": "Mensajero químico del cerebro ligado a la motivación y a la búsqueda de recompensas, más a las ganas de algo que a disfrutarlo."
+ },
+ {
+  "slug": "balanza-placer-dolor",
+  "term": "Balanza del placer y el dolor",
+  "english": "Pleasure-pain balance",
+  "definition": "Imagen de Anna Lembke: tras un placer el cerebro compensa hacia el malestar, y tras un esfuerzo moderado, hacia el bienestar, porque busca el equilibrio."
+ },
+ {
+  "slug": "tolerancia-al-placer",
+  "term": "Tolerancia",
+  "english": "Tolerance",
+  "definition": "Necesitar cada vez más de algo para sentir lo mismo, o sentir menos con la misma cantidad."
+ },
+ {
+  "slug": "consumo-compulsivo",
+  "term": "Consumo compulsivo",
+  "english": "Compulsive overconsumption",
+  "definition": "Seguir consumiendo algo de más y casi sin elegirlo, aunque ya haga daño."
+ },
+ {
+  "slug": "ayuno-de-dopamina",
+  "term": "Ayuno de dopamina",
+  "english": "Dopamine fast",
+  "definition": "Dejar una sola fuente de placer fuerte durante un tiempo, cerca de un mes, para recuperar el equilibrio y ver qué efecto tenía. Con sustancias que crean dependencia exige control médico."
+ },
+ {
+  "slug": "atencion-plena",
+  "term": "Atención plena",
+  "english": "Mindfulness",
+  "definition": "Observar lo que hace la mente mientras lo hace, sin juzgarlo."
+ },
+ {
+  "slug": "autoatadura",
+  "term": "Barreras propias",
+  "english": "Self-binding",
+  "definition": "Poner de antemano obstáculos de espacio, tiempo o categoría entre uno mismo y lo que lo tienta."
+ },
+ {
+  "slug": "impaciencia-por-el-premio",
+  "term": "Descuento por demora",
+  "english": "Delay discounting",
+  "definition": "Tendencia a dar menos valor a un premio cuanto más hay que esperarlo."
+ },
+ {
+  "slug": "hormesis",
+  "term": "Hormesis",
+  "english": "Hormesis",
+  "definition": "Efecto beneficioso de una dosis pequeña o moderada de algo que en exceso haría daño, como el frío o el ejercicio."
+ },
+ {
+  "slug": "honestidad-radical",
+  "term": "Honestidad radical",
+  "english": "Radical honesty",
+  "definition": "Decir la verdad en lo grande y en lo pequeño, sobre todo cuando muestra nuestros fallos."
+ },
+ {
+  "slug": "verguenza-prosocial",
+  "term": "Vergüenza prosocial",
+  "english": "Prosocial shame",
+  "definition": "Vergüenza por un fallo que el grupo responde con aceptación y pasos claros para repararlo, en vez de con rechazo."
  }
 ]

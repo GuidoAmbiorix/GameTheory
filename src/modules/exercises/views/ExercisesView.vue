@@ -40,7 +40,7 @@ const groups = computed(() => {
       </select>
       <span class="font-mono text-sm text-muted">{{ groups.reduce((a, g) => a + g.items.length, 0) }} ejercicios</span>
     </div>
-    <p v-if="!exercises.length" class="card text-muted">Los ejercicios aparecen cuando se cargan los libros de texto del nivel 2 (Osborne y Bonanno).</p>
+    <p v-if="!exercises.length" class="card text-muted">Los ejercicios aparecen cuando se cargan los libros de texto.</p>
     <section v-for="g in groups" :key="g.key" class="flex flex-col gap-3">
       <RouterLink :to="`/libro/${g.slug}/${g.chapter}`" class="flex flex-col gap-0.5 hover:underline">
         <span class="eyebrow">{{ g.book?.title }} · Capítulo {{ g.chapter }}</span>

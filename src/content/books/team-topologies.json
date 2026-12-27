@@ -8,7 +8,7 @@
  "intro": "Propone diseñar la organización para el flujo rápido de cambios: cuatro tipos de equipo, tres modos de interacción, la carga cognitiva como límite y la ley de Conway como herramienta para alinear equipos y arquitectura.",
  "whyItMatters": "La estructura de los equipos decide la arquitectura del software y la velocidad de entrega. Para un líder técnico, es el vocabulario para rediseñar equipos con criterio.",
  "slug": "team-topologies",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -46,8 +46,7 @@
      "title": "El equipo como unidad",
      "simple": "La unidad fundamental de entrega no es la persona sino el equipo estable y de larga duración. Los equipos que trabajan juntos por tiempo desarrollan confianza y conocimiento compartido, y rinden más que grupos armados para cada proyecto.",
      "lesson": "Los equipos estables rinden más que los grupos temporales.",
-     "life": "En lugar de armar un equipo nuevo para cada proyecto, asigna los proyectos a equipos estables.",
-     "crossRef": "Conecta con An Elegant Puzzle."
+     "life": "En lugar de armar un equipo nuevo para cada proyecto, asigna los proyectos a equipos estables."
     }
    ],
    "leaderChecks": [
@@ -120,8 +119,7 @@
      "title": "La maniobra inversa de Conway",
      "simple": "En lugar de dejar que la estructura de los equipos determine la arquitectura por accidente, se puede diseñar primero la arquitectura deseada y organizar los equipos para que la produzcan. Así la ley de Conway trabaja a favor.",
      "lesson": "Diseña los equipos para obtener la arquitectura que quieres.",
-     "life": "Antes de una reorganización, define qué arquitectura quieres en dos años y organiza los equipos en esa forma.",
-     "crossRef": "Conecta con las reorganizaciones de An Elegant Puzzle."
+     "life": "Antes de una reorganización, define qué arquitectura quieres en dos años y organiza los equipos en esa forma."
     },
     {
      "title": "Limitar la comunicación innecesaria",
@@ -201,8 +199,7 @@
      "title": "Equipos pequeños y estables",
      "simple": "Los equipos funcionan mejor con entre cinco y nueve personas, por los límites de cuántas relaciones de confianza puede sostener cada persona. Además, los equipos necesitan tiempo para cohesionarse, así que conviene mantenerlos estables y llevarles el trabajo en lugar de rearmarlos.",
      "lesson": "Equipos pequeños y duraderos construyen confianza y rendimiento.",
-     "life": "Evita mover personas entre equipos cada trimestre. Mantén los equipos estables y cambia lo que trabajan.",
-     "crossRef": "Conecta con el tamaño de equipos de An Elegant Puzzle."
+     "life": "Evita mover personas entre equipos cada trimestre. Mantén los equipos estables y cambia lo que trabajan."
     },
     {
      "title": "El equipo es dueño del software",
@@ -283,8 +280,7 @@
      "title": "Antipatrón: equipos por accidente",
      "simple": "Muchas organizaciones forman sus equipos sin un diseño consciente, según la historia, la contratación o la política. El resultado son equipos con responsabilidades mezcladas y dependencias que nadie eligió.",
      "lesson": "Los equipos deben diseñarse, no acumularse por accidente.",
-     "life": "Revisa por qué cada equipo de tu área tiene las responsabilidades que tiene. Si la respuesta es «así se dio», es hora de diseñarlo.",
-     "crossRef": "Conecta con An Elegant Puzzle."
+     "life": "Revisa por qué cada equipo de tu área tiene las responsabilidades que tiene. Si la respuesta es «así se dio», es hora de diseñarlo."
     },
     {
      "title": "Antipatrón: rearmar constantemente",
@@ -399,8 +395,7 @@
      "title": "Menos ambigüedad",
      "simple": "Tener solo cuatro tipos de equipo claros reduce la ambigüedad sobre qué hace cada equipo y cómo se relaciona con los demás. Equipos con misiones confusas generan dependencias y conflictos.",
      "lesson": "Tipos claros de equipo reducen la confusión.",
-     "life": "Clasifica los equipos de tu área en los cuatro tipos. Los que no encajan probablemente tienen una misión confusa.",
-     "crossRef": "Conecta con las misiones claras de An Elegant Puzzle."
+     "life": "Clasifica los equipos de tu área en los cuatro tipos. Los que no encajan probablemente tienen una misión confusa."
     }
    ],
    "leaderChecks": [

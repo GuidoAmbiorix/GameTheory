@@ -9,7 +9,7 @@
  "whyItMatters": "Es la base conceptual de toda negociación moderna. Voss lo discute y lo complementa; juntos te dan método y técnica.",
  "level": 4,
  "order": 14,
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 0,
@@ -618,8 +618,7 @@
      "title": "Buscar beneficios mutuos",
      "simple": "Casi siempre hay intereses compartidos latentes: hay que identificarlos y hacerlos explícitos como metas comunes. Y las diferencias son una oportunidad: si valoran cosas distintas, pueden intercambiar. Fisher y Ury listan tipos de diferencias que permiten acuerdos: intereses distintos, creencias distintas sobre el futuro, distinta valoración del tiempo, distintas previsiones y distinta aversión al riesgo. La técnica es buscar cosas baratas para ti y valiosas para el otro, y al revés. En resumen: Si a mí me importa más el plazo y a ti el precio, puedo darte precio a cambio de plazo.",
      "lesson": "Las diferencias de intereses, creencias y prioridades permiten acuerdos que benefician a ambos.",
-     "life": "Pregunta a la otra área qué es barato para ti y valioso para ellos (por ejemplo, acceso a tus datos) y viceversa. Ahí está el intercambio.",
-     "crossRef": "Behavioral Game Theory, cap. 5: acuerdos que cruzan esferas."
+     "life": "Pregunta a la otra área qué es barato para ti y valioso para ellos (por ejemplo, acceso a tus datos) y viceversa. Ahí está el intercambio."
     },
     {
      "title": "Facilitar que el otro decida",
@@ -704,7 +703,7 @@
      "simple": "Cuando dos partes negocian solo por voluntad, cada una trata de imponerse: quién es más terco, quién aguanta más, quién amenaza más fuerte. Ese juego es costoso, poco eficiente y deja una relación dañada; además, el resultado depende de quién tiene más fuerza, no de lo que es justo. Fisher y Ury proponen cambiar la conversación: no qué quiere cada uno, sino qué es justo según algún estándar que ambos puedan aceptar. En resumen: Si gana el más terco, todos pierden tiempo y la relación se daña.",
      "lesson": "Los criterios objetivos sustituyen la pelea de voluntades por una conversación sobre lo justo.",
      "life": "Cuando dos equipos discuten quién se queda con un recurso, propone un criterio: impacto en el cliente, urgencia medida, costo de retrasar.",
-     "crossRef": "Thinking Strategically: puntos focales."
+     "crossRef": "The Strategy of Conflict: puntos focales."
     },
     {
      "title": "Un criterio técnico que desbloquea",
@@ -716,8 +715,7 @@
      "title": "Búsqueda conjunta de criterios",
      "simple": "Cada tema se plantea como una búsqueda conjunta: «Tú quieres un precio alto y yo uno bajo; averigüemos qué sería un precio justo. ¿Qué criterio usaríamos?». Pregunta al otro en qué se basa su propuesta. Pónganse de acuerdo primero en los principios; es más fácil acordar una regla que una cifra. Si cada uno propone un criterio distinto, busquen un criterio para elegir entre criterios, o pidan a un tercero que decida cuál aplica. En resumen: Primero acuerden cómo decidir; después decidan.",
      "lesson": "Acordar el criterio antes que el resultado reduce el conflicto.",
-     "life": "Antes de repartir el presupuesto del trimestre, acuerden con los demás gerentes los criterios. Luego el reparto casi se hace solo.",
-     "crossRef": "Behavioral Game Theory, cap. 7: justicia meritocrática."
+     "life": "Antes de repartir el presupuesto del trimestre, acuerden con los demás gerentes los criterios. Luego el reparto casi se hace solo."
     },
     {
      "title": "Nunca cedas ante la presión",
@@ -848,7 +846,6 @@
      "simple": "El poder relativo en una negociación depende sobre todo de lo atractiva que sea para cada parte la opción de no llegar a un acuerdo. Una empresa pequeña con una buena alternativa puede negociar con fuerza frente a una grande. Fisher y Ury ponen el ejemplo de una persona que vende su casa: si tiene otra oferta firme, negocia muy distinto que si no tiene ninguna. Por eso el trabajo más importante antes de negociar es mejorar la propia MAAN. En resumen: Quien puede irse con algo bueno tiene más poder que quien necesita el acuerdo.",
      "lesson": "Mejorar tu alternativa aumenta tu poder más que cualquier táctica en la mesa.",
      "life": "Si dependes de un solo equipo para una entrega crítica, tu poder de negociación con ellos es bajo. Desarrolla una alternativa (otro equipo, una solución interna).",
-     "crossRef": "Gibbons, cap. 3: la paciencia como poder de negociación.",
      "diagram": {
       "type": "table",
       "caption": "Cómo desarrollar tu MAAN",
@@ -1096,15 +1093,13 @@
      "title": "Verificar sin acusar",
      "simple": "Contra el engaño, la defensa es no depender de la confianza. Verifica los datos: pide pruebas, pide que lo pongan por escrito, pide aclaraciones. Aclara la autoridad: pregunta al inicio quién tiene la última palabra. Si dudas de que el otro cumplirá, incluye garantías en el acuerdo. Hacerlo no implica llamar mentiroso a nadie: es un procedimiento normal que protege a ambas partes. La negociación por principios no depende de la confianza. En resumen: Pide pruebas y garantías como algo normal, no como una acusación.",
      "lesson": "La verificación protege sin dañar la relación.",
-     "life": "Al acordar con otra área, deja por escrito qué se acordó y quién lo aprobó. No es desconfianza: es claridad.",
-     "crossRef": "Gibbons, cap. 9: hablar barato."
+     "life": "Al acordar con otra área, deja por escrito qué se acordó y quién lo aprobó. No es desconfianza: es claridad."
     },
     {
      "title": "Nombrar la táctica y negociar las reglas",
      "simple": "Ante la guerra psicológica (sillas incómodas, el policía bueno y el malo, ataques personales, amenazas) o la presión posicional (exigencias que crecen con cada concesión, «lo tomas o lo dejas», el socio que «no aceptaría»), la respuesta es nombrar lo que pasa: «Parece que estamos jugando al bueno y al malo» o «Cada vez que acordamos algo, aparece una exigencia nueva». Luego, proponer reglas justas para seguir. Nombrar la táctica suele bastar para que pierda su efecto. En resumen: Di en voz alta lo que el otro está haciendo; el truco pierde fuerza cuando se ve.",
      "lesson": "Hacer visible una táctica reduce su poder y abre la negociación sobre las reglas.",
      "life": "Si en una reunión alguien siempre agrega condiciones al final, di: «Antes de seguir, ¿podemos poner todas las condiciones sobre la mesa?».",
-     "crossRef": "48 Laws of Power: conocer las tácticas para defenderse.",
      "diagram": {
       "type": "table",
       "caption": "Trucos comunes y respuesta por principios",

@@ -108,8 +108,11 @@ export async function levelLoads(kind: 'idioma' | 'ruta', ref: string): Promise<
 async function remainingOf(g: GoalRow): Promise<number | null> {
   if (!g.ref || g.kind === 'libre') return null
   if (g.kind === 'libro') {
+    const minutes = await minutesOf(g.ref)
+    // Un libro que ya no está no se puede medir: la meta se marca a mano.
+    if (!minutes.size) return null
     const read = await readSet()
-    return [...(await minutesOf(g.ref))].reduce((n, [ch, min]) => n + (read.has(key(g.ref!, ch)) ? 0 : min), 0)
+    return [...minutes].reduce((n, [ch, min]) => n + (read.has(key(g.ref!, ch)) ? 0 : min), 0)
   }
   const loads = await levelLoads(g.kind, g.ref)
   return loads.filter((l) => !g.level || l.n <= g.level).reduce((n, l) => n + l.minutes, 0)
@@ -155,6 +158,7 @@ export async function taskOf({ event: e }: Block): Promise<Task | null> {
     const c = await db.chapters.get([e.ref, e.chapter])
     if (c) return { to: `/libro/${e.ref}/${c.number}`, text: c.title }
   }
+  if (e.kind === 'libro' && !(await db.books.get(e.ref))) return null
   for (const r of readings) {
     const c = chaptersOf(await listChapters(r.book), r).find((x) => !read.has(key(r.book, x.number)))
     if (c) return { to: `/libro/${r.book}/${c.number}`, text: c.title }

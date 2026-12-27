@@ -8,7 +8,7 @@
  "intro": "Propone una forma de liderar que combina preocuparte personalmente por la gente y desafiarla directamente. Explica cómo dar y pedir retroalimentación, cómo construir relaciones de confianza y cómo organizar el trabajo del equipo.",
  "whyItMatters": "La retroalimentación es el juego repetido más importante de un líder. Este libro da el marco para hacerlo bien sin caer en la agresividad ni en la falsa amabilidad.",
  "slug": "radical-candor",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -52,8 +52,7 @@
      "title": "Agresión y falsedad",
      "simple": "La agresión desagradable es decir la verdad sin cuidado, lo que hiere y genera resentimiento. La falsedad manipuladora es no cuidar ni desafiar: elogiar sin sinceridad o criticar a espaldas. Ambas destruyen la confianza.",
      "lesson": "Sin cuidado la franqueza hiere; sin ambas, se vuelve manipulación.",
-     "life": "Nunca critiques a alguien a sus espaldas. Si tienes algo que decir, díselo a la persona.",
-     "crossRef": "Conecta con la ley 12 de Greene y su límite ético."
+     "life": "Nunca critiques a alguien a sus espaldas. Si tienes algo que decir, díselo a la persona."
     }
    ],
    "leaderChecks": [
@@ -546,7 +545,7 @@
      "simple": "Contratar bien es una de las decisiones más importantes del jefe. Hay que definir con claridad qué se busca, evaluar con un proceso consistente y no contratar solo por presión de tiempo.",
      "lesson": "Una mala contratación cuesta mucho más que esperar.",
      "life": "No bajes el estándar porque llevas meses buscando. Una mala contratación afecta a todo el equipo.",
-     "crossRef": "Conecta con la contratación de Noise y An Elegant Puzzle."
+     "crossRef": "Conecta con la contratación de Noise."
     },
     {
      "title": "Despedir con humanidad",
@@ -640,8 +639,7 @@
      "title": "Tiempo para pensar y hacer",
      "simple": "Un jefe que llena su calendario de reuniones no tiene tiempo para pensar ni para ejecutar. Hay que proteger bloques de tiempo para el trabajo profundo y para la reflexión.",
      "lesson": "Sin tiempo para pensar, el jefe solo reacciona.",
-     "life": "Bloquea al menos dos mañanas por semana sin reuniones para pensar y trabajar en lo importante.",
-     "crossRef": "Conecta con la gestión del tiempo de An Elegant Puzzle."
+     "life": "Bloquea al menos dos mañanas por semana sin reuniones para pensar y trabajar en lo importante."
     },
     {
      "title": "Aprender y celebrar",

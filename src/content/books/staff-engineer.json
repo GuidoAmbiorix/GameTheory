@@ -8,7 +8,7 @@
  "intro": "Larson describe el camino técnico de liderazgo sin gente a cargo: los arquetipos de staff engineer, qué hacen en el día a día, cómo trabajan en lo que importa, cómo escriben estrategia técnica, cómo ganan influencia y cómo llegan al rol.",
  "whyItMatters": "Es el mapa directo de tu meta. Explica qué se espera de un líder técnico y cómo se gana influencia sin autoridad formal, que es un juego de reputación y coaliciones.",
  "slug": "staff-engineer",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 0,
@@ -508,8 +508,7 @@
      "title": "Empieza por los documentos de diseño",
      "simple": "Un documento de diseño describe una decisión concreta y sus compromisos. Tienen lo que les falta a las malas estrategias: detalles anclados en la realidad. Para escribirlos bien: empieza por el problema, usa una plantilla simple, muéstralo pronto a otros y prefiere bueno a perfecto.",
      "lesson": "Lo concreto alinea mejor que lo abstracto.",
-     "life": "Antes de escribir una estrategia de arquitectura, revisa los últimos documentos de diseño del equipo y busca los patrones.",
-     "crossRef": "Conecta con An Elegant Puzzle."
+     "life": "Antes de escribir una estrategia de arquitectura, revisa los últimos documentos de diseño del equipo y busca los patrones."
     },
     {
      "title": "Sintetizar una estrategia",
@@ -832,8 +831,7 @@
      "title": "Ganar discusiones no es persuadir",
      "simple": "Quien domina cada discusión hasta que su punto gana suele confundir la resignación de los demás con persuasión. Con el tiempo, la gente deja de aportar, y esa persona pierde información y apoyo.",
      "lesson": "Imponerse no es convencer.",
-     "life": "Si sientes que siempre ganas las discusiones técnicas, pregunta si los demás están de acuerdo o simplemente se cansaron.",
-     "crossRef": "Conecta con la ley 9 de Greene: gana con acciones, no discutiendo."
+     "life": "Si sientes que siempre ganas las discusiones técnicas, pregunta si los demás están de acuerdo o simplemente se cansaron."
     },
     {
      "title": "Escuchar, aclarar y leer el ambiente",
@@ -929,8 +927,7 @@
      "title": "De imprescindible a apoyo",
      "simple": "Muchos llegan al rol Staff por ser la persona clave de la organización. Pero quedarse en ese papel limita el crecimiento de los demás y convierte al Staff en un cuello de botella. La meta es que el equipo funcione bien sin necesitarte para todo.",
      "lesson": "Ser imprescindible limita al equipo.",
-     "life": "Identifica las decisiones que solo tú tomas y enseña a otros a tomarlas.",
-     "crossRef": "Conecta con la ley 11 de Greene y su límite ético."
+     "life": "Identifica las decisiones que solo tú tomas y enseña a otros a tomarlas."
     },
     {
      "title": "Involucrar en las discusiones",
@@ -1011,8 +1008,7 @@
      "title": "La soledad del rol",
      "simple": "En muchas empresas hay pocos Staff engineers, y cada uno trabaja en un área distinta. A diferencia de los gerentes, que tienen pares naturales, los Staff suelen carecer de un grupo con quien compartir problemas del mismo nivel.",
      "lesson": "El rol Staff puede ser solitario si no se busca compañía.",
-     "life": "Identifica a las personas de nivel similar en tu empresa, aunque estén en otras áreas, y crea un espacio regular para conversar.",
-     "crossRef": "Conecta con el aislamiento de la ley 18 de Greene."
+     "life": "Identifica a las personas de nivel similar en tu empresa, aunque estén en otras áreas, y crea un espacio regular para conversar."
     },
     {
      "title": "Pares dentro de la empresa",
@@ -1503,8 +1499,7 @@
      "title": "Cómo quedarse",
      "simple": "Para seguir siendo invitado, hay que ser útil: llegar preparado, aportar de forma breve y valiosa, no acaparar la conversación y mantener la confidencialidad. Quien convierte cada reunión en su escenario deja de ser invitado.",
      "lesson": "Te quedas en la sala si haces que tu presencia valga la pena.",
-     "life": "En reuniones con la dirección, habla menos y con más precisión. Y nunca compartas fuera lo que se discutió en confianza.",
-     "crossRef": "Conecta con la ley 4 de Greene."
+     "life": "En reuniones con la dirección, habla menos y con más precisión. Y nunca compartas fuera lo que se discutió en confianza."
     },
     {
      "title": "Cuando no te dejan entrar",
@@ -1570,8 +1565,7 @@
      "title": "La reputación importa",
      "simple": "Para llegar a Staff hace falta una buena reputación dentro de la empresa, no solo capacidad técnica. Muchas personas tienen las habilidades, pero su trabajo no se conoce más allá de su equipo.",
      "lesson": "La capacidad sin reputación no se reconoce.",
-     "life": "Pregunta a alguien de otra área qué sabe de tu trabajo. Su respuesta mide tu reputación.",
-     "crossRef": "Conecta con la ley 5 de Greene."
+     "life": "Pregunta a alguien de otra área qué sabe de tu trabajo. Su respuesta mide tu reputación."
     },
     {
      "title": "Escribir y compartir",

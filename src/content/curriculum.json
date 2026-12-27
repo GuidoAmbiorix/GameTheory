@@ -8,16 +8,14 @@
    "subtitle": "Decisiones con incertidumbre y pensamiento estratégico intuitivo",
    "books": [
     "thinking-in-bets",
-    "art-of-strategy",
-    "thinking-strategically",
-    "superforecasting"
+    "art-of-strategy"
    ],
-   "intro": "Empiezas por lo más útil y menos técnico: decidir bien cuando hay incertidumbre (Duke), anticipar a los demás (Dixit y Nalebuff) y pronosticar con método (Tetlock). Todo lo que sigue se apoya en estas tres habilidades.",
+   "intro": "Empiezas por lo más útil y menos técnico: decidir bien cuando hay incertidumbre (Duke) y anticipar a los demás (Dixit y Nalebuff). Todo lo que sigue se apoya en estas dos habilidades.",
    "outcomes": [
     "Separar la calidad de una decisión de su resultado",
     "Razonar hacia adelante y hacia atrás en juegos simultáneos y secuenciales",
     "Reconocer dilemas del prisionero, compromisos y señales en tu entorno",
-    "Hacer pronósticos con tasas base y actualizarlos con evidencia"
+    "Decir con qué probabilidad crees algo y cambiarla cuando llega evidencia"
    ],
    "capstone": {
     "title": "Proyecto integrador: tu decisión como apuesta y como juego",
@@ -39,17 +37,14 @@
    "title": "Teoría formal",
    "subtitle": "Modelar, calcular equilibrios y razonar con información privada",
    "books": [
-    "games-of-strategy",
-    "osborne-intro-game-theory",
-    "gibbons-game-theory",
-    "bonanno-game-theory"
+    "games-of-strategy"
    ],
-   "intro": "Formalizas lo que viste por intuición. Dixit, Skeath y Reiley ordenan el campo; Osborne enseña a modelar y calcular; Gibbons aclara los juegos con información incompleta y las señales; Bonanno profundiza en racionalidad, conocimiento común y creencias.",
+   "intro": "Formalizas lo que viste por intuición. Dixit, Skeath y Reiley ordenan todo el campo: juegos por turnos y simultáneos, mezclas al azar, información privada, señales, subastas y votaciones. Haz los ejercicios: aquí se aprende calculando.",
    "outcomes": [
     "Escribir un juego con jugadores, acciones y pagos",
     "Calcular equilibrios de Nash puros y mixtos y equilibrios perfectos en subjuegos",
     "Resolver juegos bayesianos y de señales",
-    "Entender conocimiento común, creencias y equilibrio secuencial"
+    "Analizar votaciones, subastas y negociaciones como juegos"
    ],
    "capstone": {
     "title": "Proyecto integrador: del caso al modelo",
@@ -68,33 +63,30 @@
   },
   {
    "level": 3,
-   "title": "Cooperación y acción colectiva",
-   "subtitle": "Los clásicos: compromiso, cooperación, normas y grupos",
+   "title": "Compromiso y cooperación",
+   "subtitle": "Los dos clásicos: Schelling y Axelrod",
    "books": [
     "strategy-of-conflict",
-    "evolution-of-cooperation",
-    "complexity-of-cooperation",
-    "logic-of-collective-action",
-    "behavioral-game-theory"
+    "evolution-of-cooperation"
    ],
-   "intro": "Lees las fuentes. Schelling sobre compromiso y coordinación tácita; Axelrod sobre cómo nace la cooperación y cómo surgen normas y alianzas; Olson sobre por qué los grupos grandes no actúan; y la teoría conductual sobre cómo juega la gente real.",
+   "intro": "Lees las fuentes. Schelling enseña a usar el compromiso, la coordinación sin hablar y el riesgo compartido; Axelrod, cómo nace la cooperación entre personas que buscan su propio interés y qué la mantiene viva.",
    "outcomes": [
     "Usar el compromiso, la coordinación tácita y la amenaza que deja algo al azar",
     "Diseñar condiciones para que la cooperación surja y se mantenga",
-    "Explicar el problema del polizón y los incentivos selectivos",
-    "Contrastar la predicción teórica con la conducta observada"
+    "Explicar por qué un grupo falla aunque a todos les convenga cooperar",
+    "Reconocer qué hace que una regla de reciprocidad resista a los abusos"
    ],
    "capstone": {
     "title": "Proyecto integrador: diseñar la cooperación",
-    "text": "Escoge un problema de cooperación en tu organización (documentación, guardias, revisiones de código). Diagnostica por qué falla con Olson y Axelrod y diseña reglas, incentivos y normas para que funcione.",
+    "text": "Escoge un problema de cooperación en tu organización (documentación, guardias, revisiones de código). Diagnostica por qué falla con Schelling y Axelrod y diseña reglas, incentivos y normas para que funcione.",
     "cases": [
      {
       "title": "La guardia que nadie quiere",
-      "text": "Rediseña la rotación de guardias para que cooperar sea la mejor respuesta, usando sombra del futuro, reciprocidad e incentivos selectivos."
+      "text": "Rediseña la rotación de guardias para que cooperar sea la mejor respuesta, usando sombra del futuro, reciprocidad y premios que solo reciba quien participa."
      },
      {
       "title": "El estándar del equipo",
-      "text": "Analiza cómo se impuso (o no) un estándar técnico en tu área con el modelo de normas y metanormas."
+      "text": "Analiza cómo se impuso (o no) un estándar técnico en tu área con los puntos focales de Schelling y la reciprocidad de Axelrod."
      }
     ]
    }
@@ -106,13 +98,7 @@
    "books": [
     "getting-to-yes",
     "never-split-the-difference",
-    "influence",
-    "pre-suasion",
-    "bargaining-for-advantage",
-    "difficult-conversations",
-    "3-d-negotiation",
-    "how-to-win-friends",
-    "the-laws-of-human-nature"
+    "influence"
    ],
    "intro": "Llevas la teoría a la mesa. Fisher y Ury dan el método de la negociación por principios; Voss, las técnicas de un negociador de rehenes; Cialdini, los atajos mentales que hacen decir sí. Cada técnica se conecta con la información, el compromiso y las señales que ya dominas.",
    "outcomes": [
@@ -174,10 +160,9 @@
    "books": [
     "good-strategy-bad-strategy",
     "power-pfeffer",
-    "48-laws-of-power",
     "dictators-handbook"
    ],
-   "intro": "Cierras con la organización entera. Rumelt enseña a escribir una estrategia de verdad; Pfeffer, cómo se gana y se pierde poder según la evidencia; Greene cataloga las jugadas del poder con sus límites éticos; Bueno de Mesquita y Smith explican a todo líder por el tamaño de su coalición.",
+   "intro": "Cierras con la organización entera. Rumelt enseña a escribir una estrategia de verdad; Pfeffer, cómo se gana y se pierde poder según la evidencia; Bueno de Mesquita y Smith explican a todo líder por el tamaño de su coalición.",
    "outcomes": [
     "Escribir una estrategia con diagnóstico, política guía y acciones coherentes",
     "Construir poder con redes, reputación y presencia",
@@ -205,15 +190,14 @@
    "subtitle": "Incentivos, mercados y diseño de mecanismos",
    "books": [
     "who-gets-what",
-    "undercover-economist",
-    "algorithmic-game-theory"
+    "undercover-economist"
    ],
-   "intro": "Hasta aquí aprendiste a jugar bien dentro de las reglas. Este nivel te enseña a diseñarlas: cómo funcionan los mercados y los incentivos (Harford), cómo se diseñan mercados de emparejamiento que no fallan (Roth) y cómo la teoría de juegos se vuelve algoritmo en subastas, redes y sistemas (Roughgarden). Un líder técnico diseña reglas todo el tiempo: procesos, métricas, bonos y sistemas.",
+   "intro": "Hasta aquí aprendiste a jugar bien dentro de las reglas. Este nivel te enseña a diseñarlas: cómo se diseñan mercados de emparejamiento que no fallan (Roth) y cómo funcionan los precios y los incentivos (Harford). Un líder técnico diseña reglas todo el tiempo: procesos, métricas, bonos y sistemas.",
    "outcomes": [
     "Explicar cómo los precios, la escasez y la información asimétrica mueven las decisiones",
     "Reconocer por qué un mercado falla: se adelanta, se congestiona o no es seguro participar",
     "Entender las subastas, la compatibilidad de incentivos y el diseño de mecanismos",
-    "Medir el costo de dejar que cada quien actúe por su cuenta (el precio de la anarquía)"
+    "Encontrar dónde una regla invita a mentir, adelantarse o manipular"
    ],
    "capstone": {
     "title": "Proyecto integrador: rediseña una regla de tu organización",
@@ -237,14 +221,7 @@
    "books": [
     "thinking-fast-and-slow",
     "noise",
-    "thinking-in-systems",
-    "the-scout-mindset",
-    "decisive",
-    "sources-of-power",
-    "psychology-of-intelligence-analysis",
-    "fooled-by-randomness",
-    "nudge",
-    "algorithms-to-live-by"
+    "thinking-in-systems"
    ],
    "intro": "Un líder decide todo el día y lidera sistemas que se comportan de formas que nadie eligió. Este nivel te enseña cómo se equivoca tu propia mente (Kahneman), por qué personas distintas juzgan distinto el mismo caso y cómo reducir esa variabilidad (Noise), y cómo funcionan los sistemas con ciclos de retroalimentación, retrasos y puntos de palanca (Meadows).",
    "outcomes": [
@@ -274,14 +251,13 @@
    "subtitle": "Staff engineer, organizaciones de ingeniería y entrega de software",
    "books": [
     "staff-engineer",
-    "elegant-puzzle",
     "team-topologies",
     "accelerate"
    ],
-   "intro": "Este es el salto directo a tu meta. Aprendes qué hace un líder técnico sin gente a cargo y cómo gana influencia (Larson), cómo se gestionan equipos, deuda técnica y planificación en una organización de ingeniería (Larson), cómo diseñar equipos según la arquitectura del software (Skelton y Pais) y qué prácticas predicen equipos de alto rendimiento según la evidencia (Forsgren, Humble y Kim).",
+   "intro": "Este es el salto directo a tu meta. Aprendes qué hace un líder técnico sin gente a cargo y cómo gana influencia (Larson), cómo diseñar equipos según la arquitectura del software (Skelton y Pais) y qué prácticas predicen equipos de alto rendimiento según la evidencia (Forsgren, Humble y Kim).",
    "outcomes": [
     "Identificar el arquetipo de staff engineer que encaja contigo y cómo se gana influencia sin autoridad",
-    "Dimensionar equipos, manejar la deuda técnica y planificar con sistemas de ingeniería",
+    "Escribir una estrategia técnica y conseguir apoyo para llevarla a cabo",
     "Diseñar equipos con baja carga cognitiva y formas de interacción claras",
     "Medir el desempeño de entrega con las cuatro métricas clave y mejorarlas con capacidades concretas"
    ],
@@ -307,13 +283,7 @@
    "books": [
     "high-output-management",
     "radical-candor",
-    "crucial-conversations",
-    "the-effective-executive",
-    "the-culture-code",
-    "turn-the-ship-around",
-    "multipliers",
-    "drive",
-    "the-hard-thing-about-hard-things"
+    "crucial-conversations"
    ],
    "intro": "El último nivel trata de lo que más pesa cuando lideras: la gente. Aprendes a ver la gestión como un sistema de producción con apalancamiento (Grove), a dar retroalimentación directa sin destruir la relación (Scott) y a manejar las conversaciones donde hay mucho en juego, opiniones opuestas y emociones fuertes (Patterson y coautores). Aquí se cierra el círculo con la teoría de juegos: liderar es jugar un juego repetido con las mismas personas.",
    "outcomes": [
@@ -345,10 +315,8 @@
     "made-to-stick",
     "the-pyramid-principle",
     "thank-you-for-arguing",
-    "rhetoric",
     "ted-talks",
-    "on-writing-well",
-    "the-sense-of-style"
+    "on-writing-well"
    ],
    "intro": "Una buena idea mal contada no cambia nada. Este nivel enseña a encontrar el núcleo de un mensaje y a darle una forma que se entienda y se recuerde.",
    "outcomes": [
@@ -372,8 +340,6 @@
     "7-powers",
     "the-intelligent-investor",
     "a-random-walk-down-wall-street",
-    "the-most-important-thing",
-    "poor-charlies-almanack",
     "zero-to-one"
    ],
    "intro": "El dinero pone a prueba la paciencia y el ego más que la inteligencia. Este nivel trata el riesgo, el tiempo y la libertad. Es educación, no una recomendación de inversión.",
@@ -395,11 +361,10 @@
    "books": [
     "make-it-stick",
     "atomic-habits",
-    "a-mind-for-numbers",
     "peak",
     "moonwalking-with-einstein",
     "deep-work",
-    "attention-span"
+    "dopamine-nation"
    ],
    "intro": "Todo lo demás depende de cómo aprendes. Este nivel cambia hábitos cómodos, como releer, por otros que funcionan: recordar, espaciar y mezclar.",
    "outcomes": [
@@ -447,7 +412,6 @@
     "strategy-a-history",
     "on-war",
     "peloponnesian-war",
-    "strategy-liddell-hart",
     "diplomacy"
    ],
    "intro": "Las ideas estratégicas nacieron donde el error costaba vidas. Este nivel vuelve a los clásicos y los lee con teoría de juegos y con límites éticos claros.",

@@ -8,7 +8,7 @@
  "whyItMatters": "Un líder técnico pasa el día conversando: reuniones uno a uno, conflictos, decisiones. Este libro da un mapa práctico para conectar y hacer que las conversaciones difíciles salgan bien.",
  "level": 5,
  "order": 17,
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 0,
@@ -846,8 +846,7 @@
      "title": "Metas compartidas crean identidad",
      "simple": "Cuando personas de grupos que desconfían entre sí trabajan juntas por una meta común, se forma una identidad nueva («somos el equipo») que cruza la división. Los prejuicios hacia los desconocidos del otro grupo pueden persistir, pero entre compañeros la relación cambia.",
      "lesson": "Las metas compartidas crean identidades nuevas que reducen los prejuicios entre grupos.",
-     "life": "Para unir dos equipos que se desconfían, dales un objetivo común con éxito compartido. La identidad de «nosotros» crece con el trabajo conjunto.",
-     "crossRef": "Complexity of Cooperation, cap. 7: cultura compartida."
+     "life": "Para unir dos equipos que se desconfían, dales un objetivo común con éxito compartido. La identidad de «nosotros» crece con el trabajo conjunto."
     },
     {
      "title": "Conectar desde lo común",

@@ -2,7 +2,8 @@ import { describe, expect, it } from 'vitest'
 import curriculum from '@/content/curriculum.json'
 import { catalog } from '@/content/catalog'
 import { chaptersOf, PATH_LEVELS, PATHS } from '@/modules/specialties/paths'
-import { adultArea } from '@/content/adult'
+import { adultArea, adultBooks } from '@/content/adult'
+import { retired } from '@/content/retired'
 import { SPECIALTIES } from '@/modules/specialties/specialties'
 
 describe('rutas por especialización', () => {
@@ -18,10 +19,16 @@ describe('rutas por especialización', () => {
       expect(s.books.filter((b) => !inPath.includes(b)), s.id).toEqual([])
     }
   })
-  it('son 90 libros, todos en el catálogo', () => {
+  it('son 58 libros, todos en el catálogo', () => {
     const all = new Set([...Object.entries(PATHS).filter(([id]) => id !== adultArea?.specialty.id).flatMap(([, ls]) => ls.flatMap((l) => l.readings.map((r) => r.book))), ...curriculum.levels.flatMap((l) => l.books)])
     expect([...all].filter((b) => !catalog[b])).toEqual([])
-    expect(all.size).toBe(90)
+    expect(all.size).toBe(58)
+  })
+  it('ningún libro retirado sigue en el catálogo, en una ruta ni en un archivo', () => {
+    const live = new Set([...Object.keys(catalog), ...SPECIALTIES.flatMap((s) => s.books), ...curriculum.levels.flatMap((l) => l.books)])
+    expect(Object.keys(retired).filter((b) => live.has(b))).toEqual([])
+    const files = Object.keys(import.meta.glob('/src/content/books/*.json')).map((f) => f.split('/').pop()!.replace('.json', ''))
+    expect(files.sort()).toEqual(Object.keys(catalog).filter((b) => !adultBooks.some((a) => a.slug === b)).sort())
   })
   it('una lectura de un solo capítulo da ese capítulo', () => {
     expect(chaptersOf(['a', 'b', 'c'], { book: 'x', chapter: 2 })).toEqual(['b'])

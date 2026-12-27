@@ -8,7 +8,7 @@
  "intro": "Además del sesgo, los juicios humanos tienen ruido: variabilidad no deseada entre personas que deberían coincidir, y en la misma persona según el momento. El libro explica cómo medirlo, de dónde viene y cómo reducirlo con higiene de decisiones.",
  "whyItMatters": "Evaluaciones de desempeño, entrevistas, estimaciones y revisiones de código son juicios llenos de ruido. Para un líder, reducirlo hace las decisiones más justas y más precisas.",
  "slug": "noise",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 0,
@@ -2217,8 +2217,7 @@
      "title": "Cuándo usar cada uno",
      "simple": "Las reglas convienen cuando el ruido es costoso, las situaciones son repetidas y no se confía plenamente en el juicio de quienes deciden. Los estándares convienen cuando los casos son muy diversos, los errores son baratos de corregir y se confía en el juicio de los decisores.",
      "lesson": "Elige reglas o estándares según el costo del ruido y la confianza.",
-     "life": "Pregúntate en cada proceso: ¿qué cuesta más, un error por rigidez o un error por inconsistencia?",
-     "crossRef": "Conecta con la gestión de An Elegant Puzzle."
+     "life": "Pregúntate en cada proceso: ¿qué cuesta más, un error por rigidez o un error por inconsistencia?"
     },
     {
      "title": "Combinaciones",

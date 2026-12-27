@@ -8,7 +8,7 @@
  "order": 9,
  "intro": "El clásico de Schelling, Premio Nobel de Economía 2005. Escrito en plena Guerra Fría, transformó la teoría de juegos con ideas sobre el poder de atarse las manos, las amenazas creíbles, los puntos focales y la amenaza que deja algo al azar.",
  "whyItMatters": "Muchas de las ideas de Dixit y Nalebuff nacen aquí. Leer la fuente te da la profundidad para usar el compromiso, la coordinación tácita y la política al borde del abismo con criterio.",
- "version": 4,
+ "version": 5,
  "chapters": [
   {
    "number": 0,
@@ -1939,7 +1939,7 @@
      "simple": "Schelling arranca con una observación: en una amenaza estratégica, el castigo, si hay que ejecutarlo, le cuesta caro también al que amenaza. Su propósito es disuadir antes, no vengarse después. Por eso, para que sea creíble hay que demostrar que uno tendrá que cumplirla, o crearse incentivos o penalidades que hagan que uno quiera cumplirla. El ejemplo es el de las tropas estadounidenses en Europa como «cable trampa» (trip wire): su presencia hacía físicamente imposible que Estados Unidos se quedara fuera de una guerra en Europa, quisiera o no. En resumen: Si castigar te duele a ti también, el otro sospecha que no lo harás. Necesitas amarrarte de forma visible para que te crea.",
      "lesson": "La credibilidad de una amenaza no depende de lo terrible que sea, sino de que el otro vea que no tienes salida.",
      "life": "Si le dices a un proveedor que cambiarás de suplidor si vuelve a atrasarse, pero todos saben que migrar te cuesta seis meses, tu amenaza vale poco. Tener ya un segundo proveedor homologado es tu cable trampa: hace la amenaza automática.",
-     "crossRef": "Conecta con los capítulos 2 y 5 de este mismo libro (compromiso y movimientos estratégicos) y con el capítulo 6 de Thinking Strategically / The Art of Strategy de Dixit y Nalebuff sobre compromisos creíbles."
+     "crossRef": "Conecta con los capítulos 2 y 5 de este mismo libro (compromiso y movimientos estratégicos) y con el capítulo 6 de The Art of Strategy de Dixit y Nalebuff sobre compromisos creíbles."
     },
     {
      "title": "Decir «podría» es confesar que no estás comprometido",
@@ -1953,7 +1953,7 @@
      "simple": "Aun así, existen amenazas del tipo «podría» que funcionan, pero por un mecanismo más complicado: la decisión final no está del todo bajo el control del que amenaza. No es «puede que sí, puede que no, según yo elija», sino «puede que sí, puede que no, y ni yo mismo puedo estar seguro». Ese elemento incierto viene de algo externo: azar, accidentes, terceros, fallas en la maquinaria de decisión o procesos que nadie entiende del todo. Schelling advierte que estas amenazas pueden surgir sin querer y por eso se reconocen poco. En resumen: No dices «quizás te castigo». Creas una situación en la que algo malo para los dos puede pasar aunque tú no lo decidas.",
      "lesson": "La incertidumbre útil no es sobre tus intenciones, sino sobre un proceso que nadie controla del todo.",
      "life": "En una negociación salarial, «quizás me vaya» es débil. Estar de verdad en un proceso avanzado con otra empresa, cuyo calendario tú no controlas, crea un riesgo real para tu jefe: puede que la oferta llegue y tengas que decidir antes de que él reaccione.",
-     "crossRef": "En teoría de juegos moderna esto se llama amenaza probabilística: te comprometes a una lotería, no a una acción. Dixit y Nalebuff la desarrollan en el capítulo 8 (Brinkmanship) de Thinking Strategically / The Art of Strategy."
+     "crossRef": "En teoría de juegos moderna esto se llama amenaza probabilística: te comprometes a una lotería, no a una acción. Dixit y Nalebuff la desarrollan en el capítulo 8 (Brinkmanship) de The Art of Strategy."
     },
     {
      "title": "La guerra inadvertida como amenaza disuasiva",
@@ -2055,7 +2055,7 @@
      "simple": "Una amenaza para impedir que el otro empiece algo (disuasión) es distinta a una para hacer que haga o deje de hacer algo (lo que Schelling llama amenaza «compelente»). La diferencia está en quién tiene que moverse primero. Para disuadir un avance basta quemar los puentes detrás de mí; para obligar al enemigo a retroceder tengo que comprometerme a avanzar, como prender fuego a la hierba con el viento soplando hacia él. Si atravieso mi carro en tu camino, mi amenaza es pasiva: chocar lo decides tú. Pero si tú me encuentras atravesado y amenazas con chocarme si no me quito, la decisión sigue siendo tuya. Por eso la amenaza que obliga suele tomar la forma de aplicar el castigo hasta que el otro actúe, no si actúa: muchas veces la única manera de comprometerse es empezar. En resumen: Para frenar a alguien basta con plantarte. Para moverlo tienes que empezar a empujar, y el empujón tiene que doler hasta que se mueva.",
      "lesson": "Obligar es más difícil que disuadir: exige iniciar una presión continua que solo el cumplimiento del otro detiene.",
      "life": "Para evitar que un equipo despliegue sin pruebas, basta un pipeline que bloquee el merge (disuasión pasiva). Para que el equipo pague la deuda técnica acumulada, tienes que iniciar algo: por ejemplo, congelar features nuevas hasta que la cobertura suba.",
-     "crossRef": "Thinking Strategically / The Art of Strategy (cap. 6, Strategic Moves) distingue igual amenazas disuasivas y compulsivas; Schelling desarrolla el término compellence en Arms and Influence (1966).",
+     "crossRef": "The Art of Strategy (cap. 6, Strategic Moves) distingue igual amenazas disuasivas y compulsivas; Schelling desarrolla el término compellence en Arms and Influence (1966).",
      "diagram": {
       "type": "table",
       "caption": "Disuasión frente a compelencia",
@@ -2106,7 +2106,7 @@
      "simple": "Así llega la definición. El borde de la guerra no es el filo de un acantilado donde uno se para firme, mira abajo y decide si salta. Es una pendiente curva en la que uno puede resbalar, más empinada y riesgosa mientras más te acercas al abismo, e irregular: nadie sabe bien cuánto riesgo hay ni cuánto sube con cada paso. La política al borde del abismo no consiste en acercarse tanto que puedas saltar antes de que te detengan, sino en meterse en la pendiente donde puedes caer pese a tus mejores esfuerzos, arrastrando contigo al adversario atado a ti. Es la creación deliberada de un riesgo reconocible de guerra que uno no controla del todo; dejar que la situación se salga un poco de las manos precisamente porque eso le resulta intolerable al otro. Por eso «mantener al enemigo adivinando» solo tiene sentido si no es sobre nuestras motivaciones (eso parece farol), sino sobre procesos que manifiestamente escapan a nuestro control, como estar tan involucrado con tropas en un país que ni nosotros sabemos si podríamos evitar pelear. En resumen: No se trata de que el otro dude de si tú quieres saltar. Se trata de que los dos estén en un terreno donde cualquiera se puede resbalar.",
      "lesson": "La ambigüedad sobre tu voluntad parece farol; la ambigüedad sobre un proceso que nadie domina genera riesgo real.",
      "life": "Ética y práctica: la política al borde del abismo solo es legítima si el riesgo que creas es proporcional a lo que defiendes y si el otro tiene una salida clara. En el trabajo, casi siempre es mejor reservarla para conflictos serios; usada por costumbre, quema relaciones y, tarde o temprano, alguien se resbala de verdad.",
-     "crossRef": "Dixit y Nalebuff (Thinking Strategically / The Thinking Strategically, cap. 8 Brinkmanship) aplican esta definición a la crisis de los misiles de Cuba de 1962, posterior a este libro, y formalizan la zona aceptable de riesgo: suficientemente alta para disuadir, suficientemente baja para que el que amenaza la tolere.",
+     "crossRef": "Dixit y Nalebuff (The Art of Strategy, cap. 8 Brinkmanship) aplican esta definición a la crisis de los misiles de Cuba de 1962, posterior a este libro, y formalizan la zona aceptable de riesgo: suficientemente alta para disuadir, suficientemente baja para que el que amenaza la tolere.",
      "diagram": {
       "type": "tree",
       "caption": "Tres maneras de amenazar con la guerra",
@@ -2247,7 +2247,7 @@
      "simple": "Schelling baja de noche a investigar un ruido, pistola en mano, y se topa con un ladrón también armado. Aunque el ladrón solo quiera irse y él quiera que se vaya, hay peligro: el ladrón puede pensar que él quiere disparar y disparar primero; o pensar que él piensa que el ladrón quiere disparar; y así. La defensa propia se vuelve ambigua cuando uno solo intenta evitar que el otro le dispare en defensa propia. Ese es el problema del ataque sorpresa: si sorprender da ventaja, conviene evitarlo atacando primero, y el temor de que el otro ataque por error me da un motivo para atacar, que justifica su temor. Aunque ninguno prefiera una victoria por sorpresa a la paz, una pequeña tentación podría multiplicarse por ciclos de expectativas. En resumen: Dos personas que no quieren pelear pueden terminar peleando solo por miedo a que el otro dé el primer golpe.",
      "lesson": "El conflicto puede nacer sin que nadie lo desee, solo de la interacción de miedos.",
      "life": "Dos gerentes que sospechan que el otro va a culparlo del retraso del proyecto empiezan a documentar todo y a mandar correos con copia al jefe. Cada correo defensivo confirma la sospecha del otro, y ninguno quería la guerra.",
-     "crossRef": "Es el problema que Robert Jervis llamaría después dilema de seguridad. Relaciónalo con el dilema del prisionero de Thinking Strategically / The Art of Strategy (cap. 4)."
+     "crossRef": "Es el problema que Robert Jervis llamaría después dilema de seguridad. Relaciónalo con el dilema del prisionero de The Art of Strategy (cap. 4)."
     },
     {
      "title": "Disparar primero y desconfiar del socio: el mismo juego",
@@ -2400,7 +2400,7 @@
      "simple": "Schelling prueba un juego por turnos: R decide si ataca, luego C, luego R, y así mientras nadie ataque. Se resuelve hacia atrás: en su último turno C no atacará (aunque lo hará por error con probabilidad Pc); R, sabiendo eso, decide; C, antes, anticipa a R; y así. Con n turnos, lo que cuenta es la probabilidad acumulada de ataque irracional del otro en los turnos que le quedan. Si queda bajo el umbral, nadie ataca nunca; si lo supera para uno, quien juegue primero ataca de inmediato. Y si la probabilidad por turno se ajusta para que el total sea el mismo, el resultado no depende del número de turnos. Como cada turno simboliza un ciclo de la espiral de sospechas, la conclusión es clara: los miedos sobre los miedos no añaden nada. En resumen: Darles más rondas de «pensarlo» a los jugadores no hace crecer el miedo; solo cuenta el riesgo objetivo.",
      "lesson": "El razonamiento hacia atrás vuelve irrelevantes las capas de sospecha cuando los riesgos de base son conocidos.",
      "life": "Si tú y un proveedor conocen bien los incumplimientos históricos de cada uno, no hace falta especular sobre lo que el otro especula. Pon esos datos sobre la mesa y la desconfianza deja de crecer.",
-     "crossRef": "Es inducción hacia atrás, el método de Thinking Strategically / The Art of Strategy (cap. 2) y base del equilibrio perfecto en subjuegos."
+     "crossRef": "Es inducción hacia atrás, el método de The Art of Strategy (cap. 2) y base del equilibrio perfecto en subjuegos."
     },
     {
      "title": "El modelo de los nervios: donde sí aparece la espiral",
@@ -2428,7 +2428,7 @@
      "simple": "Segunda hipótesis: cada uno conoce la tecnología del otro (la relación entre R y B), pero no puede observar qué instrucciones dio el otro para interpretar las alertas. Es un juego no cooperativo donde cada uno elige su B sin saber la del otro. Su punto de equilibrio coincide con el equilibrio estable del ajuste paramétrico. Y es ineficiente: un dilema del prisionero en el que los aumentos recíprocos de B solo elevaron la probabilidad de ataque de ambos. Habría valores menores de B que dejarían mejor a los dos; si las probabilidades de ataque deliberado son iguales, el mejor acuerdo simétrico sería no tener sistema de alerta alguno, es decir, ninguna posibilidad de falsa alarma. En resumen: Cada uno, por su cuenta, pone la alarma demasiado sensible. Los dos estarían mejor con alarmas más relajadas, pero ninguno se atreve solo.",
      "lesson": "La búsqueda individual de seguridad puede producir inseguridad colectiva: un equilibrio de Nash ineficiente.",
      "life": "Dos equipos que comparten una plataforma y ponen cada uno umbrales de alerta agresivos generan guardias nocturnas y rollbacks mutuos por falsos positivos. Un acuerdo explícito de umbrales comunes los deja mejor a ambos.",
-     "crossRef": "Equilibrio de Nash ineficiente, igual que en el capítulo 4 de Thinking Strategically / The Art of Strategy.",
+     "crossRef": "Equilibrio de Nash ineficiente, igual que en el capítulo 4 de The Art of Strategy.",
      "diagram": {
       "type": "matrix",
       "caption": "Ejemplo ilustrativo: elegir la sensibilidad de la alarma",
@@ -2590,7 +2590,7 @@
      "simple": "Un plan contra el ataque sorpresa no busca solo dificultar el ataque, sino eliminar o reducir la ventaja de golpear primero, suponiendo que sin esa ventaja baja el incentivo a atacar. Si cada potencia puede arrasar a la otra, ¿qué importa quién empiece? Importa porque un primer golpe podría destruir la capacidad de represalia y así no quedar disuadido. Lo que disuade no es la capacidad de destruir al otro, sino la de responder después de haber sido atacado. Hay una diferencia entre un equilibrio del terror en que cualquiera puede aniquilar al otro y uno en que ambos pueden hacerlo sin importar quién golpee primero. Lo que disuade no es la simetría, sino la estabilidad. En resumen: Tener con qué pegar no basta. Lo que frena al otro es saber que, aunque te golpee primero, tú todavía podrás responder.",
      "lesson": "La disuasión estable exige una capacidad de represalia que sobreviva al primer golpe.",
      "life": "En una negociación, tu mejor alternativa (MAAN) solo te protege si sigue en pie después de que el otro haga su jugada. Una oferta de otro empleo que expira mañana no te protege en una negociación que dura un mes.",
-     "crossRef": "Es el origen de la idea de capacidad de segundo golpe y de la destrucción mutua asegurada. Ver Thinking Strategically / The Art of Strategy (cap. 6) sobre compromisos creíbles."
+     "crossRef": "Es el origen de la idea de capacidad de segundo golpe y de la destrucción mutua asegurada. Ver The Art of Strategy (cap. 6) sobre compromisos creíbles."
     },
     {
      "title": "El igualador del Viejo Oeste",
@@ -2776,7 +2776,7 @@
      "simple": "Hay dos criterios para juzgar un sistema de inspección: qué tan bien descubre la verdad pese a los esfuerzos por ocultarla, y qué tan bien permite revelar la verdad de forma convincente cuando a uno le conviene. Es la diferencia entre un sistema para descubrir culpables y uno para que el inocente demuestre su inocencia. El primero sirve contra el ataque sorpresa deliberado, porque el agresor oculta todo. El segundo sirve contra la guerra inadvertida, la que nace de una falsa alarma, un accidente mecánico, la travesura de un tercero o el pánico mutuo: ahí ambos lados quieren transmitir la verdad, si pueden hacerlo de forma creíble y a tiempo. Y decir la verdad no basta: hay que autenticar hechos, sobre todo la disposición de las fuerzas, para probar no solo que uno no piensa aprovecharse, sino que su posición no le permitiría traicionar al otro si este se frena. En resumen: Un detector de mentiras sirve para pillar al que miente. Pero a veces lo que necesitas es una manera de demostrar que no estás mintiendo.",
      "lesson": "Diseña mecanismos para que tú mismo puedas probar tu buena fe cuando te convenga.",
      "life": "Si un cliente sospecha que tu equipo le cobra horas de más, en vez de defenderte con palabras dale acceso al registro de commits y tickets. Una señal verificable vale más que mil explicaciones.",
-     "crossRef": "Es la lógica de las señales creíbles: la información que solo un tipo honesto puede ofrecer. Ver el capítulo sobre información de Thinking Strategically / The Art of Strategy."
+     "crossRef": "Es la lógica de las señales creíbles: la información que solo un tipo honesto puede ofrecer. Ver el capítulo sobre información de The Art of Strategy."
     },
     {
      "title": "Malentendidos en crisis: retiradas equilibradas y evidencia positiva",

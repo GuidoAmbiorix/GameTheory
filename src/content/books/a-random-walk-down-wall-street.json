@@ -9,7 +9,7 @@
  "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Es material de estudio, no consejo de inversión.",
  "intro": "Malkiel sostiene que los precios incorporan la información tan rápido que casi nadie logra ganarle al mercado de forma constante. De ahí sale su propuesta: diversificar, pagar poco y tener paciencia.",
  "whyItMatters": "Explica las burbujas, las promesas de los expertos y el efecto de los costos. Aunque nunca inviertas, enseña a dudar de quien vende predicciones.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -157,8 +157,7 @@
      "title": "Reglas a prueba",
      "simple": "Muchas fórmulas funcionan en el pasado donde se buscaron.",
      "lesson": "Pide prueba fuera de esos datos.",
-     "life": "Pregunta cuántas reglas se probaron antes de encontrar esta.",
-     "crossRef": "Se explica en Fooled by Randomness."
+     "life": "Pregunta cuántas reglas se probaron antes de encontrar esta."
     },
     {
      "title": "Costos",

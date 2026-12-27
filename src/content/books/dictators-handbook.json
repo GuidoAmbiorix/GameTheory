@@ -8,7 +8,7 @@
  "order": 23,
  "intro": "Con la teoría del selectorado, los autores explican por qué dictadores, presidentes y directores de empresas se comportan como lo hacen: todo depende de cuántas personas necesitas para mantenerte en el poder y cuánto les tienes que dar.",
  "whyItMatters": "Es teoría de juegos aplicada al poder político y organizacional. Cierra la especialización mostrando cómo las coaliciones y los incentivos explican la conducta de cualquier líder.",
- "version": 4,
+ "version": 5,
  "chapters": [
   {
    "number": 0,
@@ -854,7 +854,7 @@
      "simple": "Si divides a tus rivales en muchos pedazos, ganas con poco. Y si te reservas asientos que llenas tú, necesitas ganar menos asientos de verdad.",
      "lesson": "Más partidos no siempre es más democracia; puede ser una forma de achicar la coalición necesaria.",
      "life": "En una votación interna de equipo, si hay muchas opciones parecidas, gana la que tiene un bloque fijo aunque sea minoría. Si coordinas decisiones, usa rondas de eliminación o consenso para evitar esa trampa.",
-     "crossRef": "Votación con varias opciones y división del voto: ver Thinking Strategically y Art of Strategy, cap. 12 (votación).",
+     "crossRef": "Votación con varias opciones y división del voto: ver The Art of Strategy, cap. 12 (votación).",
      "diagram": {
       "type": "table",
       "caption": "Cómo el CCM controla el Bunge de Tanzania (cálculo del libro)",
@@ -2212,7 +2212,7 @@
      "simple": "No basta con estar mal. Para salir a la calle hace falta creer que se puede ganar y que el costo vale la pena.",
      "lesson": "La rebelión es un cálculo de costos, beneficios y probabilidades, no solo de rabia.",
      "life": "Cuando un equipo no se queja, no asumas que está contento: quizá cree que quejarse no sirve o le cuesta caro. Pregunta abiertamente y protege a quien hable.",
-     "crossRef": "Juego de coordinación con umbral: cada uno sale solo si cree que saldrán suficientes otros (ver Thinking Strategically sobre puntos de inflexión)."
+     "crossRef": "Juego de coordinación con umbral: cada uno sale solo si cree que saldrán suficientes otros."
     },
     {
      "title": "Todas las revoluciones prometen democracia",
@@ -2479,7 +2479,7 @@
      "simple": "El demócrata es selectivo: escoge peleas que pueda ganar. El dictador se arriesga más, pero no apuesta el dinero de sus amigos.",
      "lesson": "La selectividad democrática explica por qué los demócratas ganan casi todas las guerras que empiezan.",
      "life": "Escoge tus batallas en la empresa: pelea solo las que puedes ganar y, una vez dentro, pon todo. Pelear a medias es lo peor de ambos mundos.",
-     "crossRef": "Selección de juegos: el jugador elige en qué juego entrar según su probabilidad de ganar (Thinking Strategically)."
+     "crossRef": "Selección de juegos: el jugador elige en qué juego entrar según su probabilidad de ganar."
     },
     {
      "title": "Por qué gana el ejército más pequeño",
@@ -2858,7 +2858,7 @@
      "simple": "Al dictador acorralado sin salida le conviene matar para quedarse. Si le das una salida con dinero e inmunidad, le conviene irse.",
      "lesson": "Renunciar al castigo puede ser el precio de una transición sin sangre.",
      "life": "Cuando necesitas que alguien deje un cargo o un proyecto, ofrécele una salida digna (reconocimiento, otro rol). Acorralado, pelea; con salida, coopera.",
-     "crossRef": "Thinking Strategically y Art of Strategy: deja al rival una vía de escape; un enemigo sin salida pelea con todo."
+     "crossRef": "The Art of Strategy: deja al rival una vía de escape; un enemigo sin salida pelea con todo."
     },
     {
      "title": "Elecciones sin libertades: falsa esperanza",

@@ -8,7 +8,7 @@
  "intro": "El exdirector de Intel trata la gestión como un proceso de producción: el resultado de un gerente es el resultado de su equipo y de los equipos que influye. Explica indicadores, apalancamiento, reuniones, decisiones, planificación, organización y evaluación del desempeño.",
  "whyItMatters": "Es el manual clásico de la gestión para ingenieros. Para un líder técnico, enseña a elegir dónde poner su tiempo para que rinda más.",
  "slug": "high-output-management",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -126,8 +126,7 @@
      "title": "Pares de indicadores",
      "simple": "Un indicador aislado lleva a optimizarlo a costa de otras cosas. Combinarlo con su contraparte, por ejemplo cantidad con calidad, evita ese efecto y da una visión equilibrada del desempeño.",
      "lesson": "Empareja cada indicador con su contrapeso.",
-     "life": "Si mides la velocidad de despliegue, mide también la tasa de fallos. Así nadie gana acelerando a costa de la estabilidad.",
-     "crossRef": "Conecta con las métricas de control de An Elegant Puzzle."
+     "life": "Si mides la velocidad de despliegue, mide también la tasa de fallos. Así nadie gana acelerando a costa de la estabilidad."
     },
     {
      "title": "Probar en los puntos adecuados",
@@ -140,8 +139,7 @@
      "title": "Productividad por el proceso",
      "simple": "La productividad no mejora solo trabajando más rápido, sino cambiando la naturaleza del trabajo: eliminando pasos innecesarios, simplificando el proceso y eligiendo actividades de mayor impacto.",
      "lesson": "Trabajar más inteligentemente supera a trabajar más duro.",
-     "life": "Antes de pedir al equipo que trabaje más horas, busca qué pasos del proceso se pueden eliminar o automatizar.",
-     "crossRef": "Conecta con matar a los héroes de An Elegant Puzzle."
+     "life": "Antes de pedir al equipo que trabaje más horas, busca qué pasos del proceso se pueden eliminar o automatizar."
     }
    ],
    "leaderChecks": [
@@ -515,8 +513,7 @@
      "title": "Objetivos y resultados clave",
      "simple": "La gestión por objetivos combina unos pocos objetivos, que dan dirección, con resultados clave medibles, que permiten saber si se avanza. Bien usada, da foco y alinea a la organización. Con demasiados objetivos, se pierde el foco.",
      "lesson": "Pocos objetivos con resultados medibles dan foco.",
-     "life": "Define no más de tres objetivos para tu equipo este trimestre, cada uno con dos o tres resultados medibles.",
-     "crossRef": "Conecta con las metas de An Elegant Puzzle."
+     "life": "Define no más de tres objetivos para tu equipo este trimestre, cada uno con dos o tres resultados medibles."
     },
     {
      "title": "El foco requiere decir no",
@@ -657,8 +654,7 @@
      "title": "Órganos de pares",
      "simple": "Para decisiones que afectan a varios grupos, Grove recomienda órganos formados por personas del mismo nivel de distintas áreas, que deciden juntos en lugar de escalar cada tema. Así se aprovecha el conocimiento de cada área sin saturar a los superiores.",
      "lesson": "Los grupos de pares deciden lo que cruza áreas.",
-     "life": "Crea un grupo de líderes técnicos de distintos equipos para decidir los estándares comunes, en lugar de que cada decisión suba a la dirección.",
-     "crossRef": "Conecta con los grupos de decisión de An Elegant Puzzle."
+     "life": "Crea un grupo de líderes técnicos de distintos equipos para decidir los estándares comunes, en lugar de que cada decisión suba a la dirección."
     },
     {
      "title": "La confianza como base",
@@ -906,8 +902,7 @@
      "title": "Estructura para los nuevos",
      "simple": "Cuando alguien tiene poca experiencia en una tarea, necesita instrucciones claras sobre qué hacer, cómo y cuándo. Darle demasiada libertad lo deja perdido y aumenta los errores.",
      "lesson": "Con poca experiencia, más estructura.",
-     "life": "Para alguien nuevo, prepara una lista de pasos y revisa su trabajo con frecuencia al principio.",
-     "crossRef": "Conecta con la incorporación de An Elegant Puzzle."
+     "life": "Para alguien nuevo, prepara una lista de pasos y revisa su trabajo con frecuencia al principio."
     },
     {
      "title": "Apoyo en la etapa media",
@@ -1083,8 +1078,7 @@
      "title": "Reaccionar ante una renuncia",
      "simple": "Cuando un empleado valioso anuncia que se va, el gerente debe dejar todo y conversar con él de inmediato. Posponer la conversación comunica que no es importante. Hay que escuchar sus razones sin discutir.",
      "lesson": "Ante una renuncia valiosa, reacciona de inmediato.",
-     "life": "Si alguien clave te dice que se va, cancela tu siguiente reunión y escucha sus razones en ese momento.",
-     "crossRef": "Conecta con la retención de An Elegant Puzzle."
+     "life": "Si alguien clave te dice que se va, cancela tu siguiente reunión y escucha sus razones en ese momento."
     },
     {
      "title": "Mostrar el valor con hechos",
@@ -1230,8 +1224,7 @@
      "title": "El jefe debe entrenar",
      "simple": "El entrenamiento no debe delegarse por completo a especialistas externos. El gerente conoce lo que su equipo necesita, sirve de modelo y, al enseñar, comunica que el aprendizaje es importante.",
      "lesson": "El gerente es quien mejor sabe qué debe aprender su equipo.",
-     "life": "En lugar de enviar a tu equipo solo a cursos externos, enséñales tú las prácticas específicas de tu organización.",
-     "crossRef": "Conecta con las comunidades de aprendizaje de An Elegant Puzzle."
+     "life": "En lugar de enviar a tu equipo solo a cursos externos, enséñales tú las prácticas específicas de tu organización."
     },
     {
      "title": "Conectar con el trabajo real",

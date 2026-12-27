@@ -1,0 +1,592 @@
+{
+  "slug": "dopamine-nation",
+  "title": "Dopamine Nation",
+  "titleEs": "Generación dopamina",
+  "author": "Anna Lembke",
+  "year": 2021,
+  "level": 13,
+  "order": 91,
+  "sourceNote": "Resumido con palabras propias a partir de la edición en inglés. Los capítulos 1 a 9 siguen los del libro y el 10 recoge la conclusión. No sustituye a un médico ni a un psicólogo.",
+  "intro": "Anna Lembke, psiquiatra de Stanford, explica por qué tanto placer fácil nos deja inquietos y cansados, y qué hacen para salir quienes han tenido una adicción. Sirve igual para el teléfono, la comida o las compras.",
+  "whyItMatters": "Si tu mente se va a cada segundo, puede que no esté rota, sino acostumbrada a estímulos muy fuertes. Este libro enseña a bajar el ruido para que leer, pensar o conversar vuelvan a gustarte.",
+  "version": 2,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Placer a un toque",
+      "lede": "Lembke es psiquiatra y trata adicciones. Cuenta que ella misma se enganchó a las novelas románticas cuando tuvo un lector electrónico: siempre había otra, al instante. Su punto es que hoy casi todo se puede consumir sin esperar.",
+      "centralIdea": "Cuanto más fácil es llegar a algo que da placer, más probable es abusar de ello.",
+      "simple": [
+        "Si la bandeja de dulces está en tu mesa, comes más que si está en la tienda."
+      ],
+      "rules": [],
+      "ideas": [
+        {
+          "title": "El acceso manda",
+          "simple": "Hay otros riesgos, como la familia, los traumas o la pobreza. Pero tenerlo siempre a mano puede ser el mayor de hoy.",
+          "lesson": "No es solo carácter: también es distancia.",
+          "life": "Mide cuántos pasos o toques te separan de tu distracción favorita. Añade tres."
+        },
+        {
+          "title": "Más fuerte y más variado",
+          "simple": "Lo que engancha se vuelve más potente, más barato y con más sabores. Las pantallas suman luces, sonidos y páginas que no terminan.",
+          "lesson": "Compites contra algo diseñado para retenerte.",
+          "life": "Quita hoy la reproducción automática y las notificaciones de una aplicación."
+        },
+        {
+          "title": "Escalar sin notarlo",
+          "simple": "Lembke empezó con una novela y acabó leyendo de madrugada libros que ni le gustaban.",
+          "lesson": "Cuando ya no eliges qué, solo buscas la dosis.",
+          "life": "Al abrir el teléfono di en voz alta para qué. Si no lo sabes, ciérralo."
+        },
+        {
+          "title": "Se contagia",
+          "simple": "En internet vemos a muchos hacer algo y nos parece normal.",
+          "lesson": "Lo normal de tu pantalla no es lo normal de la vida.",
+          "life": "Deja de seguir una cuenta que solo te da ganas de consumir más."
+        }
+      ],
+      "leaderChecks": [],
+      "morals": [
+        {
+          "title": "Acceso",
+          "text": "Pon distancia."
+        },
+        {
+          "title": "¿Para qué lo abro?",
+          "text": "Dilo."
+        }
+      ],
+      "keyTerms": [
+        "dopamina",
+        "consumo-compulsivo"
+      ],
+      "exercises": []
+    },
+    {
+      "number": 2,
+      "title": "Huir de lo incómodo",
+      "lede": "Muchas personas con buena vida se sienten ansiosas o tristes. Lembke sospecha que, en parte, es porque intentamos no sentir nunca nada desagradable.",
+      "centralIdea": "Escapar de cada molestia nos deja menos capaces de soportarla.",
+      "simple": [
+        "Quien nunca camina se cansa con una escalera."
+      ],
+      "rules": [],
+      "ideas": [
+        {
+          "title": "El aburrimiento asusta",
+          "simple": "Una estudiante llevaba siempre algo en los oídos. Lembke le propuso ir a clase sin nada. Al principio le costó; después empezó a fijarse en los árboles.",
+          "lesson": "El silencio incomoda primero y luego deja pensar.",
+          "life": "Camina hoy diez minutos sin teléfono ni audífonos."
+        },
+        {
+          "title": "Reaccionar o pensar",
+          "simple": "Sin ratos vacíos solo respondemos a lo que aparece.",
+          "lesson": "Una idea nueva necesita hueco.",
+          "life": "En la próxima fila, espera sin sacar el teléfono."
+        },
+        {
+          "title": "Tapar el descuido",
+          "simple": "Un paciente dormía poco, tomaba estimulantes para rendir y pastillas para dormir. Creía que todo era su enfermedad.",
+          "lesson": "A veces falta cuidado básico, no fuerza mental.",
+          "life": "Antes de llamarte distraído, revisa tres cosas: sueño, comida y movimiento."
+        },
+        {
+          "title": "Protegerse de todo",
+          "simple": "Evitar todo disgusto a un niño también le quita la ocasión de aprender a manejarlo.",
+          "lesson": "Un reto a su medida prepara.",
+          "life": "Deja que alguien a tu cargo resuelva solo un problema pequeño."
+        }
+      ],
+      "leaderChecks": [],
+      "morals": [
+        {
+          "title": "Diez minutos sin nada",
+          "text": "Camina."
+        },
+        {
+          "title": "Aburrirse",
+          "text": "También sirve."
+        }
+      ],
+      "keyTerms": [
+        "modo-difuso",
+        "atencion-cinetica"
+      ],
+      "exercises": []
+    },
+    {
+      "number": 3,
+      "title": "La balanza",
+      "lede": "Es la imagen central del libro. El cerebro procesa placer y dolor en zonas que se solapan, y funcionan como los dos platos de una balanza que siempre quiere volver al centro.",
+      "centralIdea": "Después de cada subida de placer viene una bajada; si subes mucho y seguido, el punto de partida se inclina hacia el malestar.",
+      "simple": [
+        "Imagina duendecillos que saltan al plato del dolor para nivelar. Si no paras, se quedan a acampar."
+      ],
+      "rules": [
+        {
+          "label": "Límite de la imagen",
+          "text": "La balanza es una metáfora. La autora aclara que la realidad es más compleja y que no todos empiezan nivelados: la depresión, la ansiedad o el dolor crónico ya la inclinan."
+        }
+      ],
+      "ideas": [
+        {
+          "title": "Querer no es gustar",
+          "simple": "La dopamina tiene más que ver con las ganas de ir a buscar algo que con disfrutarlo.",
+          "lesson": "Puedes desear mucho algo que ya no te gusta.",
+          "life": "Tras un rato de pantalla, puntúa del 1 al 10 cuánto lo disfrutaste de verdad."
+        },
+        {
+          "title": "El bajón",
+          "simple": "Al terminar un placer, la balanza pasa un poco al otro lado. Ahí nace el «uno más».",
+          "lesson": "Ese impulso pasa solo si esperas.",
+          "life": "Cuando quieras otro video, espera cinco minutos sin decidir nada."
+        },
+        {
+          "title": "Tolerancia",
+          "simple": "Con la repetición, el placer dura menos y el bajón más. Al final se consume solo para sentirse normal.",
+          "lesson": "Si nada te divierte, quizá sobra estímulo, no falta.",
+          "life": "Pregúntate qué cosa simple te gustaba antes y ya no te sabe a nada."
+        },
+        {
+          "title": "Las señales",
+          "simple": "Un sonido, un lugar o una hora bastan para despertar las ganas.",
+          "lesson": "Cambia la señal y será más fácil.",
+          "life": "Anota qué pasa justo antes de tomar el teléfono: hora, lugar y emoción.",
+          "crossRef": "Es la señal de Atomic Habits."
+        },
+        {
+          "title": "El premio incierto",
+          "simple": "En el juego de azar engancha no saber si tocará. Lembke sospecha que los «me gusta» funcionan parecido.",
+          "lesson": "La duda atrapa tanto como el premio.",
+          "life": "Mira mensajes a dos o tres horas fijas, no cada vez que te lo preguntes."
+        }
+      ],
+      "leaderChecks": [],
+      "morals": [
+        {
+          "title": "Sube y baja",
+          "text": "Espera cinco minutos."
+        },
+        {
+          "title": "Se puede nivelar",
+          "text": "Con tiempo."
+        }
+      ],
+      "keyTerms": [
+        "dopamina",
+        "balanza-placer-dolor",
+        "tolerancia-al-placer",
+        "bucle-del-habito"
+      ],
+      "exercises": []
+    },
+    {
+      "number": 4,
+      "title": "Un mes de pausa",
+      "lede": "Una joven fumaba cannabis para calmar su ansiedad. Tras un mes sin fumar, la ansiedad casi había desaparecido: en buena parte, la causaba lo mismo que parecía curarla.",
+      "centralIdea": "Parar un tiempo deja que la balanza se nivele y te muestra qué efecto tenía de verdad.",
+      "simple": [
+        "Para saber si una lámpara hace ruido, apágala un rato."
+      ],
+      "rules": [
+        {
+          "label": "Seguridad",
+          "text": "Dejar de golpe el alcohol, las benzodiacepinas o los opioides cuando hay dependencia puede ser peligroso, incluso mortal. Eso se hace con un médico."
+        },
+        {
+          "label": "Si no mejora",
+          "text": "Cerca de una de cada cinco personas no se siente mejor tras la pausa. Puede haber otra causa que necesita su propio tratamiento."
+        }
+      ],
+      "ideas": [
+        {
+          "title": "Datos y razones",
+          "simple": "Primero escribe qué consumes, cuánto y cada cuánto. Luego, para qué te sirve. Siempre hay una razón.",
+          "lesson": "Sin juicio se ve mejor.",
+          "life": "Mira tu tiempo de pantalla de la semana y escribe qué buscabas."
+        },
+        {
+          "title": "Problemas",
+          "simple": "Mientras seguimos dentro cuesta ver el costo.",
+          "lesson": "Pregunta por el futuro.",
+          "life": "¿Querrías seguir igual dentro de un año? Si no, elige una fecha para la prueba."
+        },
+        {
+          "title": "Cuatro semanas",
+          "simple": "Las dos primeras suelen ser las peores. En su experiencia, un mes suele ser lo mínimo para notar el cambio, y a algunos les hace falta más.",
+          "lesson": "Sentirse peor al principio no es fracasar.",
+          "life": "Elige una sola cosa que no necesites, como videos cortos, y quítala treinta días."
+        },
+        {
+          "title": "Mirar sin pelear",
+          "simple": "Atención plena es ver lo que hace tu mente mientras lo hace, sin insultarte.",
+          "lesson": "Un pensamiento no es una orden.",
+          "life": "Cuando te vayas de la lectura, di «me fui» y vuelve a la línea. Volver es el ejercicio."
+        },
+        {
+          "title": "Volver con plan",
+          "simple": "Después decides: seguir sin ello o usarlo menos. Para algunos la moderación cansa más que dejarlo.",
+          "lesson": "Prueba, mira y ajusta.",
+          "life": "Escribe cuándo, dónde y cuánto antes de volver a instalar nada."
+        }
+      ],
+      "leaderChecks": [],
+      "morals": [
+        {
+          "title": "Treinta días",
+          "text": "Una sola cosa."
+        },
+        {
+          "title": "Me fui",
+          "text": "Y vuelvo."
+        }
+      ],
+      "keyTerms": [
+        "ayuno-de-dopamina",
+        "atencion-plena",
+        "balanza-placer-dolor"
+      ],
+      "exercises": []
+    },
+    {
+      "number": 5,
+      "title": "Atarse a tiempo",
+      "lede": "Ulises pidió que lo amarraran al mástil antes de oír a las sirenas. La fuerza de voluntad se cansa, así que conviene poner la barrera antes de que lleguen las ganas.",
+      "centralIdea": "Decide mientras estás tranquilo y pon obstáculos entre el deseo y el acto.",
+      "simple": [
+        "No discutas con la galleta: no la compres."
+      ],
+      "rules": [
+        {
+          "label": "Tres barreras",
+          "text": "Espacio, tiempo y categoría. Usa al menos dos a la vez."
+        },
+        {
+          "label": "No es infalible",
+          "text": "En adicciones graves las barreras solas no bastan; hace falta ayuda."
+        }
+      ],
+      "ideas": [
+        {
+          "title": "Espacio",
+          "simple": "Alejar, guardar bajo llave, regalar. Lembke se deshizo de su lector electrónico.",
+          "lesson": "Lejos vale más que «voy a aguantar».",
+          "life": "Para leer, deja el teléfono en otra habitación, no boca abajo en la mesa."
+        },
+        {
+          "title": "Tiempo",
+          "simple": "Permitirlo solo en ciertos días u horas, o al terminar algo.",
+          "lesson": "Un horario claro evita negociar todo el día.",
+          "life": "Pon una ventana fija, por ejemplo de 7 a 8 de la noche, y nada fuera de ella."
+        },
+        {
+          "title": "Categorías",
+          "simple": "Separar lo que sí de lo que no, y también lo que te despierta las ganas.",
+          "lesson": "Evita la puerta, no solo el cuarto.",
+          "life": "Haz dos listas: aplicaciones que uso como herramienta y aplicaciones que me usan a mí."
+        },
+        {
+          "title": "Las reglas se aflojan",
+          "simple": "Un paciente prometió «solo al graduarme». En días la regla pasó a ser «no antes de las nueve de la mañana».",
+          "lesson": "Si renegocias la regla cada semana, no es tu regla.",
+          "life": "Escríbela y dásela a alguien. Para cambiarla, espera una semana."
+        },
+        {
+          "title": "Elegir te libera",
+          "simple": "Un hombre que evitaba todo lo que lo tentaba no se sentía preso, sino libre otra vez.",
+          "lesson": "Un límite tuyo no es un castigo.",
+          "life": "Escribe qué ganarás con la hora que recuperes."
+        }
+      ],
+      "leaderChecks": [],
+      "morals": [
+        {
+          "title": "Antes de las ganas",
+          "text": "Ahí se decide."
+        },
+        {
+          "title": "En otra habitación",
+          "text": "El teléfono."
+        }
+      ],
+      "keyTerms": [
+        "autoatadura",
+        "compromiso",
+        "impaciencia-por-el-premio"
+      ],
+      "exercises": []
+    },
+    {
+      "number": 6,
+      "title": "Lo que hacen las pastillas",
+      "lede": "Un paciente dejó la heroína gracias a un medicamento y con él terminó sus estudios y formó una familia. Lembke lo receta y agradece que exista. También se pregunta qué perdemos si medicamos toda tristeza.",
+      "centralIdea": "Un medicamento puede salvar vidas y aun así tener un costo que conviene conocer.",
+      "simple": [
+        "Unas muletas ayudan a caminar; conviene preguntar cada cierto tiempo si aún hacen falta."
+      ],
+      "rules": [
+        {
+          "label": "Importante",
+          "text": "Esto es la opinión de la autora sobre un tema en debate. No cambies ni dejes un medicamento por un libro: háblalo con tu médico."
+        }
+      ],
+      "ideas": [
+        {
+          "title": "A veces son necesarias",
+          "simple": "Para algunas personas la balanza no vuelve sola al centro, o tarda demasiado.",
+          "lesson": "Usarlas no es debilidad.",
+          "life": "No juzgues a quien las toma, ni a ti."
+        },
+        {
+          "title": "Preguntar siempre",
+          "simple": "Algunas pueden crear dependencia o perder efecto con el tiempo.",
+          "lesson": "La duda se lleva a la consulta.",
+          "life": "Pregunta a tu médico para qué es, por cuánto tiempo y cómo se revisa."
+        },
+        {
+          "title": "Sentir menos de todo",
+          "simple": "Una paciente no pudo llorar en el funeral de su madre. Decidió que prefería los altibajos.",
+          "lesson": "Aliviar puede apagar también lo bueno.",
+          "life": "Anota qué emociones notas esta semana, no solo las malas."
+        },
+        {
+          "title": "¿La persona o el entorno?",
+          "simple": "A la gente pobre se le receta más. A veces el problema es la vida que le toca.",
+          "lesson": "Mira también alrededor.",
+          "life": "Ante un malestar repetido, pregunta qué cambiaría en tu trabajo o en tu casa."
+        }
+      ],
+      "leaderChecks": [],
+      "morals": [
+        {
+          "title": "Muletas",
+          "text": "Útiles, y revisables."
+        },
+        {
+          "title": "Pregunta",
+          "text": "No lo dejes solo."
+        }
+      ],
+      "keyTerms": [
+        "balanza-placer-dolor"
+      ],
+      "exercises": []
+    },
+    {
+      "number": 7,
+      "title": "El otro plato",
+      "lede": "Un hombre en recuperación descubrió que el agua fría lo dejaba animado durante horas. Si apretar el placer trae malestar, un poco de esfuerzo o de molestia puede traer bienestar.",
+      "centralIdea": "Lo que cuesta un poco, en dosis pequeña y repetida, suele dar un bienestar más duradero.",
+      "simple": [
+        "Nadie quiere salir a caminar, pero casi nadie se arrepiente al volver."
+      ],
+      "rules": [
+        {
+          "label": "Cuidado",
+          "text": "El agua muy fría y los ayunos no son para todos. Si tienes problemas de corazón, presión, embarazo o alimentación, pregunta antes. Hacerse daño no es disciplina: pide ayuda."
+        }
+      ],
+      "ideas": [
+        {
+          "title": "Primero cuesta",
+          "simple": "El esfuerzo mueve la balanza al lado difícil y el cuerpo responde hacia el otro.",
+          "lesson": "El premio llega después, no antes.",
+          "life": "Haz lo incómodo primero: diez minutos de lectura antes de la primera pantalla."
+        },
+        {
+          "title": "Moverse",
+          "simple": "Para la autora, el ejercicio ayuda al ánimo, la ansiedad, la mente y el sueño más que cualquier pastilla que pueda recetar.",
+          "lesson": "Una mente quieta empieza en un cuerpo que se mueve.",
+          "life": "Camina treinta minutos hoy, si puedes antes de estudiar."
+        },
+        {
+          "title": "Acercarse al miedo",
+          "simple": "Un paciente tímido practicó charlas cortas tres veces al día y medía su ansiedad antes y después. Con las semanas bajó.",
+          "lesson": "Lo temido se encoge cuando lo repites.",
+          "life": "Elige algo que evitas y haz hoy la versión de dos minutos."
+        },
+        {
+          "title": "También engancha",
+          "simple": "Hay quien entrena hasta lesionarse, y el trabajo también atrapa.",
+          "lesson": "Poco y constante, no más y más.",
+          "life": "Si necesitas subir la dosis para sentir algo, para y descansa."
+        }
+      ],
+      "leaderChecks": [],
+      "morals": [
+        {
+          "title": "Lo difícil primero",
+          "text": "Luego la pantalla."
+        },
+        {
+          "title": "Dosis pequeña",
+          "text": "Repetida."
+        }
+      ],
+      "keyTerms": [
+        "hormesis",
+        "balanza-placer-dolor",
+        "practica-deliberada"
+      ],
+      "exercises": []
+    },
+    {
+      "number": 8,
+      "title": "Decir la verdad",
+      "lede": "Los pacientes que se recuperan a largo plazo tienen algo en común: dejan de mentir, incluso en lo pequeño. Lembke solo vio su propio problema cuando lo contó en voz alta en un ejercicio de clase.",
+      "centralIdea": "Contar lo que haces tal como es te permite verlo y cambiarlo.",
+      "simple": [
+        "No puedes ordenar un cuarto con la luz apagada."
+      ],
+      "rules": [],
+      "ideas": [
+        {
+          "title": "Decirlo lo hace visible",
+          "simple": "Muchos hábitos ocurren medio dormidos.",
+          "lesson": "Lo que no se nombra sigue solo.",
+          "life": "Cuenta a alguien de confianza cuánto usas el teléfono, con el número real."
+        },
+        {
+          "title": "La verdad acerca",
+          "simple": "Creemos que mostrar un fallo aleja. Suele pasar lo contrario.",
+          "lesson": "Ser visto y aceptado también da bienestar.",
+          "life": "Admite hoy un error pequeño sin añadir excusas."
+        },
+        {
+          "title": "Tu parte",
+          "simple": "Quien se cuenta siempre como víctima mejora menos. Aunque no tengas la culpa, puedes elegir la respuesta.",
+          "lesson": "Busca qué te toca a ti.",
+          "life": "Cambia «me distraen» por «dejé el teléfono en la mesa»."
+        },
+        {
+          "title": "Promesas cumplidas",
+          "simple": "En un experimento, los niños a quienes les habían cumplido una promesa esperaron hasta cuatro veces más por un segundo dulce.",
+          "lesson": "Confiar ayuda a esperar.",
+          "life": "Promete poco y cúmplelo, también a ti: cinco minutos prometidos, cinco hechos."
+        }
+      ],
+      "leaderChecks": [],
+      "morals": [
+        {
+          "title": "El número real",
+          "text": "Dilo."
+        },
+        {
+          "title": "Cinco minutos",
+          "text": "Cumplidos."
+        }
+      ],
+      "keyTerms": [
+        "honestidad-radical",
+        "impaciencia-por-el-premio"
+      ],
+      "exercises": []
+    },
+    {
+      "number": 9,
+      "title": "Vergüenza que ayuda",
+      "lede": "La vergüenza puede hundir o levantar. La diferencia está en lo que hacen los demás: echarte, o quedarse contigo y mostrarte cómo reparar.",
+      "centralIdea": "Un fallo mejora cuando hay verdad, aceptación y pasos concretos para corregir.",
+      "simple": [
+        "Al niño que rompe un vaso se le da una escoba, no un discurso."
+      ],
+      "rules": [],
+      "ideas": [
+        {
+          "title": "El círculo que hunde",
+          "simple": "Fallo, me escondo, me quedo solo y vuelvo a fallar.",
+          "lesson": "Esconderse alimenta el hábito.",
+          "life": "Si hoy fallaste, escríbelo sin insultos y sigue mañana.",
+          "crossRef": "Atomic Habits: no falles dos veces seguidas."
+        },
+        {
+          "title": "El círculo que levanta",
+          "simple": "Fallo, lo cuento, me aceptan y hago algo para reparar.",
+          "lesson": "Aceptar no es dejarlo pasar.",
+          "life": "Cuando alguien te confiese un error, da las gracias y pregunta cuál es el siguiente paso."
+        },
+        {
+          "title": "Un grupo que pide algo",
+          "simple": "Los grupos que ayudan suelen tener reglas claras y esperan que participes.",
+          "lesson": "Pertenecer sostiene cuando la voluntad falta.",
+          "life": "Busca un compañero y avísense cada noche si leyeron o no."
+        },
+        {
+          "title": "En casa",
+          "simple": "Lembke se comió el chocolate de sus hijos, mintió tres días y luego lo confesó. Todavía se ríen.",
+          "lesson": "Los niños aprenden honestidad viendo a un adulto corregirse.",
+          "life": "Reconoce un error ante tu familia y repáralo."
+        }
+      ],
+      "leaderChecks": [],
+      "morals": [
+        {
+          "title": "La escoba",
+          "text": "No el discurso."
+        },
+        {
+          "title": "Avísense",
+          "text": "Cada noche."
+        }
+      ],
+      "keyTerms": [
+        "verguenza-prosocial",
+        "honestidad-radical"
+      ],
+      "exercises": []
+    },
+    {
+      "number": 10,
+      "title": "Entrar en tu vida",
+      "lede": "Un paciente salió a caminar y todo le recordaba al cannabis. Entonces acercó la cámara a un escarabajo y quedó fascinado. Tuvo que quedarse muy quieto para enfocar, y las ganas bajaron.",
+      "centralIdea": "En lugar de escapar del mundo, acércate tanto a algo real que te atrape.",
+      "simple": [
+        "Mira una hoja durante un minuto: aparece más de lo que creías."
+      ],
+      "rules": [
+        {
+          "label": "Tu plan de lectura",
+          "text": "1. Teléfono en otra habitación. 2. Diez minutos con reloj. 3. Si te vas, di «me fui» y vuelve. 4. Al cerrar, di de memoria una idea. 5. Cuando diez sea fácil, sube a quince. Este plan es de la guía, no del libro."
+        }
+      ],
+      "ideas": [
+        {
+          "title": "Mirar de cerca",
+          "simple": "El detalle sujeta la atención sin obligarla.",
+          "lesson": "La curiosidad cansa menos que la fuerza.",
+          "life": "Lee una sola página buscando una cosa: ¿qué frase le contaría a un amigo?"
+        },
+        {
+          "title": "Volverse hacia lo que evitas",
+          "simple": "Lembke se metió de lleno en las historias de sus pacientes y su trabajo recobró sentido.",
+          "lesson": "Lo que evitas puede ser lo que necesitas mirar.",
+          "life": "Escribe de qué huyes cuando tomas el teléfono."
+        },
+        {
+          "title": "Un farol cada vez",
+          "simple": "El avance no se nota mientras ocurre; se ve al mirar atrás.",
+          "lesson": "Confía en los días pequeños.",
+          "life": "Marca en un calendario cada día que leíste diez minutos. Míralo dentro de un mes."
+        }
+      ],
+      "leaderChecks": [],
+      "morals": [
+        {
+          "title": "Mira de cerca",
+          "text": "Una cosa."
+        },
+        {
+          "title": "Un farol más",
+          "text": "Hoy."
+        }
+      ],
+      "keyTerms": [
+        "enfoque",
+        "estado-de-flujo",
+        "dopamina"
+      ],
+      "exercises": []
+    }
+  ]
+}

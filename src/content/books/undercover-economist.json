@@ -9,7 +9,7 @@
  "intro": "Harford usa situaciones cotidianas para explicar las ideas centrales de la economía: escasez, poder de mercado, discriminación de precios, externalidades, información asimétrica y por qué algunos países son pobres. Es la base económica de la teoría de los incentivos.",
  "whyItMatters": "Antes de diseñar reglas hay que entender cómo responden las personas a precios, escasez e información. Para un líder técnico, explica proveedores, licencias, precios de la nube y por qué ciertas decisiones de la empresa tienen sentido económico.",
  "slug": "undercover-economist",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 0,
@@ -94,7 +94,7 @@
      "simple": "En cualquier negocio, quien aporta algo fácil de reemplazar tiene poco poder para negociar su parte. Quien aporta algo escaso, difícil de reemplazar, puede exigir más. Por eso el valor tiende a acumularse en quien controla el recurso escaso.",
      "lesson": "Tu poder de negociación depende de cuán difícil es reemplazarte.",
      "life": "Un desarrollador que domina un sistema crítico que nadie más entiende tiene poder escaso. Como líder, reparte ese conocimiento; como profesional, cultiva habilidades difíciles de encontrar.",
-     "crossRef": "Conecta con la ley 11 de Greene y con Pfeffer: la dependencia da poder."
+     "crossRef": "Conecta con Pfeffer: la dependencia da poder."
     },
     {
      "title": "La renta de la escasez",
@@ -207,8 +207,7 @@
      "title": "Las versiones degradadas",
      "simple": "A veces la empresa empeora a propósito su producto barato para que los clientes que pueden pagar más no lo elijan. La versión básica no es más barata de producir: es peor para que la cara valga la pena.",
      "lesson": "Algunas limitaciones de los productos baratos son decisiones de precio, no de costo.",
-     "life": "Si un servicio en la nube limita una función simple en su plan básico, probablemente es para empujarte al siguiente plan. Calcula si de verdad la necesitas.",
-     "crossRef": "Conecta con el control de las opciones de la ley 31 de Greene."
+     "life": "Si un servicio en la nube limita una función simple en su plan básico, probablemente es para empujarte al siguiente plan. Calcula si de verdad la necesitas."
     },
     {
      "title": "Detectar dónde pagas de más",
@@ -410,7 +409,7 @@
      "simple": "También hay actividades que benefician a terceros sin que quien las hace cobre por ello, como educarse o mantener limpio un espacio común. Como nadie paga ese beneficio, se hacen menos de lo deseable, y conviene subsidiarlas o premiarlas.",
      "lesson": "Lo que beneficia a otros sin cobrarles se produce menos de lo que conviene.",
      "life": "Documentar, mentorear o mejorar herramientas compartidas beneficia a todos pero no se premia. Reconócelo explícitamente o no se hará.",
-     "crossRef": "Conecta con los bienes públicos de Olson."
+     "crossRef": "Conecta con los bienes públicos."
     }
    ],
    "leaderChecks": [
@@ -592,8 +591,7 @@
      "title": "Pensar a largo plazo",
      "simple": "A largo plazo, el rendimiento de una inversión depende del valor real que crea, no de los vaivenes de corto plazo. Diversificar y mantener reduce el riesgo de equivocarse por intentar adivinar el próximo movimiento.",
      "lesson": "El largo plazo premia el valor real y castiga los intentos de adivinar el corto plazo.",
-     "life": "Invertir de forma constante en la calidad de tu código rinde más que perseguir cada herramienta nueva.",
-     "crossRef": "Conecta con la paciencia de la ley 35 de Greene."
+     "life": "Invertir de forma constante en la calidad de tu código rinde más que perseguir cada herramienta nueva."
     },
     {
      "title": "Escasez y tecnología",
@@ -666,7 +664,7 @@
      "simple": "En una subasta, cada participante decide cuánto ofrecer pensando en lo que harán los demás. La teoría de juegos permite anticipar esas estrategias y diseñar reglas para que el resultado sea el deseado: asignar el bien a quien más lo valora y recaudar bien.",
      "lesson": "Diseñar una subasta es diseñar un juego cuyas estrategias conducen al resultado buscado.",
      "life": "Cuando pides cotizaciones a proveedores, estás organizando una subasta. Las reglas que pongas (una ronda o varias, abiertas o cerradas) cambian lo que ofrecen.",
-     "crossRef": "Conecta con el diseño de mecanismos y con Roughgarden."
+     "crossRef": "Conecta con el diseño de mecanismos."
     },
     {
      "title": "Escasez y competencia",
@@ -760,8 +758,7 @@
      "title": "La pieza que falta",
      "simple": "Tener tierra, trabajadores y capital no basta para crecer. Hace falta que quienes invierten puedan quedarse con los frutos de su inversión. Sin esa seguridad, el capital se va o no se forma, y los recursos se desperdician.",
      "lesson": "Sin reglas que protejan los frutos del esfuerzo, los recursos no producen riqueza.",
-     "life": "Si en tu equipo las buenas ideas de alguien terminan atribuidas a otro, la gente dejará de proponer. Protege el crédito y el esfuerzo.",
-     "crossRef": "Conecta con el crédito de la ley 7 de Greene."
+     "life": "Si en tu equipo las buenas ideas de alguien terminan atribuidas a otro, la gente dejará de proponer. Protege el crédito y el esfuerzo."
     },
     {
      "title": "El gobierno como bandido",
@@ -882,8 +879,7 @@
      "title": "El poder de los grupos de presión",
      "simple": "Una protección comercial beneficia mucho a pocos productores y perjudica un poco a muchos consumidores. Los pocos se organizan y presionan; los muchos no, porque a cada uno le cuesta poco. Así se mantienen políticas que dañan a la mayoría.",
      "lesson": "Los beneficios concentrados vencen a los costos dispersos en la política.",
-     "life": "Un área que gana mucho con una regla interna la defenderá con fuerza, aunque perjudique un poco a todas las demás. Haz visible el costo total.",
-     "crossRef": "Es la lógica de la acción colectiva de Olson."
+     "life": "Un área que gana mucho con una regla interna la defenderá con fuerza, aunque perjudique un poco a todas las demás. Haz visible el costo total."
     }
    ],
    "leaderChecks": [
@@ -955,8 +951,7 @@
      "title": "Reforma gradual",
      "simple": "En lugar de cambiar todo de golpe, se puede reformar por partes: mantener el sistema antiguo para lo básico y abrir espacios nuevos donde funcionen los incentivos de mercado. Lo nuevo crece y, con el tiempo, supera a lo viejo.",
      "lesson": "Una reforma gradual que abre espacios nuevos puede avanzar sin provocar resistencia masiva.",
-     "life": "Para modernizar un sistema heredado, no lo reescribas todo de golpe: construye lo nuevo al lado, deja que crezca y retira lo viejo por partes.",
-     "crossRef": "Conecta con la ley 45 de Greene y con el patrón de migración gradual."
+     "life": "Para modernizar un sistema heredado, no lo reescribas todo de golpe: construye lo nuevo al lado, deja que crezca y retira lo viejo por partes."
     },
     {
      "title": "Crecer sin plan maestro",

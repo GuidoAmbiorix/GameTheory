@@ -7,6 +7,8 @@ import { key, listChapters, readSet } from '@/db/queries'
 import { db } from '@/db/database'
 import { specialtyOf } from '@/modules/specialties/specialties'
 import ProgressBar from '@/modules/shared/components/ProgressBar.vue'
+import RetiredBook from '../components/RetiredBook.vue'
+import { catalog } from '@/content/catalog'
 
 const route = useRoute()
 const slug = computed(() => String(route.params.slug))
@@ -60,4 +62,5 @@ const firstUnread = computed(() => chapters.value.find((c) => !done.value.has(ke
       </RouterLink>
     </section>
   </div>
+  <RetiredBook v-else-if="!catalog[slug]" :slug="slug" />
 </template>

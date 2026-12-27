@@ -8,7 +8,7 @@
  "intro": "Meadows explica los sistemas con stocks, flujos y ciclos de retroalimentación: por qué se comportan como se comportan, las trampas en que caen una y otra vez y los puntos de palanca donde intervenir. Es una introducción clara al pensamiento sistémico.",
  "whyItMatters": "Los equipos, las organizaciones y el software son sistemas. Para un líder técnico, enseña a ver ciclos como el de la deuda técnica y a intervenir donde de verdad cambia el comportamiento.",
  "slug": "thinking-in-systems",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 0,
@@ -105,8 +105,7 @@
      "title": "Stocks y flujos",
      "simple": "Un stock es una cantidad acumulada: agua en una bañera, dinero en una cuenta, conocimiento en un equipo. Cambia solo a través de sus flujos de entrada y salida. Si la entrada supera la salida, el stock sube; si no, baja.",
      "lesson": "Un stock solo cambia por lo que entra y lo que sale.",
-     "life": "Para reducir la deuda técnica, no basta con pagar: hay que reducir también lo que entra cada sprint.",
-     "crossRef": "Conecta con An Elegant Puzzle y la deuda técnica."
+     "life": "Para reducir la deuda técnica, no basta con pagar: hay que reducir también lo que entra cada sprint."
     },
     {
      "title": "Los stocks cambian despacio",
@@ -206,8 +205,7 @@
      "title": "Retrasos que causan oscilación",
      "simple": "Cuando hay retrasos entre percibir un cambio, decidir y actuar, el sistema tiende a corregir de más y oscilar. Reaccionar más rápido a veces empeora la oscilación; reaccionar más despacio, con calma, puede estabilizarla.",
      "lesson": "Los retrasos más las reacciones rápidas producen oscilaciones.",
-     "life": "Si contratas en pánico cuando hay mucha carga y despides cuando baja, el equipo oscilará. Planifica la capacidad con calma y con datos de tendencia.",
-     "crossRef": "Conecta con la capacidad de An Elegant Puzzle."
+     "life": "Si contratas en pánico cuando hay mucha carga y despides cuando baja, el equipo oscilará. Planifica la capacidad con calma y con datos de tendencia."
     },
     {
      "title": "Recurso no renovable",
@@ -293,8 +291,7 @@
      "title": "La eficiencia contra la resiliencia",
      "simple": "Optimizar un sistema para la eficiencia o la productividad de corto plazo suele eliminar redundancias y holguras que daban resiliencia. El sistema rinde más en condiciones normales, pero se vuelve frágil ante lo inesperado.",
      "lesson": "Quitar holgura aumenta la eficiencia y reduce la resiliencia.",
-     "life": "Un equipo planificado al 100 % de su capacidad no tiene margen para incidentes. Deja holgura a propósito.",
-     "crossRef": "Conecta con la capacidad extra de Roughgarden."
+     "life": "Un equipo planificado al 100 % de su capacidad no tiene margen para incidentes. Deja holgura a propósito."
     },
     {
      "title": "Autoorganización",
@@ -477,7 +474,7 @@
      "simple": "Cuando un recurso compartido se agota por el uso de todos y nadie paga el costo de agotarlo, cada uno lo usa de más y el recurso colapsa. La salida es educar, privatizar el recurso o regularlo con retroalimentación directa a quienes lo usan.",
      "lesson": "Lo compartido sin reglas se agota.",
      "life": "Un entorno de pruebas compartido que todos usan sin límites termina inutilizable. Asigna cuotas o costos visibles.",
-     "crossRef": "Conecta con Olson y la tragedia de los comunes."
+     "crossRef": "Conecta con la tragedia de los comunes."
     },
     {
      "title": "Deriva hacia el bajo desempeño",

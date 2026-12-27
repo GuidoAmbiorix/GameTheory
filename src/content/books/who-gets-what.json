@@ -8,7 +8,7 @@
  "intro": "Un premio Nobel de Economía explica los mercados de emparejamiento: aquellos donde no basta con pagar el precio, porque también tienes que elegir y ser elegido, como el trabajo, la escuela, la pareja o un riñón. Muestra por qué estos mercados fallan y cómo se rediseñan para que funcionen.",
  "whyItMatters": "Es teoría de juegos aplicada a diseñar reglas reales. Para un líder técnico, enseña a pensar cualquier proceso de asignación (proyectos, guardias, contrataciones) como un mercado que puede diseñarse bien o mal.",
  "slug": "who-gets-what",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -340,7 +340,7 @@
      "simple": "Fijar una fecha mínima para hacer ofertas suele fracasar si a cada participante le conviene romperla y no hay forma de castigarlo. Algunos hacen ofertas informales, otros presionan para una respuesta inmediata. La regla existe en papel pero no se cumple.",
      "lesson": "Una regla que a cada uno le conviene romper solo funciona si se hace cumplir o si deja de convenir romperla.",
      "life": "Decir «nadie contrata pasantes antes de marzo» no sirve si un equipo gana mucho saltándose la regla. Hace falta un mecanismo que haga inútil adelantarse.",
-     "crossRef": "Conecta con los acuerdos que no se sostienen sin vigilancia (Olson y Axelrod)."
+     "crossRef": "Conecta con los acuerdos que no se sostienen sin vigilancia (Axelrod)."
     },
     {
      "title": "Lo que detiene la carrera",
@@ -412,8 +412,7 @@
      "title": "Ofertas que explotan",
      "simple": "Una oferta explosiva vence muy rápido, antes de que el otro pueda recibir y comparar otras opciones. Quien la hace se asegura un sí de alguien que tal vez preferiría otra cosa. El resultado son emparejamientos peores y desconfianza.",
      "lesson": "Una oferta con plazo muy corto es una forma de quitarle al otro la posibilidad de comparar.",
-     "life": "Si un reclutador te pide responder en 24 horas, pide más tiempo con calma. Y como líder, no uses plazos explosivos con candidatos: atraes a quienes no tenían alternativas.",
-     "crossRef": "Conecta con el control de las opciones de la ley 31 de Greene."
+     "life": "Si un reclutador te pide responder en 24 horas, pide más tiempo con calma. Y como líder, no uses plazos explosivos con candidatos: atraes a quienes no tenían alternativas."
     },
     {
      "title": "Dar tiempo para decidir",
@@ -1029,8 +1028,7 @@
      "title": "Qué es una transacción repugnante",
      "simple": "Una transacción es repugnante cuando algunas personas quieren hacerla y otras creen que no se debería permitir, aunque no les afecte directamente. La objeción suele centrarse en usar dinero para algo que se considera fuera del comercio.",
      "lesson": "Lo que una sociedad acepta comerciar no lo decide solo la eficiencia, también la moral compartida.",
-     "life": "Pagar bonos por referir candidatos suele aceptarse; pagar a alguien por votar a favor de tu propuesta en el comité no. Ten en cuenta ambas reacciones al diseñar incentivos.",
-     "crossRef": "Conecta con los límites éticos de 48 Laws of Power."
+     "life": "Pagar bonos por referir candidatos suele aceptarse; pagar a alguien por votar a favor de tu propuesta en el comité no. Ten en cuenta ambas reacciones al diseñar incentivos."
     },
     {
      "title": "El dinero cambia la naturaleza del trato",
@@ -1043,8 +1041,7 @@
      "title": "La repugnancia cambia con el tiempo",
      "simple": "Transacciones que antes eran inaceptables se volvieron normales, y otras que eran normales hoy se rechazan. La repugnancia depende de la época y del lugar, por eso las leyes y costumbres sobre qué se puede comerciar también cambian.",
      "lesson": "Lo que hoy se considera inaceptable puede aceptarse mañana, y al revés.",
-     "life": "Prácticas como el trabajo remoto o pagar por certificaciones fueron vistas con desconfianza y hoy son normales. Lee el cambio de normas antes de proponer algo.",
-     "crossRef": "Conecta con la gestión del cambio de la ley 45 de Greene."
+     "life": "Prácticas como el trabajo remoto o pagar por certificaciones fueron vistas con desconfianza y hoy son normales. Lee el cambio de normas antes de proponer algo."
     },
     {
      "title": "Diseñar dentro de la restricción",

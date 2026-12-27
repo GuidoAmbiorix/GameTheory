@@ -8,7 +8,7 @@
  "intro": "Con años de encuestas y análisis estadístico, los autores muestran qué distingue a las organizaciones de software de alto rendimiento: cuatro métricas de entrega y veinticuatro capacidades técnicas, de procesos, de gestión y de cultura que las mejoran.",
  "whyItMatters": "Convierte opiniones sobre cómo trabajar en evidencia. Para un líder técnico, da las métricas para medir a su equipo y la lista de capacidades donde invertir.",
  "slug": "accelerate",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -200,8 +200,7 @@
      "title": "Cambiar la cultura cambiando prácticas",
      "simple": "No se cambia la cultura pidiéndole a la gente que piense distinto, sino cambiando lo que hace. Adoptar prácticas como la entrega continua y la gestión lean mejora la cultura, porque cambia cómo se trabaja y cómo se colabora.",
      "lesson": "Se cambia la cultura cambiando lo que la gente hace.",
-     "life": "En lugar de dar charlas sobre colaboración, introduce prácticas que la requieran, como revisiones de código entre equipos.",
-     "crossRef": "Conecta con modelar, documentar y compartir de An Elegant Puzzle."
+     "life": "En lugar de dar charlas sobre colaboración, introduce prácticas que la requieran, como revisiones de código entre equipos."
     }
    ],
    "leaderChecks": [
@@ -374,15 +373,13 @@
      "title": "Escalar equipos y productividad",
      "simple": "Con arquitecturas poco acopladas, la productividad puede crecer al agregar ingenieros, porque cada equipo avanza sin bloquear a otros. Con arquitecturas acopladas, agregar gente aumenta la coordinación y la productividad por persona cae.",
      "lesson": "El bajo acoplamiento permite crecer sin perder productividad.",
-     "life": "Antes de contratar mucho, asegúrate de que la arquitectura permita que los nuevos equipos trabajen sin bloquearse entre sí.",
-     "crossRef": "Conecta con el crecimiento de An Elegant Puzzle."
+     "life": "Antes de contratar mucho, asegúrate de que la arquitectura permita que los nuevos equipos trabajen sin bloquearse entre sí."
     },
     {
      "title": "Dejar elegir las herramientas",
      "simple": "Los equipos que pueden elegir sus propias herramientas tienen mejor desempeño, porque eligen lo que mejor sirve a su trabajo. Esto no impide tener estándares, pero los estándares deben ganarse por su utilidad, no imponerse.",
      "lesson": "La autonomía en las herramientas mejora el desempeño.",
-     "life": "Si tienes una plataforma estándar, hazla tan buena que los equipos la elijan por gusto, no por obligación.",
-     "crossRef": "Conecta con las libertades de An Elegant Puzzle."
+     "life": "Si tienes una plataforma estándar, hazla tan buena que los equipos la elijan por gusto, no por obligación."
     }
    ],
    "leaderChecks": [
@@ -605,8 +602,7 @@
      "title": "Retroalimentación del cliente",
      "simple": "Recoger de forma activa la opinión y el comportamiento de los clientes y usarla para ajustar el producto mejora los resultados. Sin esa retroalimentación, el equipo construye según suposiciones.",
      "lesson": "Construir sin escuchar al cliente es construir a ciegas.",
-     "life": "Incluye en cada lanzamiento una forma de medir el uso y recoger la opinión de los usuarios.",
-     "crossRef": "Conecta con la validación de producto de An Elegant Puzzle."
+     "life": "Incluye en cada lanzamiento una forma de medir el uso y recoger la opinión de los usuarios."
     },
     {
      "title": "Autoridad para experimentar",
@@ -686,8 +682,7 @@
      "title": "Agotamiento",
      "simple": "El agotamiento es un estado de cansancio físico y emocional causado por el estrés prolongado en el trabajo. No se resuelve solo con que las personas descansen más: sus causas son organizacionales y requieren cambios en el entorno.",
      "lesson": "El agotamiento es un problema de la organización, no solo de la persona.",
-     "life": "Si alguien del equipo está agotado, además de darle tiempo libre, revisa qué del entorno lo está causando.",
-     "crossRef": "Conecta con los héroes de An Elegant Puzzle."
+     "life": "Si alguien del equipo está agotado, además de darle tiempo libre, revisa qué del entorno lo está causando."
     },
     {
      "title": "Lo que los líderes pueden hacer",
@@ -760,8 +755,7 @@
      "title": "Diversidad e inclusión",
      "simple": "Los equipos diversos y los entornos inclusivos se asocian con mejor desempeño. La diversidad no basta por sí sola: hace falta un entorno donde todas las personas se sientan incluidas y puedan contribuir.",
      "lesson": "La diversidad rinde cuando hay inclusión.",
-     "life": "Además de contratar con diversidad, asegúrate de que todas las voces se escuchen en las reuniones del equipo.",
-     "crossRef": "Conecta con la oportunidad y pertenencia de An Elegant Puzzle."
+     "life": "Además de contratar con diversidad, asegúrate de que todas las voces se escuchen en las reuniones del equipo."
     }
    ],
    "leaderChecks": [
@@ -833,8 +827,7 @@
      "title": "Lo que hacen los buenos gerentes",
      "simple": "Los gerentes pueden mejorar el desempeño invirtiendo en el desarrollo de su gente, dando autonomía, reduciendo el miedo a fallar, facilitando la colaboración entre equipos y creando espacio para aprender, por ejemplo con presupuestos de formación y tiempo para experimentar.",
      "lesson": "Invertir en las personas mejora el desempeño.",
-     "life": "Asigna a cada persona del equipo un presupuesto y tiempo de aprendizaje, y pregúntale cómo lo usará.",
-     "crossRef": "Conecta con An Elegant Puzzle."
+     "life": "Asigna a cada persona del equipo un presupuesto y tiempo de aprendizaje, y pregúntale cómo lo usará."
     }
    ],
    "leaderChecks": [
@@ -1180,8 +1173,7 @@
      "title": "Alinear en todos los niveles",
      "simple": "Una transformación necesita que los objetivos estén alineados desde la dirección hasta los equipos, para que las mejoras locales sumen hacia las metas de la organización.",
      "lesson": "Las mejoras locales deben sumar a la meta común.",
-     "life": "Conecta las metas de mejora de tu equipo con los objetivos del área y de la empresa.",
-     "crossRef": "Conecta con las metas de An Elegant Puzzle."
+     "life": "Conecta las metas de mejora de tu equipo con los objetivos del área y de la empresa."
     }
    ],
    "leaderChecks": [

@@ -8,7 +8,7 @@
  "whyItMatters": "Toda estrategia depende de prever qué harán los demás y qué pasará. Aquí aprendes a hacerlo con números, humildad y método, la versión práctica de la actualización bayesiana.",
  "level": 1,
  "order": 4,
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 1,
@@ -495,7 +495,7 @@
      "simple": "Antes de mirar los detalles de un caso, pregunta qué pasa normalmente en casos parecidos: esa frecuencia es la tasa base, y es el mejor punto de partida. Los detalles del caso sirven después para ajustarla hacia arriba o hacia abajo.",
      "lesson": "La tasa base es el mejor punto de partida; los detalles del caso sirven para ajustarla.",
      "life": "Antes de estimar cuánto tardará una integración nueva, mira cuánto tardaron las tres anteriores. Empieza por ese número.",
-     "crossRef": "Regla de Bayes: la probabilidad previa importa (Bonanno, cap. 9)."
+     "crossRef": "Regla de Bayes: la probabilidad previa importa."
     },
     {
      "title": "Después, la visión desde dentro",
@@ -588,8 +588,7 @@
      "title": "Pensar en porcentajes",
      "simple": "No hace falta saber estadística avanzada; hace falta estar cómodo pensando en porcentajes.",
      "lesson": "El valor está en el razonamiento probabilístico, no en la complejidad del cálculo.",
-     "life": "Entrena al equipo en conceptos básicos (tasa base, probabilidad condicional, valor esperado). Es suficiente para mejorar muchas decisiones.",
-     "crossRef": "Bonanno, cap. 9: probabilidad y Bayes explicados con detalle."
+     "life": "Entrena al equipo en conceptos básicos (tasa base, probabilidad condicional, valor esperado). Es suficiente para mejorar muchas decisiones."
     },
     {
      "title": "El falso cincuenta y cincuenta",
@@ -1080,8 +1079,7 @@
      "title": "Separar los valores de los hechos",
      "simple": "Que algo te parezca moralmente malo no significa que no funcione. Para entender por qué algo tiene éxito hay que separar el juicio moral del análisis de los hechos.",
      "lesson": "Separar los valores de los hechos es necesario para analizar con precisión.",
-     "life": "Cuando analices a un competidor que no te agrada, reconoce sus fortalezas. Subestimarlo por antipatía es un error estratégico.",
-     "crossRef": "48 Laws, ley 19: saber con quién tratas."
+     "life": "Cuando analices a un competidor que no te agrada, reconoce sus fortalezas. Subestimarlo por antipatía es un error estratégico."
     }
    ],
    "leaderChecks": [

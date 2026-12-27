@@ -2,6 +2,7 @@ import { defineStore } from 'pinia'
 import { ref, watch } from 'vue'
 import { db } from '@/db/database'
 import { getCurriculum } from '@/db/queries'
+import { retired } from '@/content/retired'
 import { useLive } from '@/modules/shared/composables/useLive'
 import { computeCharacter, type Character } from '@/modules/rpg/rules'
 
@@ -23,7 +24,8 @@ async function loadCharacter(): Promise<Character> {
     db.eventDone.toArray(),
   ])
   return computeCharacter({
-    books: books.map((b) => ({ slug: b.slug, level: b.level, chapterCount: b.chapterCount })),
+    // Los retirados cuentan: quien terminó uno no pierde la experiencia que ganó.
+    books: [...books.map((b) => ({ slug: b.slug, level: b.level, chapterCount: b.chapterCount })), ...Object.entries(retired).map(([slug, r]) => ({ slug, level: 0, chapterCount: r.chapters }))],
     levels: (curriculum?.levels ?? []).map((l) => ({ level: l.level, title: l.title, outcomes: l.outcomes, books: l.books })),
     read,
     positions,

@@ -8,8 +8,8 @@
  "order": 5,
  "sourceNote": "Basado en el temario oficial del libro (3.ª edición), no en su texto completo: el PDF disponible solo trae el índice.",
  "intro": "El libro de texto universitario de los mismos autores de The Art of Strategy. Es el puente entre la intuición y la teoría formal: introduce cada herramienta con notación, diagramas y ejemplos aplicados a negocios, política, deportes y biología.",
- "whyItMatters": "Ordena todo lo intuitivo del nivel 1 en un temario formal y te prepara para la matemática de Osborne y Bonanno. Úsalo como mapa del campo completo.",
- "version": 4,
+ "whyItMatters": "Ordena todo lo intuitivo del nivel 1 en un temario formal, con los cálculos paso a paso. Úsalo como mapa del campo completo.",
+ "version": 5,
  "chapters": [
   {
    "number": 1,
@@ -1515,14 +1515,14 @@
      "simple": "Otro uso clásico de estrategias continuas es el gasto en publicidad de dos candidatos. Ejemplo ilustrativo: cada uno elige cuánto gastar (x e y, en millones); la proporción de votos del primero es x/(x + y), y valoramos cada punto de proporción en 80 millones. Su pago es 80x/(x + y) - x. La condición de mejor respuesta resulta 80y/(x + y)² = 1. En el equilibrio simétrico x = y, lo que da 80/(4x) = 1, o sea, x = 20. Cada uno gasta 20, se reparten los votos a la mitad y obtiene 40 - 20 = 20. Si ambos gastaran solo 5, también se repartirían a la mitad pero ganarían 40 - 5 = 35. De nuevo un dilema del prisionero: la carrera de gasto no cambia el resultado y solo encarece la campaña. En resumen: Cada candidato gasta para no quedarse atrás, y como los dos hacen lo mismo, terminan donde empezaron pero con menos dinero.",
      "lesson": "Cuando lo que importa es la proporción relativa, el gasto se vuelve una carrera armamentista que consume valor sin crearlo.",
      "life": "En las presentaciones internas para conseguir presupuesto, si cada área compite con diapositivas más elaboradas, todos gastan más horas sin cambiar el reparto. Un formato estándar y limitado ahorra a todos.",
-     "crossRef": "Es la misma estructura que las carreras armamentistas y la competencia por posición de la que habla Thinking Strategically."
+     "crossRef": "Es la misma estructura que las carreras armamentistas y la competencia por posición."
     },
     {
      "title": "Método general para encontrar equilibrios de Nash con estrategias continuas",
      "simple": "El procedimiento se resume en cuatro pasos. Primero, escribe el pago de cada jugador como función de todas las estrategias. Segundo, para cada jugador, maximiza su pago respecto de su propia variable tratando las de los demás como fijas; eso da su función de mejor respuesta. Tercero, resuelve el sistema formado por todas las funciones de mejor respuesta. Cuarto, verifica que la solución tenga sentido (precios no negativos, cantidades posibles, que sea un máximo y no un mínimo). Gráficamente, el equilibrio es el punto donde se cortan las curvas de mejor respuesta dibujadas en un mismo plano. En resumen: Escribe cuánto gana cada uno, encuentra la regla de cada uno y busca el punto donde las reglas se cruzan.",
      "lesson": "El equilibrio con estrategias continuas no es magia: es resolver un sistema de ecuaciones de mejores respuestas.",
      "life": "Si modelas la asignación de horas entre dos equipos que comparten un recurso, puedes escribir el beneficio de cada uno, sacar su regla de reacción y predecir dónde se estabilizará el uso.",
-     "crossRef": "El apéndice de este capítulo repasa cómo maximizar una función; Osborne desarrolla el mismo método con el modelo de Cournot."
+     "crossRef": "El apéndice de este capítulo repasa cómo maximizar una función."
     },
     {
      "title": "Evidencia empírica: experimentos de laboratorio y de aula",
@@ -1973,7 +1973,7 @@
      "simple": "En la tabla anterior, (D, «R si U, R si D») es un equilibrio de Nash: dado ese plan de Columna, a Fila le conviene D (2 > 0). Pero el plan contiene una amenaza vacía: si Fila de verdad eligiera U, Columna ganaría 3 con L y solo 2 con R. Llegado el momento, no cumpliría. Un equilibrio que exige jugadas irracionales en partes del juego que no se alcanzan se descarta con el criterio de equilibrio perfecto en subjuegos: el plan de cada jugador debe ser un equilibrio en cada subjuego, se alcance o no. En juegos secuenciales, ese equilibrio es exactamente el que da el razonamiento hacia atrás. Aquí es (U, «L si U, R si D»), con (3, 3). En resumen: Un equilibrio que depende de que alguien haga algo que no le conviene cuando llegue el momento no es creíble. Hay que descartarlo.",
      "lesson": "Al evaluar amenazas, pregúntate siempre si a quien amenaza le convendría cumplirla en ese momento.",
      "life": "Si un proveedor amenaza con cortar el servicio si no aceptas un aumento, pregúntate si cortarlo le conviene de verdad. Si perdería más que tú, la amenaza probablemente es vacía.",
-     "crossRef": "Es la misma idea de equilibrio perfecto en subjuegos que Osborne formaliza para juegos extensivos."
+     "crossRef": "Es la idea de equilibrio perfecto en subjuegos."
     },
     {
      "title": "Juegos de tres jugadores",
@@ -2601,7 +2601,7 @@
      "simple": "Dos resultados clásicos cierran la teoría. El teorema minimax de von Neumann asegura que en todo juego finito de suma cero entre dos jugadores, con mezclas, el máximo que uno puede garantizarse coincide con el mínimo al que el otro puede limitarlo: el juego tiene un valor. El teorema de Nash generaliza la existencia: todo juego finito, con cualquier número de jugadores y sin importar si es de suma cero, tiene al menos un equilibrio en estrategias mixtas. Además, en la mayoría de los juegos el número de equilibrios es impar, lo que ayuda a no olvidar el equilibrio mixto cuando ya encontraste dos puros. En resumen: Siempre hay al menos una situación estable si se permite mezclar; si encontraste dos equilibrios puros, casi seguro falta uno mixto.",
      "lesson": "Las mezclas garantizan que el análisis de equilibrio siempre tenga respuesta.",
      "life": "Cuando analices un conflicto entre áreas y veas dos soluciones estables, busca la tercera: suele ser un estado de incertidumbre mutua que conviene evitar.",
-     "crossRef": "Es el fundamento de la definición de equilibrio usada en el resto del libro y del enfoque de Osborne."
+     "crossRef": "Es el fundamento de la definición de equilibrio usada en el resto del libro."
     }
    ],
    "leaderChecks": [
@@ -3072,7 +3072,7 @@
      "simple": "Un movimiento condicional es una regla de respuesta: «si tú haces X, yo haré Y». Si la respuesta castiga una acción que no quieres, es una amenaza; si premia una acción que quieres, es una promesa. Ambos tienen dos partes: lo que anuncias que harás si el otro obedece y lo que harás si no. Lo importante es que al menos una parte de la regla va contra tu interés del momento; si no fuera así, no haría falta anunciarla, porque el otro ya la anticiparía por su cuenta. En resumen: Una amenaza dice «si haces lo que no quiero, te va a doler». Una promesa dice «si haces lo que quiero, te va a convenir».",
      "lesson": "Si lo que anuncias es lo que de todos modos harías, no es un movimiento estratégico: es información, una advertencia o una garantía.",
      "life": "Decirle a un proveedor «si entregas tarde otra vez, rescindimos» es una amenaza; solo cambia su conducta si de verdad estás dispuesto a pagar el costo de cambiar de proveedor.",
-     "crossRef": "Thinking Strategically y The Art of Strategy, de Dixit y Nalebuff, desarrollan la misma clasificación con más anécdotas."
+     "crossRef": "The Art of Strategy, de Dixit y Nalebuff, desarrolla la misma clasificación con más anécdotas."
     },
     {
      "title": "Credibilidad: el corazón del asunto",

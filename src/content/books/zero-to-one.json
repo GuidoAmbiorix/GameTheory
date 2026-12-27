@@ -9,7 +9,7 @@
  "sourceNote": "Escrito sin el libro delante, a partir de sus ideas conocidas y agrupado por temas; puede faltar algún detalle. Es material de estudio, no consejo de inversión.",
  "intro": "Thiel distingue copiar lo que funciona de crear algo nuevo. Sostiene que las mejores empresas encuentran un secreto, empiezan por un mercado pequeño y escapan de la competencia. Son ideas provocadoras; conviene discutirlas.",
  "whyItMatters": "Ayuda a preguntarse si tu proyecto aporta algo distinto o solo pelea por lo mismo. También enseña a leer con criterio a un autor que afirma fuerte.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -572,8 +572,7 @@
      "title": "Balance del libro",
      "simple": "Es útil como generador de preguntas y débil como prueba: elige casos que le dan la razón.",
      "lesson": "Aprende y discute.",
-     "life": "Escribe dos ideas que adoptas y dos que rechazas con motivo.",
-     "crossRef": "Aplica lo de Fooled by Randomness sobre supervivientes."
+     "life": "Escribe dos ideas que adoptas y dos que rechazas con motivo."
     }
    ],
    "leaderChecks": [],

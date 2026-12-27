@@ -8,7 +8,7 @@
  "intro": "Kahneman resume décadas de investigación sobre cómo pensamos: un sistema rápido e intuitivo y otro lento y deliberado. Explica los atajos mentales y sesgos que producen errores predecibles, la teoría de las perspectivas sobre cómo valoramos pérdidas y ganancias, y la diferencia entre el yo que vive y el yo que recuerda.",
  "whyItMatters": "La teoría de juegos clásica supone jugadores racionales; este libro muestra cómo nos desviamos de esa racionalidad. Para un líder, es el manual para detectar sesgos propios y del equipo en estimaciones, decisiones y evaluaciones.",
  "slug": "thinking-fast-and-slow",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 0,
@@ -285,8 +285,7 @@
      "title": "El autocontrol se agota",
      "simple": "Resistir tentaciones, controlar emociones y pensar con cuidado consumen un mismo recurso. Después de un esfuerzo de autocontrol, la gente tiende a rendirse antes en tareas difíciles y a decidir de forma más impulsiva.",
      "lesson": "El autocontrol de hoy reduce la capacidad de pensar con cuidado justo después.",
-     "life": "Después de una reunión tensa donde contuviste tu enojo, no tomes decisiones importantes. Espera a recuperarte.",
-     "crossRef": "Conecta con la ley 39 de Greene sobre las emociones."
+     "life": "Después de una reunión tensa donde contuviste tu enojo, no tomes decisiones importantes. Espera a recuperarte."
     },
     {
      "title": "Cansancio y decisiones por defecto",
@@ -628,7 +627,7 @@
      "simple": "Para reducir el halo en grupos, conviene que cada persona forme y anote su opinión antes de discutir. Si se discute primero, las opiniones de quienes hablan primero o con más seguridad contaminan las de los demás.",
      "lesson": "Juicios independientes primero, discusión después.",
      "life": "En una revisión de diseño, pide que cada uno escriba su evaluación antes de abrir la discusión.",
-     "crossRef": "Conecta con la ley 4 de Greene y con Noise."
+     "crossRef": "Conecta con Noise."
     }
    ],
    "leaderChecks": [
@@ -1959,8 +1958,7 @@
      "title": "La falacia de la planificación",
      "simple": "Los planes tienden a parecerse al mejor escenario: subestiman tiempo y costo y sobreestiman beneficios. Ocurre aunque la persona sepa que la mayoría de proyectos similares se atrasaron.",
      "lesson": "Los planes describen el mejor caso, no el probable.",
-     "life": "Cuando presentes un plazo, incluye el rango basado en proyectos pasados, no solo la suma de las tareas.",
-     "crossRef": "Conecta con las estimaciones de An Elegant Puzzle."
+     "life": "Cuando presentes un plazo, incluye el rango basado en proyectos pasados, no solo la suma de las tareas."
     },
     {
      "title": "La vista externa",
@@ -2205,8 +2203,7 @@
      "title": "Aversión a la pérdida",
      "simple": "Las pérdidas pesan aproximadamente el doble que las ganancias del mismo tamaño. Por eso rechazamos apuestas favorables cuando incluyen la posibilidad de perder, y defendemos lo que tenemos más de lo que lucharíamos por conseguir algo nuevo.",
      "lesson": "Perder duele más de lo que alegra ganar lo mismo.",
-     "life": "Al proponer un cambio, la gente sentirá más lo que pierde que lo que gana. Muestra claramente cómo se compensan las pérdidas.",
-     "crossRef": "Conecta con la gestión del cambio y la ley 45 de Greene."
+     "life": "Al proponer un cambio, la gente sentirá más lo que pierde que lo que gana. Muestra claramente cómo se compensan las pérdidas."
     },
     {
      "title": "Sensibilidad decreciente",

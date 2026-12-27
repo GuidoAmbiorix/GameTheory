@@ -5,10 +5,10 @@
  "author": "Jeffrey Pfeffer",
  "year": 2010,
  "intro": "Un profesor de Stanford resume décadas de investigación sobre cómo se gana poder en las organizaciones: el desempeño no basta, importan las cualidades personales, dónde empiezas, las redes, la reputación y cómo hablas y actúas.",
- "whyItMatters": "Es la versión basada en evidencia y aplicable al trabajo de lo que Greene cuenta con anécdotas históricas. Ideal para entender la política real de una empresa.",
+ "whyItMatters": "Explica el poder con evidencia y en situaciones de trabajo, no con anécdotas. Ideal para entender la política real de una empresa.",
  "level": 6,
  "order": 21,
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "number": 0,
@@ -37,8 +37,7 @@
      "title": "Hacerse útil a quien decide",
      "simple": "Se puede llegar a un rol de poder sin las credenciales típicas si se construyen relaciones con quienes deciden y uno se vuelve útil para ellos, por ejemplo ofreciéndose para trabajos que nadie quiere. Las habilidades para construir poder pueden compensar la falta de experiencia formal.",
      "lesson": "Las habilidades para construir poder pueden compensar la falta de credenciales.",
-     "life": "Si quieres llegar a un rol para el que no tienes el currículum perfecto, busca la forma de hacerte útil a quienes deciden.",
-     "crossRef": "48 Laws of Power: hacerse indispensable."
+     "life": "Si quieres llegar a un rol para el que no tienes el currículum perfecto, busca la forma de hacerte útil a quienes deciden."
     },
     {
      "title": "El mundo no es justo",
@@ -939,8 +938,7 @@
      "title": "La presentación cambia la percepción",
      "simple": "La forma de presentarse puede cambiar radicalmente cómo te perciben, incluso en circunstancias muy desfavorables. Hablar con firmeza, defender las propias acciones sin disculparse de entrada y mantener la compostura transmiten poder.",
      "lesson": "La forma de presentarse puede cambiar radicalmente cómo te perciben.",
-     "life": "En una reunión difícil donde te cuestionan, mantén la postura firme y explica tus razones con calma en lugar de disculparte de entrada.",
-     "crossRef": "48 Laws of Power: la apariencia del poder."
+     "life": "En una reunión difícil donde te cuestionan, mantén la postura firme y explica tus razones con calma en lugar de disculparte de entrada."
     },
     {
      "title": "Enojo, tristeza y estatus",
@@ -959,7 +957,6 @@
      "simple": "Tiene poder quien decide de qué se habla y con qué reglas, no solo quien gana la discusión.",
      "lesson": "Controlar la agenda y las premisas es una forma de poder más profunda que ganar debates.",
      "life": "Antes de una reunión importante, propón tú la agenda. Decidir qué temas se tratan ya influye en el resultado.",
-     "crossRef": "Thinking Strategically: poder de agenda.",
      "diagram": {
       "type": "table",
       "caption": "Las tres caras del poder en una conversación",
@@ -1490,8 +1487,7 @@
      "title": "Humildad frente a arrogancia",
      "simple": "Un error común es dejar que el poder se suba a la cabeza y actuar como si uno fuera todopoderoso. Quienes evitan la publicidad y no tratan de eclipsar a quien está por encima de ellos suelen durar más que los ejecutivos cuyo perfil crece demasiado.",
      "lesson": "La humildad y la discreción frente a los más poderosos protegen la propia posición.",
-     "life": "Cuando tu equipo tenga un éxito, asegúrate de que tu jefe también se lleve el crédito. No compitas por la atención con quien decide sobre ti.",
-     "crossRef": "48 Laws of Power: no eclipsar al maestro."
+     "life": "Cuando tu equipo tenga un éxito, asegúrate de que tu jefe también se lleve el crédito. No compitas por la atención con quien decide sobre ti."
     },
     {
      "title": "Confiar en la persona equivocada",

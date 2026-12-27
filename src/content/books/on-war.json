@@ -9,7 +9,7 @@
  "sourceNote": "Escrito siguiendo el índice de la edición inglesa de dominio público (traducción de J. J. Graham) y las ideas conocidas de la obra; no se cotejó página por página.",
  "intro": "Clausewitz quiso entender qué es la guerra y no dar recetas. Dejó una obra sin terminar que explica su lazo con la política, el peso del azar y del miedo, y por qué los planes se rompen.",
  "whyItMatters": "Es una lección sobre actuar con información mala, contra alguien que piensa y con gente cansada. Sirve para entender conflictos y también para desconfiar de quien promete control total.",
- "version": 1,
+ "version": 2,
  "chapters": [
   {
    "number": 1,
@@ -147,8 +147,7 @@
      "title": "Golpe de vista",
      "simple": "Nace de experiencia y reflexión. Permite actuar cuando no hay tiempo para demostrar.",
      "lesson": "Se prepara mucho antes.",
-     "life": "Practica con casos: decide en dos minutos y compara luego con el análisis.",
-     "crossRef": "Es el reconocimiento que describe Klein."
+     "life": "Practica con casos: decide en dos minutos y compara luego con el análisis."
     },
     {
      "title": "Resolución",
