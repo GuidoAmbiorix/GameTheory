@@ -1,4 +1,5 @@
 import { db } from '@/db/database'
+import { memoryKey } from './courses'
 import { setClips } from './speak'
 import { EMPTY_MEMORY, type BaseCourse, type Memory, type TalkLevel, type Teacher } from './talk'
 
@@ -21,8 +22,7 @@ export async function loadTalks(course: string, level: number) {
   return { content: basic ? { ...content, pools: { ...content.pools, ...basic.pools } } : content, teacher, basic, recorded: !!clips }
 }
 
-const key = (course: string) => `hablar:${course}`
 export async function readMemory(course: string): Promise<Memory> {
-  return { ...EMPTY_MEMORY, ...((await db.profile.get(key(course)))?.value as Partial<Memory> | undefined) }
+  return { ...EMPTY_MEMORY, ...((await db.profile.get(memoryKey(course)))?.value as Partial<Memory> | undefined) }
 }
-export const saveMemory = (course: string, m: Memory) => db.profile.put({ key: key(course), value: JSON.parse(JSON.stringify(m)), updatedAt: new Date().toISOString() })
+export const saveMemory = (course: string, m: Memory) => db.profile.put({ key: memoryKey(course), value: JSON.parse(JSON.stringify(m)), updatedAt: new Date().toISOString() })

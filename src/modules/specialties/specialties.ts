@@ -10,7 +10,7 @@ export interface Specialty {
   applied?: string[]
   /** Solo para adultos: no sale en la portada como acción del día. */
   adult?: boolean
-  /** Se aprende con cursos, no con libros: su avance viene de las lecciones. */
+  /** Se aprende con cursos, no con libros: su avance viene de las clases y los capítulos. */
   courses?: boolean
   /** Trazos del emblema en una caja de 24×24. */
   icon: string

@@ -1,4 +1,4 @@
-import { lessonsOf, phrasesOf, type Course, type Phrase } from './course'
+import type { Course, Phrase } from './course'
 
 const plain = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
 const cache = new WeakMap<Course, Phrase[]>()
@@ -8,7 +8,7 @@ export function lookup(c: Course, query: string, limit = 5): Phrase[] {
   const q = plain(query.trim())
   if (q.length < 2) return []
   if (!cache.has(c)) {
-    const all = [...lessonsOf(c).flatMap((l) => [...l.words, ...l.slots, ...phrasesOf(l)]), ...(c.comic?.chapters.flatMap((x) => x.words) ?? [])]
+    const all = [...c.phrases, ...(c.comic?.chapters.flatMap((x) => x.words) ?? [])]
     cache.set(c, [...new Map(all.map((p) => [p.t.replace(/\s/g, ''), p])).values()])
   }
   const starts = new RegExp(`(^|[^\\p{L}])${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'u')

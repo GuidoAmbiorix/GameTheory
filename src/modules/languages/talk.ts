@@ -1,4 +1,5 @@
 import type { Phrase } from './course'
+import { shuffle } from './shuffle'
 
 // «Hablar»: una clase con un profesor escrito de antemano. No usa IA ni servidor: compara lo que dijiste con las respuestas que valen.
 
@@ -233,26 +234,20 @@ export function dealTurn(t: Turn, pools: Record<string, Phrase[]>, rand: Rand = 
   }
 }
 
-function shuffled<T>(list: readonly T[], rand: Rand): T[] {
-  const out = [...list]
-  for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [out[i], out[j]] = [out[j], out[i]] }
-  return out
-}
-
 /** Clase desde cero: oyes y repites lo nuevo, lo dices de memoria, contestas y conversas mezclando lo anterior. */
 export function planBasic(base: BaseCourse, id: string, memory: Memory, rand: Rand = Math.random): Beat[] {
   const n = base.classes.findIndex((c) => c.id === id)
   const c = base.classes[n]
   const before = base.classes.slice(0, n).flatMap((x) => x.turns)
   const fails = memory.fails.slice(0, 2).map(drill)
-  const turns = shuffled(c.turns, rand)
+  const turns = shuffle(c.turns, rand)
   return [
     ...fails,
     ...c.teach.map((p): Beat => ({ part: 'Escucha y repite', turn: { say: [p], answers: [p] } })),
-    ...shuffled(c.teach, rand).map((p): Beat => ({ ...drill(p), part: 'Dilo de memoria' })),
-    ...[...turns, ...shuffled(c.turns, rand).slice(0, Math.max(0, 12 - turns.length))].map((turn): Beat => ({ part: 'Contesta', turn })),
+    ...shuffle(c.teach, rand).map((p): Beat => ({ ...drill(p), part: 'Dilo de memoria' })),
+    ...[...turns, ...shuffle(c.turns, rand).slice(0, Math.max(0, 12 - turns.length))].map((turn): Beat => ({ part: 'Contesta', turn })),
     ...c.talks.map((talk): Beat => ({ part: 'Conversa', turn: talk.turns[talk.start], talk })),
-    ...shuffled(before, rand).slice(0, 5).map((turn): Beat => ({ part: 'Conversa', turn })),
+    ...shuffle(before, rand).slice(0, 5).map((turn): Beat => ({ part: 'Conversa', turn })),
   ]
 }
 
@@ -267,13 +262,13 @@ export function* endless(base: BaseCourse, ids: string[], rand: Rand = Math.rand
   let talks: Talk[] = []
   let last = ''
   for (;;) {
-    if (!order.length) order = shuffled(classes, rand)
+    if (!order.length) order = shuffle(classes, rand)
     const c = order.pop()!
     // Un rato sobre el mismo tema, para que parezca una conversación y no un examen.
     for (let i = 0; i < 3; i++) {
       let bag = bags.get(c.id)
       // Los turnos con muchas piezas o situaciones salen más, porque cambian cada vez.
-      if (!bag?.length) bags.set(c.id, (bag = shuffled(c.turns.flatMap((t) => (t.pool ? [t, t] : [t])), rand)))
+      if (!bag?.length) bags.set(c.id, (bag = shuffle(c.turns.flatMap((t) => (t.pool ? [t, t] : [t])), rand)))
       let turn = bag.pop()!
       if (askedIn(turn) === last && bag.length) { bag.unshift(turn); turn = bag.pop()! }
       // Si al barajar quedaron juntas las dos copias, no se repite: se pasa al tema siguiente.
@@ -282,7 +277,7 @@ export function* endless(base: BaseCourse, ids: string[], rand: Rand = Math.rand
       yield { part: 'Conversa', turn }
     }
     if (rand() < 0.4) {
-      if (!talks.length) talks = shuffled(classes.flatMap((x) => x.talks), rand)
+      if (!talks.length) talks = shuffle(classes.flatMap((x) => x.talks), rand)
       const talk = talks.pop()
       if (talk && askedIn(talk.turns[talk.start]) !== last) {
         const all = Object.values(talk.turns)

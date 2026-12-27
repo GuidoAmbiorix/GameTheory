@@ -2,8 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import japones from '@/content/idiomas/japones.json'
 import { joinComics, lookup, parseComic, rubies, seenBefore, tokens, validateComic } from '@/modules/languages/comic'
-import { lessonsOf, type Course } from '@/modules/languages/course'
-import { cardsOf, dueCards } from '@/modules/languages/srs'
+import type { Course } from '@/modules/languages/course'
 
 const course = japones as unknown as Course
 const files = readdirSync('docs/manga').filter((f) => f.endsWith('.txt'))
@@ -29,13 +28,6 @@ describe('manhwa', () => {
     expect(say('きょう')).toBe('kyo-u')
     expect(say('町は', [{ t: '町', r: 'machi', es: 'ciudad' }, { t: 'は', r: 'wa', es: 'tema' }])).toBe('machi-wa')
   })
-  it('las tarjetas empiezan por las letras del capítulo y suman sus palabras al terminarlo', () => {
-    const c = { ...course, comic }
-    const letters = dueCards(cardsOf(c, new Set()), [], '2026-12-26').fresh.map((x) => x.t)
-    expect(letters).toEqual(comic.chapters[0].letters)
-    expect(cardsOf(c, new Set(['rei-1'])).filter((x) => x.type === 'frase').map((x) => x.t)).toEqual(comic.chapters[0].words.map((w) => w.t))
-    expect(cardsOf(c, new Set()).filter((x) => x.type === 'letra')).toHaveLength(cardsOf(course, new Set()).filter((x) => x.type === 'letra').length)
-  })
   it('avisa si pide leer una palabra antes de trazar sus letras', () => {
     const bad = parseComic(readFileSync('docs/manga/capitulos.txt', 'utf8').replaceAll('\r\n', '\n').replace('T | こい\n', '').replace('T | た\n', 'T | たこい\n'))
     expect(validateComic(bad, course).join()).toContain('antes de trazar')
@@ -48,9 +40,5 @@ describe('manhwa', () => {
   it('los capítulos van seguidos y cada uno tiene su arco', () => {
     expect(comic.chapters.map((c) => c.n)).toEqual(comic.chapters.map((_, i) => i + 1))
     expect(comic.chapters.every((c) => c.arc)).toBe(true)
-  })
-  it('sus capítulos no chocan con las lecciones', () => {
-    const ids = new Set(lessonsOf(course).map((l) => l.id))
-    expect(comic.chapters.filter((c) => ids.has(c.id))).toEqual([])
   })
 })

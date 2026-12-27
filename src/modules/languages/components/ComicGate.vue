@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue'
 import type { Choice, Panel } from '../comic'
 import type { Letter } from '../course'
-import { shuffle } from '../games/logic'
+import { shuffle } from '../shuffle'
 import { speak } from '../speak'
 import TraceLetter from './TraceLetter.vue'
 

@@ -11,8 +11,8 @@ import SayButton from '../components/SayButton.vue'
 import VoiceNote from '../components/VoiceNote.vue'
 import type { Phrase } from '../course'
 import { gameOf } from '../courses'
-import { shuffle } from '../games/logic'
 import { canHear, cancelHearing, hear, startRecording, stopHearing } from '../hear'
+import { shuffle } from '../shuffle'
 import { canSay, speak, stopSpeaking } from '../speak'
 import { answersOf, askOf, dealTurn, drill, endless, fillSlot, judge, pick, planBasic, planClass, put, remember, type Answer, type BaseCourse, type Beat, type Memory, type TalkLevel, type Tally, type Teacher, type Turn } from '../talk'
 import { loadTalks, readMemory, saveMemory } from '../talks'
@@ -414,6 +414,7 @@ const harder = computed(() => (tally.value.length && good.value / tally.value.le
         <label class="mt-3 flex flex-col gap-1">Cómo contestas
           <select v-model="way" class="field"><option v-if="canHear()" value="voz">Hablando, y me corrige</option><option v-if="canRecord" value="grabar">Hablando, y me comparo</option><option value="tocar">Tocando, si no puedo hablar</option></select>
         </label>
+        <label class="mt-3 flex min-h-11 items-center gap-3"><input v-model="roman" type="checkbox" class="h-5 w-5 accent-[rgb(var(--gt-teal))]" /> Ver cómo se pronuncia en letras nuestras</label>
         <p class="mt-3 text-[15px] text-muted">
           <template v-if="way === 'voz'">Tu navegador convierte tu voz en texto y suele enviarla a su propio servicio, por ejemplo el de Google. Esta app no la guarda.</template>
           <template v-else-if="way === 'grabar'">Tu grabación no sale de este dispositivo y se borra al seguir.</template>

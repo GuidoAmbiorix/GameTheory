@@ -76,11 +76,14 @@ async function finish() {
   const today = dayOf(new Date())
   // Las letras que salen por regla solo cuentan si las leíste de verdad.
   const asked = chapter.value!.panels.map((p) => p.read?.t ?? '').join(' ')
-  for (const t of chapter.value!.letters.filter((x) => !chapter.value!.rule.includes(x) || asked.includes(x))) {
-    const x = letters.value.find((l) => l.t === t)
+  const text = chapter.value!.panels.flatMap((p) => p.lines.map((l) => l.t)).join(' ')
+  const mine = chapter.value!.letters.filter((x) => !chapter.value!.rule.includes(x) || asked.includes(x))
+  // Las de antes se afianzan leyéndolas otra vez dentro de la historia.
+  const old = (await db.reviews.toArray()).filter((r) => r.id.startsWith(letterId(''))).map((r) => r.id.slice(letterId('').length)).filter((t) => !chapter.value!.letters.includes(t) && text.includes(t))
+  for (const t of [...mine, ...old]) {
     // Releer el capítulo el mismo día no debe adelantar el repaso.
     const row = await db.reviews.get(letterId(t))
-    if (x && (!row || row.due <= today)) await saveGrade({ id: letterId(t), type: 'letra', t, r: x.r, es: x.hint }, [...missed.value].some((w) => w.includes(t)) ? 'no' : 'bien')
+    if (!row || row.due <= today) await saveGrade(letterId(t), [...missed.value].some((w) => w.includes(t)) ? 'no' : 'bien')
   }
   await recordLesson(gameOf(id.value), chapter.value!.id)
 }

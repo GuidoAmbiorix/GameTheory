@@ -5,8 +5,7 @@ import { db, type EventRow } from '@/db/database'
 import { addDays, daysBetween, mondayOf } from '@/modules/shared/day'
 import { blocksOn, doneId, makePlan, moveOne, nextFree, occursOn, paceOf, toIcs } from '@/modules/calendar/plan'
 import { deleteEvent, goalStates, levelLoads, saveEvents, savePlan, skipDay, toggleBlock } from '@/modules/calendar/data'
-import { loadCourses, gameOf } from '@/modules/languages/courses'
-import { recordLesson } from '@/modules/games/records'
+import { loadCourses, memoryKey } from '@/modules/languages/courses'
 import { mergeDoc } from '@/modules/sync/doc'
 import { emptyDoc } from '@/modules/sync/merge'
 
@@ -68,26 +67,26 @@ describe('con la base de datos', () => {
   })
   const plan = async () => makePlan({ kind: 'idioma', ref: 'japones', name: 'Japonés', start: today, end: trip, time: '07:00', minutes: 45, weekdays: [1, 2, 3, 4, 5], levels: (await levelLoads('idioma', 'japones')).slice(0, 10), occasion: 'Viaje a Japón' }, at)
 
-  it('el plan del viaje cabe a 45 minutos de lunes a viernes, con una meta por nivel', async () => {
+  it('el plan del viaje cabe a 45 minutos de lunes a viernes, con una meta por parte', async () => {
     const p = await plan()
     await savePlan(p.event, p.goals)
     const states = await goalStates(new Date(2026, 11, 26, 9))
-    expect(states).toHaveLength(11)
+    expect(states).toHaveLength(9)
     expect(states.at(-1)!.goal).toMatchObject({ title: 'Viaje a Japón', day: trip })
-    expect(states.slice(0, 10).every((s) => s.pace?.ok)).toBe(true)
+    expect(states.slice(0, 8).every((s) => s.pace?.ok)).toBe(true)
   })
-  it('terminar lecciones baja lo que falta, y rehacer el plan no duplica', async () => {
+  it('terminar clases baja lo que falta, y rehacer el plan no duplica', async () => {
     const before = (await levelLoads('idioma', 'japones'))[0].minutes
     const p = await plan()
     await savePlan(p.event, p.goals)
     const { courses } = await import('@/modules/languages/courses')
-    for (const l of courses.value[0].levels[0].lessons) await recordLesson(gameOf('japones'), l.id)
+    await db.profile.put({ key: memoryKey('japones'), value: { done: courses.value[0].classes!.map((c) => c.id) }, updatedAt: at })
     expect(before).toBeGreaterThan(0)
     expect((await levelLoads('idioma', 'japones'))[0].minutes).toBe(0)
     const again = await plan()
     await savePlan(again.event, again.goals)
     expect(await db.events.count()).toBe(1)
-    expect(await db.goals.count()).toBe(10)
+    expect(await db.goals.count()).toBe(8)
   })
   it('guarda lo que viene de un formulario, con listas reactivas', async () => {
     await saveEvents([reactive(block({ skip: ['2026-12-29'] }))])

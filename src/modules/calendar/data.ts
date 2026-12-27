@@ -1,7 +1,7 @@
 import { db, newUid, type EventRow, type GoalRow } from '@/db/database'
 import { bury, getCurriculum, key, listChapters, readSet } from '@/db/queries'
 import { dayOf } from '@/modules/shared/day'
-import { courseById, courseState, lessonsDone } from '@/modules/languages/courses'
+import { courseById, courseState, lessonsDone, partsOf } from '@/modules/languages/courses'
 import { chaptersOf } from '@/modules/specialties/paths'
 import { pathOf } from '@/modules/specialties/usePath'
 import { specialtyOf } from '@/modules/specialties/specialties'
@@ -91,7 +91,7 @@ export async function levelLoads(kind: 'idioma' | 'ruta', ref: string): Promise<
     const course = courseById(ref)
     if (!course) return []
     const done = await lessonsDone(ref)
-    return course.levels.map((l, i) => ({ n: i + 1, title: l.title, minutes: l.lessons.filter((x) => !done.has(x.id)).length * course.minutes }))
+    return partsOf(course).map((p, i) => ({ n: i + 1, title: p.title, minutes: p.steps.reduce((n, x) => n + (done.has(x.id) ? 0 : x.minutes), 0) }))
   }
   const read = await readSet()
   return Promise.all(
@@ -150,7 +150,7 @@ export async function taskOf({ event: e }: Block): Promise<Task | null> {
     const course = courseById(e.ref)
     if (!course) return null
     const s = await courseState(course)
-    return { to: `/idiomas/${e.ref}`, text: [s.due + s.fresh ? `${s.due + s.fresh} tarjetas` : '', s.next?.title ?? 'Repaso y juegos'].filter(Boolean).join(' y ') }
+    return { to: `/idiomas/${e.ref}`, text: [s.nextClass ? `Hablar: ${s.nextClass.title}` : 'Hablar sin parar', s.nextChapter && `manhwa: ${s.nextChapter.title}`].filter(Boolean).join(' y ') }
   }
   const read = await readSet()
   const readings = e.kind === 'libro' ? [{ book: e.ref }] : pathOf(e.ref, await getCurriculum()).flatMap((l) => l.readings)
