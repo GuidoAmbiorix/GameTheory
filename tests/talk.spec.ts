@@ -1,6 +1,8 @@
+import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import content from '@/content/hablar/japones/n01.json'
 import prof from '@/content/hablar/japones/profesor.json'
+import voz from '@/content/hablar/japones/voz.json'
 import japones from '@/content/idiomas/japones.json'
 import type { Course } from '@/modules/languages/course'
 import { lookup } from '@/modules/languages/lookup'
@@ -82,6 +84,12 @@ describe('clases de Hablar', () => {
     const c = japones as unknown as Course
     expect(lookup(c, 'cafe').some((p) => p.t.includes('コーヒー'))).toBe(true)
     expect(lookup(c, 'x')).toEqual([])
+  })
+  it('cada frase tiene su grabación', () => {
+    const clips = voz as Record<string, string>
+    for (const [t, f] of Object.entries(clips)) expect(existsSync(`public/voz/japones/${f}.m4a`), t).toBe(true)
+    const said = turns.flatMap((t) => [...(t.say ?? []), ...t.answers!, ...t.answers!.flatMap((a) => a.reply ?? [])]).filter((p) => !p.t.includes('{}'))
+    expect(said.map((p) => p.t.replace(/\s/g, '')).filter((t) => !(t in clips))).toEqual([])
   })
   it('ninguna charla queda sin nada que practicar', () => {
     for (const t of level.talks) expect(answersOf(t).length, t.id).toBeGreaterThanOrEqual(3)

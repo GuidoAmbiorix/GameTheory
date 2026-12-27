@@ -1,0 +1,5 @@
+Voz de Rei (carpeta japones): VOICEVOX:玄野武宏
+Audios generados con VOICEVOX, https://voicevox.hiroshiba.jp/
+Estos audios no llevan la licencia del código. Quien los use debe poner el mismo crédito y cumplir las reglas de VOICEVOX y del personaje:
+https://voicevox.hiroshiba.jp/term/
+https://www.virvoxproject.com/voicevoxの利用規約
