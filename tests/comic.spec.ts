@@ -37,7 +37,7 @@ describe('manhwa', () => {
     expect(cardsOf(c, new Set()).filter((x) => x.type === 'letra')).toHaveLength(cardsOf(course, new Set()).filter((x) => x.type === 'letra').length)
   })
   it('avisa si pide leer una palabra antes de trazar sus letras', () => {
-    const bad = parseComic(readFileSync('docs/manga/capitulos.txt', 'utf8').replace('T | こい\n', '').replace('T | た\n', 'T | たこい\n'))
+    const bad = parseComic(readFileSync('docs/manga/capitulos.txt', 'utf8').replaceAll('\r\n', '\n').replace('T | こい\n', '').replace('T | た\n', 'T | たこい\n'))
     expect(validateComic(bad, course).join()).toContain('antes de trazar')
   })
   it('cuenta las veces que ya salió cada palabra', () => {

@@ -330,7 +330,7 @@ V | cocinero | El Cocinero, un gigante callado de brazos quemados, corta con un 
 G | Cocinero | ナイフ。 ナイフを。 | Naifu. Naifu o. | Cuchillo. El cuchillo.
 T | ナフ
 G | Cocinero | ナイフを ください。 おおきい ナイフを。 | Naifu o kudasai. Ookii naifu o. | Deme un cuchillo. Un cuchillo grande.
-V | cocinero@85,72,1.5 | Rei le alcanza el cuchillo por el mango. El Cocinero lo mira un instante de más.
+V | cocinero@50,95,1.15 | Rei le alcanza el cuchillo por el mango. El Cocinero lo mira un instante de más.
 R | ナイフ | naifu | cuchillo de mesa | nairu | haifu
 V | bandeja | Sobre una bandeja negra, lo que cenará Reira: lonchas rosadas, una hogaza, un cuenco humeante, una taza oscura.
 G | Cocinero | ハム。 パン。 スープ。 | Hamu. Pan. Sūpu. | Jamón. Pan. Sopa.
@@ -430,7 +430,7 @@ G | Rei | …まけ。 | …Make. | …Derrota.
 N | La primera se pierde siempre. Sirve para que el otro elija cómo va a perder la última.
 V | rei-baraja | Rei baraja, torpe, con las dos manos. Se le caen dos cartas. Las recoge una a una, por las esquinas.
 N | Una marca es información. ¿Y si la llevan todas? Tres rasguños en cada carta. Cincuenta y dos cartas. Parezco muy torpe.
-V | rei-baraja@55,65,2 | La uña de Rei contra la esquina de una carta.
+V | rei-baraja@65,60,2 | La uña de Rei contra la esquina de una carta.
 R | ゲーム | gēmu | juego | kēmu | gemū
 V | nana-cartas | Nana acaricia el dorso de su carta con el pulgar. Se para. Prueba con otra. Y con otra.
 G | Nana | マーク… マークが… | Māku… māku ga… | La marca… las marcas…
@@ -459,7 +459,7 @@ V | papel-doblado | Un papel gastado, doblado en ocho: columnas de números, lí
 G | Nana | これも ダイヤ。 でんしゃの ダイヤ。 | Kore mo daiya. Densha no daiya. | Esto también es un «diamante». El horario de los trenes.
 N | La misma palabra para una piedra y para un horario. En esta montaña vale más el segundo.
 R | ダイヤ | daiya | diamantes; también, horario de trenes | taiya | daita
-V | papel-doblado@50,70,2 | Una fila del horario, subrayada muchas veces con la uña.
+V | papel-doblado@0,72,2 | Una fila del horario, subrayada muchas veces con la uña.
 N | Cuarenta trenes al día. Los conozco todos, menos uno. Sale cada madrugada.
 R | ごじはん | gojihan | las cinco y media | rokujihan | gojippun
 V | 24:nave-quieta@50,8,2 | El gran reloj, parado en las cinco y media.
@@ -515,16 +515,16 @@ G | Instructora | もう いちど！ どれが シ？ | Mō ichido! Dore ga shi
 V | dedo-rei | El dedo índice de Rei golpea el borde de la mesa: un golpe por sonido. También golpea cuando no suena nada.
 N | (An) Lo hace siempre que alguien lee. No se da cuenta. Un golpe para cada trozo, y otro para el silencio.
 N | (An) Yo lo copio desde el tren. Por eso no me salto los huecos.
-V | examen-dos@30,40,1.6 | Las dos placas, destapadas. Rei las mira. El dedo se le para.
+V | examen-placas@50,10,1.2 | Las dos placas, destapadas. Rei las mira. El dedo se le para.
 G | Rei | …これ？ | …Kore? | ¿…Esta?
 G | Instructora | ちがう！ はちばん、できる？ | Chigau! Hachiban, dekiru? | ¡No! Número ocho, ¿tú sabes?
-V | examen-dos@70,40,1.6 | Todos miran a An. Rei también. Es la primera vez que la mira como a un rival.
+V | examen-placas@60,68,1.25 | Todos miran a An. Rei también. Es la primera vez que la mira como a un rival.
 N | (An) Sé la respuesta. Y sé lo que me ha pedido.
 D | できる。 | Dekiru. | Sí que sé. | Señalas la buena sin mirarlo a él. La sala aplaude. En la mina aprendiste a no levantar la cabeza, y acabas de levantarla delante de mil personas. | わかりません。 | Wakarimasen. | No lo sé. | Lo dices por él. Te arde la cara. Entonces Rei alarga la mano hacia la placa equivocada, la que quema a quien duda. «¡Esa no!», se te escapa. No sabes mentir. Ni siquiera a favor.
 V | an-puesto | La Instructora cuelga del cuello de An un tubo de cristal con una correa.
 G | Instructora | メモは はちばん。 うえの ソファへ。 | Memo wa hachiban. Ue no sofa e. | Las notas, la número ocho. Al sofá de arriba.
 N | (An) Rei no dice «bien». Tampoco dice «traidora». Se mira el dedo.
-V | lavanderia-noche | De noche, la lavandería vacía. Una sola silueta sentada en el suelo mojado, escribiendo con el dedo.
+V | lavanderia-noche | De noche, la lavandería vacía. Una sola silueta a gatas en el suelo mojado, escribiendo con el dedo las mismas dos letras.
 G | Rei | シ… ちがう。 もう いちど。 | Shi… chigau. Mō ichido. | Shi… no. Otra vez.
 G | Rei | もう いちど。 もう いちど。 | Mō ichido. Mō ichido. | Otra vez. Otra vez.
 N | (An) Lleva horas. Nadie lo obliga. Se lo dice a sí mismo con una voz que me da miedo, como si hubiera dos.
