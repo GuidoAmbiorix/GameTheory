@@ -560,7 +560,7 @@ W | いきましょう | ikimashō | vamos, vámonos
 V | recepcion | Dentro de una caverna, una recepción perfecta: alfombra roja, lámpara de araña, un mostrador pulido y un timbre dorado.
 G | Recepcionista | ホテルです。 どうぞ、どうぞ。 | Hoteru desu. Dōzo, dōzo. | Es un hotel. Pasen, pasen.
 N | Nana nos trajo por los túneles de la caldera. Me habló de desertores. Imaginé hambre y cuchillos. Hay un florero.
-V | recepcion@50,45,1.8 | El recepcionista, de pelo engominado y guantes blancos, ofrece un libro abierto.
+V | recepcion@50,60,1.1 | El recepcionista, de pelo engominado y guantes blancos, ofrece un libro abierto.
 G | Recepcionista | チェックイン、どうぞ。 | Chekkuin, dōzo. | El registro, por favor.
 G | An | チェックイン…？ | Chekkuin…? | ¿Registro…?
 T | チエ
@@ -582,15 +582,15 @@ N | Necesito cuarenta personas para lo que viene. Les ofrezco la salida. Es lo q
 V | desertores-ventana | Los desertores se miran unos a otros. Uno se tapa mejor con la manta.
 G | Desertor | そと？ さむい。 そとは さむい。 | Soto? Samui. Soto wa samui. | ¿Afuera? Hace frío. Afuera hace frío.
 G | Desertora | おやすみ。 | Oyasumi. | Buenas noches.
-V | vagones-apilados@50,50,1.3 | Las luces de los vagones se apagan una a una.
+V | vagones-apagados | Las luces de los vagones se apagan una a una.
 G | Desertores | おやすみ… おやすみ… | Oyasumi… oyasumi… | Buenas noches… buenas noches…
 N | Tres imperios se rindieron ante mis discursos. A estos les he dado sueño.
 V | papel-pared | Detrás de un cuadro torcido, el papel de la pared está rasgado. Debajo, una palabra arañada en la roca.
 N | Alguien arrancó esto con las uñas y otro lo tapó con flores.
 T | ヘ
-V | papel-pared@50,55,1.8 | La palabra, de cerca. Los trazos se hunden más hacia el final, como si quien la escribió tuviera prisa.
+V | papel-pared@50,60,1.2 | La palabra, de cerca. Los trazos se hunden más hacia el final, como si quien la escribió tuviera prisa.
 R | ヘルプ | herupu | ayuda | herubu | hirupu
-V | recepcion@25,60,1.8 | El recepcionista pone el cuadro derecho sin dejar de sonreír.
+V | cuadro-derecho | El recepcionista pone el cuadro derecho sin dejar de sonreír.
 G | An | ヘルプ…？ だれが…？ | Herupu…? Dare ga…? | ¿Ayuda…? ¿Quién lo…?
 G | Recepcionista | おやすみ、おやすみ。 | Oyasumi, oyasumi. | Buenas noches, buenas noches.
 V | dedo-ceniza | El dedo del viejo dibuja en la ceniza de la estufa una sola letra: un tejado, un monte, un trazo que sube y baja.
@@ -599,12 +599,12 @@ N | La de aquí y la de fuera. La misma. Reira cerró con llave todas las letras
 N | Una letra que significa «hacia». Lo guardo. Todavía no sé para qué.
 V | sabanas-hotel | Rei, a solas, da la vuelta a una sábana. En el dobladillo, una mancha marrón de salsa, vieja, mal lavada.
 N | Conozco esta mancha. La hice yo, hace cuatro días, tres pisos más arriba.
-V | recepcion@50,60,2.4 | Bajo la chaqueta del recepcionista, el borde de una placa de hierro.
+V | recepcion@55,60,2.4 | Bajo la chaqueta del recepcionista, el borde de una placa de hierro.
 N | Las sábanas, el pan, el té. Todo baja del mismo sitio. Reira sabe dónde están. Reira les paga la calefacción.
 V | cuaderno-nieve | Recuerdo: una mano de tinta escribe en un cuaderno, junto a una ventana nevada. Una niña con trenza lo lee por encima del hombro.
 N | Si cierras la jaula, buscan la puerta. Si la calientas, dejan de buscar. Es brillante. Es mío. Se lo enseñé cuando tenía doce años.
 R | チェックイン | chekkuin | registro de entrada | chekkuan | chikkuin
-V | recepcion@50,70,1.8 | El libro de registro, abierto. Todas las filas tienen hora de llegada. La columna de salida está en blanco.
+V | libro-registro | El libro de registro, abierto. Todas las filas tienen hora de llegada. La columna de salida está en blanco.
 N | Cuarenta entradas. Ninguna salida. Y la tinta de la portada es la de la Escribana.
 R | ホテル | hoteru | hotel | hōteru | hotaru
 V | mano-palanca | La mano de Rei sobre la palanca de la máquina que ronronea.

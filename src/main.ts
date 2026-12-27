@@ -6,6 +6,15 @@ import Lara from '@primevue/themes/lara'
 import App from './App.vue'
 import router from './router'
 
+// Tras publicar, una app abierta puede pedir archivos de la versión anterior, que ya no existen: se recarga para traer la nueva.
+// Como mucho una vez por minuto, para no quedarse recargando si lo que falla es la red.
+window.addEventListener('vite:preloadError', () => {
+  const last = Number(sessionStorage.getItem('gt-recarga'))
+  if (Date.now() - last < 60_000) return
+  sessionStorage.setItem('gt-recarga', String(Date.now()))
+  location.reload()
+})
+
 const app = createApp(App)
 app.use(createPinia())
 app.use(router)
