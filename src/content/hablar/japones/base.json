@@ -1,0 +1,7371 @@
+{
+ "pools": {
+  "bNombres": [
+   {
+    "t": "たなか",
+    "r": "Tanaka",
+    "es": "Tanaka"
+   },
+   {
+    "t": "やまだ",
+    "r": "Yamada",
+    "es": "Yamada"
+   },
+   {
+    "t": "さとう",
+    "r": "Satō",
+    "es": "Sato"
+   },
+   {
+    "t": "すずき",
+    "r": "Suzuki",
+    "es": "Suzuki"
+   },
+   {
+    "t": "ハナ",
+    "r": "Hana",
+    "es": "Hana"
+   },
+   {
+    "t": "ケン",
+    "r": "Ken",
+    "es": "Ken"
+   },
+   {
+    "t": "マリア",
+    "r": "Maria",
+    "es": "María"
+   },
+   {
+    "t": "カルロス",
+    "r": "Karurosu",
+    "es": "Carlos"
+   },
+   {
+    "t": "ユキ",
+    "r": "Yuki",
+    "es": "Yuki"
+   },
+   {
+    "t": "アナ",
+    "r": "Ana",
+    "es": "Ana"
+   },
+   {
+    "t": "モリ",
+    "r": "Mori",
+    "es": "Mori"
+   },
+   {
+    "t": "ルイス",
+    "r": "Ruisu",
+    "es": "Luis"
+   }
+  ],
+  "bPaises": [
+   {
+    "t": "ドミニカ きょうわこく",
+    "r": "Dominika kyōwakoku",
+    "es": "República Dominicana"
+   },
+   {
+    "t": "メキシコ",
+    "r": "Mekishiko",
+    "es": "México"
+   },
+   {
+    "t": "コロンビア",
+    "r": "Koronbia",
+    "es": "Colombia"
+   },
+   {
+    "t": "スペイン",
+    "r": "Supein",
+    "es": "España"
+   },
+   {
+    "t": "アメリカ",
+    "r": "Amerika",
+    "es": "Estados Unidos"
+   },
+   {
+    "t": "ブラジル",
+    "r": "Burajiru",
+    "es": "Brasil"
+   },
+   {
+    "t": "ペルー",
+    "r": "Perū",
+    "es": "Perú"
+   },
+   {
+    "t": "イタリア",
+    "r": "Itaria",
+    "es": "Italia"
+   },
+   {
+    "t": "フランス",
+    "r": "Furansu",
+    "es": "Francia"
+   },
+   {
+    "t": "カナダ",
+    "r": "Kanada",
+    "es": "Canadá"
+   },
+   {
+    "t": "にほん",
+    "r": "Nihon",
+    "es": "Japón"
+   },
+   {
+    "t": "かんこく",
+    "r": "Kankoku",
+    "es": "Corea"
+   }
+  ],
+  "bTrabajos": [
+   {
+    "t": "エンジニア",
+    "r": "enjinia",
+    "es": "profesional de ingeniería"
+   },
+   {
+    "t": "がくせい",
+    "r": "gakusei",
+    "es": "estudiante"
+   },
+   {
+    "t": "せんせい",
+    "r": "sensei",
+    "es": "docente"
+   },
+   {
+    "t": "かいしゃいん",
+    "r": "kaishain",
+    "es": "empleo en una empresa"
+   },
+   {
+    "t": "いしゃ",
+    "r": "isha",
+    "es": "profesional de medicina"
+   },
+   {
+    "t": "かんごし",
+    "r": "kangoshi",
+    "es": "profesional de enfermería"
+   },
+   {
+    "t": "デザイナー",
+    "r": "dezainā",
+    "es": "profesional de diseño"
+   },
+   {
+    "t": "うんてんしゅ",
+    "r": "untenshu",
+    "es": "conductor"
+   },
+   {
+    "t": "りょうりにん",
+    "r": "ryōrinin",
+    "es": "profesional de cocina"
+   }
+  ],
+  "bCosas": [
+   {
+    "t": "かぎ",
+    "r": "kagi",
+    "es": "la llave"
+   },
+   {
+    "t": "かさ",
+    "r": "kasa",
+    "es": "el paraguas"
+   },
+   {
+    "t": "さいふ",
+    "r": "saifu",
+    "es": "la cartera"
+   },
+   {
+    "t": "ほん",
+    "r": "hon",
+    "es": "el libro"
+   },
+   {
+    "t": "くるま",
+    "r": "kuruma",
+    "es": "el carro"
+   },
+   {
+    "t": "パスポート",
+    "r": "pasupōto",
+    "es": "el pasaporte"
+   },
+   {
+    "t": "きっぷ",
+    "r": "kippu",
+    "es": "el boleto"
+   },
+   {
+    "t": "でんわ",
+    "r": "denwa",
+    "es": "el teléfono"
+   },
+   {
+    "t": "かばん",
+    "r": "kaban",
+    "es": "el bolso"
+   },
+   {
+    "t": "とけい",
+    "r": "tokei",
+    "es": "el reloj"
+   },
+   {
+    "t": "カメラ",
+    "r": "kamera",
+    "es": "la cámara"
+   },
+   {
+    "t": "ぼうし",
+    "r": "bōshi",
+    "es": "el sombrero"
+   },
+   {
+    "t": "くつ",
+    "r": "kutsu",
+    "es": "los zapatos"
+   },
+   {
+    "t": "ちず",
+    "r": "chizu",
+    "es": "el mapa"
+   }
+  ],
+  "bComida": [
+   {
+    "t": "みず",
+    "r": "mizu",
+    "es": "agua"
+   },
+   {
+    "t": "コーヒー",
+    "r": "kōhī",
+    "es": "café"
+   },
+   {
+    "t": "おちゃ",
+    "r": "ocha",
+    "es": "té"
+   },
+   {
+    "t": "ビール",
+    "r": "bīru",
+    "es": "cerveza"
+   },
+   {
+    "t": "ジュース",
+    "r": "jūsu",
+    "es": "jugo"
+   },
+   {
+    "t": "ラーメン",
+    "r": "rāmen",
+    "es": "ramen"
+   },
+   {
+    "t": "すし",
+    "r": "sushi",
+    "es": "sushi"
+   },
+   {
+    "t": "カレー",
+    "r": "karē",
+    "es": "curry"
+   },
+   {
+    "t": "うどん",
+    "r": "udon",
+    "es": "udon"
+   },
+   {
+    "t": "パン",
+    "r": "pan",
+    "es": "pan"
+   },
+   {
+    "t": "おにぎり",
+    "r": "onigiri",
+    "es": "onigiri"
+   },
+   {
+    "t": "りんご",
+    "r": "ringo",
+    "es": "manzana"
+   },
+   {
+    "t": "たまご",
+    "r": "tamago",
+    "es": "huevo"
+   },
+   {
+    "t": "アイス",
+    "r": "aisu",
+    "es": "helado"
+   }
+  ],
+  "bLugares": [
+   {
+    "t": "えき",
+    "r": "eki",
+    "es": "la estación"
+   },
+   {
+    "t": "トイレ",
+    "r": "toire",
+    "es": "el baño"
+   },
+   {
+    "t": "ホテル",
+    "r": "hoteru",
+    "es": "el hotel"
+   },
+   {
+    "t": "コンビニ",
+    "r": "konbini",
+    "es": "la tienda de 24 horas"
+   },
+   {
+    "t": "ぎんこう",
+    "r": "ginkō",
+    "es": "el banco"
+   },
+   {
+    "t": "びょういん",
+    "r": "byōin",
+    "es": "el hospital"
+   },
+   {
+    "t": "くうこう",
+    "r": "kūkō",
+    "es": "el aeropuerto"
+   },
+   {
+    "t": "レストラン",
+    "r": "resutoran",
+    "es": "el restaurante"
+   },
+   {
+    "t": "バスてい",
+    "r": "basutei",
+    "es": "la parada de bus"
+   },
+   {
+    "t": "ちかてつ",
+    "r": "chikatetsu",
+    "es": "el metro"
+   },
+   {
+    "t": "こうえん",
+    "r": "kōen",
+    "es": "el parque"
+   },
+   {
+    "t": "おてら",
+    "r": "otera",
+    "es": "el templo"
+   },
+   {
+    "t": "エレベーター",
+    "r": "erebētā",
+    "es": "el ascensor"
+   },
+   {
+    "t": "でぐち",
+    "r": "deguchi",
+    "es": "la salida"
+   }
+  ],
+  "bDir": [
+   {
+    "t": "みぎ",
+    "r": "migi",
+    "es": "a la derecha"
+   },
+   {
+    "t": "ひだり",
+    "r": "hidari",
+    "es": "a la izquierda"
+   },
+   {
+    "t": "まっすぐ",
+    "r": "massugu",
+    "es": "todo recto"
+   },
+   {
+    "t": "あそこ",
+    "r": "asoko",
+    "es": "allá"
+   },
+   {
+    "t": "ここ",
+    "r": "koko",
+    "es": "aquí"
+   },
+   {
+    "t": "となり",
+    "r": "tonari",
+    "es": "al lado"
+   },
+   {
+    "t": "にかい",
+    "r": "nikai",
+    "es": "en el segundo piso"
+   }
+  ],
+  "bNumeros": [
+   {
+    "t": "いち",
+    "r": "ichi",
+    "es": "1"
+   },
+   {
+    "t": "に",
+    "r": "ni",
+    "es": "2"
+   },
+   {
+    "t": "さん",
+    "r": "san",
+    "es": "3"
+   },
+   {
+    "t": "よん",
+    "r": "yon",
+    "es": "4"
+   },
+   {
+    "t": "ご",
+    "r": "go",
+    "es": "5"
+   },
+   {
+    "t": "ろく",
+    "r": "roku",
+    "es": "6"
+   },
+   {
+    "t": "なな",
+    "r": "nana",
+    "es": "7"
+   },
+   {
+    "t": "はち",
+    "r": "hachi",
+    "es": "8"
+   },
+   {
+    "t": "きゅう",
+    "r": "kyū",
+    "es": "9"
+   },
+   {
+    "t": "じゅう",
+    "r": "jū",
+    "es": "10"
+   },
+   {
+    "t": "じゅういち",
+    "r": "jūichi",
+    "es": "11"
+   },
+   {
+    "t": "じゅうに",
+    "r": "jūni",
+    "es": "12"
+   },
+   {
+    "t": "じゅうさん",
+    "r": "jūsan",
+    "es": "13"
+   },
+   {
+    "t": "じゅうよん",
+    "r": "jūyon",
+    "es": "14"
+   },
+   {
+    "t": "じゅうご",
+    "r": "jūgo",
+    "es": "15"
+   },
+   {
+    "t": "じゅうろく",
+    "r": "jūroku",
+    "es": "16"
+   },
+   {
+    "t": "じゅうなな",
+    "r": "jūnana",
+    "es": "17"
+   },
+   {
+    "t": "じゅうはち",
+    "r": "jūhachi",
+    "es": "18"
+   },
+   {
+    "t": "じゅうきゅう",
+    "r": "jūkyū",
+    "es": "19"
+   },
+   {
+    "t": "にじゅう",
+    "r": "nijū",
+    "es": "20"
+   },
+   {
+    "t": "にじゅうご",
+    "r": "nijūgo",
+    "es": "25"
+   },
+   {
+    "t": "さんじゅう",
+    "r": "sanjū",
+    "es": "30"
+   },
+   {
+    "t": "よんじゅう",
+    "r": "yonjū",
+    "es": "40"
+   },
+   {
+    "t": "ごじゅう",
+    "r": "gojū",
+    "es": "50"
+   },
+   {
+    "t": "ろくじゅう",
+    "r": "rokujū",
+    "es": "60"
+   },
+   {
+    "t": "ななじゅう",
+    "r": "nanajū",
+    "es": "70"
+   },
+   {
+    "t": "はちじゅう",
+    "r": "hachijū",
+    "es": "80"
+   },
+   {
+    "t": "きゅうじゅう",
+    "r": "kyūjū",
+    "es": "90"
+   },
+   {
+    "t": "きゅうじゅうきゅう",
+    "r": "kyūjūkyū",
+    "es": "99"
+   }
+  ],
+  "bEdades": [
+   {
+    "t": "じゅうはっさい",
+    "r": "jūhassai",
+    "es": "18 años"
+   },
+   {
+    "t": "じゅうきゅうさい",
+    "r": "jūkyūsai",
+    "es": "19 años"
+   },
+   {
+    "t": "はたち",
+    "r": "hatachi",
+    "es": "20 años"
+   },
+   {
+    "t": "にじゅういっさい",
+    "r": "nijūissai",
+    "es": "21 años"
+   },
+   {
+    "t": "にじゅうにさい",
+    "r": "nijūnisai",
+    "es": "22 años"
+   },
+   {
+    "t": "にじゅうよんさい",
+    "r": "nijūyonsai",
+    "es": "24 años"
+   },
+   {
+    "t": "にじゅうごさい",
+    "r": "nijūgosai",
+    "es": "25 años"
+   },
+   {
+    "t": "にじゅうななさい",
+    "r": "nijūnanasai",
+    "es": "27 años"
+   },
+   {
+    "t": "にじゅうはっさい",
+    "r": "nijūhassai",
+    "es": "28 años"
+   },
+   {
+    "t": "さんじゅっさい",
+    "r": "sanjussai",
+    "es": "30 años"
+   },
+   {
+    "t": "さんじゅうにさい",
+    "r": "sanjūnisai",
+    "es": "32 años"
+   },
+   {
+    "t": "さんじゅうさんさい",
+    "r": "sanjūsansai",
+    "es": "33 años"
+   },
+   {
+    "t": "さんじゅうごさい",
+    "r": "sanjūgosai",
+    "es": "35 años"
+   },
+   {
+    "t": "さんじゅうろくさい",
+    "r": "sanjūrokusai",
+    "es": "36 años"
+   },
+   {
+    "t": "さんじゅうはっさい",
+    "r": "sanjūhassai",
+    "es": "38 años"
+   },
+   {
+    "t": "よんじゅっさい",
+    "r": "yonjussai",
+    "es": "40 años"
+   },
+   {
+    "t": "よんじゅうにさい",
+    "r": "yonjūnisai",
+    "es": "42 años"
+   },
+   {
+    "t": "よんじゅうごさい",
+    "r": "yonjūgosai",
+    "es": "45 años"
+   },
+   {
+    "t": "よんじゅうはっさい",
+    "r": "yonjūhassai",
+    "es": "48 años"
+   },
+   {
+    "t": "ごじゅっさい",
+    "r": "gojussai",
+    "es": "50 años"
+   },
+   {
+    "t": "ごじゅうごさい",
+    "r": "gojūgosai",
+    "es": "55 años"
+   },
+   {
+    "t": "ろくじゅっさい",
+    "r": "rokujussai",
+    "es": "60 años"
+   },
+   {
+    "t": "ろくじゅうごさい",
+    "r": "rokujūgosai",
+    "es": "65 años"
+   },
+   {
+    "t": "ななじゅっさい",
+    "r": "nanajussai",
+    "es": "70 años"
+   }
+  ],
+  "bHoras": [
+   {
+    "t": "いちじ",
+    "r": "ichi-ji",
+    "es": "la 1"
+   },
+   {
+    "t": "いちじはん",
+    "r": "ichi-ji han",
+    "es": "la 1 y media"
+   },
+   {
+    "t": "にじ",
+    "r": "ni-ji",
+    "es": "las 2"
+   },
+   {
+    "t": "にじはん",
+    "r": "ni-ji han",
+    "es": "las 2 y media"
+   },
+   {
+    "t": "さんじ",
+    "r": "san-ji",
+    "es": "las 3"
+   },
+   {
+    "t": "さんじはん",
+    "r": "san-ji han",
+    "es": "las 3 y media"
+   },
+   {
+    "t": "よじ",
+    "r": "yo-ji",
+    "es": "las 4"
+   },
+   {
+    "t": "よじはん",
+    "r": "yo-ji han",
+    "es": "las 4 y media"
+   },
+   {
+    "t": "ごじ",
+    "r": "go-ji",
+    "es": "las 5"
+   },
+   {
+    "t": "ごじはん",
+    "r": "go-ji han",
+    "es": "las 5 y media"
+   },
+   {
+    "t": "ろくじ",
+    "r": "roku-ji",
+    "es": "las 6"
+   },
+   {
+    "t": "ろくじはん",
+    "r": "roku-ji han",
+    "es": "las 6 y media"
+   },
+   {
+    "t": "しちじ",
+    "r": "shichi-ji",
+    "es": "las 7"
+   },
+   {
+    "t": "しちじはん",
+    "r": "shichi-ji han",
+    "es": "las 7 y media"
+   },
+   {
+    "t": "はちじ",
+    "r": "hachi-ji",
+    "es": "las 8"
+   },
+   {
+    "t": "はちじはん",
+    "r": "hachi-ji han",
+    "es": "las 8 y media"
+   },
+   {
+    "t": "くじ",
+    "r": "ku-ji",
+    "es": "las 9"
+   },
+   {
+    "t": "くじはん",
+    "r": "ku-ji han",
+    "es": "las 9 y media"
+   },
+   {
+    "t": "じゅうじ",
+    "r": "jū-ji",
+    "es": "las 10"
+   },
+   {
+    "t": "じゅうじはん",
+    "r": "jū-ji han",
+    "es": "las 10 y media"
+   },
+   {
+    "t": "じゅういちじ",
+    "r": "jūichi-ji",
+    "es": "las 11"
+   },
+   {
+    "t": "じゅういちじはん",
+    "r": "jūichi-ji han",
+    "es": "las 11 y media"
+   },
+   {
+    "t": "じゅうにじ",
+    "r": "jūni-ji",
+    "es": "las 12"
+   },
+   {
+    "t": "じゅうにじはん",
+    "r": "jūni-ji han",
+    "es": "las 12 y media"
+   }
+  ],
+  "bPrecios": [
+   {
+    "t": "ごじゅうえん",
+    "r": "gojū-en",
+    "es": "50 yenes"
+   },
+   {
+    "t": "ひゃくえん",
+    "r": "hyaku-en",
+    "es": "100 yenes"
+   },
+   {
+    "t": "ひゃくごじゅうえん",
+    "r": "hyakugojū-en",
+    "es": "150 yenes"
+   },
+   {
+    "t": "にひゃくえん",
+    "r": "nihyaku-en",
+    "es": "200 yenes"
+   },
+   {
+    "t": "にひゃくごじゅうえん",
+    "r": "nihyakugojū-en",
+    "es": "250 yenes"
+   },
+   {
+    "t": "さんびゃくえん",
+    "r": "sanbyaku-en",
+    "es": "300 yenes"
+   },
+   {
+    "t": "よんひゃくえん",
+    "r": "yonhyaku-en",
+    "es": "400 yenes"
+   },
+   {
+    "t": "ごひゃくえん",
+    "r": "gohyaku-en",
+    "es": "500 yenes"
+   },
+   {
+    "t": "ろっぴゃくえん",
+    "r": "roppyaku-en",
+    "es": "600 yenes"
+   },
+   {
+    "t": "ななひゃくえん",
+    "r": "nanahyaku-en",
+    "es": "700 yenes"
+   },
+   {
+    "t": "はっぴゃくえん",
+    "r": "happyaku-en",
+    "es": "800 yenes"
+   },
+   {
+    "t": "きゅうひゃくえん",
+    "r": "kyūhyaku-en",
+    "es": "900 yenes"
+   },
+   {
+    "t": "せんえん",
+    "r": "sen-en",
+    "es": "1000 yenes"
+   },
+   {
+    "t": "せんにひゃくえん",
+    "r": "sennihyaku-en",
+    "es": "1200 yenes"
+   },
+   {
+    "t": "せんごひゃくえん",
+    "r": "sengohyaku-en",
+    "es": "1500 yenes"
+   },
+   {
+    "t": "にせんえん",
+    "r": "nisen-en",
+    "es": "2000 yenes"
+   },
+   {
+    "t": "さんぜんえん",
+    "r": "sanzen-en",
+    "es": "3000 yenes"
+   },
+   {
+    "t": "ごせんえん",
+    "r": "gosen-en",
+    "es": "5000 yenes"
+   },
+   {
+    "t": "はっせんえん",
+    "r": "hassen-en",
+    "es": "8000 yenes"
+   },
+   {
+    "t": "いちまんえん",
+    "r": "ichiman-en",
+    "es": "10000 yenes"
+   }
+  ],
+  "bPersonas": [
+   {
+    "t": "ひとり",
+    "r": "hitori",
+    "es": "una persona"
+   },
+   {
+    "t": "ふたり",
+    "r": "futari",
+    "es": "dos personas"
+   },
+   {
+    "t": "さんにん",
+    "r": "sannin",
+    "es": "tres personas"
+   },
+   {
+    "t": "よにん",
+    "r": "yonin",
+    "es": "cuatro personas"
+   },
+   {
+    "t": "ごにん",
+    "r": "gonin",
+    "es": "cinco personas"
+   }
+  ],
+  "bGustos": [
+   {
+    "t": "まんが",
+    "r": "manga",
+    "es": "el manga"
+   },
+   {
+    "t": "おんがく",
+    "r": "ongaku",
+    "es": "la música"
+   },
+   {
+    "t": "すし",
+    "r": "sushi",
+    "es": "el sushi"
+   },
+   {
+    "t": "コーヒー",
+    "r": "kōhī",
+    "es": "el café"
+   },
+   {
+    "t": "えいが",
+    "r": "eiga",
+    "es": "el cine"
+   },
+   {
+    "t": "いぬ",
+    "r": "inu",
+    "es": "los perros"
+   },
+   {
+    "t": "ねこ",
+    "r": "neko",
+    "es": "los gatos"
+   },
+   {
+    "t": "にほん",
+    "r": "Nihon",
+    "es": "Japón"
+   },
+   {
+    "t": "ラーメン",
+    "r": "rāmen",
+    "es": "el ramen"
+   },
+   {
+    "t": "アニメ",
+    "r": "anime",
+    "es": "el anime"
+   },
+   {
+    "t": "ゲーム",
+    "r": "gēmu",
+    "es": "los videojuegos"
+   },
+   {
+    "t": "サッカー",
+    "r": "sakkā",
+    "es": "el fútbol"
+   },
+   {
+    "t": "やきゅう",
+    "r": "yakyū",
+    "es": "el béisbol"
+   },
+   {
+    "t": "うみ",
+    "r": "umi",
+    "es": "el mar"
+   }
+  ]
+ },
+ "classes": [
+  {
+   "id": "hola",
+   "title": "Hola y adiós",
+   "intro": "Saludar a cualquier hora y despedirte.",
+   "teach": [
+    {
+     "t": "おはよう ございます。",
+     "r": "Ohayō gozaimasu.",
+     "es": "Buenos días.",
+     "also": [
+      "おはよう"
+     ]
+    },
+    {
+     "t": "こんにちは。",
+     "r": "Konnichiwa.",
+     "es": "Hola, buenas tardes."
+    },
+    {
+     "t": "こんばんは。",
+     "r": "Konbanwa.",
+     "es": "Buenas noches, al llegar."
+    },
+    {
+     "t": "おやすみなさい。",
+     "r": "Oyasuminasai.",
+     "es": "Buenas noches, al irse a dormir.",
+     "also": [
+      "おやすみ"
+     ]
+    },
+    {
+     "t": "じゃあ、また。",
+     "r": "Jā, mata.",
+     "es": "Nos vemos.",
+     "also": [
+      "また ね",
+      "また あした",
+      "バイバイ"
+     ]
+    }
+   ],
+   "turns": [
+    {
+     "say": [
+      {
+       "t": "おはよう ございます。",
+       "r": "Ohayō gozaimasu.",
+       "es": "Buenos días."
+      }
+     ],
+     "answers": [
+      {
+       "t": "おはよう ございます。",
+       "r": "Ohayō gozaimasu.",
+       "es": "Buenos días.",
+       "also": [
+        "おはよう"
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "こんにちは。",
+       "r": "Konnichiwa.",
+       "es": "Hola, buenas tardes."
+      }
+     ],
+     "answers": [
+      {
+       "t": "こんにちは。",
+       "r": "Konnichiwa.",
+       "es": "Hola, buenas tardes."
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "こんばんは。",
+       "r": "Konbanwa.",
+       "es": "Buenas noches, al llegar."
+      }
+     ],
+     "answers": [
+      {
+       "t": "こんばんは。",
+       "r": "Konbanwa.",
+       "es": "Buenas noches, al llegar."
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "おやすみなさい。",
+       "r": "Oyasuminasai.",
+       "es": "Buenas noches, me voy a dormir."
+      }
+     ],
+     "answers": [
+      {
+       "t": "おやすみなさい。",
+       "r": "Oyasuminasai.",
+       "es": "Buenas noches, al irse a dormir.",
+       "also": [
+        "おやすみ"
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "じゃあ、また。",
+       "r": "Jā, mata.",
+       "es": "Nos vemos."
+      },
+      {
+       "t": "じゃあ、また あした。",
+       "r": "Jā, mata ashita.",
+       "es": "Hasta mañana."
+      },
+      {
+       "t": "また ね！",
+       "r": "Mata ne!",
+       "es": "¡Hasta luego!"
+      }
+     ],
+     "answers": [
+      {
+       "t": "じゃあ、また。",
+       "r": "Jā, mata.",
+       "es": "Nos vemos.",
+       "also": [
+        "また ね",
+        "また あした",
+        "バイバイ"
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Son las 7 de la mañana. Te cruzas con Rei.",
+      "Bajas a desayunar en el hotel. Saluda.",
+      "Entras a clase a las 8. Saluda.",
+      "Es temprano y ves a tu vecino.",
+      "Llegas al trabajo por la mañana."
+     ],
+     "answers": [
+      {
+       "t": "おはよう ございます。",
+       "r": "Ohayō gozaimasu.",
+       "es": "Buenos días.",
+       "also": [
+        "おはよう"
+       ],
+       "reply": [
+        {
+         "t": "おはよう ございます！",
+         "r": "Ohayō gozaimasu!",
+         "es": "¡Buenos días!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Son las 2 de la tarde. Saluda a Rei.",
+      "Entras a una tienda después de comer.",
+      "Ves a un amigo al mediodía.",
+      "Paseas por el parque de tarde y alguien te mira.",
+      "Es mediodía y llegas a casa de Hana."
+     ],
+     "answers": [
+      {
+       "t": "こんにちは。",
+       "r": "Konnichiwa.",
+       "es": "Hola, buenas tardes.",
+       "reply": [
+        {
+         "t": "こんにちは！",
+         "r": "Konnichiwa!",
+         "es": "¡Hola!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Son las 8 de la noche. Saluda a Rei.",
+      "Llegas a un restaurante a cenar.",
+      "Entras al hotel de noche. Saluda en recepción.",
+      "Te encuentras a Ken en la calle, ya oscuro."
+     ],
+     "answers": [
+      {
+       "t": "こんばんは。",
+       "r": "Konbanwa.",
+       "es": "Buenas noches, al llegar.",
+       "reply": [
+        {
+         "t": "こんばんは！",
+         "r": "Konbanwa!",
+         "es": "¡Buenas noches!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Es tarde y te vas a dormir.",
+      "Rei se va a la cama. Despídete.",
+      "Terminas una llamada a medianoche.",
+      "Apagas la luz. ¿Qué dices?"
+     ],
+     "answers": [
+      {
+       "t": "おやすみなさい。",
+       "r": "Oyasuminasai.",
+       "es": "Buenas noches, al irse a dormir.",
+       "also": [
+        "おやすみ"
+       ],
+       "reply": [
+        {
+         "t": "おやすみなさい。",
+         "r": "Oyasuminasai.",
+         "es": "Que descanses."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Te vas y verás a Rei pronto.",
+      "Termina la clase. Despídete.",
+      "Tu amigo se baja del tren.",
+      "Sales del café. Despídete de Hana."
+     ],
+     "answers": [
+      {
+       "t": "じゃあ、また。",
+       "r": "Jā, mata.",
+       "es": "Nos vemos.",
+       "also": [
+        "また ね",
+        "また あした",
+        "バイバイ"
+       ],
+       "reply": [
+        {
+         "t": "じゃあ、また！",
+         "r": "Jā, mata!",
+         "es": "¡Nos vemos!"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "talks": [
+    {
+     "id": "dia",
+     "title": "Un día entero",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "おはよう ございます。",
+         "r": "Ohayō gozaimasu.",
+         "es": "Buenos días."
+        }
+       ],
+       "answers": [
+        {
+         "t": "おはよう ございます。",
+         "r": "Ohayō gozaimasu.",
+         "es": "Buenos días.",
+         "also": [
+          "おはよう"
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "say": [
+        {
+         "t": "こんにちは。",
+         "r": "Konnichiwa.",
+         "es": "Hola, buenas tardes."
+        }
+       ],
+       "answers": [
+        {
+         "t": "こんにちは。",
+         "r": "Konnichiwa.",
+         "es": "Hola, buenas tardes.",
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "say": [
+        {
+         "t": "こんばんは。",
+         "r": "Konbanwa.",
+         "es": "Buenas noches, al llegar."
+        }
+       ],
+       "answers": [
+        {
+         "t": "こんばんは。",
+         "r": "Konbanwa.",
+         "es": "Buenas noches, al llegar.",
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "say": [
+        {
+         "t": "おやすみなさい。",
+         "r": "Oyasuminasai.",
+         "es": "Buenas noches, me voy a dormir."
+        }
+       ],
+       "answers": [
+        {
+         "t": "おやすみなさい。",
+         "r": "Oyasuminasai.",
+         "es": "Buenas noches, al irse a dormir.",
+         "also": [
+          "おやすみ"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "gracias",
+   "title": "Gracias, perdón, sí y no",
+   "intro": "Lo que más vas a usar en Japón.",
+   "teach": [
+    {
+     "t": "ありがとう ございます。",
+     "r": "Arigatō gozaimasu.",
+     "es": "Muchas gracias.",
+     "also": [
+      "ありがとう",
+      "どうも ありがとう ございます"
+     ]
+    },
+    {
+     "t": "すみません。",
+     "r": "Sumimasen.",
+     "es": "Perdón, disculpe.",
+     "also": [
+      "ごめんなさい"
+     ]
+    },
+    {
+     "t": "どういたしまして。",
+     "r": "Dō itashimashite.",
+     "es": "De nada.",
+     "also": [
+      "いいえ",
+      "いえいえ"
+     ]
+    },
+    {
+     "t": "だいじょうぶ です。",
+     "r": "Daijōbu desu.",
+     "es": "Estoy bien, no pasa nada.",
+     "also": [
+      "はい、だいじょうぶ です",
+      "だいじょうぶ"
+     ]
+    },
+    {
+     "t": "はい、おねがいします。",
+     "r": "Hai, onegaishimasu.",
+     "es": "Sí, por favor.",
+     "also": [
+      "おねがいします"
+     ]
+    },
+    {
+     "t": "いいえ、だいじょうぶ です。",
+     "r": "Iie, daijōbu desu.",
+     "es": "No, así estoy bien.",
+     "also": [
+      "だいじょうぶ です",
+      "けっこう です",
+      "いいえ、けっこう です"
+     ]
+    },
+    {
+     "t": "わかりません。",
+     "r": "Wakarimasen.",
+     "es": "No sé, no entiendo.",
+     "also": [
+      "すみません、わかりません"
+     ]
+    }
+   ],
+   "turns": [
+    {
+     "say": [
+      {
+       "t": "{}、どうぞ。",
+       "r": "{}, dōzo.",
+       "es": "Toma: {}."
+      },
+      {
+       "t": "はい、{} です。どうぞ。",
+       "r": "Hai, {} desu. Dōzo.",
+       "es": "Aquí tienes: {}."
+      }
+     ],
+     "pool": "bComida",
+     "answers": [
+      {
+       "t": "ありがとう ございます。",
+       "r": "Arigatō gozaimasu.",
+       "es": "Muchas gracias.",
+       "also": [
+        "ありがとう",
+        "どうも ありがとう ございます"
+       ],
+       "reply": [
+        {
+         "t": "どういたしまして。",
+         "r": "Dō itashimashite.",
+         "es": "De nada."
+        },
+        {
+         "t": "いえいえ。",
+         "r": "Ie ie.",
+         "es": "No es nada."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "{} は いかが です か。",
+       "r": "{} wa ikaga desu ka.",
+       "es": "¿Te apetece {}?"
+      }
+     ],
+     "pool": "bComida",
+     "answers": [
+      {
+       "t": "はい、おねがいします。",
+       "r": "Hai, onegaishimasu.",
+       "es": "Sí, por favor.",
+       "also": [
+        "おねがいします"
+       ],
+       "reply": [
+        {
+         "t": "はい、どうぞ。",
+         "r": "Hai, dōzo.",
+         "es": "Sí, aquí tienes."
+        }
+       ]
+      },
+      {
+       "t": "いいえ、だいじょうぶ です。",
+       "r": "Iie, daijōbu desu.",
+       "es": "No, así estoy bien.",
+       "also": [
+        "だいじょうぶ です",
+        "けっこう です",
+        "いいえ、けっこう です"
+       ],
+       "reply": [
+        {
+         "t": "わかりました。",
+         "r": "Wakarimashita.",
+         "es": "De acuerdo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "ありがとう ございます。",
+       "r": "Arigatō gozaimasu.",
+       "es": "Muchas gracias."
+      },
+      {
+       "t": "ありがとう！",
+       "r": "Arigatō!",
+       "es": "¡Gracias!"
+      },
+      {
+       "t": "どうも ありがとう。",
+       "r": "Dōmo arigatō.",
+       "es": "Muchas gracias."
+      }
+     ],
+     "answers": [
+      {
+       "t": "どういたしまして。",
+       "r": "Dō itashimashite.",
+       "es": "De nada.",
+       "also": [
+        "いいえ",
+        "いえいえ"
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Rei te pisa sin querer.",
+      "Rei llega tarde.",
+      "Rei tira tu café."
+     ],
+     "say": [
+      {
+       "t": "すみません！",
+       "r": "Sumimasen!",
+       "es": "¡Perdón!"
+      },
+      {
+       "t": "ごめんなさい！",
+       "r": "Gomennasai!",
+       "es": "¡Lo siento!"
+      }
+     ],
+     "answers": [
+      {
+       "t": "だいじょうぶ です。",
+       "r": "Daijōbu desu.",
+       "es": "Estoy bien, no pasa nada.",
+       "also": [
+        "はい、だいじょうぶ です",
+        "だいじょうぶ"
+       ],
+       "reply": [
+        {
+         "t": "よかった！",
+         "r": "Yokatta!",
+         "es": "¡Menos mal!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Te tropiezas en la escalera.",
+      "Rei te ve cara de cansancio.",
+      "Se te cae todo al suelo."
+     ],
+     "say": [
+      {
+       "t": "だいじょうぶ です か。",
+       "r": "Daijōbu desu ka.",
+       "es": "¿Estás bien?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "だいじょうぶ です。",
+       "r": "Daijōbu desu.",
+       "es": "Estoy bien, no pasa nada.",
+       "also": [
+        "はい、だいじょうぶ です",
+        "だいじょうぶ"
+       ],
+       "reply": [
+        {
+         "t": "よかった！",
+         "r": "Yokatta!",
+         "es": "¡Menos mal!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Chocas con alguien en el tren.",
+      "Llegas tarde. Discúlpate.",
+      "Pisas a Rei sin querer.",
+      "Te equivocas de asiento."
+     ],
+     "answers": [
+      {
+       "t": "すみません。",
+       "r": "Sumimasen.",
+       "es": "Perdón, disculpe.",
+       "also": [
+        "ごめんなさい"
+       ],
+       "reply": [
+        {
+         "t": "いいえ、だいじょうぶ です。",
+         "r": "Iie, daijōbu desu.",
+         "es": "No, no pasa nada."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Quieres llamar al camarero.",
+      "Quieres pedir ayuda a alguien en la calle.",
+      "Necesitas pasar entre la gente.",
+      "Entras a una tienda y no ves a nadie."
+     ],
+     "answers": [
+      {
+       "t": "すみません。",
+       "r": "Sumimasen.",
+       "es": "Perdón, disculpe.",
+       "also": [
+        "ごめんなさい"
+       ],
+       "reply": [
+        {
+         "t": "はい！",
+         "r": "Hai!",
+         "es": "¡Sí, dígame!"
+        },
+        {
+         "t": "はい、どうぞ。",
+         "r": "Hai, dōzo.",
+         "es": "Sí, adelante."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Te abren la puerta.",
+      "Rei te presta su paraguas.",
+      "Te traen la comida.",
+      "Alguien recoge tu cartera y te la da.",
+      "Te dicen cómo llegar."
+     ],
+     "answers": [
+      {
+       "t": "ありがとう ございます。",
+       "r": "Arigatō gozaimasu.",
+       "es": "Muchas gracias.",
+       "also": [
+        "ありがとう",
+        "どうも ありがとう ございます"
+       ],
+       "reply": [
+        {
+         "t": "どういたしまして。",
+         "r": "Dō itashimashite.",
+         "es": "De nada."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "わかります か。",
+       "r": "Wakarimasu ka.",
+       "es": "¿Entiendes?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "はい、わかります。",
+       "r": "Hai, wakarimasu.",
+       "es": "Sí, entiendo.",
+       "also": [
+        "はい",
+        "わかります"
+       ],
+       "reply": [
+        {
+         "t": "いい です ね！",
+         "r": "Ii desu ne!",
+         "es": "¡Muy bien!"
+        }
+       ]
+      },
+      {
+       "t": "わかりません。",
+       "r": "Wakarimasen.",
+       "es": "No sé, no entiendo.",
+       "also": [
+        "すみません、わかりません"
+       ],
+       "reply": [
+        {
+         "t": "だいじょうぶ です よ。",
+         "r": "Daijōbu desu yo.",
+         "es": "No pasa nada."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "talks": [
+    {
+     "id": "cafe-rei",
+     "title": "Rei te invita",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "{} は いかが です か。",
+         "r": "{} wa ikaga desu ka.",
+         "es": "¿Te apetece {}?"
+        }
+       ],
+       "pool": "bComida",
+       "answers": [
+        {
+         "t": "はい、おねがいします。",
+         "r": "Hai, onegaishimasu.",
+         "es": "Sí, por favor.",
+         "also": [
+          "おねがいします"
+         ],
+         "reply": [
+          {
+           "t": "はい、どうぞ。",
+           "r": "Hai, dōzo.",
+           "es": "Sí, aquí tienes."
+          }
+         ],
+         "go": "t1"
+        },
+        {
+         "t": "いいえ、だいじょうぶ です。",
+         "r": "Iie, daijōbu desu.",
+         "es": "No, así estoy bien.",
+         "also": [
+          "だいじょうぶ です",
+          "けっこう です",
+          "いいえ、けっこう です"
+         ],
+         "reply": [
+          {
+           "t": "わかりました。",
+           "r": "Wakarimashita.",
+           "es": "De acuerdo."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "say": [
+        {
+         "t": "{}、どうぞ。",
+         "r": "{}, dōzo.",
+         "es": "Toma: {}."
+        },
+        {
+         "t": "はい、{} です。どうぞ。",
+         "r": "Hai, {} desu. Dōzo.",
+         "es": "Aquí tienes: {}."
+        }
+       ],
+       "pool": "bComida",
+       "answers": [
+        {
+         "t": "ありがとう ございます。",
+         "r": "Arigatō gozaimasu.",
+         "es": "Muchas gracias.",
+         "also": [
+          "ありがとう",
+          "どうも ありがとう ございます"
+         ],
+         "reply": [
+          {
+           "t": "どういたしまして。",
+           "r": "Dō itashimashite.",
+           "es": "De nada."
+          },
+          {
+           "t": "いえいえ。",
+           "r": "Ie ie.",
+           "es": "No es nada."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "scenes": [
+        "Rei te pisa sin querer.",
+        "Rei llega tarde.",
+        "Rei tira tu café."
+       ],
+       "say": [
+        {
+         "t": "すみません！",
+         "r": "Sumimasen!",
+         "es": "¡Perdón!"
+        },
+        {
+         "t": "ごめんなさい！",
+         "r": "Gomennasai!",
+         "es": "¡Lo siento!"
+        }
+       ],
+       "answers": [
+        {
+         "t": "だいじょうぶ です。",
+         "r": "Daijōbu desu.",
+         "es": "Estoy bien, no pasa nada.",
+         "also": [
+          "はい、だいじょうぶ です",
+          "だいじょうぶ"
+         ],
+         "reply": [
+          {
+           "t": "よかった！",
+           "r": "Yokatta!",
+           "es": "¡Menos mal!"
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "say": [
+        {
+         "t": "ありがとう ございます。",
+         "r": "Arigatō gozaimasu.",
+         "es": "Muchas gracias."
+        },
+        {
+         "t": "ありがとう！",
+         "r": "Arigatō!",
+         "es": "¡Gracias!"
+        },
+        {
+         "t": "どうも ありがとう。",
+         "r": "Dōmo arigatō.",
+         "es": "Muchas gracias."
+        }
+       ],
+       "answers": [
+        {
+         "t": "どういたしまして。",
+         "r": "Dō itashimashite.",
+         "es": "De nada.",
+         "also": [
+          "いいえ",
+          "いえいえ"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "nombre",
+   "title": "Soy…",
+   "intro": "Decir tu nombre y conocer a alguien.",
+   "teach": [
+    {
+     "t": "はじめまして。",
+     "r": "Hajimemashite.",
+     "es": "Mucho gusto."
+    },
+    {
+     "t": "わたし は レイ です。",
+     "r": "Watashi wa Rei desu.",
+     "es": "Yo soy Rei."
+    },
+    {
+     "t": "よろしく おねがいします。",
+     "r": "Yoroshiku onegaishimasu.",
+     "es": "Un gusto conocerte.",
+     "also": [
+      "よろしく",
+      "こちらこそ よろしく おねがいします"
+     ]
+    },
+    {
+     "t": "はい、そう です。",
+     "r": "Hai, sō desu.",
+     "es": "Sí, así es.",
+     "also": [
+      "はい",
+      "そう です"
+     ]
+    },
+    {
+     "t": "いいえ、ちがいます。",
+     "r": "Iie, chigaimasu.",
+     "es": "No, no es así.",
+     "also": [
+      "いいえ",
+      "ちがいます"
+     ]
+    }
+   ],
+   "turns": [
+    {
+     "say": [
+      {
+       "t": "はじめまして。レイ です。",
+       "r": "Hajimemashite. Rei desu.",
+       "es": "Mucho gusto. Soy Rei."
+      },
+      {
+       "t": "はじめまして。{} です。",
+       "r": "Hajimemashite. {} desu.",
+       "es": "Mucho gusto. Soy {}."
+      }
+     ],
+     "pool": "bNombres",
+     "answers": [
+      {
+       "t": "はじめまして。",
+       "r": "Hajimemashite.",
+       "es": "Mucho gusto.",
+       "reply": [
+        {
+         "t": "よろしく おねがいします。",
+         "r": "Yoroshiku onegaishimasu.",
+         "es": "Un gusto conocerte."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "おなまえ は？",
+       "r": "O-namae wa?",
+       "es": "¿Tu nombre?"
+      },
+      {
+       "t": "おなまえ は なん です か。",
+       "r": "O-namae wa nan desu ka.",
+       "es": "¿Cómo te llamas?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "{} です。",
+       "r": "… desu.",
+       "es": "Di tu nombre y «desu».",
+       "open": true,
+       "reply": [
+        {
+         "t": "いい なまえ です ね！",
+         "r": "Ii namae desu ne!",
+         "es": "¡Qué buen nombre!"
+        },
+        {
+         "t": "よろしく おねがいします。",
+         "r": "Yoroshiku onegaishimasu.",
+         "es": "Un gusto conocerte."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "よろしく おねがいします。",
+       "r": "Yoroshiku onegaishimasu.",
+       "es": "Un gusto conocerte."
+      }
+     ],
+     "answers": [
+      {
+       "t": "よろしく おねがいします。",
+       "r": "Yoroshiku onegaishimasu.",
+       "es": "Un gusto conocerte.",
+       "also": [
+        "よろしく",
+        "こちらこそ よろしく おねがいします"
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Te confunden con otra persona, o quizá no."
+     ],
+     "say": [
+      {
+       "t": "{} さん です か。",
+       "r": "{}-san desu ka.",
+       "es": "¿Tú eres {}?"
+      }
+     ],
+     "pool": "bNombres",
+     "answers": [
+      {
+       "t": "いいえ、ちがいます。",
+       "r": "Iie, chigaimasu.",
+       "es": "No, no es así.",
+       "also": [
+        "いいえ",
+        "ちがいます"
+       ],
+       "reply": [
+        {
+         "t": "あ、すみません！",
+         "r": "A, sumimasen!",
+         "es": "¡Ay, perdón!"
+        }
+       ]
+      },
+      {
+       "t": "はい、そう です。",
+       "r": "Hai, sō desu.",
+       "es": "Sí, así es.",
+       "also": [
+        "はい",
+        "そう です"
+       ],
+       "reply": [
+        {
+         "t": "こんにちは！",
+         "r": "Konnichiwa!",
+         "es": "¡Hola!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Preséntale a Rei a {}."
+     ],
+     "pool": "bNombres",
+     "answers": [
+      {
+       "t": "{} さん です。",
+       "r": "{}-san desu.",
+       "es": "Esta persona es {}.",
+       "also": [
+        "こちら は {} さん です"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はじめまして！",
+         "r": "Hajimemashite!",
+         "es": "¡Mucho gusto!"
+        },
+        {
+         "t": "あ、{} さん！こんにちは。",
+         "r": "A, {}-san! Konnichiwa.",
+         "es": "¡Ah, {}! Hola."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Pregúntale si es {}."
+     ],
+     "pool": "bNombres",
+     "answers": [
+      {
+       "t": "{} さん です か。",
+       "r": "{}-san desu ka.",
+       "es": "¿Usted es {}?",
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、{} です。",
+         "r": "Hai, {} desu.",
+         "es": "Sí, soy {}."
+        },
+        {
+         "t": "いいえ、レイ です。",
+         "r": "Iie, Rei desu.",
+         "es": "No, soy Rei."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Repite su nombre para no olvidarlo."
+     ],
+     "say": [
+      {
+       "t": "わたし は {} です。",
+       "r": "Watashi wa {} desu.",
+       "es": "Yo soy {}."
+      }
+     ],
+     "pool": "bNombres",
+     "answers": [
+      {
+       "t": "{} さん です ね。",
+       "r": "{}-san desu ne.",
+       "es": "Usted es {}, ¿verdad?",
+       "also": [
+        "{} さん",
+        "{} さん です か"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、そう です。",
+         "r": "Hai, sō desu.",
+         "es": "Sí, así es."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "talks": [
+    {
+     "id": "conocer",
+     "title": "La primera vez",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "はじめまして。レイ です。",
+         "r": "Hajimemashite. Rei desu.",
+         "es": "Mucho gusto. Soy Rei."
+        },
+        {
+         "t": "はじめまして。{} です。",
+         "r": "Hajimemashite. {} desu.",
+         "es": "Mucho gusto. Soy {}."
+        }
+       ],
+       "pool": "bNombres",
+       "answers": [
+        {
+         "t": "はじめまして。",
+         "r": "Hajimemashite.",
+         "es": "Mucho gusto.",
+         "reply": [
+          {
+           "t": "よろしく おねがいします。",
+           "r": "Yoroshiku onegaishimasu.",
+           "es": "Un gusto conocerte."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "say": [
+        {
+         "t": "おなまえ は？",
+         "r": "O-namae wa?",
+         "es": "¿Tu nombre?"
+        },
+        {
+         "t": "おなまえ は なん です か。",
+         "r": "O-namae wa nan desu ka.",
+         "es": "¿Cómo te llamas?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "{} です。",
+         "r": "… desu.",
+         "es": "Di tu nombre y «desu».",
+         "open": true,
+         "reply": [
+          {
+           "t": "いい なまえ です ね！",
+           "r": "Ii namae desu ne!",
+           "es": "¡Qué buen nombre!"
+          },
+          {
+           "t": "よろしく おねがいします。",
+           "r": "Yoroshiku onegaishimasu.",
+           "es": "Un gusto conocerte."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "say": [
+        {
+         "t": "よろしく おねがいします。",
+         "r": "Yoroshiku onegaishimasu.",
+         "es": "Un gusto conocerte."
+        }
+       ],
+       "answers": [
+        {
+         "t": "よろしく おねがいします。",
+         "r": "Yoroshiku onegaishimasu.",
+         "es": "Un gusto conocerte.",
+         "also": [
+          "よろしく",
+          "こちらこそ よろしく おねがいします"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "fiesta",
+     "title": "En una reunión",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "こんばんは。",
+         "r": "Konbanwa.",
+         "es": "Buenas noches."
+        }
+       ],
+       "answers": [
+        {
+         "t": "こんばんは。",
+         "r": "Konbanwa.",
+         "es": "Buenas noches, al llegar.",
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "scenes": [
+        "Te confunden con otra persona, o quizá no."
+       ],
+       "say": [
+        {
+         "t": "{} さん です か。",
+         "r": "{}-san desu ka.",
+         "es": "¿Tú eres {}?"
+        }
+       ],
+       "pool": "bNombres",
+       "answers": [
+        {
+         "t": "いいえ、ちがいます。",
+         "r": "Iie, chigaimasu.",
+         "es": "No, no es así.",
+         "also": [
+          "いいえ",
+          "ちがいます"
+         ],
+         "reply": [
+          {
+           "t": "あ、すみません！",
+           "r": "A, sumimasen!",
+           "es": "¡Ay, perdón!"
+          }
+         ],
+         "go": "t2"
+        },
+        {
+         "t": "はい、そう です。",
+         "r": "Hai, sō desu.",
+         "es": "Sí, así es.",
+         "also": [
+          "はい",
+          "そう です"
+         ],
+         "reply": [
+          {
+           "t": "こんにちは！",
+           "r": "Konnichiwa!",
+           "es": "¡Hola!"
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "say": [
+        {
+         "t": "おなまえ は？",
+         "r": "O-namae wa?",
+         "es": "¿Tu nombre?"
+        },
+        {
+         "t": "おなまえ は なん です か。",
+         "r": "O-namae wa nan desu ka.",
+         "es": "¿Cómo te llamas?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "{} です。",
+         "r": "… desu.",
+         "es": "Di tu nombre y «desu».",
+         "open": true,
+         "reply": [
+          {
+           "t": "いい なまえ です ね！",
+           "r": "Ii namae desu ne!",
+           "es": "¡Qué buen nombre!"
+          },
+          {
+           "t": "よろしく おねがいします。",
+           "r": "Yoroshiku onegaishimasu.",
+           "es": "Un gusto conocerte."
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "say": [
+        {
+         "t": "よろしく おねがいします。",
+         "r": "Yoroshiku onegaishimasu.",
+         "es": "Un gusto conocerte."
+        }
+       ],
+       "answers": [
+        {
+         "t": "よろしく おねがいします。",
+         "r": "Yoroshiku onegaishimasu.",
+         "es": "Un gusto conocerte.",
+         "also": [
+          "よろしく",
+          "こちらこそ よろしく おねがいします"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "origen",
+   "title": "De dónde eres y qué haces",
+   "intro": "País y trabajo.",
+   "teach": [
+    {
+     "t": "ドミニカ きょうわこく から です。",
+     "r": "Dominika kyōwakoku kara desu.",
+     "es": "Soy de República Dominicana."
+    },
+    {
+     "t": "エンジニア です。",
+     "r": "Enjinia desu.",
+     "es": "Mi trabajo es la ingeniería."
+    },
+    {
+     "t": "はい、りょこう です。",
+     "r": "Hai, ryokō desu.",
+     "es": "Sí, vengo de viaje."
+    },
+    {
+     "t": "いいえ、しごと です。",
+     "r": "Iie, shigoto desu.",
+     "es": "No, por trabajo."
+    }
+   ],
+   "turns": [
+    {
+     "say": [
+      {
+       "t": "どちら から です か。",
+       "r": "Dochira kara desu ka.",
+       "es": "¿De dónde eres?"
+      },
+      {
+       "t": "おくに は どちら です か。",
+       "r": "O-kuni wa dochira desu ka.",
+       "es": "¿Cuál es tu país?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "{} から です。",
+       "r": "{} kara desu.",
+       "es": "Soy de {}.",
+       "also": [
+        "{} です",
+        "{} から きました",
+        "{} じん です"
+       ],
+       "pool": "bPaises",
+       "keep": "pais",
+       "reply": [
+        {
+         "t": "{} です か。いい です ね！",
+         "r": "{} desu ka. Ii desu ne!",
+         "es": "¿{}? ¡Qué bien!"
+        },
+        {
+         "t": "{}！とおい です ね。",
+         "r": "{}! Tōi desu ne.",
+         "es": "¡{}! Qué lejos."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "おしごと は なん です か。",
+       "r": "O-shigoto wa nan desu ka.",
+       "es": "¿En qué trabajas?"
+      },
+      {
+       "t": "おしごと は？",
+       "r": "O-shigoto wa?",
+       "es": "¿Y tu trabajo?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "{} です。",
+       "r": "{} desu.",
+       "es": "Mi trabajo: {}.",
+       "pool": "bTrabajos",
+       "keep": "trabajo",
+       "reply": [
+        {
+         "t": "{} です か。すごい！",
+         "r": "{} desu ka. Sugoi!",
+         "es": "¿{}? ¡Increíble!"
+        },
+        {
+         "t": "{} です か。いい です ね。",
+         "r": "{} desu ka. Ii desu ne.",
+         "es": "¿{}? Qué bien."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "{} から です か。",
+       "r": "{} kara desu ka.",
+       "es": "¿Eres de {}?"
+      }
+     ],
+     "pool": "bPaises",
+     "answers": [
+      {
+       "t": "はい、そう です。",
+       "r": "Hai, sō desu.",
+       "es": "Sí, así es.",
+       "also": [
+        "はい",
+        "そう です"
+       ],
+       "reply": [
+        {
+         "t": "いい です ね！",
+         "r": "Ii desu ne!",
+         "es": "¡Qué bien!"
+        }
+       ]
+      },
+      {
+       "t": "いいえ、ちがいます。",
+       "r": "Iie, chigaimasu.",
+       "es": "No, no es así.",
+       "also": [
+        "いいえ",
+        "ちがいます"
+       ],
+       "reply": [
+        {
+         "t": "そう です か。",
+         "r": "Sō desu ka.",
+         "es": "Ah, ya veo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "おしごと は {} です か。",
+       "r": "O-shigoto wa {} desu ka.",
+       "es": "¿Tu trabajo es este: {}?"
+      }
+     ],
+     "pool": "bTrabajos",
+     "answers": [
+      {
+       "t": "はい、そう です。",
+       "r": "Hai, sō desu.",
+       "es": "Sí, así es.",
+       "also": [
+        "はい",
+        "そう です"
+       ],
+       "reply": [
+        {
+         "t": "すごい！",
+         "r": "Sugoi!",
+         "es": "¡Increíble!"
+        }
+       ]
+      },
+      {
+       "t": "いいえ、ちがいます。",
+       "r": "Iie, chigaimasu.",
+       "es": "No, no es así.",
+       "also": [
+        "いいえ",
+        "ちがいます"
+       ],
+       "reply": [
+        {
+         "t": "そう です か。",
+         "r": "Sō desu ka.",
+         "es": "Ah, ya veo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Imagina que eres de {}. Díselo a Rei."
+     ],
+     "pool": "bPaises",
+     "answers": [
+      {
+       "t": "{} から です。",
+       "r": "{} kara desu.",
+       "es": "Soy de {}.",
+       "also": [
+        "{} から きました"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "{} です か。いい です ね！",
+         "r": "{} desu ka. Ii desu ne!",
+         "es": "¿{}? ¡Qué bien!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Hoy tu trabajo es otro: {}. Dilo."
+     ],
+     "pool": "bTrabajos",
+     "answers": [
+      {
+       "t": "わたし は {} です。",
+       "r": "Watashi wa {} desu.",
+       "es": "Mi trabajo: {}.",
+       "same": true,
+       "reply": [
+        {
+         "t": "{} です か。すごい！",
+         "r": "{} desu ka. Sugoi!",
+         "es": "¿{}? ¡Increíble!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Repite el país para confirmarlo."
+     ],
+     "say": [
+      {
+       "t": "わたし は {} から です。",
+       "r": "Watashi wa {} kara desu.",
+       "es": "Yo soy de {}."
+      }
+     ],
+     "pool": "bPaises",
+     "answers": [
+      {
+       "t": "{} です か。",
+       "r": "{} desu ka.",
+       "es": "¿{}?",
+       "also": [
+        "{} から です か",
+        "{}"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、{} です。",
+         "r": "Hai, {} desu.",
+         "es": "Sí, {}."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "りょこう です か。",
+       "r": "Ryokō desu ka.",
+       "es": "¿Vienes de viaje?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "はい、りょこう です。",
+       "r": "Hai, ryokō desu.",
+       "es": "Sí, de viaje.",
+       "also": [
+        "はい",
+        "りょこう です"
+       ],
+       "reply": [
+        {
+         "t": "いい です ね！",
+         "r": "Ii desu ne!",
+         "es": "¡Qué bien!"
+        }
+       ]
+      },
+      {
+       "t": "いいえ、しごと です。",
+       "r": "Iie, shigoto desu.",
+       "es": "No, por trabajo.",
+       "also": [
+        "いいえ",
+        "しごと です"
+       ],
+       "reply": [
+        {
+         "t": "たいへん です ね。",
+         "r": "Taihen desu ne.",
+         "es": "Debe de ser duro."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "talks": [
+    {
+     "id": "aeropuerto",
+     "title": "En el aeropuerto",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "こんにちは。パスポート、おねがいします。",
+         "r": "Konnichiwa. Pasupōto, onegaishimasu.",
+         "es": "Hola. El pasaporte, por favor."
+        }
+       ],
+       "answers": [
+        {
+         "t": "はい、どうぞ。",
+         "r": "Hai, dōzo.",
+         "es": "Sí, aquí tiene.",
+         "also": [
+          "どうぞ"
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "say": [
+        {
+         "t": "どちら から です か。",
+         "r": "Dochira kara desu ka.",
+         "es": "¿De dónde eres?"
+        },
+        {
+         "t": "おくに は どちら です か。",
+         "r": "O-kuni wa dochira desu ka.",
+         "es": "¿Cuál es tu país?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "{} から です。",
+         "r": "{} kara desu.",
+         "es": "Soy de {}.",
+         "also": [
+          "{} です",
+          "{} から きました",
+          "{} じん です"
+         ],
+         "pool": "bPaises",
+         "keep": "pais",
+         "reply": [
+          {
+           "t": "{} です か。いい です ね！",
+           "r": "{} desu ka. Ii desu ne!",
+           "es": "¿{}? ¡Qué bien!"
+          },
+          {
+           "t": "{}！とおい です ね。",
+           "r": "{}! Tōi desu ne.",
+           "es": "¡{}! Qué lejos."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "say": [
+        {
+         "t": "りょこう です か。",
+         "r": "Ryokō desu ka.",
+         "es": "¿Vienes de viaje?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "はい、りょこう です。",
+         "r": "Hai, ryokō desu.",
+         "es": "Sí, de viaje.",
+         "also": [
+          "はい",
+          "りょこう です"
+         ],
+         "reply": [
+          {
+           "t": "いい です ね！",
+           "r": "Ii desu ne!",
+           "es": "¡Qué bien!"
+          }
+         ],
+         "go": "t3"
+        },
+        {
+         "t": "いいえ、しごと です。",
+         "r": "Iie, shigoto desu.",
+         "es": "No, por trabajo.",
+         "also": [
+          "いいえ",
+          "しごと です"
+         ],
+         "reply": [
+          {
+           "t": "たいへん です ね。",
+           "r": "Taihen desu ne.",
+           "es": "Debe de ser duro."
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "say": [
+        {
+         "t": "おしごと は なん です か。",
+         "r": "O-shigoto wa nan desu ka.",
+         "es": "¿En qué trabajas?"
+        },
+        {
+         "t": "おしごと は？",
+         "r": "O-shigoto wa?",
+         "es": "¿Y tu trabajo?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "{} です。",
+         "r": "{} desu.",
+         "es": "Mi trabajo: {}.",
+         "pool": "bTrabajos",
+         "keep": "trabajo",
+         "reply": [
+          {
+           "t": "{} です か。すごい！",
+           "r": "{} desu ka. Sugoi!",
+           "es": "¿{}? ¡Increíble!"
+          },
+          {
+           "t": "{} です か。いい です ね。",
+           "r": "{} desu ka. Ii desu ne.",
+           "es": "¿{}? Qué bien."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "avion",
+     "title": "Tu vecino de asiento",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "はじめまして。レイ です。",
+         "r": "Hajimemashite. Rei desu.",
+         "es": "Mucho gusto. Soy Rei."
+        },
+        {
+         "t": "はじめまして。{} です。",
+         "r": "Hajimemashite. {} desu.",
+         "es": "Mucho gusto. Soy {}."
+        }
+       ],
+       "pool": "bNombres",
+       "answers": [
+        {
+         "t": "はじめまして。",
+         "r": "Hajimemashite.",
+         "es": "Mucho gusto.",
+         "reply": [
+          {
+           "t": "よろしく おねがいします。",
+           "r": "Yoroshiku onegaishimasu.",
+           "es": "Un gusto conocerte."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "say": [
+        {
+         "t": "どちら から です か。",
+         "r": "Dochira kara desu ka.",
+         "es": "¿De dónde eres?"
+        },
+        {
+         "t": "おくに は どちら です か。",
+         "r": "O-kuni wa dochira desu ka.",
+         "es": "¿Cuál es tu país?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "{} から です。",
+         "r": "{} kara desu.",
+         "es": "Soy de {}.",
+         "also": [
+          "{} です",
+          "{} から きました",
+          "{} じん です"
+         ],
+         "pool": "bPaises",
+         "keep": "pais",
+         "reply": [
+          {
+           "t": "{} です か。いい です ね！",
+           "r": "{} desu ka. Ii desu ne!",
+           "es": "¿{}? ¡Qué bien!"
+          },
+          {
+           "t": "{}！とおい です ね。",
+           "r": "{}! Tōi desu ne.",
+           "es": "¡{}! Qué lejos."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "say": [
+        {
+         "t": "おしごと は なん です か。",
+         "r": "O-shigoto wa nan desu ka.",
+         "es": "¿En qué trabajas?"
+        },
+        {
+         "t": "おしごと は？",
+         "r": "O-shigoto wa?",
+         "es": "¿Y tu trabajo?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "{} です。",
+         "r": "{} desu.",
+         "es": "Mi trabajo: {}.",
+         "pool": "bTrabajos",
+         "keep": "trabajo",
+         "reply": [
+          {
+           "t": "{} です か。すごい！",
+           "r": "{} desu ka. Sugoi!",
+           "es": "¿{}? ¡Increíble!"
+          },
+          {
+           "t": "{} です か。いい です ね。",
+           "r": "{} desu ka. Ii desu ne.",
+           "es": "¿{}? Qué bien."
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "say": [
+        {
+         "t": "よろしく おねがいします。",
+         "r": "Yoroshiku onegaishimasu.",
+         "es": "Un gusto conocerte."
+        }
+       ],
+       "answers": [
+        {
+         "t": "よろしく おねがいします。",
+         "r": "Yoroshiku onegaishimasu.",
+         "es": "Un gusto conocerte.",
+         "also": [
+          "よろしく",
+          "こちらこそ よろしく おねがいします"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "preguntar",
+   "title": "Pregunta tú",
+   "intro": "Ahora la conversación la llevas tú.",
+   "teach": [
+    {
+     "t": "おなまえ は なん です か。",
+     "r": "O-namae wa nan desu ka.",
+     "es": "¿Cómo te llamas?",
+     "also": [
+      "おなまえ は",
+      "なまえ は なん です か"
+     ]
+    },
+    {
+     "t": "どちら から です か。",
+     "r": "Dochira kara desu ka.",
+     "es": "¿De dónde eres?",
+     "also": [
+      "おくに は どちら です か",
+      "どこ から です か"
+     ]
+    },
+    {
+     "t": "おしごと は なん です か。",
+     "r": "O-shigoto wa nan desu ka.",
+     "es": "¿En qué trabajas?",
+     "also": [
+      "おしごと は",
+      "しごと は なん です か"
+     ]
+    },
+    {
+     "t": "おげんき です か。",
+     "r": "O-genki desu ka.",
+     "es": "¿Cómo estás?",
+     "also": [
+      "げんき です か"
+     ]
+    },
+    {
+     "t": "なに が すき です か。",
+     "r": "Nani ga suki desu ka.",
+     "es": "¿Qué te gusta?"
+    }
+   ],
+   "turns": [
+    {
+     "scenes": [
+      "Conoces a alguien en el tren. Pregúntale su nombre.",
+      "Una persona te saluda y no la conoces.",
+      "Llega alguien nuevo a clase."
+     ],
+     "answers": [
+      {
+       "t": "おなまえ は なん です か。",
+       "r": "O-namae wa nan desu ka.",
+       "es": "¿Cómo te llamas?",
+       "also": [
+        "おなまえ は",
+        "なまえ は なん です か"
+       ],
+       "reply": [
+        {
+         "t": "ハナ です。",
+         "r": "Hana desu.",
+         "es": "Soy Hana."
+        },
+        {
+         "t": "ケン です。よろしく！",
+         "r": "Ken desu. Yoroshiku!",
+         "es": "Soy Ken. ¡Un gusto!"
+        },
+        {
+         "t": "たなか です。",
+         "r": "Tanaka desu.",
+         "es": "Soy Tanaka."
+        },
+        {
+         "t": "ユキ です。はじめまして。",
+         "r": "Yuki desu. Hajimemashite.",
+         "es": "Soy Yuki. Mucho gusto."
+        },
+        {
+         "t": "レイ です。",
+         "r": "Rei desu.",
+         "es": "Soy Rei."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Pregúntale de dónde es.",
+      "Oyes un acento distinto. Pregunta.",
+      "Hablas con alguien en el hotel. ¿De dónde será?"
+     ],
+     "answers": [
+      {
+       "t": "どちら から です か。",
+       "r": "Dochira kara desu ka.",
+       "es": "¿De dónde eres?",
+       "also": [
+        "おくに は どちら です か",
+        "どこ から です か"
+       ],
+       "reply": [
+        {
+         "t": "にほん です。",
+         "r": "Nihon desu.",
+         "es": "De Japón."
+        },
+        {
+         "t": "とうきょう です。",
+         "r": "Tōkyō desu.",
+         "es": "De Tokio."
+        },
+        {
+         "t": "おおさか です。",
+         "r": "Ōsaka desu.",
+         "es": "De Osaka."
+        },
+        {
+         "t": "アメリカ から です。",
+         "r": "Amerika kara desu.",
+         "es": "De Estados Unidos."
+        },
+        {
+         "t": "かんこく から です。",
+         "r": "Kankoku kara desu.",
+         "es": "De Corea."
+        },
+        {
+         "t": "きょうと です。",
+         "r": "Kyōto desu.",
+         "es": "De Kioto."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Pregúntale en qué trabaja.",
+      "Lleva uniforme. Pregunta su trabajo."
+     ],
+     "answers": [
+      {
+       "t": "おしごと は なん です か。",
+       "r": "O-shigoto wa nan desu ka.",
+       "es": "¿En qué trabajas?",
+       "also": [
+        "おしごと は",
+        "しごと は なん です か"
+       ],
+       "reply": [
+        {
+         "t": "がくせい です。",
+         "r": "Gakusei desu.",
+         "es": "Soy estudiante."
+        },
+        {
+         "t": "せんせい です。",
+         "r": "Sensei desu.",
+         "es": "Soy docente."
+        },
+        {
+         "t": "いしゃ です。",
+         "r": "Isha desu.",
+         "es": "Trabajo en medicina."
+        },
+        {
+         "t": "かいしゃいん です。",
+         "r": "Kaishain desu.",
+         "es": "Trabajo en una empresa."
+        },
+        {
+         "t": "りょうりにん です。",
+         "r": "Ryōrinin desu.",
+         "es": "Trabajo en cocina."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Pregúntale cómo está.",
+      "Hace días que no ves a Rei.",
+      "Rei se ve con sueño. Pregúntale."
+     ],
+     "answers": [
+      {
+       "t": "おげんき です か。",
+       "r": "O-genki desu ka.",
+       "es": "¿Cómo estás?",
+       "also": [
+        "げんき です か"
+       ],
+       "reply": [
+        {
+         "t": "げんき です。ありがとう。",
+         "r": "Genki desu. Arigatō.",
+         "es": "Estoy bien. Gracias."
+        },
+        {
+         "t": "まあまあ です。",
+         "r": "Māmā desu.",
+         "es": "Más o menos."
+        },
+        {
+         "t": "とても げんき です！",
+         "r": "Totemo genki desu!",
+         "es": "¡Muy bien!"
+        },
+        {
+         "t": "ちょっと ねむい です。",
+         "r": "Chotto nemui desu.",
+         "es": "Tengo un poco de sueño."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Pregúntale qué le gusta.",
+      "No sabes qué regalarle. Pregunta.",
+      "Quieres conocer mejor a Hana."
+     ],
+     "answers": [
+      {
+       "t": "なに が すき です か。",
+       "r": "Nani ga suki desu ka.",
+       "es": "¿Qué te gusta?",
+       "reply": [
+        {
+         "t": "ねこ が すき です。",
+         "r": "Neko ga suki desu.",
+         "es": "Me gustan los gatos."
+        },
+        {
+         "t": "まんが が すき です。",
+         "r": "Manga ga suki desu.",
+         "es": "Me gusta el manga."
+        },
+        {
+         "t": "ラーメン が すき です！",
+         "r": "Rāmen ga suki desu!",
+         "es": "¡Me gusta el ramen!"
+        },
+        {
+         "t": "うみ が すき です。",
+         "r": "Umi ga suki desu.",
+         "es": "Me gusta el mar."
+        },
+        {
+         "t": "やきゅう が すき です。",
+         "r": "Yakyū ga suki desu.",
+         "es": "Me gusta el béisbol."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Pregúntale si le gusta esto: {}."
+     ],
+     "pool": "bGustos",
+     "answers": [
+      {
+       "t": "{} が すき です か。",
+       "r": "{} ga suki desu ka.",
+       "es": "¿Te gusta? {}.",
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、だいすき です！",
+         "r": "Hai, daisuki desu!",
+         "es": "¡Sí, me encanta!"
+        },
+        {
+         "t": "いいえ、すき じゃない です。",
+         "r": "Iie, suki janai desu.",
+         "es": "No, no me gusta."
+        },
+        {
+         "t": "はい、すき です。",
+         "r": "Hai, suki desu.",
+         "es": "Sí, me gusta."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "{} が すき です か。",
+       "r": "{} ga suki desu ka.",
+       "es": "¿Te gusta? {}."
+      }
+     ],
+     "pool": "bGustos",
+     "answers": [
+      {
+       "t": "はい、すき です。",
+       "r": "Hai, suki desu.",
+       "es": "Sí, me gusta.",
+       "also": [
+        "はい",
+        "すき です",
+        "だいすき です"
+       ],
+       "reply": [
+        {
+         "t": "わたし も すき です！",
+         "r": "Watashi mo suki desu!",
+         "es": "¡A mí también!"
+        },
+        {
+         "t": "いい です ね！",
+         "r": "Ii desu ne!",
+         "es": "¡Qué bien!"
+        }
+       ]
+      },
+      {
+       "t": "いいえ、すき じゃない です。",
+       "r": "Iie, suki janai desu.",
+       "es": "No, no me gusta.",
+       "also": [
+        "いいえ",
+        "すき じゃない です"
+       ],
+       "reply": [
+        {
+         "t": "そう です か。",
+         "r": "Sō desu ka.",
+         "es": "Ah, ya veo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "なに が すき です か。",
+       "r": "Nani ga suki desu ka.",
+       "es": "¿Qué te gusta?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "{} が すき です。",
+       "r": "{} ga suki desu.",
+       "es": "Me gusta esto: {}.",
+       "also": [
+        "{} が だいすき です"
+       ],
+       "pool": "bGustos",
+       "keep": "gusto",
+       "reply": [
+        {
+         "t": "{} です か。わたし も すき です！",
+         "r": "{} desu ka. Watashi mo suki desu!",
+         "es": "¿{}? ¡A mí también me gusta!"
+        },
+        {
+         "t": "{}！いい です ね。",
+         "r": "{}! Ii desu ne.",
+         "es": "¡{}! Qué bien."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "おげんき です か。",
+       "r": "O-genki desu ka.",
+       "es": "¿Cómo estás?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "はい、げんき です。",
+       "r": "Hai, genki desu.",
+       "es": "Sí, estoy bien.",
+       "also": [
+        "げんき です",
+        "とても げんき です"
+       ],
+       "reply": [
+        {
+         "t": "よかった！",
+         "r": "Yokatta!",
+         "es": "¡Me alegro!"
+        }
+       ]
+      },
+      {
+       "t": "まあまあ です。",
+       "r": "Māmā desu.",
+       "es": "Más o menos.",
+       "also": [
+        "まあまあ"
+       ],
+       "reply": [
+        {
+         "t": "そう です か。",
+         "r": "Sō desu ka.",
+         "es": "Ah, ya veo."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "talks": [
+    {
+     "id": "entrevista",
+     "title": "Conoce a alguien",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "scenes": [
+        "Pregúntale cómo está.",
+        "Hace días que no ves a Rei.",
+        "Rei se ve con sueño. Pregúntale."
+       ],
+       "answers": [
+        {
+         "t": "おげんき です か。",
+         "r": "O-genki desu ka.",
+         "es": "¿Cómo estás?",
+         "also": [
+          "げんき です か"
+         ],
+         "reply": [
+          {
+           "t": "げんき です。ありがとう。",
+           "r": "Genki desu. Arigatō.",
+           "es": "Estoy bien. Gracias."
+          },
+          {
+           "t": "まあまあ です。",
+           "r": "Māmā desu.",
+           "es": "Más o menos."
+          },
+          {
+           "t": "とても げんき です！",
+           "r": "Totemo genki desu!",
+           "es": "¡Muy bien!"
+          },
+          {
+           "t": "ちょっと ねむい です。",
+           "r": "Chotto nemui desu.",
+           "es": "Tengo un poco de sueño."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "scenes": [
+        "Conoces a alguien en el tren. Pregúntale su nombre.",
+        "Una persona te saluda y no la conoces.",
+        "Llega alguien nuevo a clase."
+       ],
+       "answers": [
+        {
+         "t": "おなまえ は なん です か。",
+         "r": "O-namae wa nan desu ka.",
+         "es": "¿Cómo te llamas?",
+         "also": [
+          "おなまえ は",
+          "なまえ は なん です か"
+         ],
+         "reply": [
+          {
+           "t": "ハナ です。",
+           "r": "Hana desu.",
+           "es": "Soy Hana."
+          },
+          {
+           "t": "ケン です。よろしく！",
+           "r": "Ken desu. Yoroshiku!",
+           "es": "Soy Ken. ¡Un gusto!"
+          },
+          {
+           "t": "たなか です。",
+           "r": "Tanaka desu.",
+           "es": "Soy Tanaka."
+          },
+          {
+           "t": "ユキ です。はじめまして。",
+           "r": "Yuki desu. Hajimemashite.",
+           "es": "Soy Yuki. Mucho gusto."
+          },
+          {
+           "t": "レイ です。",
+           "r": "Rei desu.",
+           "es": "Soy Rei."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "scenes": [
+        "Pregúntale de dónde es.",
+        "Oyes un acento distinto. Pregunta.",
+        "Hablas con alguien en el hotel. ¿De dónde será?"
+       ],
+       "answers": [
+        {
+         "t": "どちら から です か。",
+         "r": "Dochira kara desu ka.",
+         "es": "¿De dónde eres?",
+         "also": [
+          "おくに は どちら です か",
+          "どこ から です か"
+         ],
+         "reply": [
+          {
+           "t": "にほん です。",
+           "r": "Nihon desu.",
+           "es": "De Japón."
+          },
+          {
+           "t": "とうきょう です。",
+           "r": "Tōkyō desu.",
+           "es": "De Tokio."
+          },
+          {
+           "t": "おおさか です。",
+           "r": "Ōsaka desu.",
+           "es": "De Osaka."
+          },
+          {
+           "t": "アメリカ から です。",
+           "r": "Amerika kara desu.",
+           "es": "De Estados Unidos."
+          },
+          {
+           "t": "かんこく から です。",
+           "r": "Kankoku kara desu.",
+           "es": "De Corea."
+          },
+          {
+           "t": "きょうと です。",
+           "r": "Kyōto desu.",
+           "es": "De Kioto."
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "scenes": [
+        "Pregúntale en qué trabaja.",
+        "Lleva uniforme. Pregunta su trabajo."
+       ],
+       "answers": [
+        {
+         "t": "おしごと は なん です か。",
+         "r": "O-shigoto wa nan desu ka.",
+         "es": "¿En qué trabajas?",
+         "also": [
+          "おしごと は",
+          "しごと は なん です か"
+         ],
+         "reply": [
+          {
+           "t": "がくせい です。",
+           "r": "Gakusei desu.",
+           "es": "Soy estudiante."
+          },
+          {
+           "t": "せんせい です。",
+           "r": "Sensei desu.",
+           "es": "Soy docente."
+          },
+          {
+           "t": "いしゃ です。",
+           "r": "Isha desu.",
+           "es": "Trabajo en medicina."
+          },
+          {
+           "t": "かいしゃいん です。",
+           "r": "Kaishain desu.",
+           "es": "Trabajo en una empresa."
+          },
+          {
+           "t": "りょうりにん です。",
+           "r": "Ryōrinin desu.",
+           "es": "Trabajo en cocina."
+          }
+         ],
+         "go": "t4"
+        }
+       ]
+      },
+      "t4": {
+       "scenes": [
+        "Pregúntale qué le gusta.",
+        "No sabes qué regalarle. Pregunta.",
+        "Quieres conocer mejor a Hana."
+       ],
+       "answers": [
+        {
+         "t": "なに が すき です か。",
+         "r": "Nani ga suki desu ka.",
+         "es": "¿Qué te gusta?",
+         "reply": [
+          {
+           "t": "ねこ が すき です。",
+           "r": "Neko ga suki desu.",
+           "es": "Me gustan los gatos."
+          },
+          {
+           "t": "まんが が すき です。",
+           "r": "Manga ga suki desu.",
+           "es": "Me gusta el manga."
+          },
+          {
+           "t": "ラーメン が すき です！",
+           "r": "Rāmen ga suki desu!",
+           "es": "¡Me gusta el ramen!"
+          },
+          {
+           "t": "うみ が すき です。",
+           "r": "Umi ga suki desu.",
+           "es": "Me gusta el mar."
+          },
+          {
+           "t": "やきゅう が すき です。",
+           "r": "Yakyū ga suki desu.",
+           "es": "Me gusta el béisbol."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "ida-y-vuelta",
+     "title": "Rei pregunta, tú preguntas",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "おげんき です か。",
+         "r": "O-genki desu ka.",
+         "es": "¿Cómo estás?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "はい、げんき です。",
+         "r": "Hai, genki desu.",
+         "es": "Sí, estoy bien.",
+         "also": [
+          "げんき です",
+          "とても げんき です"
+         ],
+         "reply": [
+          {
+           "t": "よかった！",
+           "r": "Yokatta!",
+           "es": "¡Me alegro!"
+          }
+         ],
+         "go": "t1"
+        },
+        {
+         "t": "まあまあ です。",
+         "r": "Māmā desu.",
+         "es": "Más o menos.",
+         "also": [
+          "まあまあ"
+         ],
+         "reply": [
+          {
+           "t": "そう です か。",
+           "r": "Sō desu ka.",
+           "es": "Ah, ya veo."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "scenes": [
+        "Pregúntale cómo está.",
+        "Hace días que no ves a Rei.",
+        "Rei se ve con sueño. Pregúntale."
+       ],
+       "answers": [
+        {
+         "t": "おげんき です か。",
+         "r": "O-genki desu ka.",
+         "es": "¿Cómo estás?",
+         "also": [
+          "げんき です か"
+         ],
+         "reply": [
+          {
+           "t": "げんき です。ありがとう。",
+           "r": "Genki desu. Arigatō.",
+           "es": "Estoy bien. Gracias."
+          },
+          {
+           "t": "まあまあ です。",
+           "r": "Māmā desu.",
+           "es": "Más o menos."
+          },
+          {
+           "t": "とても げんき です！",
+           "r": "Totemo genki desu!",
+           "es": "¡Muy bien!"
+          },
+          {
+           "t": "ちょっと ねむい です。",
+           "r": "Chotto nemui desu.",
+           "es": "Tengo un poco de sueño."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "say": [
+        {
+         "t": "なに が すき です か。",
+         "r": "Nani ga suki desu ka.",
+         "es": "¿Qué te gusta?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "{} が すき です。",
+         "r": "{} ga suki desu.",
+         "es": "Me gusta esto: {}.",
+         "also": [
+          "{} が だいすき です"
+         ],
+         "pool": "bGustos",
+         "keep": "gusto",
+         "reply": [
+          {
+           "t": "{} です か。わたし も すき です！",
+           "r": "{} desu ka. Watashi mo suki desu!",
+           "es": "¿{}? ¡A mí también me gusta!"
+          },
+          {
+           "t": "{}！いい です ね。",
+           "r": "{}! Ii desu ne.",
+           "es": "¡{}! Qué bien."
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "scenes": [
+        "Pregúntale qué le gusta.",
+        "No sabes qué regalarle. Pregunta.",
+        "Quieres conocer mejor a Hana."
+       ],
+       "answers": [
+        {
+         "t": "なに が すき です か。",
+         "r": "Nani ga suki desu ka.",
+         "es": "¿Qué te gusta?",
+         "reply": [
+          {
+           "t": "ねこ が すき です。",
+           "r": "Neko ga suki desu.",
+           "es": "Me gustan los gatos."
+          },
+          {
+           "t": "まんが が すき です。",
+           "r": "Manga ga suki desu.",
+           "es": "Me gusta el manga."
+          },
+          {
+           "t": "ラーメン が すき です！",
+           "r": "Rāmen ga suki desu!",
+           "es": "¡Me gusta el ramen!"
+          },
+          {
+           "t": "うみ が すき です。",
+           "r": "Umi ga suki desu.",
+           "es": "Me gusta el mar."
+          },
+          {
+           "t": "やきゅう が すき です。",
+           "r": "Yakyū ga suki desu.",
+           "es": "Me gusta el béisbol."
+          }
+         ],
+         "go": "t4"
+        }
+       ]
+      },
+      "t4": {
+       "say": [
+        {
+         "t": "{} が すき です か。",
+         "r": "{} ga suki desu ka.",
+         "es": "¿Te gusta? {}."
+        }
+       ],
+       "pool": "bGustos",
+       "answers": [
+        {
+         "t": "はい、すき です。",
+         "r": "Hai, suki desu.",
+         "es": "Sí, me gusta.",
+         "also": [
+          "はい",
+          "すき です",
+          "だいすき です"
+         ],
+         "reply": [
+          {
+           "t": "わたし も すき です！",
+           "r": "Watashi mo suki desu!",
+           "es": "¡A mí también!"
+          },
+          {
+           "t": "いい です ね！",
+           "r": "Ii desu ne!",
+           "es": "¡Qué bien!"
+          }
+         ]
+        },
+        {
+         "t": "いいえ、すき じゃない です。",
+         "r": "Iie, suki janai desu.",
+         "es": "No, no me gusta.",
+         "also": [
+          "いいえ",
+          "すき じゃない です"
+         ],
+         "reply": [
+          {
+           "t": "そう です か。",
+           "r": "Sō desu ka.",
+           "es": "Ah, ya veo."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "numeros",
+   "title": "Números y edad",
+   "intro": "Contar, tu edad y cuántas personas son.",
+   "teach": [
+    {
+     "t": "いち、に、さん。",
+     "r": "Ichi, ni, san.",
+     "es": "Uno, dos, tres."
+    },
+    {
+     "t": "よん、ご、ろく。",
+     "r": "Yon, go, roku.",
+     "es": "Cuatro, cinco, seis."
+    },
+    {
+     "t": "なな、はち、きゅう、じゅう。",
+     "r": "Nana, hachi, kyū, jū.",
+     "es": "Siete, ocho, nueve, diez."
+    },
+    {
+     "t": "なんさい です か。",
+     "r": "Nansai desu ka.",
+     "es": "¿Cuántos años tienes?"
+    },
+    {
+     "t": "さんじゅっさい です。",
+     "r": "Sanjussai desu.",
+     "es": "Tengo 30 años."
+    },
+    {
+     "t": "ふたり です。",
+     "r": "Futari desu.",
+     "es": "Somos dos."
+    }
+   ],
+   "turns": [
+    {
+     "scenes": [
+      "Repite el número."
+     ],
+     "say": [
+      {
+       "t": "{}。",
+       "r": "{}.",
+       "es": "{}."
+      }
+     ],
+     "pool": "bNumeros",
+     "answers": [
+      {
+       "t": "{}。",
+       "r": "{}.",
+       "es": "{}.",
+       "also": [
+        "{} です"
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "¿Cómo se dice el {}?"
+     ],
+     "pool": "bNumeros",
+     "answers": [
+      {
+       "t": "{} です。",
+       "r": "{} desu.",
+       "es": "Es el {}.",
+       "also": [
+        "{}"
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "なんさい です か。",
+       "r": "Nansai desu ka.",
+       "es": "¿Cuántos años tienes?"
+      },
+      {
+       "t": "おいくつ です か。",
+       "r": "O-ikutsu desu ka.",
+       "es": "¿Qué edad tienes?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "{} です。",
+       "r": "{} desu.",
+       "es": "Tengo {}.",
+       "pool": "bEdades",
+       "reply": [
+        {
+         "t": "{} です か。わかい です ね！",
+         "r": "{} desu ka. Wakai desu ne!",
+         "es": "¿{}? ¡Qué joven!"
+        },
+        {
+         "t": "そう です か。",
+         "r": "Sō desu ka.",
+         "es": "Ah, ya veo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Repite la edad para confirmarla."
+     ],
+     "say": [
+      {
+       "t": "わたし は {} です。",
+       "r": "Watashi wa {} desu.",
+       "es": "Yo tengo {}."
+      }
+     ],
+     "pool": "bEdades",
+     "answers": [
+      {
+       "t": "{} です か。",
+       "r": "{} desu ka.",
+       "es": "¿{}?",
+       "also": [
+        "{}"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、そう です。",
+         "r": "Hai, sō desu.",
+         "es": "Sí, así es."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Pregúntale su edad.",
+      "El niño te sonríe. Pregúntale cuántos años tiene."
+     ],
+     "answers": [
+      {
+       "t": "なんさい です か。",
+       "r": "Nansai desu ka.",
+       "es": "¿Cuántos años tienes?",
+       "also": [
+        "おいくつ です か"
+       ],
+       "reply": [
+        {
+         "t": "にじゅうごさい です。",
+         "r": "Nijūgosai desu.",
+         "es": "Tengo 25 años."
+        },
+        {
+         "t": "さんじゅっさい です。",
+         "r": "Sanjussai desu.",
+         "es": "Tengo 30 años."
+        },
+        {
+         "t": "はたち です。",
+         "r": "Hatachi desu.",
+         "es": "Tengo 20 años."
+        },
+        {
+         "t": "ひみつ です！",
+         "r": "Himitsu desu!",
+         "es": "¡Es un secreto!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Restaurante. Van a comer: {}."
+     ],
+     "say": [
+      {
+       "t": "いらっしゃいませ。なんめいさま です か。",
+       "r": "Irasshaimase. Nanmei-sama desu ka.",
+       "es": "Bienvenidos. ¿Cuántas personas son?"
+      }
+     ],
+     "pool": "bPersonas",
+     "answers": [
+      {
+       "t": "{} です。",
+       "r": "{} desu.",
+       "es": "Somos: {}.",
+       "also": [
+        "{}"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "{} です ね。こちら へ どうぞ。",
+         "r": "{} desu ne. Kochira e dōzo.",
+         "es": "{}. Por aquí, por favor."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Recepción del hotel. Repite el número."
+     ],
+     "say": [
+      {
+       "t": "へや は {} です。",
+       "r": "Heya wa {} desu.",
+       "es": "Tu habitación es la {}."
+      }
+     ],
+     "pool": "bNumeros",
+     "answers": [
+      {
+       "t": "{} です ね。",
+       "r": "{} desu ne.",
+       "es": "La {}, ¿verdad?",
+       "also": [
+        "{}",
+        "{} です か"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、かぎ です。どうぞ。",
+         "r": "Hai, kagi desu. Dōzo.",
+         "es": "Sí. Aquí está la llave."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "talks": [
+    {
+     "id": "cena",
+     "title": "Mesa para cenar",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "こんばんは。",
+         "r": "Konbanwa.",
+         "es": "Buenas noches."
+        }
+       ],
+       "answers": [
+        {
+         "t": "こんばんは。",
+         "r": "Konbanwa.",
+         "es": "Buenas noches, al llegar.",
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "scenes": [
+        "Restaurante. Van a comer: {}."
+       ],
+       "say": [
+        {
+         "t": "いらっしゃいませ。なんめいさま です か。",
+         "r": "Irasshaimase. Nanmei-sama desu ka.",
+         "es": "Bienvenidos. ¿Cuántas personas son?"
+        }
+       ],
+       "pool": "bPersonas",
+       "answers": [
+        {
+         "t": "{} です。",
+         "r": "{} desu.",
+         "es": "Somos: {}.",
+         "also": [
+          "{}"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "{} です ね。こちら へ どうぞ。",
+           "r": "{} desu ne. Kochira e dōzo.",
+           "es": "{}. Por aquí, por favor."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "say": [
+        {
+         "t": "はい、どうぞ。",
+         "r": "Hai, dōzo.",
+         "es": "Aquí tienen."
+        }
+       ],
+       "answers": [
+        {
+         "t": "ありがとう ございます。",
+         "r": "Arigatō gozaimasu.",
+         "es": "Muchas gracias.",
+         "also": [
+          "ありがとう",
+          "どうも ありがとう ございます"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "recepcion",
+     "title": "Llegas al hotel",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "こんばんは。おなまえ は？",
+         "r": "Konbanwa. O-namae wa?",
+         "es": "Buenas noches. ¿Su nombre?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "{} です。",
+         "r": "… desu.",
+         "es": "Di tu nombre y «desu».",
+         "open": true,
+         "reply": [
+          {
+           "t": "いい なまえ です ね！",
+           "r": "Ii namae desu ne!",
+           "es": "¡Qué buen nombre!"
+          },
+          {
+           "t": "よろしく おねがいします。",
+           "r": "Yoroshiku onegaishimasu.",
+           "es": "Un gusto conocerte."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "scenes": [
+        "Restaurante. Van a comer: {}."
+       ],
+       "say": [
+        {
+         "t": "いらっしゃいませ。なんめいさま です か。",
+         "r": "Irasshaimase. Nanmei-sama desu ka.",
+         "es": "Bienvenidos. ¿Cuántas personas son?"
+        }
+       ],
+       "pool": "bPersonas",
+       "answers": [
+        {
+         "t": "{} です。",
+         "r": "{} desu.",
+         "es": "Somos: {}.",
+         "also": [
+          "{}"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "{} です ね。こちら へ どうぞ。",
+           "r": "{} desu ne. Kochira e dōzo.",
+           "es": "{}. Por aquí, por favor."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "scenes": [
+        "Recepción del hotel. Repite el número."
+       ],
+       "say": [
+        {
+         "t": "へや は {} です。",
+         "r": "Heya wa {} desu.",
+         "es": "Tu habitación es la {}."
+        }
+       ],
+       "pool": "bNumeros",
+       "answers": [
+        {
+         "t": "{} です ね。",
+         "r": "{} desu ne.",
+         "es": "La {}, ¿verdad?",
+         "also": [
+          "{}",
+          "{} です か"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "はい、かぎ です。どうぞ。",
+           "r": "Hai, kagi desu. Dōzo.",
+           "es": "Sí. Aquí está la llave."
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "say": [
+        {
+         "t": "おやすみなさい。",
+         "r": "Oyasuminasai.",
+         "es": "Buenas noches."
+        }
+       ],
+       "answers": [
+        {
+         "t": "おやすみなさい。",
+         "r": "Oyasuminasai.",
+         "es": "Buenas noches, al irse a dormir.",
+         "also": [
+          "おやすみ"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hora",
+   "title": "¿Qué hora es?",
+   "intro": "Preguntar y decir la hora.",
+   "teach": [
+    {
+     "t": "いま なんじ です か。",
+     "r": "Ima nanji desu ka.",
+     "es": "¿Qué hora es?"
+    },
+    {
+     "t": "いちじ です。",
+     "r": "Ichiji desu.",
+     "es": "Es la 1."
+    },
+    {
+     "t": "さんじはん です。",
+     "r": "Sanji-han desu.",
+     "es": "Son las 3 y media."
+    },
+    {
+     "t": "なんじ から です か。",
+     "r": "Nanji kara desu ka.",
+     "es": "¿Desde qué hora?"
+    },
+    {
+     "t": "なんじ まで です か。",
+     "r": "Nanji made desu ka.",
+     "es": "¿Hasta qué hora?"
+    }
+   ],
+   "turns": [
+    {
+     "scenes": [
+      "El reloj marca {}."
+     ],
+     "say": [
+      {
+       "t": "いま なんじ です か。",
+       "r": "Ima nanji desu ka.",
+       "es": "¿Qué hora es?"
+      },
+      {
+       "t": "すみません、なんじ です か。",
+       "r": "Sumimasen, nanji desu ka.",
+       "es": "Disculpa, ¿qué hora es?"
+      }
+     ],
+     "pool": "bHoras",
+     "answers": [
+      {
+       "t": "{} です。",
+       "r": "{} desu.",
+       "es": "Son {}.",
+       "also": [
+        "いま {} です",
+        "{}"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "ありがとう！",
+         "r": "Arigatō!",
+         "es": "¡Gracias!"
+        },
+        {
+         "t": "{}！たいへん！",
+         "r": "{}! Taihen!",
+         "es": "¡{}! ¡Ay, no!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Repite la hora para confirmarla."
+     ],
+     "say": [
+      {
+       "t": "いま {} です。",
+       "r": "Ima {} desu.",
+       "es": "Ahora son {}."
+      }
+     ],
+     "pool": "bHoras",
+     "answers": [
+      {
+       "t": "{} です か。",
+       "r": "{} desu ka.",
+       "es": "¿{}?",
+       "also": [
+        "{}",
+        "{} です ね"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、{} です。",
+         "r": "Hai, {} desu.",
+         "es": "Sí, {}."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "No tienes reloj. Pregunta la hora.",
+      "Crees que llegas tarde. Pregunta la hora.",
+      "Tu teléfono se apagó. Pregunta la hora."
+     ],
+     "answers": [
+      {
+       "t": "いま なんじ です か。",
+       "r": "Ima nanji desu ka.",
+       "es": "¿Qué hora es?",
+       "also": [
+        "なんじ です か",
+        "すみません、なんじ です か"
+       ],
+       "reply": [
+        {
+         "t": "いちじ です。",
+         "r": "ichi-ji desu.",
+         "es": "La 1."
+        },
+        {
+         "t": "にじはん です。",
+         "r": "ni-ji han desu.",
+         "es": "Las 2 y media."
+        },
+        {
+         "t": "よじ です。",
+         "r": "yo-ji desu.",
+         "es": "Las 4."
+        },
+        {
+         "t": "ごじはん です。",
+         "r": "go-ji han desu.",
+         "es": "Las 5 y media."
+        },
+        {
+         "t": "しちじ です。",
+         "r": "shichi-ji desu.",
+         "es": "Las 7."
+        },
+        {
+         "t": "はちじはん です。",
+         "r": "hachi-ji han desu.",
+         "es": "Las 8 y media."
+        },
+        {
+         "t": "じゅうじ です。",
+         "r": "jū-ji desu.",
+         "es": "Las 10."
+        },
+        {
+         "t": "じゅういちじはん です。",
+         "r": "jūichi-ji han desu.",
+         "es": "Las 11 y media."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Repite la hora del tren."
+     ],
+     "say": [
+      {
+       "t": "でんしゃ は {} です。",
+       "r": "Densha wa {} desu.",
+       "es": "El tren sale a {}."
+      }
+     ],
+     "pool": "bHoras",
+     "answers": [
+      {
+       "t": "{} です ね。",
+       "r": "{} desu ne.",
+       "es": "A {}, ¿verdad?",
+       "also": [
+        "{}",
+        "{} です か"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、そう です。",
+         "r": "Hai, sō desu.",
+         "es": "Sí, así es."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Quedas con Rei. Confirma la hora."
+     ],
+     "say": [
+      {
+       "t": "じゃあ、{} に あいましょう。",
+       "r": "Jā, {} ni aimashō.",
+       "es": "Entonces nos vemos a {}."
+      }
+     ],
+     "pool": "bHoras",
+     "answers": [
+      {
+       "t": "はい、{} です ね。",
+       "r": "Hai, {} desu ne.",
+       "es": "Sí, a {}.",
+       "also": [
+        "{}",
+        "{} に あいましょう",
+        "はい、{}"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "じゃあ、また！",
+         "r": "Jā, mata!",
+         "es": "¡Nos vemos!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "La tienda está cerrada. ¿Desde qué hora abre?",
+      "¿Desde qué hora es el desayuno del hotel?"
+     ],
+     "answers": [
+      {
+       "t": "なんじ から です か。",
+       "r": "Nanji kara desu ka.",
+       "es": "¿Desde qué hora?",
+       "reply": [
+        {
+         "t": "くじ から です。",
+         "r": "Kuji kara desu.",
+         "es": "Desde las 9."
+        },
+        {
+         "t": "じゅうじ から です。",
+         "r": "Jūji kara desu.",
+         "es": "Desde las 10."
+        },
+        {
+         "t": "しちじはん から です。",
+         "r": "Shichiji-han kara desu.",
+         "es": "Desde las 7 y media."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "El museo cierra pronto. ¿Hasta qué hora abre?",
+      "¿Hasta qué hora sirven comida?"
+     ],
+     "answers": [
+      {
+       "t": "なんじ まで です か。",
+       "r": "Nanji made desu ka.",
+       "es": "¿Hasta qué hora?",
+       "reply": [
+        {
+         "t": "ごじ まで です。",
+         "r": "Goji made desu.",
+         "es": "Hasta las 5."
+        },
+        {
+         "t": "くじ まで です。",
+         "r": "Kuji made desu.",
+         "es": "Hasta las 9."
+        },
+        {
+         "t": "じゅういちじ まで です。",
+         "r": "Jūichiji made desu.",
+         "es": "Hasta las 11."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "talks": [
+    {
+     "id": "quedar",
+     "title": "Quedas con Rei",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "おげんき です か。",
+         "r": "O-genki desu ka.",
+         "es": "¿Cómo estás?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "はい、げんき です。",
+         "r": "Hai, genki desu.",
+         "es": "Sí, estoy bien.",
+         "also": [
+          "げんき です",
+          "とても げんき です"
+         ],
+         "reply": [
+          {
+           "t": "よかった！",
+           "r": "Yokatta!",
+           "es": "¡Me alegro!"
+          }
+         ],
+         "go": "t1"
+        },
+        {
+         "t": "まあまあ です。",
+         "r": "Māmā desu.",
+         "es": "Más o menos.",
+         "also": [
+          "まあまあ"
+         ],
+         "reply": [
+          {
+           "t": "そう です か。",
+           "r": "Sō desu ka.",
+           "es": "Ah, ya veo."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "scenes": [
+        "No tienes reloj. Pregunta la hora.",
+        "Crees que llegas tarde. Pregunta la hora.",
+        "Tu teléfono se apagó. Pregunta la hora."
+       ],
+       "answers": [
+        {
+         "t": "いま なんじ です か。",
+         "r": "Ima nanji desu ka.",
+         "es": "¿Qué hora es?",
+         "also": [
+          "なんじ です か",
+          "すみません、なんじ です か"
+         ],
+         "reply": [
+          {
+           "t": "いちじ です。",
+           "r": "ichi-ji desu.",
+           "es": "La 1."
+          },
+          {
+           "t": "にじはん です。",
+           "r": "ni-ji han desu.",
+           "es": "Las 2 y media."
+          },
+          {
+           "t": "よじ です。",
+           "r": "yo-ji desu.",
+           "es": "Las 4."
+          },
+          {
+           "t": "ごじはん です。",
+           "r": "go-ji han desu.",
+           "es": "Las 5 y media."
+          },
+          {
+           "t": "しちじ です。",
+           "r": "shichi-ji desu.",
+           "es": "Las 7."
+          },
+          {
+           "t": "はちじはん です。",
+           "r": "hachi-ji han desu.",
+           "es": "Las 8 y media."
+          },
+          {
+           "t": "じゅうじ です。",
+           "r": "jū-ji desu.",
+           "es": "Las 10."
+          },
+          {
+           "t": "じゅういちじはん です。",
+           "r": "jūichi-ji han desu.",
+           "es": "Las 11 y media."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "scenes": [
+        "Quedas con Rei. Confirma la hora."
+       ],
+       "say": [
+        {
+         "t": "じゃあ、{} に あいましょう。",
+         "r": "Jā, {} ni aimashō.",
+         "es": "Entonces nos vemos a {}."
+        }
+       ],
+       "pool": "bHoras",
+       "answers": [
+        {
+         "t": "はい、{} です ね。",
+         "r": "Hai, {} desu ne.",
+         "es": "Sí, a {}.",
+         "also": [
+          "{}",
+          "{} に あいましょう",
+          "はい、{}"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "じゃあ、また！",
+           "r": "Jā, mata!",
+           "es": "¡Nos vemos!"
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "say": [
+        {
+         "t": "じゃあ、また。",
+         "r": "Jā, mata.",
+         "es": "Nos vemos."
+        },
+        {
+         "t": "じゃあ、また あした。",
+         "r": "Jā, mata ashita.",
+         "es": "Hasta mañana."
+        },
+        {
+         "t": "また ね！",
+         "r": "Mata ne!",
+         "es": "¡Hasta luego!"
+        }
+       ],
+       "answers": [
+        {
+         "t": "じゃあ、また。",
+         "r": "Jā, mata.",
+         "es": "Nos vemos.",
+         "also": [
+          "また ね",
+          "また あした",
+          "バイバイ"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "tren",
+     "title": "El tren",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "scenes": [
+        "No tienes reloj. Pregunta la hora.",
+        "Crees que llegas tarde. Pregunta la hora.",
+        "Tu teléfono se apagó. Pregunta la hora."
+       ],
+       "answers": [
+        {
+         "t": "いま なんじ です か。",
+         "r": "Ima nanji desu ka.",
+         "es": "¿Qué hora es?",
+         "also": [
+          "なんじ です か",
+          "すみません、なんじ です か"
+         ],
+         "reply": [
+          {
+           "t": "いちじ です。",
+           "r": "ichi-ji desu.",
+           "es": "La 1."
+          },
+          {
+           "t": "にじはん です。",
+           "r": "ni-ji han desu.",
+           "es": "Las 2 y media."
+          },
+          {
+           "t": "よじ です。",
+           "r": "yo-ji desu.",
+           "es": "Las 4."
+          },
+          {
+           "t": "ごじはん です。",
+           "r": "go-ji han desu.",
+           "es": "Las 5 y media."
+          },
+          {
+           "t": "しちじ です。",
+           "r": "shichi-ji desu.",
+           "es": "Las 7."
+          },
+          {
+           "t": "はちじはん です。",
+           "r": "hachi-ji han desu.",
+           "es": "Las 8 y media."
+          },
+          {
+           "t": "じゅうじ です。",
+           "r": "jū-ji desu.",
+           "es": "Las 10."
+          },
+          {
+           "t": "じゅういちじはん です。",
+           "r": "jūichi-ji han desu.",
+           "es": "Las 11 y media."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "scenes": [
+        "Repite la hora del tren."
+       ],
+       "say": [
+        {
+         "t": "でんしゃ は {} です。",
+         "r": "Densha wa {} desu.",
+         "es": "El tren sale a {}."
+        }
+       ],
+       "pool": "bHoras",
+       "answers": [
+        {
+         "t": "{} です ね。",
+         "r": "{} desu ne.",
+         "es": "A {}, ¿verdad?",
+         "also": [
+          "{}",
+          "{} です か"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "はい、そう です。",
+           "r": "Hai, sō desu.",
+           "es": "Sí, así es."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "scenes": [
+        "Te abren la puerta.",
+        "Rei te presta su paraguas.",
+        "Te traen la comida.",
+        "Alguien recoge tu cartera y te la da.",
+        "Te dicen cómo llegar."
+       ],
+       "answers": [
+        {
+         "t": "ありがとう ございます。",
+         "r": "Arigatō gozaimasu.",
+         "es": "Muchas gracias.",
+         "also": [
+          "ありがとう",
+          "どうも ありがとう ございます"
+         ],
+         "reply": [
+          {
+           "t": "どういたしまして。",
+           "r": "Dō itashimashite.",
+           "es": "De nada."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cosas",
+   "title": "Esto, eso, aquello",
+   "intro": "Preguntar qué es algo y de quién es.",
+   "teach": [
+    {
+     "t": "これ は なん です か。",
+     "r": "Kore wa nan desu ka.",
+     "es": "¿Qué es esto?"
+    },
+    {
+     "t": "それ です。",
+     "r": "Sore desu.",
+     "es": "Es ese."
+    },
+    {
+     "t": "あれ です。",
+     "r": "Are desu.",
+     "es": "Es aquel."
+    },
+    {
+     "t": "わたし の かさ です。",
+     "r": "Watashi no kasa desu.",
+     "es": "Es mi paraguas."
+    },
+    {
+     "t": "だれ の です か。",
+     "r": "Dare no desu ka.",
+     "es": "¿De quién es?"
+    }
+   ],
+   "turns": [
+    {
+     "scenes": [
+      "Rei te muestra {}."
+     ],
+     "say": [
+      {
+       "t": "これ は なん です か。",
+       "r": "Kore wa nan desu ka.",
+       "es": "¿Qué es esto?"
+      }
+     ],
+     "pool": "bCosas",
+     "answers": [
+      {
+       "t": "{} です。",
+       "r": "{} desu.",
+       "es": "Es {}.",
+       "also": [
+        "それ は {} です",
+        "{}"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "あ、{} です か。",
+         "r": "A, {} desu ka.",
+         "es": "Ah, {}."
+        },
+        {
+         "t": "ありがとう！",
+         "r": "Arigatō!",
+         "es": "¡Gracias!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "これ は {} です か。",
+       "r": "Kore wa {} desu ka.",
+       "es": "¿Esto es {}?"
+      }
+     ],
+     "pool": "bCosas",
+     "answers": [
+      {
+       "t": "はい、そう です。",
+       "r": "Hai, sō desu.",
+       "es": "Sí, así es.",
+       "also": [
+        "はい",
+        "そう です"
+       ],
+       "reply": [
+        {
+         "t": "やった！",
+         "r": "Yatta!",
+         "es": "¡Bien!"
+        }
+       ]
+      },
+      {
+       "t": "いいえ、ちがいます。",
+       "r": "Iie, chigaimasu.",
+       "es": "No, no es así.",
+       "also": [
+        "いいえ",
+        "ちがいます"
+       ],
+       "reply": [
+        {
+         "t": "え？なん です か。",
+         "r": "E? Nan desu ka.",
+         "es": "¿Eh? ¿Qué es?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Ves algo raro en la tienda. Pregunta qué es.",
+      "Te sirven un plato desconocido.",
+      "Encuentras un papel en tu bolso."
+     ],
+     "answers": [
+      {
+       "t": "これ は なん です か。",
+       "r": "Kore wa nan desu ka.",
+       "es": "¿Qué es esto?",
+       "also": [
+        "それ は なん です か",
+        "なん です か"
+       ],
+       "reply": [
+        {
+         "t": "おちゃ です。",
+         "r": "Ocha desu.",
+         "es": "Es té."
+        },
+        {
+         "t": "ちず です。",
+         "r": "Chizu desu.",
+         "es": "Es un mapa."
+        },
+        {
+         "t": "おにぎり です。",
+         "r": "Onigiri desu.",
+         "es": "Es un onigiri."
+        },
+        {
+         "t": "きっぷ です。",
+         "r": "Kippu desu.",
+         "es": "Es un boleto."
+        },
+        {
+         "t": "とけい です。",
+         "r": "Tokei desu.",
+         "es": "Es un reloj."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "これ は だれ の {} です か。",
+       "r": "Kore wa dare no {} desu ka.",
+       "es": "¿De quién es {}?"
+      }
+     ],
+     "pool": "bCosas",
+     "answers": [
+      {
+       "t": "わたし の です。",
+       "r": "Watashi no desu.",
+       "es": "Es mío.",
+       "also": [
+        "わたし の"
+       ],
+       "reply": [
+        {
+         "t": "はい、どうぞ。",
+         "r": "Hai, dōzo.",
+         "es": "Aquí tienes."
+        }
+       ]
+      },
+      {
+       "t": "わたし の じゃない です。",
+       "r": "Watashi no janai desu.",
+       "es": "No es mío.",
+       "also": [
+        "わたし の じゃ ありません",
+        "ちがいます"
+       ],
+       "reply": [
+        {
+         "t": "そう です か。",
+         "r": "Sō desu ka.",
+         "es": "Ah, ya veo."
+        }
+       ]
+      },
+      {
+       "t": "わかりません。",
+       "r": "Wakarimasen.",
+       "es": "No sé, no entiendo.",
+       "also": [
+        "すみません、わかりません"
+       ],
+       "reply": [
+        {
+         "t": "そう です か。",
+         "r": "Sō desu ka.",
+         "es": "Ah, ya veo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Alguien toma {}. Di que es tuyo."
+     ],
+     "pool": "bCosas",
+     "answers": [
+      {
+       "t": "わたし の {} です。",
+       "r": "Watashi no {} desu.",
+       "es": "Esto es mío: {}.",
+       "also": [
+        "それ は わたし の {} です"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "あ、すみません！",
+         "r": "A, sumimasen!",
+         "es": "¡Ay, perdón!"
+        },
+        {
+         "t": "はい、どうぞ。",
+         "r": "Hai, dōzo.",
+         "es": "Aquí tienes."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Encuentras {}. Pregunta si es de Rei."
+     ],
+     "pool": "bCosas",
+     "answers": [
+      {
+       "t": "レイ さん の {} です か。",
+       "r": "Rei-san no {} desu ka.",
+       "es": "¿Es de Rei? {}.",
+       "also": [
+        "あなた の {} です か"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、わたし の です。",
+         "r": "Hai, watashi no desu.",
+         "es": "Sí, es mío."
+        },
+        {
+         "t": "いいえ、ハナ さん の です。",
+         "r": "Iie, Hana-san no desu.",
+         "es": "No, es de Hana."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "{} は どれ です か。",
+       "r": "{} wa dore desu ka.",
+       "es": "¿Cuál es {}?"
+      }
+     ],
+     "pool": "bCosas",
+     "answers": [
+      {
+       "t": "これ です。",
+       "r": "Kore desu.",
+       "es": "Es este.",
+       "also": [
+        "これ"
+       ],
+       "reply": [
+        {
+         "t": "ありがとう！",
+         "r": "Arigatō!",
+         "es": "¡Gracias!"
+        }
+       ]
+      },
+      {
+       "t": "それ です。",
+       "r": "Sore desu.",
+       "es": "Es ese.",
+       "also": [
+        "それ"
+       ],
+       "reply": [
+        {
+         "t": "あ、これ です ね。",
+         "r": "A, kore desu ne.",
+         "es": "Ah, este."
+        }
+       ]
+      },
+      {
+       "t": "あれ です。",
+       "r": "Are desu.",
+       "es": "Es aquel.",
+       "also": [
+        "あれ"
+       ],
+       "reply": [
+        {
+         "t": "あ、あれ です ね。",
+         "r": "A, are desu ne.",
+         "es": "Ah, aquel."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "talks": [
+    {
+     "id": "perdido",
+     "title": "Objetos perdidos",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "これ は だれ の {} です か。",
+         "r": "Kore wa dare no {} desu ka.",
+         "es": "¿De quién es {}?"
+        }
+       ],
+       "pool": "bCosas",
+       "answers": [
+        {
+         "t": "わたし の です。",
+         "r": "Watashi no desu.",
+         "es": "Es mío.",
+         "also": [
+          "わたし の"
+         ],
+         "reply": [
+          {
+           "t": "はい、どうぞ。",
+           "r": "Hai, dōzo.",
+           "es": "Aquí tienes."
+          }
+         ],
+         "go": "t1"
+        },
+        {
+         "t": "わたし の じゃない です。",
+         "r": "Watashi no janai desu.",
+         "es": "No es mío.",
+         "also": [
+          "わたし の じゃ ありません",
+          "ちがいます"
+         ],
+         "reply": [
+          {
+           "t": "そう です か。",
+           "r": "Sō desu ka.",
+           "es": "Ah, ya veo."
+          }
+         ],
+         "go": "t1"
+        },
+        {
+         "t": "わかりません。",
+         "r": "Wakarimasen.",
+         "es": "No sé, no entiendo.",
+         "also": [
+          "すみません、わかりません"
+         ],
+         "reply": [
+          {
+           "t": "そう です か。",
+           "r": "Sō desu ka.",
+           "es": "Ah, ya veo."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "scenes": [
+        "Rei te muestra {}."
+       ],
+       "say": [
+        {
+         "t": "これ は なん です か。",
+         "r": "Kore wa nan desu ka.",
+         "es": "¿Qué es esto?"
+        }
+       ],
+       "pool": "bCosas",
+       "answers": [
+        {
+         "t": "{} です。",
+         "r": "{} desu.",
+         "es": "Es {}.",
+         "also": [
+          "それ は {} です",
+          "{}"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "あ、{} です か。",
+           "r": "A, {} desu ka.",
+           "es": "Ah, {}."
+          },
+          {
+           "t": "ありがとう！",
+           "r": "Arigatō!",
+           "es": "¡Gracias!"
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "scenes": [
+        "Encuentras {}. Pregunta si es de Rei."
+       ],
+       "pool": "bCosas",
+       "answers": [
+        {
+         "t": "レイ さん の {} です か。",
+         "r": "Rei-san no {} desu ka.",
+         "es": "¿Es de Rei? {}.",
+         "also": [
+          "あなた の {} です か"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "はい、わたし の です。",
+           "r": "Hai, watashi no desu.",
+           "es": "Sí, es mío."
+          },
+          {
+           "t": "いいえ、ハナ さん の です。",
+           "r": "Iie, Hana-san no desu.",
+           "es": "No, es de Hana."
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "scenes": [
+        "Te abren la puerta.",
+        "Rei te presta su paraguas.",
+        "Te traen la comida.",
+        "Alguien recoge tu cartera y te la da.",
+        "Te dicen cómo llegar."
+       ],
+       "answers": [
+        {
+         "t": "ありがとう ございます。",
+         "r": "Arigatō gozaimasu.",
+         "es": "Muchas gracias.",
+         "also": [
+          "ありがとう",
+          "どうも ありがとう ございます"
+         ],
+         "reply": [
+          {
+           "t": "どういたしまして。",
+           "r": "Dō itashimashite.",
+           "es": "De nada."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "curioso",
+     "title": "Todo es nuevo",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "scenes": [
+        "Ves algo raro en la tienda. Pregunta qué es.",
+        "Te sirven un plato desconocido.",
+        "Encuentras un papel en tu bolso."
+       ],
+       "answers": [
+        {
+         "t": "これ は なん です か。",
+         "r": "Kore wa nan desu ka.",
+         "es": "¿Qué es esto?",
+         "also": [
+          "それ は なん です か",
+          "なん です か"
+         ],
+         "reply": [
+          {
+           "t": "おちゃ です。",
+           "r": "Ocha desu.",
+           "es": "Es té."
+          },
+          {
+           "t": "ちず です。",
+           "r": "Chizu desu.",
+           "es": "Es un mapa."
+          },
+          {
+           "t": "おにぎり です。",
+           "r": "Onigiri desu.",
+           "es": "Es un onigiri."
+          },
+          {
+           "t": "きっぷ です。",
+           "r": "Kippu desu.",
+           "es": "Es un boleto."
+          },
+          {
+           "t": "とけい です。",
+           "r": "Tokei desu.",
+           "es": "Es un reloj."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "say": [
+        {
+         "t": "これ は {} です か。",
+         "r": "Kore wa {} desu ka.",
+         "es": "¿Esto es {}?"
+        }
+       ],
+       "pool": "bCosas",
+       "answers": [
+        {
+         "t": "はい、そう です。",
+         "r": "Hai, sō desu.",
+         "es": "Sí, así es.",
+         "also": [
+          "はい",
+          "そう です"
+         ],
+         "reply": [
+          {
+           "t": "やった！",
+           "r": "Yatta!",
+           "es": "¡Bien!"
+          }
+         ],
+         "go": "t2"
+        },
+        {
+         "t": "いいえ、ちがいます。",
+         "r": "Iie, chigaimasu.",
+         "es": "No, no es así.",
+         "also": [
+          "いいえ",
+          "ちがいます"
+         ],
+         "reply": [
+          {
+           "t": "え？なん です か。",
+           "r": "E? Nan desu ka.",
+           "es": "¿Eh? ¿Qué es?"
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "say": [
+        {
+         "t": "{} は どれ です か。",
+         "r": "{} wa dore desu ka.",
+         "es": "¿Cuál es {}?"
+        }
+       ],
+       "pool": "bCosas",
+       "answers": [
+        {
+         "t": "これ です。",
+         "r": "Kore desu.",
+         "es": "Es este.",
+         "also": [
+          "これ"
+         ],
+         "reply": [
+          {
+           "t": "ありがとう！",
+           "r": "Arigatō!",
+           "es": "¡Gracias!"
+          }
+         ]
+        },
+        {
+         "t": "それ です。",
+         "r": "Sore desu.",
+         "es": "Es ese.",
+         "also": [
+          "それ"
+         ],
+         "reply": [
+          {
+           "t": "あ、これ です ね。",
+           "r": "A, kore desu ne.",
+           "es": "Ah, este."
+          }
+         ]
+        },
+        {
+         "t": "あれ です。",
+         "r": "Are desu.",
+         "es": "Es aquel.",
+         "also": [
+          "あれ"
+         ],
+         "reply": [
+          {
+           "t": "あ、あれ です ね。",
+           "r": "A, are desu ne.",
+           "es": "Ah, aquel."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "comprar",
+   "title": "¿Cuánto cuesta?",
+   "intro": "Pedir, preguntar precios y pagar.",
+   "teach": [
+    {
+     "t": "みず を ください。",
+     "r": "Mizu o kudasai.",
+     "es": "Deme agua, por favor."
+    },
+    {
+     "t": "いくら です か。",
+     "r": "Ikura desu ka.",
+     "es": "¿Cuánto cuesta?"
+    },
+    {
+     "t": "ごひゃくえん です。",
+     "r": "Gohyaku-en desu.",
+     "es": "Son 500 yenes."
+    },
+    {
+     "t": "メニュー を ください。",
+     "r": "Menyū o kudasai.",
+     "es": "El menú, por favor."
+    },
+    {
+     "t": "カード で おねがいします。",
+     "r": "Kādo de onegaishimasu.",
+     "es": "Con tarjeta, por favor."
+    },
+    {
+     "t": "おいしい です！",
+     "r": "Oishii desu!",
+     "es": "¡Está rico!"
+    }
+   ],
+   "turns": [
+    {
+     "say": [
+      {
+       "t": "いらっしゃいませ！ごちゅうもん は？",
+       "r": "Irasshaimase! Go-chūmon wa?",
+       "es": "¡Bienvenido! ¿Qué va a pedir?"
+      },
+      {
+       "t": "なに に します か。",
+       "r": "Nani ni shimasu ka.",
+       "es": "¿Qué va a tomar?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "{} を ください。",
+       "r": "{} o kudasai.",
+       "es": "Deme {}, por favor.",
+       "also": [
+        "{} おねがいします",
+        "{} を おねがいします",
+        "{} ください"
+       ],
+       "pool": "bComida",
+       "reply": [
+        {
+         "t": "はい、{} です ね。",
+         "r": "Hai, {} desu ne.",
+         "es": "Muy bien, {}."
+        },
+        {
+         "t": "かしこまりました。",
+         "r": "Kashikomarimashita.",
+         "es": "Enseguida."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Quieres {}. Pídelo."
+     ],
+     "pool": "bComida",
+     "answers": [
+      {
+       "t": "{} を ください。",
+       "r": "{} o kudasai.",
+       "es": "Deme {}, por favor.",
+       "also": [
+        "{} おねがいします",
+        "{} を おねがいします",
+        "{} ください"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、{} です ね。",
+         "r": "Hai, {} desu ne.",
+         "es": "Muy bien, {}."
+        },
+        {
+         "t": "はい、どうぞ。",
+         "r": "Hai, dōzo.",
+         "es": "Aquí tiene."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Pregunta el precio: {}."
+     ],
+     "pool": "bComida",
+     "answers": [
+      {
+       "t": "{} は いくら です か。",
+       "r": "{} wa ikura desu ka.",
+       "es": "¿Cuánto cuesta? {}.",
+       "also": [
+        "いくら です か"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "ひゃくえん です。",
+         "r": "hyaku-en desu.",
+         "es": "Son 100 yenes."
+        },
+        {
+         "t": "にひゃくえん です。",
+         "r": "nihyaku-en desu.",
+         "es": "Son 200 yenes."
+        },
+        {
+         "t": "さんびゃくえん です。",
+         "r": "sanbyaku-en desu.",
+         "es": "Son 300 yenes."
+        },
+        {
+         "t": "ごひゃくえん です。",
+         "r": "gohyaku-en desu.",
+         "es": "Son 500 yenes."
+        },
+        {
+         "t": "ななひゃくえん です。",
+         "r": "nanahyaku-en desu.",
+         "es": "Son 700 yenes."
+        },
+        {
+         "t": "きゅうひゃくえん です。",
+         "r": "kyūhyaku-en desu.",
+         "es": "Son 900 yenes."
+        },
+        {
+         "t": "せんにひゃくえん です。",
+         "r": "sennihyaku-en desu.",
+         "es": "Son 1200 yenes."
+        },
+        {
+         "t": "にせんえん です。",
+         "r": "nisen-en desu.",
+         "es": "Son 2000 yenes."
+        },
+        {
+         "t": "ごせんえん です。",
+         "r": "gosen-en desu.",
+         "es": "Son 5000 yenes."
+        },
+        {
+         "t": "いちまんえん です。",
+         "r": "ichiman-en desu.",
+         "es": "Son 10000 yenes."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Te gusta esa camiseta. Pregunta el precio.",
+      "Terminas de comer y quieres pagar.",
+      "El precio no se ve. Pregunta."
+     ],
+     "answers": [
+      {
+       "t": "いくら です か。",
+       "r": "Ikura desu ka.",
+       "es": "¿Cuánto cuesta?",
+       "also": [
+        "これ は いくら です か",
+        "おいくら です か"
+       ],
+       "reply": [
+        {
+         "t": "ひゃくえん です。",
+         "r": "hyaku-en desu.",
+         "es": "Son 100 yenes."
+        },
+        {
+         "t": "にひゃくえん です。",
+         "r": "nihyaku-en desu.",
+         "es": "Son 200 yenes."
+        },
+        {
+         "t": "さんびゃくえん です。",
+         "r": "sanbyaku-en desu.",
+         "es": "Son 300 yenes."
+        },
+        {
+         "t": "ごひゃくえん です。",
+         "r": "gohyaku-en desu.",
+         "es": "Son 500 yenes."
+        },
+        {
+         "t": "ななひゃくえん です。",
+         "r": "nanahyaku-en desu.",
+         "es": "Son 700 yenes."
+        },
+        {
+         "t": "きゅうひゃくえん です。",
+         "r": "kyūhyaku-en desu.",
+         "es": "Son 900 yenes."
+        },
+        {
+         "t": "せんにひゃくえん です。",
+         "r": "sennihyaku-en desu.",
+         "es": "Son 1200 yenes."
+        },
+        {
+         "t": "にせんえん です。",
+         "r": "nisen-en desu.",
+         "es": "Son 2000 yenes."
+        },
+        {
+         "t": "ごせんえん です。",
+         "r": "gosen-en desu.",
+         "es": "Son 5000 yenes."
+        },
+        {
+         "t": "いちまんえん です。",
+         "r": "ichiman-en desu.",
+         "es": "Son 10000 yenes."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Estás en la caja. Repite el precio."
+     ],
+     "say": [
+      {
+       "t": "{} です。",
+       "r": "{} desu.",
+       "es": "Son {}."
+      },
+      {
+       "t": "ぜんぶ で {} です。",
+       "r": "Zenbu de {} desu.",
+       "es": "En total son {}."
+      }
+     ],
+     "pool": "bPrecios",
+     "answers": [
+      {
+       "t": "{} です ね。",
+       "r": "{} desu ne.",
+       "es": "{}, ¿verdad?",
+       "also": [
+        "{}",
+        "{} です か",
+        "はい、{} です ね"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、ありがとう ございます。",
+         "r": "Hai, arigatō gozaimasu.",
+         "es": "Sí, muchas gracias."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "ふくろ は いります か。",
+       "r": "Fukuro wa irimasu ka.",
+       "es": "¿Necesita bolsa?"
+      },
+      {
+       "t": "はし は いります か。",
+       "r": "Hashi wa irimasu ka.",
+       "es": "¿Necesita palillos?"
+      },
+      {
+       "t": "レシート は いります か。",
+       "r": "Reshīto wa irimasu ka.",
+       "es": "¿Quiere el recibo?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "はい、おねがいします。",
+       "r": "Hai, onegaishimasu.",
+       "es": "Sí, por favor.",
+       "also": [
+        "おねがいします"
+       ],
+       "reply": [
+        {
+         "t": "はい、どうぞ。",
+         "r": "Hai, dōzo.",
+         "es": "Aquí tiene."
+        }
+       ]
+      },
+      {
+       "t": "いいえ、だいじょうぶ です。",
+       "r": "Iie, daijōbu desu.",
+       "es": "No, así estoy bien.",
+       "also": [
+        "だいじょうぶ です",
+        "けっこう です",
+        "いいえ、けっこう です"
+       ],
+       "reply": [
+        {
+         "t": "わかりました。",
+         "r": "Wakarimashita.",
+         "es": "De acuerdo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "げんきん です か、カード です か。",
+       "r": "Genkin desu ka, kādo desu ka.",
+       "es": "¿Efectivo o tarjeta?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "カード で おねがいします。",
+       "r": "Kādo de onegaishimasu.",
+       "es": "Con tarjeta, por favor.",
+       "also": [
+        "カード です",
+        "カード"
+       ],
+       "reply": [
+        {
+         "t": "はい、どうぞ。",
+         "r": "Hai, dōzo.",
+         "es": "Sí, adelante."
+        }
+       ]
+      },
+      {
+       "t": "げんきん で おねがいします。",
+       "r": "Genkin de onegaishimasu.",
+       "es": "En efectivo, por favor.",
+       "also": [
+        "げんきん です",
+        "げんきん"
+       ],
+       "reply": [
+        {
+         "t": "ありがとう ございます。",
+         "r": "Arigatō gozaimasu.",
+         "es": "Muchas gracias."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "{} は おいしい です か。",
+       "r": "{} wa oishii desu ka.",
+       "es": "¿Está rico? {}."
+      }
+     ],
+     "pool": "bComida",
+     "answers": [
+      {
+       "t": "はい、おいしい です！",
+       "r": "Hai, oishii desu!",
+       "es": "¡Sí, está rico!",
+       "also": [
+        "おいしい です",
+        "とても おいしい です",
+        "はい"
+       ],
+       "reply": [
+        {
+         "t": "よかった！",
+         "r": "Yokatta!",
+         "es": "¡Me alegro!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Te sientas en un restaurante y no hay menú.",
+      "Quieres pedir algo más. Pide el menú."
+     ],
+     "answers": [
+      {
+       "t": "メニュー を ください。",
+       "r": "Menyū o kudasai.",
+       "es": "El menú, por favor.",
+       "also": [
+        "メニュー おねがいします",
+        "メニュー を おねがいします"
+       ],
+       "reply": [
+        {
+         "t": "はい、どうぞ。",
+         "r": "Hai, dōzo.",
+         "es": "Aquí tiene."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "おのみもの は？",
+       "r": "O-nomimono wa?",
+       "es": "¿Para beber?"
+      }
+     ],
+     "answers": [
+      {
+       "t": "{} を ください。",
+       "r": "{} o kudasai.",
+       "es": "Deme {}, por favor.",
+       "also": [
+        "{} おねがいします",
+        "{} を おねがいします",
+        "{} ください"
+       ],
+       "pool": "bComida",
+       "reply": [
+        {
+         "t": "はい、{} です ね。",
+         "r": "Hai, {} desu ne.",
+         "es": "Muy bien, {}."
+        },
+        {
+         "t": "かしこまりました。",
+         "r": "Kashikomarimashita.",
+         "es": "Enseguida."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "talks": [
+    {
+     "id": "restaurante",
+     "title": "Comes en un restaurante",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "scenes": [
+        "Restaurante. Van a comer: {}."
+       ],
+       "say": [
+        {
+         "t": "いらっしゃいませ。なんめいさま です か。",
+         "r": "Irasshaimase. Nanmei-sama desu ka.",
+         "es": "Bienvenidos. ¿Cuántas personas son?"
+        }
+       ],
+       "pool": "bPersonas",
+       "answers": [
+        {
+         "t": "{} です。",
+         "r": "{} desu.",
+         "es": "Somos: {}.",
+         "also": [
+          "{}"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "{} です ね。こちら へ どうぞ。",
+           "r": "{} desu ne. Kochira e dōzo.",
+           "es": "{}. Por aquí, por favor."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "scenes": [
+        "Te sientas en un restaurante y no hay menú.",
+        "Quieres pedir algo más. Pide el menú."
+       ],
+       "answers": [
+        {
+         "t": "メニュー を ください。",
+         "r": "Menyū o kudasai.",
+         "es": "El menú, por favor.",
+         "also": [
+          "メニュー おねがいします",
+          "メニュー を おねがいします"
+         ],
+         "reply": [
+          {
+           "t": "はい、どうぞ。",
+           "r": "Hai, dōzo.",
+           "es": "Aquí tiene."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "say": [
+        {
+         "t": "いらっしゃいませ！ごちゅうもん は？",
+         "r": "Irasshaimase! Go-chūmon wa?",
+         "es": "¡Bienvenido! ¿Qué va a pedir?"
+        },
+        {
+         "t": "なに に します か。",
+         "r": "Nani ni shimasu ka.",
+         "es": "¿Qué va a tomar?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "{} を ください。",
+         "r": "{} o kudasai.",
+         "es": "Deme {}, por favor.",
+         "also": [
+          "{} おねがいします",
+          "{} を おねがいします",
+          "{} ください"
+         ],
+         "pool": "bComida",
+         "reply": [
+          {
+           "t": "はい、{} です ね。",
+           "r": "Hai, {} desu ne.",
+           "es": "Muy bien, {}."
+          },
+          {
+           "t": "かしこまりました。",
+           "r": "Kashikomarimashita.",
+           "es": "Enseguida."
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "say": [
+        {
+         "t": "おのみもの は？",
+         "r": "O-nomimono wa?",
+         "es": "¿Para beber?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "{} を ください。",
+         "r": "{} o kudasai.",
+         "es": "Deme {}, por favor.",
+         "also": [
+          "{} おねがいします",
+          "{} を おねがいします",
+          "{} ください"
+         ],
+         "pool": "bComida",
+         "reply": [
+          {
+           "t": "はい、{} です ね。",
+           "r": "Hai, {} desu ne.",
+           "es": "Muy bien, {}."
+          },
+          {
+           "t": "かしこまりました。",
+           "r": "Kashikomarimashita.",
+           "es": "Enseguida."
+          }
+         ],
+         "go": "t4"
+        }
+       ]
+      },
+      "t4": {
+       "say": [
+        {
+         "t": "{} は おいしい です か。",
+         "r": "{} wa oishii desu ka.",
+         "es": "¿Está rico? {}."
+        }
+       ],
+       "pool": "bComida",
+       "answers": [
+        {
+         "t": "はい、おいしい です！",
+         "r": "Hai, oishii desu!",
+         "es": "¡Sí, está rico!",
+         "also": [
+          "おいしい です",
+          "とても おいしい です",
+          "はい"
+         ],
+         "reply": [
+          {
+           "t": "よかった！",
+           "r": "Yokatta!",
+           "es": "¡Me alegro!"
+          }
+         ],
+         "go": "t5"
+        }
+       ]
+      },
+      "t5": {
+       "scenes": [
+        "Te gusta esa camiseta. Pregunta el precio.",
+        "Terminas de comer y quieres pagar.",
+        "El precio no se ve. Pregunta."
+       ],
+       "answers": [
+        {
+         "t": "いくら です か。",
+         "r": "Ikura desu ka.",
+         "es": "¿Cuánto cuesta?",
+         "also": [
+          "これ は いくら です か",
+          "おいくら です か"
+         ],
+         "reply": [
+          {
+           "t": "ひゃくえん です。",
+           "r": "hyaku-en desu.",
+           "es": "Son 100 yenes."
+          },
+          {
+           "t": "にひゃくえん です。",
+           "r": "nihyaku-en desu.",
+           "es": "Son 200 yenes."
+          },
+          {
+           "t": "さんびゃくえん です。",
+           "r": "sanbyaku-en desu.",
+           "es": "Son 300 yenes."
+          },
+          {
+           "t": "ごひゃくえん です。",
+           "r": "gohyaku-en desu.",
+           "es": "Son 500 yenes."
+          },
+          {
+           "t": "ななひゃくえん です。",
+           "r": "nanahyaku-en desu.",
+           "es": "Son 700 yenes."
+          },
+          {
+           "t": "きゅうひゃくえん です。",
+           "r": "kyūhyaku-en desu.",
+           "es": "Son 900 yenes."
+          },
+          {
+           "t": "せんにひゃくえん です。",
+           "r": "sennihyaku-en desu.",
+           "es": "Son 1200 yenes."
+          },
+          {
+           "t": "にせんえん です。",
+           "r": "nisen-en desu.",
+           "es": "Son 2000 yenes."
+          },
+          {
+           "t": "ごせんえん です。",
+           "r": "gosen-en desu.",
+           "es": "Son 5000 yenes."
+          },
+          {
+           "t": "いちまんえん です。",
+           "r": "ichiman-en desu.",
+           "es": "Son 10000 yenes."
+          }
+         ],
+         "go": "t6"
+        }
+       ]
+      },
+      "t6": {
+       "say": [
+        {
+         "t": "げんきん です か、カード です か。",
+         "r": "Genkin desu ka, kādo desu ka.",
+         "es": "¿Efectivo o tarjeta?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "カード で おねがいします。",
+         "r": "Kādo de onegaishimasu.",
+         "es": "Con tarjeta, por favor.",
+         "also": [
+          "カード です",
+          "カード"
+         ],
+         "reply": [
+          {
+           "t": "はい、どうぞ。",
+           "r": "Hai, dōzo.",
+           "es": "Sí, adelante."
+          }
+         ]
+        },
+        {
+         "t": "げんきん で おねがいします。",
+         "r": "Genkin de onegaishimasu.",
+         "es": "En efectivo, por favor.",
+         "also": [
+          "げんきん です",
+          "げんきん"
+         ],
+         "reply": [
+          {
+           "t": "ありがとう ございます。",
+           "r": "Arigatō gozaimasu.",
+           "es": "Muchas gracias."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "konbini",
+     "title": "En la tienda",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "say": [
+        {
+         "t": "いらっしゃいませ！",
+         "r": "Irasshaimase!",
+         "es": "¡Bienvenido!"
+        }
+       ],
+       "answers": [
+        {
+         "t": "こんにちは。",
+         "r": "Konnichiwa.",
+         "es": "Hola, buenas tardes.",
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "scenes": [
+        "Pregunta el precio: {}."
+       ],
+       "pool": "bComida",
+       "answers": [
+        {
+         "t": "{} は いくら です か。",
+         "r": "{} wa ikura desu ka.",
+         "es": "¿Cuánto cuesta? {}.",
+         "also": [
+          "いくら です か"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "ひゃくえん です。",
+           "r": "hyaku-en desu.",
+           "es": "Son 100 yenes."
+          },
+          {
+           "t": "にひゃくえん です。",
+           "r": "nihyaku-en desu.",
+           "es": "Son 200 yenes."
+          },
+          {
+           "t": "さんびゃくえん です。",
+           "r": "sanbyaku-en desu.",
+           "es": "Son 300 yenes."
+          },
+          {
+           "t": "ごひゃくえん です。",
+           "r": "gohyaku-en desu.",
+           "es": "Son 500 yenes."
+          },
+          {
+           "t": "ななひゃくえん です。",
+           "r": "nanahyaku-en desu.",
+           "es": "Son 700 yenes."
+          },
+          {
+           "t": "きゅうひゃくえん です。",
+           "r": "kyūhyaku-en desu.",
+           "es": "Son 900 yenes."
+          },
+          {
+           "t": "せんにひゃくえん です。",
+           "r": "sennihyaku-en desu.",
+           "es": "Son 1200 yenes."
+          },
+          {
+           "t": "にせんえん です。",
+           "r": "nisen-en desu.",
+           "es": "Son 2000 yenes."
+          },
+          {
+           "t": "ごせんえん です。",
+           "r": "gosen-en desu.",
+           "es": "Son 5000 yenes."
+          },
+          {
+           "t": "いちまんえん です。",
+           "r": "ichiman-en desu.",
+           "es": "Son 10000 yenes."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "scenes": [
+        "Quieres {}. Pídelo."
+       ],
+       "pool": "bComida",
+       "answers": [
+        {
+         "t": "{} を ください。",
+         "r": "{} o kudasai.",
+         "es": "Deme {}, por favor.",
+         "also": [
+          "{} おねがいします",
+          "{} を おねがいします",
+          "{} ください"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "はい、{} です ね。",
+           "r": "Hai, {} desu ne.",
+           "es": "Muy bien, {}."
+          },
+          {
+           "t": "はい、どうぞ。",
+           "r": "Hai, dōzo.",
+           "es": "Aquí tiene."
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "scenes": [
+        "Estás en la caja. Repite el precio."
+       ],
+       "say": [
+        {
+         "t": "{} です。",
+         "r": "{} desu.",
+         "es": "Son {}."
+        },
+        {
+         "t": "ぜんぶ で {} です。",
+         "r": "Zenbu de {} desu.",
+         "es": "En total son {}."
+        }
+       ],
+       "pool": "bPrecios",
+       "answers": [
+        {
+         "t": "{} です ね。",
+         "r": "{} desu ne.",
+         "es": "{}, ¿verdad?",
+         "also": [
+          "{}",
+          "{} です か",
+          "はい、{} です ね"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "はい、ありがとう ございます。",
+           "r": "Hai, arigatō gozaimasu.",
+           "es": "Sí, muchas gracias."
+          }
+         ],
+         "go": "t4"
+        }
+       ]
+      },
+      "t4": {
+       "say": [
+        {
+         "t": "ふくろ は いります か。",
+         "r": "Fukuro wa irimasu ka.",
+         "es": "¿Necesita bolsa?"
+        },
+        {
+         "t": "はし は いります か。",
+         "r": "Hashi wa irimasu ka.",
+         "es": "¿Necesita palillos?"
+        },
+        {
+         "t": "レシート は いります か。",
+         "r": "Reshīto wa irimasu ka.",
+         "es": "¿Quiere el recibo?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "はい、おねがいします。",
+         "r": "Hai, onegaishimasu.",
+         "es": "Sí, por favor.",
+         "also": [
+          "おねがいします"
+         ],
+         "reply": [
+          {
+           "t": "はい、どうぞ。",
+           "r": "Hai, dōzo.",
+           "es": "Aquí tiene."
+          }
+         ],
+         "go": "t5"
+        },
+        {
+         "t": "いいえ、だいじょうぶ です。",
+         "r": "Iie, daijōbu desu.",
+         "es": "No, así estoy bien.",
+         "also": [
+          "だいじょうぶ です",
+          "けっこう です",
+          "いいえ、けっこう です"
+         ],
+         "reply": [
+          {
+           "t": "わかりました。",
+           "r": "Wakarimashita.",
+           "es": "De acuerdo."
+          }
+         ],
+         "go": "t5"
+        }
+       ]
+      },
+      "t5": {
+       "say": [
+        {
+         "t": "げんきん です か、カード です か。",
+         "r": "Genkin desu ka, kādo desu ka.",
+         "es": "¿Efectivo o tarjeta?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "カード で おねがいします。",
+         "r": "Kādo de onegaishimasu.",
+         "es": "Con tarjeta, por favor.",
+         "also": [
+          "カード です",
+          "カード"
+         ],
+         "reply": [
+          {
+           "t": "はい、どうぞ。",
+           "r": "Hai, dōzo.",
+           "es": "Sí, adelante."
+          }
+         ]
+        },
+        {
+         "t": "げんきん で おねがいします。",
+         "r": "Genkin de onegaishimasu.",
+         "es": "En efectivo, por favor.",
+         "also": [
+          "げんきん です",
+          "げんきん"
+         ],
+         "reply": [
+          {
+           "t": "ありがとう ございます。",
+           "r": "Arigatō gozaimasu.",
+           "es": "Muchas gracias."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "lugares",
+   "title": "¿Dónde está?",
+   "intro": "Encontrar un lugar y tomar un taxi.",
+   "teach": [
+    {
+     "t": "トイレ は どこ です か。",
+     "r": "Toire wa doko desu ka.",
+     "es": "¿Dónde está el baño?"
+    },
+    {
+     "t": "みぎ です。",
+     "r": "Migi desu.",
+     "es": "A la derecha."
+    },
+    {
+     "t": "ひだり です。",
+     "r": "Hidari desu.",
+     "es": "A la izquierda."
+    },
+    {
+     "t": "まっすぐ です。",
+     "r": "Massugu desu.",
+     "es": "Todo recto."
+    },
+    {
+     "t": "とおい です か。",
+     "r": "Tōi desu ka.",
+     "es": "¿Está lejos?"
+    },
+    {
+     "t": "えき まで おねがいします。",
+     "r": "Eki made onegaishimasu.",
+     "es": "A la estación, por favor."
+    }
+   ],
+   "turns": [
+    {
+     "scenes": [
+      "Buscas {}. Pregunta."
+     ],
+     "pool": "bLugares",
+     "answers": [
+      {
+       "t": "{} は どこ です か。",
+       "r": "{} wa doko desu ka.",
+       "es": "¿Dónde está {}?",
+       "also": [
+        "すみません、{} は どこ です か"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "みぎ です。",
+         "r": "migi desu.",
+         "es": "Está a la derecha."
+        },
+        {
+         "t": "ひだり です。",
+         "r": "hidari desu.",
+         "es": "Está a la izquierda."
+        },
+        {
+         "t": "まっすぐ です。",
+         "r": "massugu desu.",
+         "es": "Está todo recto."
+        },
+        {
+         "t": "あそこ です。",
+         "r": "asoko desu.",
+         "es": "Está allá."
+        },
+        {
+         "t": "ここ です。",
+         "r": "koko desu.",
+         "es": "Está aquí."
+        },
+        {
+         "t": "となり です。",
+         "r": "tonari desu.",
+         "es": "Está al lado."
+        },
+        {
+         "t": "にかい です。",
+         "r": "nikai desu.",
+         "es": "Está en el segundo piso."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "すみません、{} は どこ です か。",
+       "r": "Sumimasen, {} wa doko desu ka.",
+       "es": "Disculpa, ¿dónde está {}?"
+      }
+     ],
+     "pool": "bLugares",
+     "answers": [
+      {
+       "t": "あそこ です。",
+       "r": "Asoko desu.",
+       "es": "Está allá.",
+       "also": [
+        "あそこ"
+       ],
+       "reply": [
+        {
+         "t": "ありがとう ございます！",
+         "r": "Arigatō gozaimasu!",
+         "es": "¡Muchas gracias!"
+        }
+       ]
+      },
+      {
+       "t": "まっすぐ です。",
+       "r": "Massugu desu.",
+       "es": "Todo recto.",
+       "also": [
+        "まっすぐ"
+       ],
+       "reply": [
+        {
+         "t": "ありがとう ございます！",
+         "r": "Arigatō gozaimasu!",
+         "es": "¡Muchas gracias!"
+        }
+       ]
+      },
+      {
+       "t": "わかりません。",
+       "r": "Wakarimasen.",
+       "es": "No sé, no entiendo.",
+       "also": [
+        "すみません、わかりません"
+       ],
+       "reply": [
+        {
+         "t": "そう です か。すみません。",
+         "r": "Sō desu ka. Sumimasen.",
+         "es": "Ah, vale. Perdón."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Repite hacia dónde queda."
+     ],
+     "say": [
+      {
+       "t": "{} は みぎ です。",
+       "r": "{} wa migi desu.",
+       "es": "{}: a la derecha."
+      }
+     ],
+     "pool": "bLugares",
+     "answers": [
+      {
+       "t": "みぎ です ね。",
+       "r": "Migi desu ne.",
+       "es": "A la derecha, ¿verdad?",
+       "also": [
+        "みぎ",
+        "みぎ です か"
+       ],
+       "reply": [
+        {
+         "t": "はい、そう です。",
+         "r": "Hai, sō desu.",
+         "es": "Sí, así es."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Repite hacia dónde queda."
+     ],
+     "say": [
+      {
+       "t": "{} は ひだり です。",
+       "r": "{} wa hidari desu.",
+       "es": "{}: a la izquierda."
+      }
+     ],
+     "pool": "bLugares",
+     "answers": [
+      {
+       "t": "ひだり です ね。",
+       "r": "Hidari desu ne.",
+       "es": "A la izquierda, ¿verdad?",
+       "also": [
+        "ひだり",
+        "ひだり です か"
+       ],
+       "reply": [
+        {
+         "t": "はい、そう です。",
+         "r": "Hai, sō desu.",
+         "es": "Sí, así es."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Pregunta si está {}."
+     ],
+     "pool": "bDir",
+     "answers": [
+      {
+       "t": "{} です か。",
+       "r": "{} desu ka.",
+       "es": "¿Está {}?",
+       "also": [
+        "{}"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、そう です。",
+         "r": "Hai, sō desu.",
+         "es": "Sí, así es."
+        },
+        {
+         "t": "いいえ、あそこ です。",
+         "r": "Iie, asoko desu.",
+         "es": "No, está allá."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Estás cansado de caminar. Pregunta si está lejos.",
+      "No sabes si ir a pie. Pregunta."
+     ],
+     "answers": [
+      {
+       "t": "とおい です か。",
+       "r": "Tōi desu ka.",
+       "es": "¿Está lejos?",
+       "reply": [
+        {
+         "t": "いいえ、ちかい です。",
+         "r": "Iie, chikai desu.",
+         "es": "No, está cerca."
+        },
+        {
+         "t": "はい、ちょっと とおい です。",
+         "r": "Hai, chotto tōi desu.",
+         "es": "Sí, un poco lejos."
+        },
+        {
+         "t": "ごふん です。",
+         "r": "Gofun desu.",
+         "es": "A 5 minutos."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "scenes": [
+      "Estás en un taxi. Vas a este lugar: {}."
+     ],
+     "pool": "bLugares",
+     "answers": [
+      {
+       "t": "{} まで おねがいします。",
+       "r": "{} made onegaishimasu.",
+       "es": "A {}, por favor.",
+       "also": [
+        "{} おねがいします"
+       ],
+       "same": true,
+       "reply": [
+        {
+         "t": "はい、わかりました。",
+         "r": "Hai, wakarimashita.",
+         "es": "Sí, entendido."
+        },
+        {
+         "t": "{} です ね。はい。",
+         "r": "{} desu ne. Hai.",
+         "es": "{}. Muy bien."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "t": "ここ は {} です か。",
+       "r": "Koko wa {} desu ka.",
+       "es": "¿Aquí es {}?"
+      }
+     ],
+     "pool": "bLugares",
+     "answers": [
+      {
+       "t": "はい、そう です。",
+       "r": "Hai, sō desu.",
+       "es": "Sí, así es.",
+       "also": [
+        "はい",
+        "そう です"
+       ],
+       "reply": [
+        {
+         "t": "よかった！",
+         "r": "Yokatta!",
+         "es": "¡Menos mal!"
+        }
+       ]
+      },
+      {
+       "t": "いいえ、ちがいます。",
+       "r": "Iie, chigaimasu.",
+       "es": "No, no es así.",
+       "also": [
+        "いいえ",
+        "ちがいます"
+       ],
+       "reply": [
+        {
+         "t": "え！どこ です か。",
+         "r": "E! Doko desu ka.",
+         "es": "¡Eh! ¿Dónde es?"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "talks": [
+    {
+     "id": "perdido-calle",
+     "title": "Te perdiste",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "scenes": [
+        "Quieres llamar al camarero.",
+        "Quieres pedir ayuda a alguien en la calle.",
+        "Necesitas pasar entre la gente.",
+        "Entras a una tienda y no ves a nadie."
+       ],
+       "answers": [
+        {
+         "t": "すみません。",
+         "r": "Sumimasen.",
+         "es": "Perdón, disculpe.",
+         "also": [
+          "ごめんなさい"
+         ],
+         "reply": [
+          {
+           "t": "はい！",
+           "r": "Hai!",
+           "es": "¡Sí, dígame!"
+          },
+          {
+           "t": "はい、どうぞ。",
+           "r": "Hai, dōzo.",
+           "es": "Sí, adelante."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "scenes": [
+        "Buscas {}. Pregunta."
+       ],
+       "pool": "bLugares",
+       "answers": [
+        {
+         "t": "{} は どこ です か。",
+         "r": "{} wa doko desu ka.",
+         "es": "¿Dónde está {}?",
+         "also": [
+          "すみません、{} は どこ です か"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "みぎ です。",
+           "r": "migi desu.",
+           "es": "Está a la derecha."
+          },
+          {
+           "t": "ひだり です。",
+           "r": "hidari desu.",
+           "es": "Está a la izquierda."
+          },
+          {
+           "t": "まっすぐ です。",
+           "r": "massugu desu.",
+           "es": "Está todo recto."
+          },
+          {
+           "t": "あそこ です。",
+           "r": "asoko desu.",
+           "es": "Está allá."
+          },
+          {
+           "t": "ここ です。",
+           "r": "koko desu.",
+           "es": "Está aquí."
+          },
+          {
+           "t": "となり です。",
+           "r": "tonari desu.",
+           "es": "Está al lado."
+          },
+          {
+           "t": "にかい です。",
+           "r": "nikai desu.",
+           "es": "Está en el segundo piso."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "scenes": [
+        "Estás cansado de caminar. Pregunta si está lejos.",
+        "No sabes si ir a pie. Pregunta."
+       ],
+       "answers": [
+        {
+         "t": "とおい です か。",
+         "r": "Tōi desu ka.",
+         "es": "¿Está lejos?",
+         "reply": [
+          {
+           "t": "いいえ、ちかい です。",
+           "r": "Iie, chikai desu.",
+           "es": "No, está cerca."
+          },
+          {
+           "t": "はい、ちょっと とおい です。",
+           "r": "Hai, chotto tōi desu.",
+           "es": "Sí, un poco lejos."
+          },
+          {
+           "t": "ごふん です。",
+           "r": "Gofun desu.",
+           "es": "A 5 minutos."
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "scenes": [
+        "Repite hacia dónde queda."
+       ],
+       "say": [
+        {
+         "t": "{} は みぎ です。",
+         "r": "{} wa migi desu.",
+         "es": "{}: a la derecha."
+        }
+       ],
+       "pool": "bLugares",
+       "answers": [
+        {
+         "t": "みぎ です ね。",
+         "r": "Migi desu ne.",
+         "es": "A la derecha, ¿verdad?",
+         "also": [
+          "みぎ",
+          "みぎ です か"
+         ],
+         "reply": [
+          {
+           "t": "はい、そう です。",
+           "r": "Hai, sō desu.",
+           "es": "Sí, así es."
+          }
+         ],
+         "go": "t4"
+        }
+       ]
+      },
+      "t4": {
+       "scenes": [
+        "Te abren la puerta.",
+        "Rei te presta su paraguas.",
+        "Te traen la comida.",
+        "Alguien recoge tu cartera y te la da.",
+        "Te dicen cómo llegar."
+       ],
+       "answers": [
+        {
+         "t": "ありがとう ございます。",
+         "r": "Arigatō gozaimasu.",
+         "es": "Muchas gracias.",
+         "also": [
+          "ありがとう",
+          "どうも ありがとう ございます"
+         ],
+         "reply": [
+          {
+           "t": "どういたしまして。",
+           "r": "Dō itashimashite.",
+           "es": "De nada."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "taxi",
+     "title": "En el taxi",
+     "intro": "",
+     "start": "t0",
+     "turns": {
+      "t0": {
+       "scenes": [
+        "Dile que vas a este lugar: {}."
+       ],
+       "say": [
+        {
+         "t": "こんにちは。どちら まで？",
+         "r": "Konnichiwa. Dochira made?",
+         "es": "Hola. ¿A dónde va?"
+        }
+       ],
+       "pool": "bLugares",
+       "answers": [
+        {
+         "t": "{} まで おねがいします。",
+         "r": "{} made onegaishimasu.",
+         "es": "A {}, por favor.",
+         "also": [
+          "{} おねがいします"
+         ],
+         "same": true,
+         "reply": [
+          {
+           "t": "はい、わかりました。",
+           "r": "Hai, wakarimashita.",
+           "es": "Sí, entendido."
+          },
+          {
+           "t": "{} です ね。はい。",
+           "r": "{} desu ne. Hai.",
+           "es": "{}. Muy bien."
+          }
+         ],
+         "go": "t1"
+        }
+       ]
+      },
+      "t1": {
+       "say": [
+        {
+         "t": "どちら から です か。",
+         "r": "Dochira kara desu ka.",
+         "es": "¿De dónde eres?"
+        },
+        {
+         "t": "おくに は どちら です か。",
+         "r": "O-kuni wa dochira desu ka.",
+         "es": "¿Cuál es tu país?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "{} から です。",
+         "r": "{} kara desu.",
+         "es": "Soy de {}.",
+         "also": [
+          "{} です",
+          "{} から きました",
+          "{} じん です"
+         ],
+         "pool": "bPaises",
+         "keep": "pais",
+         "reply": [
+          {
+           "t": "{} です か。いい です ね！",
+           "r": "{} desu ka. Ii desu ne!",
+           "es": "¿{}? ¡Qué bien!"
+          },
+          {
+           "t": "{}！とおい です ね。",
+           "r": "{}! Tōi desu ne.",
+           "es": "¡{}! Qué lejos."
+          }
+         ],
+         "go": "t2"
+        }
+       ]
+      },
+      "t2": {
+       "say": [
+        {
+         "t": "りょこう です か。",
+         "r": "Ryokō desu ka.",
+         "es": "¿Vienes de viaje?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "はい、りょこう です。",
+         "r": "Hai, ryokō desu.",
+         "es": "Sí, de viaje.",
+         "also": [
+          "はい",
+          "りょこう です"
+         ],
+         "reply": [
+          {
+           "t": "いい です ね！",
+           "r": "Ii desu ne!",
+           "es": "¡Qué bien!"
+          }
+         ],
+         "go": "t3"
+        },
+        {
+         "t": "いいえ、しごと です。",
+         "r": "Iie, shigoto desu.",
+         "es": "No, por trabajo.",
+         "also": [
+          "いいえ",
+          "しごと です"
+         ],
+         "reply": [
+          {
+           "t": "たいへん です ね。",
+           "r": "Taihen desu ne.",
+           "es": "Debe de ser duro."
+          }
+         ],
+         "go": "t3"
+        }
+       ]
+      },
+      "t3": {
+       "scenes": [
+        "Te gusta esa camiseta. Pregunta el precio.",
+        "Terminas de comer y quieres pagar.",
+        "El precio no se ve. Pregunta."
+       ],
+       "answers": [
+        {
+         "t": "いくら です か。",
+         "r": "Ikura desu ka.",
+         "es": "¿Cuánto cuesta?",
+         "also": [
+          "これ は いくら です か",
+          "おいくら です か"
+         ],
+         "reply": [
+          {
+           "t": "ひゃくえん です。",
+           "r": "hyaku-en desu.",
+           "es": "Son 100 yenes."
+          },
+          {
+           "t": "にひゃくえん です。",
+           "r": "nihyaku-en desu.",
+           "es": "Son 200 yenes."
+          },
+          {
+           "t": "さんびゃくえん です。",
+           "r": "sanbyaku-en desu.",
+           "es": "Son 300 yenes."
+          },
+          {
+           "t": "ごひゃくえん です。",
+           "r": "gohyaku-en desu.",
+           "es": "Son 500 yenes."
+          },
+          {
+           "t": "ななひゃくえん です。",
+           "r": "nanahyaku-en desu.",
+           "es": "Son 700 yenes."
+          },
+          {
+           "t": "きゅうひゃくえん です。",
+           "r": "kyūhyaku-en desu.",
+           "es": "Son 900 yenes."
+          },
+          {
+           "t": "せんにひゃくえん です。",
+           "r": "sennihyaku-en desu.",
+           "es": "Son 1200 yenes."
+          },
+          {
+           "t": "にせんえん です。",
+           "r": "nisen-en desu.",
+           "es": "Son 2000 yenes."
+          },
+          {
+           "t": "ごせんえん です。",
+           "r": "gosen-en desu.",
+           "es": "Son 5000 yenes."
+          },
+          {
+           "t": "いちまんえん です。",
+           "r": "ichiman-en desu.",
+           "es": "Son 10000 yenes."
+          }
+         ],
+         "go": "t4"
+        }
+       ]
+      },
+      "t4": {
+       "say": [
+        {
+         "t": "げんきん です か、カード です か。",
+         "r": "Genkin desu ka, kādo desu ka.",
+         "es": "¿Efectivo o tarjeta?"
+        }
+       ],
+       "answers": [
+        {
+         "t": "カード で おねがいします。",
+         "r": "Kādo de onegaishimasu.",
+         "es": "Con tarjeta, por favor.",
+         "also": [
+          "カード です",
+          "カード"
+         ],
+         "reply": [
+          {
+           "t": "はい、どうぞ。",
+           "r": "Hai, dōzo.",
+           "es": "Sí, adelante."
+          }
+         ]
+        },
+        {
+         "t": "げんきん で おねがいします。",
+         "r": "Genkin de onegaishimasu.",
+         "es": "En efectivo, por favor.",
+         "also": [
+          "げんきん です",
+          "げんきん"
+         ],
+         "reply": [
+          {
+           "t": "ありがとう ございます。",
+           "r": "Arigatō gozaimasu.",
+           "es": "Muchas gracias."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

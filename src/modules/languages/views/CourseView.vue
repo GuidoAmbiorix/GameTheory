@@ -48,7 +48,7 @@ const openLevel = computed(() => (state.value?.next?.level ?? 1) - 1)
 
     <section v-if="talkLevels(id).length" class="panel-hl flex flex-col items-start gap-3 p-6" aria-labelledby="hablar">
       <h2 id="hablar" class="text-[26px]">Hablar</h2>
-      <p>Una clase de diez minutos con Rei: te habla, le contestas en voz alta y te corrige. Se acuerda de lo que le cuentas y de lo que te costó.</p>
+      <p>Diez clases desde cero con Rei: escuchas, repites y conversan. También puedes hablar sin parar, y se acuerda de lo que te costó.</p>
       <RouterLink :to="`/idiomas/${id}/hablar`" class="btn-primary">Hablar con Rei</RouterLink>
     </section>
 

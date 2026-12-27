@@ -9,6 +9,8 @@ export interface Answer extends Phrase {
   pool?: string
   /** Vale con cualquier palabra en el hueco: nombres propios. */
   open?: boolean
+  /** El hueco es la misma pieza que salió en la pregunta: hay que decir esa. */
+  same?: boolean
   /** Dónde se recuerda la pieza que dijiste. */
   keep?: 'gusto' | 'pais' | 'trabajo'
   /** Lo que contesta el profesor: se elige una. {} es la pieza que dijiste. */
@@ -18,6 +20,8 @@ export interface Answer extends Phrase {
 export interface Turn {
   /** Lo que ocurre, en español. */
   scene?: string
+  /** Varias situaciones para la misma frase: se elige una. */
+  scenes?: string[]
   /** Formas de decirlo: se elige una. */
   say?: Phrase[]
   /** De dónde sale el hueco {} de lo que dice el profesor. */
@@ -39,6 +43,19 @@ export interface TalkLevel {
   talks: Talk[]
   /** Preguntas sueltas sobre ti. */
   questions: Turn[]
+}
+/** Clase desde cero: frases nuevas, preguntas para usarlas y charlas cortas. */
+export interface TalkClass {
+  id: string
+  title: string
+  intro: string
+  teach: Answer[]
+  turns: Turn[]
+  talks: Talk[]
+}
+export interface BaseCourse {
+  pools: Record<string, Phrase[]>
+  classes: TalkClass[]
 }
 export interface Teacher {
   name: string
@@ -67,6 +84,8 @@ export interface Memory {
   fails: Answer[]
   /** Charlas hechas, de la más vieja a la más nueva. */
   recent: string[]
+  /** Clases desde cero terminadas. */
+  done?: string[]
 }
 export const EMPTY_MEMORY: Memory = { classes: 0, fails: [], recent: [] }
 
@@ -75,9 +94,48 @@ type Rand = () => number
 export const put = (text: string, x: string) => text.split('{}').join(x)
 export const pick = <T>(list: readonly T[], rand: Rand = Math.random): T => list[Math.floor(rand() * list.length)]
 
+const DIGIT = ['', 'いち', 'に', 'さん', 'よん', 'ご', 'ろく', 'なな', 'はち', 'きゅう']
+const HUNDRED = ['', 'ひゃく', 'にひゃく', 'さんびゃく', 'よんひゃく', 'ごひゃく', 'ろっぴゃく', 'ななひゃく', 'はっぴゃく', 'きゅうひゃく']
+const THOUSAND = ['', 'せん', 'にせん', 'さんぜん', 'よんせん', 'ごせん', 'ろくせん', 'ななせん', 'はっせん', 'きゅうせん']
+/** Un número leído en japonés, hasta 99 999. */
+export function readNumber(n: number): string {
+  if (n === 0) return 'ぜろ'
+  const ten = Math.floor((n % 100) / 10)
+  return (n >= 10000 ? `${readNumber(Math.floor(n / 10000))}まん` : '') + THOUSAND[Math.floor((n % 10000) / 1000)] + HUNDRED[Math.floor((n % 1000) / 100)] + (ten ? `${ten > 1 ? DIGIT[ten] : ''}じゅう` : '') + DIGIT[n % 10]
+}
+const KANJI_DIGIT = '〇一二三四五六七八九'
+const kanjiNumber = (s: string) => {
+  let total = 0
+  let part = 0
+  let d = 0
+  for (const c of s) {
+    const unit = { 十: 10, 百: 100, 千: 1000 }[c]
+    if (c === '万') { total += (part + d || 1) * 10000; part = d = 0 }
+    else if (unit) { part += (d || 1) * unit; d = 0 }
+    else d = KANJI_DIGIT.indexOf(c)
+  }
+  return total + part + d
+}
+/** El teléfono escribe «3時半» o «五百円»: se pasa a como suena, con sus lecturas especiales. */
+function readCounters(text: string): string {
+  return text
+    .replace(/(\d)[,，](?=\d{3})/g, '$1')
+    .replace(/(\d{1,2}):(00|30)/g, (_, h, m) => `${h}時${m === '30' ? '半' : ''}`)
+    .replace(/[〇一二三四五六七八九十百千万]+(?=[時円歳才])/g, (k) => String(kanjiNumber(k)))
+    .replace(/(\d+)\s*(時半|時|円|歳|才|さい)?/g, (_, d: string, unit = '') => {
+      const n = Number(d)
+      if (n > 99999) return d
+      const s = readNumber(n)
+      if (unit.startsWith('時')) return s.replace(/よん$/, 'よ').replace(/なな$/, 'しち').replace(/きゅう$/, 'く') + (unit === '時半' ? 'じはん' : 'じ')
+      if (unit === '円') return `${s.replace(/よん$/, 'よ')}えん`
+      if (unit) return n === 20 ? 'はたち' : `${s.replace(/いち$/, 'いっ').replace(/はち$/, 'はっ').replace(/じゅう$/, 'じゅっ')}さい`
+      return s
+    })
+}
+
 /** Deja el texto en hiragana seguido, sin signos: así «寿司が好きです» y «すし が すき です» son iguales. */
 export function sound(text: string, yomi: Record<string, string>): string {
-  let s = text.normalize('NFKC').toLowerCase()
+  let s = readCounters(text.normalize('NFKC').toLowerCase())
   for (const k of Object.keys(yomi).sort((a, b) => b.length - a.length)) s = s.split(k).join(yomi[k])
   return s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/[^\p{L}\p{N}ー]/gu, '')
 }
@@ -154,7 +212,7 @@ export function askOf(heard: string[], teacher: Teacher) {
 }
 
 export interface Beat {
-  part: 'Saludo' | 'Calentamiento' | 'Charla' | 'Sobre ti' | 'Despedida'
+  part: 'Escucha y repite' | 'Dilo de memoria' | 'Contesta' | 'Conversa' | 'Otra vez' | 'Saludo' | 'Calentamiento' | 'Charla' | 'Sobre ti' | 'Despedida'
   turn: Turn
   /** Charla a la que pertenece: sigue su propio camino. */
   talk?: Talk
@@ -163,8 +221,76 @@ export interface Beat {
 /** Frases tuyas que aparecen en una charla. */
 export const answersOf = (t: Talk): Answer[] => Object.values(t.turns).flatMap((x) => x.answers ?? []).filter((a) => !a.open)
 
+/** Fija la pieza de este turno: la que dice el profesor, la situación y la que hay que contestar. */
+export function dealTurn(t: Turn, pools: Record<string, Phrase[]>, rand: Rand = Math.random): Turn {
+  const slot = t.pool ? pick(pools[t.pool], rand) : undefined
+  const scene = t.scenes ? pick(t.scenes, rand) : t.scene
+  return {
+    ...t,
+    scene: scene && slot ? put(scene, slot.es) : scene,
+    say: t.say && [fillSlot(pick(t.say, rand), slot)],
+    answers: t.answers?.map((a) => (a.same && slot ? { ...fillSlot(a, slot), same: undefined, also: a.also?.map((x) => put(x, slot.t)), reply: a.reply?.map((p) => fillSlot(p, slot)) } : a)),
+  }
+}
+
+function shuffled<T>(list: readonly T[], rand: Rand): T[] {
+  const out = [...list]
+  for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [out[i], out[j]] = [out[j], out[i]] }
+  return out
+}
+
+/** Clase desde cero: oyes y repites lo nuevo, lo dices de memoria, contestas y conversas mezclando lo anterior. */
+export function planBasic(base: BaseCourse, id: string, memory: Memory, rand: Rand = Math.random): Beat[] {
+  const n = base.classes.findIndex((c) => c.id === id)
+  const c = base.classes[n]
+  const before = base.classes.slice(0, n).flatMap((x) => x.turns)
+  const fails = memory.fails.slice(0, 2).map(drill)
+  const turns = shuffled(c.turns, rand)
+  return [
+    ...fails,
+    ...c.teach.map((p): Beat => ({ part: 'Escucha y repite', turn: { say: [p], answers: [p] } })),
+    ...shuffled(c.teach, rand).map((p): Beat => ({ ...drill(p), part: 'Dilo de memoria' })),
+    ...[...turns, ...shuffled(c.turns, rand).slice(0, Math.max(0, 12 - turns.length))].map((turn): Beat => ({ part: 'Contesta', turn })),
+    ...c.talks.map((talk): Beat => ({ part: 'Conversa', turn: talk.turns[talk.start], talk })),
+    ...shuffled(before, rand).slice(0, 5).map((turn): Beat => ({ part: 'Conversa', turn })),
+  ]
+}
+
+/** Charla sin fin con las clases elegidas: antes de repetir una pregunta salen todas las demás. */
+export function* endless(base: BaseCourse, ids: string[], rand: Rand = Math.random): Generator<Beat> {
+  const classes = base.classes.filter((c) => ids.includes(c.id))
+  const bags = new Map<string, Turn[]>()
+  let order: TalkClass[] = []
+  let talks: Talk[] = []
+  let last: Turn | undefined
+  for (;;) {
+    if (!order.length) order = shuffled(classes, rand)
+    const c = order.pop()!
+    // Un rato sobre el mismo tema, para que parezca una conversación y no un examen.
+    for (let i = 0; i < 3; i++) {
+      let bag = bags.get(c.id)
+      // Los turnos con muchas piezas o situaciones salen más, porque cambian cada vez.
+      if (!bag?.length) bags.set(c.id, (bag = shuffled(c.turns.flatMap((t) => (t.pool ? [t, t] : [t])), rand)))
+      let turn = bag.pop()!
+      if (turn === last && bag.length) { bag.unshift(turn); turn = bag.pop()! }
+      // Si al barajar quedaron juntas las dos copias, no se repite: se pasa al tema siguiente.
+      if (turn === last) continue
+      last = turn
+      yield { part: 'Conversa', turn }
+    }
+    if (rand() < 0.4) {
+      if (!talks.length) talks = shuffled(classes.flatMap((x) => x.talks), rand)
+      const talk = talks.pop()
+      if (talk) {
+        last = undefined
+        yield { part: 'Conversa', turn: talk.turns[talk.start], talk }
+      }
+    }
+  }
+}
+
 /** Una frase suelta para decirla sin que nadie la pregunte. */
-const drill = (a: Answer): Beat => ({ part: 'Calentamiento', turn: { scene: `¿Cómo dices «${a.es.replace(/\.$/, '')}»?`, answers: [{ t: a.t, r: a.r, es: a.es, also: a.also }] } })
+export const drill = (a: Answer): Beat => ({ part: 'Calentamiento', turn: { scene: `¿Cómo dices «${a.es.replace(/\.$/, '')}»?`, answers: [{ t: a.t, r: a.r, es: a.es, also: a.also }] } })
 
 /** Prepara la clase de hoy con lo que el profesor recuerda de ti. */
 export function planClass(level: TalkLevel, teacher: Teacher, memory: Memory, now = new Date(), rand: Rand = Math.random, talkId?: string): { beats: Beat[]; talk: Talk } {
@@ -196,25 +322,28 @@ export function planClass(level: TalkLevel, teacher: Teacher, memory: Memory, no
 export interface Tally { answer: Answer; first: boolean }
 
 /** Lo que el profesor recordará: tus datos, lo que falló y la charla de hoy. */
-export function remember(m: Memory, tally: Tally[], facts: Partial<Pick<Memory, 'gusto' | 'pais' | 'trabajo'>>, talk: string, day: string): Memory {
+export function remember(m: Memory, tally: Tally[], facts: Partial<Pick<Memory, 'gusto' | 'pais' | 'trabajo'>>, talk: string, day: string, done?: string): Memory {
   const good = new Set(tally.filter((x) => x.first).map((x) => x.answer.t))
   const bad = tally.filter((x) => !x.first && !x.answer.open).map(({ answer: { t, r, es, also } }) => ({ t, r, es, ...(also ? { also } : {}) }))
   const fails = [...new Map([...bad, ...m.fails.filter((a) => !good.has(a.t))].map((a) => [a.t, a])).values()].slice(0, 12)
-  return { ...m, ...facts, classes: m.classes + 1, last: day, fails, recent: [...m.recent.filter((x) => x !== talk), talk] }
+  return { ...m, ...facts, classes: m.classes + 1, last: day, fails, recent: talk ? [...m.recent.filter((x) => x !== talk), talk] : m.recent, done: done ? [...new Set([...(m.done ?? []), done])] : m.done }
 }
+
+export const baseLevel = (b: BaseCourse): TalkLevel => ({ level: 0, title: '', pools: b.pools, talks: b.classes.flatMap((c) => c.talks), questions: b.classes.flatMap((c) => c.turns) })
 
 export function validateTalks(l: TalkLevel): string[] {
   const out: string[] = []
   const phrase = (p: Phrase, at: string) => { for (const k of ['t', 'r', 'es'] as const) if (!p[k]?.trim()) out.push(`${at}: falta ${k}`) }
   const turn = (t: Turn, at: string, talk?: Talk) => {
-    if (!t.say?.length && !t.scene) out.push(`${at}: no dice nada`)
+    if (!t.say?.length && !t.scene && !t.scenes?.length) out.push(`${at}: no dice nada`)
     t.say?.forEach((p) => { phrase(p, at); if (p.t.includes('{}') && !t.pool) out.push(`${at}: hueco sin lista`) })
     if (t.pool && !l.pools[t.pool]) out.push(`${at}: lista desconocida «${t.pool}»`)
     for (const a of t.answers ?? []) {
       phrase(a, at)
-      if (a.t.includes('{}') !== (!!a.pool || !!a.open)) out.push(`${at}: «${a.t}» no cuadra con su hueco`)
+      if (a.t.includes('{}') !== (!!a.pool || !!a.open || !!a.same)) out.push(`${at}: «${a.t}» no cuadra con su hueco`)
+      if (a.same && !t.pool) out.push(`${at}: pide repetir una pieza que no hay`)
       if (a.pool && !l.pools[a.pool]) out.push(`${at}: lista desconocida «${a.pool}»`)
-      a.reply?.forEach((p) => { phrase(p, at); if (p.t.includes('{}') && !a.pool) out.push(`${at}: la respuesta usa un hueco que no existe`) })
+      a.reply?.forEach((p) => { phrase(p, at); if (p.t.includes('{}') && !a.pool && !a.same) out.push(`${at}: la respuesta usa un hueco que no existe`) })
       if (a.go && !talk?.turns[a.go]) out.push(`${at}: camino roto «${a.go}»`)
     }
     if (t.go && !talk?.turns[t.go]) out.push(`${at}: camino roto «${t.go}»`)
