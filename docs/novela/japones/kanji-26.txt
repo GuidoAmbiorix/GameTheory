@@ -1,0 +1,23 @@
+病 | enfermedad
+院 | hospital, institución
+薬 | medicina
+頭 | cabeza
+足 | pie, pierna
+耳 | oreja
+痛 | dolor
+医 | medicina, curar
+者 | persona que se dedica a algo
+熱 | fiebre, calor
+体 | cuerpo
+電 | electricidad
+車 | coche, rueda
+乗 | subir, montar
+番 | número, turno
+駅 | estación
+近 | cerca
+局 | oficina, local
+紙 | papel
+書 | escribir
+持 | tener, llevar
+静 | silencio, calma
+号 | número

@@ -28,12 +28,12 @@
 お茶 | おちゃ | té
 あつい | | caliente, que quema; del tiempo: caluroso
 飲んで | のんで | bebe
-飲みます | のみます | bebo
+飲みます | のみます | beber
 つめたい | | frío (al tocarlo)
 火 | ひ | fuego
 おかわり | | otra ración
 ごはん | | arroz, comida
-食べます | たべます | como
+食べます | たべます | comer
 食べません | たべません | no como
 さむい | | con frío (el cuerpo, el tiempo)
 さむくない | | sin frío
@@ -42,7 +42,7 @@
 ほんとう | | verdad
 なべ | | olla
 あまい | | dulce
-一人 | ひとり | una persona, solo
+一人 | ひとり | una persona; solo, sola
 こわい | | tener miedo, dar miedo
 こわくない | | no tener miedo
 うそ | | mentira

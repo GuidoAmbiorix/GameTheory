@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import PageHeader from '@/modules/shared/components/PageHeader.vue'
+import { levelOf } from '../novel'
 import { useCourse } from '../useCourse'
 
 // Todo lo que hay para leer, un tema a la vez y abierto por donde vas.
@@ -12,8 +13,8 @@ const groups = computed(() => {
   const books = c?.novel?.books ?? []
   const chapters = c?.comic?.chapters ?? []
   return tab.value === 'novela' && books.length
-    ? [...new Set(books.map((b) => b.world))].map((title) => ({ title, rows: books.filter((b) => b.world === title).map((b) => ({ title: `${b.n}. ${b.title}`, steps: b.chapters.map((x, i) => ({ id: x.id, n: i + 1, title: x.title, to: `/idiomas/${id.value}/novela/${x.id}` })) })) }))
-    : [...new Set(chapters.map((x) => x.arc))].map((title) => ({ title, rows: [{ title: '', steps: chapters.filter((x) => x.arc === title).map((x) => ({ id: x.id, n: x.n, title: x.title, to: `/idiomas/${id.value}/manhwa/${x.id}` })) }] }))
+    ? [...new Set(books.map((b) => b.world))].map((title) => ({ title, level: levelOf(books.find((b) => b.world === title)!.n).name, rows: books.filter((b) => b.world === title).map((b) => ({ title: `${b.n}. ${b.title}`, steps: b.chapters.map((x, i) => ({ id: x.id, n: i + 1, title: x.title, to: `/idiomas/${id.value}/novela/${x.id}` })) })) }))
+    : [...new Set(chapters.map((x) => x.arc))].map((title) => ({ title, level: '', rows: [{ title: '', steps: chapters.filter((x) => x.arc === title).map((x) => ({ id: x.id, n: x.n, title: x.title, to: `/idiomas/${id.value}/manhwa/${x.id}` })) }] }))
 })
 const steps = (g: (typeof groups.value)[number]) => g.rows.flatMap((r) => r.steps)
 const current = computed(() => groups.value.find((g) => steps(g).some((s) => !done.value.has(s.id))) ?? groups.value[0])
@@ -26,7 +27,7 @@ const current = computed(() => groups.value.find((g) => steps(g).some((s) => !do
       <button v-for="t in (['novela', 'manhwa'] as const)" :key="t" type="button" role="tab" :aria-selected="tab === t" class="min-h-11 rounded-full border px-5 capitalize" :class="tab === t ? 'border-teal bg-teal font-semibold text-bg' : 'border-line'" @click="tab = t">{{ t }}</button>
     </div>
     <details v-for="g in groups" :key="`${tab}-${g.title}`" class="border-t border-line" :open="g === current">
-      <summary class="flex min-h-14 cursor-pointer items-center justify-between gap-3 py-2"><span class="font-display text-xl font-semibold">{{ g.title }}</span><span class="ml-auto shrink-0 text-muted">{{ steps(g).filter((s) => done.has(s.id)).length }} de {{ steps(g).length }}</span><span class="text-xl text-muted" aria-hidden="true">+</span></summary>
+      <summary class="flex min-h-14 cursor-pointer items-center justify-between gap-3 py-2"><span class="flex flex-col"><span v-if="g.level" class="text-[15px] text-muted">Nivel {{ g.level }}</span><span class="font-display text-xl font-semibold">{{ g.title }}</span></span><span class="ml-auto shrink-0 text-muted">{{ steps(g).filter((s) => done.has(s.id)).length }} de {{ steps(g).length }}</span><span class="text-xl text-muted" aria-hidden="true">+</span></summary>
       <div v-for="r in g.rows" :key="r.title" class="flex flex-col gap-2 pb-5">
         <p v-if="r.title">{{ r.title }}</p>
         <div class="flex flex-wrap gap-2">

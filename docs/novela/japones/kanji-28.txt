@@ -1,0 +1,21 @@
+開 | abrir
+閉 | cerrar
+売 | vender
+安 | barato
+高 | alto; caro
+品 | artículo
+温 | calentar
+冷 | enfriar
+袋 | bolsa
+現 | presente, aparecer
+切 | cortar
+忘 | olvidar
+紙 | papel
+持 | tener, llevar
+男 | hombre
+乗 | subir
+計 | medir, contar
+分 | minuto; dividir
+間 | entre, intervalo
+営 | llevar un negocio
+業 | trabajo, negocio

@@ -1,0 +1,75 @@
+道 | みち | camino, calle
+角 | かど | esquina
+地図 | ちず | mapa
+近い | ちかい | cerca, cercano
+近く | ちかく | los alrededores, cerca de aquí
+遠い | とおい | lejos, lejano
+遠くない | とおくない | no está lejos
+東 | ひがし | este
+西 | にし | oeste
+南 | みなみ | sur
+北 | きた | norte
+東口 | ひがしぐち | salida este
+西口 | にしぐち | salida oeste
+南口 | みなみぐち | salida sur
+北口 | きたぐち | salida norte
+まっすぐ | | recto, derecho
+まがって | | doblando; con «ください»: doble
+まがります | | doblar, girar
+わたって | | cruzando; con «ください»: cruce
+わたります | | cruzar
+歩いて | あるいて | a pie, caminando
+歩きます | あるきます | caminar
+歩きました | あるきました | caminé, caminó (caminar)
+一つ目 | ひとつめ | el primero (esquinas, semáforos)
+二つ目 | ふたつめ | el segundo (esquinas, semáforos)
+しんごう | | semáforo
+車 | くるま | coche
+はし | | puente
+こうえん | | parque
+ゆうびんきょく | | oficina de correos
+りょかん | | posada tradicional
+パンや | | panadería
+メロンパン | | melonpan (bollo dulce y redondo)
+げんざいち | | el punto donde está usted (en los mapas)
+むこう | | el otro lado
+こっち | | por aquí, hacia acá
+すぐ | | enseguida; «すぐ そこ»: ahí mismo
+もうすぐ | | ya casi, falta poco
+どうやって | | cómo, de qué manera
+何ぷん | なんぷん | cuántos minutos
+三ぷん | さんぷん | tres minutos
+五ふん | ごふん | cinco minutos
+十時 | じゅうじ | las diez
+まよいました | | con «道 に»: me perdí
+まいご | | niño perdido, persona perdida
+まちがえました | | me equivoqué
+ちがいます | | no es así, es otra cosa
+おしえて | | con «ください»: dígame, explíqueme
+聞いて | きいて | preguntando; con «ください»: pregunte
+聞きましょう | ききましょう | ¡preguntemos!
+さがして | | con «います»: estoy buscando
+さがします | | buscar
+しって | | con «います»: sé, conozco
+しりません | | no sé, no conozco
+まちます | | esperar
+すわって | | sentado; con «ください»: siéntese
+いて | | con «ください»: quédese
+食べて | たべて | comiendo; con «ください»: coma
+行きたい | いきたい | quiero ir
+出ました | でました | salí, salió (salir)
+つきました | | llegué, llegó (llegar)
+見えます | みえます | se ve
+見えません | みえません | no se ve
+いそいで | | dándose prisa; con «ください»: dese prisa
+おさき | | con «に»: con permiso, me adelanto
+がんばって | | ¡ánimo!
+気 | き | atención, ánimo; «気 を つけて»: ¡cuidado!
+つけて | | con «気 を»: vaya con cuidado
+どういたしまして | | de nada, no hay de qué
+おなじ | | igual, el mismo
+ふるい | | viejo, antiguo (cosas)
+あかるい | | luminoso, con luz
+長く | ながく | largo (con «hacerse»)
+てがみ | | carta
+キクさん | | Kiku (nombre: crisantemo; con respeto)

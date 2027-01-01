@@ -6,11 +6,14 @@ import type { Course, Phrase } from './course'
 // @ id | mundo     # número | novela | escena     ## capítulo     *** cambio de escena     Lo demás es narración; {palabra} va en japonés.
 // > quién | texto | español     ! texto | español | qué pasa al decirlo (el hechizo)     ~ pausa de respiración
 // = narración en japonés | español     + letrero, menú o carta | español
+// Prueba de nivel: & quién | texto | español (se oye y no se ve hasta contestar)     ? pregunta | español | opción / *la buena / opción
 // palabras-NN.txt: palabra | lectura en kana si lleva kanji, o pronunciación si no suena como se escribe | significado
 
 export type Block =
   | { kind: 'text'; parts: { t: string; jp: boolean }[] }
   | { kind: 'line' | 'spell'; who: string; t: string; es: string; then?: string; look?: 'narra' | 'letrero' }
+  | { kind: 'heard'; who: string; t: string; es: string }
+  | { kind: 'ask'; t: string; es: string; options: string[]; right: number; ear: boolean }
   | { kind: 'breath'; t: string }
   | { kind: 'cut' }
 export interface NovelChapter {
@@ -37,7 +40,22 @@ export interface NovelIndex {
   kanji: { t: string; es: string; novel: number }[]
 }
 /** A partir de aquí el texto va seguido, como en un libro japonés. */
-export const NO_SPACES_FROM = 31
+export const NO_SPACES_FROM = 36
+/** Cada mundo es un nivel del JLPT. `pass` y `floor`: nota total y mínimo por parte que pide el examen, en tanto por uno. */
+export const LEVELS = [{ name: 'N5', last: 35, pass: 80 / 180, floor: 38 / 120 }, { name: 'N4', last: 45, pass: 90 / 180, floor: 38 / 120 }]
+export const levelOf = (n: number) => LEVELS.find((l) => n <= l.last) ?? LEVELS[LEVELS.length - 1]
+/** Aciertos de una prueba, por partes. Aprobar pide la nota total y el mínimo de cada parte. */
+export function grade(blocks: Block[], answers: Map<number, number>, level: { pass: number; floor: number }) {
+  const part = (ear: boolean) => {
+    const asks = blocks.flatMap((b, i) => (b.kind === 'ask' && b.ear === ear ? [{ i, right: b.right }] : []))
+    return { total: asks.length, right: asks.filter((a) => answers.get(a.i) === a.right).length }
+  }
+  const [read, ear] = [part(false), part(true)]
+  const rate = (p: { total: number; right: number }) => (p.total ? p.right / p.total : 1)
+  // La lengua y la lectura valen dos tercios de la nota; la escucha, uno.
+  const total = ear.total && read.total ? (rate(read) * 2 + rate(ear)) / 3 : rate(read.total ? read : ear)
+  return { read, ear, done: [...blocks.keys()].every((i) => blocks[i].kind !== 'ask' || answers.has(i)), passed: total >= level.pass && rate(read) >= level.floor && rate(ear) >= 19 / 60 }
+}
 
 const cells = (s: string) => s.split('|').map((x) => x.trim())
 export const rowsOf = (s: string) => s.split(/\r?\n/).filter((l) => l.trim()).map(cells)
@@ -49,7 +67,7 @@ export function parseNovel(files: string[], words: string[]): Novel {
       if (!line.trim()) return
       const book = books[books.length - 1]
       const ch = book?.chapters[book.chapters.length - 1]
-      const c = cells(line.replace(/^(##|[@#>!~=+]) /, ''))
+      const c = cells(line.replace(/^(##|[@#>!~=+&?]) /, ''))
       const bad = () => new Error(`Novela, línea ${i + 1} sin formato: ${line}`)
       if (line.startsWith('@ ')) world = c[1]
       else if (line.startsWith('# ')) {
@@ -62,6 +80,15 @@ export function parseNovel(files: string[], words: string[]): Novel {
       else if (line.startsWith('> ') || line.startsWith('! ')) {
         if (c.length !== 3) throw bad()
         ch.blocks.push(line[0] === '>' ? { kind: 'line', who: c[0], t: c[1], es: c[2] } : { kind: 'spell', who: 'Nagi', t: c[0], es: c[1], then: c[2] })
+      } else if (line.startsWith('& ')) {
+        if (c.length !== 3) throw bad()
+        ch.blocks.push({ kind: 'heard', who: c[0], t: c[1], es: c[2] })
+      } else if (line.startsWith('? ')) {
+        const options = (c[2] ?? '').split(' / ').map((x) => x.trim())
+        const right = options.findIndex((x) => x.startsWith('*'))
+        if (c.length !== 3 || options.length < 3 || options.filter((x) => x.startsWith('*')).length !== 1) throw bad()
+        const last = ch.blocks.filter((b) => b.kind !== 'ask').pop()
+        ch.blocks.push({ kind: 'ask', t: c[0], es: c[1], options: options.map((x) => x.replace(/^\*/, '')), right, ear: last?.kind === 'heard' })
       } else if (/^[=+] /.test(line)) {
         if (c.length !== 2) throw bad()
         ch.blocks.push({ kind: 'line', who: line[0] === '=' ? 'Narra' : 'Letrero', look: line[0] === '=' ? 'narra' : 'letrero', t: c[0], es: c[1] })
@@ -85,7 +112,7 @@ export const pieces = (text: string) =>
     return { before: m[1], word: m[2], after: m[3] }
   })
 const wordsIn = (b: Block): string[] => {
-  const texts = b.kind === 'text' ? b.parts.filter((p) => p.jp).map((p) => p.t) : b.kind === 'line' || b.kind === 'spell' ? [b.t] : []
+  const texts = b.kind === 'text' ? b.parts.filter((p) => p.jp).map((p) => p.t) : 'es' in b ? [b.t] : []
   return texts.flatMap(pieces).map((p) => p.word).filter(Boolean)
 }
 export const HAN = /\p{Script=Han}/u

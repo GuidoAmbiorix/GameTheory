@@ -1,0 +1,166 @@
+会 | かい, え | あ.う, あ.わせる, あつ.まる | Meeting, Meet, Party
+同 | どう | おな.じ | Same, Agree, Equal
+事 | じ, ず | こと, つか.う, つか.える | Matter, Thing, Fact
+自 | じ, し | みずか.ら, おの.ずから, おの.ずと | Oneself
+社 | しゃ | やしろ | Company, Firm, Office
+発 | はつ, ほつ | た.つ, あば.く, おこ.る, つか.わす, はな.つ | Departure, Discharge, Publish
+者 | しゃ | もの | Someone, Person
+地 | ち, じ |  | Ground, Earth
+業 | ぎょう, ごう | わざ | Business, Vocation, Arts
+方 | ほう | かた, -かた, -がた | Direction, Person, Alternative
+新 | しん | あたら.しい, あら.た, あら-, にい- | New
+場 | じょう, ちょう | ば | Location, Place
+員 | いん |  | Employee, Member, Number
+立 | りつ, りゅう, りっとる | た.つ, -た.つ, た.ち-, た.てる, -た.てる, た.て-, たて-, -た.て, -だ.て, -だ.てる | Stand Up, Rise, Set Up
+開 | かい | ひら.く, ひら.き, -びら.き, ひら.ける, あ.く, あ.ける | Open, Unfold, Unseal
+手 | しゅ, ず | て, て-, -て, た- | Hand
+力 | りょく, りき, りい | ちから | Power, Strength, Strong
+問 | もん | と.う, と.い, とん | Question, Ask, Problem
+代 | だい, たい | か.わる, かわ.る, かわ.り, か.わり, -がわ.り, -が.わり, か.える, よ, しろ | Substitute, Change, Convert
+明 | めい, みょう, みん | あ.かり, あか.るい, あか.るむ, あか.らむ, あき.らか, あ.ける, -あ.け, あ.く, あ.くる, あ.かす | Bright, Light
+動 | どう | うご.く, うご.かす | Move, Motion, Change
+京 | きょう, けい, きん | みやこ | Capital, 10**16
+目 | もく, ぼく | め, -め, ま- | Eye, Class, Look
+通 | つう, つ | とお.る, とお.り, -とお.り, -どお.り, とお.す, とお.し, -どお.し, かよ.う | Traffic, Pass Through, Avenue
+言 | げん, ごん | い.う, こと | Say, Word
+理 | り | ことわり | Logic, Arrangement, Reason
+体 | たい, てい | からだ, かたち | Body, Substance, Object
+田 | でん | た | Rice Field, Rice Paddy
+主 | しゅ, す, しゅう | ぬし, おも, あるじ | Lord, Chief, Master
+題 | だい |  | Topic, Subject
+意 | い |  | Idea, Mind, Heart
+不 | ふ, ぶ |  | Negative, Non-, Bad
+作 | さく, さ | つく.る, つく.り, -づく.り | Make, Production, Prepare
+用 | よう | もち.いる | Utilize, Business, Service
+度 | ど, と, たく | たび, -た.い | Degrees, Occurrence, Time
+強 | きょう, ごう | つよ.い, つよ.まる, つよ.める, し.いる, こわ.い | Strong
+公 | こう, く | おおやけ | Public, Prince, Official
+持 | じ | も.つ, -も.ち, も.てる | Hold, Have
+野 | や, しょ | の, の- | Plains, Field, Rustic
+以 | い | もっ.て | By Means Of, Because, In View Of
+思 | し | おも.う, おもえら.く, おぼ.す | Think
+家 | か, け | いえ, や, うち | House, Home, Family
+世 | せい, せ, そう | よ | Generation, World, Society
+多 | た | おお.い, まさ.に, まさ.る | Many, Frequent, Much
+正 | せい, しょう | ただ.しい, ただ.す, まさ, まさ.に | Correct, Justice, Righteous
+安 | あん | やす.い, やす.まる, やす, やす.らか | Relax, Cheap, Low
+院 | いん |  | Inst., Institution, Temple
+心 | しん | こころ, -ごころ | Heart, Mind, Spirit
+界 | かい |  | World, Boundary
+教 | きょう | おし.える, おそ.わる | Teach, Faith, Doctrine
+文 | ぶん, もん | ふみ, あや | Sentence, Literature, Style
+元 | げん, がん | もと | Beginning, Former Time, Origin
+重 | じゅう, ちょう | え, おも.い, おも.り, おも.なう, かさ.ねる, かさ.なる, おも | Heavy, Important, Esteem
+近 | きん, こん | ちか.い | Near, Early, Akin
+考 | こう | かんが.える, かんが.え | Consider, Think Over
+画 | が, かく, え, かい | えが.く, かく.する, かぎ.る, はかりごと, はか.る | Brush-stroke, Picture
+海 | かい | うみ | Sea, Ocean
+売 | ばい | う.る, う.れる | Sell
+知 | ち | し.る, し.らせる | Know, Wisdom
+道 | どう, とう | みち, いう | Road-way, Street, District
+集 | しゅう | あつ.まる, あつ.める, つど.う | Gather, Meet, Congregate
+別 | べつ | わか.れる, わ.ける | Separate, Branch Off, Diverge
+物 | ぶつ, もつ | もの, もの- | Thing, Object, Matter
+使 | し | つか.う, つか.い, -つか.い, -づか.い | Use, Send On A Mission, Order
+品 | ひん, ほん | しな | Goods, Refinement, Dignity
+計 | けい | はか.る, はか.らう | Plot, Plan, Scheme
+死 | し | し.ぬ, し.に- | Death, Die
+特 | とく |  | Special
+私 | し | わたくし, わたし | Private, I, Me
+始 | し | はじ.める, -はじ.める, はじ.まる | Commence, Begin
+朝 | ちょう | あさ | Morning, Dynasty, Regime
+運 | うん | はこ.ぶ | Carry, Luck, Destiny
+終 | しゅう | お.わる, -お.わる, おわ.る, お.える, つい, つい.に | End, Finish
+台 | だい, たい | うてな, われ, つかさ | Pedestal, A Stand, Counter For Machines And Vehicles
+広 | こう | ひろ.い, ひろ.まる, ひろ.める, ひろ.がる, ひろ.げる | Wide, Broad, Spacious
+住 | じゅう, ぢゅう, ちゅう | す.む, す.まう, -ず.まい | Dwell, Reside, Live
+真 | しん | ま, ま-, まこと | True, Reality, Buddhist Sect
+有 | ゆう, う | あ.る | Possess, Have, Exist
+口 | こう, く | くち | Mouth
+少 | しょう | すく.ない, すこ.し | Few, Little
+町 | ちょう | まち | Town, Village, Block
+料 | りょう |  | Fee, Materials
+工 | こう, く, ぐ |  | Craft, Construction, Katakana E Radical (no. 48)
+建 | けん, こん | た.てる, た.て, -だ.て, た.つ | Build
+空 | くう | そら, あ.く, あ.き, あ.ける, から, す.く, す.かす, むな.しい | Empty, Sky, Void
+急 | きゅう | いそ.ぐ, いそ.ぎ, せ.く | Hurry, Emergency, Sudden
+止 | し | と.まる, -ど.まり, と.める, -と.める, -ど.め, とど.める, とど.め, とど.まる, や.める, や.む, -や.む, よ.す, -さ.す, -さ.し | Stop, Halt
+送 | そう | おく.る | Escort, Send
+切 | せつ, さい | き.る, -き.る, き.り, -き.り, -ぎ.り, き.れる, -き.れる, き.れ, -き.れ, -ぎ.れ | Cut, Cutoff, Be Sharp
+転 | てん | ころ.がる, ころ.げる, ころ.がす, ころ.ぶ, まろ.ぶ, うたた, うつ.る, くる.めく | Revolve, Turn Around, Change
+研 | けん | と.ぐ | Polish, Study Of, Sharpen
+足 | そく | あし, た.りる, た.る, た.す | Leg, Foot, Be Sufficient
+究 | きゅう, く | きわ.める | Research, Study
+楽 | がく, らく, ごう | たの.しい, たの.しむ, この.む | Music, Comfort, Ease
+起 | き | お.きる, お.こる, お.こす, おこ.す, た.つ | Rouse, Wake Up, Get Up
+着 | ちゃく, じゃく | き.る, -ぎ, き.せる, -き.せ, つ.く, つ.ける | Don, Arrive, Wear
+店 | てん | みせ, たな | Store, Shop
+病 | びょう, へい | や.む, -や.み, やまい | Ill, Sick
+質 | しつ, しち, ち | たち, ただ.す, もと, わりふ | Substance, Quality, Matter
+待 | たい | ま.つ, -ま.ち | Wait, Depend On
+試 | し | こころ.みる, ため.す | Test, Try, Attempt
+族 | ぞく |  | Tribe, Family
+銀 | ぎん | しろがね | Silver
+早 | そう, さっ | はや.い, はや, はや-, はや.まる, はや.める, さ- | Early, Fast
+映 | えい | うつ.る, うつ.す, は.える, -ば.え | Reflect, Reflection, Projection
+親 | しん | おや, おや-, した.しい, した.しむ | Parent, Intimacy, Relative
+験 | けん, げん | あかし, しるし, ため.す, ためし | Verification, Effect, Testing
+英 | えい | はなぶさ | England, English, Hero
+医 | い | い.やす, い.する, くすし | Doctor, Medicine
+仕 | し, じ | つか.える | Attend, Doing, Official
+去 | きょ, こ | さ.る, -さ.る | Gone, Past, Quit
+味 | み | あじ, あじ.わう | Flavor, Taste
+写 | しゃ, じゃ | うつ.す, うつ.る, うつ-, うつ.し | Copy, Be Photographed, Describe
+字 | じ | あざ, あざな, -な | Character, Letter, Word
+答 | とう | こた.える, こた.え | Solution, Answer
+夜 | や | よ, よる | Night, Evening
+音 | おん, いん, -のん | おと, ね | Sound, Noise
+注 | ちゅう | そそ.ぐ, さ.す, つ.ぐ | Pour, Irrigate, Shed (tears)
+帰 | き | かえ.る, かえ.す, おく.る, とつ.ぐ | Homecoming, Arrive At, Lead To
+古 | こ | ふる.い, ふる-, -ふる.す | Old
+歌 | か | うた, うた.う | Song, Sing
+買 | ばい | か.う | Buy
+悪 | あく, お | わる.い, わる-, あ.し, にく.い, -にく.い, ああ, いずくに, いずくんぞ, にく.む | Bad, Vice, Rascal
+図 | ず, と | え, はか.る | Map, Drawing, Plan
+週 | しゅう |  | Week
+室 | しつ | むろ | Room, Apartment, Chamber
+歩 | ほ, ぶ, ふ | ある.く, あゆ.む | Walk, Counter For Steps
+風 | ふう, ふ | かぜ, かざ-, -かぜ | Wind, Air, Style
+紙 | し | かみ | Paper
+黒 | こく | くろ, くろ.ずむ, くろ.い | Black
+花 | か, け | はな | Flower
+春 | しゅん | はる | Springtime, Spring (season)
+赤 | せき, しゃく | あか, あか-, あか.い, あか.らむ, あか.らめる | Red
+青 | せい, しょう | あお, あお-, あお.い | Blue, Green
+館 | かん | やかた, たて | Building, Mansion, Large Building
+屋 | おく | や | Roof, House, Shop
+色 | しょく, しき | いろ | Color
+走 | そう | はし.る | Run
+秋 | しゅう | あき, とき | Autumn
+夏 | か, が, げ | なつ | Summer
+習 | しゅう, じゅ | なら.う, なら.い | Learn
+駅 | えき |  | Station
+洋 | よう |  | Ocean, Sea, Foreign
+旅 | りょ | たび | Trip, Travel
+服 | ふく |  | Clothing, Admit, Obey
+夕 | せき | ゆう | Evening
+借 | しゃく | か.りる | Borrow, Rent
+曜 | よう |  | Weekday
+飲 | いん, おん | の.む, -の.み | Drink, Smoke, Take
+肉 | にく | しし | Meat
+貸 | たい | か.す, か.し-, かし- | Lend
+堂 | どう |  | Public Chamber, Hall
+鳥 | ちょう | とり | Bird, Chicken
+飯 | はん | めし | Meal, Boiled Rice
+勉 | べん | つと.める | Exertion, Endeavour, Encourage
+冬 | とう | ふゆ | Winter
+昼 | ちゅう | ひる | Daytime, Noon
+茶 | ちゃ, さ |  | Tea
+弟 | てい, だい, で | おとうと | Younger Brother, Faithful Service To Elders
+牛 | ぎゅう | うし | Cow
+魚 | ぎょ | うお, さかな, -ざかな | Fish
+兄 | けい, きょう | あに | Elder Brother, Big Brother
+犬 | けん | いぬ, いぬ- | Dog
+妹 | まい | いもうと | Younger Sister
+姉 | し | あね, はは | Elder Sister
+漢 | かん |  | Sino-, China

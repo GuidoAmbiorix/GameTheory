@@ -1,0 +1,90 @@
+ヨル | | Yoru (nombre: noche)
+ヨルさん | | Yoru (nombre, con respeto)
+開いて | あいて | con «います»: está abierto
+開きます | あきます | se abre
+開きませんでした | あきませんでした | no se abrió
+閉めます | しめます | cerrar (una puerta, una tienda)
+閉めて | しめて | cierra, cerrando
+閉まります | しまります | se cierra
+閉まりません | しまりません | no se cierra
+開 | かい | abrir (en un botón)
+閉 | へい | cerrar (en un botón)
+品物 | しなもの | producto, artículo
+おにぎり | | bola de arroz rellena
+うめ | | ciruela encurtida, muy ácida
+さけ | | salmón (en la comida)
+ツナマヨ | | atún con mayonesa
+百五十円 | ひゃくごじゅうえん | ciento cincuenta yenes
+九十円 | きゅうじゅうえん | noventa yenes
+三千円 | さんぜんえん | tres mil yenes
+売って | うって | con «います»: se vende
+売り切れ | うりきれ | agotado, ya no queda
+安い | やすい | barato
+高い | たかい | caro; alto
+ポイントカード | | tarjeta de puntos de la tienda
+おもち | | con «です か»: ¿tiene…? (muy cortés)
+ごりよう | | con «です か»: ¿lo necesita?, ¿lo quiere usar? (muy cortés)
+温めます | あたためます | calentar
+温めて | あたためて | calentando; con «ください»: caliéntelo
+温かい | あたたかい | caliente, calentito
+冷たい | つめたい | frío (al tocarlo)
+おはし | | palillos
+スプーン | | cuchara
+袋 | ふくろ | bolsa
+レシート | | recibo
+レジ | | caja (donde se paga)
+おあずかりします | | me da… (al recibir el dinero)
+おかえし | | la vuelta, el cambio
+現金 | げんきん | dinero en efectivo
+おきゃくさま | | señor cliente, señora clienta (muy cortés)
+てんいんさん | | dependiente
+あちら | | por allí (cortés)
+たな | | estante
+忘れ物 | わすれもの | cosa olvidada
+忘れました | わすれました | olvidé, olvidó (olvidar)
+でんち | | pila, batería
+はブラシ | | cepillo de dientes
+ティッシュ | | pañuelo de papel
+ばんそうこう | | tirita, curita
+からあげ | | pollo frito
+切手 | きって | sello de correos
+手紙 | てがみ | carta
+書きました | かきました | escribí, escribió (escribir)
+持って | もって | llevando; con «行きます»: llevar
+しつれいします | | con permiso (al irse o al entrar)
+おさき | | con «に» y «しつれいします»: me voy yo primero
+おつかれさま | | buen trabajo, descanse (al acabar la jornada)
+おべんとう | | caja de comida para llevar
+チン | | ¡clin! (el microondas)
+アイス | | helado; con hielo (una bebida)
+マフラー | | bufanda
+見て | みて | mira; con «ください»: mire
+起きて | おきて | despierta
+男の子 | おとこのこ | niño, chico
+乗ります | のります | subir (a un transporte)
+ある | | hay, existe (forma corta de あります)
+どうか | | «か どうか»: si… o no
+時計 | とけい | reloj
+二時 | にじ | las dos
+二時一分 | にじいっぷん | las dos y un minuto
+帰りません | かえりません | no volver a casa
+帰って | かえって | volviendo a casa; con «ください»: váyase a casa
+使って | つかって | usando
+新聞 | しんぶん | periódico
+お持ち帰り | おもちかえり | para llevar (cortés)
+おつり | | el cambio, la vuelta
+ちょうど | | justo, en punto
+ミルク | | leche (para el café)
+さとう | | azúcar
+ボタン | | botón
+でんき | | luz, electricidad
+けします | | apagar
+けして | | con «ください»: apague
+マスク | | mascarilla
+おそく | | tarde
+レンジ | | microondas
+やすんで | | descansando; con «ください»: descanse
+ホット | | caliente (una bebida)
+時間 | じかん | hora, tiempo
+営業 | えいぎょう | estar abierto (un negocio)
+のみ | | solo, únicamente (en letreros)

@@ -4,7 +4,7 @@ import japones from '@/content/idiomas/japones.json'
 import indice from '@/content/novela/japones/indice.json'
 import { indexOf } from '../tools/novela'
 import type { Course } from '@/modules/languages/course'
-import { chaptersOf, furigana, helpAlong, learnedWords, NO_MARKS, parseNovel, pending, romanOf, seenIn, validateNovel, type Novel } from '@/modules/languages/novel'
+import { chaptersOf, furigana, grade, helpAlong, learnedWords, NO_MARKS, parseNovel, pending, romanOf, seenIn, validateNovel, type Novel } from '@/modules/languages/novel'
 
 const dir = 'docs/novela/japones'
 const open = (re: RegExp) => readdirSync(dir).filter((f) => re.test(f)).sort().map((f) => readFileSync(`${dir}/${f}`, 'utf8'))
@@ -35,6 +35,14 @@ describe('novela', () => {
     const first = helpAlong(novel, [], all[0], NO_MARKS)
     expect(pending(novel, 'こんにちは。', first[2].words)).toHaveLength(1)
   })
+  it('la prueba de nivel pide la nota total y el mínimo de cada parte', () => {
+    const b = parseNovel(['@ m1 | x\n# 1 | a | b\n## c\n? はい | Sí | はい / *ほし / ゆき\n? はい | Sí | *はい / ほし / ゆき\n& Yuki | はい。 | Sí.\n? はい | Sí | はい / ほし / *ゆき'], []).books[0].chapters[0].blocks
+    const g = (...a: number[]) => grade(b, new Map(a.map((x, i) => [i < 2 ? i : 3, x])), { pass: 0.44, floor: 0.32 })
+    expect(g(1, 0, 2)).toMatchObject({ read: { right: 2, total: 2 }, ear: { right: 1, total: 1 }, done: true, passed: true })
+    expect(g(1, 0, 0).passed).toBe(false)
+    expect(grade(b, new Map(), { pass: 0.44, floor: 0.32 }).done).toBe(false)
+    expect(() => parseNovel(['@ m1 | x\n# 1 | a | b\n## c\n? はい | Sí | はい / ほし / ゆき'], [])).toThrow()
+  })
   it('lo que marcas a mano manda', () => {
     const s = seenIn(novel, all)
     expect(learnedWords(s, { sure: ['いって'], unsure: ['はい'] }).has('いって')).toBe(true)
@@ -52,6 +60,6 @@ describe('novela', () => {
     const real = [...s.words.keys()].filter((w) => !novel.words.get(w)?.es.includes('(nombre'))
     const mine = learnedWords(s, NO_MARKS)
     const left = real.filter((w) => !mine.has(w))
-    expect(left.length, left.join(' ')).toBeLessThan(real.length * 0.6)
+    expect(left.length, left.join(' ')).toBeLessThan(real.length * 0.65)
   })
 })

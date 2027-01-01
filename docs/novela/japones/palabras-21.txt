@@ -1,0 +1,78 @@
+駅 | えき | estación
+電車 | でんしゃ | tren
+新幹線 | しんかんせん | shinkansen, tren bala
+切符 | きっぷ | billete
+うりば | | sitio donde se vende algo
+のりば | | sitio donde se sube (al tren, al autobús)
+かいさつ | | puertas de control de billetes
+線 | せん | línea, vía
+何番線 | なんばんせん | qué andén
+一番線 | いちばんせん | andén uno
+二番線 | にばんせん | andén dos
+四番線 | よんばんせん | andén cuatro
+五番線 | ごばんせん | andén cinco
+七番線 | ななばんせん | andén siete
+行き | いき | con destino a
+乗ります | のります | subir (al tren)
+乗りました | のりました | subí, subió (al tren)
+乗って | のって | subiendo; con «います»: está a bordo; con «ください»: suba
+乗りましょう | のりましょう | ¡subamos!
+乗車 | じょうしゃ | subida al tren (en los avisos)
+かけこみ | | entrar corriendo en el último momento
+おやめ | | con «ください»: no lo haga, por favor
+降ります | おります | bajarse (del tren)
+降りません | おりません | no bajarse
+降りました | おりました | me bajé, se bajó
+降りて | おりて | bajando; con «ください»: baje
+お降り | おおり | con «ください»: bajen, por favor (en los avisos)
+乗りかえます | のりかえます | hacer transbordo
+乗りかえて | のりかえて | con «ください»: haga transbordo
+とまります | | parar, detenerse
+とまりません | | no parar
+しまります | | cerrarse
+まいります | | venir, llegar (muy cortés, en los avisos)
+まもなく | | en breve, dentro de un momento (en los avisos)
+うちがわ | | el lado de dentro
+おさがり | | con «ください»: échense atrás
+あぶない | | peligroso; ¡cuidado!
+ごちゅうい | | con «ください»: tengan cuidado
+みなさま | | señoras y señores (muy cortés)
+お出口 | おでぐち | la salida (en los avisos)
+右がわ | みぎがわ | el lado derecho
+しゅうてん | | final del trayecto
+わすれもの | | objeto olvidado
+まどがわ | | lado de la ventana
+せき | | asiento
+じゆうせき | | asiento libre, sin reserva
+していせき | | asiento reservado
+おとな | | adulto
+一まい | いちまい | uno (billetes, papeles)
+二まい | にまい | dos (billetes, papeles)
+入れて | いれて | con «ください»: meta, introduzca
+おとり | | con «ください»: recoja, tome
+はいけん | | con «します»: déjeme ver (muy cortés)
+します | | hacer; oírse, sentirse; «に します»: elijo
+して | | haciendo; con «ください»: haga
+しずかに | | en silencio, sin ruido
+かかります | | tardar; costar
+どの | | qué, cuál (de varios)
+五十ぷん | ごじゅっぷん | cincuenta minutos
+三十ぷん | さんじゅっぷん | treinta minutos
+十ぷん | じゅっぷん | diez minutos
+九時 | くじ | las nueve
+千二百円 | せんにひゃくえん | mil doscientos yenes
+二百九十円 | にひゃくきゅうじゅうえん | doscientos noventa yenes
+六千円 | ろくせんえん | seis mil yenes
+駅べん | えきべん | comida en caja que se vende en las estaciones
+駅いんさん | えきいんさん | empleado de la estación
+よし | | ¡en orden!, ¡bien!
+ひさしぶり | | ¡cuánto tiempo sin vernos!
+はじめて | | por primera vez
+ありました | | había, estaba; ¡apareció! (cosas)
+見て | みて | mirando; ¡mira!; con «ください»: mire
+来て | きて | ven; con «ください»: venga
+あっ | | ¡ah!, ¡ay!
+テツ | | Tetsu (nombre: hierro)
+テツさん | | Tetsu (nombre, con respeto)
+ダルマ | | Daruma (nombre)
+ダルマさん | | Daruma (nombre, con respeto)

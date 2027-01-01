@@ -10,14 +10,7 @@ Un Japón donde las palabras son hechizos. Nagi, de Constanza, busca la voz de s
 - El orden de gramática y kanji sigue el de Genki I y II. Las historias, los diálogos y las explicaciones son propios.
 - Los niveles son orientativos y las cifras son metas acumuladas de lo que se escribe, no una promesa de lo que se aprende.
 
-| Mundo | Novelas | Nivel | Capítulos | Palabras | Kanji | Japonés en el texto |
-|---|---|---|---|---|---|---|
-| 1. El templo del silencio (hecho) | 1–10 | primeros pasos | 30 | 100 | 4 | diálogos cortos |
-| 2. El pueblo de las linternas | 11–20 | N5 | 50 | 700 | 100 | todos los diálogos |
-| 3. El camino de los viajeros | 21–30 | N5–N4 | 60 | 1 500 | 300 | diálogos, letreros, menús, billetes |
-| 4. La montaña de la calma | 31–40 | N4 | 80 | 2 500 | 650 | la mitad de la narración |
-| 5. La guerra de las palabras | 41–50 | N3 | 100 | 4 500 | 1 200 | casi todo |
-| 6. El mundo despierto | 51–60 | N2–N1 | 120 | 9 000 | 2 000 | todo |
+Mundos, niveles y qué significa terminar uno: `niveles.md`.
 
 ## Gramática por mundo
 - **1:** です, か, は, も, の, これ/それ/あれ, この, じゃない です, から, números, horas, frases hechas.

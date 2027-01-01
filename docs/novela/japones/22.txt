@@ -1,0 +1,304 @@
+@ m3 | El camino de los viajeros
+# 22 | El mapa que miente | 22
+## Ahí mismito
+> Mapa | うみ は 近い です！ すぐ そこ です！ | ¡El mar está cerca! ¡Ahí mismito!
+> Nagi | 歩いて 何ぷん です か。 | ¿Cuántos minutos a pie?
+> Mapa | すぐ そこ です！ | ¡Ahí mismito!
+Nagi conocía esa frase. En Constanza, «ahí mismito» puede ser la casa de al lado o puede ser mañana por la tarde.
+Leo giró el mapa. El mapa señaló la pared de enfrente, con la misma seguridad.
++ 東口 | Salida este
++ 西口 | Salida oeste
++ 南口 | Salida sur
++ 北口 | Salida norte
+> Nagi | どの 出口 です か。 | ¿Qué salida es?
+> Mapa | 東口 です！ 歩いて 三ぷん です！ | ¡La salida este! ¡Tres minutos a pie!
+> Leo | 近い です ね！ ふるい 地図 です。 でも、 いい 地図 です。 | ¡Qué cerca! Es un mapa viejo. Pero es un buen mapa.
+Le pasó la mano por un doblez, como se le rasca el lomo a un burro viejo.
+> Kagami | ナギ、 あそこ に 大きい 地図 が あります！ | ¡Nagi, allí hay un mapa grande!
+= みんな、 この 地図 を 見て います。 | Todo el mundo está mirando este mapa.
+Ocupaba media pared. Era de esmalte, muy serio, y llevaba un punto rojo cerca del centro. Al acercarse Nagi, el panel encogió las calles hacia un lado y las tapó con la leyenda. La gente le ponía encima el dedo, el helado, el paraguas mojado. En todos los años que llevaba colgado de aquella pared, nadie le había pedido permiso.
+> Leo | わたし の 地図 が あります。 だいじょうぶ です。 | Tengo mi mapa. No hace falta.
+Lo dijo de lado, para que el suyo no se ofendiera.
+~ Nagi se paró antes de tocar. Guardó las manos en los bolsillos, soltó el aire y se quedó a la distancia a la que uno se queda delante de una puerta ajena.
+! すみません、 見て も いい です か。 | Disculpe, ¿puedo mirar? | El panel se sonrojó por las cuatro esquinas. Las calles volvieron a su sitio, cada una con su nombre, y el punto rojo se puso a latir, redondo y caliente.
++ げんざいち | Usted está aquí
+Nagi lo miró un rato. Llevaba semanas en aquel mundo y era la primera vez que alguien se lo decía con tanta claridad.
+> Panel | はい、 どうぞ。 ゆっくり 見て ください。 | Sí, adelante. Mire con calma.
+> Nagi | うみ は どこ です か。 | ¿Dónde está el mar?
+> Panel | 西 です。 西口 から 出ます。 二つ目 の しんごう を 左 です。 | Al oeste. Se sale por la salida oeste. En el segundo semáforo, a la izquierda.
+> Nagi | 近い です か。 | ¿Está cerca?
+> Panel | いいえ。 とても 遠い です。 | No. Está muy lejos.
+> Nagi | ありがとう ございます。 | Muchas gracias.
+> Panel | どういたしまして。 | No hay de qué.
+> Mapa | ちがいます！ 東 です！ 近い です！ | ¡No es así! ¡Al este! ¡Está cerca!
+> Panel | 西 です。 遠い です。 | Al oeste. Lejos.
+> Mike | 北！ 南！ | ¡Norte! ¡Sur!
+Nadie le había preguntado a Mike. Le gustaba participar.
+> Mike | 近く に トイレ は あります か。 | ¿Hay un baño por aquí cerca?
+> Panel | はい。 となり です。 | Sí. Aquí al lado.
+Eso también era saber dónde está uno. Esperaron a Mike. Los dos mapas aprovecharon para no mirarse.
+Nagi miró a Leo. Leo miraba a su mapa. Había dormido con él de almohada, lo había secado al fuego, una vez se lo dio a una cabra y la cabra se lo devolvió. Hay amigos a los que se les cree por costumbre.
+> Leo | …東口 へ 行きましょう。 | …Vamos a la salida este.
+> Nagi | …はい。 | …Vale.
+= みんな、 東口 から 出ました。 | Salieron todos por el este.
+Llovía finito. El mapa daba órdenes a gritos desde las manos de Leo.
+> Mapa | まっすぐ！ 左！ 右！ もうすぐ です！ | ¡Recto! ¡Izquierda! ¡Derecha! ¡Ya casi!
+Pasaron una barbería, una tienda de pilas, un gato de porcelana que saludaba con la pata. Mike le devolvió el saludo por cortesía profesional. Fueron tres minutos exactos, eso hay que reconocerlo. Al final de la calle brillaba un cartel azul con olas pintadas.
++ 魚 の 店 「うみ」 | Pescadería «El Mar»
+> Mapa | つきました！ うみ です！ | ¡Ya llegamos! ¡El mar!
+> Leo | …うみ が 見えません。 | …No veo el mar.
+Dentro había hielo, tres sardinas y un señor con botas de goma que los miraba sin entender nada.
+> Mike | とても いい 地図 です！ | ¡Es un mapa buenísimo!
+Nagi se dio la vuelta para regresar a la estación.
+= 道 が ありません。 駅 も 見えません。 | La calle no está. Tampoco se ve la estación.
+Donde antes estaba la calle había una pared con una maceta. La maceta parecía llevar ahí toda la vida.
+## El semáforo azul
+Aquella ciudad no se estaba quieta. Mientras uno la miraba, disimulaba. En cuanto uno volvía la cabeza, las calles se cambiaban de sitio con un roce de zapatillas.
+Salieron a un cruce. No venía ningún coche, ni de lejos. Veinte personas esperaban en la acera, bajo sus paraguas, en perfecto silencio.
+> Semáforo | 赤 です。 まって ください。 | Está en rojo. Esperen, por favor.
+> Leo | 車 は いません よ。 車 は どこ です か。 | Si no hay coches. ¿Dónde está el coche?
+> Semáforo | 赤 です。 | Está en rojo.
+En Baní, Leo había conocido semáforos. Los había considerado siempre una opinión. Puso un pie en la calzada, notó veinte silencios en la nuca y lo volvió a subir.
+> Leo | …まちます。 | …Espero.
+= 車 は 来ません。 でも、 みんな まって います。 | No vienen coches. Pero todos esperan.
+> Semáforo | 青 です！ わたって ください！ | ¡Está en azul! ¡Crucen!
+> Nagi | 青…？ みどり です よ。 | ¿Azul…? Pero si es verde.
+> Semáforo | 青 です。 | Azul.
+> Kagami | みどり です！ わたし は カガミ です！ | ¡Es verde! ¡Y yo soy un espejo!
+> Semáforo | 青 です！！ | ¡¡Azul!!
+Parpadeó, dolido. En aquel país a esa luz la llaman azul desde antes de que hubiera quien discutiera por eso, y a nadie se le lleva la contraria con su propio nombre.
+> Nagi | …はい。 青 です。 ごめんなさい。 | …Sí. Azul. Perdón.
+> Mapa | 一つ目 の 角 を 右 です！ 二つ目 の 角 を 左 です！ | ¡La primera esquina, a la derecha! ¡La segunda, a la izquierda!
+Doblaron. Volvieron a doblar. Una tienda de botones, un templo del tamaño de un buzón, un callejón que olía a curry. Otra esquina. Veinte paraguas.
+> Semáforo | また です か。 赤 です。 | ¿Otra vez ustedes? Está en rojo.
+> Leo | 一つ目 の 角 を まちがえました か。 | ¿Nos equivocamos en la primera esquina?
+> Mapa | いいえ！ こっち です！ いそいで ください！ | ¡No! ¡Es por aquí! ¡Dense prisa!
+El mapa sudaba. Se le estaba corriendo un poco el borde de un río.
+Siguieron. Una tienda de botones. Un templo del tamaño de un buzón. Esta vez el callejón olía a curry un poco más frío.
+= また、 おなじ しんごう です。 | Otra vez el mismo semáforo.
+> Semáforo | …また です ね。 | …Otra vez.
+> Mike | 南 です！ | ¡Es al sur!
+Un señor sacó un termo y les ofreció té. A la tercera vuelta ya eran casi familia.
+> Kagami | ナギ、 まちがえました ね。 道 を 聞いて ください。 | Nagi, nos hemos equivocado. Pregunta el camino.
+> Mike | ナギ は まいご です。 | Nagi se ha perdido.
+> Nagi | まいご じゃない です！ | ¡No me he perdido!
+Le salió con la voz de su tío Radhamés. En su casa los hombres no se perdían. Tardaban. Una vez el tío tardó cuatro horas en llegar a Jarabacoa, y nunca se habló de ello.
+La lluvia le entraba por el cuello. En alguna parte de aquella ciudad, sola, sin paraguas, iba una niña que tampoco conocía las calles.
+~ Le ardía la cara. Nagi respiró hasta que la cara fue solo una cara, mojada por fuera. Después buscó a alguien a quien mirar a los ojos.
+! すみません、 道 に まよいました。 | Disculpe, me he perdido. | Las calles, que iban de puntillas por detrás, se quedaron clavadas, pilladas en falta. Veinte paraguas se levantaron a la vez. Debajo había veinte caras, y ninguna se reía.
+> Señora | どこ へ 行きます か。 | ¿Adónde va?
+> Nagi | うみ へ 行きたい です。 | Quiero ir al mar.
+> Nagi | 友だち を さがして います。 かみ の 長い 女の子 です。 | Estoy buscando a una amiga. Es una niña de pelo largo.
+> Niña | うみ？ 北 です！ | ¿El mar? ¡Al norte!
+> Señor | いいえ、 南 です。 | No, al sur.
+> Oficinista | うみ は… 遠い です ね。 道 は… しりません。 すみません。 | El mar… está lejos. El camino… no lo conozco. Lo siento.
+El oficinista lo sentía tanto que le regaló el paraguas a Leo. Los demás se pusieron a deliberar en corro. Uno dibujaba en el aire. Otra lo borraba. Nagi había pasado dos horas temiendo ese momento, y ese momento consistía en gente con ganas de ayudar y un té de cebada.
+> Señora | キクさん に 聞いて ください。 道 を ぜんぶ しって います。 | Pregúntele a Kiku. Se sabe todas las calles.
+> Nagi | キクさん は どこ です か。 | ¿Dónde está Kiku?
+> Señora | あの 角 です。 いつも あの 角 に います。 | En aquella esquina. Siempre está en aquella esquina.
+> Nagi | ありがとう ございました！ | ¡Muchas gracias a todos!
+> Semáforo | どういたしまして！ 青 です！ 気 を つけて！ | ¡No hay de qué! ¡Está en azul! ¡Vayan con cuidado!
+= みんな、 しんごう を わたります。 | Todos cruzan por el semáforo.
+Cruzaron saludando. Nadie volvió a decir nada del color.
+## Donde estaba la panadería
+Kiku estaba sentada en un taburete bajo un alero, con una escoba entre las rodillas. Era tan vieja que la esquina parecía haber crecido alrededor de ella.
+> Nagi | こんばんは。 うみ へ 行きたい です。 道 を おしえて ください。 | Buenas noches. Quiero ir al mar. Dígame el camino, por favor.
+> Kiku | こんばんは。 どうぞ、 すわって ください。 | Buenas noches. Siéntense, por favor.
+No había más taburetes. Se sentaron en el suelo, que estaba recién barrido, y desde ahí la noche se veía mejor.
+> Kiku | うみ？ はい、 はい。 この 道 を まっすぐ 行って ください。 | ¿El mar? Sí, sí. Siga recto por esta calle.
+> Kiku | 二つ目 の 角 を 右 に まがって ください。 パンや の 角 です。 | En la segunda esquina, doble a la derecha. La de la panadería.
+Nagi miró calle abajo. Había un aparcamiento, una valla y un gato que no era Mike.
+> Nagi | パンや… 見えません。 どこ です か。 | La panadería… no la veo. ¿Dónde está?
+> Kiku | ありません。 むかし、 ありました。 | No está. Estaba antes.
+> Leo | パンや… ありません… | Panadería… no hay…
+Leo lo estaba apuntando todo.
+= この 近く に、 パンや は ありません。 | Por aquí cerca no hay ninguna panadería.
+> Kiku | つぎ は、 大きい 木 の 角 を 左 に まがって ください。 | Luego, en la esquina del árbol grande, doble a la izquierda.
+> Kagami | 木 も ありません！ | ¡Tampoco hay ningún árbol!
+> Kiku | はい。 ありません ね。 | No. No hay, no.
+A Nagi casi le da un abrazo. En su pueblo la gente mandaba a los forasteros a doblar «donde estaba la bomba de gasolina», y los forasteros llegaban o no llegaban. Una calle también es lo que tuvo.
+> Mapa | ちがいます！ パンや は ありません！ 東 です！ | ¡Eso está mal! ¡No hay panadería! ¡Es al este!
+> Kiku | しずかに して ください。 | Haga el favor de callarse.
+Entonces el paraguas rojo se soltó del brazo de Nagi. Fue a saltitos hasta el taburete, olió las zapatillas de la anciana y se le apoyó en la rodilla. Ella dejó de sonreír. Le tocó la tela con dos dedos.
+> Kiku | この かさ… しって います。 | Este paraguas… lo conozco.
+> Nagi | え？ | ¿Eh?
+> Kiku | むかし、 この かさ の 女の子 が ここ に 来ました。 | Hace mucho vino aquí la niña de este paraguas.
+> Kiku | 「うみ は どこ です か」。 おなじ です ね。 かお も おなじ です。 | «¿Dónde está el mar?». Igual que usted. Y con la misma cara.
+= キクさん は、 いつも ここ に います。 | Kiku está siempre aquí.
+Kiku era entonces una niña de siete años y aquel era el mismo taburete. Había señalado la calle con el dedo, muy contenta de que le preguntaran algo importante.
+> Nagi | ハル… | Haru…
+> Nagi | それから、 どこ へ 行きました か。 | Y después, ¿adónde fue?
+> Kiku | 名前 は しりません。 うみ へ 行きました。 ふね に 乗りました。 | El nombre no lo sé. Se fue al mar. Subió a un barco.
+Así que el camino era este. El mismo, con las mismas esquinas, y al final un barco. Shizuka no iba al mar por capricho. Iba al último sitio donde su amiga había puesto los pies.
+~ Nagi cerró los ojos para ver una calle que ya no estaba. Fue despacio, casa por casa, con el aire entrando y saliendo. Cuando pudo recorrerla entera, la dijo.
+! まっすぐ 行って、 パンや の 角 を 右 に まがります。 | Sigo recto y, en la esquina de la panadería, doblo a la derecha. | Al fondo de la calle se encendió una ventana. Una fachada se levantó del suelo, igual que la página de un libro. El toldo se desenrolló solo. Y por la puerta salió un olor a pan de hacía cuarenta años.
+= 角 に、 パンや が あります。 | En la esquina hay una panadería.
+= とても あかるい です。 | Hay mucha luz.
+> Leo | パンや が 見えます！ 右 に まがります！ | ¡Veo la panadería! ¡Ahí doblo a la derecha!
+> Kagami | 木 も あります！ 大きい です！ | ¡Y también el árbol! ¡Es grande!
+Kiku se puso de pie sin soltar la escoba. Hacía mucho que no iba más allá de su esquina.
+> Kiku | ふるい 店 です。 わたし も ふるい です。 | Es una tienda vieja. Yo también soy vieja.
+> Kiku | メロンパン… メロンパン を ください！ | Un melonpan… ¡Un melonpan, por favor!
+Era un bollo redondo, con la corteza cuadriculada como el caparazón de una tortuga dulce. Compró cinco. Se comió el suyo en la puerta, a mordiscos pequeños, para que durase otros cuarenta años.
+> Mike | もう 一つ…？ | ¿Y otro más…?
+> Nagi | だめ。 この パン は しずか の です。 | No. Este es para Shizuka.
+Guardó el último en su papel.
+> Nagi | キクさん、 ありがとう ございました。 | Kiku, muchas gracias.
+> Kiku | どういたしまして。 気 を つけて。 | No hay de qué. Vayan con cuidado.
+Kiku los despidió con la escoba en alto, sentada ya en el escalón de la tienda, que era un sitio nuevo. Doblaron en la panadería, doblaron en el árbol y salieron a una avenida recta. Al fondo, pequeño, colgaba un arco de luces sobre algo oscuro.
+> Kagami | はし が 見えます！ | ¡Se ve un puente!
+= みんな、 たくさん 歩きました。 | Caminaron muchísimo.
+El puente seguía exactamente igual de pequeño.
+## La avenida de goma
++ ゆうびんきょく | Oficina de correos
+> Leo | ゆうびんきょく です！ | ¡Correos!
+Leo se quitó el sombrero. En la puerta, una cartera con unos zapatos enormes ordenaba sobres bajo la luz. Se miraron. Se inclinaron los dos hasta muy abajo, con el respeto de la gente que sabe lo que pesa un catálogo.
+> Leo | うみ の てがみ です。 ふるい てがみ です。 | Son cartas para el mar. Son cartas antiguas.
+Ella las tocó y se le quedó sal en los dedos. Entró y salió con una maleta negra del correo, para que viajaran secas. Tenía una rueda llorona.
+> Leo | うみ まで、 どうやって 行きます か。 | ¿Cómo se llega al mar?
+> Cartera | まっすぐ 行って、 はし を わたって ください。 | Siga recto y cruce el puente.
+> Nagi | まっすぐ 行って、 はし を わたります。 | Sigo recto y cruzo el puente.
+> Nagi | はし まで、 遠い です か。 | ¿El puente está lejos?
+> Cartera | いいえ。 遠くない です。 | No. No está lejos.
+> Nagi | 歩いて 何ぷん です か。 | ¿Cuántos minutos hay a pie?
+> Cartera | 歩いて 十ぷん です。 がんばって ください。 | A pie, diez minutos. Ánimo.
+> Mapa | 五ふん です！ いそいで ください！ | ¡Cinco! ¡Dense prisa!
+Shizuka les sacaba media hora. Echaron a correr.
+Pasaron una farmacia, un parque con un columpio, un portal con seis bicicletas. Corrieron hasta que a Leo se le salió una bota. Nagi se apoyó en una pared, sin aliento, y levantó la vista.
++ ゆうびんきょく | Oficina de correos
+= 道 が 長く なりました。 | La calle se ha hecho más larga.
+= たくさん 歩きました。 でも、 はし は まだ 遠い です。 | Han caminado mucho. Pero el puente sigue lejos.
+> Leo | 遠い です… つかれました… | Qué lejos… Estoy cansado…
+> Kagami | レオ、 がんばって！ | ¡Ánimo, Leo!
+> Mapa | こっち です！ もうすぐ です！ いそいで！ | ¡Por aquí! ¡Ya casi! ¡Dense prisa!
+Lo intentaron otra vez, con más ganas. La avenida se estiró como un chicle. La farmacia, el parque y el portal pasaron dos veces, y el puente se hizo del tamaño de una ceja.
+La cartera cerró la oficina, se colgó la bolsa y pasó a su lado caminando.
+> Cartera | おさき に。 | Con permiso, me adelanto.
+No llevaba ninguna prisa. En veinte pasos ya era pequeña. En cuarenta ya no se la distinguía.
+> Kagami | はし の むこう に います！ はやい です！ | ¡Está al otro lado del puente! ¡Qué rápida!
+> Nagi | まって ください！ どうやって 歩きます か！ | ¡Espere! ¡¿Cómo camina usted?!
+La cartera se volvió. Su voz llegó clarísima, desde allá lejos.
+> Cartera | ゆっくり 歩きます。 | Camino despacio.
+Mike fue el primero en entenderlo. Era un gato, y de no correr sabía más que nadie. Se bajó de la mochila, se estiró, y echó a andar con las patas muy bien puestas.
+> Mike | ナギ。 はやい ひと は… 遠い です。 | Nagi. Los que van rápido… están lejos.
+> Nagi | …ゆっくり 歩きます。 | …Vamos despacio.
+> Leo | すわって も いい です か。 | ¿Me puedo sentar?
+Se sentó un minuto en el escalón de Correos, se ató la bota y se levantó sin gemir.
+Nagi dejó de mirar el puente. Costaba. El puente era donde estaba ella, y mirar el suelo parecía perder el tiempo. Pero el suelo tenía charcos, y en los charcos había faroles.
+~ Un pie, el talón, la punta. Otro pie. Cuatro pasos para tomar aire y cuatro para soltarlo. A la tercera vez ya no los contaba él. Los contaban los pies.
+! ゆっくり 歩いて 行きます。 | Voy caminando, despacio. | La avenida soltó un suspiro de goma y empezó a encogerse. Las casas se arrimaron unas a otras. El puente dio un paso hacia ellos, y luego otro, como quien se acerca a ver qué pasa.
+= みんな、 ゆっくり 歩きます。 | Todos caminan despacio.
+Ahora se veían cosas. Unos zapatos de niño secándose en una ventana. Un señor que cenaba solo y le había puesto un plato a la radio. Nagi pensó que aquello llevaba ahí todo el tiempo, las tres veces que había pasado corriendo.
++ こうえん | Parque
+> Kagami | こうえん に 花 が あります！ | ¡En el parque hay flores!
+> Mike | この こうえん は いい です。 ねこ が います。 | Este parque está bien. Hay gatos.
+> Mapa | …道 が あかるい です。 | …La calle está iluminada.
+Fue lo primero que dijo el mapa en todo el día sin gritar.
+> Leo | この まち は きれい です ね。 | Qué bonita es esta ciudad.
+> Mapa | …はい。 きれい です。 はし も 見えます。 | …Sí. Es bonita. También se ve el puente.
+= 十ぷん です。 はし に つきました。 | Diez minutos. Llegaron al puente.
+Había una última esquina antes de llegar, un muro alto de piedra con musgo. Nagi iba a doblarla cuando oyó a Ponta.
+> Ponta | すみません… うみ は どこ です か。 | Disculpe… ¿dónde está el mar?
+Nagi miró a Mike. Mike tenía la boca cerrada.
+## La esquina
+Al otro lado del muro pasaba gente. Se oían los pasos, que no se detenían. La voz era tan bajita, y hacía tanto frío cerca, que la gente se subía el cuello y seguía.
+> Mako | すみません。 うみ は… | Disculpe. El mar…
+Ahora tenía la voz de Mako. Después probó con otra, y con otra más, todas prestadas, a ver con cuál le hacían caso. Por el canto del muro, a ras de suelo, asomaba una puntilla de escarcha.
+= 角 の むこう に、 しずか が います。 | Al otro lado de la esquina está Shizuka.
+> Nagi | しずか！ ぼく です！ | ¡Shizuka! ¡Soy yo!
+> Shizuka | だめ！ そこ に いて ください！ | ¡No! ¡Quédate ahí!
+Esa vez fue la suya, pequeña y ronca.
+> Shizuka | しじま が います。 ここ に。 | El Silencio está aquí. Dentro.
+Nagi ya tenía un pie en el aire. Lo bajó. Recordó una mano blanca hasta la muñeca y lo asustada que estaba ella.
+> Nagi | …わかりました。 ぼく は ここ に います。 | …Entendido. Me quedo aquí.
+Se sentó en el suelo, con la espalda contra la piedra. Oyó que al otro lado alguien hacía lo mismo.
+= 二人 は すわって います。 | Los dos están sentados.
+Nagi sacó el papel de la panadería, partió el bollo y empujó la mitad por el suelo, hasta pasar la esquina.
+> Nagi | メロンパン です。 はんぶん、 どうぞ。 | Es melonpan. Toma la mitad.
+> Shizuka | …食べて も いい です か。 | …¿Me lo puedo comer?
+> Nagi | はい。 どうぞ。 | Claro. Toma.
+Masticaron. Hay pocas conversaciones mejores.
+> Shizuka | わたし は… まいご です。 うみ へ 行きたい です。 | Yo… me he perdido. Quiero ir al mar.
+> Nagi | ぼく も 道 に まよいました。 | Yo también me perdí.
+> Nagi | だれ を さがして います か。 | ¿A quién buscas?
+> Shizuka | ハル を さがして います。 | Busco a Haru.
+> Shizuka | うみ で、 ハル の ふね を まちます。 | Voy a esperar el barco de Haru en el mar.
+> Nagi | 毎日、 まちます か。 | ¿Vas a esperar todos los días?
+> Shizuka | はい。 ハル は、 うみ から 帰ります。 | Sí. Haru volverá por el mar.
+Nagi se quedó con el bocado a medio camino. Dobló el papel. En el bolsillo la carta latía, y no era cosa de pasarla por debajo de una esquina.
+> Shizuka | ナギ。 道 を おしえて ください。 | Nagi. Dime el camino, por favor.
+Era la primera vez que lo llamaba por su nombre.
+> Mapa | 東 です よ。 東… | Al este. Dile que al este…
+Lo susurró desde el bolsillo de Leo. No era mala idea. Nagi sabía el camino y ella no. Con una sola palabra torcida, Shizuka pasaría la noche dando vueltas entre una tienda de botones y un templo diminuto, y ellos llegarían antes. Podrían esperarla allí. Sería por su bien.
+Kagami no decía nada. En el espejo, Nagi vio su propia cara pensándolo.
+A Shizuka ya le habían ahorrado una verdad, una vez, por su bien.
+> Nagi | …ちがいます。 東 じゃない です。 | …No. No es al este.
+~ La piedra estaba helada. Detrás de la piedra, otra espalda subía y bajaba. Nagi acompasó la suya y dejó salir el aire sin empujarlo.
+! この 道 を まっすぐ 行って ください。 | Sigue recto por esta calle. | Las farolas de la orilla se encendieron una detrás de otra, desde la esquina hasta el río, todas del lado de ella.
+> Shizuka | 道 が… あかるい です。 | La calle… tiene luz.
+> Nagi | まっすぐ 行って、 はし を わたって ください。 うみ は 西 です。 | Sigue recto y cruza el puente. El mar está al oeste.
+> Shizuka | まっすぐ 行って、 はし を わたって… 西。 | Sigo recto, cruzo el puente… y al oeste.
+> Nagi | はい。 うみ は はし の むこう です。 まだ 遠い です。 気 を つけて。 | Eso. El mar está más allá del puente. Todavía queda lejos. Ten cuidado.
+> Shizuka | はい。 はし を わたります。 | Sí. Cruzo el puente.
+> Shijima | いそいで、 しずか。 近い です よ。 すぐ そこ です。 | Date prisa, Shizuka. Está cerca. Ahí mismito.
+Lo dijo con mucha dulzura. Era la frase del mapa, letra por letra. En el bolsillo de Leo, el papel empezó a temblar.
+Pasó un rato. Nagi no respiraba.
+> Shizuka | …いいえ。 遠い です。 | …No. Está lejos.
+Nunca, en cien años, le había llevado la contraria.
+> Shizuka | ゆっくり 歩きます。 …また ね、 ナギ。 | Voy a caminar despacio. …Nos vemos, Nagi.
+= しずか は まっすぐ 行きました。 | Shizuka siguió recto.
+Cuando los pasos dejaron de oírse, Nagi dobló la esquina. No había nadie. Había un círculo de hielo en el suelo y, en el centro, el papel del bollo, sin una miga, doblado en cuatro con mucho cuidado.
+## El trozo en blanco
+> Leo | 地図 は どこ です か。 | ¿Dónde está el mapa?
+No estaba en el bolsillo. Ni en la mochila, ni debajo del sombrero. Lo encontraron dentro de la bota de Leo, plegado tantas veces que tenía el tamaño de un sello.
+> Mapa | …ここ です。 | …Aquí.
+= たくさん 歩きました。 もう 夜 の 十時 です。 | Han caminado mucho. Ya son las diez de la noche.
+Habían cruzado el puente. Era tarde, llovía más, y delante se abría un barrio oscuro del que Kiku no había dicho nada.
+> Leo | 一つ目 の 角 は、 右 です か、 左 です か。 | En la primera esquina, ¿derecha o izquierda?
+> Mapa | 近い… すぐ… すぐ そこ… | Cerca… ahí… ahí mismito…
+> Leo | ほんとう です か。 | ¿De verdad?
+Lo preguntó bajito. En veinte años no se lo había preguntado nunca.
+El mapa tardó. Abrió un doblez, y luego otro, y enseñó la esquina de abajo, la que siempre llevaba tapada con una mancha de café. Debajo de la mancha no había nada. Papel. Blanco hasta el borde.
+= 地図 に、 うみ は ありません。 | En el mapa no hay mar.
+> Leo | うみ が… ありません。 | No hay… mar.
+> Mapa | …まちがえました。 西口 でした。 ごめんなさい。 | …Me equivoqué. Era la salida oeste. Lo siento.
+Cuando a uno le confían el camino, da vergüenza. La primera vez que Leo le preguntó por el mar, el mapa contestó lo primero que se le ocurrió, y a Leo se le puso una cara tan feliz que ya no hubo manera de volver atrás. Después vino otra mentira para tapar aquella. Después, veinte años.
+Leo se sentó en el bordillo. Nagi lo vio hacer las cuentas: las montañas que subió dos veces, el invierno en aquel puerto de mentira, las cartas poniéndose viejas en el fondo de la mochila.
+> Leo | …わたし は、 いつも 道 に まよいました。 | …Me he pasado la vida perdido.
+No dijo más. El mapa se encogió hasta quedar en nada.
+Nagi no sabía qué se hace con una tristeza de ese tamaño. Podía decir que no importaba, pero importaba. Podía señalar cualquier esquina y decir que por ahí. Le habría salido muy convincente.
+~ Dejó que lloviera. Buscó por dentro alguna respuesta, sin apuro, abriendo todos los cajones. En todos encontró lo mismo.
+! ぼく も わかりません。 | Yo tampoco lo sé. | El mapa se abrió de golpe, entero, más grande que la calle. De entre los pliegues salió volando una bandada de pájaros de tinta: todas las veces que no se había atrevido a decirlo.
+> Mapa | わかりません！ うみ まで、 どうやって 行きます か！ | ¡No lo sé! ¡¿Cómo se llega al mar?!
+> Mapa | 道 を おしえて ください！ | ¡Díganme el camino, por favor!
+> Kagami | わたし も しりません！ | ¡Yo tampoco lo sé!
+> Mike | ぼく は… しって います。 | Yo… sí lo sé.
+Todos lo miraron.
+> Mike | …うそ です。 | …Es mentira.
+Leo miró los pájaros. Él había soltado unos iguales, por la oreja, en el patio de un templo, y recordaba lo bien que se respira después. Se le escapó una risa mojada.
+> Leo | わたし も、 いつも わかりません。 おなじ です ね！ | Yo tampoco sé nunca. ¡Somos iguales!
+Alisó el papel sobre las rodillas. En la parte blanca, con la tinta todavía fresca, el mapa empezó a dibujar. No inventaba.
+> Kagami | がんばって！ | ¡Ánimo!
+Puso una panadería, un árbol, una avenida de goma. Puso una esquina con dos puntitos, uno a cada lado.
++ げんざいち | Usted está aquí
+> Mapa | げんざいち は ここ です！ | ¡Estamos aquí!
+El punto rojo era suyo, recién estrenado. Lo había puesto justo debajo de ellos.
+> Mapa | うみ を さがします。 道 を 聞いて も いい です か。 | Voy a buscar el mar. ¿Puedo preguntar el camino?
+> Leo | はい。 あした、 いっしょに 聞きましょう。 しんごう に。 | Sí. Mañana preguntamos juntos. Al semáforo.
+> Leo | がんばって ください。 てがみ も まって います。 | Ánimo. Las cartas también están esperando.
+> Kagami | 今日 は、 どこ で 寝ます か。 | ¿Y hoy dónde dormimos?
+> Mapa | 近く に りょかん が あります！ | ¡Hay una posada aquí cerca!
+> Leo | 歩いて 何ぷん です か。 | ¿Cuántos minutos a pie?
+Hubo un silencio con mucha gente dentro.
+> Mapa | 北 です。 歩いて 五ふん です。 …ほんとう です！ | Al norte. Cinco minutos a pie. …¡Es verdad!
+Lo había leído en un cartel, hacía un momento, letra por letra. Estaba orgullosísimo.
+> Mapa | こっち です。 まっすぐ 行って、 二つ目 の 角 を 右 に まがって ください。 | Por aquí. Sigan recto y en la segunda esquina doblen a la derecha.
+= 二つ目 の 角 を、 右 に まがります。 | Doblan a la derecha en la segunda esquina.
+> Mapa | もうすぐ です。 もうすぐ です… | Ya casi. Ya casi…
+Iba contando los pasos en voz baja. Le temblaba la leyenda.
+= 五ふん です。 りょかん に つきました。 | Cinco minutos. Llegaron a la posada.
+> Leo | ほんとう でした ね。 いい 地図 です。 | Era verdad. Es un buen mapa.
++ りょかん | Posada tradicional
+Era una casa de madera, muy larga, acostada sobre la colina. Encima de la puerta una lámpara roja se apagaba y se encendía despacito. Por debajo salía un aire tibio que olía a arroz y a carbón. Luego el aire volvía a entrar.
+Nagi levantó los ojos. Las tejas subían y bajaban.
+> Mike | この うち は… 寝て います。 | Esta casa… está durmiendo.

@@ -58,3 +58,18 @@ Campos: forma exacta del texto | lectura en hiragana **si lleva kanji** (con oku
 
 ## Comprobar
 `npx tsx tools/novela.ts NN` hasta que diga «Todo bien». Después relee el japonés entero buscando errores de partícula, de registro, de lectura y frases poco naturales, y el español buscando sosería. No toques otros archivos, no hagas commit, no rehagas el índice (no lances la herramienta sin número).
+
+## Encargo de cada novela (desde la 31)
+`encargos/NN.txt` dice lo que esa novela tiene que enseñar para que el nivel quede completo:
+- **PALABRAS:** todas salen en el japonés al menos 3 veces, mejor en capítulos distintos, y están en el diccionario (`palabras-NN.txt`) si no lo estaban. Cuenta cualquier forma conjugada.
+- **REPASO:** palabras ya vistas que se quedaron cortas; al menos 2 veces.
+- **KANJI:** los enseña `kanji-NN.txt` y salen al menos 3 veces. Una palabra del encargo cuyo kanji no toque todavía va en kana.
+- **GRAMÁTICA:** cada punto aparece varias veces en situaciones claras; no se explica con tecnicismos.
+`python tools/cobertura.py 5 --novela NN` tiene que decir «Encargo cumplido», además del «Todo bien» de `npx tsx tools/novela.ts NN`.
+Las palabras viejas del encargo (teléfono con disco, casete, cenicero…) también entran: en un mundo mágico siempre hay alguien a quien le sirven.
+
+## Prueba de cierre de nivel
+Solo en el último capítulo de la última novela de cada nivel. Dos marcas nuevas, dentro de la escena:
+- `? pregunta | español | opción / *la buena / opción / opción`: se contesta tocando. Las palabras de la pregunta van en el diccionario; las opciones, no hace falta.
+- `& Quién | japonés | español`: se oye, y el texto no se ve hasta contestar. Las `?` que siguen a una `&` cuentan como escucha. Corta con una línea normal antes de volver a las de lectura.
+Ejercicios propios, del mismo tipo que los del examen: lectura de kanji, escritura, palabra que falta, sinónimos, partícula o forma, ordenar, texto corto con pregunta, aviso con datos; en escucha, diálogo con pregunta, qué dirías, respuesta rápida. Nunca copies preguntas reales. Varía la posición de la buena. No pongas dos opciones válidas.

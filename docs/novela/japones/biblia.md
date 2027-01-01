@@ -1,5 +1,7 @@
 # Biblia de la serie
 
+**Manda `niveles.md`:** cada mundo cubre un nivel entero del JLPT y crece lo que haga falta. Los mundos 1, 2, 3 y la escuela son las cuatro partes de N5 (1–35). La montaña es N4 (36–45). Desde la 46, lo que dice `biblia-n3-n1.md` cuando exista. Cada novela tiene su encargo de palabras, kanji y gramática en `encargos/NN.txt`.
+
 ## La historia entera
 **Nagi** (ナギ), de Constanza, entra en un Japón donde las palabras son hechizos y el español se vuelve humo. Busca la voz de su abuela **Haru** (ハル), que de niña fue amiga de la zorra **Yuki** (ユキ) y de **Shizuka** (しずか), la que mejor cantaba. Haru emigró sin despedirse; Shizuka la esperó en la nieve y lo que no le dijeron se hizo tan grande que se volvió **Shijima** (しじま), el Silencio, que aspira las voces del mundo.
 
@@ -42,18 +44,26 @@ Cada novela se entiende sola y mueve un poco el hilo grande. El argumento de aba
 29. **El retrato del fantasma.** Oyuki lleva un siglo queriendo una foto. *Enseña:* しゃしん を とって も いい です か, とって くれません か, おねがい しても いい, もう すこし, 〜た こと が あります, きもの, むかし, より/いちばん. Kanji: 写 真 撮 昔 着 服 古 町 一 番
 30. **La última barca.** Horarios, retrasos, correr para llegar. Carta entregada; papel en blanco. *Enseña:* まに あいます, おくれました, しゅっぱつ/とうちゃく, 〜ない と, 〜つもり, たぶん, でしょう, 〜前に, despedidas de viaje, repaso del mundo 3. Kanji: 海 船 出 発 着 最 終 急 待 間 合
 
-## Mundo 4. La montaña de la calma (8 capítulos por novela; 350 a 450 palabras de español y 45 a 55 líneas de japonés; 90 a 110 palabras nuevas)
-`@ m4 | La montaña de la calma`. Desde aquí el japonés va sin espacios a la vista (en el archivo se siguen poniendo). La mitad de la narración es japonesa (`=`), en forma ます al principio y en forma llana desde la 35. Nivel N4. Monje que cuenta respiraciones: **Sora** (ソラ), niña de la edad de Nagi, bromista. Piedra que escucha: **Ishi** (イシ). Maestro del té: **Cha** (チャ). Arquero ciego: **Mato** (マト). Cada novela trae una práctica de atención real y sencilla (contar respiraciones, notar el cuerpo, caminar despacio, escuchar sonidos, nombrar lo que sientes…), sin promesas de salud.
-31. **El monje que contaba respiraciones:** 〜て いる, 〜ながら, forma llana oída, かぞえる.
-32. **La piedra que escuchaba:** sentimientos (うれしい, かなしい, さびしい, こわい, はずかしい), 〜と 思う, 〜と いう, 〜そう だ (parece).
-33. **El río de ayer:** pasado llano, 〜とき, 〜た こと が ある, 〜まえ/〜あと, 覚える/忘れる.
-34. **La semilla de mañana:** 〜つもり, volitivo 〜よう と 思う, 〜なる, もし básico con 〜たら, ゆめ.
-35. **El maestro del té:** cortesía real, いただきます/くださる, お〜/ご〜, 〜て いただけません か, しつれい します. Narración llana.
-36. **La máscara triste:** なぜ, 〜から/〜ので/〜のに, 〜て しまう, explicar motivos con 〜ん です.
-37. **El bosque sin ruido:** 〜て は いけない, 〜なくて は いけない, 〜なくて も いい, 〜ない で. Nagi pierde la voz: capítulos casi sin diálogo suyo.
-38. **El arquero ciego:** potencial, 〜こと が できる, 〜やすい/〜にくい, 〜ように なる.
-39. **Dos lunas:** comparar, ほど 〜ない, 〜すぎる, 〜たり 〜たり, おなじ/ちがう.
-40. **La promesa del puente:** 約束, 〜たら どう, 〜て くれる/もらう/あげる, 〜まで に, repaso. Shijima se separa de Shizuka.
+## Mundo N5, parte 4. La escuela de la última luz (6 capítulos por novela, 380 a 480 palabras de español y 32 a 40 líneas de japonés; 55 a 75 palabras nuevas)
+`@ m4 | La escuela de la última luz`. Al pie de la montaña, antes de subir, Nagi descubre que para enseñar a leer a Shizuka primero tiene que aprender a enseñar. Hay una escuela que solo abre cuando anochece y a la que van los que olvidaron las letras: fantasmas, farolas, un autobús jubilado. Cierra todo lo de N5 que aún no ha salido: clase, casa, ciudad, ropa, familia, fechas, contadores. Directora: **Sensei Kuro** (クロ), cuervo con gafas que pone notas a las nubes. Compañeros de pupitre: **Keshi** (ケシ), goma de borrar que se come lo que no entiende; **Hako** (ハコ), caja de objetos perdidos muy cotilla; **Niji** (ニジ), niña de uniforme que siempre llega con un día de retraso. Leo da clases de geografía sin saber geografía. Los espacios entre palabras siguen.
+31. **La escuela de la última luz.** La clase, los pupitres que eligen a su alumno, el primer deber: preguntar algo que nadie sepa contestar. *Enseña:* 学校, 先生, 生徒, 教室, 質問/答える, 意味, 辞書, 〜んです, 〜だけ, あまり 〜ない.
+32. **El armario que presta vidas.** Un armario da a cada uno la ropa y el oficio de otra persona por un día. *Enseña:* ropa y verbos de vestir (着る はく かぶる 締める), familia ajena y propia, oficios, 〜に なる/〜く なる, 〜たり 〜たり, 上げる/返す/借りる.
+33. **La casa que se mudó sola.** La casa de Niji se ha escapado con los muebles dentro y hay que describirla para encontrarla. *Enseña:* cuartos, muebles, comida y cocina, formas y tamaños, contadores, 〜の 方 が, どちら, 〜すぎる, 大きな/小さな.
+34. **El museo de los días perdidos.** Los meses y años que nadie aprovechó se guardan en vitrinas; Niji busca su martes. *Enseña:* fechas y periodos (去年 今月 来週 おととい あさって, 三か月, 一週間), 始まる/終わる, 〜とき, 〜ながら leve, しかし, それでは, tiempo libre.
+35. **El examen de la montaña.** La montaña solo deja subir a quien aprueba; Nagi cruza la ciudad de noche para llegar a la prueba. *Enseña:* ciudad, transporte y edificios, animales, repaso de todo N5, 〜や 〜など, 〜でしょう, しか. El último capítulo **es** la prueba de cierre de N5, contada dentro de la historia, y termina con el primer peldaño.
+
+## Mundo N4. La montaña de la calma (8 capítulos por novela; 350 a 450 palabras de español y 45 a 55 líneas de japonés; 90 a 110 palabras nuevas)
+`@ m5 | La montaña de la calma`. Desde aquí el japonés va sin espacios a la vista (en el archivo se siguen poniendo). La mitad de la narración es japonesa (`=`), en forma ます al principio y en forma llana desde la 40. Nivel N4. Monje que cuenta respiraciones: **Sora** (ソラ), niña de la edad de Nagi, bromista. Piedra que escucha: **Ishi** (イシ). Maestro del té: **Cha** (チャ). Arquero ciego: **Mato** (マト). Cada novela trae una práctica de atención real y sencilla (contar respiraciones, notar el cuerpo, caminar despacio, escuchar sonidos, nombrar lo que sientes…), sin promesas de salud.
+36. **El monje que contaba respiraciones:** 〜て いる, 〜ながら, forma llana oída, かぞえる.
+37. **La piedra que escuchaba:** sentimientos (うれしい, かなしい, さびしい, こわい, はずかしい), 〜と 思う, 〜と いう, 〜そう だ (parece).
+38. **El río de ayer:** pasado llano, 〜とき, 〜た こと が ある, 〜まえ/〜あと, 覚える/忘れる.
+39. **La semilla de mañana:** 〜つもり, volitivo 〜よう と 思う, 〜なる, もし básico con 〜たら, ゆめ.
+40. **El maestro del té:** cortesía real, いただきます/くださる, お〜/ご〜, 〜て いただけません か, しつれい します. Narración llana.
+41. **La máscara triste:** なぜ, 〜から/〜ので/〜のに, 〜て しまう, explicar motivos con 〜ん です.
+42. **El bosque sin ruido:** 〜て は いけない, 〜なくて は いけない, 〜なくて も いい, 〜ない で. Nagi pierde la voz: capítulos casi sin diálogo suyo.
+43. **El arquero ciego:** potencial, 〜こと が できる, 〜やすい/〜にくい, 〜ように なる.
+44. **Dos lunas:** comparar, ほど 〜ない, 〜すぎる, 〜たり 〜たり, おなじ/ちがう.
+45. **La promesa del puente:** 約束, 〜たら どう, 〜て くれる/もらう/あげる, 〜まで に, repaso. Shijima se separa de Shizuka.
 
 ## Mundo 5. La guerra de las palabras (10 capítulos por novela; 120 a 220 palabras de español y 60 a 75 líneas de japonés; 110 a 140 palabras nuevas)
 `@ m5 | La guerra de las palabras`. Nivel N3. Casi todo en japonés; el español queda para el primer párrafo, los cambios de escena y algún pensamiento. Tono de aventura y de intriga. General de los rumores: **Uwasa** (ウワサ). Bruja de los favores: **Okage** (オカゲ). Zorros del consejo: **Kohaku** (コハク) y **Sumi** (スミ). Espada que no quiere pelear: **Nagomi** (ナゴミ).

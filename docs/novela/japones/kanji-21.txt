@@ -1,0 +1,11 @@
+駅 | estación
+電 | electricidad
+車 | coche, rueda
+乗 | subir, montar
+降 | bajar
+番 | turno, número de orden
+線 | línea
+新 | nuevo
+幹 | tronco, parte principal
+切 | cortar
+符 | señal, billete

@@ -1,0 +1,11 @@
+道 | camino, calle
+角 | esquina
+近 | cerca
+遠 | lejos
+地 | tierra, suelo
+図 | dibujo, plano
+東 | este
+西 | oeste
+南 | sur
+北 | norte
+歩 | caminar

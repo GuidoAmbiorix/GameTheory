@@ -24,7 +24,8 @@ def script(course):
     for f in sorted(glob.glob(f'{base}/[0-9]*.txt')):
         for l in open(f, encoding='utf8'):
             c = [x.strip() for x in l[2:].split('|')]
-            if l.startswith('> '): out[c[0], c[1]] = 1
+            if l.startswith(('> ', '& ')): out[c[0], c[1]] = 1
+            elif l.startswith('? '): out['Narra', c[0]] = 1
             elif l.startswith('= '): out['Narra', l[2:].split('|')[0].strip()] = 1
             elif l.startswith('+ '): out['Letrero', l[2:].split('|')[0].strip()] = 1
             elif l.startswith('! '): out['Nagi', c[0]] = 1

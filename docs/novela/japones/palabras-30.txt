@@ -1,0 +1,131 @@
+ナミ | | Nami (nombre)
+ナミさん | | Nami (nombre, con respeto)
+テツさん | | Tetsu (nombre, con respeto)
+レオさん | | Leo (nombre, con respeto)
+オユキさん | | Oyuki (nombre, con respeto)
+海 | うみ | mar
+船 | ふね | barco
+電車 | でんしゃ | tren
+駅 | えき | estación
+切符 | きっぷ | billete
+のりば | | lugar donde se sube
+行き | いき | con destino a
+行きたい | いきたい | quiero ir
+行きました | いきました | fui, fue (ir)
+よし | | en orden, ¡bien!
+おくれ | | retraso
+おくれて | | con «います»: lleva retraso
+おくれました | | llegué, llegó tarde
+百年 | ひゃくねん | cien años
+もうしわけ | | disculpa (muy cortés)
+ございません | | con «もうしわけ»: le rogamos que nos disculpe
+最終 | さいしゅう | el último (tren, barco)
+何分 | なんぷん | cuántos minutos
+一分 | いっぷん | un minuto
+二分 | にふん | dos minutos
+三分 | さんぷん | tres minutos
+五分 | ごふん | cinco minutos
+二十五分 | にじゅうごふん | veinticinco minutos
+五十七分 | ごじゅうななふん | cincuenta y siete minutos
+五時 | ごじ | las cinco
+時間 | じかん | hora, tiempo
+出発 | しゅっぱつ | salida
+出発します | しゅっぱつします | salir (un transporte)
+出発しました | しゅっぱつしました | salió (un transporte)
+着きます | つきます | llegar
+着きました | つきました | llegué, llegó (llegar)
+間に合います | まにあいます | llegar a tiempo
+間に合いました | まにあいました | llegué, llegó a tiempo
+間に合いません | まにあいません | no llegar a tiempo
+急いで | いそいで | deprisa; con «ください»: dese prisa
+待って | まって | con «ください»: espere
+待ちます | まちます | esperar
+待ちました | まちました | esperé, esperó (esperar)
+乗ります | のります | subir (a un transporte)
+乗りました | のりました | subí, subió (a un transporte)
+乗って | のって | con «います»: está a bordo
+乗りません | のりません | no subir (a un transporte)
+降りて | おりて | con «ください»: baje
+まもなく | | en breve (en los avisos)
+お出口 | おでぐち | salida (en los avisos)
+右がわ | みぎがわ | el lado derecho
+はやい | | rápido; temprano
+たぶん | | seguramente, quizá
+でしょう | | será, probablemente
+つもり | | con «です»: pienso hacerlo, tengo la intención
+わたす | | entregar
+手紙 | てがみ | carta
+紙 | かみ | papel
+住んで | すんで | con «います»: vive
+気 | き | atención, ánimo
+つけて | | con «気 を»: ten cuidado, cuídate
+おげんき | | con «で»: que te vaya bien
+むこう | | el otro lado, la otra orilla
+ところ | | lugar, sitio
+ずっと | | todo el rato, desde siempre
+すぐ | | enseguida; «もう すぐ»: ya casi
+遠い | とおい | lejos
+近い | ちかい | cerca
+見えます | みえます | se ve
+見えません | みえません | no se ve
+見て | みて | con «ください»: mire
+すわって | | sentándose
+おぼえて | | con «います»: me acuerdo
+忘れました | わすれました | olvidé, olvidó (olvidar)
+書いて | かいて | con «あります»: está escrito
+書きます | かきます | escribir
+書きました | かきました | escribí, escribió (escribir)
+書きませんでした | かきませんでした | no escribí, no escribió (escribir)
+じ | | letra
+きえました | | se borró, se apagó
+よみたい | | quiero leer
+よむ | | leer; que lee
+よめません | | no puedo leer
+ひと | | persona
+さかさま | | al revés
+し | | la letra «shi»
+はじめ | | principio, primero
+持って | もって | con «いて ください»: guárdelo
+いて | | con «ください»: siga así
+教えます | おしえます | enseñar
+さあ | | a saber, quién sabe
+聞く | きく | escuchar
+よく | | bien, mucho
+終点 | しゅうてん | final del trayecto
+うん | | sí (entre amigos)
+静か | しずか | tranquilo, en silencio
+すこし | | un poco
+止まりました | とまりました | se paró (pararse)
+どうやって | | cómo, de qué manera
+ありました | | había, estaba (cosas)
+まっすぐ | | todo recto
+だれか | | alguien
+みなさん | | todos ustedes
+つかれました | | estoy cansado, me cansé
+みなと | | puerto
+なみ | | ola, olas
+ゆれます | | moverse, balancearse
+へんじ | | respuesta
+あいましょう | | con «また»: volveremos a vernos
+します | | hacer; oírse (un sonido)
+せんろ | | vía del tren
+あしあと | | huella, huellas
+むり | | imposible
+ぎりぎり | | por los pelos, justo a tiempo
+かもめ | | gaviota
+ふなよい | | mareo en barco
+おわかれ | | despedida
+こおり | | hielo
+まっしろ | | blanco del todo
+ひみつ | | secreto
+ロープ | | cuerda
+あんしん | | tranquilidad; con «して ください»: esté tranquilo
+できません | | no poder
+おなじ | | igual, el mismo
+いか | | calamar
+むずかしい | | difícil
+かんたん | | fácil
+あと三分 | あとさんぷん | quedan tres minutos
+あと二分 | あとにふん | quedan dos minutos
+あと一分 | あといっぷん | queda un minuto
+つりばり | | anzuelo
