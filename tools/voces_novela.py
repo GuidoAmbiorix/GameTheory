@@ -7,8 +7,14 @@ import glob, hashlib, json, os, re, subprocess, sys, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from voces_hablar import ROOT, api, loose, written
 sys.stdout.reconfigure(encoding='utf-8')
-# personaje: (voz, velocidad). 3 ずんだもん, 16 九州そら, 19 九州そら susurrando, 61 中国うさぎ, 2 四国めたん, 11 玄野武宏
-CAST = {'Nagi': (3, 0.9), 'Yuki': (16, 0.88), 'Leo': (11, 0.9), 'Espejo': (2, 0.86), 'Kagami': (2, 0.94), 'Mike': (61, 0.92), 'Shijima': (19, 0.8), 'Shizuka': (16, 0.98)}
+# personaje: (voz, velocidad, tono). 94 中部つるぎ, 107 東北ずん子, 108 東北きりたん, 109 東北イタコ, 113 a 116 あんこもん.
+# 3 ずんだもん, 16 九州そら, 19 九州そら susurrando, 61 中国うさぎ, 2 四国めたん, 11 玄野武宏
+CAST = {'Nagi': (3, 0.9), 'Yuki': (16, 0.88), 'Leo': (11, 0.9), 'Espejo': (2, 0.86), 'Kagami': (2, 0.94), 'Mike': (61, 0.92), 'Shijima': (19, 0.8), 'Shizuka': (16, 0.98),
+        'Narra': (109, 0.9), 'Letrero': (107, 0.95), 'Ponta': (113, 0.95), 'Mako': (107, 0.92), 'Gonta': (11, 0.8, -0.06), 'Ume': (109, 0.84, -0.03), 'Chagama': (94, 0.92, -0.05), 'Iro': (41, 0.9),
+        'Nemu': (108, 0.86), 'Tomo': (116, 0.95), 'Lluvia': (19, 0.86), 'Popo': (1, 0.95, 0.05), 'Kinu': (108, 0.95), 'Donta': (39, 0.95), 'Kero': (64, 0.95), 'Kappa': (115, 0.92), 'Garza': (94, 0.9)}
+# Los personajes de paso reciben siempre la misma voz, según su nombre.
+EXTRA = [(2, 0.9), (107, 0.9, 0.04), (108, 0.9, -0.04), (109, 0.95), (94, 0.95), (113, 0.9), (61, 0.9, -0.04), (11, 0.9, 0.04), (2, 0.88, -0.05), (114, 0.92)]
+cast = lambda who: CAST.get(who) or EXTRA[int(hashlib.sha1(who.encode()).hexdigest(), 16) % len(EXTRA)]
 words = lambda course: [l for f in sorted(glob.glob(f'{ROOT}/docs/novela/{course}/palabras-*.txt')) for l in open(f, encoding='utf8') if l.strip()]
 def script(course):
     """(quién, texto) de cada diálogo, palabra suelta y letra."""
@@ -31,19 +37,28 @@ def script(course):
 def main(course, check):
     folder = f'{ROOT}/public/voz/novela-{course}'; os.makedirs(folder, exist_ok=True)
     read = {c[0].strip(): c[1].strip() for c in (l.split('|') for l in reversed(words(course)) if l.strip())}
-    # は suelto es la partícula en una frase; en la tabla es la letra «ha», y se pide en katakana para que no dude.
-    kana = lambda t: ' '.join(re.sub(r'[\u4e00-\u9fff]+', lambda m: read.get(m[0], m[0]), w) for w in t.split())
+    core = lambda w: re.match(r'^(\W*)(.*?)(\W*)$', w).groups()
+    def parts(t):
+        """Cada palabra con sus signos, cómo se pide al motor y cómo debe sonar."""
+        for w in t.split():
+            pre, k, post = core(w)
+            han = re.search(r'[\u4e00-\u9fff々]', k)
+            yield (pre + (k if han else FIX.get(k, k)) + post), (pre + (read.get(k) or k if han else k) + post), bool(han)
+    sounds = lambda s: loose(re.sub(r'[…：「」『』〜～（）()・，]', ' ', s)).replace('せんせえ', 'せんせい')
     def one(x):
-        who, t = x; voice, speed = CAST[who]
-        plain = kana(t)
-        src = {'は': 'ハ', 'へ': 'ヘ'}.get(t) or written(' '.join(re.sub(r'^(\W*)(\w+)', lambda m: m[1] + FIX.get(m[2], m[2]), w) for w in plain.split()))
-        q = json.loads(api('/audio_query?' + urllib.parse.urlencode({'text': src, 'speaker': voice})))
-        heard = ''.join(m['text'] for a in q['accent_phrases'] for m in a['moras'])
-        name = hashlib.sha1(f'{voice}|{speed}|{src}'.encode()).hexdigest()[:10]; out = f'{folder}/{name}.m4a'
-        same = lambda s: loose(s.replace('…', ' ')).replace('せんせえ', 'せんせい')
-        ok = same(plain) == same(heard.replace('センセエ', 'センセイ')) or t in ('は', 'へ')
-        if not check and ok and not os.path.exists(out):
-            q.update(speedScale=speed, outputSamplingRate=24000, prePhonemeLength=0.12, postPhonemeLength=0.15)
+        who, t = x; voice, speed, *pitch = cast(who)
+        ps = list(parts(t)); plain = ' '.join(p[1] for p in ps)
+        # は suelto es la partícula en una frase; en la tabla es la letra «ha», y se pide en katakana para que no dude.
+        tries = [{'は': 'ハ', 'へ': 'ヘ'}[t]] if t in ('は', 'へ') else [written(' '.join(p[0] for p in ps)), written(plain), plain.replace(' ', ''), plain]
+        for src in tries:
+            name = hashlib.sha1((f'{voice}|{speed}|{src}' + (f'|{pitch[0]}' if pitch else '')).encode()).hexdigest()[:10]; out = f'{folder}/{name}.m4a'
+            if os.path.exists(out): return who, t, name, src, '', True   # ya se comprobó al grabarla
+            q = json.loads(api('/audio_query?' + urllib.parse.urlencode({'text': src, 'speaker': voice})))
+            heard = ''.join(m['text'] for a in q['accent_phrases'] for m in a['moras'])
+            ok = t in ('は', 'へ') or sounds(plain) == sounds(heard.replace('センセエ', 'センセイ')) or sounds(plain.replace(' ', '')) == sounds(heard)
+            if ok: break
+        if not check and ok:
+            q.update(speedScale=speed, pitchScale=pitch[0] if pitch else 0, outputSamplingRate=24000, prePhonemeLength=0.12, postPhonemeLength=0.15)
             wav = api(f'/synthesis?speaker={voice}', json.dumps(q).encode())
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '-', '-ac', '1', '-c:a', 'aac', '-b:a', '40k', '-movflags', '+faststart', out], input=wav, check=True)
         return who, t, name, src, heard, ok

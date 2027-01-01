@@ -168,7 +168,7 @@ onBeforeUnmount(() => {
           <RouterLink v-if="next" :to="`/idiomas/${id}/novela/${next.id}`" class="rounded-full bg-[#ffd48a] px-7 py-3 text-lg font-semibold text-[#1b130a]">Seguir: {{ next.title }}</RouterLink>
           <p v-else class="text-lg">Continuará.</p>
         </template>
-        <p class="text-[14px] text-[#8d8577]">Voces: VOICEVOX:ずんだもん, 九州そら, 中国うさぎ, 四国めたん, 東北ずん子, 東北きりたん, 東北イタコ, 玄野武宏</p>
+        <p class="text-[14px] text-[#8d8577]">Voces: VOICEVOX:ずんだもん, 九州そら, 中国うさぎ, 四国めたん, 東北ずん子, 東北きりたん, 東北イタコ, 中部つるぎ, あんこもん, 玄野武宏</p>
       </footer>
     </div>
 

@@ -1,0 +1,10 @@
+赤 | rojo
+青 | azul
+白 | blanco
+黒 | negro
+色 | color
+長 | largo
+花 | flor
+空 | cielo
+好 | gustar
+茶 | té

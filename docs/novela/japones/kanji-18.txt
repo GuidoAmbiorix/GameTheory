@@ -1,0 +1,29 @@
+天 | cielo
+気 | ánimo, aire
+雨 | lluvia
+雪 | nieve
+風 | viento
+春 | primavera
+夏 | verano
+秋 | otoño
+冬 | invierno
+山 | montaña
+川 | río
+水 | agua
+茶 | té
+魚 | pez
+花 | flor
+空 | cielo, vacío
+夜 | noche
+今 | ahora
+子 | niño
+大 | grande
+小 | pequeño
+赤 | rojo
+青 | azul
+好 | gustar
+帰 | volver
+行 | ir
+見 | ver
+食 | comer
+朝 | mañana

@@ -49,6 +49,10 @@ Campos: forma exacta del texto | lectura en hiragana **si lleva kanji** (con oku
 
 `kanji-NN.txt`: cada kanji nuevo, `食 | comer`. Todos los kanji del texto deben estar aquí o en archivos anteriores.
 
+**Una forma, una explicación.** En la app manda la primera línea que define una forma, así que mira antes si ya existe (`grep -h "^何 " docs/novela/japones/palabras-*.txt`) y úsala con ese sentido y esa lectura. `何` suelto se lee なに; para なん escribe なん en kana. Tras un nombre, さん va pegado: `ゴンタさん`.
+
+**Cuántas veces sale cada palabra** lo dice la herramienta. Que no queden más de 10 palabras nuevas por debajo de 3 lecturas; fechas, edades y números no cuentan.
+
 ## Dibujo
 `escena-NN.svg`: una sola escena de la novela en siluetas planas, al estilo de las de `src/modules/languages/components/NovelScene.vue` (míralas). `viewBox="0 0 400 300"`, sin atributos de tamaño, sin texto ni imágenes externas ni scripts ni `<style>`. Degradado de cielo, 2 o 3 capas de profundidad, una figura protagonista reconocible y una fuente de luz con halo (`radialGradient`). Todos los `id` empiezan por `eNN-`. Unas 15 a 40 formas, menos de 9 KB. Lo importante va entre y=20 y y=250 y entre x=60 y x=340: lo de fuera puede recortarse en el teléfono, y la parte de abajo se funde en negro. Movimiento con estas clases: `flicker` (luz), `sway` (se mece desde arriba), `breathe` (respira), `flame`, `drift` (flota), y grupos de círculos `fall-up`, `fall-down` o `fall-sparks` (nieve o chispas; da a cada círculo un `style="animation-duration:9s;animation-delay:-3s"` distinto y posiciones irregulares).
 

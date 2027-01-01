@@ -1,0 +1,88 @@
+雨 | あめ | lluvia
+雨さん | あめさん | señora lluvia
+雪 | ゆき | nieve
+風 | かぜ | viento
+天気 | てんき | tiempo (el que hace)
+はれ | | cielo despejado, buen tiempo
+春 | はる | primavera
+夏 | なつ | verano
+夏さん | なつさん | señor verano
+秋 | あき | otoño
+冬 | ふゆ | invierno
+山 | やま | montaña
+川 | かわ | río
+水 | みず | agua
+お茶 | おちゃ | té
+魚 | さかな | pez, pescado
+花 | はな | flor
+空 | そら | cielo
+夜 | よる | noche, por la noche
+今 | いま | ahora
+子 | こ | niño, niña
+さむい | | frío, hace frío
+さむかった | | hizo frío
+あつい | | calor, hace calor
+あつかった | | hizo calor
+あたたかい | | calentito, templado
+すずしい | | fresco, hace fresco
+いい | | bueno, bien
+わるい | | malo
+きれい | | bonito; limpio
+大きい | おおきい | grande
+小さい | ちいさい | pequeño
+赤い | あかい | rojo
+青い | あおい | azul
+好き | すき | me gusta
+とても | | muy
+どう | | cómo, qué tal
+いつも | | siempre
+まだ | | todavía (no)
+そして | | y luego, y además
+でも | | pero
+きょう | | hoy
+きのう | | ayer
+ひ | | día
+でした | | era, fue, estuvo
+ふります | | caer (la lluvia, la nieve), llover
+ふりました | | llovió, nevó
+ふきました | | sopló (el viento)
+きました | | vino, llegó
+帰ります | かえります | volver (a casa)
+帰りました | かえりました | volvió (a casa)
+行きます | いきます | ir
+見ました | みました | vio, vi
+いっしょに | | juntos
+いらっしゃい | | bienvenido, pasa (a quien llega)
+おきゃくさん | | cliente, invitado
+ドア | | puerta
+ください | | deme, por favor
+よ | | subraya lo que dices
+へ | e | hacia, a (un sitio)
+を | o | señala lo que se ve, se come, se hace…
+で | | en (donde se hace algo)
+と | | y; con
+まで | | hasta
+その | | ese, esa
+あの | | aquel, aquella, ese de allí
+マコさん | | señora Mako (nombre)
+チャガマさん | | señor Chagama (nombre)
+ナギさん | | Nagi (nombre, con respeto)
+天気よほう | てんきよほう | pronóstico del tiempo
+くもり | | nublado
+ぼうし | | sombrero, gorra
+ほんとう | | verdad, de verdad
+うれしい | | contento, feliz
+つよい | | fuerte
+たいふう | | tifón
+すごい | | increíble, impresionante
+みち | | camino, calle
+きせつ | | estación del año
+うち | | casa (la de uno)
+たのしい | | divertido
+かみなり | | trueno
+あります | | haber, tener (cosas)
+さくら | | flor de cerezo
+食べます | たべます | comer
+食べません | たべません | no comer
+やみました | | paró (la lluvia)
+朝 | あさ | mañana, por la mañana

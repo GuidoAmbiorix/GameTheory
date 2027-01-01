@@ -1,0 +1,83 @@
+ネム | | Nemu (nombre: suena a sueño)
+トモ | | Tomo (nombre)
+トモさん | | señor Tomo (nombre)
+ポンタ | | Ponta (nombre)
+マコさん | | señora Mako (nombre)
+ゴンタさん | | señor Gonta (nombre)
+朝 | あさ | mañana, por la mañana
+昼 | ひる | mediodía, de día
+夜 | よる | noche, por la noche
+今 | いま | ahora
+何時 | なんじ | qué hora
+六時 | ろくじ | las seis
+六時半 | ろくじはん | las seis y media
+七時 | しちじ | las siete
+八時 | はちじ | las ocho
+十二時 | じゅうにじ | las doce
+起きます | おきます | levantarse, despertarse
+起きません | おきません | no levantarse
+寝ます | ねます | dormir, acostarse
+寝ません | ねません | no dormir
+寝て | ねて | durmiendo
+行きます | いきます | ir
+行って | いって | yendo
+帰ります | かえります | volver (a casa)
+見ます | みます | ver, mirar
+はたらきます | | trabajar
+入れます | いれます | meter
+います | | estar (personas y animales)
+毎朝 | まいあさ | todas las mañanas
+まいにち | | todos los días
+まいばん | | todas las noches
+いつも | | siempre
+ときどき | | a veces
+ぜんぜん | | nada, nunca (con «no»)
+よ | | subraya lo que dices
+へ | e | hacia, a (un sitio)
+を | o | señala lo que se ve, se come, se hace…
+で | | en (medio de transporte); en (donde se hace algo)
+と | | y; con
+まで | | hasta
+朝ごはん | あさごはん | desayuno
+昼ごはん | ひるごはん | comida del mediodía
+ばんごはん | | cena
+がっこう | | escuela
+しごと | | trabajo
+うち | | casa (la de uno)
+バス | | autobús
+じてんしゃ | | bicicleta
+びん | | frasco, botella
+まど | | ventana
+ちょうちん | | linterna de papel
+父 | ちち | mi padre
+お父さん | おとうさん | papá, el padre (de otro)
+子 | こ | niño, niña
+中 | なか | dentro
+あの | | aquel, aquella, ese de allí
+ねむい | | tener sueño
+おそい | | tarde; lento
+いい | | bueno, bien
+いっしょに | | juntos
+あした | | mañana (el día siguiente)
+ゆき | | nieve
+コーヒー | | café
+はやい | | temprano; rápido
+あるいて | | a pie, andando
+ほし | | estrella
+食べます | たべます | comer
+ください | | deme, por favor
+マコ | | Mako (nombre)
+そして | | y luego, y además
+とても | | muy
+小さい | ちいさい | pequeño
+ゴンタ | | Gonta (nombre)
+とけい | | reloj
+ベッド | | cama
+かめ | | tortuga
+パン | | pan
+いそがしい | | ocupado
+つかれました | | estoy cansado, me cansé
+あります | | haber, tener (cosas)
+でも | | pero
+好き | すき | me gusta
+ありません | | no haber, no tener (cosas)

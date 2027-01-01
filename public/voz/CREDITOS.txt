@@ -9,5 +9,6 @@ Nagi: VOICEVOX:ずんだもん
 Yuki, Shijima, Shizuka y palabras sueltas: VOICEVOX:九州そら
 Mike: VOICEVOX:中国うさぎ
 Kagami: VOICEVOX:四国めたん
-Leo: VOICEVOX:玄野武宏
-Reglas de ずんだもん, 九州そら, 中国うさぎ y 四国めたん: https://zunko.jp/con_ongen_kiyaku.html
+Leo y otros personajes: VOICEVOX:玄野武宏
+Vecinos, narración y letreros: VOICEVOX:東北ずん子, VOICEVOX:東北きりたん, VOICEVOX:東北イタコ, VOICEVOX:中部つるぎ, VOICEVOX:あんこもん
+Reglas de todas ellas menos 玄野武宏: https://zunko.jp/con_ongen_kiyaku.html

@@ -1,0 +1,35 @@
+日 | sol, día
+月 | luna, mes
+火 | fuego
+水 | agua
+木 | árbol
+金 | oro, dinero
+土 | tierra
+曜 | día de la semana
+週 | semana
+先 | antes, anterior
+来 | venir
+今 | ahora
+毎 | cada
+何 | qué
+四 | cuatro
+五 | cinco
+六 | seis
+七 | siete
+八 | ocho
+十 | diez
+時 | hora
+夜 | noche
+女 | mujer
+子 | niño
+見 | ver
+寝 | dormir
+食 | comer
+行 | ir
+魚 | pez
+肉 | carne
+店 | tienda
+花 | flor
+空 | cielo
+雪 | nieve
+山 | montaña

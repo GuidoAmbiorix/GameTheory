@@ -1,0 +1,8 @@
+食 | comer
+飲 | beber
+水 | agua
+火 | fuego
+肉 | carne
+魚 | pez, pescado
+何 | qué
+茶 | té

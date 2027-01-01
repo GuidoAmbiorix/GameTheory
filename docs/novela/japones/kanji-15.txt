@@ -1,0 +1,23 @@
+母 | madre
+父 | padre
+兄 | hermano mayor
+弟 | hermano pequeño
+姉 | hermana mayor
+妹 | hermana pequeña
+子 | niño
+女 | mujer
+目 | ojo
+今 | ahora
+大 | grande
+小 | pequeño
+手 | mano
+口 | boca
+食 | comer
+何 | qué
+四 | cuatro
+六 | seis
+七 | siete
+八 | ocho
+九 | nueve
+十 | diez
+百 | cien

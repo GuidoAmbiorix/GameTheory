@@ -1,0 +1,13 @@
+円 | yen; redondo
+百 | cien
+千 | mil
+万 | diez mil
+四 | cuatro
+五 | cinco
+六 | seis
+七 | siete
+八 | ocho
+九 | nueve
+十 | diez
+買 | comprar
+店 | tienda
