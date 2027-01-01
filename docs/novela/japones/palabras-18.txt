@@ -38,6 +38,7 @@
 いつも | | siempre
 まだ | | todavía (no)
 そして | | y luego, y además
+それから | | y después
 でも | | pero
 きょう | | hoy
 きのう | | ayer

@@ -16,7 +16,6 @@
 青くない | あおくない | no es azul
 白い | しろい | blanco, blanca
 白くない | しろくない | no es blanco
-白くて | しろくて | blanco y…
 黒い | くろい | negro, negra
 黒くない | くろくない | no es negro
 黒くて | くろくて | negro y…
@@ -55,6 +54,6 @@
 長くない | ながくない | no es largo
 きもの | | kimono
 ピンク | | rosa (el color)
-まつり | | fiesta, festival
+おまつり | | fiesta, festival
 むかし | | hace mucho tiempo
 きいろくない | | no es amarillo

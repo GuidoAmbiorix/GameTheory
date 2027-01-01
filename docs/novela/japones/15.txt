@@ -10,10 +10,10 @@ Abrió los ojos. Sentado en su barriga había un gato de tres colores con cara d
 En el espejo había un gato con pijama.
 > Nagi | えっ？ これ は ぼく の かお じゃない です！ | ¿Eh? ¡Esta no es mi cara!
 ***
-En la sala grande era peor. La noche anterior se había reunido en la posada la familia entera. Los hijos mayores habían vuelto de lejos, hubo tres sopas y durmieron todos en fila, como pescados en un mercado. Ahora siete tanukis corrían en camisón y ninguno llevaba puesto lo suyo. Había una niña de cuatro años con la cara de una señora. Había un bigote que lloraba.
+En la sala grande era peor. La noche anterior se había reunido en la posada la familia entera. Los hijos mayores habían vuelto de lejos, hubo tres sopas y durmieron todos en fila, como pescados en un mercado. Ahora seis tanukis corrían en camisón y ninguno llevaba puesto lo suyo. Había una niña de cuatro años con la cara de una señora. Había un bigote que lloraba.
 > Kinu | ひげ！ ひげ が あります！ | ¡Un bigote! ¡Tengo bigote!
 > Ume | この かみ…！ ながくて、 きれい です ね。 | ¡Este pelo…! Qué largo y qué bonito.
-> Donta | えっ… わたし の かお は どこ です か。 | ¿Eh…? ¿Dónde está mi cara?
+> Donta | えっ… ぼく の かお は どこ です か。 | ¿Eh…? ¿Dónde está mi cara?
 La única contenta era una viejita que se atusaba delante de una cacerola.
 > Nagi | みんな、 だいじょうぶ です か。 | ¿Están todos bien?
 Una cocinera muy bajita se le agarró a la manga. Le llegaba por el hombro y tenía voz de niño.
@@ -31,7 +31,7 @@ En medio de la sala, un hombre enorme seguía dormido. Tenía la cara redonda de
 > Nagi | とても 大きい です ね。 手 も 大きい です。 | Es muy grande, ¿no? Las manos también son grandes.
 > Ponta | でも、 かお は 小さい です。 | Pero la cara es pequeña.
 > Nagi | ポンタ の お父さん は どんな ひと です か。 | ¿Cómo es tu papá, Ponta?
-> Ponta | 父 は とても 大きい です。 手 も 口 も 大きい です。 そして… | Mi papá es muy grande. Tiene grandes las manos y la boca. Y además…
+> Ponta | 父 は 手 が 大きくて、 口 も 大きい です。 そして… | Mi papá tiene las manos grandes, y la boca también. Y además…
 Un ronquido movió las cortinas.
 En todo el pueblo solo había una persona capaz de dormir con aquel escándalo. Ponta lo miraba sin verlo, con los ojos de su madre llenos de lágrimas.
 ~ Nagi esperó a que bajara la barriga del dormido. Cuando volvió a subir, tomó aire con ella.
@@ -107,12 +107,12 @@ Y guardó uno.
 Había dejado de creerse madre en cuanto vio el arroz.
 > Nagi | ポポ は ポンタ の 妹 です。 | Popo es la hermana pequeña de Ponta.
 Salió casi sin esfuerzo. La cara grande resbaló y debajo había una redonda, con un diente menos y un grano de arroz pegado.
-> Popo | お母さん、 妹 は ポポ です！ | ¡Mamá, la hermana pequeña es Popo!
+> Popo | お母さん、 ポポ は 妹 です！ 妹 です！ | ¡Mamá, Popo es la hermana pequeña! ¡La hermana pequeña!
 Se lo fue diciendo a todos, de uno en uno, también a la tetera. Mako la sentó en sus rodillas y le quitó el grano de arroz sin mirar, como se apaga una luz al salir.
 Quedaba el otro. Sentado, le sacaba una cabeza a Gonta de pie. Le daba mucha vergüenza la cara que traía y se la tapaba con el cuenco.
 > Nagi | せ が とても たかい です ね。 何さい です か。 | Es usted altísimo. ¿Cuántos años tiene?
 > Donta | 十八さい です。 ドンタ です。 | Dieciocho. Soy Donta.
-> Popo | 十八さい！ おじいちゃん です！ | ¡Dieciocho! ¡Es un abuelo!
+> Popo | 十八さい！ おじいちゃん！ おじいちゃん です！ | ¡Dieciocho! ¡Un abuelo! ¡Es un abuelo!
 > Nagi | ポンタ は 何さい です か。 | Ponta, ¿cuántos años tienes tú?
 > Ponta | …九さい。 | …Nueve.
 Lo dijo mirando al techo.
@@ -139,7 +139,7 @@ En el armario volvieron a llorar.
 Los dos mayores de Popo se abrazaron. Mike apartó la vista, por educación, y de paso se comió el arroz de los dos.
 ## Se busca una abuela muy guapa
 Kinu no quería salir.
-> Mako | キヌ、 あさごはん です よ。 | Kinu, el desayuno.
+> Mako | キヌ、 あさごはん は 食べました か。 | Kinu, ¿ya desayunaste?
 > Kinu | いいえ！ ひげ が あります！ | ¡No! ¡Tengo bigote!
 Gonta levantó la cabeza, ofendido.
 > Gonta | いい ひげ です よ。 | Es un buen bigote.
@@ -158,14 +158,14 @@ Iro, el pintor, dibujaba en la esquina. Todo lo pintaba gris, y a los bigotes de
 Se notaba que llevaba años viviendo cerca de tanukis.
 > Iro | ひげ は あります か。 | ¿Tiene bigote?
 > Nagi | いいえ。 目 が 大きくて、 かみ が ながい です。 | No. Tiene los ojos grandes y el pelo largo.
-> Kinu | そして、 とても きれい です。 | Y es muy guapa.
+> Kinu | そして、 目 が とても きれい です。 | Y tiene unos ojos muy bonitos.
 Lo decía con total sinceridad. Era su cara.
 > Iro | 何さい です か。 | ¿Cuántos años tiene?
 > Nagi | えっ… 今 は 十六さい です。 | Eh… ahora, dieciséis.
 Era complicado de explicar y no lo intentó.
 > Nagi | …せ は ひくい です。 手 が 小さくて、 かわいい です。 | …Es bajita. Tiene las manos pequeñas y lindas.
 El carboncillo corría. Cada palabra ponía una línea, y Nagi vio cómo de cuatro o cinco pedazos iba saliendo una persona.
-> Iro | この 女の子 です か。 あそこ です よ。 | ¿Esta niña? Está allá.
+> Iro | この 女の子 です か。 あそこ に います よ。 | ¿Esta niña? Está allá.
 Al fondo de la calle había una niña con el pelo hasta la cintura y los ojos grandes. Nagi ya la había visto otras noches, siempre de lejos. El dibujo era exacto. Pero no era Ume.
 > Nagi | すみません。 なまえ は？ | Disculpa. ¿Cómo te llamas?
 Ella lo miró sin contestar. No era tímida como Donta. Le faltaba algo, igual que a Ponta aquella mañana en la puerta. Levantó una mano y señaló el estanque. Cuando Nagi volvió a mirar, en la calle no había nadie.
@@ -196,7 +196,7 @@ Gritó tan fuerte que se empañó.
 Se cayó un bigote. Uno. Los demás ni se movieron.
 Un amigo casi bastaba. Lo dejaron en el plato de las espinas y Mako encendió las velas, porque alguien tiene que encender las velas aunque no se sepa qué hacer.
 > Mako | あさごはん… じゃない、 ばんごはん です よ！ みんな、 どうぞ！ | ¡El desayuno…! No, ¡la cena! ¡Adelante, todos!
-> Gonta | 何人 です か。 | ¿Cuántos somos?
+> Gonta | ばんごはん は 何人 です か。 | ¿Cuántos somos para cenar?
 Ponta contó con la gorra puesta.
 > Ponta | お父さん と お母さん と おばあちゃん と、 兄弟 が 四人… 七人 です！ | Papá, mamá, la abuela y cuatro hermanos… ¡siete!
 > Popo | ナギ と ミケ は？ | ¿Y Nagi y Mike?
@@ -211,12 +211,12 @@ Mike no tocó el arroz. Fue entonces cuando Mako lo miró dos veces.
 > Nagi | 兄弟 は いません。 おばあちゃん と 二人 です。 | No tengo hermanos. Somos dos, mi abuela y yo.
 > Mike | …ぼく は 一人 です。 | …Yo soy uno solo.
 Lo dijo con la voz de Nagi, y sonó como si lo dijeran los dos. Cien años en un tejado, cazando las voces de los demás. El gato se lamió una mano sin pelo, pensativo, y se puso de pie en el cojín.
-> Mike | じゃ、 ぼく は 兄 です！ ナギ は ぼく の 弟 です！ | ¡Entonces yo soy el hermano mayor! ¡Nagi es mi hermano pequeño!
+> Mike | じゃあ、 ぼく は 兄 です！ ナギ は ぼく の 弟 です！ | ¡Entonces yo soy el hermano mayor! ¡Nagi es mi hermano pequeño!
 A Nagi se le cayeron los bigotes de golpe en la sopa. Se tocó la nariz. Era la de siempre.
 > Nagi | ミケ は… 何さい です か。 | Mike… ¿cuántos años tienes?
 > Mike | 百さい です！ | ¡Cien!
 > Popo | 百さい！？ おじいちゃん です！ | ¡¿Cien?! ¡Es un abuelo!
-> Kagami | じゃ、 わたし は 妹 です か！ | Entonces, ¿yo soy la hermana pequeña?
+> Kagami | じゃあ、 わたし も 弟 です か！ | Entonces, ¿yo también soy el hermano pequeño?
 Mike fingió que no oía a ninguno de los dos.
 Nagi pensó en todas las veces que el gato le había robado el desayuno. Pensó en todas las noches que había dormido encima de sus pies, para que no se le enfriaran, y en que siempre lo negaba.
 > Nagi | …はい。 ミケ は ぼく の 兄 です。 | …Está bien. Mike es mi hermano mayor.
@@ -229,7 +229,7 @@ Afuera crujió algo. En el papel de la linterna apagada se estaban marcando tres
 > Ume | はい。 大きい かぞく です ね。 大きく なりました。 | Sí. Una familia grande. Cómo ha crecido.
 Popo contaba los cuencos con la cuchara. Contó dos veces.
 > Popo | お母さん、 十一人 です。 | Mamá, somos once.
-> Mako | えっ？ 十人 です よ、 ポポ。 | ¿Eh? Somos diez, Popo.
+> Mako | えっ？ 何人？ 十人 です よ、 ポポ。 | ¿Eh? ¿Cuántos? Somos diez, Popo.
 > Popo | いいえ、 十一人 です。 あの 女の子 も います。 | No, once. También está esa niña.
 En la puerta de papel se dibujaba una sombra pequeña, con el pelo muy largo. Ponta corrió a abrir.
 > Ponta | えっ？ …いません。 | ¿Eh? …No hay nadie.

@@ -94,7 +94,7 @@ No dijo más.
 El paraguas amarillo costó cien yenes. Nagi alcanzó al caracol, que no había llegado lejos, y se lo puso encima de la casa.
 > Garza | ありがとう ございました！ ありがとう ございました！ | ¡Gracias por su compra! ¡Muchas gracias!
 El paraguas rojo estornudó tres veces, de celos.
-> Kagami | ナギ、 いま いくら です か。 | Nagi, ¿cuánto tenemos ahora?
+> Kagami | ナギ、 ぜんぶ で いくら です か。 | Nagi, ¿cuánto hay en total?
 > Nagi | 八… 九… 九百円 です。 | Ocho… nueve… Novecientos yenes.
 > Ponta | 九百円！ すごい！ | ¡Novecientos yenes! ¡Increíble!
 Al otro lado de la calle, entre dos toldos, una niña de pelo muy largo miraba las monedas. Nagi levantó la mano para saludarla. Ya no estaba.
@@ -211,7 +211,7 @@ Debajo había otra línea, con la tinta más pálida.
 + ハル 九百円 | Haru, novecientos yenes
 > Nagi | …ハル です か。 | …¿Era Haru?
 > Ume | はい。 ハル です。 | Sí. Era Haru.
-Nagi se miró la muñeca. La campanita rajada era un regalo de su abuela.
+Nagi se miró la muñeca. La campanita rajada de Shizuka era la otra: se la había regalado su abuela.
 > Ume | 百円… | Cien yenes…
 Haru había prometido traerlos al día siguiente. Ume nunca quiso tachar la línea. Mientras alguien te debe algo, puede volver.
 Nagi puso una moneda en la mesa. La moneda se portó bien.

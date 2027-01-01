@@ -1,7 +1,7 @@
 @ m2 | El pueblo de las linternas
 # 17 | El niño que no dormía | 17
 ## Desayuno con luna
-Nagi soñaba con un plátano frito cuando le pusieron delante un tazón de arroz. Era de verdad. Humeaba. Detrás estaba Mako, peinada, con el delantal limpio y una energía que daba miedo.
+Nagi soñaba con un plátano frito cuando le pusieron delante un tazón de arroz. Era de verdad. Humeaba. Detrás estaba Mako, peinada, con el delantal limpio y una energía que daba miedo. Traía una cafetera. Desde la noche de las puertas, Gonta no había parado de pedir aquello que olía tan bien, y a ella le había gustado más que a nadie.
 > Mako | 朝 です よ！ 朝ごはん です！ | ¡Ya es de mañana! ¡El desayuno!
 > Mako | コーヒー も どうぞ！ | ¡Y toma también un café!
 Por la ventana de la posada entraba la luna.
@@ -25,7 +25,7 @@ Lo dijo con el puño en alto. Luego se quedó dormido así, de pie, y hubo que a
 > Mike | ぜんぜん… | Nada de nada…
 Nagi se frotó la cara. Alguien había barajado el día. Las horas seguían ahí, todas, pero nadie sabía cuál iba primero. En Constanza la abuela ponía el café a la misma hora desde antes de que él naciera, y con ese café se ordenaba la casa entera, hasta el perro. Quizá bastaba con encontrar el café de Mako.
 > Nagi | マコさん、 まいにち 何時 に 起きます か。 | Mako, ¿a qué hora se levanta usted todos los días?
-> Mako | わたし？ 毎朝、 六時 に 起きます。 そして、 コーヒー です。 | ¿Yo? Cada mañana me levanto a las seis. Y luego, café.
+> Mako | わたし？ 毎朝、 六時 に 起きます。 そして、 コーヒー を 飲みます。 | ¿Yo? Cada mañana me levanto a las seis. Y luego tomo café.
 > Nagi | 六時！ はやい です ね。 | ¡A las seis! Qué temprano.
 > Nagi | ゴンタさん は？ | ¿Y Gonta?
 > Mako | ゴンタ は 起きません！ | ¡Gonta no se levanta!
@@ -80,7 +80,7 @@ Había dos maneras de seguir. Una era tirar del frasco. Nagi miró las ciruelas 
 Pasó un rato. El grillo cantó en su estante.
 > Nemu | …びん の 中 を 見ます か。 | …¿Quieres ver lo que hay dentro?
 ~ Los dos soltaron el aire a la vez y el vidrio se empañó. Nagi esperó a que se aclarara. No había prisa. Dentro de un frasco nunca la hay.
-! いっしょに 見ます。 | Lo miramos juntos. | La oscuridad del frasco se abrió por el centro. Apareció la calle del pueblo, diminuta, con sus tejados y sus gatos, vista desde aquella misma ventana. Y por la calle, pedaleando en una bicicleta, venía un hombre del tamaño de una uña.
+! はい、 いっしょに 見ます。 | Sí, lo miramos juntos. | La oscuridad del frasco se abrió por el centro. Apareció la calle del pueblo, diminuta, con sus tejados y sus gatos, vista desde aquella misma ventana. Y por la calle, pedaleando en una bicicleta, venía un hombre del tamaño de una uña.
 Llevaba al hombro un palo larguísimo con una llama en la punta. Se paraba debajo de cada linterna, la encendía y seguía.
 > Nagi | この ひと は だれ です か。 | ¿Quién es esta persona?
 > Nemu | …父 です。 父 の しごと は ちょうちん です。 | …Mi padre. Trabaja con las linternas.
@@ -235,6 +235,6 @@ Y Tomo se acostó, y durmió tanto que hubo que ir a despertarlo.
 Nagi se quedó barriendo vidrios. Juntó treinta tapas. En el polvo del estante, sin embargo, había treinta y un redondeles. El último estaba húmedo. Al lado, en el suelo, encontró una etiqueta escrita con una letra muy antigua.
 + ゆき の 夜 | Noche de nieve
 > Nagi | ネム、 これ は ゆき です か。 | Nemu, ¿esto es nieve?
-Se lo preguntó por la tarde. Nemu negó con la cabeza.
+Se lo preguntó por la tarde, en la posada. Nemu negó con la cabeza.
 > Nemu | ゆき の 夜…？ ぼく の じゃない です。 | ¿Noche de nieve…? No es mío.
 Entonces llamaron a la puerta. Tres golpes muy suaves. Por debajo entraba, despacio, un hilo de agua.

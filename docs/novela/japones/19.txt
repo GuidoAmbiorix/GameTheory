@@ -2,10 +2,10 @@
 # 19 | El calendario roto | 19
 ## Tres días a la vez
 Para hacer una fiesta hacen falta linternas, comida y una fecha. De las linternas se encargaba Ume. De la comida, Mako. La fecha le había tocado a Gonta, que la estaba escribiendo en un cartel enorme a la puerta de la posada cuando se quedó dormido.
-+ まつり： 八月 … | Fiesta: … de agosto
++ おまつり： 八月 … | Fiesta: … de agosto
 Donde debía ir el número había una raya de tinta muy larga y un charquito de baba.
 > Nagi | 八月… 何日 です か。 | De agosto… ¿qué día?
-> Nagi | ゴンタさん、 まつり は いつ です か。 | Gonta, ¿cuándo es la fiesta?
+> Nagi | ゴンタさん、 おまつり は いつ です か。 | Gonta, ¿cuándo es la fiesta?
 > Gonta | 土曜日 です… | El sábado…
 > Mako | いいえ、 金曜日 です！ | ¡No, el viernes!
 > Ponta | 今日 です！ | ¡Es hoy!
@@ -43,7 +43,7 @@ Encima de ellos, sin que soplara nada, el árbol dejó caer una hoja.
 Mike se puso el sombrero de Gonta y anunció que aquello era un caso. Nagi haría las preguntas. Él pondría la cara.
 Empezaron por la cocina, que era donde Mike quería empezar todos los casos.
 > Nagi | マコさん、 きのう、 何 を しました か。 | Mako, ¿qué hizo usted ayer?
-> Mako | きのう は スープ を つくりました。 | Ayer hice sopa.
+> Mako | きのう は スープ を つくりました。 毎日 つくります。 | Ayer hice sopa. La hago todos los días.
 > Nagi | 木曜日 を 見ました か。 | ¿Vio al jueves?
 > Mako | いいえ、 見ませんでした。 | No, no lo vi.
 Lo dijo sin levantar la vista. Mike metió el hocico en la olla, por si era una prueba, y siguió examinándola hasta que le cayó el cucharón en una oreja.
@@ -93,7 +93,7 @@ El jueves suspiró y se le cayeron quince hojas.
 > Jueves | 木曜日 は… 何も ありません。 | El jueves… no tiene nada.
 Nadie lo esperaba ni se quejaba de él. Hasta del lunes se hablaba, aunque fuera mal. Un miércoles por la noche se había mirado la hoja, tan vacía, y pensó que un árbol haría mejor papel. Al menos daba sombra.
 Nagi no supo qué decirle, así que le preguntó lo que se pregunta a la gente cuando uno quiere acordarse de ella.
-> Nagi | たんじょうび は いつ です か。 | ¿Cuándo es tu cumpleaños?
+> Nagi | たんじょうび は いつ です か。 何月 です か。 | ¿Cuándo es tu cumpleaños? ¿En qué mes?
 > Jueves | たんじょうび…？ | ¿Mi cumpleaños…?
 La palabra sonó tan raro en la plaza que los vecinos fueron saliendo a las puertas. Ponta llegó el primero, porque de ese tema sabía mucho.
 > Ponta | ぼく の たんじょうび は 五月 五日 です！ | ¡Mi cumpleaños es el cinco de mayo!
@@ -108,7 +108,7 @@ Nagi movía los labios para no perderse. Los primeros días del mes no usaban lo
 > Jueves | ありません。 | No tengo.
 Lo dijo sin pena, y eso la daba.
 Sobre el calendario, los otros seis habían dejado de pelear. El lunes se miraba los zapatos.
-> Nagi | すみません。 今日 は 何月 何日 です か。 | Disculpen. ¿Qué día de qué mes es hoy?
+> Nagi | すみません。 今日 は 何月 何日 です か。 何曜日 です か。 | Disculpen. ¿Qué día de qué mes es hoy? ¿Y qué día de la semana?
 Se consultaron en voz baja. Ninguno podía decirlo. Desde que faltaba uno, ninguno encajaba detrás de otro, y hoy no le tocaba a nadie.
 Así que hoy estaba libre.
 ~ Nagi notó la idea llegar despacio, desde la barriga. La dejó subir con el aire y la soltó entera.
@@ -172,7 +172,7 @@ La niña buscó otra piedra, la dejó al lado y se quedó esperando. Nagi nunca 
 > Nagi | また あした！ | ¡Hasta mañana!
 ## La fecha
 El sábado, con los siete en su sitio, solo quedaba elegir uno. Se reunió el pueblo entero en la plaza. Gonta trajo el cartel a medias y un pincel nuevo.
-> Nagi | まつり は 何曜日 が いい です か。 | ¿Qué día les viene mejor para la fiesta?
+> Nagi | おまつり は 何曜日 が いい です か。 | ¿Qué día les viene mejor para la fiesta?
 Mala pregunta.
 > Domingo | 日曜日 が いい です！ | ¡Mejor el domingo!
 > Lunes | 月曜日 が いい です！ | ¡Mejor el lunes!
@@ -194,7 +194,7 @@ Aquello mismo había dicho él, colgado de sus ramas, para explicar por qué no 
 > Jueves | わたし です か。 | ¿Yo?
 Se le cayó la hoja del pelo.
 Gonta, despierto de principio a fin, terminó el cartel. El veinte también iba disfrazado, le explicó Ume a Nagi: se escribe {二十日} y no suena a ninguno de sus números.
-+ まつり： 八月 二十日 木曜日、 夜 七時 から | Fiesta: jueves 20 de agosto, desde las 7 de la noche
++ おまつり： 八月 二十日 木曜日、 夜 七時 から | Fiesta: jueves 20 de agosto, desde las 7 de la noche
 > Ponta | 来週！ 来週 です！ | ¡La semana que viene! ¡Es la semana que viene!
 Dio la vuelta a la plaza corriendo y se cayó una sola vez.
 ***
@@ -210,7 +210,7 @@ La anciana pasó el dedo por el borde roto. Alguien había arrancado aquella hoj
 Nagi ya corría cuesta arriba con una copia del cartel debajo del brazo.
 En el monte no había nadie. Quedaban las dos piedras, una muy pegada a la otra, y la hierba quemada por el hielo con la forma de una persona sentada.
 ~ Le dolía el costado. Dobló las rodillas, esperó a que el aire le cupiera entero y habló hacia los arbustos.
-! 二十日、 まつり に 来ません か。 | El veinte, ¿no quieres venir a la fiesta? | Nadie contestó. Una corriente fría le quitó el cartel de las manos, con delicadeza, y se lo llevó por encima de los árboles.
+! 二十日、 おまつり に 来ません か。 | El veinte, ¿no quieres venir a la fiesta? | Nadie contestó. Una corriente fría le quitó el cartel de las manos, con delicadeza, y se lo llevó por encima de los árboles.
 A la mañana siguiente, el cartel estaba pegado en la plaza, al lado del otro. Alrededor de la fecha habían dibujado un círculo con escarcha.
 > Ponta | 来ます ね！ | ¡Entonces viene!
 > Ume | …さむい です ね。 | …Qué frío hace, ¿verdad?

@@ -4,10 +4,10 @@
 El jueves se había planchado a sí mismo. Salió del calendario tieso, con las puntas un poco tostadas, y despertó a la plaza entera.
 > Jueves | 今日 です！ 今日 は 八月 二十日 です！ | ¡Es hoy! ¡Hoy es veinte de agosto!
 Nadie protestó. Había demasiado que hacer. De las trescientas doce linternas del pueblo quedaban encendidas menos de la mitad. Cada noche se apagaban más, y por las mañanas la gente se quedaba parada en medio de las frases. Ume mandó colgarlas todas juntas, en círculo, para que pareciera que eran muchas.
-> Ponta | 今日 は まつり です！ | ¡Hoy es la fiesta!
+> Ponta | 今日 は おまつり です！ | ¡Hoy es la fiesta!
 Ponta se subió a un cajón. Llevaba un mes preparando aquello.
 > Ponta | ぼく は 歌 が じょうず です！ 歌います！ | ¡Yo canto muy bien! ¡Voy a cantar!
-Cantó. Una paloma se cayó del tejado. A Chagama se le cerró la tapa de golpe.
+Esa palabra se dice de los demás, nunca de uno mismo, y Ponta lo sabía perfectamente. Cantó. Una paloma se cayó del tejado. A Chagama se le cerró la tapa de golpe.
 > Chagama | へた です！ とても へた です！ | ¡Qué mal! ¡Pero qué mal!
 > Ponta | …へた です か。 | ¿…Lo hago mal?
 > Mako | お母さん は、 ポンタ の 歌 が 大好き です。 | A mamá le encanta cómo cantas.
@@ -58,7 +58,7 @@ Nagi lo dejó discutiendo. Había visto lo que buscaba en el borde de la plaza, 
 > Nagi | こんばんは。 来ました ね。 | Buenas noches. Has venido.
 Le tendió una de las manzanas. La niña la agarró por el palo con las dos manos. El caramelo se cubrió de escarcha y la fiesta entera se reflejó en él, diminuta y boca abajo.
 > Nagi | りんごあめ です。 好き です か。 | Es una manzana de caramelo. ¿Te gustan?
-Lo pensó mucho. En cien años le habían preguntado por un gusto dos veces, y las dos había sido él. Le dio un mordisco pequeño. Al final movió la cabeza: sí.
+Lo pensó mucho. En cien años, el único que le había preguntado por sus gustos era él. Le dio un mordisco pequeño. Al final movió la cabeza: sí.
 > Nagi | ぼく も 大好き です。 | A mí también me encantan.
 Comieron de pie, sin hablar. Detrás de ellos, Mike había llegado a un acuerdo con las manzanas.
 > Mike | …おいしい です。 | …Está rica.
@@ -83,7 +83,7 @@ Dieron tres vueltas al círculo. A la cuarta, Kagami le dio a Nagi un golpecito 
 > Kagami | ナギ… あの 子 は どこ です か。 | Nagi… ¿dónde está esa niña?
 > Nagi | ここ に います。 | Está aquí.
 > Kagami | …いいえ。 いません。 | …No. No está.
-Nagi bajó los ojos al espejo. En el cristal estaba la plaza, estaban los tambores, estaba él. Bailaba solo, con la mano levantada, en medio de una nevada.
+Junto al pozo, Kagami todavía la había visto. Nagi bajó los ojos al espejo. En el cristal estaba la plaza, estaban los tambores, estaba él. Bailaba solo, con la mano levantada, en medio de una nevada.
 ## Las palabras se caen
 + 花火： 夜 八時半 から | Fuegos artificiales: desde las 8:30 de la noche
 El primero se abrió sobre los tejados, dorado, enorme. Una fuente de chispas que tardó mucho en bajar.
@@ -97,7 +97,7 @@ Ponta se tocó la lengua. Tenía la cara iluminada por algo que ya no sabía có
 > Ponta | お母さん… これ は なん です か。 | Mamá… ¿esto qué es?
 > Mako | これ は… わかりません。 | Esto es… No lo sé.
 Otra linterna. Gonta golpeaba el tambor con todas sus fuerzas.
-= 音 が ありません。 | No hay sonido.
+= 音 が しません。 | No se oye nada.
 > Gonta | たいこ… たいこ の 音 は？ | El tambor… ¿Y el ruido del tambor?
 > Mako | ことば が… ことば が ありません… | Las palabras… no hay palabras…
 Otra linterna. Mako miró el cucharón que tenía en la mano. Otra.
@@ -139,13 +139,13 @@ Era la voz de Ponta.
 Él se llevó las manos a la garganta. Ella se asustó y probó con otra. Tenía muchas.
 > Shizuka | わたし の 名前… | Mi nombre…
 Esa era la de Mako.
-> Shizuka | だれ も 言いませんでした。 | Nadie lo decía.
+> Shizuka | だれも 言いませんでした。 | Nadie lo decía.
 > Nagi | ぼく は 言います。 しずか。 しずか。 | Yo lo digo. Shizuka. Shizuka.
 > Shizuka | …うれしい です。 | …Me alegra.
 Casi sonrió. Miró alrededor, entre las caras, por detrás de las caras.
 > Shizuka | ハル は？ ハル は どこ です か。 | ¿Y Haru? ¿Dónde está Haru?
-> Nagi | ハル は ドミニカ に います。 ぼく の おばあさん です。 | Haru está en la República Dominicana. Es mi abuela.
-> Shizuka | おばあさん？ いいえ。 ハル は 子ども です。 | ¿Abuela? No. Haru es una niña.
+> Nagi | ハル は ドミニカ に います。 ぼく の おばあちゃん です。 | Haru está en la República Dominicana. Es mi abuela.
+> Shizuka | おばあちゃん？ いいえ。 ハル は 子ども です。 | ¿Abuela? No. Haru es una niña.
 > Shizuka | きのう、 ここ に いました。 | Ayer estaba aquí.
 Mako apretó a Ponta contra el delantal. Gonta dejó los palillos del tambor en el suelo. Miraban a aquella niña, que no abultaba más que Nagi, y nadie se atrevió a echarle las cuentas en voz alta.
 Ella se sacó del pecho la hoja marrón, la del siete de enero, y la alisó con cuidado.
@@ -155,7 +155,7 @@ Nagi habría dado todas sus palabras por no tener que usar la siguiente. Pero a 
 > Shizuka | 来ません…？ | ¿No viene…?
 La hoja se le partió por los dobleces.
 > Shizuka | どうして… 言いませんでした か。 | ¿Por qué… no me lo dijo?
-> Nagi | こわかった です。 ハル は こわかった です。 | Tenía miedo. Haru tenía miedo.
+> Nagi | こわかった から です。 ハル は 言いました。 こわい です、 と。 | Porque tenía miedo. Haru lo dijo: «tengo miedo».
 > Shizuka | わたし も… こわかった です。 | Yo también… tenía miedo.
 > Shizuka | 一人 は… さびしい です。 | Estar sola es… triste.
 Eso lo dijo con una voz que no era de nadie del pueblo. Pequeña, ronca, sin estrenar en un siglo. La suya.
@@ -169,7 +169,7 @@ Ella se tocó los labios, sorprendida. No había sido ella.
 > Shijima | みんな、 帰ります。 いつも、 帰ります。 | Todos se van a casa. Siempre se van.
 Lo decía con pena, casi con cariño, y lo peor era que en la plaza había gente que ya estaba recogiendo a sus hijos.
 > Nagi | いいえ！ | ¡No!
-> Shijima | いっしょに 行きましょう。 二人 で。 | Vámonos. Las dos juntas.
+> Shijima | いっしょに 行きましょう。 二人 で。 | Vámonos. Tú y yo.
 Las últimas linternas se desprendieron de sus hilos. Esta vez no bailaban. Volaron a su alrededor como polillas, cada una con su palabra dentro, y se le enredaron en el pelo largo hasta que no se le vio la cara.
 > Nagi | しずか！ まって！ | ¡Shizuka! ¡Espera!
 > Shizuka | …ごめんなさい。 | …Lo siento.
@@ -185,7 +185,7 @@ Nagi llegó cuando se cerraban las puertas.
 > Nagi | しずか！ | ¡Shizuka!
 > Mike | ナギ、 きっぷ は？ | Nagi, ¿y el billete?
 > Nagi | ありません！ | ¡No tengo!
-> Kagami | でんしゃ が 行きます！ | ¡El tren se va!
+> Kagami | でんしゃ が 出ます！ | ¡El tren sale ya!
 El tren no sabía nada de prisas ajenas. Dio un tirón. Por las ventanillas pasaban las linternas del pueblo, vagón tras vagón: la que decía sopa, la que decía flor, la que decía bonito. En la última ventana estaba ella, con la frente en el cristal.
 Nagi corrió a la par. Quería gritarle que se bajara, y no sabía cómo se le pide eso a un tren. Quería gritarle adiós. Pero esa la conocía ella demasiado bien; llevaba cien años esperando que alguien se la dijera para poder dejar de esperar.
 Le quedaban diez pasos de andén.
@@ -209,7 +209,7 @@ Se turnarían, decidió Ume. Día y noche, de dos en dos. Hasta Gonta tendría s
 Al amanecer, el pueblo entero bajó al río. Mako llevaba una olla atada con un pañuelo.
 > Mako | スープ です。 どうぞ。 | Es sopa. Toma.
 > Ponta | ぼく も 行きます！ | ¡Yo también voy!
-> Gonta | 行きません。 | Tú no vas.
+> Gonta | だめ です。 | Ni hablar.
 > Ponta | …はい。 行きません。 | …Está bien. No voy.
 Le temblaba la barbilla, así que preguntó lo primero que encontró, y resultó ser media canción.
 > Ponta | ナギ… いつ 帰ります か。 | Nagi… ¿cuándo vuelves?
@@ -220,7 +220,7 @@ Ume le anudó mejor la campanita en la muñeca.
 > Nagi | はい。 行って きます！ | Sí. ¡Me voy, y vuelvo!
 > Mako | 行って らっしゃい！ | ¡Que te vaya bien!
 La niebla se endureció bajo sus pies. El reloj del andén no marcaba ninguna hora.
-> Mike | つぎ の でんしゃ は いつ です か。 | ¿Cuándo pasa el próximo tren?
+> Mike | つぎ の でんしゃ は 何時 です か。 | ¿A qué hora pasa el próximo tren?
 > Nagi | …わかりません。 きっぷ も ありません。 | …No lo sé. Y tampoco tengo billete.
 No venía ninguno, y Nagi cayó en la cuenta de que no sabía cómo se hacía venir a uno.
 Al fondo, un hombre con sombrero y una mochila enorme le hacía reverencias a una máquina de billetes. Su japonés cojeaba un poco, pero caminaba.

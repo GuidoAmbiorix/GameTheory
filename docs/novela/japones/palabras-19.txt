@@ -1,4 +1,4 @@
-まつり | | fiesta, festival
+おまつり | | fiesta, festival
 ゴンタさん | | señor Gonta (nombre)
 マコさん | | señora Mako (nombre)
 ポンタ | | Ponta (nombre)
@@ -54,7 +54,7 @@
 何 | なに | qué
 何も | なにも | nada
 しました | | hice, hizo (hacer)
-しません | | no hacer
+しません | | no hacer; no oírse (un sonido)
 しませんでした | | no hice, no hizo (hacer)
 つくります | | cocinar, hacer
 つくりました | | hice, hizo (cocinar, hacer)

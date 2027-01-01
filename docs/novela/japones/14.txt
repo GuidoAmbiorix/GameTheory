@@ -200,7 +200,7 @@ Todos miraron a Nagi.
 ! 出口 は 前 に あります。 | La salida está delante. | La pared se lo creyó. Se rajó de arriba abajo, con una línea de luz, y encima se encendió un letrero verde que nadie había colgado.
 + 出口 | Salida
 > Nagi | 前 です！ 外 に 出ます！ | ¡Delante! ¡Salimos fuera!
-> Ponta | 出ます！ はやく 出ます！ | ¡Salgo! ¡Salgo deprisa!
+> Ponta | 出ます！ ぼく も 出ます！ | ¡Salgo! ¡Yo también salgo!
 Cayeron, por orden, un niño, un gato, un espejo, una cocinera y un tanuki que todavía tenía media pantalla. Abajo estaba blando.
 > Gonta | …ふとん の 上 に… 何 が…？ | …¿Qué hay… encima del futón…?
 Gonta, con todos ellos en la barriga, miró su cuarto. Solo había una puerta, la de siempre.

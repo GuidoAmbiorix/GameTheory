@@ -55,7 +55,7 @@ Ponta, que había subido a ayudar, asomó un ojo por el agujero de la caja. Ayud
 > Mike | 黒くない です。 | No soy negro.
 > Ponta | 白い ねこ です か。 | ¿Un gato blanco?
 > Mike | 白くない です！ | ¡No soy blanco!
-> Ponta | じゃ、 赤い… | Entonces, rojo…
+> Ponta | じゃあ、 赤い… | Entonces, rojo…
 > Mike | 赤くない です！！ | ¡¡No soy rojo!!
 > Ponta | はこ も、 ねこ も、 はいいろ です。 | La caja está gris y el gato también.
 Salió una pata, gris en efecto, le dio un manotazo y volvió a entrar. Ponta se fue a ayudar un poco más lejos.
@@ -96,7 +96,7 @@ Del cielo nadie es dueño, y por eso nadie lo había guardado. Había que encont
 Los vecinos trajeron las cosas que más querían. La cola llegaba hasta el puente.
 > Gonta | わたし の まくら です。 青い です か。 | Es mi almohada. ¿Es azul?
 La abrazaba como a un hijo. Le dio un beso antes de soltarla.
-> Iro | いいえ、 青くない です。 白い です。 | No, no es azul. Es blanca.
+> Iro | いいえ、 この まくら は 青くない です。 白い です。 | No, esta almohada no es azul. Es blanca.
 > Mike | これ は ぼく の はこ です。 | Esta es mi caja.
 No la soltó en ningún momento. La miraron con él dentro.
 > Iro | 青くない です。 茶色 です。 | No es azul. Es marrón.
@@ -124,14 +124,14 @@ Pasó un rato. El mantel habló.
 > Mako | はい。 小さい ポンタ も、 大きい ポンタ も、 好き です。 | Sí. Quiero al Ponta pequeño y también al grande.
 Una mano salió de debajo del mantel, agarró el zapato y lo metió dentro. Se oyó a alguien probándoselo en un dedo.
 Nagi buscaba en el papel de seda.
-> Nagi | くつ は 一つ です か。 | ¿Solo hay un zapato?
-> Mako | はい。 一つ は… 空 です。 | Sí. El otro… está en el cielo.
+> Nagi | もう 一つ は どこ です か。 | ¿Dónde está el otro?
+> Mako | もう 一つ は… 空 です。 | El otro… está en el cielo.
 Señaló hacia arriba. El primer día que Ponta caminó, se quitó un zapato y lo tiró tan alto que nunca lo vieron bajar. Desde entonces Mako miraba al cielo cada vez que tendía la ropa.
 Así que al cielo sí lo había querido alguien.
 ~ Nagi echó la cabeza hacia atrás. Le entró tanto aire que se puso de puntillas.
 ! 空 は 青い です。 | El cielo es azul. | El azul del zapato subió derecho, como un pájaro que sabe el camino. Primero hubo arriba una mancha pequeña, con forma de pie. Después, todo lo demás.
 > Ponta | 青い 空 です！ みて！ みて！ | ¡Un cielo azul! ¡Mira! ¡Mira!
-> Gonta | 大きい 空 です ね。 | Qué cielo tan grande.
+> Gonta | 大きい 空 です ね。 くも も 大きい です。 | Qué cielo tan grande. Las nubes también son grandes.
 Gonta estaba tumbado en el suelo. Llevaba años sin verlo despierto.
 > Mike | この 空 は とても… | Este cielo es muy…
 > Nagi | とても… | Muy…
@@ -182,13 +182,13 @@ Nagi le puso la flor en el pelo. Allí se quedó, encendida, sin contagiarle ni 
 Ella no contestó. Señalaba algo abajo, entre los tejados. Era la ventana de Iro.
 ## La niña de espaldas
 En el taller había pintura de sobra y brochas para todos. Los farolillos de la fiesta esperaban en el suelo, todavía en blanco.
-> Ponta | まつり の ちょうちん が たくさん あります！ | ¡Hay muchísimos farolillos para la fiesta!
+> Ponta | おまつり の ちょうちん が たくさん あります！ | ¡Hay muchísimos farolillos para la fiesta!
 > Nagi | いろいろ な 色 が あります ね。 | Hay colores de todo tipo, ¿eh?
 > Mako | ポポ は どれ が 好き です か。 | Popo, ¿cuál te gusta?
-> Popo | まつり は ピンク です！ ポポ は ピンク が 好き です！ | ¡La fiesta es rosa! ¡A Popo le gusta el rosa!
+> Popo | おまつり は ピンク です！ ポポ は ピンク が 好き です！ | ¡La fiesta es rosa! ¡A Popo le gusta el rosa!
 Rosa no había. Ponta volcó el rojo encima del blanco, por accidente, y se quedó tan sorprendido como los demás.
 > Ponta | 赤 と、 白… ピンク です！ | Rojo y blanco… ¡Rosa!
-> Mike | この ちょうちん は 白くて、 黒くて、 とても きれい です ね。 | Este farolillo es blanco, negro y muy bonito, ¿verdad?
+> Mike | この ちょうちん は 白 と 黒 です。 とても きれい です ね。 | Este farolillo es blanco y negro. Es muy bonito, ¿verdad?
 Había pintado un gato. Era él.
 > Ponta | ぼく の ぼうし は 赤い です。 はっぱ は みどり です！ | Mi gorra es roja. ¡Y mi hoja es verde!
 El único que no pintaba era el pintor. Iro mojó su pincel en el rojo, trazó una línea y la línea salió gris.
@@ -199,7 +199,7 @@ Al fondo, contra la pared, había un lienzo grande tapado con una sábana.
 > Iro | あれ は… まだ です。 | Aquel… todavía no está.
 Nagi no insistió. El paraguas sí. Enganchó la sábana con el mango y tiró.
 En el lienzo, en gris, una niña de espaldas cantaba en un escenario pequeño. Se le notaba en los hombros que cantaba.
-> Iro | むかし の まつり の え です。 | Es un cuadro de una fiesta de hace mucho tiempo.
+> Iro | むかし の おまつり の え です。 | Es un cuadro de una fiesta de hace mucho tiempo.
 > Iro | わたし は この え が 好き です。 でも… | Este cuadro me gusta mucho. Pero…
 Lo fue contando a trozos. Él era un niño. Ella vino a la fiesta, cantó una noche y a la mañana siguiente no estaba. Nunca le había visto la cara. Empezó a pintarla para no olvidarla, y cada año se le olvidaba un color.
 Entonces Ponta preguntó lo más sencillo.

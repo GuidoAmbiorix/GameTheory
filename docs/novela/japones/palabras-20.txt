@@ -18,6 +18,7 @@
 音 | おと | sonido, ruido
 聞きました | ききました | oí, oyó (oír, escuchar)
 言います | いいます | decir
+言いました | いいました | dije, dijo (decir)
 言いませんでした | いいませんでした | no dije, no dijo (decir)
 はんぶん | | la mitad
 それから | | y después
@@ -30,7 +31,6 @@
 ねむく | | con «なります»: entra sueño
 なります | | volverse, ponerse
 お母さん | おかあさん | mamá
-おばあさん | | abuela
 子 | こ | niño, niña
 子ども | こども | niño, niña
 あの | | aquel, aquella

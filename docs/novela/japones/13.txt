@@ -13,7 +13,7 @@ Bolitas de arroz pinchadas en un palillo, de tres en tres, brillantes de salsa d
 > Nagi | いりません…？ | ¿Que no lo quieres…?
 > Ponta | はい。 ナギ、 どうぞ。 | Eso. Toma, Nagi.
 De la cocina salió Mako, su madre, con un cucharón y cara de mal día.
-> Mako | ポンタ！ どうして 食べません か。 | ¡Ponta! ¿Por qué no comes?
+> Mako | ポンタ！ 食べません か。 どうして？ | ¡Ponta! ¿No comes? ¿Por qué?
 > Ponta | 何も ほしくない です。 | No quiero nada.
 > Mako | お茶 は？ 飲みます か。 | ¿Y té? ¿Vas a beber?
 > Ponta | …いりません。 | …No lo quiero.
@@ -53,7 +53,7 @@ En todas las tiendas de la calle colgaba la misma tablilla.
 En la de la esquina alguien la había puesto del revés, para aprovechar la madera.
 + いりません | No queremos nada
 Dentro había ocho cojines sin una arruga. Al fondo, sobre un brasero casi muerto, una tetera de hierro negro, gorda y vieja, con el asa cruzada por encima igual que dos brazos.
-> Nagi | こんにちは。 はじめまして。 ぼく は おきゃくさん です。 | Buenas tardes. Mucho gusto. Soy un cliente.
+> Nagi | こんにちは。 はじめまして。 おきゃくさん は いります か。 | Buenas tardes. Mucho gusto. ¿Le hace falta un cliente?
 > Chagama | けっこう です。 | No, gracias.
 > Nagi | …けっこう？ | …¿Cómo?
 Esa era nueva. Sonaba más educada que la del letrero. Llevaba, por así decirlo, corbata.
@@ -109,7 +109,7 @@ Ponta, que tampoco tenía nada mejor que querer, se sentó a mirar. Nagi consigu
 > Nagi | 大きい 魚 と 小さい 魚、 どっち が 好き です か。 | El pescado grande y el pequeño, ¿cuál te gusta más?
 > Mike | どっち も… 食べたくない です。 | Ninguno… No quiero comer.
 Ponta, por ayudar, sostuvo un trozo delante del hocico.
-> Ponta | ミケ、 口！ どうして 食べません か。 | ¡Mike, la boca! ¿Por qué no comes?
+> Ponta | ミケ、 口！ 食べません か。 どうして？ | ¡Mike, la boca! ¿No comes? ¿Por qué?
 > Mike | 食べたくない です。 飲みたくない です。 | No quiero comer. No quiero beber.
 > Nagi | ほんとう です か。 | ¿De verdad?
 > Mike | いいえ、 けっこう です。 | No, gracias.

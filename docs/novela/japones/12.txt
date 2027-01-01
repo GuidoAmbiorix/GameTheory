@@ -10,7 +10,7 @@ Le puso un delantal a su hijo sin mirarlo. Después vio a los demás y se le abl
 > Nagi | こんばんは、 マコさん。 ナギ です。 | Buenas noches, señora Mako. Soy Nagi.
 > Mako | ナギ、 おなか が すきました か。 | Nagi, ¿tienes hambre?
 Nagi no la entendió. Le contestó su barriga, con un rugido tan largo que dos clientes se apartaron.
-> Mako | はい！ おなか が すきました！ | ¡Sí! ¡Tienes hambre!
+> Mako | はい！ おなか が すきました ね！ | ¡Sí! ¡Tienes hambre, ya lo oigo!
 ~ Nagi se puso la mano en la barriga. Tomó aire. Allí dentro estaba el hueco, redondo, y la frase tenía su misma forma.
 ! おなか が すきました。 | Tengo hambre. | Un cuenco bajó volando de la repisa. Detrás vinieron otros tres, discutiendo entre ellos, y se sentaron en la barra con la boca abierta.
 > Mako | メニュー です。 どうぞ。 | El menú. Toma.
@@ -135,7 +135,7 @@ Había cruzado sola toda la calle oscura. Le temblaban las orejas, los lentes y 
 > Ume | これ は わたし の なべ です。 | Esta es mi olla.
 > Mako | この なべ… | Esta olla…
 Con ella había empezado todo, antes del toldo y de las banquetas. Era de hierro, negra, y la tapa de madera estaba hinchada por cien años de vapor.
-> Nagi | この なべ… 何 が あります か。 | Esta olla… ¿Qué hay dentro?
+> Nagi | この なべ に… 何 が あります か。 | Esta olla… ¿Qué hay dentro?
 > Ponta | 何？ 何 が あります か。 | ¿Qué? ¿Qué hay?
 Ume se tocó la oreja. Había que escuchar.
 Ponta tiró de la tapa. Nada. Tiró el kappa, y del esfuerzo se le derramó medio plato. Tiraron todos en fila, agarrados por la cintura, y acabaron en el suelo en un montón de plumas.
@@ -197,7 +197,7 @@ En el menú, la quemadura se había vuelto tinta.
 + メニュー こわくない スープ 三百円 | Menú: sopa para no tener miedo, trescientos yenes
 > Kappa | 三百円… でも、 おいしい です ね。 | Trescientos yenes… Pero está rica, ¿eh?
 Fuera se encendió la linterna. Los vecinos volvieron a sus casas de dos en dos.
-> Garza | 二人 です。 二人 で… こわくない です。 | Somos dos. Entre dos… no da miedo.
+> Garza | 二人 です。 二人 で いきます。 こわくない です。 | Somos dos. Nos vamos juntos. No da miedo.
 > Caracol | はい。 二人 で。 | Sí. Los dos juntos.
 ***
 En la última banqueta estaba la niña del pelo largo. Nagi le llevó un cuenco.
@@ -208,7 +208,7 @@ La niña lo pensó. Levantó tres dedos. Después bajó uno, y después otro.
 Nagi se volvió a buscar a Kagami. Cuando miró de nuevo, en la banqueta no había nadie. El cuenco vacío tenía escarcha por dentro.
 > Mako | ナギ、 お茶 を 飲みます か。 | Nagi, ¿quieres té?
 > Nagi | はい、 おねがいします。 | Sí, por favor.
-Mako puso al fuego una tetera vieja y panzuda. Esperaron. No pitó, no humeó, no hizo nada.
+Mako puso al fuego una tetera pequeña, de cobre. Esperaron. No pitó, no humeó, no hizo nada.
 > Mako | 水 は あります。 火 も あります。 お茶 は…？ | Agua hay. Fuego también. ¿Y el té…?
 > Tetera | いいえ。 | No.
 En la otra punta del pueblo se apagó una linterna.
