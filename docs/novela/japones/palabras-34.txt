@@ -1,0 +1,94 @@
+コヨミ | | Koyomi (nombre: calendario)
+コヨミさん | | Koyomi (nombre, con respeto)
+クロ先生 | クロせんせい | maestra Kuro (nombre)
+ケシさん | | Keshi (nombre, con respeto)
+ハコさん | | Hako (nombre, con respeto)
+ニジさま | | Niji (nombre, con mucho respeto)
+ニジ | | Niji (nombre: arcoíris)
+はくぶつかん | | museo
+夏休み | なつやすみ | vacaciones de verano
+休み | やすみ | descanso, día libre; cerrado
+カレンダー | | calendario
+今月 | こんげつ | este mes
+先月 | せんげつ | el mes pasado
+来月 | らいげつ | el mes que viene
+毎月 | まいつき | todos los meses
+ひとつき | | un mes (lo que dura)
+三か月 | さんかげつ | tres meses
+六か月 | ろっかげつ | seis meses
+八か月 | はちかげつ | ocho meses
+今週 | こんしゅう | esta semana
+毎週 | まいしゅう | todas las semanas
+二週間 | にしゅうかん | dos semanas
+今年 | ことし | este año
+きょねん | | el año pasado
+おととし | | hace dos años
+さ来年 | さらいねん | dentro de dos años
+毎年 | まいとし | todos los años
+一年 | いちねん | un año
+一年前 | いちねんまえ | hace un año
+百年前 | ひゃくねんまえ | hace cien años
+おととい | | anteayer
+あさって | | pasado mañana
+二日 | ふつか | día dos del mes
+四日 | よっか | día cuatro del mes
+八日 | ようか | día ocho del mes
+九日 | ここのか | día nueve del mes
+二月 | にがつ | febrero
+四月 | しがつ | abril
+九月 | くがつ | septiembre
+三時間 | さんじかん | tres horas
+五千 | ごせん | cinco mil
+一本 | いっぽん | uno (rollos, cosas alargadas)
+ごろ | | más o menos a esa hora
+ぐらい | | más o menos esa cantidad
+とき | | cuando, el momento en que
+はじまります | | empezar
+終わります | おわります | terminar, acabarse
+終わりました | おわりました | terminó, se acabó (terminar)
+終わって | おわって | con «いません»: todavía no ha terminado
+終わる | おわる | terminar (entre amigos)
+生まれました | うまれました | nací, nació (nacer)
+しにます | | morir
+しにました | | murió (morir)
+なくなりました | | falleció (más suave que «しにました»)
+しにません | | no mueren (morir)
+あそび | | con «に 行きます»: ir a jugar
+あそんで | | jugando; con «ください»: juega
+見 | み | con «に 行きます»: ir a ver
+えいが | | película, cine
+フィルム | | rollo de película
+ラジオ | | radio
+ニュース | | noticias
+スポーツ | | deporte
+レコード | | disco (de vinilo)
+ざっし | | revista
+プール | | piscina
+おたんじょうび | | cumpleaños (de otra persona)
+パーティー | | fiesta (con invitados)
+ケーキ | | pastel, tarta
+はがき | | tarjeta postal
+ふうとう | | sobre (de carta)
+テスト | | examen
+ひま | | libre, sin nada que hacer
+おもしろい | | divertido, interesante
+くもって | | con «います»: está nublado
+はれます | | despejarse (el cielo)
+だんだん | | poco a poco, cada vez más
+ゆっくりと | | despacio, sin prisa
+けど | | pero (al hablar)
+しかし | | sin embargo, pero (serio)
+それでは | | bien, entonces (al empezar o al despedirse)
+では | | entonces, pues
+切りました | きりました | corté, recortó (cortar)
+買いました | かいました | compré, compró (comprar)
+聞きながら | ききながら | mientras oía
+見ながら | みながら | mientras miraba
+行く | いく | ir (entre amigos)
+行かない | いかない | no voy; con «？»: ¿vamos? (entre amigos)
+行かなかった | いかなかった | no fui (entre amigos)
+行きませんでした | いきませんでした | no fui, no fueron (ir)
+来る | くる | venir (entre amigos)
+だった | | fue, era (entre amigos)
+しりませんでした | | no lo sabía
+いませんでした | | no estaba (personas y animales)

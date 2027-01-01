@@ -59,6 +59,8 @@ async function listen() {
   for (const { el, i } of lines.slice(from)) {
     const b = chapter.value?.blocks[i]
     if (mine !== turn || !b || !('es' in b)) break
+    // Leer en voz alta una pregunta de lengua o lectura daría la respuesta.
+    if (b.kind === 'ask' && b.part !== 'escucha' && !answers.value.has(i)) continue
     playing.value = i
     el.scrollIntoView?.({ block: 'center', behavior: motion.value ? 'smooth' : 'auto' })
     await speak(b.t, course.value!.voice, undefined, b.kind === 'ask' ? 'Narra' : b.who)
@@ -189,7 +191,7 @@ onBeforeUnmount(() => {
             <template v-if="shown(i)"><span class="text-[22px] leading-[1.9]"><NovelText :text="b.t" :novel="novel" :sounds="sounds" :help="help[i]" :tight="tight" /></span><span class="text-[17px] leading-snug text-[#c9c1b3]">{{ b.es }}</span></template>
           </button>
           <fieldset v-else-if="b.kind === 'ask'" class="my-3 flex flex-col gap-3 font-body" :data-line="i" :class="{ now: playing === i }">
-            <legend class="text-[22px] leading-[1.9]"><NovelText :text="b.t" :novel="novel" :sounds="sounds" :help="help[i]" :tight="tight" /></legend>
+            <legend class="text-[22px] leading-[1.9]"><NovelText :text="b.t" :novel="novel" :sounds="sounds" :help="help[i]" :tight="tight" :quiz="!answers.has(i)" /></legend>
             <p v-if="answers.has(i)" class="text-[17px] leading-snug text-[#c9c1b3]">{{ b.es }}</p>
             <button v-for="(o, k) in b.options" :key="k" type="button" lang="ja" class="min-h-12 rounded-lg border px-4 py-2 text-left text-[20px] leading-snug" :class="!answers.has(i) ? 'border-white/25' : k === b.right ? 'border-[#ffd48a] text-[#ffd48a]' : answers.get(i) === k ? 'border-white/25 line-through opacity-70' : 'border-white/10 opacity-60'" :aria-disabled="answers.has(i)" @click="answer(i, k)">{{ o.replace(/\s/g, tight ? '' : ' ') }}</button>
             <p class="sr-only" role="status">{{ !answers.has(i) ? '' : answers.get(i) === b.right ? 'Bien' : `La buena es ${b.options[b.right]}` }}</p>

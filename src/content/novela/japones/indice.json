@@ -939,6 +939,201 @@
      "novel": 30
     }
    ]
+  },
+  {
+   "n": 31,
+   "title": "La escuela de la última luz",
+   "scene": "31",
+   "world": "La escuela de la última luz",
+   "chapters": [
+    {
+     "id": "novela-31-1",
+     "title": "La montaña que daba la vuelta",
+     "novel": 31
+    },
+    {
+     "id": "novela-31-2",
+     "title": "El pupitre cojo",
+     "novel": 31
+    },
+    {
+     "id": "novela-31-3",
+     "title": "La goma que se comió la montaña",
+     "novel": 31
+    },
+    {
+     "id": "novela-31-4",
+     "title": "Dos gatos",
+     "novel": 31
+    },
+    {
+     "id": "novela-31-5",
+     "title": "La cinta",
+     "novel": 31
+    },
+    {
+     "id": "novela-31-6",
+     "title": "Un cero",
+     "novel": 31
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "title": "El armario que presta vidas",
+   "scene": "32",
+   "world": "La escuela de la última luz",
+   "chapters": [
+    {
+     "id": "novela-32-1",
+     "title": "Ropa de otro",
+     "novel": 32
+    },
+    {
+     "id": "novela-32-2",
+     "title": "La fábrica de lunes",
+     "novel": 32
+    },
+    {
+     "id": "novela-32-3",
+     "title": "El caso del calcetín",
+     "novel": 32
+    },
+    {
+     "id": "novela-32-4",
+     "title": "Veinte años",
+     "novel": 32
+    },
+    {
+     "id": "novela-32-5",
+     "title": "El abrigo pequeño",
+     "novel": 32
+    },
+    {
+     "id": "novela-32-6",
+     "title": "Día de colada",
+     "novel": 32
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "title": "La casa que se mudó sola",
+   "scene": "33",
+   "world": "La escuela de la última luz",
+   "chapters": [
+    {
+     "id": "novela-33-1",
+     "title": "Solo queda la entrada",
+     "novel": 33
+    },
+    {
+     "id": "novela-33-2",
+     "title": "Maimai, casas extraviadas",
+     "novel": 33
+    },
+    {
+     "id": "novela-33-3",
+     "title": "El edificio que lo oye todo",
+     "novel": 33
+    },
+    {
+     "id": "novela-33-4",
+     "title": "No miren",
+     "novel": 33
+    },
+    {
+     "id": "novela-33-5",
+     "title": "Trescientos gramos",
+     "novel": 33
+    },
+    {
+     "id": "novela-33-6",
+     "title": "La mesa de hoy",
+     "novel": 33
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "title": "El museo de los días perdidos",
+   "scene": "34",
+   "world": "La escuela de la última luz",
+   "chapters": [
+    {
+     "id": "novela-34-1",
+     "title": "Hoy es ayer",
+     "novel": 34
+    },
+    {
+     "id": "novela-34-2",
+     "title": "No tocar los días",
+     "novel": 34
+    },
+    {
+     "id": "novela-34-3",
+     "title": "Nublado, luego claro",
+     "novel": 34
+    },
+    {
+     "id": "novela-34-4",
+     "title": "Un día sin terminar",
+     "novel": 34
+    },
+    {
+     "id": "novela-34-5",
+     "title": "Martes",
+     "novel": 34
+    },
+    {
+     "id": "novela-34-6",
+     "title": "Hoy es hoy",
+     "novel": 34
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "title": "El examen de la montaña",
+   "scene": "35",
+   "world": "La escuela de la última luz",
+   "chapters": [
+    {
+     "id": "novela-35-1",
+     "title": "Nueve horas",
+     "novel": 35
+    },
+    {
+     "id": "novela-35-2",
+     "title": "El cartel que todos leyeron",
+     "novel": 35
+    },
+    {
+     "id": "novela-35-3",
+     "title": "Cinco minutos de compras",
+     "novel": 35
+    },
+    {
+     "id": "novela-35-4",
+     "title": "Su excelencia",
+     "novel": 35
+    },
+    {
+     "id": "novela-35-5",
+     "title": "Trescientos metros",
+     "novel": 35
+    },
+    {
+     "id": "novela-35-6",
+     "title": "Una letra derecha",
+     "novel": 35
+    },
+    {
+     "id": "novela-35-7",
+     "title": "El primer peldaño",
+     "novel": 35
+    }
+   ]
   }
  ],
  "kanji": [
@@ -1976,6 +2171,51 @@
    "t": "点",
    "es": "punto",
    "novel": 30
+  },
+  {
+   "t": "学",
+   "es": "aprender",
+   "novel": 31
+  },
+  {
+   "t": "校",
+   "es": "escuela",
+   "novel": 31
+  },
+  {
+   "t": "生",
+   "es": "vida; alumno",
+   "novel": 31
+  },
+  {
+   "t": "語",
+   "es": "idioma, palabra",
+   "novel": 31
+  },
+  {
+   "t": "読",
+   "es": "leer",
+   "novel": 31
+  },
+  {
+   "t": "本",
+   "es": "libro; origen",
+   "novel": 31
+  },
+  {
+   "t": "国",
+   "es": "país",
+   "novel": 32
+  },
+  {
+   "t": "休",
+   "es": "descansar",
+   "novel": 34
+  },
+  {
+   "t": "午",
+   "es": "mediodía",
+   "novel": 35
   }
  ]
 }

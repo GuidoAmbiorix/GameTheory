@@ -14,7 +14,7 @@
 一 | いち | uno
 二 | に | dos
 三 | さん | tres
-人 | にん | persona (al contar)
+人 | ひと | persona; al contar se lee にん: 三人
 三人 | さんにん | tres personas
 また | | otra vez
 ね | | ¿verdad?, ¿eh? (suaviza)

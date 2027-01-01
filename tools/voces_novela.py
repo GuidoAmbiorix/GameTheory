@@ -13,7 +13,10 @@ CAST = {'Nagi': (3, 0.9), 'Yuki': (16, 0.88), 'Leo': (11, 0.9), 'Espejo': (2, 0.
         'Narra': (109, 0.9), 'Letrero': (107, 0.95), 'Ponta': (113, 0.95), 'Mako': (107, 0.92), 'Gonta': (11, 0.8, -0.06), 'Ume': (109, 0.84, -0.03), 'Chagama': (94, 0.92, -0.05), 'Iro': (41, 0.9),
         'Nemu': (108, 0.86), 'Tomo': (116, 0.95), 'Lluvia': (19, 0.86), 'Popo': (1, 0.95, 0.05), 'Kinu': (108, 0.95), 'Donta': (39, 0.95), 'Kero': (64, 0.95), 'Kappa': (115, 0.92), 'Garza': (94, 0.9),
         'Tetsu': (11, 0.94, -0.04), 'Tatsuko': (107, 0.86, -0.05), 'Kage': (41, 0.88, -0.03), 'Aji': (95, 0.96), 'Yoru': (116, 0.9), 'Oyuki': (109, 0.86, 0.02), 'Nami': (94, 0.86), 'Yuge': (114, 0.95), 'Mapa': (97, 0.95), 'Sanpun': (1, 1.0),
-        'Kiku': (109, 0.84, -0.04), 'Encargada': (107, 0.94), 'Enfermera': (2, 0.92), 'Farmacéutica': (108, 0.92), 'Operador': (39, 0.94), 'Agente A': (11, 0.92), 'Agente Un': (94, 0.94), 'Haru': (1, 0.9)}
+        'Kiku': (109, 0.84, -0.04), 'Encargada': (107, 0.94), 'Enfermera': (2, 0.92), 'Farmacéutica': (108, 0.92), 'Operador': (39, 0.94), 'Agente A': (11, 0.92), 'Agente Un': (94, 0.94), 'Haru': (1, 0.9),
+        'Kuro': (109, 0.96), 'Niji': (108, 0.96, 0.03), 'Hako': (114, 1.0), 'Keshi': (62, 0.95), 'Koyomi': (107, 0.9), 'Maimai': (64, 0.82), 'Autobús': (11, 0.86, -0.05), 'Armario': (94, 0.86, -0.04), 'Radio': (2, 1.0),
+        'Sora': (113, 1.0, 0.02), 'Cha': (11, 0.84, -0.03), 'Mato': (94, 0.88), 'Ishi': (11, 0.76, -0.09), 'Hou': (116, 0.9, -0.02), 'Kakashi': (41, 0.94), 'Hashimoto': (39, 0.95, -0.02), 'Hidari': (95, 0.95), 'Migi': (94, 0.96, 0.03),
+        'Hazure': (115, 0.95), 'Omote': (2, 0.9, -0.02), 'Sara': (108, 0.94, 0.02), 'Mogu': (97, 0.96), 'Goro': (11, 0.9, -0.07), 'Wan': (114, 1.0, 0.03), 'Nobu': (39, 0.92), 'Kazari': (107, 0.96, 0.03), 'El otro Nagi': (7, 0.92), 'El otro Mike': (63, 0.95)}
 # Los personajes de paso reciben siempre la misma voz, según su nombre.
 EXTRA = [(2, 0.9), (107, 0.9, 0.04), (108, 0.9, -0.04), (109, 0.95), (94, 0.95), (113, 0.9), (61, 0.9, -0.04), (11, 0.9, 0.04), (2, 0.88, -0.05), (114, 0.92)]
 cast = lambda who: CAST.get(who) or EXTRA[int(hashlib.sha1(who.encode()).hexdigest(), 16) % len(EXTRA)]
@@ -44,13 +47,19 @@ def main(course, check):
     SAY = {'17:30': 'じゅうしちじさんじゅっぷん', '18:00': 'じゅうはちじ', '110番': 'ひゃくとおばん', '119番': 'ひゃくじゅうきゅうばん', '24時間': 'にじゅうよじかん'}
     core = lambda w: re.match(r'^(\W*)(.*?)(\W*)$', w).groups()
     def parts(t):
+        t = re.sub(r'^は(?=…)', 'ハ', t)   # un estornudo o una risa a medias, no la partícula
         """Cada palabra con sus signos, cómo se pide al motor y cómo debe sonar."""
         for w in t.split():
             pre, k, post = core(w)
             if k in SAY: yield pre + SAY[k] + post, pre + SAY[k] + post, False; continue
             han = re.search(r'[\u4e00-\u9fff々]', k)
             yield (pre + (k if han else FIX.get(k, k)) + post), (pre + (read.get(k) or k if han else k) + post), bool(han)
-    sounds = lambda s: re.sub('(?<=お)[うお]+', '', loose(re.sub(r'[…：「」『』〜～（）()・，]', ' ', s)).replace('せんせえ', 'せんせい'))
+    # Partículas pegadas a otra palabra (では, とは) o ante un signo (へ。), y vocales pequeñas alargadas.
+    HEAR = [(r'(?<=[でと])は(?=[\s、。！？…」]|$)|(?<=また)は(?=[\s、。]|$)', 'わ'), (r'(?<=\s)へ(?=[\s、。！？…」]|$)', 'え'), ('ティー', 'てぃい'), ('フォー', 'ふぉお')]
+    def sounds(s):
+        for a, b in HEAR: s = re.sub(a, b, s)
+        return smooth(s)
+    smooth = lambda s: re.sub('(?<=お)[うお]+', '', loose(re.sub(r'[…：「」『』〜～（）()・，]', ' ', s)).replace('せんせえ', 'せんせい'))
     def one(x):
         who, t = x; voice, speed, *pitch = cast(who)
         ps = list(parts(t)); plain = ' '.join(p[1] for p in ps)

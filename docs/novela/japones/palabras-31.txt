@@ -1,0 +1,90 @@
+クロ | | Kuro (nombre: negro)
+クロさん | | Kuro (nombre, con respeto)
+ケシ | | Keshi (nombre: suena a «goma»)
+ケシさん | | Keshi (nombre, con respeto)
+ハコ | | Hako (nombre: caja)
+ハコさん | | Hako (nombre, con respeto)
+ニジ | | Niji (nombre: arcoíris)
+レオ先生 | レオせんせい | profesor Leo (nombre)
+先生 | せんせい | maestro, maestra
+学校 | がっこう | escuela
+学生 | がくせい | estudiante
+せいと | | alumno, alumna
+教室 | きょうしつ | aula, clase (el cuarto)
+クラス | | clase (el grupo)
+じゅぎょう | | clase (la hora de aprender)
+大学 | だいがく | universidad
+りゅうがくせい | | estudiante que viene de otro país
+図書館 | としょかん | biblioteca
+ろうか | | pasillo
+もん | | portón, puerta de la calle
+つくえ | | pupitre, mesa de trabajo
+ノート | | cuaderno
+えんぴつ | | lápiz
+ボールペン | | bolígrafo
+まんねんひつ | | pluma estilográfica
+けしゴム | | goma de borrar
+ページ | | página
+本 | ほん | libro
+三さつ | さんさつ | tres (libros, cuadernos)
+四十本 | よんじゅっぽん | cuarenta (cosas largas: bolígrafos)
+じしょ | | diccionario
+じびき | | diccionario (palabra antigua)
+しゅくだい | | deberes, tarea
+さくぶん | | redacción
+ぶんしょう | | texto, lo escrito
+しつもん | | pregunta
+こたえ | | respuesta
+こたえます | | contestar
+もんだい | | problema; pregunta de examen
+テスト | | examen
+いみ | | significado
+ひらがな | | hiragana (las letras blandas)
+かたかな | | katakana (para palabras de fuera)
+かんじ | | kanji (letras con significado)
+日本語 | にほんご | japonés (idioma)
+えいご | | inglés
+何語 | なにご | qué idioma
+ノース | | «north», norte en inglés
+あいうえお | | las cinco vocales: a, i, u, e, o
+読みかた | よみかた | manera de leer
+教えかた | おしえかた | manera de enseñar
+読む | よむ | leer
+読んで | よんで | leyendo; con «ください»: lea
+書く | かく | escribir
+見る | みる | ver, mirar
+食べる | たべる | comer
+寝る | ねる | dormir
+来る | くる | venir
+静かに | しずかに | en silencio, sin ruido
+教えて | おしえて | enseñando; ¡dímelo!; con «ください»: enséñeme
+ならいたい | | quiero aprender (con alguien)
+開けない | あけない | con «で ください»: no abra
+わからない | | no entender, no saber
+わかります | | entender, saber
+わたしました | | entregué, entregó (entregar)
+とります | | quitar, coger; grabar
+きえます | | borrarse, apagarse, desaparecer
+コピー | | fotocopia, fotocopiadora
+テープ | | cinta de casete
+テープレコーダー | | magnetófono, grabadora de cinta
+ラジオカセット | | radiocasete
+ゼロ | | cero
+れい | | cero (a la japonesa)
+安 | あん | el kanji de «barato», suelto
+ん | | con «です»: es que… (da o pide una explicación)
+じゃ | | con «ありません»: no es (más formal que «じゃない»)
+いう | | con «と»: que se llama…
+いいます | | con «と»: me llamo, se llama; decir
+おいしく | | con «ありません»: no está rico
+おもしろく | | con «ありません»: no es interesante
+おもしろい | | interesante, divertido
+つまらない | | aburrido
+よわい | | débil; con «に»: se me da mal
+先 | さき | antes; con «に»: primero, delante
+あまり | | con «no»: no mucho, no muy
+なぜ | | por qué
+どなた | | quién (con respeto)
+あなた | | usted, tú
+ええ | | sí (tranquilo y educado)
+ああ | | ah (al entender algo)

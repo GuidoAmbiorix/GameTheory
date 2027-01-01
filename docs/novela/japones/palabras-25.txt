@@ -1,7 +1,7 @@
 駅 | えき | estación
 電車 | でんしゃ | tren
 荷物 | にもつ | equipaje
-たいへん | | ¡qué desastre!, ¡qué problema!
+たいへん | | duro, difícil; ¡qué desastre!
 落としました | おとしました | se me cayó, lo perdí por el camino (caer)
 忘れました | わすれました | me lo olvidé, se olvidó (olvidar)
 こまりました | | estoy en un apuro, no sé qué hacer

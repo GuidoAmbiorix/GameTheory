@@ -45,7 +45,7 @@ Narración en español. Una palabra suelta va {así} y la app añade su traducci
 は | wa | señala de qué se habla
 りんご | | manzana
 ```
-Campos: forma exacta del texto | lectura en hiragana **si lleva kanji** (con okurigana incluida); si va en kana, vacío | español corto. Cada forma conjugada que uses tiene su línea: `食べました | たべました | comí, comió (comer)`. Nombres propios: `ポンタ | | Ponta (nombre)`; la app nunca los traduce. Si una forma tiene dos lecturas (人: ひと/にん), escribe la segunda junto a otra palabra (`三人`) o en kana.
+Campos: forma exacta del texto | lectura en hiragana **si lleva kanji** (con okurigana incluida); si va en kana, vacío | español corto. Cada forma conjugada que uses tiene su línea: `食べました | たべました | comí, comió (comer)`. Nombres propios: `ポンタ | | Ponta (nombre)`; la app nunca los traduce. Si una forma tiene dos lecturas (人: ひと; にん solo al contar), escribe la segunda junto a otra palabra (`三人`) o en kana.
 
 `kanji-NN.txt`: cada kanji nuevo, `食 | comer`. Todos los kanji del texto deben estar aquí o en archivos anteriores.
 
