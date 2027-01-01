@@ -379,32 +379,33 @@ const harder = computed(() => (tally.value.length && good.value / tally.value.le
   <div v-if="course && content && teacher && memory" class="mx-auto flex w-full max-w-[720px] flex-col" :class="phase === 'clase' ? 'gap-4' : 'gap-6'">
     <!-- Antes de empezar -->
     <template v-if="phase === 'puerta'">
-      <PageHeader title="Hablar" :lede="memory.classes ? `${teacher.name} te espera. Ya hicieron ${memory.classes} ${memory.classes === 1 ? 'clase' : 'clases'}.` : `${teacher.name} te habla, le contestas en voz alta y te corrige. No hace falta saber nada.`">
+      <PageHeader :title="`Hablar con ${teacher.name}`">
         <RouterLink :to="`/idiomas/${id}`" class="order-first self-start text-[15px] text-teal underline underline-offset-4">{{ course.name }}</RouterLink>
       </PageHeader>
       <div class="portrait"><img v-if="faces.rie" :src="faces.rie" :alt="teacher.name" /></div>
-      <p v-if="memory.gusto || memory.fails.length" class="soft-box bg-surface">
-        <template v-if="memory.gusto">Recuerda que te gusta {{ memory.gusto.es }}. </template><template v-if="memory.fails.length">Hoy empiezan por lo que no salió: {{ memory.fails.length }} {{ memory.fails.length === 1 ? 'frase' : 'frases' }}.</template>
-      </p>
-      <template v-if="basic">
-        <section v-if="nextClass" class="panel-hl flex flex-col gap-3 p-5" aria-labelledby="siguiente">
-          <h2 id="siguiente" class="text-2xl">Clase {{ basic.classes.indexOf(nextClass) + 1 }}: {{ nextClass.title }}</h2>
-          <p>{{ nextClass.intro }} Primero escuchas y repites, después contestas y conversas.</p>
-          <button type="button" class="btn-primary !min-h-14 justify-center text-lg" @click="begin({ kind: 'clase', id: nextClass.id })">Empezar la clase</button>
-        </section>
-        <section class="card flex flex-col gap-3" aria-labelledby="sin-parar">
-          <h2 id="sin-parar" class="text-2xl">Hablar sin parar</h2>
-          <p>{{ teacher.name }} conversa contigo hasta que tú digas. Lo que no te salga vuelve un rato después.</p>
-          <label class="flex flex-col gap-1">De qué hablan
-            <select v-model="scope" class="field"><option value="visto">Lo que ya vi, hasta la clase {{ topics.length && scope === 'visto' ? topics.length : nextClass ? basic.classes.indexOf(nextClass) + 1 : basic.classes.length }}</option><option value="todo">Todo lo básico</option></select>
-          </label>
-          <button type="button" class="btn-ghost !min-h-12 justify-center" @click="begin({ kind: 'libre' })">Hablar sin parar</button>
-        </section>
-      </template>
-      <button v-else type="button" class="btn-primary !min-h-14 justify-center self-stretch text-lg" @click="begin({ kind: 'charla' })">Empezar la clase</button>
+      <section class="flex flex-col gap-3">
+        <h2 v-if="basic && nextClass" class="text-2xl">Clase {{ basic.classes.indexOf(nextClass) + 1 }}: {{ nextClass.title }}</h2>
+        <p v-if="memory.fails.length" class="text-muted">Empiezan por {{ memory.fails.length === 1 ? 'la frase que no salió' : `las ${memory.fails.length} frases que no salieron` }}.</p>
+        <button v-if="basic && nextClass" type="button" class="btn-primary !min-h-14 justify-center text-lg" @click="begin({ kind: 'clase', id: nextClass.id })">Empezar la clase</button>
+        <button v-if="basic" type="button" class="justify-center !min-h-14" :class="nextClass ? 'btn-ghost' : 'btn-primary text-lg'" @click="begin({ kind: 'libre' })">Hablar sin parar</button>
+        <button v-else type="button" class="btn-primary !min-h-14 justify-center text-lg" @click="begin({ kind: 'charla' })">Empezar la clase</button>
+      </section>
 
-      <details class="card !p-4">
-        <summary class="cursor-pointer font-semibold">Ayuda y micrófono: {{ HELP.find((h) => h.id === help)?.name.toLowerCase() }}</summary>
+      <details class="border-t border-line pt-1">
+        <summary class="flex min-h-12 cursor-pointer items-center font-semibold">Elegir otra clase<span class="ml-auto text-xl text-muted" aria-hidden="true">+</span></summary>
+        <section v-if="basic" class="mt-3 flex flex-col" aria-labelledby="desde-cero">
+          <h2 id="desde-cero" class="mb-2 text-xl">Clases desde cero</h2>
+          <button v-for="(c, i) in basic.classes" :key="c.id" type="button" class="flex min-h-14 items-center gap-3 border-t border-line py-3 text-left" @click="begin({ kind: 'clase', id: c.id })">
+            <span class="w-6 text-muted">{{ i + 1 }}</span><b class="min-w-0 flex-1">{{ c.title }}</b><span v-if="isDone(c.id)" class="text-teal">Hecha</span>
+          </button>
+        </section>
+        <section class="mt-6 flex flex-col" aria-labelledby="charlas">
+          <h2 id="charlas" class="mb-2 text-xl">{{ basic ? 'Charlas más largas' : 'Charlas' }}</h2>
+          <button v-for="t in content.talks" :key="t.id" type="button" class="flex min-h-14 flex-col justify-center border-t border-line py-3 text-left" @click="begin({ kind: 'charla', id: t.id })"><b>{{ t.title }}</b></button>
+        </section>
+      </details>
+      <details class="border-t border-line pt-1">
+        <summary class="flex min-h-12 cursor-pointer items-center font-semibold">Ajustes<span class="ml-auto text-xl text-muted" aria-hidden="true">+</span></summary>
         <fieldset class="mt-3 flex flex-col gap-2">
           <legend class="mb-2">¿Cuánta ayuda quieres?</legend>
           <label v-for="h in HELP" :key="h.id" class="flex cursor-pointer items-center gap-3 py-1.5">
@@ -414,6 +415,9 @@ const harder = computed(() => (tally.value.length && good.value / tally.value.le
         <label class="mt-3 flex flex-col gap-1">Cómo contestas
           <select v-model="way" class="field"><option v-if="canHear()" value="voz">Hablando, y me corrige</option><option v-if="canRecord" value="grabar">Hablando, y me comparo</option><option value="tocar">Tocando, si no puedo hablar</option></select>
         </label>
+        <label v-if="basic" class="mt-3 flex flex-col gap-1">De qué hablan sin parar
+          <select v-model="scope" class="field"><option value="visto">Lo que ya vi</option><option value="todo">Todo lo básico</option></select>
+        </label>
         <label class="mt-3 flex min-h-11 items-center gap-3"><input v-model="roman" type="checkbox" class="h-5 w-5 accent-[rgb(var(--gt-teal))]" /> Ver cómo se pronuncia en letras nuestras</label>
         <p class="mt-3 text-[15px] text-muted">
           <template v-if="way === 'voz'">Tu navegador convierte tu voz en texto y suele enviarla a su propio servicio, por ejemplo el de Google. Esta app no la guarda.</template>
@@ -422,16 +426,6 @@ const harder = computed(() => (tally.value.length && good.value / tally.value.le
       </details>
       <VoiceNote v-if="!recorded" :course="course" />
 
-      <section v-if="basic" class="flex flex-col" aria-labelledby="desde-cero">
-        <h2 id="desde-cero" class="mb-2 text-2xl">Clases desde cero</h2>
-        <button v-for="(c, i) in basic.classes" :key="c.id" type="button" class="flex min-h-14 items-center gap-3 border-t border-line py-3 text-left" @click="begin({ kind: 'clase', id: c.id })">
-          <span class="w-6 text-muted">{{ i + 1 }}</span><span class="flex min-w-0 flex-1 flex-col"><b>{{ c.title }}</b><span class="text-[15px] text-muted">{{ c.intro }}</span></span><span v-if="isDone(c.id)" class="text-teal">Hecha</span>
-        </button>
-      </section>
-      <section class="flex flex-col" aria-labelledby="charlas">
-        <h2 id="charlas" class="mb-2 text-2xl">{{ basic ? 'Charlas más largas' : 'Charlas' }}</h2>
-        <button v-for="t in content.talks" :key="t.id" type="button" class="flex min-h-14 flex-col justify-center border-t border-line py-3 text-left" @click="begin({ kind: 'charla', id: t.id })"><b>{{ t.title }}</b><span class="text-[15px] text-muted">{{ t.intro }}</span></button>
-      </section>
       <p v-if="recorded" class="text-[15px] text-muted">Voz de {{ teacher.name }}: VOICEVOX:玄野武宏</p>
     </template>
 

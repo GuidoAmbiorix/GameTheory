@@ -8,7 +8,7 @@ const open = (course: string) => parseNovel(list(course, /^\d+\.txt$/).map((f) =
 export function indexOf(course: string): NovelIndex {
   const seen = new Set<string>()
   return {
-    books: open(course).books.map((b) => ({ n: b.n, title: b.title, world: b.world, chapters: b.chapters.map((c) => ({ id: c.id, title: c.title, novel: c.novel })) })),
+    books: open(course).books.map((b) => ({ n: b.n, title: b.title, scene: b.scene, world: b.world, chapters: b.chapters.map((c) => ({ id: c.id, title: c.title, novel: c.novel })) })),
     kanji: list(course, /^kanji-/).flatMap((f) => rowsOf(f.text).map(([t, es]) => ({ t, es, novel: f.n }))).filter((k) => !seen.has(k.t) && seen.add(k.t)),
   }
 }

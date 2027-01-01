@@ -33,7 +33,7 @@ export interface Novel {
 }
 /** Lo justo para la portada del curso, sin bajar los textos. */
 export interface NovelIndex {
-  books: { n: number; title: string; world: string; chapters: { id: string; title: string; novel: number }[] }[]
+  books: { n: number; title: string; scene: string; world: string; chapters: { id: string; title: string; novel: number }[] }[]
   kanji: { t: string; es: string; novel: number }[]
 }
 /** A partir de aquí el texto va seguido, como en un libro japonés. */

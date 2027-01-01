@@ -2,8 +2,8 @@
 ひと | | persona
 さんにん | | tres personas
 いち | | uno
-に | | dos
-さん | | tres
+に | | dos; también une: a, en, hacia
+さん | | tres; tras un nombre: señor, señora
 よん | | cuatro
 ご | | cinco
 ろく | | seis

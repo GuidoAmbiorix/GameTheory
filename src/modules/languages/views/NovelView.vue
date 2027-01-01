@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
-import { IconBook2, IconLanguageHiragana, IconMicrophone, IconWind, IconWindOff, IconX } from '@tabler/icons-vue'
+import { IconBook2, IconMicrophone, IconWind, IconWindOff, IconX } from '@tabler/icons-vue'
 import { recordLesson } from '@/modules/games/records'
 import NovelHelp from '../components/NovelHelp.vue'
 import NovelScene from '../components/NovelScene.vue'
@@ -72,7 +72,7 @@ async function finish() {
   await recordLesson(gameOf(id.value), chapter.value!.id)
 }
 
-const sheet = ref<'' | 'palabras' | 'hiragana'>('')
+const sheet = ref(false)
 const dialog = ref<HTMLDialogElement>()
 watch(sheet, async (s) => {
   await nextTick()
@@ -87,7 +87,15 @@ const placeKey = () => `gt-novela:${String(route.params.chapter)}`
 const store = (f: (s: Storage) => void) => { try { f(localStorage) } catch { /* sin almacenamiento */ } }
 const forget = () => store((s) => s.removeItem(placeKey()))
 let timer: ReturnType<typeof setTimeout> | undefined
+// Al leer hacia abajo la barra se aparta; vuelve al subir un poco o al llegar al final.
+const hidden = ref(false)
+let lastY = 0
 function keep() {
+  const y = window.scrollY
+  if (Math.abs(y - lastY) > 12) {
+    hidden.value = y > lastY && y > 200 && y + window.innerHeight < document.documentElement.scrollHeight - 120
+    lastY = y
+  }
   clearTimeout(timer)
   timer = setTimeout(() => { if (chapter.value && !closed.value) store((s) => s.setItem(placeKey(), String(Math.round(window.scrollY)))) }, 400)
 }
@@ -164,18 +172,17 @@ onBeforeUnmount(() => {
       </footer>
     </div>
 
-    <nav class="fixed inset-x-0 bottom-0 z-20 border-t border-white/10 bg-[#0b0a0e]/95 pb-[env(safe-area-inset-bottom)]" aria-label="Ayuda de lectura">
-      <div class="mx-auto flex max-w-[640px] justify-between px-3">
+    <nav class="fixed inset-x-0 bottom-0 z-20 border-t border-white/10 bg-[#0b0a0e] pb-[env(safe-area-inset-bottom)] transition-transform duration-300 focus-within:translate-y-0" :class="{ 'translate-y-full': hidden }" aria-label="Ayuda de lectura">
+      <div class="mx-auto flex max-w-[640px] justify-around px-3">
         <RouterLink :to="`/idiomas/${id}`" class="tool"><IconX :size="20" />Salir</RouterLink>
-        <button type="button" class="tool" @click="sheet = 'palabras'"><IconBook2 :size="20" />Diccionario</button>
-        <button type="button" class="tool" @click="sheet = 'hiragana'"><IconLanguageHiragana :size="20" />Letras</button>
+        <button type="button" class="tool" @click="sheet = true"><IconBook2 :size="20" />Diccionario</button>
         <button type="button" class="tool" :aria-pressed="wind" :class="{ '!text-[#ffd48a]': wind }" @click="wind = !wind"><component :is="wind ? IconWind : IconWindOff" :size="20" />Ambiente</button>
       </div>
     </nav>
-    <dialog ref="dialog" class="sheet fixed inset-x-0 bottom-0 top-auto m-0 mx-auto h-[86vh] w-full max-w-[680px] flex-col overflow-y-auto overscroll-contain rounded-t-2xl border border-line bg-bg p-5 text-ink open:flex" aria-label="Diccionario y letras" @close="sheet = ''" @click.self="sheet = ''">
+    <dialog ref="dialog" class="sheet fixed inset-x-0 bottom-0 top-auto m-0 mx-auto h-[86vh] w-full max-w-[680px] flex-col overflow-y-auto overscroll-contain rounded-t-2xl border border-line bg-bg p-5 text-ink open:flex" aria-label="Diccionario y letras" @close="sheet = false" @click.self="sheet = false">
       <template v-if="sheet">
-        <button type="button" class="mb-3 flex min-h-11 items-center gap-2 self-end px-2" @click="sheet = ''"><IconX :size="20" />Cerrar</button>
-        <NovelHelp :course="course" :novel="novel" :read="[...before.filter((c) => c.id !== chapter!.id), chapter]" :marks="marks" :letters="letters" :tab="sheet" @mark="mark" />
+        <button type="button" class="mb-3 flex min-h-11 items-center gap-2 self-end px-2" @click="sheet = false"><IconX :size="20" />Cerrar</button>
+        <NovelHelp :course="course" :novel="novel" :read="[...before.filter((c) => c.id !== chapter!.id), chapter]" :marks="marks" :letters="letters" @mark="mark" />
       </template>
     </dialog>
   </article>

@@ -1,67 +1,66 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import PageHeader from '@/modules/shared/components/PageHeader.vue'
+import NovelScene from '../components/NovelScene.vue'
+import { artOf } from '../comicArt'
+import { courses } from '../courses'
 import { talkLevels } from '../talks'
 import { useCourse } from '../useCourse'
 
+// Tres puertas y nada más: cada una lleva directo a lo que sigue. Las listas viven en su propia página.
 const { id, course, missing, state } = useCourse()
-const arcs = computed(() => {
-  const list = course.value?.comic?.chapters ?? []
-  return [...new Set(list.map((x) => x.arc))].map((title) => ({ title, list: list.filter((x) => x.arc === title) }))
+const novel = computed(() => {
+  const books = course.value?.novel?.books ?? []
+  const next = state.value?.nextNovel
+  return { next, book: books.find((b) => b.chapters.some((c) => c.id === next?.id)) ?? books[books.length - 1] }
 })
-const worlds = computed(() => [...new Set(course.value?.novel?.books.map((b) => b.world))])
-const nextNovel = computed(() => course.value?.novel?.books.flatMap((b) => b.chapters).find((x) => !state.value?.done.has(x.id)))
-const nextChapter = computed(() => course.value?.comic?.chapters.find((x) => !state.value?.done.has(x.id)))
+const chapter = computed(() => course.value?.comic?.chapters.find((c) => c.id === state.value?.nextChapter?.id))
+const still = computed(() => {
+  for (const c of [chapter.value, ...(course.value?.comic?.chapters ?? [])]) for (const p of c?.panels ?? []) {
+    const s = artOf(course.value!.comic!.id, c!.n, p.art).still
+    if (s) return s
+  }
+  return undefined
+})
+const rei = artOf('rei', 1, 'rei-sonrie').still
+const list = computed(() => `/idiomas/${id.value}/capitulos`)
 </script>
 
 <template>
-  <div v-if="course && state" class="flex flex-col gap-10">
-    <PageHeader :title="course.name" :lede="course.intro">
-      <RouterLink to="/especializacion/idiomas" class="text-[15px] text-teal underline underline-offset-4">Cambiar de idioma</RouterLink>
-    </PageHeader>
+  <div v-if="course && state" class="flex flex-col gap-4">
+    <h1 class="text-[30px] font-bold">{{ course.name }}</h1>
 
-    <section v-if="talkLevels(id).length" class="panel-hl flex flex-col items-start gap-3 p-6" aria-labelledby="hablar">
-      <h2 id="hablar" class="text-[26px]">Hablar</h2>
-      <p>Diez clases desde cero con Rei: escuchas, repites y conversan. También puedes hablar sin parar, y se acuerda de lo que te costó.</p>
-      <RouterLink :to="`/idiomas/${id}/hablar`" class="btn-primary">{{ state.nextClass ? `Hablar con Rei: ${state.nextClass.title}` : 'Hablar con Rei' }}</RouterLink>
-    </section>
+    <RouterLink v-if="novel.book" :to="novel.next?.to ?? list" class="door h-[270px]">
+      <NovelScene :scene="novel.book.scene" class="absolute inset-0 h-full" />
+      <span class="label"><span class="name">Leer la novela</span><span class="what">{{ novel.next?.title ?? 'Todo leído' }}</span></span>
+    </RouterLink>
+    <div class="grid grid-cols-2 gap-4">
+      <RouterLink v-if="talkLevels(id).length" :to="`/idiomas/${id}/hablar`" class="door h-[190px]">
+        <img v-if="rei" :src="rei" alt="" class="absolute inset-0 h-full w-full object-cover object-top" />
+        <span class="label"><span class="name">Hablar con Rei</span><span class="what">{{ state.nextClass?.title ?? 'Sin parar' }}</span></span>
+      </RouterLink>
+      <RouterLink v-if="course.comic" :to="state.nextChapter?.to ?? list" class="door h-[190px]">
+        <img v-if="still" :src="still" alt="" class="absolute inset-0 h-full w-full object-cover" />
+        <span class="label"><span class="name">Leer el manhwa</span><span class="what">{{ state.nextChapter?.title ?? 'Todo leído' }}</span></span>
+      </RouterLink>
+    </div>
 
-    <section v-if="course.novel" class="flex flex-col gap-3" aria-labelledby="novela">
-      <h2 id="novela" class="text-[26px]">Novela: el Japón de las palabras</h2>
-      <p class="text-muted">Novelas cortas en un Japón donde las palabras son hechizos. Cuando una palabra ya es tuya, pierde la traducción.</p>
-      <div class="flex flex-wrap gap-3">
-        <RouterLink v-if="nextNovel" :to="`/idiomas/${id}/novela/${nextNovel.id}`" class="btn-primary">{{ nextNovel.id === 'novela-1-1' ? 'Empezar a leer' : `Seguir leyendo: ${nextNovel.title}` }}</RouterLink>
-        <RouterLink :to="`/idiomas/${id}/diccionario`" class="btn-ghost">Tu diccionario</RouterLink>
-      </div>
-      <template v-for="w in worlds" :key="w">
-      <h3 class="pt-3 text-xl">{{ w }}</h3>
-      <details v-for="b in course.novel.books.filter((x) => x.world === w)" :key="b.n" class="card !p-0" :open="b.n === (nextNovel?.novel ?? 1)">
-        <summary class="flex min-h-14 cursor-pointer items-center justify-between gap-3 px-5 py-3"><span class="font-display text-xl font-semibold">{{ b.n }}. {{ b.title }}</span><span class="shrink-0 text-muted">{{ b.chapters.filter((x) => state!.done.has(x.id)).length }} de {{ b.chapters.length }}</span></summary>
-        <ol class="px-5 pb-4">
-          <li v-for="x in b.chapters" :key="x.id"><RouterLink :to="`/idiomas/${id}/novela/${x.id}`" class="flex min-h-12 items-baseline gap-3 border-t border-line py-2.5 hover:text-teal"><span class="font-semibold">{{ x.title }}</span><span v-if="state.done.has(x.id)" class="ml-auto text-muted">leído</span></RouterLink></li>
-        </ol>
-      </details>
-      </template>
-    </section>
-
-    <section v-if="course.comic" class="flex flex-col gap-3" aria-labelledby="manhwa">
-      <h2 id="manhwa" class="text-[26px]">{{ course.comic.title }}</h2>
-      <p class="text-muted">Un manhwa que se lee desde cero. Rei perdió todas sus palabras: las recuperas con él, dentro de la historia.</p>
-      <RouterLink v-if="nextChapter" :to="`/idiomas/${id}/manhwa/${nextChapter.id}`" class="btn-primary self-start">{{ nextChapter.n === 1 ? 'Empezar' : 'Seguir' }}: capítulo {{ nextChapter.n }}, {{ nextChapter.title }}</RouterLink>
-      <details v-for="(a, i) in arcs" :key="a.title" class="card !p-0" :open="a.title === (nextChapter?.arc ?? arcs[0].title)">
-        <summary class="flex min-h-14 cursor-pointer items-center justify-between gap-3 px-5 py-3"><span class="font-display text-xl font-semibold">{{ i + 1 }}. {{ a.title }}</span><span class="text-muted">{{ a.list.filter((x) => state!.done.has(x.id)).length }} de {{ a.list.length }}</span></summary>
-        <ol class="grid gap-x-6 px-5 pb-4 md:grid-cols-2">
-          <li v-for="x in a.list" :key="x.id">
-            <RouterLink :to="`/idiomas/${id}/manhwa/${x.id}`" class="flex min-h-12 items-baseline gap-3 border-t border-line py-2.5 hover:text-teal">
-              <span class="w-8 text-right text-muted">{{ x.n }}</span><span class="font-semibold">{{ x.title }}</span><span v-if="state.done.has(x.id)" class="ml-auto text-muted">leído</span>
-            </RouterLink>
-          </li>
-        </ol>
-      </details>
-    </section>
-
-    <RouterLink :to="{ path: '/calendario', query: { plan: `idioma:${id}` } }" class="self-start text-teal underline underline-offset-4">Ponerle fechas y horario</RouterLink>
+    <nav class="flex justify-between gap-2 text-[15px]" aria-label="Más de este idioma">
+      <RouterLink :to="list" class="more">Capítulos</RouterLink>
+      <RouterLink v-if="course.novel" :to="`/idiomas/${id}/diccionario`" class="more">Diccionario</RouterLink>
+      <RouterLink :to="{ path: '/calendario', query: { plan: `idioma:${id}` } }" class="more">Horario</RouterLink>
+      <RouterLink v-if="courses.length > 1" to="/especializacion/idiomas" class="more">Idiomas</RouterLink>
+    </nav>
   </div>
   <div v-else-if="missing" class="flex flex-col items-start gap-4"><PageHeader title="Ese idioma no está disponible" /><RouterLink to="/especializacion/idiomas" class="btn-ghost">Ver los idiomas</RouterLink></div>
   <p v-else class="text-muted">Abriendo el curso…</p>
 </template>
+
+<style scoped>
+.door { @apply relative block overflow-hidden rounded-xl bg-[#0b0a0e] text-[#f5efe3]; }
+.door:focus-visible { outline: 3px solid rgb(var(--gt-teal)); outline-offset: 2px; }
+.label { @apply absolute inset-x-0 bottom-0 flex flex-col px-4 pb-3 pt-14; background: linear-gradient(transparent, rgb(8 7 10 / 0.92) 62%); }
+.name { @apply font-display text-[21px] font-semibold leading-tight; }
+.what { @apply text-[15px] leading-snug text-[#cfc6b6]; }
+.more { @apply grid min-h-11 place-items-center px-1 text-teal underline underline-offset-4; }
+</style>

@@ -6,11 +6,11 @@ import { HAN, learnedLetters, learnedWords, pieces, romanOf, seenIn, WORD_TIMES,
 import { canSay, speak } from '../speak'
 
 // Tu diccionario: las palabras que ya pasaron, las tablas de letras y todos los kanji del libro.
-const props = defineProps<{ course: Course; novel: Novel; read: NovelChapter[]; marks: Marks; letters: Set<string>; tab?: Tab }>()
+const props = defineProps<{ course: Course; novel: Novel; read: NovelChapter[]; marks: Marks; letters: Set<string> }>()
 const emit = defineEmits<{ (e: 'mark', word: string, known: boolean): void }>()
 type Tab = 'palabras' | 'hiragana' | 'katakana' | 'kanji'
 const TABS: Tab[] = ['palabras', 'hiragana', 'katakana', 'kanji']
-const tab = ref<Tab>(props.tab ?? 'palabras')
+const tab = ref<Tab>('palabras')
 const query = ref('')
 const sounds = computed(() => new Map(props.course.letters.flatMap((d) => d.items.map((x) => [x.t, x.r] as [string, string]))))
 const seen = computed(() => seenIn(props.novel, props.read))

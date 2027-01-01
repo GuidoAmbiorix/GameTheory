@@ -916,6 +916,241 @@
    ]
   },
   {
+   "title": "Katakana en pareja",
+   "items": [
+    {
+     "t": "キャ",
+     "r": "kya",
+     "hint": "キ con una ャ pequeña: un solo golpe"
+    },
+    {
+     "t": "キュ",
+     "r": "kyu",
+     "hint": "キ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "キョ",
+     "r": "kyo",
+     "hint": "キ con una ョ pequeña: un solo golpe"
+    },
+    {
+     "t": "シャ",
+     "r": "sha",
+     "hint": "シ con una ャ pequeña: un solo golpe"
+    },
+    {
+     "t": "シュ",
+     "r": "shu",
+     "hint": "シ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "ショ",
+     "r": "sho",
+     "hint": "シ con una ョ pequeña: un solo golpe"
+    },
+    {
+     "t": "チャ",
+     "r": "cha",
+     "hint": "チ con una ャ pequeña: un solo golpe"
+    },
+    {
+     "t": "チュ",
+     "r": "chu",
+     "hint": "チ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "チョ",
+     "r": "cho",
+     "hint": "チ con una ョ pequeña: un solo golpe"
+    },
+    {
+     "t": "ニャ",
+     "r": "nya",
+     "hint": "ニ con una ャ pequeña: un solo golpe"
+    },
+    {
+     "t": "ニュ",
+     "r": "nyu",
+     "hint": "ニ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "ニョ",
+     "r": "nyo",
+     "hint": "ニ con una ョ pequeña: un solo golpe"
+    },
+    {
+     "t": "ヒャ",
+     "r": "hya",
+     "hint": "ヒ con una ャ pequeña: un solo golpe"
+    },
+    {
+     "t": "ヒュ",
+     "r": "hyu",
+     "hint": "ヒ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "ヒョ",
+     "r": "hyo",
+     "hint": "ヒ con una ョ pequeña: un solo golpe"
+    },
+    {
+     "t": "ミャ",
+     "r": "mya",
+     "hint": "ミ con una ャ pequeña: un solo golpe"
+    },
+    {
+     "t": "ミュ",
+     "r": "myu",
+     "hint": "ミ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "ミョ",
+     "r": "myo",
+     "hint": "ミ con una ョ pequeña: un solo golpe"
+    },
+    {
+     "t": "リャ",
+     "r": "rya",
+     "hint": "リ con una ャ pequeña: un solo golpe"
+    },
+    {
+     "t": "リュ",
+     "r": "ryu",
+     "hint": "リ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "リョ",
+     "r": "ryo",
+     "hint": "リ con una ョ pequeña: un solo golpe"
+    },
+    {
+     "t": "ギャ",
+     "r": "gya",
+     "hint": "ギ con una ャ pequeña: un solo golpe"
+    },
+    {
+     "t": "ギュ",
+     "r": "gyu",
+     "hint": "ギ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "ギョ",
+     "r": "gyo",
+     "hint": "ギ con una ョ pequeña: un solo golpe"
+    },
+    {
+     "t": "ジャ",
+     "r": "ja",
+     "hint": "ジ con una ャ pequeña: un solo golpe"
+    },
+    {
+     "t": "ジュ",
+     "r": "ju",
+     "hint": "ジ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "ジョ",
+     "r": "jo",
+     "hint": "ジ con una ョ pequeña: un solo golpe"
+    },
+    {
+     "t": "ビャ",
+     "r": "bya",
+     "hint": "ビ con una ャ pequeña: un solo golpe"
+    },
+    {
+     "t": "ビュ",
+     "r": "byu",
+     "hint": "ビ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "ビョ",
+     "r": "byo",
+     "hint": "ビ con una ョ pequeña: un solo golpe"
+    },
+    {
+     "t": "ピャ",
+     "r": "pya",
+     "hint": "ピ con una ャ pequeña: un solo golpe"
+    },
+    {
+     "t": "ピュ",
+     "r": "pyu",
+     "hint": "ピ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "ピョ",
+     "r": "pyo",
+     "hint": "ピ con una ョ pequeña: un solo golpe"
+    },
+    {
+     "t": "シェ",
+     "r": "she",
+     "hint": "シ con una ェ pequeña: un solo golpe"
+    },
+    {
+     "t": "ジェ",
+     "r": "je",
+     "hint": "ジ con una ェ pequeña: un solo golpe"
+    },
+    {
+     "t": "フィ",
+     "r": "fi",
+     "hint": "フ con una ィ pequeña: un solo golpe"
+    },
+    {
+     "t": "フェ",
+     "r": "fe",
+     "hint": "フ con una ェ pequeña: un solo golpe"
+    },
+    {
+     "t": "フォ",
+     "r": "fo",
+     "hint": "フ con una ォ pequeña: un solo golpe"
+    },
+    {
+     "t": "ウィ",
+     "r": "wi",
+     "hint": "ウ con una ィ pequeña: un solo golpe"
+    },
+    {
+     "t": "ウェ",
+     "r": "we",
+     "hint": "ウ con una ェ pequeña: un solo golpe"
+    },
+    {
+     "t": "ウォ",
+     "r": "wo",
+     "hint": "ウ con una ォ pequeña: un solo golpe"
+    },
+    {
+     "t": "ディ",
+     "r": "di",
+     "hint": "デ con una ィ pequeña: un solo golpe"
+    },
+    {
+     "t": "デュ",
+     "r": "dyu",
+     "hint": "デ con una ュ pequeña: un solo golpe"
+    },
+    {
+     "t": "トゥ",
+     "r": "tu",
+     "hint": "ト con una ゥ pequeña: un solo golpe"
+    },
+    {
+     "t": "ドゥ",
+     "r": "du",
+     "hint": "ド con una ゥ pequeña: un solo golpe"
+    },
+    {
+     "t": "ヴ",
+     "r": "vu",
+     "hint": "Una ウ con marca: la «v» de otros idiomas"
+    }
+   ]
+  },
+  {
    "title": "Kanji de letreros",
    "items": [
     {

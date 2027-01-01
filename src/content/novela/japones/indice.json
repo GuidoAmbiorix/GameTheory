@@ -3,6 +3,7 @@
   {
    "n": 1,
    "title": "La puerta que solo abre si saludas",
+   "scene": "puerta",
    "world": "El templo del silencio",
    "chapters": [
     {
@@ -25,6 +26,7 @@
   {
    "n": 2,
    "title": "La maestra zorro",
+   "scene": "zorra",
    "world": "El templo del silencio",
    "chapters": [
     {
@@ -47,6 +49,7 @@
   {
    "n": 3,
    "title": "El espejo sin nombre",
+   "scene": "espejo",
    "world": "El templo del silencio",
    "chapters": [
     {
@@ -69,6 +72,7 @@
   {
    "n": 4,
    "title": "El viajero de otro mundo",
+   "scene": "viajero",
    "world": "El templo del silencio",
    "chapters": [
     {
@@ -91,6 +95,7 @@
   {
    "n": 5,
    "title": "La primera respiración",
+   "scene": "respiracion",
    "world": "El templo del silencio",
    "chapters": [
     {
@@ -113,6 +118,7 @@
   {
    "n": 6,
    "title": "El gato que repite todo",
+   "scene": "gato",
    "world": "El templo del silencio",
    "chapters": [
     {
@@ -135,6 +141,7 @@
   {
    "n": 7,
    "title": "¿Qué es esto?",
+   "scene": "cosas",
    "world": "El templo del silencio",
    "chapters": [
     {
@@ -157,6 +164,7 @@
   {
    "n": 8,
    "title": "Las diez velas",
+   "scene": "velas",
    "world": "El templo del silencio",
    "chapters": [
     {
@@ -179,6 +187,7 @@
   {
    "n": 9,
    "title": "La campana de medianoche",
+   "scene": "campana",
    "world": "El templo del silencio",
    "chapters": [
     {
@@ -201,6 +210,7 @@
   {
    "n": 10,
    "title": "Adiós al templo",
+   "scene": "adios",
    "world": "El templo del silencio",
    "chapters": [
     {
