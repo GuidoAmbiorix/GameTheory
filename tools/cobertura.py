@@ -10,7 +10,13 @@ level, top, only = int(sys.argv[1]), int(arg('--hasta', 999)), int(arg('--novela
 hira = lambda s: ''.join(chr(ord(c) - 0x60) if 'ァ' <= c <= 'ヶ' else c for c in s)
 tk = dictionary.Dictionary().tokenizer(); A, C = tokenizer.Tokenizer.SplitMode.A, tokenizer.Tokenizer.SplitMode.C
 count, chaps, text, kana, kcount, kchaps = collections.Counter(), collections.defaultdict(set), [], [], collections.Counter(), collections.defaultdict(set)
-read = {}
+read, lemmas, pairs, pchaps = {}, [], collections.Counter(), collections.defaultdict(set)
+HAN = re.compile(r'[一-鿿]')
+sound = {}
+def spoken(w):
+    if w not in sound: sound[w] = hira(''.join(m.reading_form() for m in tk.tokenize(w, C)))
+    return sound[w]
+chain = lambda x: [m.normalized_form() for m in tk.tokenize(x, A) if m.part_of_speech()[0] not in ('補助記号', '空白')]
 for f in glob.glob(BASE + 'palabras-*.txt'):
     for l in open(f, encoding='utf8'):
         c = [x.strip() for x in l.split('|')]
@@ -26,6 +32,9 @@ for f in sorted(glob.glob(BASE + '[0-9]*.txt')):
         text.append((jp.replace(' ', ''), (n, ch)))
         kana.append((hira(''.join(read.get(re.sub(r'\W', '', w), w) for w in jp.split())), (n, ch)))
         seen = set()
+        lemmas.append((chain(jp.replace(' ', '')), (n, ch), jp.replace(' ', '')))
+        for m in tk.tokenize(jp.replace(' ', ''), C):
+            for k in set(HAN.findall(m.dictionary_form())): pairs[k, spoken(m.dictionary_form())] += 1; pchaps[k, spoken(m.dictionary_form())].add((n, ch))
         for mode in (A, C):
             for m in tk.tokenize(jp.replace(' ', ''), mode):
                 for form in {m.dictionary_form(), m.normalized_form(), m.surface()}: seen.add((form, m.begin()))
@@ -37,11 +46,19 @@ for f in sorted(glob.glob(BASE + '[0-9]*.txt')):
         for c in re.findall(r'[一-鿿]', jp): kcount[c] += 1; kchaps[c].add((n, ch))
 def hits(e, r):
     best = (0, 0)
+    found = lambda T: (len(T), len(set(T)))
+    # Grafías antiguas (落る): mismo sonido y algún kanji en común.
+    for k in set(HAN.findall(e)): best = max(best, (pairs[k, hira(r)], len(pchaps[k, hira(r)])))
+    if re.search('.[~～〜].', e):
+        bits = [b for b in re.split('[~～〜]', e) if b]; best = max(best, found([c for _, c, t in lemmas if all(b in t or b.replace('ても', 'でも') in t for b in bits)]))
+    for x in re.split(r'[;；、/]', e + ';' + r):
+        want = chain(x.strip(' ~～〜'))
+        if len(want) > 1: best = max(best, found([c for L, c, _ in lemmas for i in range(len(L) - len(want) + 1) if L[i:i + len(want)] == want]))
     for x in {v.strip(' ~～〜') for v in re.split(r'[;；,、/／・()（）]', e + ';' + r)}:
         x = re.sub(r'する$', '', x) if len(x) > 3 else x
         if not x: continue
         best = max(best, (count[x], len(chaps[x])), (count[hira(x)], len(chaps[hira(x)])))
-        if len(x) > 2:
+        if len(x) > 2 or re.match('[~～〜]', e) and HAN.search(x):
             for T, y in ((text, x), (kana, hira(x))):
                 h = [c for t, c in T if y in t]; best = max(best, (len(h), len(set(h))))
     return best
