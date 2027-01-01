@@ -12,3 +12,9 @@ Kagami: VOICEVOX:四国めたん
 Leo y otros personajes: VOICEVOX:玄野武宏
 Vecinos, narración y letreros: VOICEVOX:東北ずん子, VOICEVOX:東北きりたん, VOICEVOX:東北イタコ, VOICEVOX:中部つるぎ, VOICEVOX:あんこもん
 Reglas de todas ellas menos 玄野武宏: https://zunko.jp/con_ongen_kiyaku.html
+
+Si copias o reutilizas estos audios
+Estas son condiciones de quienes hicieron las voces y pasan a ti con los archivos:
+- Mantén el crédito «VOICEVOX:» con el nombre de cada voz e indica que el audio se sintetizó con VOICEVOX.
+- No vendas los audios ni los uses para entrenar modelos.
+- Cumple las reglas de cada voz. Las de 玄野武宏 (CV: ガロ) son de VirVox Project: https://virvoxproject.wixsite.com/official/voicevoxの利用規約

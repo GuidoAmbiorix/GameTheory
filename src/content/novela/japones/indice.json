@@ -229,6 +229,336 @@
      "novel": 10
     }
    ]
+  },
+  {
+   "n": 11,
+   "title": "El mercado de los espíritus",
+   "scene": "11",
+   "world": "El pueblo de las linternas",
+   "chapters": [
+    {
+     "id": "novela-11-1",
+     "title": "La pregunta que falta",
+     "novel": 11
+    },
+    {
+     "id": "novela-11-2",
+     "title": "La balanza de Ume",
+     "novel": 11
+    },
+    {
+     "id": "novela-11-3",
+     "title": "El pepino no se vende",
+     "novel": 11
+    },
+    {
+     "id": "novela-11-4",
+     "title": "Se vende gato",
+     "novel": 11
+    },
+    {
+     "id": "novela-11-5",
+     "title": "La deuda",
+     "novel": 11
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "La sopa que quita el miedo",
+   "scene": "12",
+   "world": "El pueblo de las linternas",
+   "chapters": [
+    {
+     "id": "novela-12-1",
+     "title": "Menú para tristes",
+     "novel": 12
+    },
+    {
+     "id": "novela-12-2",
+     "title": "La olla gris",
+     "novel": 12
+    },
+    {
+     "id": "novela-12-3",
+     "title": "Un hambre rara",
+     "novel": 12
+    },
+    {
+     "id": "novela-12-4",
+     "title": "Lo que guarda una tapa",
+     "novel": 12
+    },
+    {
+     "id": "novela-12-5",
+     "title": "El ingrediente",
+     "novel": 12
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "La tetera gruñona",
+   "scene": "13",
+   "world": "El pueblo de las linternas",
+   "chapters": [
+    {
+     "id": "novela-13-1",
+     "title": "El pueblo sin ganas",
+     "novel": 13
+    },
+    {
+     "id": "novela-13-2",
+     "title": "Lo que dice Chagama",
+     "novel": 13
+    },
+    {
+     "id": "novela-13-3",
+     "title": "El gato que no quería su caja",
+     "novel": 13
+    },
+    {
+     "id": "novela-13-4",
+     "title": "Dos tazas",
+     "novel": 13
+    },
+    {
+     "id": "novela-13-5",
+     "title": "Querer demasiado",
+     "novel": 13
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "La casa de las mil puertas",
+   "scene": "14",
+   "world": "El pueblo de las linternas",
+   "chapters": [
+    {
+     "id": "novela-14-1",
+     "title": "Una urgencia",
+     "novel": 14
+    },
+    {
+     "id": "novela-14-2",
+     "title": "¿Ya?",
+     "novel": 14
+    },
+    {
+     "id": "novela-14-3",
+     "title": "Arriba, abajo",
+     "novel": 14
+    },
+    {
+     "id": "novela-14-4",
+     "title": "La puerta que huele a café",
+     "novel": 14
+    },
+    {
+     "id": "novela-14-5",
+     "title": "Entrada, entrada, entrada",
+     "novel": 14
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "La familia de los tanuki",
+   "scene": "15",
+   "world": "El pueblo de las linternas",
+   "chapters": [
+    {
+     "id": "novela-15-1",
+     "title": "Los bigotes de la mañana",
+     "novel": 15
+    },
+    {
+     "id": "novela-15-2",
+     "title": "Tres madres en el vapor",
+     "novel": 15
+    },
+    {
+     "id": "novela-15-3",
+     "title": "El escalón de en medio",
+     "novel": 15
+    },
+    {
+     "id": "novela-15-4",
+     "title": "Se busca una abuela muy guapa",
+     "novel": 15
+    },
+    {
+     "id": "novela-15-5",
+     "title": "La cuenta de los cuencos",
+     "novel": 15
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "El pintor de colores perdidos",
+   "scene": "16",
+   "world": "El pueblo de las linternas",
+   "chapters": [
+    {
+     "id": "novela-16-1",
+     "title": "Una mañana sin terminar",
+     "novel": 16
+    },
+    {
+     "id": "novela-16-2",
+     "title": "Un gato de ningún color",
+     "novel": 16
+    },
+    {
+     "id": "novela-16-3",
+     "title": "El zapato que no quería enseñar",
+     "novel": 16
+    },
+    {
+     "id": "novela-16-4",
+     "title": "La flor de las manos cerradas",
+     "novel": 16
+    },
+    {
+     "id": "novela-16-5",
+     "title": "La niña de espaldas",
+     "novel": 16
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "El niño que no dormía",
+   "scene": "17",
+   "world": "El pueblo de las linternas",
+   "chapters": [
+    {
+     "id": "novela-17-1",
+     "title": "Desayuno con luna",
+     "novel": 17
+    },
+    {
+     "id": "novela-17-2",
+     "title": "La colección de Nemu",
+     "novel": 17
+    },
+    {
+     "id": "novela-17-3",
+     "title": "De seis a seis",
+     "novel": 17
+    },
+    {
+     "id": "novela-17-4",
+     "title": "El turno de noche",
+     "novel": 17
+    },
+    {
+     "id": "novela-17-5",
+     "title": "Las seis y media",
+     "novel": 17
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "La lluvia que pide permiso",
+   "scene": "18",
+   "world": "El pueblo de las linternas",
+   "chapters": [
+    {
+     "id": "novela-18-1",
+     "title": "Toc, toc, toc",
+     "novel": 18
+    },
+    {
+     "id": "novela-18-2",
+     "title": "El paraguas enamorado",
+     "novel": 18
+    },
+    {
+     "id": "novela-18-3",
+     "title": "La casa de las cuatro chimeneas",
+     "novel": 18
+    },
+    {
+     "id": "novela-18-4",
+     "title": "El día que llovió y nevó",
+     "novel": 18
+    },
+    {
+     "id": "novela-18-5",
+     "title": "Pase usted",
+     "novel": 18
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "El calendario roto",
+   "scene": "19",
+   "world": "El pueblo de las linternas",
+   "chapters": [
+    {
+     "id": "novela-19-1",
+     "title": "Tres días a la vez",
+     "novel": 19
+    },
+    {
+     "id": "novela-19-2",
+     "title": "Nadie vio nada",
+     "novel": 19
+    },
+    {
+     "id": "novela-19-3",
+     "title": "El día que no tenía nada",
+     "novel": 19
+    },
+    {
+     "id": "novela-19-4",
+     "title": "El pueblo que se quedó sin mañana",
+     "novel": 19
+    },
+    {
+     "id": "novela-19-5",
+     "title": "La fecha",
+     "novel": 19
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "La fiesta de las linternas",
+   "scene": "20",
+   "world": "El pueblo de las linternas",
+   "chapters": [
+    {
+     "id": "novela-20-1",
+     "title": "Media canción",
+     "novel": 20
+    },
+    {
+     "id": "novela-20-2",
+     "title": "Dos manzanas",
+     "novel": 20
+    },
+    {
+     "id": "novela-20-3",
+     "title": "Las palabras se caen",
+     "novel": 20
+    },
+    {
+     "id": "novela-20-4",
+     "title": "Shizuka",
+     "novel": 20
+    },
+    {
+     "id": "novela-20-5",
+     "title": "El tren de las nubes",
+     "novel": 20
+    }
+   ]
   }
  ],
  "kanji": [
@@ -251,6 +581,471 @@
    "t": "人",
    "es": "persona",
    "novel": 8
+  },
+  {
+   "t": "円",
+   "es": "yen; redondo",
+   "novel": 11
+  },
+  {
+   "t": "百",
+   "es": "cien",
+   "novel": 11
+  },
+  {
+   "t": "千",
+   "es": "mil",
+   "novel": 11
+  },
+  {
+   "t": "万",
+   "es": "diez mil",
+   "novel": 11
+  },
+  {
+   "t": "四",
+   "es": "cuatro",
+   "novel": 11
+  },
+  {
+   "t": "五",
+   "es": "cinco",
+   "novel": 11
+  },
+  {
+   "t": "六",
+   "es": "seis",
+   "novel": 11
+  },
+  {
+   "t": "七",
+   "es": "siete",
+   "novel": 11
+  },
+  {
+   "t": "八",
+   "es": "ocho",
+   "novel": 11
+  },
+  {
+   "t": "九",
+   "es": "nueve",
+   "novel": 11
+  },
+  {
+   "t": "十",
+   "es": "diez",
+   "novel": 11
+  },
+  {
+   "t": "買",
+   "es": "comprar",
+   "novel": 11
+  },
+  {
+   "t": "店",
+   "es": "tienda",
+   "novel": 11
+  },
+  {
+   "t": "食",
+   "es": "comer",
+   "novel": 12
+  },
+  {
+   "t": "飲",
+   "es": "beber",
+   "novel": 12
+  },
+  {
+   "t": "水",
+   "es": "agua",
+   "novel": 12
+  },
+  {
+   "t": "火",
+   "es": "fuego",
+   "novel": 12
+  },
+  {
+   "t": "肉",
+   "es": "carne",
+   "novel": 12
+  },
+  {
+   "t": "魚",
+   "es": "pez, pescado",
+   "novel": 12
+  },
+  {
+   "t": "何",
+   "es": "qué",
+   "novel": 12
+  },
+  {
+   "t": "茶",
+   "es": "té",
+   "novel": 12
+  },
+  {
+   "t": "今",
+   "es": "ahora",
+   "novel": 13
+  },
+  {
+   "t": "大",
+   "es": "grande",
+   "novel": 13
+  },
+  {
+   "t": "小",
+   "es": "pequeño",
+   "novel": 13
+  },
+  {
+   "t": "手",
+   "es": "mano",
+   "novel": 13
+  },
+  {
+   "t": "口",
+   "es": "boca",
+   "novel": 13
+  },
+  {
+   "t": "好",
+   "es": "gustar",
+   "novel": 13
+  },
+  {
+   "t": "上",
+   "es": "arriba",
+   "novel": 14
+  },
+  {
+   "t": "下",
+   "es": "abajo",
+   "novel": 14
+  },
+  {
+   "t": "中",
+   "es": "dentro",
+   "novel": 14
+  },
+  {
+   "t": "前",
+   "es": "delante",
+   "novel": 14
+  },
+  {
+   "t": "後",
+   "es": "detrás",
+   "novel": 14
+  },
+  {
+   "t": "右",
+   "es": "derecha",
+   "novel": 14
+  },
+  {
+   "t": "左",
+   "es": "izquierda",
+   "novel": 14
+  },
+  {
+   "t": "外",
+   "es": "fuera",
+   "novel": 14
+  },
+  {
+   "t": "入",
+   "es": "entrar",
+   "novel": 14
+  },
+  {
+   "t": "出",
+   "es": "salir",
+   "novel": 14
+  },
+  {
+   "t": "母",
+   "es": "madre",
+   "novel": 15
+  },
+  {
+   "t": "父",
+   "es": "padre",
+   "novel": 15
+  },
+  {
+   "t": "兄",
+   "es": "hermano mayor",
+   "novel": 15
+  },
+  {
+   "t": "弟",
+   "es": "hermano pequeño",
+   "novel": 15
+  },
+  {
+   "t": "姉",
+   "es": "hermana mayor",
+   "novel": 15
+  },
+  {
+   "t": "妹",
+   "es": "hermana pequeña",
+   "novel": 15
+  },
+  {
+   "t": "子",
+   "es": "niño",
+   "novel": 15
+  },
+  {
+   "t": "女",
+   "es": "mujer",
+   "novel": 15
+  },
+  {
+   "t": "目",
+   "es": "ojo",
+   "novel": 15
+  },
+  {
+   "t": "赤",
+   "es": "rojo",
+   "novel": 16
+  },
+  {
+   "t": "青",
+   "es": "azul",
+   "novel": 16
+  },
+  {
+   "t": "白",
+   "es": "blanco",
+   "novel": 16
+  },
+  {
+   "t": "黒",
+   "es": "negro",
+   "novel": 16
+  },
+  {
+   "t": "色",
+   "es": "color",
+   "novel": 16
+  },
+  {
+   "t": "長",
+   "es": "largo",
+   "novel": 16
+  },
+  {
+   "t": "花",
+   "es": "flor",
+   "novel": 16
+  },
+  {
+   "t": "空",
+   "es": "cielo",
+   "novel": 16
+  },
+  {
+   "t": "朝",
+   "es": "mañana",
+   "novel": 17
+  },
+  {
+   "t": "昼",
+   "es": "mediodía",
+   "novel": 17
+  },
+  {
+   "t": "夜",
+   "es": "noche",
+   "novel": 17
+  },
+  {
+   "t": "時",
+   "es": "hora",
+   "novel": 17
+  },
+  {
+   "t": "半",
+   "es": "mitad",
+   "novel": 17
+  },
+  {
+   "t": "起",
+   "es": "levantarse",
+   "novel": 17
+  },
+  {
+   "t": "寝",
+   "es": "dormir",
+   "novel": 17
+  },
+  {
+   "t": "行",
+   "es": "ir",
+   "novel": 17
+  },
+  {
+   "t": "帰",
+   "es": "volver",
+   "novel": 17
+  },
+  {
+   "t": "見",
+   "es": "ver",
+   "novel": 17
+  },
+  {
+   "t": "毎",
+   "es": "cada",
+   "novel": 17
+  },
+  {
+   "t": "天",
+   "es": "cielo",
+   "novel": 18
+  },
+  {
+   "t": "気",
+   "es": "ánimo, aire",
+   "novel": 18
+  },
+  {
+   "t": "雨",
+   "es": "lluvia",
+   "novel": 18
+  },
+  {
+   "t": "雪",
+   "es": "nieve",
+   "novel": 18
+  },
+  {
+   "t": "風",
+   "es": "viento",
+   "novel": 18
+  },
+  {
+   "t": "春",
+   "es": "primavera",
+   "novel": 18
+  },
+  {
+   "t": "夏",
+   "es": "verano",
+   "novel": 18
+  },
+  {
+   "t": "秋",
+   "es": "otoño",
+   "novel": 18
+  },
+  {
+   "t": "冬",
+   "es": "invierno",
+   "novel": 18
+  },
+  {
+   "t": "山",
+   "es": "montaña",
+   "novel": 18
+  },
+  {
+   "t": "川",
+   "es": "río",
+   "novel": 18
+  },
+  {
+   "t": "日",
+   "es": "sol, día",
+   "novel": 19
+  },
+  {
+   "t": "月",
+   "es": "luna, mes",
+   "novel": 19
+  },
+  {
+   "t": "木",
+   "es": "árbol",
+   "novel": 19
+  },
+  {
+   "t": "金",
+   "es": "oro, dinero",
+   "novel": 19
+  },
+  {
+   "t": "土",
+   "es": "tierra",
+   "novel": 19
+  },
+  {
+   "t": "曜",
+   "es": "día de la semana",
+   "novel": 19
+  },
+  {
+   "t": "週",
+   "es": "semana",
+   "novel": 19
+  },
+  {
+   "t": "先",
+   "es": "antes, anterior",
+   "novel": 19
+  },
+  {
+   "t": "来",
+   "es": "venir",
+   "novel": 19
+  },
+  {
+   "t": "歌",
+   "es": "canción",
+   "novel": 20
+  },
+  {
+   "t": "音",
+   "es": "sonido",
+   "novel": 20
+  },
+  {
+   "t": "友",
+   "es": "amigo",
+   "novel": 20
+  },
+  {
+   "t": "聞",
+   "es": "oír, escuchar",
+   "novel": 20
+  },
+  {
+   "t": "言",
+   "es": "decir",
+   "novel": 20
+  },
+  {
+   "t": "名",
+   "es": "nombre",
+   "novel": 20
+  },
+  {
+   "t": "楽",
+   "es": "alegre, música",
+   "novel": 20
+  },
+  {
+   "t": "話",
+   "es": "hablar",
+   "novel": 20
   }
  ]
 }

@@ -65,15 +65,15 @@ describe('con la base de datos', () => {
     await Promise.all(db.tables.map((t) => t.clear()))
     await loadCourses()
   })
-  const plan = async () => makePlan({ kind: 'idioma', ref: 'japones', name: 'Japonés', start: today, end: trip, time: '07:00', minutes: 45, weekdays: [1, 2, 3, 4, 5], levels: (await levelLoads('idioma', 'japones')).slice(0, 10), occasion: 'Viaje a Japón' }, at)
+  const plan = async () => makePlan({ kind: 'idioma', ref: 'japones', name: 'Japonés', start: today, end: trip, time: '07:00', minutes: 45, weekdays: [1, 2, 3, 4, 5], levels: (await levelLoads('idioma', 'japones')).slice(0, 11), occasion: 'Viaje a Japón' }, at)
 
   it('el plan del viaje cabe a 45 minutos de lunes a viernes, con una meta por parte', async () => {
     const p = await plan()
     await savePlan(p.event, p.goals)
     const states = await goalStates(new Date(2026, 11, 26, 9))
-    expect(states).toHaveLength(10)
+    expect(states).toHaveLength(11)
     expect(states.at(-1)!.goal).toMatchObject({ title: 'Viaje a Japón', day: trip })
-    expect(states.slice(0, 9).every((s) => s.pace?.ok)).toBe(true)
+    expect(states.slice(0, 10).every((s) => s.pace?.ok)).toBe(true)
   })
   it('terminar clases baja lo que falta, y rehacer el plan no duplica', async () => {
     const before = (await levelLoads('idioma', 'japones'))[0].minutes
@@ -86,7 +86,7 @@ describe('con la base de datos', () => {
     const again = await plan()
     await savePlan(again.event, again.goals)
     expect(await db.events.count()).toBe(1)
-    expect(await db.goals.count()).toBe(9)
+    expect(await db.goals.count()).toBe(10)
   })
   it('guarda lo que viene de un formulario, con listas reactivas', async () => {
     await saveEvents([reactive(block({ skip: ['2026-12-29'] }))])
