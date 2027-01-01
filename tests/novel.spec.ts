@@ -2,13 +2,14 @@ import { readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import japones from '@/content/idiomas/japones.json'
 import indice from '@/content/novela/japones/indice.json'
+import lemas from '@/content/novela/japones/lemas.json'
 import { indexOf } from '../tools/novela'
 import type { Course } from '@/modules/languages/course'
 import { chaptersOf, furigana, grade, helpAlong, learnedWords, LEVELS, NO_MARKS, parseNovel, pending, romanOf, seenIn, validateNovel, type Novel } from '@/modules/languages/novel'
 
 const dir = 'docs/novela/japones'
 const open = (re: RegExp) => readdirSync(dir).filter((f) => re.test(f)).sort((a, b) => Number(a.match(/\d+/)![0]) - Number(b.match(/\d+/)![0])).map((f) => readFileSync(`${dir}/${f}`, 'utf8'))
-const novel: Novel = parseNovel(open(/^\d+\.txt$/), open(/^palabras-/))
+const novel: Novel = parseNovel(open(/^\d+\.txt$/), open(/^palabras-/), lemas)
 const course = japones as unknown as Course
 const sounds = new Map(course.letters.flatMap((d) => d.items.map((x) => [x.t, x.r] as [string, string])))
 const all = chaptersOf(novel)
@@ -42,6 +43,10 @@ describe('novela', () => {
     expect(g(1, 0, 0).passed).toBe(false)
     expect(grade(b, new Map(), LEVELS[2]).done).toBe(false)
     expect(() => parseNovel(['@ m1 | x\n# 1 | a | b\n## c\n? はい | Sí | はい / ほし / ゆき'], [])).toThrow()
+  })
+  it('las formas de un verbo cuentan juntas', () => {
+    const s = { words: new Map([['食べました', { times: 2, chapters: 2, last: 'b' }], ['食べて', { times: 1, chapters: 1, last: 'b' }]]), bases: new Map([['食べる', { times: 8, chapters: 3, last: 'b' }]]), letters: new Map(), of: { 食べました: '食べる', 食べて: '食べる' } }
+    expect([...learnedWords(s, NO_MARKS)]).toEqual(['食べました'])
   })
   it('lo que marcas a mano manda', () => {
     const s = seenIn(novel, all)

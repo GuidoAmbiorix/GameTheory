@@ -35,6 +35,8 @@ export interface NovelBook {
 export interface Novel {
   books: NovelBook[]
   words: Map<string, Phrase>
+  /** Verbos y adjetivos conjugados con su forma de diccionario: tools/lemas.py */
+  bases: Record<string, string>
 }
 /** Lo justo para la portada del curso, sin bajar los textos. */
 export interface NovelIndex {
@@ -69,7 +71,7 @@ export function grade(blocks: Block[], answers: Map<number, number>, level: { pa
 
 const cells = (s: string) => s.split('|').map((x) => x.trim())
 export const rowsOf = (s: string) => s.split(/\r?\n/).filter((l) => l.trim()).map(cells)
-export function parseNovel(files: string[], words: string[]): Novel {
+export function parseNovel(files: string[], words: string[], bases: Record<string, string> = {}): Novel {
   const books: NovelBook[] = []
   for (const text of files) {
     let world = ''
@@ -108,6 +110,7 @@ export function parseNovel(files: string[], words: string[]): Novel {
     })
   }
   return {
+    bases,
     books: books.sort((a, b) => a.n - b.n),
     // Si una palabra vuelve a explicarse, manda la primera explicación.
     words: new Map(words.flatMap(rowsOf).reverse().map(([t, r, es]) => [t, { t, r, es }])),
@@ -136,9 +139,13 @@ const add = (m: Tally, k: string, ch: string) => {
 }
 export const WORD_TIMES = 5
 export const LETTER_TIMES = 12
+/** Lecturas entre todas las formas de un verbo para dar por sabida una que ya viste un par de veces. */
+export const BASE_TIMES = 8
 export interface Seen {
   words: Tally
+  bases: Tally
   letters: Tally
+  of: Record<string, string>
 }
 /** Lo que aprendiste leyendo. Lo que marcas a mano en el diccionario manda. */
 export interface Marks {
@@ -150,16 +157,17 @@ export const NO_MARKS: Marks = { sure: [], unsure: [] }
 const count = (s: Seen, n: Novel, b: Block, ch: string) => {
   for (const w of wordsIn(b)) {
     add(s.words, w, ch)
+    if (n.bases[w]) add(s.bases, n.bases[w], ch)
     for (const u of units(HAN.test(w) ? (n.words.get(w)?.r ?? '') : w)) add(s.letters, u, ch)
   }
 }
 export function seenIn(n: Novel, chapters: NovelChapter[]): Seen {
-  const s: Seen = { words: new Map(), letters: new Map() }
+  const s: Seen = { words: new Map(), bases: new Map(), letters: new Map(), of: n.bases }
   for (const c of chapters) for (const b of c.blocks) count(s, n, b, c.id)
   return s
 }
 const enough = (x: { times: number; chapters: number } | undefined, times: number) => !!x && x.times >= times && x.chapters > 1
-export const learnedWords = (s: Seen, m: Marks) => new Set([...[...s.words.keys()].filter((w) => enough(s.words.get(w), WORD_TIMES) && !m.unsure.includes(w)), ...m.sure])
+export const learnedWords = (s: Seen, m: Marks) => new Set([...[...s.words.keys()].filter((w) => (enough(s.words.get(w), WORD_TIMES) || (s.words.get(w)!.times > 1 && enough(s.bases.get(s.of[w]), BASE_TIMES))) && !m.unsure.includes(w)), ...m.sure])
 export const learnedLetters = (s: Seen, before: Iterable<string> = []) => new Set([...before, ...[...s.letters.keys()].filter((l) => enough(s.letters.get(l), LETTER_TIMES))])
 
 export interface Help {

@@ -6,7 +6,7 @@ import { chaptersOf, HAN, isName, learnedWords, NO_MARKS, parseNovel, rowsOf, se
 const list = (course: string, re: RegExp) => readdirSync(`docs/novela/${course}`).filter((f) => re.test(f)).map((f) => ({ n: Number(f.match(/\d+/)![0]), text: readFileSync(`docs/novela/${course}/${f}`, 'utf8') })).sort((a, b) => a.n - b.n)
 /** Al mirar una sola novela, las que otros tienen a medias no estorban. */
 const fits = (text: string) => { try { return !!parseNovel([text], []) } catch { return false } }
-const open = (course: string, only = 0) => parseNovel(list(course, /^\d+\.txt$/).filter((f) => !only || f.n === only || fits(f.text)).map((f) => f.text), list(course, /^palabras-/).map((f) => f.text))
+const open = (course: string, only = 0) => parseNovel(list(course, /^\d+\.txt$/).filter((f) => !only || f.n === only || fits(f.text)).map((f) => f.text), list(course, /^palabras-/).map((f) => f.text), JSON.parse(readFileSync(`src/content/novela/${course}/lemas.json`, 'utf8')))
 export function indexOf(course: string, only = 0): NovelIndex {
   const seen = new Set<string>()
   return {

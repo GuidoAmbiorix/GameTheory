@@ -6,6 +6,7 @@ import { setClips } from './speak'
 
 const texts = import.meta.glob<string>('/docs/novela/*/*.txt', { query: '?raw', import: 'default' })
 const indexes = import.meta.glob<NovelIndex>('/src/content/novela/*/indice.json', { import: 'default' })
+const bases = import.meta.glob<Record<string, string>>('/src/content/novela/*/lemas.json', { import: 'default' })
 const voices = import.meta.glob<Record<string, string>>('/src/content/novela/*/voz.json', { import: 'default' })
 export const loadIndex = async (course: string): Promise<NovelIndex | undefined> => indexes[`/src/content/novela/${course}/indice.json`]?.()
 
@@ -13,8 +14,8 @@ export const loadIndex = async (course: string): Promise<NovelIndex | undefined>
 export async function loadNovel(course: string, books: number[]): Promise<Novel> {
   const file = (name: string, n: number) => texts[`/docs/novela/${course}/${name}${String(n).padStart(2, '0')}.txt`]
   const upTo = Array.from({ length: Math.max(0, ...books) }, (_, i) => i + 1)
-  const [files, words] = await Promise.all([Promise.all([...new Set(books)].map((n) => file('', n)?.() ?? '')), Promise.all(upTo.map((n) => file('palabras-', n)?.() ?? ''))])
-  return parseNovel(files, words)
+  const [files, words, forms] = await Promise.all([Promise.all([...new Set(books)].map((n) => file('', n)?.() ?? '')), Promise.all(upTo.map((n) => file('palabras-', n)?.() ?? '')), bases[`/src/content/novela/${course}/lemas.json`]?.()])
+  return parseNovel(files, words, forms)
 }
 /** Voces grabadas de los personajes: se cargan al abrir la novela o el diccionario. */
 export async function loadVoices(course: string) {
