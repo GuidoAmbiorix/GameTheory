@@ -26,6 +26,7 @@ const router = createRouter({
     },
     { path: '/admin', name: 'admin', component: () => import('@/modules/members/views/AdminView.vue'), meta: { title: 'Administrar la mesa', open: true } },
     { path: '/idiomas/:id/manhwa/:chapter', name: 'comic', component: () => import('@/modules/languages/views/ComicView.vue'), meta: { title: 'Manhwa' } },
+    { path: '/idiomas/:id/novela/:chapter', name: 'novel', component: () => import('@/modules/languages/views/NovelView.vue'), meta: { title: 'Novela' } },
     { path: '/a-oscuras/:slug/:chapter', name: 'dark', component: () => import('@/modules/immersion/DarkView.vue'), meta: { title: 'A oscuras' } },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],

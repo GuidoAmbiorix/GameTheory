@@ -1,0 +1,178 @@
+import { rubies, units } from './comic'
+import type { Course, Phrase } from './course'
+
+// Novela ligera para aprender a leer (docs/novela/<idioma>). Cada palabra japonesa va separada por un espacio y está en palabras.txt.
+// @ id | mundo     # número | novela | escena     ## capítulo     *** cambio de escena     Lo demás es narración; {palabra} va en japonés.
+// > quién | texto | español     ! texto | español | qué pasa al decirlo (el hechizo)     ~ pausa de respiración
+// palabras.txt: palabra | lectura en kana si lleva kanji, o pronunciación si no suena como se escribe | significado
+
+export type Block =
+  | { kind: 'text'; parts: { t: string; jp: boolean }[] }
+  | { kind: 'line' | 'spell'; who: string; t: string; es: string; then?: string }
+  | { kind: 'breath'; t: string }
+  | { kind: 'cut' }
+export interface NovelChapter {
+  id: string
+  title: string
+  novel: number
+  n: number
+  blocks: Block[]
+}
+export interface NovelBook {
+  n: number
+  title: string
+  scene: string
+  world: string
+  chapters: NovelChapter[]
+}
+export interface Novel {
+  books: NovelBook[]
+  words: Map<string, Phrase>
+  kanji: { t: string; es: string }[]
+}
+
+const cells = (s: string) => s.split('|').map((x) => x.trim())
+export function parseNovel(files: string[], words: string, kanji: string): Novel {
+  const books: NovelBook[] = []
+  for (const text of files) {
+    let world = ''
+    text.split(/\r?\n/).forEach((line, i) => {
+      if (!line.trim()) return
+      const book = books[books.length - 1]
+      const ch = book?.chapters[book.chapters.length - 1]
+      const c = cells(line.replace(/^(##|[@#>!~]) /, ''))
+      const bad = () => new Error(`Novela, línea ${i + 1} sin formato: ${line}`)
+      if (line.startsWith('@ ')) world = c[1]
+      else if (line.startsWith('# ')) {
+        if (c.length !== 3) throw bad()
+        books.push({ n: Number(c[0]), title: c[1], scene: c[2], world, chapters: [] })
+      } else if (line.startsWith('## ')) {
+        const n = book.chapters.length + 1
+        book.chapters.push({ id: `novela-${book.n}-${n}`, title: c[0], novel: book.n, n, blocks: [] })
+      } else if (!ch) throw bad()
+      else if (line.startsWith('> ') || line.startsWith('! ')) {
+        if (c.length !== 3) throw bad()
+        ch.blocks.push(line[0] === '>' ? { kind: 'line', who: c[0], t: c[1], es: c[2] } : { kind: 'spell', who: 'Nagi', t: c[0], es: c[1], then: c[2] })
+      } else if (line.startsWith('~ ')) ch.blocks.push({ kind: 'breath', t: line.slice(2) })
+      else if (line.trim() === '***') ch.blocks.push({ kind: 'cut' })
+      else ch.blocks.push({ kind: 'text', parts: line.split(/[{}]/).map((t, j) => ({ t, jp: j % 2 === 1 })).filter((p) => p.t) })
+    })
+  }
+  const rows = (s: string) => s.split(/\r?\n/).filter((l) => l.trim()).map(cells)
+  return {
+    books: books.sort((a, b) => a.n - b.n),
+    words: new Map(rows(words).map(([t, r, es]) => [t, { t, r, es }])),
+    kanji: rows(kanji).map(([t, es]) => ({ t, es })),
+  }
+}
+export const chaptersOf = (n: Novel) => n.books.flatMap((b) => b.chapters)
+
+/** Parte un texto en palabras con los signos que las rodean. */
+export const pieces = (text: string) =>
+  text.trim().split(/\s+/).map((x) => {
+    const m = x.match(/^([^\p{L}]*)(.*?)([^\p{L}]*)$/u)!
+    return { before: m[1], word: m[2], after: m[3] }
+  })
+const wordsIn = (b: Block): string[] => {
+  const texts = b.kind === 'text' ? b.parts.filter((p) => p.jp).map((p) => p.t) : b.kind === 'line' || b.kind === 'spell' ? [b.t] : []
+  return texts.flatMap(pieces).map((p) => p.word).filter(Boolean)
+}
+export const HAN = /\p{Script=Han}/u
+export const isName = (w?: Phrase) => !!w?.es.includes('(nombre')
+
+/** Cuántas veces has leído algo y en cuántos capítulos. */
+type Tally = Map<string, { times: number; chapters: number; last: string }>
+const add = (m: Tally, k: string, ch: string) => {
+  const x = m.get(k)
+  m.set(k, x ? { times: x.times + 1, chapters: x.chapters + (x.last === ch ? 0 : 1), last: ch } : { times: 1, chapters: 1, last: ch })
+}
+export const WORD_TIMES = 5
+export const LETTER_TIMES = 12
+export interface Seen {
+  words: Tally
+  letters: Tally
+}
+/** Lo que aprendiste leyendo. Lo que marcas a mano en el diccionario manda. */
+export interface Marks {
+  sure: string[]
+  unsure: string[]
+}
+export const NO_MARKS: Marks = { sure: [], unsure: [] }
+
+const count = (s: Seen, n: Novel, b: Block, ch: string) => {
+  for (const w of wordsIn(b)) {
+    add(s.words, w, ch)
+    for (const u of units(HAN.test(w) ? (n.words.get(w)?.r ?? '') : w)) add(s.letters, u, ch)
+  }
+}
+export function seenIn(n: Novel, chapters: NovelChapter[]): Seen {
+  const s: Seen = { words: new Map(), letters: new Map() }
+  for (const c of chapters) for (const b of c.blocks) count(s, n, b, c.id)
+  return s
+}
+const enough = (x: { times: number; chapters: number } | undefined, times: number) => !!x && x.times >= times && x.chapters > 1
+export const learnedWords = (s: Seen, m: Marks) => new Set([...[...s.words.keys()].filter((w) => enough(s.words.get(w), WORD_TIMES) && !m.unsure.includes(w)), ...m.sure])
+export const learnedLetters = (s: Seen, before: Iterable<string> = []) => new Set([...before, ...[...s.letters.keys()].filter((l) => enough(s.letters.get(l), LETTER_TIMES))])
+
+export interface Help {
+  words: Set<string>
+  letters: Set<string>
+}
+/** La ayuda que toca en cada párrafo: lo ya leído en otros capítulos y lo que va saliendo en este. */
+export function helpAlong(n: Novel, read: NovelChapter[], ch: NovelChapter, m: Marks, letters: Iterable<string> = []): Help[] {
+  const s = seenIn(n, read.filter((c) => c.id !== ch.id))
+  const known = [...letters]
+  return ch.blocks.map((b) => {
+    const now = { words: learnedWords(s, m), letters: learnedLetters(s, known) }
+    count(s, n, b, ch.id)
+    return now
+  })
+}
+/** Palabras de un texto que todavía necesitan español. */
+export const pending = (n: Novel, text: string, known: Set<string>) =>
+  [...new Set(pieces(text).map((p) => p.word))].map((w) => n.words.get(w)).filter((w): w is Phrase => !!w && !known.has(w.t) && !isName(w))
+
+/** Una palabra con su sonido encima, letra por letra; el kanji, por palabra entera. */
+export function furigana(n: Novel, word: string, sounds: Map<string, string>, letters: Set<string>, known: Set<string>): { t: string; r: string }[] {
+  const entry = n.words.get(word)
+  const latin = (t: string, r?: string) => rubies(t, sounds, r ? [{ t, r, es: '' }] : [])
+  if (HAN.test(word)) {
+    const kana = entry?.r ?? ''
+    if (known.has(word)) return [{ t: word, r: '' }]
+    return [{ t: word, r: units(kana).every((u) => letters.has(u)) ? kana : latin(kana).map((x) => x.r).join('') }]
+  }
+  return latin(word, entry?.r).map((x) => ({ t: x.t, r: letters.has(x.t) ? '' : x.r }))
+}
+export const romanOf = (n: Novel, word: string, sounds: Map<string, string>) => {
+  const entry = n.words.get(word)
+  const kana = HAN.test(word) ? (entry?.r ?? '') : word
+  return rubies(kana, sounds, !HAN.test(word) && entry?.r ? [{ ...entry }] : []).map((x) => x.r).join('')
+}
+
+export function validateNovel(n: Novel, course: Course): string[] {
+  const out: string[] = []
+  const sounds = new Set([...'っッー', ...course.letters.flatMap((d) => d.items.map((x) => x.t))])
+  const signs = new Set(n.kanji.map((k) => k.t))
+  const used = new Set<string>()
+  n.books.forEach((b, i) => {
+    if (b.n !== i + 1) out.push(`la novela ${b.n} no va seguida`)
+    for (const c of b.chapters) {
+      if (c.blocks.filter((x) => x.kind === 'spell').length !== 1) out.push(`${c.id}: hace falta un hechizo`)
+      for (const x of c.blocks) {
+        if (x.kind === 'text' && /[{}>|]|[\p{Script=Han}\p{Script=Hiragana}]/u.test(x.parts.filter((p) => !p.jp).map((p) => p.t).join(''))) out.push(`${c.id}: japonés sin marcar en la narración`)
+        for (const w of wordsIn(x)) {
+          used.add(w)
+          if (!n.words.has(w)) out.push(`${c.id}: falta ${w} en el diccionario`)
+        }
+      }
+    }
+  })
+  for (const w of n.words.values()) {
+    if (!w.es) out.push(`${w.t}: falta el significado`)
+    if (!used.has(w.t)) out.push(`${w.t} está en el diccionario y nunca sale`)
+    if (HAN.test(w.t) && !w.r) out.push(`${w.t}: falta la lectura`)
+    for (const k of w.t) if (HAN.test(k) && !signs.has(k)) out.push(`falta ${k} en kanji.txt`)
+    for (const u of units(HAN.test(w.t) ? (w.r ?? '') : w.t)) if (!sounds.has(u)) out.push(`${w.t}: la letra ${u} no está en el curso`)
+  }
+  return out
+}

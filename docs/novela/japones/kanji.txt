@@ -1,0 +1,4 @@
+一 | uno
+二 | dos
+三 | tres
+人 | persona

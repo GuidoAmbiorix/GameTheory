@@ -3,6 +3,7 @@ import { db, type CourseGameId } from '@/db/database'
 import { dayOf } from '@/modules/shared/day'
 import { joinComics, parseComic } from './comic'
 import type { Course } from './course'
+import { loadNovel } from './novels'
 import { grade, type Grade } from './srs'
 import type { BaseCourse } from './talk'
 
@@ -24,13 +25,14 @@ export function loadCourse(id: string): Promise<Course> | undefined {
 export const courses = shallowRef<Course[]>([])
 export async function loadCourses() {
   if (!courses.value.length) {
-    const [list, texts, spoken] = await Promise.all([
+    const [list, texts, spoken, novels] = await Promise.all([
       Promise.all(COURSE_IDS.map((id) => loadCourse(id)!)),
       Promise.all(Object.values(comics).map((f) => f())),
       Promise.all(COURSE_IDS.map((id) => talks[`/src/content/hablar/${id}/base.json`]?.())),
+      Promise.all(COURSE_IDS.map(loadNovel)),
     ])
     const all = joinComics(texts.map(parseComic))
-    courses.value = list.map((c, i) => ({ ...c, classes: spoken[i]?.classes.map(({ id, title }) => ({ id, title })), comic: all.find((x) => x.lang === c.id) }))
+    courses.value = list.map((c, i) => ({ ...c, classes: spoken[i]?.classes.map(({ id, title }) => ({ id, title })), novel: novels[i], comic: all.find((x) => x.lang === c.id) }))
   }
   return courses.value
 }
@@ -57,11 +59,17 @@ export interface Step {
 // Una clase se repite y se practica en la charla sin fin; un capítulo se lee y se relee.
 const CLASS_MINUTES = 60
 const CHAPTER_MINUTES = 40
-/** Lo que hay que hacer en un idioma: primero las clases y después cada arco del manhwa. */
+const NOVEL_MINUTES = 15
+/** Lo que hay que hacer en un idioma: las clases, cada mundo de la novela y cada arco del manhwa. */
 export function partsOf(c: Course): { title: string; steps: Step[] }[] {
   const chapters = c.comic?.chapters ?? []
+  const books = c.novel?.books ?? []
   return [
     { title: 'Hablar', steps: (c.classes ?? []).map((x) => ({ id: classStep(x.id), title: x.title, to: `/idiomas/${c.id}/hablar`, minutes: CLASS_MINUTES })) },
+    ...[...new Set(books.map((x) => x.world))].map((title) => ({
+      title: `Novela: ${title}`,
+      steps: books.filter((x) => x.world === title).flatMap((b) => b.chapters).map((x) => ({ id: x.id, title: x.title, to: `/idiomas/${c.id}/novela/${x.id}`, minutes: NOVEL_MINUTES })),
+    })),
     ...[...new Set(chapters.map((x) => x.arc))].map((title) => ({
       title: `Manhwa: ${title}`,
       steps: chapters.filter((x) => x.arc === title).map((x) => ({ id: x.id, title: x.title, to: `/idiomas/${c.id}/manhwa/${x.id}`, minutes: CHAPTER_MINUTES })),
@@ -75,14 +83,16 @@ export interface CourseState {
   read: number
   total: number
   nextClass?: Step
+  nextNovel?: Step
   nextChapter?: Step
 }
 export async function courseState(course: Course): Promise<CourseState> {
   const done = await lessonsDone(course.id)
   const steps = partsOf(course).flatMap((p) => p.steps)
   const left = steps.filter((x) => !done.has(x.id))
+  const isNovel = (x: Step) => x.id.startsWith('novela-')
   const isClass = (x: Step) => x.id.startsWith(classStep(''))
-  return { course, done, read: steps.length - left.length, total: steps.length, nextClass: left.find(isClass), nextChapter: left.find((x) => !isClass(x)) }
+  return { course, done, read: steps.length - left.length, total: steps.length, nextClass: left.find(isClass), nextNovel: left.find(isNovel), nextChapter: left.find((x) => !isClass(x) && !isNovel(x)) }
 }
 
 /** Avance de todos los idiomas juntos, para su asiento en la mesa. */

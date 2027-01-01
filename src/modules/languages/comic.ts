@@ -122,7 +122,7 @@ export function rubies(word: string, sounds: Map<string, string>, words: Phrase[
     if (t === 'ー') return { t, r: (sounds.get(us[i - 1]) ?? '').slice(-1) }
     const end = i > 0 && i === us.length - 1 && PARTICLES[t]
     // Una partícula suelta, como la que sigue a unas comillas, también suena como partícula.
-    if (us.length === 1 && pieces[0]?.r === PARTICLES[t]) return { t, r: PARTICLES[t] }
+    if (us.length === 1 && PARTICLES[t] && pieces[0]?.r === PARTICLES[t]) return { t, r: PARTICLES[t] }
     const own = pieces.length === 1 && pieces[0].r && !pieces[0].r.endsWith(end || '')
     return { t, r: (end && !own && end) || (sounds.get(t) ?? '') }
   })

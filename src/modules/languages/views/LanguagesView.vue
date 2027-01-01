@@ -10,7 +10,7 @@ const states = useLive<CourseState[]>(() => Promise.all(courses.value.map((c) =>
 const method = [
   ['Repite', 'Rei te dice pocas frases y las repites en voz alta hasta que salgan.'],
   ['Conversa', 'Contestas y preguntas con lo que ya sabes, todo el tiempo que quieras.'],
-  ['Lee', 'El manhwa te enseña las letras de pocas en pocas, dentro de la historia.'],
+  ['Lee', 'La novela y el manhwa te enseñan las letras y las palabras dentro de la historia. Cuando una ya es tuya, pierde la traducción.'],
 ]
 </script>
 
@@ -24,7 +24,7 @@ const method = [
           <span class="flex items-baseline justify-between gap-3"><span class="font-display text-[26px] font-semibold group-hover:text-teal">{{ s.course.name }}</span><span :lang="s.course.voice" class="text-xl text-muted">{{ s.course.native }}</span></span>
           <span class="text-muted">{{ s.course.intro }}</span>
           <ProgressBar :pct="Math.round((s.read / s.total) * 100)" />
-          <span class="text-[15px]">{{ s.read }} de {{ s.total }} clases y capítulos<template v-if="s.nextClass ?? s.nextChapter">. Sigue: {{ (s.nextClass ?? s.nextChapter)!.title }}</template></span>
+          <span class="text-[15px]">{{ s.read }} de {{ s.total }} clases y capítulos<template v-if="s.nextClass ?? s.nextNovel ?? s.nextChapter">. Sigue: {{ (s.nextClass ?? s.nextNovel ?? s.nextChapter)!.title }}</template></span>
         </RouterLink>
       </div>
     </section>

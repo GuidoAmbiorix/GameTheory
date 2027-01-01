@@ -3,3 +3,11 @@ Audios generados con VOICEVOX, https://voicevox.hiroshiba.jp/
 Estos audios no llevan la licencia del código. Quien los use debe poner el mismo crédito y cumplir las reglas de VOICEVOX y del personaje:
 https://voicevox.hiroshiba.jp/term/
 https://www.virvoxproject.com/voicevoxの利用規約
+
+Voces de la novela (carpeta novela-japones):
+Nagi: VOICEVOX:ずんだもん
+Yuki, Shijima, Shizuka y palabras sueltas: VOICEVOX:九州そら
+Mike: VOICEVOX:中国うさぎ
+Kagami: VOICEVOX:四国めたん
+Leo: VOICEVOX:玄野武宏
+Reglas de ずんだもん, 九州そら, 中国うさぎ y 四国めたん: https://zunko.jp/con_ongen_kiyaku.html

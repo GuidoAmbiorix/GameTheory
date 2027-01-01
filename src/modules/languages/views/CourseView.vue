@@ -9,6 +9,7 @@ const arcs = computed(() => {
   const list = course.value?.comic?.chapters ?? []
   return [...new Set(list.map((x) => x.arc))].map((title) => ({ title, list: list.filter((x) => x.arc === title) }))
 })
+const nextNovel = computed(() => course.value?.novel?.books.flatMap((b) => b.chapters).find((x) => !state.value?.done.has(x.id)))
 const nextChapter = computed(() => course.value?.comic?.chapters.find((x) => !state.value?.done.has(x.id)))
 </script>
 
@@ -22,6 +23,21 @@ const nextChapter = computed(() => course.value?.comic?.chapters.find((x) => !st
       <h2 id="hablar" class="text-[26px]">Hablar</h2>
       <p>Diez clases desde cero con Rei: escuchas, repites y conversan. También puedes hablar sin parar, y se acuerda de lo que te costó.</p>
       <RouterLink :to="`/idiomas/${id}/hablar`" class="btn-primary">{{ state.nextClass ? `Hablar con Rei: ${state.nextClass.title}` : 'Hablar con Rei' }}</RouterLink>
+    </section>
+
+    <section v-if="course.novel" class="flex flex-col gap-3" aria-labelledby="novela">
+      <h2 id="novela" class="text-[26px]">{{ course.novel.books[0].world }}</h2>
+      <p class="text-muted">Novelas cortas en un Japón donde las palabras son hechizos. Cuando una palabra ya es tuya, pierde la traducción.</p>
+      <div class="flex flex-wrap gap-3">
+        <RouterLink v-if="nextNovel" :to="`/idiomas/${id}/novela/${nextNovel.id}`" class="btn-primary">{{ nextNovel.id === 'novela-1-1' ? 'Empezar a leer' : `Seguir leyendo: ${nextNovel.title}` }}</RouterLink>
+        <RouterLink :to="`/idiomas/${id}/diccionario`" class="btn-ghost">Tu diccionario</RouterLink>
+      </div>
+      <details v-for="b in course.novel.books" :key="b.n" class="card !p-0" :open="b.n === (nextNovel?.novel ?? 1)">
+        <summary class="flex min-h-14 cursor-pointer items-center justify-between gap-3 px-5 py-3"><span class="font-display text-xl font-semibold">{{ b.n }}. {{ b.title }}</span><span class="shrink-0 text-muted">{{ b.chapters.filter((x) => state!.done.has(x.id)).length }} de {{ b.chapters.length }}</span></summary>
+        <ol class="px-5 pb-4">
+          <li v-for="x in b.chapters" :key="x.id"><RouterLink :to="`/idiomas/${id}/novela/${x.id}`" class="flex min-h-12 items-baseline gap-3 border-t border-line py-2.5 hover:text-teal"><span class="font-semibold">{{ x.title }}</span><span v-if="state.done.has(x.id)" class="ml-auto text-muted">leído</span></RouterLink></li>
+        </ol>
+      </details>
     </section>
 
     <section v-if="course.comic" class="flex flex-col gap-3" aria-labelledby="manhwa">

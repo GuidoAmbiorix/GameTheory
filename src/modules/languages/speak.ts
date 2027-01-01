@@ -18,7 +18,7 @@ export const hasVoice = (lang: string) => !!pick(lang)
 // Frases ya grabadas: tienen preferencia sobre la voz del dispositivo, que queda de respaldo.
 const clips = ref<Record<string, string>>({})
 const bare = (text: string) => text.replace(/\s/g, '')
-export const setClips = (map: Record<string, string>, base: string) => { clips.value = Object.fromEntries(Object.entries(map).map(([t, f]) => [t, `${base}${f}.m4a`])) }
+export const setClips = (map: Record<string, string>, base: string) => { clips.value = { ...clips.value, ...Object.fromEntries(Object.entries(map).map(([t, f]) => [t, `${base}${f}.m4a`])) } }
 export const canSay = (text: string, lang: string) => bare(text) in clips.value || hasVoice(lang)
 // Un solo reproductor: el iPhone solo deja sonar sin tocar al que ya sonó con un toque.
 let player: HTMLAudioElement | undefined
@@ -41,9 +41,9 @@ function playClip(src: string, rate: number): Promise<boolean> {
   })
 }
 
-/** Lee en voz alta y avisa al terminar. Los espacios entre palabras son ayuda visual: en japonés cortarían la entonación. */
-export function speak(text: string, lang: string, rate = 0.95): Promise<void> {
-  const clip = clips.value[bare(text)]
+/** Lee en voz alta y avisa al terminar. `who` elige la voz grabada de un personaje. Los espacios entre palabras son ayuda visual: en japonés cortarían la entonación. */
+export function speak(text: string, lang: string, rate = 0.95, who = ''): Promise<void> {
+  const clip = clips.value[`${who}|${bare(text)}`] ?? clips.value[bare(text)]
   if (clip) {
     stopSpeaking()
     // La grabación ya va pausada: solo se frena cuando se pide despacio.

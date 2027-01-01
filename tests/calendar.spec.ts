@@ -71,9 +71,9 @@ describe('con la base de datos', () => {
     const p = await plan()
     await savePlan(p.event, p.goals)
     const states = await goalStates(new Date(2026, 11, 26, 9))
-    expect(states).toHaveLength(9)
+    expect(states).toHaveLength(10)
     expect(states.at(-1)!.goal).toMatchObject({ title: 'Viaje a Japón', day: trip })
-    expect(states.slice(0, 8).every((s) => s.pace?.ok)).toBe(true)
+    expect(states.slice(0, 9).every((s) => s.pace?.ok)).toBe(true)
   })
   it('terminar clases baja lo que falta, y rehacer el plan no duplica', async () => {
     const before = (await levelLoads('idioma', 'japones'))[0].minutes
@@ -86,7 +86,7 @@ describe('con la base de datos', () => {
     const again = await plan()
     await savePlan(again.event, again.goals)
     expect(await db.events.count()).toBe(1)
-    expect(await db.goals.count()).toBe(8)
+    expect(await db.goals.count()).toBe(9)
   })
   it('guarda lo que viene de un formulario, con listas reactivas', async () => {
     await saveEvents([reactive(block({ skip: ['2026-12-29'] }))])

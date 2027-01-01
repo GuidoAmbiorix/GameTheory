@@ -150,7 +150,7 @@ export async function taskOf({ event: e }: Block): Promise<Task | null> {
     const course = courseById(e.ref)
     if (!course) return null
     const s = await courseState(course)
-    return { to: `/idiomas/${e.ref}`, text: [s.nextClass ? `Hablar: ${s.nextClass.title}` : 'Hablar sin parar', s.nextChapter && `manhwa: ${s.nextChapter.title}`].filter(Boolean).join(' y ') }
+    return { to: `/idiomas/${e.ref}`, text: [s.nextClass ? `Hablar: ${s.nextClass.title}` : 'Hablar sin parar', s.nextNovel && `novela: ${s.nextNovel.title}`, s.nextChapter && `manhwa: ${s.nextChapter.title}`].filter(Boolean).join(', ') }
   }
   const read = await readSet()
   const readings = e.kind === 'libro' ? [{ book: e.ref }] : pathOf(e.ref, await getCurriculum()).flatMap((l) => l.readings)
