@@ -4,19 +4,21 @@ import { pathToFileURL } from 'node:url'
 import { chaptersOf, HAN, isName, learnedWords, NO_MARKS, parseNovel, rowsOf, seenIn, validateNovel, type NovelIndex } from '../src/modules/languages/novel'
 
 const list = (course: string, re: RegExp) => readdirSync(`docs/novela/${course}`).filter((f) => re.test(f)).sort().map((f) => ({ n: Number(f.match(/\d+/)![0]), text: readFileSync(`docs/novela/${course}/${f}`, 'utf8') }))
-const open = (course: string) => parseNovel(list(course, /^\d+\.txt$/).map((f) => f.text), list(course, /^palabras-/).map((f) => f.text))
-export function indexOf(course: string): NovelIndex {
+/** Al mirar una sola novela, las que otros tienen a medias no estorban. */
+const fits = (text: string) => { try { return !!parseNovel([text], []) } catch { return false } }
+const open = (course: string, only = 0) => parseNovel(list(course, /^\d+\.txt$/).filter((f) => !only || f.n === only || fits(f.text)).map((f) => f.text), list(course, /^palabras-/).map((f) => f.text))
+export function indexOf(course: string, only = 0): NovelIndex {
   const seen = new Set<string>()
   return {
-    books: open(course).books.map((b) => ({ n: b.n, title: b.title, scene: b.scene, world: b.world, chapters: b.chapters.map((c) => ({ id: c.id, title: c.title, novel: c.novel })) })),
+    books: open(course, only).books.map((b) => ({ n: b.n, title: b.title, scene: b.scene, world: b.world, chapters: b.chapters.map((c) => ({ id: c.id, title: c.title, novel: c.novel })) })),
     kanji: list(course, /^kanji-/).flatMap((f) => rowsOf(f.text).map(([t, es]) => ({ t, es, novel: f.n }))).filter((k) => !seen.has(k.t) && seen.add(k.t)),
   }
 }
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const course = 'japones'
   const only = Number(process.argv[2]) || 0
-  const index = indexOf(course)
-  const novel = open(course)
+  const index = indexOf(course, only)
+  const novel = open(course, only)
   const letters = JSON.parse(readFileSync(`src/content/idiomas/${course}.json`, 'utf8'))
   const mine = (only ? list(course, new RegExp(`^palabras-0*${only}\\.`)) : []).flatMap((f) => rowsOf(f.text).map((r) => r[0]))
   const before = new Set(list(course, /^palabras-/).filter((f) => f.n < only).flatMap((f) => rowsOf(f.text).map((r) => r[0])))
