@@ -40,7 +40,7 @@ def script(course):
 def main(course, check):
     folder = f'{ROOT}/public/voz/novela-{course}'; os.makedirs(folder, exist_ok=True)
     read = {c[0].strip(): c[1].strip() for c in (l.split('|') for l in reversed(words(course)) if l.strip())}
-    SAY = {'17:30': 'じゅうしちじさんじゅっぷん', '18:00': 'じゅうはちじ', '110番': 'ひゃくとおばん', '119番': 'ひゃくじゅうきゅうばん'}
+    SAY = {'17:30': 'じゅうしちじさんじゅっぷん', '18:00': 'じゅうはちじ', '110番': 'ひゃくとおばん', '119番': 'ひゃくじゅうきゅうばん', '24時間': 'にじゅうよじかん'}
     core = lambda w: re.match(r'^(\W*)(.*?)(\W*)$', w).groups()
     def parts(t):
         """Cada palabra con sus signos, cómo se pide al motor y cómo debe sonar."""

@@ -559,6 +559,386 @@
      "novel": 20
     }
    ]
+  },
+  {
+   "n": 21,
+   "title": "El tren de las nubes",
+   "scene": "21",
+   "world": "El camino de los viajeros",
+   "chapters": [
+    {
+     "id": "novela-21-1",
+     "title": "La máquina más educada del mundo",
+     "novel": 21
+    },
+    {
+     "id": "novela-21-2",
+     "title": "Treinta y dos andenes",
+     "novel": 21
+    },
+    {
+     "id": "novela-21-3",
+     "title": "El gato, en orden",
+     "novel": 21
+    },
+    {
+     "id": "novela-21-4",
+     "title": "Perdón, me bajo aquí",
+     "novel": 21
+    },
+    {
+     "id": "novela-21-5",
+     "title": "Dos ventanas",
+     "novel": 21
+    },
+    {
+     "id": "novela-21-6",
+     "title": "Fin de trayecto",
+     "novel": 21
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "El mapa que miente",
+   "scene": "22",
+   "world": "El camino de los viajeros",
+   "chapters": [
+    {
+     "id": "novela-22-1",
+     "title": "Ahí mismito",
+     "novel": 22
+    },
+    {
+     "id": "novela-22-2",
+     "title": "El semáforo azul",
+     "novel": 22
+    },
+    {
+     "id": "novela-22-3",
+     "title": "Donde estaba la panadería",
+     "novel": 22
+    },
+    {
+     "id": "novela-22-4",
+     "title": "La avenida de goma",
+     "novel": 22
+    },
+    {
+     "id": "novela-22-5",
+     "title": "La esquina",
+     "novel": 22
+    },
+    {
+     "id": "novela-22-6",
+     "title": "El trozo en blanco",
+     "novel": 22
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "title": "La posada del dragón",
+   "scene": "23",
+   "world": "El camino de los viajeros",
+   "chapters": [
+    {
+     "id": "novela-23-1",
+     "title": "Hay habitaciones",
+     "novel": 23
+    },
+    {
+     "id": "novela-23-2",
+     "title": "Reserva para dos",
+     "novel": 23
+    },
+    {
+     "id": "novela-23-3",
+     "title": "Lo que pesa",
+     "novel": 23
+    },
+    {
+     "id": "novela-23-4",
+     "title": "Una sílaba",
+     "novel": 23
+    },
+    {
+     "id": "novela-23-5",
+     "title": "La tres",
+     "novel": 23
+    },
+    {
+     "id": "novela-23-6",
+     "title": "Desayuno incluido",
+     "novel": 23
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "title": "El baño de los dioses",
+   "scene": "24",
+   "world": "El camino de los viajeros",
+   "chapters": [
+    {
+     "id": "novela-24-1",
+     "title": "Dos cortinas",
+     "novel": 24
+    },
+    {
+     "id": "novela-24-2",
+     "title": "Cuarenta reglas",
+     "novel": 24
+    },
+    {
+     "id": "novela-24-3",
+     "title": "El dios de los tres minutos",
+     "novel": 24
+    },
+    {
+     "id": "novela-24-4",
+     "title": "Dos árboles",
+     "novel": 24
+    },
+    {
+     "id": "novela-24-5",
+     "title": "La primera regla",
+     "novel": 24
+    },
+    {
+     "id": "novela-24-6",
+     "title": "Un barco en el espejo",
+     "novel": 24
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "title": "La maleta que escapó",
+   "scene": "25",
+   "world": "El camino de los viajeros",
+   "chapters": [
+    {
+     "id": "novela-25-1",
+     "title": "Salida sur",
+     "novel": 25
+    },
+    {
+     "id": "novela-25-2",
+     "title": "Cuarenta maletas negras",
+     "novel": 25
+    },
+    {
+     "id": "novela-25-3",
+     "title": "Uno pregunta y el otro apunta",
+     "novel": 25
+    },
+    {
+     "id": "novela-25-4",
+     "title": "Cuesta abajo",
+     "novel": 25
+    },
+    {
+     "id": "novela-25-5",
+     "title": "La casilla en blanco",
+     "novel": 25
+    },
+    {
+     "id": "novela-25-6",
+     "title": "La carta ciento treinta y una",
+     "novel": 25
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "title": "El médico de las sombras",
+   "scene": "26",
+   "world": "El camino de los viajeros",
+   "chapters": [
+    {
+     "id": "novela-26-1",
+     "title": "Crac",
+     "novel": 26
+    },
+    {
+     "id": "novela-26-2",
+     "title": "La sala de espera",
+     "novel": 26
+    },
+    {
+     "id": "novela-26-3",
+     "title": "Todo lo que duele",
+     "novel": 26
+    },
+    {
+     "id": "novela-26-4",
+     "title": "Tres veces al día",
+     "novel": 26
+    },
+    {
+     "id": "novela-26-5",
+     "title": "Ciento diecinueve",
+     "novel": 26
+    },
+    {
+     "id": "novela-26-6",
+     "title": "La frase",
+     "novel": 26
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "title": "El cocinero invisible",
+   "scene": "27",
+   "world": "El camino de los viajeros",
+   "chapters": [
+    {
+     "id": "novela-27-1",
+     "title": "Cuatro en la puerta",
+     "novel": 27
+    },
+    {
+     "id": "novela-27-2",
+     "title": "Nada llega como lo pides",
+     "novel": 27
+    },
+    {
+     "id": "novela-27-3",
+     "title": "La palabra pequeña",
+     "novel": 27
+    },
+    {
+     "id": "novela-27-4",
+     "title": "La mesa reservada",
+     "novel": 27
+    },
+    {
+     "id": "novela-27-5",
+     "title": "Sin esa palabra",
+     "novel": 27
+    },
+    {
+     "id": "novela-27-6",
+     "title": "Juntos o por separado",
+     "novel": 27
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "title": "La tienda que nunca cierra",
+   "scene": "28",
+   "world": "El camino de los viajeros",
+   "chapters": [
+    {
+     "id": "novela-28-1",
+     "title": "Sí a todo",
+     "novel": 28
+    },
+    {
+     "id": "novela-28-2",
+     "title": "Cosas que se olvidan",
+     "novel": 28
+    },
+    {
+     "id": "novela-28-3",
+     "title": "Con calor o sin él",
+     "novel": 28
+    },
+    {
+     "id": "novela-28-4",
+     "title": "El espejo del techo",
+     "novel": 28
+    },
+    {
+     "id": "novela-28-5",
+     "title": "Las dos en punto",
+     "novel": 28
+    },
+    {
+     "id": "novela-28-6",
+     "title": "Mañana",
+     "novel": 28
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "title": "El retrato del fantasma",
+   "scene": "29",
+   "world": "El camino de los viajeros",
+   "chapters": [
+    {
+     "id": "novela-29-1",
+     "title": "Un poco más a la derecha",
+     "novel": 29
+    },
+    {
+     "id": "novela-29-2",
+     "title": "Un momentito",
+     "novel": 29
+    },
+    {
+     "id": "novela-29-3",
+     "title": "La mancha blanca",
+     "novel": 29
+    },
+    {
+     "id": "novela-29-4",
+     "title": "Algo que ponerse",
+     "novel": 29
+    },
+    {
+     "id": "novela-29-5",
+     "title": "Diez segundos",
+     "novel": 29
+    },
+    {
+     "id": "novela-29-6",
+     "title": "Lo que sale en la foto",
+     "novel": 29
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "title": "La última barca",
+   "scene": "30",
+   "world": "El camino de los viajeros",
+   "chapters": [
+    {
+     "id": "novela-30-1",
+     "title": "Cien años de retraso",
+     "novel": 30
+    },
+    {
+     "id": "novela-30-2",
+     "title": "Tres minutos",
+     "novel": 30
+    },
+    {
+     "id": "novela-30-3",
+     "title": "El que se queda en el muelle",
+     "novel": 30
+    },
+    {
+     "id": "novela-30-4",
+     "title": "El horario al revés",
+     "novel": 30
+    },
+    {
+     "id": "novela-30-5",
+     "title": "La carta",
+     "novel": 30
+    },
+    {
+     "id": "novela-30-6",
+     "title": "Una letra",
+     "novel": 30
+    }
+   ]
   }
  ],
  "kanji": [
@@ -1046,6 +1426,556 @@
    "t": "話",
    "es": "hablar",
    "novel": 20
+  },
+  {
+   "t": "駅",
+   "es": "estación",
+   "novel": 21
+  },
+  {
+   "t": "電",
+   "es": "electricidad",
+   "novel": 21
+  },
+  {
+   "t": "車",
+   "es": "coche, rueda",
+   "novel": 21
+  },
+  {
+   "t": "乗",
+   "es": "subir, montar",
+   "novel": 21
+  },
+  {
+   "t": "降",
+   "es": "bajar",
+   "novel": 21
+  },
+  {
+   "t": "番",
+   "es": "turno, número de orden",
+   "novel": 21
+  },
+  {
+   "t": "線",
+   "es": "línea",
+   "novel": 21
+  },
+  {
+   "t": "新",
+   "es": "nuevo",
+   "novel": 21
+  },
+  {
+   "t": "幹",
+   "es": "tronco, parte principal",
+   "novel": 21
+  },
+  {
+   "t": "切",
+   "es": "cortar",
+   "novel": 21
+  },
+  {
+   "t": "符",
+   "es": "señal, billete",
+   "novel": 21
+  },
+  {
+   "t": "道",
+   "es": "camino, calle",
+   "novel": 22
+  },
+  {
+   "t": "角",
+   "es": "esquina",
+   "novel": 22
+  },
+  {
+   "t": "近",
+   "es": "cerca",
+   "novel": 22
+  },
+  {
+   "t": "遠",
+   "es": "lejos",
+   "novel": 22
+  },
+  {
+   "t": "地",
+   "es": "tierra, suelo",
+   "novel": 22
+  },
+  {
+   "t": "図",
+   "es": "dibujo, plano",
+   "novel": 22
+  },
+  {
+   "t": "東",
+   "es": "este",
+   "novel": 22
+  },
+  {
+   "t": "西",
+   "es": "oeste",
+   "novel": 22
+  },
+  {
+   "t": "南",
+   "es": "sur",
+   "novel": 22
+  },
+  {
+   "t": "北",
+   "es": "norte",
+   "novel": 22
+  },
+  {
+   "t": "歩",
+   "es": "caminar",
+   "novel": 22
+  },
+  {
+   "t": "泊",
+   "es": "pasar la noche",
+   "novel": 23
+  },
+  {
+   "t": "予",
+   "es": "de antemano",
+   "novel": 23
+  },
+  {
+   "t": "約",
+   "es": "promesa, acuerdo",
+   "novel": 23
+  },
+  {
+   "t": "部",
+   "es": "parte",
+   "novel": 23
+  },
+  {
+   "t": "屋",
+   "es": "casa, tienda",
+   "novel": 23
+  },
+  {
+   "t": "号",
+   "es": "número",
+   "novel": 23
+  },
+  {
+   "t": "室",
+   "es": "habitación",
+   "novel": 23
+  },
+  {
+   "t": "飯",
+   "es": "arroz, comida",
+   "novel": 23
+  },
+  {
+   "t": "荷",
+   "es": "carga",
+   "novel": 23
+  },
+  {
+   "t": "物",
+   "es": "cosa",
+   "novel": 23
+  },
+  {
+   "t": "使",
+   "es": "usar",
+   "novel": 23
+  },
+  {
+   "t": "湯",
+   "es": "agua caliente",
+   "novel": 24
+  },
+  {
+   "t": "洗",
+   "es": "lavar",
+   "novel": 24
+  },
+  {
+   "t": "体",
+   "es": "cuerpo",
+   "novel": 24
+  },
+  {
+   "t": "石",
+   "es": "piedra",
+   "novel": 24
+  },
+  {
+   "t": "禁",
+   "es": "prohibir",
+   "novel": 24
+  },
+  {
+   "t": "止",
+   "es": "parar",
+   "novel": 24
+  },
+  {
+   "t": "男",
+   "es": "hombre",
+   "novel": 24
+  },
+  {
+   "t": "静",
+   "es": "silencioso, tranquilo",
+   "novel": 24
+  },
+  {
+   "t": "分",
+   "es": "minuto; partir",
+   "novel": 25
+  },
+  {
+   "t": "年",
+   "es": "año",
+   "novel": 25
+  },
+  {
+   "t": "交",
+   "es": "cruzarse",
+   "novel": 25
+  },
+  {
+   "t": "忘",
+   "es": "olvidar",
+   "novel": 25
+  },
+  {
+   "t": "持",
+   "es": "tener, llevar",
+   "novel": 25
+  },
+  {
+   "t": "落",
+   "es": "caer",
+   "novel": 25
+  },
+  {
+   "t": "調",
+   "es": "averiguar",
+   "novel": 25
+  },
+  {
+   "t": "紙",
+   "es": "papel",
+   "novel": 25
+  },
+  {
+   "t": "書",
+   "es": "escribir",
+   "novel": 25
+  },
+  {
+   "t": "病",
+   "es": "enfermedad",
+   "novel": 26
+  },
+  {
+   "t": "院",
+   "es": "hospital, institución",
+   "novel": 26
+  },
+  {
+   "t": "薬",
+   "es": "medicina",
+   "novel": 26
+  },
+  {
+   "t": "頭",
+   "es": "cabeza",
+   "novel": 26
+  },
+  {
+   "t": "足",
+   "es": "pie, pierna",
+   "novel": 26
+  },
+  {
+   "t": "耳",
+   "es": "oreja",
+   "novel": 26
+  },
+  {
+   "t": "痛",
+   "es": "dolor",
+   "novel": 26
+  },
+  {
+   "t": "医",
+   "es": "medicina, curar",
+   "novel": 26
+  },
+  {
+   "t": "者",
+   "es": "persona que se dedica a algo",
+   "novel": 26
+  },
+  {
+   "t": "熱",
+   "es": "fiebre, calor",
+   "novel": 26
+  },
+  {
+   "t": "局",
+   "es": "oficina, local",
+   "novel": 26
+  },
+  {
+   "t": "定",
+   "es": "decidir",
+   "novel": 27
+  },
+  {
+   "t": "牛",
+   "es": "vaca",
+   "novel": 27
+  },
+  {
+   "t": "料",
+   "es": "ingrediente, tarifa",
+   "novel": 27
+  },
+  {
+   "t": "理",
+   "es": "razón, arreglar",
+   "novel": 27
+  },
+  {
+   "t": "鳥",
+   "es": "pájaro, ave",
+   "novel": 27
+  },
+  {
+   "t": "酒",
+   "es": "sake, alcohol",
+   "novel": 27
+  },
+  {
+   "t": "注",
+   "es": "verter; fijarse",
+   "novel": 27
+  },
+  {
+   "t": "文",
+   "es": "frase, escrito",
+   "novel": 27
+  },
+  {
+   "t": "卵",
+   "es": "huevo",
+   "novel": 27
+  },
+  {
+   "t": "味",
+   "es": "sabor",
+   "novel": 27
+  },
+  {
+   "t": "開",
+   "es": "abrir",
+   "novel": 28
+  },
+  {
+   "t": "閉",
+   "es": "cerrar",
+   "novel": 28
+  },
+  {
+   "t": "売",
+   "es": "vender",
+   "novel": 28
+  },
+  {
+   "t": "安",
+   "es": "barato",
+   "novel": 28
+  },
+  {
+   "t": "高",
+   "es": "alto; caro",
+   "novel": 28
+  },
+  {
+   "t": "品",
+   "es": "artículo",
+   "novel": 28
+  },
+  {
+   "t": "温",
+   "es": "calentar",
+   "novel": 28
+  },
+  {
+   "t": "冷",
+   "es": "enfriar",
+   "novel": 28
+  },
+  {
+   "t": "袋",
+   "es": "bolsa",
+   "novel": 28
+  },
+  {
+   "t": "現",
+   "es": "presente, aparecer",
+   "novel": 28
+  },
+  {
+   "t": "計",
+   "es": "medir, contar",
+   "novel": 28
+  },
+  {
+   "t": "間",
+   "es": "entre, intervalo",
+   "novel": 28
+  },
+  {
+   "t": "営",
+   "es": "llevar un negocio",
+   "novel": 28
+  },
+  {
+   "t": "業",
+   "es": "trabajo, negocio",
+   "novel": 28
+  },
+  {
+   "t": "写",
+   "es": "copiar, salir en una foto",
+   "novel": 29
+  },
+  {
+   "t": "真",
+   "es": "verdad",
+   "novel": 29
+  },
+  {
+   "t": "撮",
+   "es": "hacer una foto",
+   "novel": 29
+  },
+  {
+   "t": "館",
+   "es": "edificio (público)",
+   "novel": 29
+  },
+  {
+   "t": "昔",
+   "es": "hace mucho",
+   "novel": 29
+  },
+  {
+   "t": "着",
+   "es": "vestir; llegar",
+   "novel": 29
+  },
+  {
+   "t": "服",
+   "es": "ropa",
+   "novel": 29
+  },
+  {
+   "t": "古",
+   "es": "viejo",
+   "novel": 29
+  },
+  {
+   "t": "町",
+   "es": "pueblo",
+   "novel": 29
+  },
+  {
+   "t": "準",
+   "es": "preparar",
+   "novel": 29
+  },
+  {
+   "t": "備",
+   "es": "tener listo",
+   "novel": 29
+  },
+  {
+   "t": "影",
+   "es": "sombra, imagen",
+   "novel": 29
+  },
+  {
+   "t": "押",
+   "es": "empujar",
+   "novel": 29
+  },
+  {
+   "t": "立",
+   "es": "estar de pie",
+   "novel": 29
+  },
+  {
+   "t": "海",
+   "es": "mar",
+   "novel": 30
+  },
+  {
+   "t": "船",
+   "es": "barco",
+   "novel": 30
+  },
+  {
+   "t": "最",
+   "es": "el que más",
+   "novel": 30
+  },
+  {
+   "t": "終",
+   "es": "acabar",
+   "novel": 30
+  },
+  {
+   "t": "合",
+   "es": "juntarse, encajar",
+   "novel": 30
+  },
+  {
+   "t": "急",
+   "es": "prisa",
+   "novel": 30
+  },
+  {
+   "t": "発",
+   "es": "partir",
+   "novel": 30
+  },
+  {
+   "t": "待",
+   "es": "esperar",
+   "novel": 30
+  },
+  {
+   "t": "住",
+   "es": "vivir (en un sitio)",
+   "novel": 30
+  },
+  {
+   "t": "教",
+   "es": "enseñar",
+   "novel": 30
+  },
+  {
+   "t": "点",
+   "es": "punto",
+   "novel": 30
   }
  ]
 }
