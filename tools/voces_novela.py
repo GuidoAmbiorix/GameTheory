@@ -9,17 +9,20 @@ from voces_hablar import ROOT, api, loose, written
 sys.stdout.reconfigure(encoding='utf-8')
 # personaje: (voz, velocidad). 3 ずんだもん, 16 九州そら, 19 九州そら susurrando, 61 中国うさぎ, 2 四国めたん, 11 玄野武宏
 CAST = {'Nagi': (3, 0.9), 'Yuki': (16, 0.88), 'Leo': (11, 0.9), 'Espejo': (2, 0.86), 'Kagami': (2, 0.94), 'Mike': (61, 0.92), 'Shijima': (19, 0.8), 'Shizuka': (16, 0.98)}
+words = lambda course: [l for f in sorted(glob.glob(f'{ROOT}/docs/novela/{course}/palabras-*.txt')) for l in open(f, encoding='utf8') if l.strip()]
 def script(course):
     """(quién, texto) de cada diálogo, palabra suelta y letra."""
     base = f'{ROOT}/docs/novela/{course}'; out = {}
-    for f in sorted(glob.glob(f'{base}/m*.txt')):
+    for f in sorted(glob.glob(f'{base}/[0-9]*.txt')):
         for l in open(f, encoding='utf8'):
             c = [x.strip() for x in l[2:].split('|')]
             if l.startswith('> '): out[c[0], c[1]] = 1
+            elif l.startswith('= '): out['Narra', l[2:].split('|')[0].strip()] = 1
+            elif l.startswith('+ '): out['Letrero', l[2:].split('|')[0].strip()] = 1
             elif l.startswith('! '): out['Nagi', c[0]] = 1
             elif not l.startswith(('@', '#', '~')):
                 for t in re.findall(r'{(.+?)}', l): out['Yuki', t] = 1
-    for l in open(f'{base}/palabras.txt', encoding='utf8'):
+    for l in words(course):
         if l.strip(): out['Yuki', l.split('|')[0].strip()] = 1
     for d in json.load(open(f'{ROOT}/src/content/idiomas/{course}.json', encoding='utf8'))['letters']:
         if not d['title'].startswith('Kanji'):
@@ -27,7 +30,7 @@ def script(course):
     return list(out)
 def main(course, check):
     folder = f'{ROOT}/public/voz/novela-{course}'; os.makedirs(folder, exist_ok=True)
-    read = {c[0].strip(): c[1].strip() for c in (l.split('|') for l in open(f'{ROOT}/docs/novela/{course}/palabras.txt', encoding='utf8') if l.strip())}
+    read = {c[0].strip(): c[1].strip() for c in (l.split('|') for l in reversed(words(course)) if l.strip())}
     # は suelto es la partícula en una frase; en la tabla es la letra «ha», y se pide en katakana para que no dude.
     kana = lambda t: ' '.join(re.sub(r'[\u4e00-\u9fff]+', lambda m: read.get(m[0], m[0]), w) for w in t.split())
     def one(x):

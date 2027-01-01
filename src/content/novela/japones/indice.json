@@ -1,0 +1,246 @@
+{
+ "books": [
+  {
+   "n": 1,
+   "title": "La puerta que solo abre si saludas",
+   "world": "El templo del silencio",
+   "chapters": [
+    {
+     "id": "novela-1-1",
+     "title": "La nieve que caía hacia arriba",
+     "novel": 1
+    },
+    {
+     "id": "novela-1-2",
+     "title": "Quién llama",
+     "novel": 1
+    },
+    {
+     "id": "novela-1-3",
+     "title": "La primera linterna",
+     "novel": 1
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "La maestra zorro",
+   "world": "El templo del silencio",
+   "chapters": [
+    {
+     "id": "novela-2-1",
+     "title": "Una deuda de sopa",
+     "novel": 2
+    },
+    {
+     "id": "novela-2-2",
+     "title": "El jarrón",
+     "novel": 2
+    },
+    {
+     "id": "novela-2-3",
+     "title": "Por qué enseña una zorra",
+     "novel": 2
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "El espejo sin nombre",
+   "world": "El templo del silencio",
+   "chapters": [
+    {
+     "id": "novela-3-1",
+     "title": "El niño del espejo",
+     "novel": 3
+    },
+    {
+     "id": "novela-3-2",
+     "title": "Un nombre prestado",
+     "novel": 3
+    },
+    {
+     "id": "novela-3-3",
+     "title": "Mucho gusto",
+     "novel": 3
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "El viajero de otro mundo",
+   "world": "El templo del silencio",
+   "chapters": [
+    {
+     "id": "novela-4-1",
+     "title": "El del sombrero",
+     "novel": 4
+    },
+    {
+     "id": "novela-4-2",
+     "title": "El mapa de las preguntas",
+     "novel": 4
+    },
+    {
+     "id": "novela-4-3",
+     "title": "También",
+     "novel": 4
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "La primera respiración",
+   "world": "El templo del silencio",
+   "chapters": [
+    {
+     "id": "novela-5-1",
+     "title": "Lo que no entiendo",
+     "novel": 5
+    },
+    {
+     "id": "novela-5-2",
+     "title": "Cuatro tiempos",
+     "novel": 5
+    },
+    {
+     "id": "novela-5-3",
+     "title": "El que no suelta el aire",
+     "novel": 5
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "El gato que repite todo",
+   "world": "El templo del silencio",
+   "chapters": [
+    {
+     "id": "novela-6-1",
+     "title": "Una cola en el tejado",
+     "novel": 6
+    },
+    {
+     "id": "novela-6-2",
+     "title": "Más despacio",
+     "novel": 6
+    },
+    {
+     "id": "novela-6-3",
+     "title": "El ladrón de la otra orilla",
+     "novel": 6
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "¿Qué es esto?",
+   "world": "El templo del silencio",
+   "chapters": [
+    {
+     "id": "novela-7-1",
+     "title": "El cuarto de las cosas perdidas",
+     "novel": 7
+    },
+    {
+     "id": "novela-7-2",
+     "title": "Aquello de allá",
+     "novel": 7
+    },
+    {
+     "id": "novela-7-3",
+     "title": "De quién es",
+     "novel": 7
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Las diez velas",
+   "world": "El templo del silencio",
+   "chapters": [
+    {
+     "id": "novela-8-1",
+     "title": "Contar en voz alta",
+     "novel": 8
+    },
+    {
+     "id": "novela-8-2",
+     "title": "La cuenta al revés",
+     "novel": 8
+    },
+    {
+     "id": "novela-8-3",
+     "title": "La tercera niña",
+     "novel": 8
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "La campana de medianoche",
+   "world": "El templo del silencio",
+   "chapters": [
+    {
+     "id": "novela-9-1",
+     "title": "Qué hora es",
+     "novel": 9
+    },
+    {
+     "id": "novela-9-2",
+     "title": "Mañana y noche",
+     "novel": 9
+    },
+    {
+     "id": "novela-9-3",
+     "title": "Doce",
+     "novel": 9
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Adiós al templo",
+   "world": "El templo del silencio",
+   "chapters": [
+    {
+     "id": "novela-10-1",
+     "title": "La carta",
+     "novel": 10
+    },
+    {
+     "id": "novela-10-2",
+     "title": "Lo que se dice en la puerta",
+     "novel": 10
+    },
+    {
+     "id": "novela-10-3",
+     "title": "Me voy y vuelvo",
+     "novel": 10
+    }
+   ]
+  }
+ ],
+ "kanji": [
+  {
+   "t": "一",
+   "es": "uno",
+   "novel": 8
+  },
+  {
+   "t": "二",
+   "es": "dos",
+   "novel": 8
+  },
+  {
+   "t": "三",
+   "es": "tres",
+   "novel": 8
+  },
+  {
+   "t": "人",
+   "es": "persona",
+   "novel": 8
+  }
+ ]
+}

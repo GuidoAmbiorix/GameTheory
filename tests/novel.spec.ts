@@ -1,23 +1,27 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import japones from '@/content/idiomas/japones.json'
+import indice from '@/content/novela/japones/indice.json'
+import { indexOf } from '../tools/novela'
 import type { Course } from '@/modules/languages/course'
 import { chaptersOf, furigana, helpAlong, learnedWords, NO_MARKS, parseNovel, pending, romanOf, seenIn, validateNovel, type Novel } from '@/modules/languages/novel'
 
 const dir = 'docs/novela/japones'
-const open = (f: string) => readFileSync(`${dir}/${f}`, 'utf8')
-const novel: Novel = parseNovel(readdirSync(dir).filter((f) => /^m.*\.txt$/.test(f)).sort().map(open), open('palabras.txt'), open('kanji.txt'))
+const open = (re: RegExp) => readdirSync(dir).filter((f) => re.test(f)).sort().map((f) => readFileSync(`${dir}/${f}`, 'utf8'))
+const novel: Novel = parseNovel(open(/^\d+\.txt$/), open(/^palabras-/))
 const course = japones as unknown as Course
 const sounds = new Map(course.letters.flatMap((d) => d.items.map((x) => [x.t, x.r] as [string, string])))
 const all = chaptersOf(novel)
+const world1 = all.filter((c) => c.novel <= 10)
 const say = (w: string) => romanOf(novel, w, sounds)
 
 describe('novela', () => {
-  it('cada palabra está en el diccionario y cada capítulo tiene su hechizo', () => expect(validateNovel(novel, course)).toEqual([]))
+  it('cada palabra está en el diccionario y cada capítulo tiene su hechizo', () => expect(validateNovel(novel, indice.kanji, course)).toEqual([]))
   it('rechaza un texto mal escrito', () => {
-    expect(() => parseNovel(['@ m1 | x\n# 1 | a | b\n## c\n> Yuki | はい。'], '', '')).toThrow()
-    expect(validateNovel(parseNovel(['@ m1 | x\n# 1 | a | b\n## c\n! ほし。 | Estrella. | Brilla.'], '', ''), course).join()).toContain('falta ほし')
+    expect(() => parseNovel(['@ m1 | x\n# 1 | a | b\n## c\n> Yuki | はい。'], [])).toThrow()
+    expect(validateNovel(parseNovel(['@ m1 | x\n# 1 | a | b\n## c\n! ほし。 | Estrella. | Brilla.'], []), [], course).join()).toContain('falta ほし')
   })
+  it('el índice está al día', () => expect(indexOf('japones')).toEqual(indice))
   it('pronuncia bien', () => {
     expect([say('こんにちは'), say('は'), say('ちょっと'), say('三人'), say('いって')]).toEqual(['konnichiwa', 'wa', 'chotto', 'sannin', 'itte'])
     for (const w of novel.words.keys()) expect(say(w), w).toMatch(/^[a-zāūō]+$/)
@@ -25,7 +29,7 @@ describe('novela', () => {
   it('la traducción se apaga cuando la palabra se ha leído lo suficiente, y nunca en un solo capítulo', () => {
     const one = learnedWords(seenIn(novel, all.slice(0, 1)), NO_MARKS)
     expect(one.size).toBe(0)
-    const last = helpAlong(novel, all.slice(0, -1), all[all.length - 1], NO_MARKS)
+    const last = helpAlong(novel, world1.slice(0, -1), world1[world1.length - 1], NO_MARKS)
     expect(pending(novel, 'はい、 ナギ。', last[0].words)).toEqual([])
     expect(pending(novel, 'いって きます。', last[0].words)).toHaveLength(2)
     const first = helpAlong(novel, [], all[0], NO_MARKS)

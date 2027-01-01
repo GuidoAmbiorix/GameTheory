@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue'
 import { IconVolume } from '@tabler/icons-vue'
 import type { Course } from '../course'
-import { chaptersOf, HAN, learnedLetters, learnedWords, pieces, romanOf, seenIn, WORD_TIMES, type Marks, type Novel, type NovelChapter } from '../novel'
+import { HAN, learnedLetters, learnedWords, pieces, romanOf, seenIn, WORD_TIMES, type Marks, type Novel, type NovelChapter } from '../novel'
 import { canSay, speak } from '../speak'
 
 // Tu diccionario: las palabras que ya pasaron, las tablas de letras y todos los kanji del libro.
@@ -34,10 +34,9 @@ const words = computed(() => {
 })
 const sets = computed(() => props.course.letters.filter((d) => d.title.toLowerCase().startsWith(tab.value)))
 const kanji = computed(() => {
-  const mine = new Set(props.read.length ? [...seen.value.words.keys()].join('') : '')
-  const all = new Map<string, number>()
-  for (const c of chaptersOf(props.novel)) for (const b of c.blocks) if (b.kind === 'line' || b.kind === 'spell') for (const k of b.t) if (HAN.test(k) && !all.has(k)) all.set(k, c.novel)
-  return props.novel.kanji.map((k) => ({ ...k, seen: mine.has(k.t), novel: all.get(k.t), in: [...props.novel.words.values()].filter((w) => w.t.includes(k.t)) }))
+  const mine = new Set([...seen.value.words.keys()].join(''))
+  const q = plain(query.value)
+  return (props.course.novel?.kanji ?? []).filter((k) => !q || query.value.includes(k.t) || plain(k.es).includes(q)).map((k) => ({ ...k, seen: mine.has(k.t), in: [...props.novel.words.values()].filter((w) => w.t.includes(k.t)) }))
 })
 const say = (t: string, who = 'Yuki') => speak(t, props.course.voice, undefined, who)
 </script>
@@ -45,7 +44,7 @@ const say = (t: string, who = 'Yuki') => speak(t, props.course.voice, undefined,
 <template>
   <div class="flex flex-col gap-4">
     <div class="flex flex-wrap gap-2" role="tablist" aria-label="Qué consultar">
-      <button v-for="t in TABS" :key="t" type="button" role="tab" :aria-selected="tab === t" class="min-h-11 rounded-full border px-4 capitalize" :class="tab === t ? 'border-teal bg-teal font-semibold text-bg' : 'border-line'" @click="tab = t">{{ t }}</button>
+      <button v-for="t in TABS" :key="t" type="button" role="tab" :aria-selected="tab === t" class="min-h-11 rounded-full border px-4 capitalize" :class="tab === t ? 'border-teal bg-teal font-semibold text-bg' : 'border-line'" @click="tab = t; query = ''">{{ t }}</button>
     </div>
 
     <template v-if="tab === 'palabras'">
@@ -67,10 +66,11 @@ const say = (t: string, who = 'Yuki') => speak(t, props.course.voice, undefined,
 
     <template v-else-if="tab === 'kanji'">
       <p class="text-[15px] text-muted">Todos los de los capítulos publicados. Los encendidos ya salieron en lo que has leído.</p>
+      <label class="flex flex-col gap-1"><span class="text-[15px] text-muted">Busca un kanji o su significado</span><input v-model="query" type="search" class="field" autocomplete="off" /></label>
       <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3">
         <li v-for="k in kanji" :key="k.t" class="flex flex-col rounded border p-3" :class="k.seen ? 'border-teal' : 'border-line'">
           <span lang="ja" class="text-4xl" :class="{ 'text-teal': k.seen }">{{ k.t }}</span><b>{{ k.es }}</b>
-          <span v-for="w in k.in" :key="w.t" class="text-[15px] text-muted"><span lang="ja">{{ w.t }} {{ w.r }}</span>, {{ romanOf(novel, w.t, sounds) }}</span>
+          <span v-for="w in k.in.slice(0, 4)" :key="w.t" class="text-[15px] text-muted"><span lang="ja">{{ w.t }} {{ w.r }}</span>, {{ romanOf(novel, w.t, sounds) }}</span>
           <span class="text-[14px] text-muted">Novela {{ k.novel }}</span>
         </li>
       </ul>

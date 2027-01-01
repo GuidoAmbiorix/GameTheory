@@ -1,14 +1,16 @@
 import { rubies, units } from './comic'
 import type { Course, Phrase } from './course'
 
-// Novela ligera para aprender a leer (docs/novela/<idioma>). Cada palabra japonesa va separada por un espacio y está en palabras.txt.
+// Novela ligera para aprender a leer: docs/novela/<idioma>/NN.txt, con sus palabras nuevas en palabras-NN.txt y sus kanji en kanji-NN.txt.
+// Cada palabra japonesa va separada por un espacio y está en el diccionario. Después de tocar algo: npx tsx tools/novela.ts
 // @ id | mundo     # número | novela | escena     ## capítulo     *** cambio de escena     Lo demás es narración; {palabra} va en japonés.
 // > quién | texto | español     ! texto | español | qué pasa al decirlo (el hechizo)     ~ pausa de respiración
-// palabras.txt: palabra | lectura en kana si lleva kanji, o pronunciación si no suena como se escribe | significado
+// = narración en japonés | español     + letrero, menú o carta | español
+// palabras-NN.txt: palabra | lectura en kana si lleva kanji, o pronunciación si no suena como se escribe | significado
 
 export type Block =
   | { kind: 'text'; parts: { t: string; jp: boolean }[] }
-  | { kind: 'line' | 'spell'; who: string; t: string; es: string; then?: string }
+  | { kind: 'line' | 'spell'; who: string; t: string; es: string; then?: string; look?: 'narra' | 'letrero' }
   | { kind: 'breath'; t: string }
   | { kind: 'cut' }
 export interface NovelChapter {
@@ -28,11 +30,18 @@ export interface NovelBook {
 export interface Novel {
   books: NovelBook[]
   words: Map<string, Phrase>
-  kanji: { t: string; es: string }[]
 }
+/** Lo justo para la portada del curso, sin bajar los textos. */
+export interface NovelIndex {
+  books: { n: number; title: string; world: string; chapters: { id: string; title: string; novel: number }[] }[]
+  kanji: { t: string; es: string; novel: number }[]
+}
+/** A partir de aquí el texto va seguido, como en un libro japonés. */
+export const NO_SPACES_FROM = 31
 
 const cells = (s: string) => s.split('|').map((x) => x.trim())
-export function parseNovel(files: string[], words: string, kanji: string): Novel {
+export const rowsOf = (s: string) => s.split(/\r?\n/).filter((l) => l.trim()).map(cells)
+export function parseNovel(files: string[], words: string[]): Novel {
   const books: NovelBook[] = []
   for (const text of files) {
     let world = ''
@@ -40,7 +49,7 @@ export function parseNovel(files: string[], words: string, kanji: string): Novel
       if (!line.trim()) return
       const book = books[books.length - 1]
       const ch = book?.chapters[book.chapters.length - 1]
-      const c = cells(line.replace(/^(##|[@#>!~]) /, ''))
+      const c = cells(line.replace(/^(##|[@#>!~=+]) /, ''))
       const bad = () => new Error(`Novela, línea ${i + 1} sin formato: ${line}`)
       if (line.startsWith('@ ')) world = c[1]
       else if (line.startsWith('# ')) {
@@ -53,16 +62,18 @@ export function parseNovel(files: string[], words: string, kanji: string): Novel
       else if (line.startsWith('> ') || line.startsWith('! ')) {
         if (c.length !== 3) throw bad()
         ch.blocks.push(line[0] === '>' ? { kind: 'line', who: c[0], t: c[1], es: c[2] } : { kind: 'spell', who: 'Nagi', t: c[0], es: c[1], then: c[2] })
+      } else if (/^[=+] /.test(line)) {
+        if (c.length !== 2) throw bad()
+        ch.blocks.push({ kind: 'line', who: line[0] === '=' ? 'Narra' : 'Letrero', look: line[0] === '=' ? 'narra' : 'letrero', t: c[0], es: c[1] })
       } else if (line.startsWith('~ ')) ch.blocks.push({ kind: 'breath', t: line.slice(2) })
       else if (line.trim() === '***') ch.blocks.push({ kind: 'cut' })
       else ch.blocks.push({ kind: 'text', parts: line.split(/[{}]/).map((t, j) => ({ t, jp: j % 2 === 1 })).filter((p) => p.t) })
     })
   }
-  const rows = (s: string) => s.split(/\r?\n/).filter((l) => l.trim()).map(cells)
   return {
     books: books.sort((a, b) => a.n - b.n),
-    words: new Map(rows(words).map(([t, r, es]) => [t, { t, r, es }])),
-    kanji: rows(kanji).map(([t, es]) => ({ t, es })),
+    // Si una palabra vuelve a explicarse, manda la primera explicación.
+    words: new Map(words.flatMap(rowsOf).reverse().map(([t, r, es]) => [t, { t, r, es }])),
   }
 }
 export const chaptersOf = (n: Novel) => n.books.flatMap((b) => b.chapters)
@@ -149,17 +160,17 @@ export const romanOf = (n: Novel, word: string, sounds: Map<string, string>) => 
   return rubies(kana, sounds, !HAN.test(word) && entry?.r ? [{ ...entry }] : []).map((x) => x.r).join('')
 }
 
-export function validateNovel(n: Novel, course: Course): string[] {
+export function validateNovel(n: Novel, kanji: NovelIndex['kanji'], course: Course): string[] {
   const out: string[] = []
   const sounds = new Set([...'っッー', ...course.letters.flatMap((d) => d.items.map((x) => x.t))])
-  const signs = new Set(n.kanji.map((k) => k.t))
+  const signs = new Set(kanji.map((k) => k.t))
   const used = new Set<string>()
   n.books.forEach((b, i) => {
     if (b.n !== i + 1) out.push(`la novela ${b.n} no va seguida`)
     for (const c of b.chapters) {
       if (c.blocks.filter((x) => x.kind === 'spell').length !== 1) out.push(`${c.id}: hace falta un hechizo`)
       for (const x of c.blocks) {
-        if (x.kind === 'text' && /[{}>|]|[\p{Script=Han}\p{Script=Hiragana}]/u.test(x.parts.filter((p) => !p.jp).map((p) => p.t).join(''))) out.push(`${c.id}: japonés sin marcar en la narración`)
+        if (x.kind === 'text' && /[{}>|=+]|[\p{Script=Han}\p{Script=Hiragana}]/u.test(x.parts.filter((p) => !p.jp).map((p) => p.t).join(''))) out.push(`${c.id}: japonés sin marcar en la narración`)
         for (const w of wordsIn(x)) {
           used.add(w)
           if (!n.words.has(w)) out.push(`${c.id}: falta ${w} en el diccionario`)

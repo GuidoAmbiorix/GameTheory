@@ -5,7 +5,7 @@ import { useNovel } from '../novels'
 import { useCourse } from '../useCourse'
 
 const { id, course, missing, state } = useCourse()
-const { novel, failed, marks, read, letters, mark } = useNovel(() => id.value, () => state.value?.done)
+const { novel, failed, marks, read, letters, mark } = useNovel(() => id.value, () => course.value?.novel, () => state.value?.done)
 </script>
 
 <template>

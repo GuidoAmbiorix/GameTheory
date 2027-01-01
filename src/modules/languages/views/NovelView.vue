@@ -8,7 +8,7 @@ import NovelScene from '../components/NovelScene.vue'
 import NovelText from '../components/NovelText.vue'
 import { gameOf } from '../courses'
 import { cancelHearing, canHear, hear } from '../hear'
-import { chaptersOf, helpAlong, isName, learnedWords, pending, pieces, romanOf, seenIn } from '../novel'
+import { chaptersOf, helpAlong, isName, learnedWords, NO_SPACES_FROM, pending, pieces, romanOf, seenIn } from '../novel'
 import { useNovel } from '../novels'
 import { speak, stopSpeaking } from '../speak'
 import { likeness, sound } from '../talk'
@@ -21,17 +21,17 @@ import { startWorld, stopWorld } from '../worldSound'
 const route = useRoute()
 const motion = useMotion()
 const { id, course, missing, state } = useCourse()
-const { novel, failed, marks, read, letters, mark } = useNovel(() => id.value, () => state.value?.done)
-const all = computed(() => (novel.value ? chaptersOf(novel.value) : []))
+const { novel, all, failed, marks, read, letters, mark } = useNovel(() => id.value, () => course.value?.novel, () => state.value?.done, () => String(route.params.chapter))
 const at = computed(() => all.value.findIndex((c) => c.id === route.params.chapter))
-const chapter = computed(() => all.value[at.value])
+const chapter = computed(() => (novel.value ? chaptersOf(novel.value).find((c) => c.id === route.params.chapter) : undefined))
+const tight = computed(() => (chapter.value?.novel ?? 0) >= NO_SPACES_FROM)
 const book = computed(() => novel.value?.books.find((b) => b.n === chapter.value?.novel))
 const next = computed(() => all.value[at.value + 1])
 const sounds = computed(() => new Map(course.value?.letters.flatMap((d) => d.items.map((x) => [x.t, x.r] as [string, string])) ?? []))
 // La ayuda se fija al abrir el capítulo: no debe cambiar bajo tus ojos al terminarlo.
 const before = ref<typeof read.value>([])
 const help = computed(() => (novel.value && chapter.value ? helpAlong(novel.value, before.value, chapter.value, marks.value, letters.value) : []))
-watch([() => route.params.chapter, () => !!state.value && !!novel.value], () => { before.value = read.value }, { immediate: true })
+watch([() => route.params.chapter, () => !!state.value && !!chapter.value], () => { before.value = read.value }, { immediate: true })
 
 const opened = ref(new Set<number>())
 function tap(i: number, t: string, who: string) {
@@ -127,7 +127,7 @@ onBeforeUnmount(() => {
         <template v-for="(b, i) in chapter.blocks" :key="`${chapter.id}-${i}`">
           <p v-if="b.kind === 'text'">
             <template v-for="(p, j) in b.parts" :key="j">
-              <template v-if="p.jp"><button type="button" class="text-[1.15em]" :aria-label="`Oír ${p.t}`" @click="speak(p.t, course.voice, undefined, 'Yuki')"><NovelText :text="p.t" :novel="novel" :sounds="sounds" :help="help[i]" /></button><span v-if="gloss(i, p.t)" class="text-[#a9b7c9]"> ({{ gloss(i, p.t) }})</span></template>
+              <template v-if="p.jp"><button type="button" class="text-[1.15em]" :aria-label="`Oír ${p.t}`" @click="speak(p.t, course.voice, undefined, 'Yuki')"><NovelText :text="p.t" :novel="novel" :sounds="sounds" :help="help[i]" :tight="tight" /></button><span v-if="gloss(i, p.t)" class="text-[#a9b7c9]"> ({{ gloss(i, p.t) }})</span></template>
               <template v-else>{{ p.t }}</template>
             </template>
           </p>
@@ -135,15 +135,15 @@ onBeforeUnmount(() => {
           <div v-else-if="b.kind === 'breath'" class="flex items-center gap-5 py-3 text-[#bcd3e6]">
             <span class="breath h-9 w-9 shrink-0 rounded-full bg-[#bcd3e6]/50" :class="{ '!animate-none': !motion }" aria-hidden="true" /><p>{{ b.t }}</p>
           </div>
-          <button v-else-if="b.kind === 'line'" type="button" class="flex flex-col items-start text-left font-body" :aria-expanded="opened.has(i)" @click="tap(i, b.t, b.who)">
-            <span class="text-[14px] text-[#b9b0a3]">{{ b.who }}</span>
-            <span class="text-[25px] font-medium leading-[1.9]"><NovelText :text="b.t" :novel="novel" :sounds="sounds" :help="help[i]" /></span>
+          <button v-else-if="b.kind === 'line'" type="button" class="flex flex-col items-start text-left" :class="b.look === 'narra' ? '' : b.look === 'letrero' ? 'self-center rounded border-2 border-[#ffd48a]/60 bg-[#1a140d] px-6 py-3 font-body' : 'font-body'" :aria-expanded="opened.has(i)" @click="tap(i, b.t, b.who)">
+            <span v-if="!b.look" class="text-[14px] text-[#b9b0a3]">{{ b.who }}</span>
+            <span class="leading-[1.9]" :class="b.look === 'narra' ? 'text-[22px]' : 'text-[25px] font-medium'"><NovelText :text="b.t" :novel="novel" :sounds="sounds" :help="help[i]" :tight="tight" /></span>
             <span v-if="aid(i, b.t, b.es)" class="text-[17px] leading-snug text-[#c9c1b3]">{{ aid(i, b.t, b.es) }}</span>
             <span v-if="opened.has(i)" class="mt-1 flex flex-col text-[15px] leading-relaxed text-[#a9b7c9]"><span v-for="w in parts(b.t)" :key="w!.t"><span lang="ja">{{ w!.t }}</span>, {{ romanOf(novel, w!.t, sounds) }}: {{ w!.es }}</span></span>
           </button>
           <div v-else class="my-5 flex flex-col items-center gap-3 text-center font-body">
             <button type="button" class="flex flex-col items-center" :aria-expanded="opened.has(i)" @click="tap(i, b.t, b.who)">
-              <span class="spell text-[clamp(30px,9vw,42px)] font-semibold leading-[1.8] text-[#ffe2ae]" :class="{ cast: cast === 'bien' }"><NovelText :text="b.t" :novel="novel" :sounds="sounds" :help="help[i]" /></span>
+              <span class="spell text-[clamp(30px,9vw,42px)] font-semibold leading-[1.8] text-[#ffe2ae]" :class="{ cast: cast === 'bien' }"><NovelText :text="b.t" :novel="novel" :sounds="sounds" :help="help[i]" :tight="tight" /></span>
               <span v-if="aid(i, b.t, b.es)" class="text-[17px] text-[#c9c1b3]">{{ aid(i, b.t, b.es) }}</span>
             </button>
             <button v-if="canHear()" type="button" class="flex min-h-11 items-center gap-2 rounded-full border border-[#ffd48a]/50 px-5 text-[16px] text-[#ffd48a]" :disabled="cast === 'oyendo'" @click="say(b.t)"><IconMicrophone :size="18" />{{ cast === 'oyendo' ? 'Te escucho…' : 'Decirlo con Nagi' }}</button>
@@ -158,9 +158,9 @@ onBeforeUnmount(() => {
         <template v-else>
           <p v-if="mine.length" role="status">{{ mine.length === 1 ? 'Se encendió una linterna' : `Se encendieron ${mine.length} linternas` }}: <span v-for="(w, k) in mine" :key="w"><b lang="ja" class="text-xl text-[#ffd48a]">{{ w }}</b>{{ k < mine.length - 1 ? '、 ' : '.' }}</span><span class="mt-1 block text-[16px] text-[#b9b0a3]">{{ mine.length === 1 ? 'Ya es tuya: no llevará más' : 'Ya son tuyas: no llevarán más' }} traducción.</span></p>
           <RouterLink v-if="next" :to="`/idiomas/${id}/novela/${next.id}`" class="rounded-full bg-[#ffd48a] px-7 py-3 text-lg font-semibold text-[#1b130a]">Seguir: {{ next.title }}</RouterLink>
-          <p v-else class="text-lg">Continuará en el pueblo de las linternas.</p>
+          <p v-else class="text-lg">Continuará.</p>
         </template>
-        <p class="text-[14px] text-[#8d8577]">Voces: VOICEVOX:ずんだもん, 九州そら, 中国うさぎ, 四国めたん, 玄野武宏</p>
+        <p class="text-[14px] text-[#8d8577]">Voces: VOICEVOX:ずんだもん, 九州そら, 中国うさぎ, 四国めたん, 東北ずん子, 東北きりたん, 東北イタコ, 玄野武宏</p>
       </footer>
     </div>
 
@@ -179,7 +179,7 @@ onBeforeUnmount(() => {
       </template>
     </dialog>
   </article>
-  <div v-else-if="missing || failed || (novel && !chapter)" class="flex flex-col items-start gap-4 p-6"><h1 class="text-3xl">Ese capítulo no existe</h1><RouterLink :to="`/idiomas/${id}`" class="btn-ghost">Volver al curso</RouterLink></div>
+  <div v-else-if="missing || failed || (course && at < 0)" class="flex flex-col items-start gap-4 p-6"><h1 class="text-3xl">Ese capítulo no existe</h1><RouterLink :to="`/idiomas/${id}`" class="btn-ghost">Volver al curso</RouterLink></div>
   <p v-else class="p-6 text-muted">Abriendo la novela…</p>
 </template>
 

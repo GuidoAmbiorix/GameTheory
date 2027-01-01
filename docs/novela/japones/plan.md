@@ -5,7 +5,7 @@ Un Japón donde las palabras son hechizos. Nagi, de Constanza, busca la voz de s
 ## Reglas
 - Es una novela, no un juego: nada la detiene. Un hechizo por capítulo, y decirlo en voz alta es opcional.
 - Una palabra pierde la traducción tras 5 lecturas en 2 capítulos o más. Una letra pierde la pronunciación tras 12. El diccionario permite cambiarlo a mano.
-- Toda palabra está en `palabras.txt` y todo kanji en `kanji.txt`; lo comprueba `tests/novel.spec.ts`.
+- Cada novela es `NN.txt`, con sus palabras nuevas en `palabras-NN.txt` y sus kanji nuevos en `kanji-NN.txt`. `npx tsx tools/novela.ts 11` comprueba la 11 y rehace el índice.
 - Cada mundo recicla el anterior: lo que quedó por debajo de 5 lecturas vuelve en los primeros capítulos del siguiente.
 - El orden de gramática y kanji sigue el de Genki I y II. Las historias, los diálogos y las explicaciones son propios.
 - Los niveles son orientativos y las cifras son metas acumuladas de lo que se escribe, no una promesa de lo que se aprende.

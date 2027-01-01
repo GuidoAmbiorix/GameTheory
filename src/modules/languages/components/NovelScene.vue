@@ -1,10 +1,18 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useMotion } from '../useMotion'
 
 // Cada novela tiene su lugar: una escena en siluetas que respira sola. Todo es dibujo vectorial, sin archivos que bajar.
 const props = defineProps<{ scene: string }>()
 const motion = useMotion()
+// Los dibujos propios de cada novela los escribimos nosotros: no entra nada de fuera.
+const drawings = import.meta.glob<string>('/docs/novela/japones/escena-*.svg', { query: '?raw', import: 'default' })
+const art = ref('')
+watch(() => props.scene, async (s) => {
+  art.value = ''
+  const file = await drawings[`/docs/novela/japones/escena-${s}.svg`]?.()
+  if (file && s === props.scene) art.value = file.replace('<svg ', '<svg preserveAspectRatio="xMidYMax slice" ')
+}, { immediate: true })
 interface Sky { top: string; low: string; light: string; fall?: 'up' | 'down' | 'sparks' }
 const SKIES: Record<string, Sky> = {
   puerta: { top: '#0b1526', low: '#32506b', light: '#ffd48a', fall: 'up' },
@@ -26,7 +34,8 @@ const DARK = '#05070c'
 </script>
 
 <template>
-  <svg viewBox="0 0 400 300" class="block w-full" :class="{ still: !motion }" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <div v-if="art" class="escena relative" :class="{ still: !motion }" aria-hidden="true"><div class="h-full [&>svg]:block [&>svg]:h-full [&>svg]:w-full" v-html="art" /><div class="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-b from-transparent to-[#0b0a0e]" /></div>
+  <svg v-else viewBox="0 0 400 300" class="escena block w-full" :class="{ still: !motion }" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
     <defs>
       <linearGradient :id="`sky-${scene}`" x1="0" y1="0" x2="0" y2="1"><stop offset="0" :stop-color="sky.top" /><stop offset="1" :stop-color="sky.low" /></linearGradient>
       <radialGradient :id="`glow-${scene}`"><stop offset="0" :stop-color="sky.light" stop-opacity=".85" /><stop offset=".35" :stop-color="sky.light" stop-opacity=".28" /><stop offset="1" :stop-color="sky.light" stop-opacity="0" /></radialGradient>
@@ -113,21 +122,24 @@ const DARK = '#05070c'
   </svg>
 </template>
 
-<style scoped>
-.fall-up circle { animation: up linear infinite; opacity: .8; }
-.fall-down circle { animation: up linear infinite reverse; opacity: .8; }
-.fall-sparks circle { animation: spark ease-in-out infinite; }
-.flicker { animation: flicker 4.5s ease-in-out infinite; }
-.flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flame 1.3s ease-in-out infinite alternate; }
-.breathe { transform-box: fill-box; transform-origin: center; animation: breathe 8s ease-in-out infinite; }
-.sway, .toll, .tail { transform-box: fill-box; transform-origin: 50% 0; animation: sway 6s ease-in-out infinite alternate; }
-.tail { transform-origin: 0 100%; animation-duration: 2.6s; }
-.steam { animation: spark 4s ease-in-out infinite; }
-.still * { animation: none !important; }
-@keyframes up { from { transform: translateY(90px); } 15% { opacity: .85; } to { transform: translateY(-150px); opacity: 0; } }
-@keyframes spark { 0%, 100% { opacity: .05; transform: translateY(6px); } 50% { opacity: .75; transform: translateY(-8px); } }
-@keyframes flicker { 0%, 100% { opacity: 1; } 42% { opacity: .78; } 55% { opacity: .95; } 70% { opacity: .84; } }
-@keyframes flame { from { transform: scaleY(.88) skewX(-3deg); } to { transform: scaleY(1.08) skewX(4deg); } }
-@keyframes breathe { 0%, 100% { transform: scale(.82); } 50% { transform: scale(1.12); } }
-@keyframes sway { from { transform: rotate(-2.4deg); } to { transform: rotate(2.4deg); } }
+<style>
+/* Sin aislar: también mueve los dibujos que vienen de docs/novela/<idioma>/escena-NN.svg. */
+.escena .fall-up circle { animation: escena-up linear infinite; opacity: .8; }
+.escena .fall-down circle { animation: escena-up linear infinite reverse; opacity: .8; }
+.escena .fall-sparks circle { animation: escena-spark ease-in-out infinite; }
+.escena .flicker { animation: escena-flicker 4.5s ease-in-out infinite; }
+.escena .flame { transform-box: fill-box; transform-origin: 50% 100%; animation: escena-flame 1.3s ease-in-out infinite alternate; }
+.escena .breathe { transform-box: fill-box; transform-origin: center; animation: escena-breathe 8s ease-in-out infinite; }
+.escena .sway, .escena .toll, .escena .tail { transform-box: fill-box; transform-origin: 50% 0; animation: escena-sway 6s ease-in-out infinite alternate; }
+.escena .tail { transform-origin: 0 100%; animation-duration: 2.6s; }
+.escena .steam { animation: escena-spark 4s ease-in-out infinite; }
+.escena.still * { animation: none !important; }
+.escena .drift { animation: escena-drift 7s ease-in-out infinite alternate; }
+@keyframes escena-drift { from { transform: translateY(5px); } to { transform: translateY(-7px); } }
+@keyframes escena-up { from { transform: translateY(90px); } 15% { opacity: .85; } to { transform: translateY(-150px); opacity: 0; } }
+@keyframes escena-spark { 0%, 100% { opacity: .05; transform: translateY(6px); } 50% { opacity: .75; transform: translateY(-8px); } }
+@keyframes escena-flicker { 0%, 100% { opacity: 1; } 42% { opacity: .78; } 55% { opacity: .95; } 70% { opacity: .84; } }
+@keyframes escena-flame { from { transform: scaleY(.88) skewX(-3deg); } to { transform: scaleY(1.08) skewX(4deg); } }
+@keyframes escena-breathe { 0%, 100% { transform: scale(.82); } 50% { transform: scale(1.12); } }
+@keyframes escena-sway { from { transform: rotate(-2.4deg); } to { transform: rotate(2.4deg); } }
 </style>

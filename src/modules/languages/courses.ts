@@ -3,7 +3,7 @@ import { db, type CourseGameId } from '@/db/database'
 import { dayOf } from '@/modules/shared/day'
 import { joinComics, parseComic } from './comic'
 import type { Course } from './course'
-import { loadNovel } from './novels'
+import { loadIndex } from './novels'
 import { grade, type Grade } from './srs'
 import type { BaseCourse } from './talk'
 
@@ -29,7 +29,7 @@ export async function loadCourses() {
       Promise.all(COURSE_IDS.map((id) => loadCourse(id)!)),
       Promise.all(Object.values(comics).map((f) => f())),
       Promise.all(COURSE_IDS.map((id) => talks[`/src/content/hablar/${id}/base.json`]?.())),
-      Promise.all(COURSE_IDS.map(loadNovel)),
+      Promise.all(COURSE_IDS.map(loadIndex)),
     ])
     const all = joinComics(texts.map(parseComic))
     courses.value = list.map((c, i) => ({ ...c, classes: spoken[i]?.classes.map(({ id, title }) => ({ id, title })), novel: novels[i], comic: all.find((x) => x.lang === c.id) }))

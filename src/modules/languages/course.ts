@@ -1,5 +1,5 @@
 import type { Chapter } from './comic'
-import type { Novel } from './novel'
+import type { NovelIndex } from './novel'
 
 // Un idioma se aprende hablando (src/content/hablar/<id>) y leyendo su manhwa (docs/manga). Aquí va lo que comparten.
 
@@ -28,7 +28,7 @@ export interface Course {
   /** Clases de Hablar. Se añaden al cargar el curso. */
   classes?: { id: string; title: string }[]
   /** Novela ligera del idioma, si tiene. Se añade al cargar el curso. */
-  novel?: Novel
+  novel?: NovelIndex
   /** Manhwa del idioma, si tiene. Se añade al cargar el curso. */
   comic?: { id: string; title: string; chapters: Chapter[] }
 }
