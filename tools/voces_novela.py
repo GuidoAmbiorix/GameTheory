@@ -17,7 +17,8 @@ CAST = {'Nagi': (3, 0.9), 'Yuki': (16, 0.88), 'Leo': (11, 0.9), 'Espejo': (2, 0.
 # Los personajes de paso reciben siempre la misma voz, según su nombre.
 EXTRA = [(2, 0.9), (107, 0.9, 0.04), (108, 0.9, -0.04), (109, 0.95), (94, 0.95), (113, 0.9), (61, 0.9, -0.04), (11, 0.9, 0.04), (2, 0.88, -0.05), (114, 0.92)]
 cast = lambda who: CAST.get(who) or EXTRA[int(hashlib.sha1(who.encode()).hexdigest(), 16) % len(EXTRA)]
-words = lambda course: [l for f in sorted(glob.glob(f'{ROOT}/docs/novela/{course}/palabras-*.txt')) for l in open(f, encoding='utf8') if l.strip()]
+number = lambda f: int(re.search(r'(\d+)\.txt$', f)[1])
+words = lambda course: [l for f in sorted(glob.glob(f'{ROOT}/docs/novela/{course}/palabras-*.txt'), key=number) for l in open(f, encoding='utf8') if l.strip()]
 def script(course):
     """(quién, texto) de cada diálogo, palabra suelta y letra."""
     base = f'{ROOT}/docs/novela/{course}'; out = {}

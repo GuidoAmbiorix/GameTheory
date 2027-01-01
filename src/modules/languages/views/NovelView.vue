@@ -215,8 +215,7 @@ onBeforeUnmount(() => {
       <footer class="flex flex-col items-center gap-5 py-14 text-center">
         <div v-if="result?.done" role="status" class="flex flex-col gap-1 text-lg">
           <p class="font-display text-2xl">{{ result.passed ? `Pasaste la prueba de ${level.name}` : `Todavía no es tu ${level.name}` }}</p>
-          <p v-if="result.read.total">Lengua y lectura: {{ result.read.right }} de {{ result.read.total }}</p>
-          <p v-if="result.ear.total">Escucha: {{ result.ear.right }} de {{ result.ear.total }}</p>
+          <p v-for="p in result.parts" :key="p.title">{{ p.title }}: {{ p.right }} de {{ p.total }}</p>
           <p class="text-[15px] text-[#b9b0a3]">Usa las notas de corte del examen oficial, que puntúa de otra forma: tómalo como orientación.</p>
         </div>
         <button v-if="!closed" type="button" class="min-h-12 rounded-full bg-[#ffd48a] px-7 text-lg font-semibold text-[#1b130a]" @click="finish">Cerrar el capítulo</button>

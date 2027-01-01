@@ -9,11 +9,13 @@ import type { Course, Phrase } from './course'
 // Prueba de nivel: & quién | texto | español (se oye y no se ve hasta contestar)     ? pregunta | español | opción / *la buena / opción
 // palabras-NN.txt: palabra | lectura en kana si lleva kanji, o pronunciación si no suena como se escribe | significado
 
+/** Parte del examen: lo que se oye, lo que pregunta por un texto recién leído, o lengua suelta. */
+export type Part = 'lengua' | 'lectura' | 'escucha'
 export type Block =
   | { kind: 'text'; parts: { t: string; jp: boolean }[] }
   | { kind: 'line' | 'spell'; who: string; t: string; es: string; then?: string; look?: 'narra' | 'letrero' }
   | { kind: 'heard'; who: string; t: string; es: string }
-  | { kind: 'ask'; t: string; es: string; options: string[]; right: number; ear: boolean }
+  | { kind: 'ask'; t: string; es: string; options: string[]; right: number; part: Part }
   | { kind: 'breath'; t: string }
   | { kind: 'cut' }
 export interface NovelChapter {
@@ -41,20 +43,28 @@ export interface NovelIndex {
 }
 /** A partir de aquí el texto va seguido, como en un libro japonés. */
 export const NO_SPACES_FROM = 36
-/** Cada mundo es un nivel del JLPT. `pass` y `floor`: nota total y mínimo por parte que pide el examen, en tanto por uno. */
-export const LEVELS = [{ name: 'N5', last: 35, pass: 80 / 180, floor: 38 / 120 }, { name: 'N4', last: 45, pass: 90 / 180, floor: 38 / 120 }]
+/** Cada mundo es un nivel del JLPT. `pass`: nota total que pide el examen, en tanto por uno. N5 y N4 juntan lengua y lectura en una sola parte. */
+export const LEVELS = [
+  { name: 'N5', last: 35, pass: 80 / 180, joined: true },
+  { name: 'N4', last: 45, pass: 90 / 180, joined: true },
+  { name: 'N3', last: 65, pass: 95 / 180, joined: false },
+  { name: 'N2', last: 83, pass: 90 / 180, joined: false },
+  { name: 'N1', last: 111, pass: 100 / 180, joined: false },
+]
 export const levelOf = (n: number) => LEVELS.find((l) => n <= l.last) ?? LEVELS[LEVELS.length - 1]
 /** Aciertos de una prueba, por partes. Aprobar pide la nota total y el mínimo de cada parte. */
-export function grade(blocks: Block[], answers: Map<number, number>, level: { pass: number; floor: number }) {
-  const part = (ear: boolean) => {
-    const asks = blocks.flatMap((b, i) => (b.kind === 'ask' && b.ear === ear ? [{ i, right: b.right }] : []))
-    return { total: asks.length, right: asks.filter((a) => answers.get(a.i) === a.right).length }
+export function grade(blocks: Block[], answers: Map<number, number>, level: { pass: number; joined: boolean }) {
+  const sum = (title: string, points: number, floor: number, ...kinds: Part[]) => {
+    const asks = blocks.flatMap((b, i) => (b.kind === 'ask' && kinds.includes(b.part) ? [{ i, right: b.right }] : []))
+    const right = asks.filter((a) => answers.get(a.i) === a.right).length
+    return { title, points, floor, total: asks.length, right, rate: asks.length ? right / asks.length : 0 }
   }
-  const [read, ear] = [part(false), part(true)]
-  const rate = (p: { total: number; right: number }) => (p.total ? p.right / p.total : 1)
-  // La lengua y la lectura valen dos tercios de la nota; la escucha, uno.
-  const total = ear.total && read.total ? (rate(read) * 2 + rate(ear)) / 3 : rate(read.total ? read : ear)
-  return { read, ear, done: [...blocks.keys()].every((i) => blocks[i].kind !== 'ask' || answers.has(i)), passed: total >= level.pass && rate(read) >= level.floor && rate(ear) >= 19 / 60 }
+  const all = level.joined
+    ? [sum('Lengua y lectura', 120, 38, 'lengua', 'lectura'), sum('Escucha', 60, 19, 'escucha')]
+    : [sum('Lengua', 60, 19, 'lengua'), sum('Lectura', 60, 19, 'lectura'), sum('Escucha', 60, 19, 'escucha')]
+  const parts = all.filter((p) => p.total)
+  const score = parts.reduce((n, p) => n + p.rate * p.points, 0) / parts.reduce((n, p) => n + p.points, 0)
+  return { parts, done: blocks.every((b, i) => b.kind !== 'ask' || answers.has(i)), passed: score >= level.pass && parts.every((p) => p.rate * p.points >= p.floor) }
 }
 
 const cells = (s: string) => s.split('|').map((x) => x.trim())
@@ -88,7 +98,7 @@ export function parseNovel(files: string[], words: string[]): Novel {
         const right = options.findIndex((x) => x.startsWith('*'))
         if (c.length !== 3 || options.length < 3 || options.filter((x) => x.startsWith('*')).length !== 1) throw bad()
         const last = ch.blocks.filter((b) => b.kind !== 'ask').pop()
-        ch.blocks.push({ kind: 'ask', t: c[0], es: c[1], options: options.map((x) => x.replace(/^\*/, '')), right, ear: last?.kind === 'heard' })
+        ch.blocks.push({ kind: 'ask', t: c[0], es: c[1], options: options.map((x) => x.replace(/^\*/, '')), right, part: last?.kind === 'heard' ? 'escucha' : last?.kind === 'line' && last.look ? 'lectura' : 'lengua' })
       } else if (/^[=+] /.test(line)) {
         if (c.length !== 2) throw bad()
         ch.blocks.push({ kind: 'line', who: line[0] === '=' ? 'Narra' : 'Letrero', look: line[0] === '=' ? 'narra' : 'letrero', t: c[0], es: c[1] })

@@ -3,7 +3,7 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { chaptersOf, HAN, isName, learnedWords, NO_MARKS, parseNovel, rowsOf, seenIn, validateNovel, type NovelIndex } from '../src/modules/languages/novel'
 
-const list = (course: string, re: RegExp) => readdirSync(`docs/novela/${course}`).filter((f) => re.test(f)).sort().map((f) => ({ n: Number(f.match(/\d+/)![0]), text: readFileSync(`docs/novela/${course}/${f}`, 'utf8') }))
+const list = (course: string, re: RegExp) => readdirSync(`docs/novela/${course}`).filter((f) => re.test(f)).map((f) => ({ n: Number(f.match(/\d+/)![0]), text: readFileSync(`docs/novela/${course}/${f}`, 'utf8') })).sort((a, b) => a.n - b.n)
 /** Al mirar una sola novela, las que otros tienen a medias no estorban. */
 const fits = (text: string) => { try { return !!parseNovel([text], []) } catch { return false } }
 const open = (course: string, only = 0) => parseNovel(list(course, /^\d+\.txt$/).filter((f) => !only || f.n === only || fits(f.text)).map((f) => f.text), list(course, /^palabras-/).map((f) => f.text))

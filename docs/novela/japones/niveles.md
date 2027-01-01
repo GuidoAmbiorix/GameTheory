@@ -32,9 +32,11 @@ Se cuentan palabras de diccionario: 食べます, 食べました y 食べて so
 |---|---|---|
 | **N5** | El templo del silencio (1–10), El pueblo de las linternas (11–20), El camino de los viajeros (21–30) y La escuela de la última luz (31–35) | 1–20 publicadas |
 | **N4** | La montaña de la calma (36–45) | empezada |
-| **N3** | La guerra de las palabras | argumento |
-| **N2** | El mundo despierto: ciudad, oficinas, prensa | argumento |
-| **N1** | El último hechizo: editorial, ensayo, juicio, conferencia, cuento clásico; cierra la serie | por desarrollar |
+| **N3** | 46–65, en `biblia-n3-n1.md` | planeado |
+| **N2** | 66–83 | planeado |
+| **N1** | 84–111; cierra la serie | planeado |
+
+No entran セックス ni 自殺. Las demás palabras delicadas de las listas (guerra, historia) salen de forma neutra, en noticias o archivos.
 
 ただいま y おかえり siguen guardados para la última escena de la última novela del mundo N1, lleve el número que lleve.
 

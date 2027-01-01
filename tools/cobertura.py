@@ -17,7 +17,7 @@ def spoken(w):
     if w not in sound: sound[w] = hira(''.join(m.reading_form() for m in tk.tokenize(w, C)))
     return sound[w]
 chain = lambda x: [m.normalized_form() for m in tk.tokenize(x, A) if m.part_of_speech()[0] not in ('補助記号', '空白')]
-for f in glob.glob(BASE + 'palabras-*.txt'):
+for f in sorted(glob.glob(BASE + 'palabras-*.txt'), key=lambda f: int(re.search(r'(\d+)\.txt$', f)[1])):
     for l in open(f, encoding='utf8'):
         c = [x.strip() for x in l.split('|')]
         if len(c) > 2: read.setdefault(c[0], c[1] or c[0])

@@ -73,3 +73,4 @@ Solo en el último capítulo de la última novela de cada nivel. Dos marcas nuev
 - `? pregunta | español | opción / *la buena / opción / opción`: se contesta tocando. Las palabras de la pregunta van en el diccionario; las opciones, no hace falta.
 - `& Quién | japonés | español`: se oye, y el texto no se ve hasta contestar. Las `?` que siguen a una `&` cuentan como escucha. Corta con una línea normal antes de volver a las de lectura.
 Ejercicios propios, del mismo tipo que los del examen: lectura de kanji, escritura, palabra que falta, sinónimos, partícula o forma, ordenar, texto corto con pregunta, aviso con datos; en escucha, diálogo con pregunta, qué dirías, respuesta rápida. Nunca copies preguntas reales. Varía la posición de la buena. No pongas dos opciones válidas.
+La app separa las partes sola: las `?` tras una `&` son escucha; tras un texto en `=` o `+`, lectura; tras una línea de español, un diálogo o `***`, lengua.
